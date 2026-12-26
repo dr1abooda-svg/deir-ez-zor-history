@@ -40,7 +40,12 @@
       "bell-telegraph",
       "exhibiting-euphrates-memory",
       "hamad-museum-partnership",
-      "euphrates-regional-survey"
+      "euphrates-regional-survey",
+      "deir-main-street-heritage-survey",
+      "deir-neighborhood-lists-1918-and-2015",
+      "deir-workers-employees-housing-1960s",
+      "deir-city-views-photo-series",
+      "deir-regional-map-scales-comparison"
     ],
     "questions": [
       "identify-crossings",
@@ -66,22 +71,39 @@
       "الدير القديم"
     ],
     "kind": "حيّ تاريخي",
-    "description": "يَرِد الاسم في وصف النواة القديمة بالموسوعة العربية. يحتاج محيط الحيّ إلى مقابلة مخططات مؤرّخة.",
+    "description": "النواة التاريخيّة على التلّ بحسب الموسوعة العربيّة والروايات المحليّة. توثّق بطاقاتها معالم الوصف وأخبار الإزالة وإعادة الإسكان.",
     "sources": [
       "arab-ency",
-      "hannoyer-city"
+      "hannoyer-city",
+      "ayyash-old-deir-cited",
+      "khafaji-old-deir-removal",
+      "khafaji-tuweir-ceramics",
+      "ama-deir-complex"
     ],
     "articles": [
-      "city-expansion"
+      "city-expansion",
+      "old-deir-triangle-ayyash",
+      "old-deir-gates",
+      "old-deir-lanes-and-house-groups",
+      "old-deir-great-mosque-center",
+      "old-deir-ceramics-collection-history",
+      "old-deir-demolition-dates",
+      "deir-government-commercial-complex",
+      "deir-main-street-heritage-survey",
+      "old-deir-cooperative-relocation",
+      "deir-city-views-photo-series"
     ],
     "questions": [
-      "old-city-boundaries"
+      "old-city-boundaries",
+      "old-deir-demolition-chronology",
+      "old-deir-ceramics-registry",
+      "old-deir-housing-allocation"
     ],
     "area": "city",
     "lat": null,
     "lon": null,
     "reference": null,
-    "precision": "موضع تاريخي لم يُضبط على خريطة"
+    "precision": "موضع تاريخي تُقابل حدوده الوصفيّة بالمخطّطات والصور"
   },
   {
     "id": "covered-market",
@@ -122,10 +144,12 @@
       "tdv-zor"
     ],
     "articles": [
-      "euphrates-crossings"
+      "euphrates-crossings",
+      "huweiqa-divider-and-bridge-names"
     ],
     "questions": [
-      "identify-crossings"
+      "identify-crossings",
+      "huweiqa-street-alias"
     ],
     "area": "city",
     "lat": null,
@@ -482,5 +506,300 @@
       "deir-jebel-abdul-aziz-diplomatic-report-1916"
     ],
     "questions": []
+  },
+  {
+    "id": "rashdiyah",
+    "name": "الرشديّة",
+    "aliases": [
+      "الرشدية",
+      "Rashdiyeh",
+      "Al Rushdia"
+    ],
+    "kind": "حيّ",
+    "description": "تصف المصادر الرشديّة في امتدادين محلّيّين وترتبط معالمها بالثانويّة والبريد القديم والبساتين والفرات.",
+    "precision": "العلامة وسط الحيّ في الخريطة الحديثة. يُبحث موضع المرفأ منفصلًا.",
+    "sources": [
+      "khafaji-rashdiyah-accounts",
+      "harmoon-deir-rashdiyah",
+      "un-deir-neighborhood-map1"
+    ],
+    "articles": [
+      "rashdiyah-upper-and-lower",
+      "rashdiyah-river-landing-local-witness"
+    ],
+    "questions": [
+      "old-deir-landing-coordinate"
+    ],
+    "area": "city",
+    "lat": 35.33728,
+    "lon": 40.13607,
+    "reference": "https://mapcarta.com/W659968784"
+  },
+  {
+    "id": "qusoor",
+    "name": "القصور",
+    "aliases": [
+      "حي القصور",
+      "Qosour",
+      "Al Qusour"
+    ],
+    "kind": "حيّ",
+    "description": "امتداد عمرانيّ غربيّ تذكر فيه المصادر الجمعيّات السكنيّة ومؤسّسات المدينة وتؤرّخ نشأته في سياقين مختلفين.",
+    "precision": "علامة حديثة تقريبيّة للحيّ. الحدود التاريخيّة مستندة إلى أوصاف معلّمي الموضع.",
+    "sources": [
+      "khafaji-deir-modern-neighbourhoods",
+      "harmoon-deir-qusoor",
+      "un-deir-neighborhood-map1"
+    ],
+    "articles": [
+      "qusoor-neighborhood-formation",
+      "old-deir-cooperative-relocation"
+    ],
+    "questions": [
+      "qusoor-first-zoning",
+      "old-deir-housing-allocation"
+    ],
+    "area": "city",
+    "lat": 35.33533,
+    "lon": 40.12206,
+    "reference": "https://mapcarta.com/27615252"
+  },
+  {
+    "id": "joura",
+    "name": "الجورة",
+    "aliases": [
+      "حي الجورة",
+      "وادي الجورة",
+      "Al Joura",
+      "Al Jora"
+    ],
+    "kind": "حيّ",
+    "description": "تذكر رواية الخفاجي امتدادًا بين الوادي والمحلجة، ويربط ملحق الأحياء الاسم بانخفاض الموضع.",
+    "precision": "يظهر اسم الجورة مع الثورة في بعض الفهارس. يحتاج حدّ الجورة منفردًا إلى مخطّط.",
+    "sources": [
+      "khafaji-deir-modern-neighbourhoods",
+      "harmoon-deir-central-west"
+    ],
+    "articles": [
+      "deir-joura-thawra-western-growth"
+    ],
+    "questions": [],
+    "area": "city",
+    "lat": null,
+    "lon": null,
+    "reference": null
+  },
+  {
+    "id": "thawra",
+    "name": "ضاحية الثورة",
+    "aliases": [
+      "الثورة",
+      "Al Thawra",
+      "الثورة والجورة"
+    ],
+    "kind": "ضاحية",
+    "description": "يذكر الخفاجي الضاحية في الجهة الغربيّة من الجورة، وتطبع الخريطة الحديثة اسم الثورة كوحدة تناولها المسح.",
+    "precision": "العلامة تمثيليّة في الموضع المشترك المسمّى «الثورة والجورة» في الفهرس.",
+    "sources": [
+      "khafaji-deir-modern-neighbourhoods",
+      "harmoon-deir-central-west",
+      "un-deir-neighborhood-map1"
+    ],
+    "articles": [
+      "deir-joura-thawra-western-growth"
+    ],
+    "questions": [],
+    "area": "city",
+    "lat": 35.3474,
+    "lon": 40.12167,
+    "reference": "https://mapcarta.com/ar/W659962032"
+  },
+  {
+    "id": "ardi",
+    "name": "العَرضي",
+    "aliases": [
+      "العرضي",
+      "حي علي بك",
+      "علي بيك",
+      "Ali Bek",
+      "Al Ardi"
+    ],
+    "kind": "حيّ تاريخيّ",
+    "description": "تذكره مصادر العمران مع اسم علي بك. ويُذكر علي بك وعبد العزيز سويًّا على خريطة مسح ٢٠١٥.",
+    "precision": "يحفظ الفهرس الاسم والرسم البديل. حدّه في كل مرحلة قيد المقابلة.",
+    "sources": [
+      "harmoon-deir-east",
+      "ayyash-old-deir-cited",
+      "un-deir-neighborhood-map1"
+    ],
+    "articles": [
+      "ali-bek-ardi-neighborhood-name"
+    ],
+    "questions": [],
+    "area": "city",
+    "lat": null,
+    "lon": null,
+    "reference": null
+  },
+  {
+    "id": "huweiqa",
+    "name": "الحويقة",
+    "aliases": [
+      "الحويقة الشرقية",
+      "الحويقة الغربية",
+      "العثمانية",
+      "Al Othmania",
+      "Al Huwayqah"
+    ],
+    "kind": "جزيرة نهريّة وحيّ",
+    "description": "تصف المصادر قسمَي الجزيرة وصلتهما بالجسور، وترد الحويقة بصيغة العثمانيّة في خريطة نيسان ٢٠١٥.",
+    "precision": "تتغيّر أسماء الأقسام والشارع الفاصل بين الروايات، وتُقرأ العلامة الأرضيّة في خرائطها المؤرّخة.",
+    "sources": [
+      "ronahi-huweiqa-local-account",
+      "harmoon-deir-river-and-jbeila",
+      "un-deir-neighborhood-map1"
+    ],
+    "articles": [
+      "huweiqa-othmaniya-urban-name",
+      "huweiqa-divider-and-bridge-names"
+    ],
+    "questions": [
+      "huweiqa-street-alias"
+    ],
+    "area": "city",
+    "lat": null,
+    "lon": null,
+    "reference": null
+  },
+  {
+    "id": "jbeila",
+    "name": "الجبيلة",
+    "aliases": [
+      "حي الجبيلة",
+      "البعاجين",
+      "الرديسات",
+      "Jbeila",
+      "Al Ba’ajeen"
+    ],
+    "kind": "حيّ",
+    "description": "تتّصل الجبيلة بالبعاجين في وصف الامتداد، وترد مع الرديسات في قائمة تسميات محليّة.",
+    "precision": "تحفظ البطاقة صلة الأسماء في وصفها من دون رسم حدودها التاريخيّة.",
+    "sources": [
+      "khafaji-deir-modern-neighbourhoods",
+      "harmoon-deir-river-and-jbeila",
+      "un-deir-neighborhood-map1"
+    ],
+    "articles": [
+      "jbeila-baaijin-and-rdeisat"
+    ],
+    "questions": [],
+    "area": "city",
+    "lat": null,
+    "lon": null,
+    "reference": null
+  },
+  {
+    "id": "harabish",
+    "name": "هرابش",
+    "aliases": [
+      "حي هرابش",
+      "قرية هرابش",
+      "Harabish",
+      "Harabesh"
+    ],
+    "kind": "طرف عمرانيّ",
+    "description": "ترد هرابش في وصف الامتداد الشرقي بعد الصناعة، ويصرّح أحد المصادر بصفتها قرية في مرحلة من الرواية وحيًّا في قائمة لاحقة.",
+    "precision": "تعيين تغيّر النطاق الإداري متوقّف على مخطّط أو قرار مؤرّخ.",
+    "sources": [
+      "khafaji-deir-modern-neighbourhoods",
+      "harmoon-deir-east"
+    ],
+    "articles": [
+      "deir-eastward-khsarat-sinaa-harabish"
+    ],
+    "questions": [],
+    "area": "city",
+    "lat": null,
+    "lon": null,
+    "reference": null
+  },
+  {
+    "id": "old-airport",
+    "name": "المطار القديم (حطّين)",
+    "aliases": [
+      "حي المطار القديم",
+      "حطّين",
+      "حطين",
+      "Hitteen",
+      "Hittin"
+    ],
+    "kind": "حيّ",
+    "description": "تجمع المصادر المحليّة حطّين والمطار القديم في تسمية الحيّ، وتوثّق فهارس أخرى وجود منشأة طيران تاريخيّة في مساحة المدينة.",
+    "precision": "علامة الحيّ الحاليّة في الفهرس. نطاق المطار السابق في انتظار مخطّطه.",
+    "sources": [
+      "harmoon-deir-river-and-jbeila",
+      "un-deir-neighborhood-map1",
+      "fr-mae-deir-airfield-inventory"
+    ],
+    "articles": [
+      "deir-old-airfield-hittin-name"
+    ],
+    "questions": [
+      "old-airfield-hittin-perimeter"
+    ],
+    "area": "city",
+    "lat": 35.3237,
+    "lon": 40.15282,
+    "reference": "https://mapcarta.com/es/27615274"
+  },
+  {
+    "id": "takaya-street",
+    "name": "شارع التكايا",
+    "aliases": [
+      "التكايا",
+      "Al Takaya",
+      "At Takaya"
+    ],
+    "kind": "شارع",
+    "description": "يمرّ عند الشيخ ياسين والحميديّة في وصف الأحياء. ويُعيّن خبر التأهيل جزءًا من دوّار الساعة إلى حديقة المشتل.",
+    "precision": "محور خطّيّ. تفصّل الدراسة جزءًا من امتداده بمعالم واضحة في الخبر.",
+    "sources": [
+      "harmoon-deir-central-west",
+      "sana-takaya-rehab-start"
+    ],
+    "articles": [
+      "takaya-street-urban-rehabilitation",
+      "mashtal-park-memory-and-use"
+    ],
+    "questions": [],
+    "area": "city",
+    "lat": null,
+    "lon": null,
+    "reference": null
+  },
+  {
+    "id": "mashtal-park",
+    "name": "حديقة المشتل",
+    "aliases": [
+      "المشتل",
+      "Al Mashtal",
+      "Al-Mashtal Park"
+    ],
+    "kind": "حديقة عامّة",
+    "description": "ترد الحديقة على شارع التكايا في تقرير سنة ٢٠٢٤، ومقابل مدرسة مصطفى الأمين في خبر التأهيل.",
+    "precision": "التعيين وصف بالنسب إلى الشارع والمدرسة. تُطلب نقطة الحديقة من خريطة موثوقة.",
+    "sources": [
+      "enab-mashtal-park-memory",
+      "sana-takaya-rehab-start"
+    ],
+    "articles": [
+      "mashtal-park-memory-and-use",
+      "takaya-street-urban-rehabilitation"
+    ],
+    "questions": [],
+    "area": "city",
+    "lat": null,
+    "lon": null,
+    "reference": null
   }
 ]

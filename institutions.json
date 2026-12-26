@@ -86,5 +86,25 @@
       "birkbeck-salihya-exhibit",
       "sana-dura-exhibit"
     ]
+  },
+  {
+    "id": "deir-heritage-library",
+    "title": "مكتبة تراث دير الزور",
+    "type": "مبادرة توثيق معماريّ",
+    "summary": "تصف المبادرة عملًا تطوعيًّا لحفظ بيانات العمارة. يشمل مشروعها توثيق الشارع العام وواجهاته وأبنية تاريخيّة في المدينة.",
+    "places": [
+      "deir",
+      "old-deir"
+    ],
+    "articles": [
+      "deir-main-street-heritage-survey"
+    ],
+    "people": [],
+    "events": [
+      "deir-heritage-library-2018"
+    ],
+    "docs": [
+      "archdaily-deir-heritage"
+    ]
   }
 ]

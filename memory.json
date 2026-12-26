@@ -118,6 +118,28 @@
       "note": "تُقرأ صور الرسم ومواضعه في عرض المشروع، مع بيان المتحف الذي حفظ القطعة.",
       "article": "mari-palace-painting",
       "period": "ancient"
+    },
+    {
+      "id": "deir-photorientalist-views",
+      "title": "مناظر الدير من أعلى في مجموعة Photorientalist",
+      "date": "العشرينيّات والثلاثينيّات بحسب العرض",
+      "source": "photorientalist-deir-city-album",
+      "place": "deir",
+      "kind": "صورة فوتوغرافية",
+      "note": "تُراجع المناظر عند الجهة الناشرة. يعرض قسم الصورة وقسم البطاقة قطعًا منفصلةً مع زمن تقريبيّ للمجموعة.",
+      "article": "deir-city-views-photo-series",
+      "period": "modern"
+    },
+    {
+      "id": "deir-ottoman-regional-map",
+      "title": "ورقة دير الزور العثمانيّة بمقياس ١:٤٠٠٬٠٠٠",
+      "date": "القرن العشرون في الفهرس",
+      "source": "gallica-ottoman-deir-map",
+      "place": "deir",
+      "kind": "خريطة تاريخية",
+      "note": "تتيح بطاقة الفهرس صورة الورقة ومعرّفها. يفيد المقياس في قراءة الإقليم والطرق.",
+      "article": "deir-regional-map-scales-comparison",
+      "period": "modern"
     }
   ],
   "testimonies": [
@@ -143,6 +165,18 @@
       "place": "busayrah",
       "article": "bell-khabur-crossing-march7",
       "period": "ottoman"
+    },
+    {
+      "id": "deir-rashdiyah-landing-testimony",
+      "title": "تركي الجمعة يصف مرفأ الرشديّة",
+      "summary": "يذكر الشاهد موضع المرفأ تحت شرداق عيد الصبّاح وطرق نقل منتَجات القرى إلى الشطّ.",
+      "published": "٢ تموز ٢٠١٩ في مجموعة شهادات الرشديّة",
+      "recalled": "أواخر الأربعينيّات وأوائل الخمسينيّات بحسب الشاهد",
+      "access": "تُقرأ الشهادة في فقرة الإضافات عند ناشر المقال.",
+      "source": "khafaji-rashdiyah-accounts",
+      "place": "rashdiyah",
+      "article": "rashdiyah-river-landing-local-witness",
+      "period": "modern"
     }
   ],
   "pairs": [
@@ -181,6 +215,24 @@
         }
       ],
       "conclusion": "يُسمّى مقرّ كلّ عرض وتاريخه بحسب الشاهد. ويُطلب جرد المعروضات لتعيين ما اشترك فيه العرضان."
+    },
+    {
+      "id": "old-deir-core-and-complex-memory",
+      "title": "الدير العتيق وموقع المجمّع في صورتَي الوصف",
+      "type": "رواية تاريخيّة وبطاقة معماريّة",
+      "items": [
+        {
+          "source": "ayyash-old-deir-cited",
+          "article": "old-deir-triangle-ayyash",
+          "detail": "يصف النقل عن عيّاش هيئة النواة ومعالمها على النهر."
+        },
+        {
+          "source": "ama-deir-complex",
+          "article": "deir-government-commercial-complex",
+          "detail": "تقع أرض المجمّع في جزء من النواة وفق أرشيف العمارة."
+        }
+      ],
+      "conclusion": "يحتاج تعيين ما غطّاه كلّ بناء إلى طبقتين من المخطّطات تحملان تاريخيهما."
     }
   ]
 }

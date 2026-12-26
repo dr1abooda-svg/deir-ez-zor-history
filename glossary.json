@@ -158,5 +158,35 @@
     "path": "article-muhammad-hilal-zor-court-and-report.html#section-office",
     "keywords": "نائب قضاء قاض محكمة شرعية",
     "category": "ألفاظ الرواية والتحقيق"
+  },
+  {
+    "id": "darba",
+    "term": "الدربة",
+    "display": "الدُّرْبَة",
+    "definition": "لفظ يرد في وصف الدير العتيق بمعنى الحارة أو الطريق الصغير المتّصل بها بحسب الرواية.",
+    "example": "يورد الخفاجي اسم دربة السادة ضمن تسمية طرق البلدة القديمة.",
+    "path": "article-old-deir-lanes-and-house-groups.html#section-terms",
+    "keywords": "دربة درب حارة الدير العتيق",
+    "category": "ألفاظ الرواية والتحقيق"
+  },
+  {
+    "id": "housing-cooperative",
+    "term": "الجمعيّة التعاونيّة السكنيّة",
+    "display": "الجَمْعِيَّة التَّعَاوُنِيَّة السَّكَنِيَّة",
+    "definition": "تنظيم يجمع المستفيدين من مشروع سكنيّ وفق شروط تخصيص وبناء تعيّنها وثائق المشروع.",
+    "example": "ترد جمعيّة لمساكن الدير العتيق غرب القصور في رواية الخفاجي.",
+    "path": "article-old-deir-cooperative-relocation.html#section-cooperative",
+    "keywords": "جمعية سكن مساكن مقاسم",
+    "category": "ألفاظ الرواية والتحقيق"
+  },
+  {
+    "id": "survey-map-unit",
+    "term": "وحدة المسح",
+    "display": "وَحْدَةُ المَسْح",
+    "definition": "المجال الذي تجمع فيه معطيات دراسة ميدانيّة وتعرضه الخريطة باسم أو رقم.",
+    "example": "جَمعت خريطة ٢٠١٥ اسمَي علي بك وعبد العزيز في وحدة معروضة واحدة.",
+    "path": "article-ali-bek-ardi-neighborhood-name.html#section-twonames",
+    "keywords": "الحي خريطة المسح حدود النطاق البلدي",
+    "category": "ألفاظ الرواية والتحقيق"
   }
 ]

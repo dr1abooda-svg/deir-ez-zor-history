@@ -412,5 +412,96 @@
     "period": "ottoman",
     "axis": "migration",
     "topic": "المراسلات الدبلوماسيّة"
+  },
+  {
+    "id": "old-deir-removal-window",
+    "title": "إزالة الدير العتيق في روايات ١٩٦٨–١٩٦٩",
+    "date": "١٩٦٨–١٩٦٩",
+    "sort": 1968,
+    "precision": "range",
+    "until": 1969,
+    "source": "khafaji-old-deir-removal",
+    "article": "old-deir-demolition-dates",
+    "places": [
+      "old-deir"
+    ],
+    "where": "الدير العتيق",
+    "description": "يجمع الخفاجي عامين في المتن. وتؤرّخ بطاقة المجمّع بدء سياق الإزالة في ١٩٦٨.",
+    "period": "modern",
+    "axis": "modern",
+    "topic": "تغيّر النواة التاريخيّة"
+  },
+  {
+    "id": "mashtal-report-2024",
+    "title": "نشر تقرير عن نقل الرفات من حديقة المشتل",
+    "date": "٧ آذار ٢٠٢٤",
+    "sort": 2024.18,
+    "precision": "day",
+    "iso": "2024-03-07",
+    "source": "enab-mashtal-park-memory",
+    "article": "mashtal-park-memory-and-use",
+    "places": [
+      "mashtal-park"
+    ],
+    "where": "حديقة المشتل",
+    "description": "نقلت عنب بلدي الخبر وشهادات عن استعمال الحديقة زمن الحرب.",
+    "period": "recent",
+    "axis": "heritage",
+    "topic": "ذاكرة الفضاء العام"
+  },
+  {
+    "id": "takaya-rehab-launch-2026",
+    "title": "بدء تأهيل مقطع من شارع التكايا",
+    "date": "١ شباط ٢٠٢٦",
+    "sort": 2026.08,
+    "precision": "day",
+    "iso": "2026-02-01",
+    "source": "sana-takaya-rehab-start",
+    "article": "takaya-street-urban-rehabilitation",
+    "places": [
+      "takaya-street",
+      "mashtal-park"
+    ],
+    "where": "شارع التكايا",
+    "description": "يعيّن الإعلان طرفَي المقطع من دوّار الساعة إلى حديقة المشتل.",
+    "period": "recent",
+    "axis": "institutions",
+    "topic": "مشروعات الشارع"
+  },
+  {
+    "id": "takaya-final-stage-2026",
+    "title": "إعلان بدء المرحلة النهائيّة لتأهيل التكايا",
+    "date": "٢٣ أيّار ٢٠٢٦",
+    "sort": 2026.39,
+    "precision": "day",
+    "iso": "2026-05-23",
+    "source": "sana-takaya-rehab-final-stage",
+    "article": "takaya-street-urban-rehabilitation",
+    "places": [
+      "takaya-street"
+    ],
+    "where": "شارع التكايا",
+    "description": "يؤرّخ الخبر بدء المرحلة كما أُعلن عنها.",
+    "period": "recent",
+    "axis": "institutions",
+    "topic": "مشروعات الشارع"
+  },
+  {
+    "id": "deir-heritage-library-2018",
+    "title": "انطلاق مبادرة مكتبة تراث دير الزور",
+    "date": "٢٠١٨ بحسب عرض المبادرة",
+    "sort": 2018,
+    "precision": "year",
+    "source": "archdaily-deir-heritage",
+    "article": "deir-main-street-heritage-survey",
+    "places": [
+      "deir",
+      "old-deir"
+    ],
+    "where": "دير الزور",
+    "description": "ينسب عرض المبادرة تأسيسها إلى فريق تطوّعيّ لتوثيق التراث المعماريّ.",
+    "period": "recent",
+    "axis": "heritage",
+    "topic": "جهات توثيق العمران"
   }
 ]

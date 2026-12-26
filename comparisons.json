@@ -202,5 +202,78 @@
       "finding": "تقرير ينقل خبر الإبعاد عن رسالة قنصليّة في آب."
     },
     "synthesis": "يُقيّد المرسل والتاريخ والاتّجاه لكلّ خبر عند تتبّع مسار التهجير."
+  },
+  {
+    "id": "old-deir-removal-two-dates",
+    "title": "إزالة التلّ في رواية محليّة وعرض معماري",
+    "question": "إلى أيّ مرحلة يرجع التاريخ الذي حفظه كلّ مصدر؟",
+    "left": {
+      "source": "khafaji-old-deir-removal",
+      "finding": "يجمع المتن ١٩٦٨ و١٩٦٩، ويضع العنوان سنة ١٩٦٩."
+    },
+    "right": {
+      "source": "ama-deir-complex",
+      "finding": "تضع البطاقة إزالة النواة في ١٩٦٨ ضمن بحث في موضع المجمّع."
+    },
+    "synthesis": "يستمر طلب قرارات الاستملاك ووثائق التنفيذ لتأريخ كل مرحلة.",
+    "followup": "old-deir-demolition-chronology"
+  },
+  {
+    "id": "huweiqa-divider-two-labels",
+    "title": "شارع الحويقة بين النافعة والمحافظ",
+    "question": "ما جهة كلّ طرف وكيف سُمّي الطريق؟",
+    "left": {
+      "source": "ronahi-huweiqa-local-account",
+      "finding": "تذكر الرواية شارع المحافظ بين الجسر العتيق والمعلّق."
+    },
+    "right": {
+      "source": "harmoon-deir-river-and-jbeila",
+      "finding": "يذكر الملحق النافعة بين المعلّق والأعيوَر."
+    },
+    "synthesis": "يرتبط فصل الشرق والغرب بطريق في الروايتين، ويبقى ضبط تسمياته على خريطة.",
+    "followup": "huweiqa-street-alias"
+  },
+  {
+    "id": "qusoor-two-beginnings",
+    "title": "تأريخ القصور في روايتين عن الاتساع الغربي",
+    "question": "كيف وصف كل مصدر بداية الحيّ؟",
+    "left": {
+      "source": "khafaji-deir-modern-neighbourhoods",
+      "finding": "يرجع أوّل عمرانٍ حديث في القصور إلى نحو ١٩٦٠ ويذكُر الفيلات."
+    },
+    "right": {
+      "source": "harmoon-deir-qusoor",
+      "finding": "يرجع تاريخ الحيّ إلى السبعينيّات ويصف الجمعيّات السكنية والمرافق."
+    },
+    "synthesis": "تبقى بداية البناء واعتماد حدود الحيّ مسألتين تحتاجان إلى وثائق مؤرّخة.",
+    "followup": "qusoor-first-zoning"
+  },
+  {
+    "id": "deir-two-historic-map-sheets",
+    "title": "ورقتا الدير في الفهرسين العثمانيّ والمشرقيّ",
+    "question": "أيّ مقياس تحمل كل ورقة، وما دلالته لقراءة الشوارع؟",
+    "left": {
+      "source": "gallica-ottoman-deir-map",
+      "finding": "ورقة بالعثمانيّة عند ١:٤٠٠٬٠٠٠."
+    },
+    "right": {
+      "source": "neareast-library-k421-m23",
+      "finding": "الورقة ٣ من المشرق عند ١:٥٠٠٬٠٠٠."
+    },
+    "synthesis": "تفيد الورقتان في تمثيل الإقليم، ويُطلب رسم حضريّ لتمثيل الحارات."
+  },
+  {
+    "id": "ali-bek-name-aggregation",
+    "title": "علي بك وعبد العزيز في قائمة أسماء وخريطة مسح",
+    "question": "كيف تتغير وحدة ذكر الحيّ بين المصدرين؟",
+    "left": {
+      "source": "khafaji-deir-modern-neighbourhoods",
+      "finding": "الاسمان مدخلان منفصلان في قائمة ينسبها المؤلف إلى ما قبل ١٩١٨."
+    },
+    "right": {
+      "source": "un-deir-neighborhood-map1",
+      "finding": "رُسما في وحدة مسح واحدة باسمَي علي بك وعبد العزيز."
+    },
+    "synthesis": "يُفهرس اختلاف الوحدة مع تاريخ كلّ مصدر."
   }
 ]
