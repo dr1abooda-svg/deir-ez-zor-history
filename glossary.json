@@ -458,5 +458,45 @@
     "path": "article-deir-euphrates-badiya-seasonal-pastoralism.html#section-season",
     "keywords": "بادية رعي قطّاع موسمي الفرات القطيع",
     "category": "ألفاظ الحياة السوريّة المحلّيّة"
+  },
+  {
+    "id": "deir-sector-irrigation-term",
+    "term": "قطاع الريّ",
+    "display": "قِطَاعُ الرَّيّ",
+    "definition": "نطاق من الأراضي والقرى تُنظَّم خدمته ضمن شبكة أو محطّة يعيّنها المصدر.",
+    "example": "تسمّي وثيقة مشروع البوكمال القرى المعنيّة بالقطاع السابع إجمالًا.",
+    "path": "article-deir-bukamal-sector-seven-irrigation-late-2022.html#section-pumping",
+    "keywords": "قطاع زراعة مياه محطّة مروي",
+    "category": "مصطلحات الوثائق والإحصاء"
+  },
+  {
+    "id": "deir-health-referral-term",
+    "term": "الإحالة الطبيّة",
+    "display": "الإِحَالَةُ الطِّبِّيَّةُ",
+    "definition": "وصل المراجع بمرفق يقدّم مستوى الرعاية المناسب، بحسب مسار الخدمة المسجّل.",
+    "example": "تذكر متابعة مُحكان والعشارة صلة مركزي الإسعاف بالمشافي الإحاليّة.",
+    "path": "article-deir-mahkan-ashara-emergency-care-2025.html#section-referral",
+    "keywords": "مشفى طبي إسعاف الرعاية",
+    "category": "مصطلحات الوثائق والإحصاء"
+  },
+  {
+    "id": "deir-flood-affected-person-term",
+    "term": "المتأثّر بالفيض",
+    "display": "المُتَأَثِّرُ بِالفَيْضِ",
+    "definition": "شخص أو أسرة أصابتها آثار الفيض ضمن العيّنة التي عرّفها التقرير.",
+    "example": "يُقرأ تقدير الأشخاص في الرقة ودير الزور في نطاق المحافظتين وتاريخ تحديثه.",
+    "path": "article-deir-raqqa-flood-2026-people-and-households.html#section-person-count",
+    "keywords": "فيضان فيض إحصاء النازح السكان",
+    "category": "مصطلحات الوثائق والإحصاء"
+  },
+  {
+    "id": "deir-linked-data-term",
+    "term": "البيانات المترابطة",
+    "display": "البَيَانَاتُ المُتَرَابِطَةُ",
+    "definition": "سجلّات منظّمة تصلها معرّفات مشتركة، فيمكن تتبّع الشيء وعلاقته بمكانه أو بسجلّ آخر.",
+    "example": "يربط أرشيف دورا الرقميّ بطاقات اللقى بمواضع العثور التي يدلّ عليها سندها.",
+    "path": "article-deir-dura-linked-open-data-archive.html#section-linking",
+    "keywords": "رقمنة أرشيف لقى معرّف",
+    "category": "مصطلحات الوثائق والإحصاء"
   }
 ]

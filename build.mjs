@@ -902,6 +902,7 @@ page("program.html", "برنامج الدراسات", "ثلاثون دفعة ل�
   </section>
   <h2>برنامج التوسّع في ثلاثين دفعة</h2>
   <p>${number(articles.length)} دراسة من ${number(program.reduce((n,b) => n+b.target,0))} مستهدفة. <a href="topics.html">تقدّم المحاور العشرة</a></p>
+  <p>تضمّ الدفعات الخمس الأولى دراسات الجولة الموسوعيّة في مجموعات من خمسين بحسب ترتيب النشر. وتبيّن عناوين الدفعات أولويّات التحقيق على امتداد البرنامج.</p>
   <div class="axis-grid">${program.map(batch => {
     const done = articles.filter(a => a.batch === batch.batch).length;
     return `<section id="batch-${batch.batch}"><h2>${number(batch.batch)} · ${html(batch.title)}</h2>

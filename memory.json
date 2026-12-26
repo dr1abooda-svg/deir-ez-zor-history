@@ -261,6 +261,28 @@
       "note": "تسمّي البطاقة الجهة الحافظة ومجموعة الصورة. يُراجع الأصل الرقميّ لدى المتحف ضمن سياقه التاريخيّ.",
       "article": "deir-armenians-1919-rescue-photo-record",
       "period": "modern"
+    },
+    {
+      "id": "deir-unosat-damage-map-2017-memory",
+      "title": "خريطة رصد ضرر الأبنية في دير الزور",
+      "date": "٢٨ تشرين الثاني ٢٠١٧",
+      "source": "unosat-deir-satellite-damage-november-2017",
+      "place": "deir",
+      "kind": "خريطة رصد ساتليّ",
+      "note": "تُقرأ الخريطة وبيانات نطاقها لدى يونوسات. الأرقام في الدراسة مجمّعة على مستوى الجزء المدروس من المدينة.",
+      "article": "deir-city-satellite-damage-count-2017",
+      "period": "recent"
+    },
+    {
+      "id": "deir-copernicus-2026-flood-memory",
+      "title": "رصد كوبرنيكوس لفيض الفرات في أيّار ٢٠٢٦",
+      "date": "أواخر أيّار ٢٠٢٦، زمن الواقعة",
+      "source": "copernicus-glofas-euphrates-flood-may-2026",
+      "place": "deir",
+      "kind": "خريطة رصد ساتليّ",
+      "note": "تُقرأ الأمثلة المصوّرة لدى الجهة الناشرة بإحالتها، ويُفهرس هنا وصف نطاق الرصد.",
+      "article": "deir-may-2026-flood-local-riverbanks",
+      "period": "recent"
     }
   ],
   "testimonies": [
@@ -540,6 +562,24 @@
         }
       ],
       "conclusion": "يُقرأ الشاهدان على مستوى الفترة والموضع، وتحتاج معرفة مصير أشخاص معيّنين إلى وثائقهم."
+    },
+    {
+      "id": "deir-fouad-works-and-seasonal-market",
+      "title": "سوق سينما فؤاد بين فتح الشارع وموسم المدرسة",
+      "type": "خبران مؤرّخان",
+      "items": [
+        {
+          "source": "furat-cinema-fouad-street-opening-2021",
+          "article": "deir-cinema-fouad-market-reopening-2021",
+          "detail": "يسجّل خبر آذار تأهيل السوق والشوارع القريبة."
+        },
+        {
+          "source": "almashhad-fouad-school-mouneh-festival-2021",
+          "article": "deir-cinema-fouad-market-reopening-2021",
+          "detail": "يثبت خبر آب استعمال الشارع في فعاليّة للمستلزمات المدرسيّة والمونة."
+        }
+      ],
+      "conclusion": "يُقرأ لكل خبر فعلٌ وتاريخ، وتُطلب سجلات الدكاكين لتأريخ انتظام الحركة طوال السنة."
     }
   ]
 }

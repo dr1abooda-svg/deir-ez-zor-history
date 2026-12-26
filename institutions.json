@@ -47,21 +47,30 @@
     "id": "national-museum-deir",
     "title": "المتحف الوطني بدير الزور",
     "type": "متحف",
-    "summary": "يعيّنه تقرير سانا مقرًّا لعرض أدوات التراث المحلّي في آب ٢٠٢٦. يؤرّخ الخبر الإتاحة ويصف أصناف المعروضات. ويسمّي تقرير حفريّات تلّ الشيخ حمد المتحف ضمن المؤسّسات الشريكة.",
+    "summary": "شارك متحف دير الزور في أعمالٍ أثريّة بحسب تقرير تلّ الشيخ حمد، واستضاف معارض للتراث والخطّ والذاكرة في ٢٠٢٦.",
     "places": [
-      "deir"
+      "deir",
+      "deir-national-museum-place"
     ],
     "articles": [
       "exhibiting-euphrates-memory",
-      "hamad-museum-partnership"
+      "hamad-museum-partnership",
+      "deir-national-museum-heritage-exhibition-august-2026",
+      "deir-euphrates-calligraphy-forum-august-2026",
+      "deir-national-museum-detainees-exhibition-2026"
     ],
     "people": [],
     "events": [
-      "deir-exhibition-report"
+      "deir-exhibition-report",
+      "deir-heritage-exhibition-museum-2026-event",
+      "deir-calligraphy-forum-2026-event"
     ],
     "docs": [
       "sana-heritage-exhibit",
-      "kuhne-hamad-project"
+      "kuhne-hamad-project",
+      "sana-culture-calendar-august-24-2026",
+      "sana-euphrates-calligraphy-forum-august-2026",
+      "sana-deir-museum-detainees-exhibition-september-2026"
     ]
   },
   {
@@ -550,6 +559,66 @@
     "events": [],
     "docs": [
       "eoh-bukamal-mardin-and-parish"
+    ]
+  },
+  {
+    "id": "deir-child-library-institution",
+    "title": "مكتبة الطفل في مديريّة ثقافة دير الزور",
+    "type": "مكتبة",
+    "summary": "افتُتحت في ٢ آب ٢٠٢٦ في مبنى المديريّة، وتناولت التغطية كتبها وبرنامجها المقبل.",
+    "places": [
+      "deir"
+    ],
+    "articles": [
+      "deir-child-library-and-reading-programme-2026"
+    ],
+    "people": [],
+    "events": [
+      "deir-child-library-open-2026-event"
+    ],
+    "docs": [
+      "sana-child-library-deir-august-2026",
+      "furat-we-love-reading-deir-2026"
+    ]
+  },
+  {
+    "id": "deir-al-nour-hospital-institution",
+    "title": "مشفى النور التخصّصيّ بدير الزور",
+    "type": "مشفى",
+    "summary": "يُعرف باسم «الثورة» في خبر استئناف العمل سنة ٢٠٢٦. تبقى نشأته الأولى في رواية تحتاج إلى قيد تأسيس.",
+    "places": [
+      "deir",
+      "al-nour-hospital-place"
+    ],
+    "articles": [
+      "deir-al-nour-hospital-return-november-2026"
+    ],
+    "people": [],
+    "events": [],
+    "docs": [
+      "sana-al-nour-hospital-deir-return-2026",
+      "syriafocus-deir-nour-hospital-november-2026"
+    ]
+  },
+  {
+    "id": "deir-futuwa-sports-club",
+    "title": "نادي الفتوّة الرياضيّ",
+    "type": "نادٍ رياضيّ",
+    "summary": "وثّقت أخبار ٢٠٢٤ لقاء رجال النادي في ملعب المدينة بعد عودتهم إليه، وذكرت متابعة ٢٠٢٥ استئناف تدريب فئات النادي.",
+    "places": [
+      "deir",
+      "municipal-stadium-deir"
+    ],
+    "articles": [
+      "deir-futuwa-municipal-stadium-return-2024-2025"
+    ],
+    "people": [],
+    "events": [
+      "deir-futuwa-karama-2024-event"
+    ],
+    "docs": [
+      "thawra-futuwa-municipal-stadium-november-2024",
+      "ultrasyria-futuwa-training-march-2025"
     ]
   }
 ]

@@ -188,7 +188,7 @@
     "axis": "heritage",
     "topic": "معارض وذاكرة",
     "title": "نشر خبر معرض التراث في متحف دير الزور",
-    "description": "يصف التقرير العرض ويعيّن المتحف مقرًّا له. يبقى تاريخ الافتتاح الفعلي بحاجة إلى برنامج المعرض.",
+    "description": "يصف الخبر المعروضات ويعيّن المتحف مقرًّا لها. وتُؤرّخ المفكّرة الثقافيّة الافتتاح بيوم ٢٤ آب.",
     "places": [
       "deir"
     ],
@@ -1275,5 +1275,208 @@
     "period": "recent",
     "axis": "migration",
     "topic": "إحصاء التنقّل"
+  },
+  {
+    "id": "deir-city-unosat-damage-map-2017",
+    "title": "صدور خريطة يونوسات لضرر الأبنية في دير الزور",
+    "date": "٢٨ تشرين الثاني ٢٠١٧",
+    "sort": 2017.908,
+    "precision": "day",
+    "source": "unosat-deir-satellite-damage-november-2017",
+    "article": "deir-city-satellite-damage-count-2017",
+    "places": [
+      "deir"
+    ],
+    "where": "جزء من مدينة دير الزور",
+    "description": "سجّلت خريطة أوليّة ٦٬٣٤٨ منشأة متأثّرة وفق الصور المتاحة حتّى ذلك الشهر.",
+    "period": "recent",
+    "axis": "recent",
+    "topic": "رصد العمران",
+    "iso": "2017-11-28"
+  },
+  {
+    "id": "deir-fouad-street-reopening-2021-event",
+    "title": "إعادة فتح شارع وسوق سينما فؤاد",
+    "date": "آذار ٢٠٢١",
+    "sort": 2021.204,
+    "precision": "month",
+    "source": "furat-cinema-fouad-street-opening-2021",
+    "article": "deir-cinema-fouad-market-reopening-2021",
+    "places": [
+      "deir",
+      "cinema-fouad-street"
+    ],
+    "where": "شارع سينما فؤاد",
+    "description": "تتوافق التغطيات على الشهر، وتختلف بين الثالث عشر والرابع عشر في تعيين اليوم.",
+    "period": "recent",
+    "axis": "recent",
+    "topic": "التجارة والعمران"
+  },
+  {
+    "id": "abu-kamal-sector-seven-2022-event",
+    "title": "عودة ريّ القطاع السابع في البوكمال",
+    "date": "أواخر ٢٠٢٢",
+    "sort": 2022.97,
+    "precision": "approx",
+    "source": "un-fao-undp-sector-seven-bukamal-2022",
+    "article": "deir-bukamal-sector-seven-irrigation-late-2022",
+    "places": [
+      "deir",
+      "abu-kamal"
+    ],
+    "where": "القرى التي يخدمها القطاع السابع",
+    "description": "أرّخ الإعلان الأمميّ عودة تشغيل المحطّة عند ختام ٢٠٢٢.",
+    "period": "recent",
+    "axis": "recent",
+    "topic": "الزراعة والريّ"
+  },
+  {
+    "id": "deir-waste-transfer-2023-event",
+    "title": "إرساء عقد نقل النفايات المتراكمة",
+    "date": "٨ شباط ٢٠٢٣",
+    "sort": 2023.105,
+    "precision": "day",
+    "source": "ungm-deir-solid-waste-award-february-2023",
+    "article": "deir-city-waste-service-and-transfer-2022-2023",
+    "places": [
+      "deir"
+    ],
+    "where": "مدينة دير الزور",
+    "description": "يؤرّخ السجلّ إرساء العمل لنقل التراكمات إلى المكبّ الرئيس.",
+    "period": "recent",
+    "axis": "recent",
+    "topic": "الخدمات البلديّة",
+    "iso": "2023-02-08"
+  },
+  {
+    "id": "deir-futuwa-karama-2024-event",
+    "title": "لقاء الفتوّة والكرامة على الملعب البلديّ",
+    "date": "تشرين الثاني ٢٠٢٤",
+    "sort": 2024.872,
+    "precision": "month",
+    "source": "sohr-video-futuwa-karama-november-2024",
+    "article": "deir-futuwa-municipal-stadium-return-2024-2025",
+    "places": [
+      "deir",
+      "municipal-stadium-deir"
+    ],
+    "where": "الملعب البلديّ",
+    "description": "يعيّن وصف التسجيل الفريقين والملعب، ويؤرّخ نشر التسجيل في ١٥ تشرين الثاني.",
+    "period": "recent",
+    "axis": "recent",
+    "topic": "الرياضة"
+  },
+  {
+    "id": "deir-flood-may-2026-event",
+    "title": "فيض الفرات في دير الزور والرقة",
+    "date": "أواخر أيّار ٢٠٢٦",
+    "sort": 2026.399,
+    "precision": "approx",
+    "source": "copernicus-glofas-euphrates-flood-may-2026",
+    "article": "deir-may-2026-flood-local-riverbanks",
+    "places": [
+      "deir",
+      "raqqa",
+      "huweiqa",
+      "hawijat-saqr"
+    ],
+    "where": "الفرات عند الدير ومجال مجراه في الرقة",
+    "description": "وثّق الرصد الإقليميّ الفيض قبل متابعة انحسار المياه في أوائل حزيران.",
+    "period": "recent",
+    "axis": "recent",
+    "topic": "الفرات والمياه"
+  },
+  {
+    "id": "deir-child-library-open-2026-event",
+    "title": "افتتاح مكتبة الطفل في دير الزور",
+    "date": "٢ آب ٢٠٢٦",
+    "sort": 2026.586,
+    "precision": "day",
+    "source": "sana-child-library-deir-august-2026",
+    "article": "deir-child-library-and-reading-programme-2026",
+    "places": [
+      "deir"
+    ],
+    "where": "مبنى مديريّة الثقافة بدير الزور",
+    "description": "وثّق خبر الافتتاح حضور كتب وقصص وموادّ للتعلّم.",
+    "period": "recent",
+    "axis": "recent",
+    "topic": "المكتبات",
+    "iso": "2026-08-02"
+  },
+  {
+    "id": "deir-national-hospital-august-2026-event",
+    "title": "افتتاح وحدات في المشفى الوطنيّ",
+    "date": "١٠ آب ٢٠٢٦",
+    "sort": 2026.608,
+    "precision": "day",
+    "source": "sana-deir-national-hospital-august-2026",
+    "article": "deir-national-hospital-services-august-2026",
+    "places": [
+      "deir"
+    ],
+    "where": "المشفى الوطنيّ في دير الزور",
+    "description": "أورد الخبر افتتاح وحدات وتوسعة للإسعاف، وذكر موعد تشغيل القثطرة بصيغة التوقّع.",
+    "period": "recent",
+    "axis": "recent",
+    "topic": "الصحّة",
+    "iso": "2026-08-10"
+  },
+  {
+    "id": "deir-heritage-exhibition-museum-2026-event",
+    "title": "افتتاح معرض دير الزور التراثيّ في المتحف",
+    "date": "٢٤ آب ٢٠٢٦",
+    "sort": 2026.645,
+    "precision": "day",
+    "source": "sana-culture-calendar-august-24-2026",
+    "article": "deir-national-museum-heritage-exhibition-august-2026",
+    "places": [
+      "deir",
+      "deir-national-museum-place"
+    ],
+    "where": "المتحف الوطنيّ بدير الزور",
+    "description": "أدرجته المفكّرة يوم الاثنين، ووافق يومه خبر الناشر في اليوم التالي.",
+    "period": "recent",
+    "axis": "recent",
+    "topic": "التراث",
+    "iso": "2026-08-24"
+  },
+  {
+    "id": "deir-calligraphy-forum-2026-event",
+    "title": "ملتقى الحبر الفراتيّ للخطّ العربيّ",
+    "date": "٢٦ و٢٧ آب ٢٠٢٦",
+    "sort": 2026.652,
+    "precision": "range",
+    "source": "sana-deir-cultural-events-late-summer-2026",
+    "article": "deir-euphrates-calligraphy-forum-august-2026",
+    "places": [
+      "deir",
+      "deir-national-museum-place"
+    ],
+    "where": "المتحف الوطنيّ بدير الزور",
+    "description": "عيّن التقرير اللاحق يومَي انعقاد الملتقى.",
+    "period": "recent",
+    "axis": "recent",
+    "topic": "الفنون",
+    "until": 2026
+  },
+  {
+    "id": "deir-book-fair-open-december-2026-event",
+    "title": "افتتاح معرض الكتاب في كليّة الآداب",
+    "date": "٢٠ كانون الأوّل ٢٠٢٦",
+    "sort": 2026.968,
+    "precision": "day",
+    "source": "sana-deir-book-fair-opening-december-2026",
+    "article": "deir-book-fair-faculty-of-arts-december-2026",
+    "places": [
+      "deir",
+      "furat-university-seat-place"
+    ],
+    "where": "كليّة الآداب بجامعة الفرات",
+    "description": "افتتح المعرض في كليّة الآداب وأُعلن عن برنامج أيّامه.",
+    "period": "recent",
+    "axis": "recent",
+    "topic": "الكتاب والنشر",
+    "iso": "2026-12-20"
   }
 ]

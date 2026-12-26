@@ -618,5 +618,65 @@
     },
     "synthesis": "تُحفظ لكل أثر جهة سفره ومجالُ سكانه وقرائنه المؤرّخة.",
     "followup": "deir-abu-kamal-church-mardin-documents"
+  },
+  {
+    "id": "deir-flood-people-households-2026-comparison",
+    "title": "وحدتا العدّ في تقدير المتأثّرين بالفيض",
+    "question": "كيف يُحفظ مجال الرقم في تحديثين؟",
+    "left": {
+      "source": "unfpa-euphrates-flood-flash-june-2026",
+      "finding": "يقدّر التحديث عدد الأشخاص في محافظتَي الرقة ودير الزور."
+    },
+    "right": {
+      "source": "ocha-syria-may-june-2026-flood-update",
+      "finding": "يقدّر التحديث الدوريّ عدد الأسر في شمال شرقيّ سورية."
+    },
+    "synthesis": "تتّفق التقارير في الواقعة وتتغيّر وحدة العدّ والمدّة والنطاق.",
+    "followup": "deir-flood-household-scope-2026"
+  },
+  {
+    "id": "deir-cinema-fouad-march-two-dates-comparison",
+    "title": "يومان في أخبار فتح سوق سينما فؤاد",
+    "question": "هل تصف التغطيتان الحدث نفسه واليوم نفسه؟",
+    "left": {
+      "source": "almayadeen-cinema-fouad-market-return-2021",
+      "finding": "تؤرّخ فتح السوق في ١٣ آذار ٢٠٢١."
+    },
+    "right": {
+      "source": "snacksyrian-cinema-fouad-march-date-2021",
+      "finding": "تؤرّخ فتح الشارع في ١٤ آذار ٢٠٢١."
+    },
+    "synthesis": "يُثبت آذار شهرًا مشتركًا، وتُطلب وثيقة معاصرة بتوقيت كلّ فعاليّة.",
+    "followup": "deir-cinema-fouad-opening-day-2021"
+  },
+  {
+    "id": "deir-book-fair-publisher-numbers-comparison",
+    "title": "دور النشر والوكالات في خبرين عن المعرض",
+    "question": "ما الذي يشمله كلّ تقدير للمشاركات؟",
+    "left": {
+      "source": "sana-deir-book-fair-opening-december-2026",
+      "finding": "يسجّل نحو خمسين دارًا وسبعين وكالة."
+    },
+    "right": {
+      "source": "alsouriya-deir-book-fair-december-2026",
+      "finding": "يسجّل نحو ثمانين دارًا ووكالةً في تقدير مجمّع."
+    },
+    "synthesis": "تحدّد قائمة العارضين وجه احتساب الدور الممثّلة بالوكالة.",
+    "followup": "deir-book-fair-publishers-register-2026"
+  },
+  {
+    "id": "deir-waste-need-and-award-comparison",
+    "title": "جمع النفايات وإرساء نقل التراكمات",
+    "question": "أيّ مرحلة يثبتها تقرير الخدمة وأيّ مرحلة يثبتها سجلّ العقد؟",
+    "left": {
+      "source": "unhabitat-deir-infrastructure-2022-urban-services",
+      "finding": "يصف القدرة على الجمع ويعطي تقديرًا كميًّا في الأحياء المأهولة."
+    },
+    "right": {
+      "source": "ungm-deir-solid-waste-award-february-2023",
+      "finding": "يؤرّخ إرساء عملٍ يخصّ مكبّات مؤقّتة."
+    },
+    "synthesis": "يظلّ قياس النتيجة مرتبطًا بسجلّ الإنجاز وتغطية الأحياء.",
+    "followup": "deir-city-waste-transfer-completion"
   }
 ]
