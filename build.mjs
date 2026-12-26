@@ -281,6 +281,10 @@ function validateContent() {
     if (document.title !== undefined) assert.ok(typeof document.title === "string" && document.title.trim(), document.source);
     if (document.columns) assert.ok(document.rows?.every(row => row.length === document.columns.length), document.source);
     if (document.image) assert.ok(existsSync(resolve(root, document.image.path)), document.image.path);
+    for (const pageLink of document.pageLinks ?? []) {
+      assert.ok(pageLink.title?.trim(), document.source);
+      assert.equal(new URL(pageLink.url).protocol, "https:", document.source);
+    }
   }
   for (const comparison of comparisons) {
     assert.ok(documentIds.has(comparison.left.source) && documentIds.has(comparison.right.source), comparison.id);
@@ -530,6 +534,9 @@ for (const document of documents) {
       ${institutionLinks("docs",source.id)}
       <h2>قراءة الشاهد</h2><p>${html(document.reading)}</p>
       ${document.image ? documentImage(document.image) : ""}
+      ${document.pageLinks?.length ? `<ul class="citations" aria-label="صفحات الشاهد لدى الجهة الحافظة">
+        ${document.pageLinks.map(pageLink => `<li><a href="${html(pageLink.url)}" rel="noreferrer">${html(pageLink.title)}</a></li>`).join("")}
+      </ul>` : ""}
       ${document.columns ? `<div class="table-wrap" tabindex="0" role="region" aria-label="جدول البيانات"><table>
         <caption>${html(source.title)} · ${html(source.year)}</caption>
         <thead><tr>${document.columns.map(column => `<th scope="col">${html(column)}</th>`).join("")}</tr></thead>

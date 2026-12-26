@@ -123,5 +123,42 @@
     "source": "tbmm-zor-album",
     "article": "local-committee-1909",
     "precision": "day"
+  },
+  {
+    "id": "deir-mail-petition",
+    "sort": 1892,
+    "date": "١٨٩٢ بحسب وصف الملفّ",
+    "period": "ottoman",
+    "axis": "institutions",
+    "topic": "البريد والبرق",
+    "title": "ملفٌّ يقترح انتظام البريد بين حلب والدير",
+    "description": "يصف البحث أوراقًا عثمانية في طلب بريد منتظم. يُبحث تاريخ إقرار الطلب وبدء العمل.",
+    "places": [
+      "deir"
+    ],
+    "where": "بين حلب ودير الزور",
+    "source": "uqam-zor-post",
+    "article": "bell-telegraph",
+    "question": "postal-registry",
+    "precision": "year"
+  },
+  {
+    "id": "deir-post-office-1909",
+    "sort": 1909.175,
+    "iso": "1909-03-04",
+    "date": "٤ آذار ١٩٠٩",
+    "period": "ottoman",
+    "axis": "institutions",
+    "topic": "البريد والبرق",
+    "title": "مراجعة بِلّ مكتب البريد في الدير",
+    "description": "تذكر اليوميّة ردّ الرسالة ثم حضور صاحبتها إلى المكتب لمراجعة كبير الكتبة.",
+    "places": [
+      "deir"
+    ],
+    "where": "مدينة دير الزور",
+    "source": "bell-1909",
+    "article": "bell-telegraph",
+    "question": "postal-registry",
+    "precision": "day"
   }
 ]

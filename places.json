@@ -20,7 +20,9 @@
       "un-city-profile",
       "bell-1909-next",
       "tbmm-zor-album",
-      "tbmm-dec-1911"
+      "tbmm-dec-1911",
+      "uqam-zor-post",
+      "qdl-euphrates-telegraph"
     ],
     "articles": [
       "euphrates-crossings",
@@ -30,14 +32,16 @@
       "karawan-studio",
       "river-irrigation",
       "busayrah-route",
-      "local-committee-1909"
+      "local-committee-1909",
+      "bell-telegraph"
     ],
     "questions": [
       "identify-crossings",
       "first-admin-name",
       "old-city-boundaries",
       "market-trades",
-      "local-committee-name"
+      "local-committee-name",
+      "postal-registry"
     ],
     "area": "city",
     "lat": 35.33117867,

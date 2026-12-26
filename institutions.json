@@ -19,5 +19,28 @@
     "docs": [
       "karawan-exhibition"
     ]
+  },
+  {
+    "id": "ottoman-post-office",
+    "title": "مكتب البريد في دير الزور",
+    "type": "مرفق اتّصالات",
+    "summary": "وصفته يوميّة ٤ آذار ١٩٠٩ في سياق مراجعة بِلّ لرسالة كتبتها بالعربية. ما زال عنوان المكتب وتاريخ افتتاحه قيد البحث.",
+    "places": [
+      "deir"
+    ],
+    "articles": [
+      "bell-telegraph"
+    ],
+    "people": [
+      "gertrude-bell"
+    ],
+    "events": [
+      "deir-post-office-1909"
+    ],
+    "docs": [
+      "bell-1909",
+      "uqam-zor-post",
+      "qdl-euphrates-telegraph"
+    ]
   }
 ]

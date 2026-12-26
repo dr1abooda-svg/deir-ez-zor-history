@@ -1,6 +1,7 @@
 https://dr1abooda-svg.github.io/deir-ez-zor-history/memory.html
 https://dr1abooda-svg.github.io/deir-ez-zor-history/institutions.html
 https://dr1abooda-svg.github.io/deir-ez-zor-history/institution-karawan-studio.html
+https://dr1abooda-svg.github.io/deir-ez-zor-history/institution-ottoman-post-office.html
 https://dr1abooda-svg.github.io/deir-ez-zor-history/library.html
 https://dr1abooda-svg.github.io/deir-ez-zor-history/document-bell-1909.html
 https://dr1abooda-svg.github.io/deir-ez-zor-history/document-berrurier-bridge.html
@@ -15,6 +16,8 @@ https://dr1abooda-svg.github.io/deir-ez-zor-history/document-bell-busayrah.html
 https://dr1abooda-svg.github.io/deir-ez-zor-history/document-bell-1909-next.html
 https://dr1abooda-svg.github.io/deir-ez-zor-history/document-tbmm-zor-album.html
 https://dr1abooda-svg.github.io/deir-ez-zor-history/document-tbmm-dec-1911.html
+https://dr1abooda-svg.github.io/deir-ez-zor-history/document-uqam-zor-post.html
+https://dr1abooda-svg.github.io/deir-ez-zor-history/document-qdl-euphrates-telegraph.html
 https://dr1abooda-svg.github.io/deir-ez-zor-history/families.html
 https://dr1abooda-svg.github.io/deir-ez-zor-history/families-review.html
 https://dr1abooda-svg.github.io/deir-ez-zor-history/people.html
@@ -47,6 +50,7 @@ https://dr1abooda-svg.github.io/deir-ez-zor-history/article-karawan-studio.html
 https://dr1abooda-svg.github.io/deir-ez-zor-history/article-river-irrigation.html
 https://dr1abooda-svg.github.io/deir-ez-zor-history/article-busayrah-route.html
 https://dr1abooda-svg.github.io/deir-ez-zor-history/article-local-committee-1909.html
+https://dr1abooda-svg.github.io/deir-ez-zor-history/article-bell-telegraph.html
 https://dr1abooda-svg.github.io/deir-ez-zor-history/source-bell-1909.html
 https://dr1abooda-svg.github.io/deir-ez-zor-history/source-berrurier-bridge.html
 https://dr1abooda-svg.github.io/deir-ez-zor-history/source-arab-ency.html
@@ -60,9 +64,12 @@ https://dr1abooda-svg.github.io/deir-ez-zor-history/source-bell-busayrah.html
 https://dr1abooda-svg.github.io/deir-ez-zor-history/source-bell-1909-next.html
 https://dr1abooda-svg.github.io/deir-ez-zor-history/source-tbmm-zor-album.html
 https://dr1abooda-svg.github.io/deir-ez-zor-history/source-tbmm-dec-1911.html
+https://dr1abooda-svg.github.io/deir-ez-zor-history/source-uqam-zor-post.html
+https://dr1abooda-svg.github.io/deir-ez-zor-history/source-qdl-euphrates-telegraph.html
 https://dr1abooda-svg.github.io/deir-ez-zor-history/question-identify-crossings.html
 https://dr1abooda-svg.github.io/deir-ez-zor-history/question-first-admin-name.html
 https://dr1abooda-svg.github.io/deir-ez-zor-history/question-old-city-boundaries.html
 https://dr1abooda-svg.github.io/deir-ez-zor-history/question-market-trades.html
 https://dr1abooda-svg.github.io/deir-ez-zor-history/question-bank-toponym.html
 https://dr1abooda-svg.github.io/deir-ez-zor-history/question-local-committee-name.html
+https://dr1abooda-svg.github.io/deir-ez-zor-history/question-postal-registry.html
