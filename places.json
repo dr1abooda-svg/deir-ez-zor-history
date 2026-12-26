@@ -381,5 +381,106 @@
       "euphrates-regional-survey"
     ],
     "questions": []
+  },
+  {
+    "id": "rahba-castle",
+    "name": "قلعة الرحبة",
+    "aliases": [
+      "رحبة الشام",
+      "Qal‘at ar Raḩbah",
+      "Ar Rahbah"
+    ],
+    "kind": "قلعة وموقع أثري",
+    "description": "تقع القلعة القائمة قرب الميادين. يصف أبو الفداء قلعة الرحبة الجديدة على تلّ، وتدرس الموسوعة الأثرية الموقع وأطوار عمرانه.",
+    "precision": "موضع القلعة القائمة على الخريطة، والرحبة الأولى موضعٌ تاريخيّ آخر في الوصف",
+    "area": "far",
+    "lat": 35.00494,
+    "lon": 40.42337,
+    "reference": "https://mapcarta.com/N1439804671",
+    "sources": [
+      "abu-fida-rahba",
+      "arab-ency-rahba-castle",
+      "yaqut-rahba"
+    ],
+    "articles": [
+      "rahba-old-and-new-abu-fida",
+      "rahba-malik-origin-accounts"
+    ],
+    "questions": [
+      "rahba-medieval-identification"
+    ]
+  },
+  {
+    "id": "abu-hardub",
+    "name": "أبو حردوب",
+    "aliases": [
+      "Abu Hardub",
+      "Abou Hardoûb",
+      "أبوحردوب"
+    ],
+    "kind": "بلدة على الفرات",
+    "description": "ذكرتها بِلّ في مسير ٨ آذار ١٩٠٩، ووصفت فيها رفع الماء من مستوى إلى آخر لسقي الحقول.",
+    "precision": "مركز البلدة الحاليّ في الخريطة. آلات السقي في الخبر على مقربة من النهر.",
+    "area": "far",
+    "lat": 34.8452,
+    "lon": 40.62794,
+    "reference": "https://mapcarta.com/12694686",
+    "sources": [
+      "bell-abu-hardub-8"
+    ],
+    "articles": [
+      "bell-abu-hardub-lifting"
+    ],
+    "questions": []
+  },
+  {
+    "id": "raqqa",
+    "name": "الرقة",
+    "aliases": [
+      "الرقّة",
+      "Ar Raqqah",
+      "Raqqa"
+    ],
+    "kind": "مدينة على الفرات",
+    "description": "ترد في مسافات ابن حوقل إلى قرقيسيا، وفي جداول ملحقات الزور وأقضية حلب عبر طبعتين مختلفتين.",
+    "precision": "موضع المدينة على الخريطة الحالية؛ مجال القضاء موضع تحقيق في كل طبعة",
+    "area": "far",
+    "lat": 35.9497,
+    "lon": 39.0089,
+    "reference": "https://mapcarta.com/Raqqa",
+    "sources": [
+      "ibn-hawqal-qirqisiya-route",
+      "state-yearbook-1300",
+      "haleb-1309-districts"
+    ],
+    "articles": [
+      "ibn-hawqal-raqqa-qirqisiya-route",
+      "raqqa-between-zor-and-haleb"
+    ],
+    "questions": [
+      "raqqa-allegiance-order"
+    ]
+  },
+  {
+    "id": "jebel-abdul-aziz",
+    "name": "جبل عبد العزيز",
+    "aliases": [
+      "Jebel Abdul Aziz",
+      "Jabal ‘Abd al ‘Azīz"
+    ],
+    "kind": "امتداد جبليّ",
+    "description": "يذكر تقرير دبلوماسي سنة ١٩١٦ إرسال مرحّلين من دير الزور نحو جوار الجبل. يخصّ موضعه هنا المعلم الجغرافي.",
+    "precision": "علامةٌ للمَعْلم. تقتصر المراسلة على ذكر جواره اتّجاهًا عامًا.",
+    "area": "far",
+    "lat": 36.42857,
+    "lon": 40.30352,
+    "reference": "https://mapcarta.com/12694994",
+    "sources": [
+      "frus-deir-deportation-september-1916"
+    ],
+    "articles": [
+      "deir-jebel-abdul-aziz-diplomatic-report-1916"
+    ],
+    "questions": []
   }
 ]

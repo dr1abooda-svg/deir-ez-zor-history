@@ -1073,7 +1073,7 @@ const searchRecords = [
     places:places.filter(place=>p.items.some(x=>place.articles.includes(x.article))).map(x=>x.id),
     keywords:p.items.map(x=>x.detail).join(" ")})),
   ...memory.testimonies.map(entry => ({ path: `memory.html#${entry.id}`, title: entry.title, text: entry.summary, group: "الشهادات",
-    periods: ["recent"], places: [entry.place], keywords: `${entry.published} ${entry.recalled}` })),
+    periods: [entry.period ?? "recent"], places: [entry.place], keywords: `${entry.published} ${entry.recalled}` })),
 ];
 const relatedAxes = new Map();
 for (const article of articles) {
@@ -1085,6 +1085,9 @@ for (const article of articles) {
   }
 }
 for (const record of searchRecords) {
+  for (const field of ["title", "text", "keywords"]) {
+    assert.equal(typeof record[field], "string", `Missing search ${field}: ${record.path}`);
+  }
   const linked = [...institutions.filter(o=>record.path===institutionPath(o.id)), ...places.filter(p => record.path === placePath(p.id)), ...entities.filter(e => record.path === entityPath(e.id))];
   const axes = new Set(relatedAxes.get(record.path));
   if(record.path.startsWith("family-"))axes.add("people");

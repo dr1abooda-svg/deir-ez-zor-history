@@ -133,5 +133,96 @@
     ],
     "events": [],
     "links": []
+  },
+  {
+    "id": "muhammad-hilal-zor",
+    "type": "شخص",
+    "name": "محمد هلال أفندي",
+    "aliases": [
+      "Muhammed Hilal Efendi",
+      "محمد هلال"
+    ],
+    "period": "ottoman",
+    "summary": "نائب شرعيّ في الزور بحسب إدريس بستان، وصاحب لائحة تصف نواحي السنجق وعمرانه.",
+    "refs": [
+      "bostan-zor-reports"
+    ],
+    "places": [
+      "deir"
+    ],
+    "articles": [
+      "muhammad-hilal-zor-court-and-report"
+    ],
+    "events": [],
+    "roles": [
+      {
+        "label": "نيابة الشرع في الزور",
+        "detail": "ينسب بستان إليه تولّيها سنة ١٨٧٠.",
+        "source": "bostan-zor-reports"
+      }
+    ],
+    "links": []
+  },
+  {
+    "id": "osman-bey-deyr",
+    "type": "شخص",
+    "name": "عثمان بك، متصرّف الدير",
+    "aliases": [
+      "Osman Bey",
+      "عثمان بك",
+      "عثمان بيك"
+    ],
+    "period": "ottoman",
+    "summary": "سمّته سالنامات الدولة في سطر الدير من ١٢٨٨هـ إلى ١٢٩٠هـ. وتُعيّن الطبعة الأخيرة منصبه بصيغة المتصرّف.",
+    "refs": [
+      "state-yearbook-1288",
+      "state-yearbook-1289",
+      "state-yearbook-1290"
+    ],
+    "places": [
+      "deir"
+    ],
+    "articles": [
+      "deyr-zor-mutassarifs-1288-1290"
+    ],
+    "events": [],
+    "roles": [
+      {
+        "label": "متصرّف الدير",
+        "detail": "يأتي اسم عثمان بك داخل خانة سنجق الدير من طبعة ١٢٩٠هـ.",
+        "source": "state-yearbook-1290"
+      }
+    ],
+    "links": []
+  },
+  {
+    "id": "omar-shevki-zor",
+    "type": "شخص",
+    "name": "عمر شوقي باشا",
+    "aliases": [
+      "Ömer Şevki Paşa",
+      "عمر شوقي"
+    ],
+    "period": "ottoman",
+    "summary": "متصرّف الزور في سالنامة ١٢٩٠هـ. وتذكر دراسة بستان إحالة الإرادة الخاصّة بتعيينه.",
+    "refs": [
+      "state-yearbook-1290",
+      "bostan-zor-reports"
+    ],
+    "places": [
+      "deir"
+    ],
+    "articles": [
+      "deyr-zor-mutassarifs-1288-1290"
+    ],
+    "events": [],
+    "roles": [
+      {
+        "label": "متصرّف الزور",
+        "detail": "يظهر الاسم بصيغته الكاملة في عدد ١٢٩٠هـ.",
+        "source": "state-yearbook-1290"
+      }
+    ],
+    "links": []
   }
 ]

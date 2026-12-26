@@ -303,5 +303,114 @@
     "period": "modern",
     "axis": "archaeology",
     "topic": "التنقيب وتاريخ الحفظ"
+  },
+  {
+    "id": "bell-crossing-khabur-1909",
+    "title": "عبور بِلّ ورفاقها الخابور قرب البصيرة",
+    "date": "٧ آذار ١٩٠٩",
+    "sort": 1909.18,
+    "precision": "day",
+    "iso": "1909-03-07",
+    "source": "bell-busayrah-7",
+    "article": "bell-khabur-crossing-march7",
+    "places": [
+      "busayrah"
+    ],
+    "where": "البصيرة",
+    "description": "دام العبور قرابة ساعة وفق دفتر الرحلة.",
+    "period": "ottoman",
+    "axis": "geography",
+    "topic": "طرق الرحلة"
+  },
+  {
+    "id": "bell-hardub-1909",
+    "title": "وصف آلتَي رفع الماء عند أبو حردوب",
+    "date": "٨ آذار ١٩٠٩",
+    "sort": 1909.19,
+    "precision": "day",
+    "iso": "1909-03-08",
+    "source": "bell-abu-hardub-8",
+    "article": "bell-abu-hardub-lifting",
+    "places": [
+      "abu-hardub"
+    ],
+    "where": "أبو حردوب",
+    "description": "سجّلت بِلّ درجات رفع الماء في يوميّة المسير.",
+    "period": "ottoman",
+    "axis": "economy",
+    "topic": "إرواء الحقول"
+  },
+  {
+    "id": "zor-independence-irade-1882",
+    "title": "صدور الإرادة بشأن إدارة الزور مستقلًّا",
+    "date": "١٩ حزيران ١٨٨٢",
+    "sort": 1882.46,
+    "precision": "day",
+    "iso": "1882-06-19",
+    "source": "bostan-zor-reports",
+    "article": "zor-independent-sanjak-1300",
+    "places": [
+      "deir"
+    ],
+    "where": "سنجق الزور",
+    "description": "هذا تاريخ الإرادة بحسب إحالة دراسة إدريس بستان.",
+    "period": "ottoman",
+    "axis": "islamic",
+    "topic": "السالنامات والإرادات"
+  },
+  {
+    "id": "zor-telegram-jan-1916",
+    "title": "إبلاغ نظارة الداخليّة بوصول مرحّلين إلى الزور",
+    "date": "٣١ كانون الثاني ١٩١٦",
+    "sort": 1916.08,
+    "precision": "day",
+    "iso": "1916-01-31",
+    "source": "ottoman-zor-arrival-january-1916",
+    "article": "zor-armenian-arrivals-telegram-1916",
+    "places": [
+      "deir"
+    ],
+    "where": "الزور",
+    "description": "تذكر البرقيّة طريق حلب والعدد الذي أُبلغت به النظارة.",
+    "period": "ottoman",
+    "axis": "migration",
+    "topic": "التهجير في السجلّات"
+  },
+  {
+    "id": "zor-judgment-publication-1920",
+    "title": "نشر إعلان الحكم في قضية متصرّف الزور السابق",
+    "date": "١٠ أيّار ١٩٢٠",
+    "sort": 1920.35,
+    "precision": "day",
+    "iso": "1920-05-10",
+    "source": "takvim-3849-zor-judgment",
+    "article": "zor-zaki-court-notice-1920",
+    "places": [
+      "deir"
+    ],
+    "where": "الزور في ملفّ قضائي من إسطنبول",
+    "description": "ينقل التفريغ تصديق حكم غيابي مع شرط إعادة المحاكمة عند القبض.",
+    "period": "modern",
+    "axis": "institutions",
+    "topic": "القضاء بعد الإبادة الأرمنيّة"
+  },
+  {
+    "id": "philip-diplomatic-report-1916",
+    "title": "إرسال تقرير فيليب المتضمّن خبر إبعاد مرحّلين من الدير",
+    "date": "١ أيلول ١٩١٦",
+    "sort": 1916.67,
+    "precision": "day",
+    "iso": "1916-09-01",
+    "source": "frus-deir-deportation-september-1916",
+    "article": "deir-jebel-abdul-aziz-diplomatic-report-1916",
+    "places": [
+      "deir",
+      "jebel-abdul-aziz"
+    ],
+    "where": "دير الزور وجبل عبد العزيز في التقرير",
+    "description": "ينقل القائم بالأعمال خبرًا من رسالة القنصل جاكسون المؤرّخة في ١٦ آب.",
+    "period": "ottoman",
+    "axis": "migration",
+    "topic": "المراسلات الدبلوماسيّة"
   }
 ]

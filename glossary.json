@@ -128,5 +128,35 @@
     "path": "article-dura-site-catalogues.html#section-catalogue-dates",
     "keywords": "ترشيح اليونسكو قائمة إرشادية",
     "category": "ألفاظ الرواية والتحقيق"
+  },
+  {
+    "id": "salname",
+    "term": "السالنامة",
+    "display": "السَّالْنَامَة",
+    "definition": "كتاب سنويّ يحفظ أوصافًا وبيانات وأسماء وظائف للدولة أو للولاية بحسب الجهة المصدرة.",
+    "example": "تظهر قائمة وظائف الزور في سالنامة الدولة، وفي سالنامة حلب تظهر أقضية لوائها.",
+    "path": "article-zor-courts-yearbook-1300.html#section-rights",
+    "keywords": "سالنامه حولية سنوية عثمانية",
+    "category": "ألفاظ الرواية والتحقيق"
+  },
+  {
+    "id": "mutasarrif",
+    "term": "المتصرّف",
+    "display": "المُتَصَرِّف",
+    "definition": "موظّف يتولّى إدارة لواء أو سنجق في الجداول العثمانيّة التي تُقرأ في هذا الباب.",
+    "example": "تسمّي سالنامة ١٢٩٠هـ متصرّفًا للدير ومتصرّفًا للزور.",
+    "path": "article-deyr-zor-two-yearbook-rows.html#section-titles",
+    "keywords": "والي متصرف لواء سنجق",
+    "category": "ألفاظ الرواية والتحقيق"
+  },
+  {
+    "id": "sharia-deputy",
+    "term": "نائب الشرع",
+    "display": "نَائِبُ الشَّرْع",
+    "definition": "عنوان وظيفة قضائيّة يظهر في السالنامات العثمانيّة. يُعتمد المسمّى وصاحبه كما يردان في القيد.",
+    "example": "يتتبّع بحث بستان عمل محمد هلال في نيابة محكمة الزور الشرعيّة.",
+    "path": "article-muhammad-hilal-zor-court-and-report.html#section-office",
+    "keywords": "نائب قضاء قاض محكمة شرعية",
+    "category": "ألفاظ الرواية والتحقيق"
   }
 ]

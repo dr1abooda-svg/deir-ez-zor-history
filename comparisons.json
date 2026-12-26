@@ -129,5 +129,78 @@
       "finding": "يعرض صور الحفر وتاريخ معالجة الرسوم المسيحية في مجموعة ييل."
     },
     "synthesis": "يُكتب لكلّ رسم اسم المبنى وجهة حفظه وصفة النسخة المصوّرة."
+  },
+  {
+    "id": "deyr-zor-row-readings",
+    "title": "قيدا الدير والزور في طبعتين متتاليتين",
+    "question": "كيف يميّز عنوان السالنامة بين الموضعين؟",
+    "left": {
+      "source": "state-yearbook-1289",
+      "finding": "يأتي الاسم في عمود الألوية، ويخصّ كل سطر متصرّفًا."
+    },
+    "right": {
+      "source": "state-yearbook-1290",
+      "finding": "تفرد الصفحة عنوانَي سنجق الدير وسنجق الزور."
+    },
+    "synthesis": "تُقرأ أسماء المتصرّفين مع عناوين السطور، وتُدرس التبعيّة بحسب نصوصها.",
+    "followup": "deyr-zor-administrative-boundaries"
+  },
+  {
+    "id": "raqqa-two-district-tables",
+    "title": "الرقة بين جدول ملحقات الزور وجدول أقضية حلب",
+    "question": "ما العنوان الذي يضم اسم الرقة في كل طبعة؟",
+    "left": {
+      "source": "state-yearbook-1300",
+      "finding": "ترد ضمن ملحقات سنجق الزور."
+    },
+    "right": {
+      "source": "haleb-1309-districts",
+      "finding": "ترد قضاءً في جدول لواء حلب."
+    },
+    "synthesis": "تتغيّر التبعيّة الظاهرة بين العددين. ويُطلب قرار مؤرّخ يعيّن النقلة.",
+    "followup": "raqqa-allegiance-order"
+  },
+  {
+    "id": "crossing-account-diary-letter",
+    "title": "ساعة عبور الخابور بين الدفتر والرسالة",
+    "question": "أيّ تفاصيل نقل المتاع أثبتتها كل رواية؟",
+    "left": {
+      "source": "bell-busayrah-7",
+      "finding": "سجّل الدفتر مدة العبور وتعذّر عبور الدواب وهي محمّلة."
+    },
+    "right": {
+      "source": "bell-letter-march-1909",
+      "finding": "حدّدت الرسالة صغر القارب وذكرت حمل المتاع على الأكتاف."
+    },
+    "synthesis": "كُتب النصّان بقلم بِلّ، وتزيد الرسالة وصف توزيع الحمل."
+  },
+  {
+    "id": "rahba-two-locations-description",
+    "title": "الرحبة الأولى والرحبة الجديدة في مصنَّفين",
+    "question": "كيف انتقل وصف القلعة وقناتها إلى معجم لاحق؟",
+    "left": {
+      "source": "abu-fida-rahba",
+      "finding": "ذكر القلعة على تلّ وقناة الشرب من نهر سعيد."
+    },
+    "right": {
+      "source": "sipahi-rahba",
+      "finding": "أعاد وصف الموضع والقلعة والشرب في مدخل الرحبة."
+    },
+    "synthesis": "يُحفظ الوصف القديم في طريق نقله، وتطلب دلائل عمرانيّة للموضعين.",
+    "followup": "rahba-medieval-identification"
+  },
+  {
+    "id": "zor-arrivals-and-removal-1916",
+    "title": "وصول مرحّلين إلى الزور والإبعاد منه سنة ١٩١٦",
+    "question": "إلى أيّ مجموعة يشير كل عدد في سجلّه؟",
+    "left": {
+      "source": "ottoman-zor-arrival-january-1916",
+      "finding": "برقيّة وصول من المتصرّف إلى الداخليّة في كانون الثاني."
+    },
+    "right": {
+      "source": "frus-deir-deportation-september-1916",
+      "finding": "تقرير ينقل خبر الإبعاد عن رسالة قنصليّة في آب."
+    },
+    "synthesis": "يُقيّد المرسل والتاريخ والاتّجاه لكلّ خبر عند تتبّع مسار التهجير."
   }
 ]
