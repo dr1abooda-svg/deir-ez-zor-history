@@ -294,7 +294,32 @@
       "khabur-headwaters-and-busayrah-confluence-1884",
       "khabur-33-villages-in-1884-memorandum",
       "ismail-hakki-zor-memoranda-1884-1892",
-      "zor-water-and-administrative-plans-1892"
+      "zor-water-and-administrative-plans-1892",
+      "deir-interim-municipal-board-1924",
+      "abul-khair-jundi-deir-appointment-1929",
+      "abul-khair-jundi-kinship-in-biographical-account",
+      "furat-and-jazira-separation-1930",
+      "upper-jazira-fiscal-chapter-285-1926",
+      "upper-jazira-assessment-appeal-records-1926",
+      "furat-three-qadas-table-1932",
+      "furat-suwar-tabna-kasra-revision-1933",
+      "mutassarif-and-judicial-offices-4151-1932",
+      "furat-governorate-administrative-bodies-1936",
+      "qaimmaqam-postings-raqqa-hasakeh-160-1925",
+      "mutassarifs-appointment-classes-245-1926",
+      "marei-mallah-arab-mutassarif-arrival-1918",
+      "marei-mallah-deir-and-aleppo-title-1924",
+      "madhar-raslan-deir-civil-governor-1920",
+      "mulla-huwaysh-sharia-register-inheritance-entry-1924",
+      "deir-justice-saray-government-report-1931",
+      "deir-municipal-works-reported-after-water-loan",
+      "deir-governor-transfers-may-1955",
+      "makram-atassi-deir-governor-dating",
+      "mayadin-waqf-administration-committee-1946",
+      "deir-courts-service-resumption-june-2025",
+      "deir-judicial-record-office-opened-2025",
+      "deir-postal-judicial-record-service-expansion-2026",
+      "deir-bar-branch-two-board-decisions-february-2025"
     ],
     "questions": [
       "identify-crossings",
@@ -421,7 +446,26 @@
       "deir-aloe-map-1873-original",
       "hilal-zor-folio-and-names",
       "zor-khabur-1884-original-signature",
-      "khabur-villages-omer-pasha-lists"
+      "khabur-villages-omer-pasha-lists",
+      "deir-1924-municipal-election-record",
+      "jundi-deir-1248-original-entry",
+      "abul-khair-jundi-named-relatives",
+      "furat-jazira-order-number-1930",
+      "furat-932-official-text",
+      "furat-governorate-1936-first-minutes",
+      "deir-qaimmaqam-names-1918",
+      "madhar-raslan-deir-decree-1920",
+      "deir-register-1-huwaysh-inheritance-image",
+      "deir-justice-saray-original-construction-report",
+      "deir-water-network-loan-invoices-1928",
+      "deir-governor-handover-may-1955",
+      "makram-atassi-deir-governorship-decrees",
+      "mayadin-waqf-committee-first-minutes-1946",
+      "deir-adliya-resumption-dated-order-2025",
+      "deir-post-judicial-record-first-issues-2026",
+      "deir-bar-council-handover-february-2025",
+      "marei-mallah-family-record-links",
+      "makram-atassi-family-kinship-records"
     ],
     "area": "city",
     "lat": 35.33117867,
@@ -583,7 +627,8 @@
       "zor-judicial-deputy-khabur-report-attribution-1884",
       "khabur-headwaters-and-busayrah-confluence-1884",
       "khabur-33-villages-in-1884-memorandum",
-      "zor-water-and-administrative-plans-1892"
+      "zor-water-and-administrative-plans-1892",
+      "furat-three-qadas-table-1932"
     ],
     "questions": [
       "bank-toponym",
@@ -804,7 +849,9 @@
       "deir-mahkan-ashara-emergency-care-2025",
       "ashara-and-its-villages-primary-schools-1321",
       "deir-nahiya-directors-decree-95-1925",
-      "hilal-zor-districts-and-local-group-labels"
+      "hilal-zor-districts-and-local-group-labels",
+      "furat-three-qadas-table-1932",
+      "deir-courts-service-resumption-june-2025"
     ],
     "questions": [
       "ashara-village-school-opening-records",
@@ -858,7 +905,14 @@
       "zor-six-provisional-qada-seats-1925",
       "deir-nahiya-directors-decree-95-1925",
       "euphrates-finance-officers-transfer-390",
-      "hilal-zor-districts-and-local-group-labels"
+      "hilal-zor-districts-and-local-group-labels",
+      "furat-and-jazira-separation-1930",
+      "furat-three-qadas-table-1932",
+      "mutassarif-and-judicial-offices-4151-1932",
+      "furat-governorate-administrative-bodies-1936",
+      "marei-mallah-arab-mutassarif-arrival-1918",
+      "deir-courts-service-resumption-june-2025",
+      "deir-postal-judicial-record-service-expansion-2026"
     ],
     "questions": [
       "deir-electricity-original-register",
@@ -871,7 +925,10 @@
       "deir-jalal-constituent-election-original",
       "zor-village-schools-1314-named-list",
       "deir-busayrah-nursing-first-enrollment",
-      "first-peace-registers-1925"
+      "first-peace-registers-1925",
+      "deir-qaimmaqam-names-1918",
+      "deir-adliya-resumption-dated-order-2025",
+      "deir-post-judicial-record-first-issues-2026"
     ]
   },
   {
@@ -975,7 +1032,13 @@
       "tawfiq-mushawwih-court-clerk-transfer-1941",
       "euphrates-finance-officers-transfer-390",
       "hilal-zor-districts-and-local-group-labels",
-      "zor-water-and-administrative-plans-1892"
+      "zor-water-and-administrative-plans-1892",
+      "furat-and-jazira-separation-1930",
+      "furat-three-qadas-table-1932",
+      "mutassarif-and-judicial-offices-4151-1932",
+      "furat-governorate-administrative-bodies-1936",
+      "qaimmaqam-postings-raqqa-hasakeh-160-1925",
+      "mutassarifs-appointment-classes-245-1926"
     ],
     "questions": [
       "raqqa-allegiance-order",
@@ -1443,7 +1506,15 @@
       "zor-six-provisional-qada-seats-1925",
       "deir-nahiya-directors-decree-95-1925",
       "deir-civil-register-copying-staff-1944",
-      "euphrates-finance-officers-transfer-390"
+      "euphrates-finance-officers-transfer-390",
+      "furat-and-jazira-separation-1930",
+      "furat-three-qadas-table-1932",
+      "mutassarif-and-judicial-offices-4151-1932",
+      "furat-governorate-administrative-bodies-1936",
+      "marei-mallah-arab-mutassarif-arrival-1918",
+      "mayadin-waqf-administration-committee-1946",
+      "deir-courts-service-resumption-june-2025",
+      "deir-postal-judicial-record-service-expansion-2026"
     ],
     "questions": [
       "deir-electricity-original-register",
@@ -1452,7 +1523,11 @@
       "mulla-huwaysh-birth-record",
       "deir-eastern-khan-boundaries",
       "deir-boukamal-road-segment-record",
-      "first-peace-registers-1925"
+      "first-peace-registers-1925",
+      "deir-qaimmaqam-names-1918",
+      "mayadin-waqf-committee-first-minutes-1946",
+      "deir-adliya-resumption-dated-order-2025",
+      "deir-post-judicial-record-first-issues-2026"
     ],
     "area": "near",
     "lat": 35.0191,
@@ -1993,13 +2068,25 @@
       "husayn-jubayn-sharia-clerk-and-judge",
       "zor-judicial-deputy-khabur-report-attribution-1884",
       "khabur-headwaters-and-busayrah-confluence-1884",
-      "zor-water-and-administrative-plans-1892"
+      "zor-water-and-administrative-plans-1892",
+      "abul-khair-jundi-deir-appointment-1929",
+      "furat-and-jazira-separation-1930",
+      "upper-jazira-fiscal-chapter-285-1926",
+      "upper-jazira-assessment-appeal-records-1926",
+      "furat-governorate-administrative-bodies-1936",
+      "qaimmaqam-postings-raqqa-hasakeh-160-1925",
+      "mutassarifs-appointment-classes-245-1926",
+      "makram-atassi-deir-governor-dating"
     ],
     "questions": [
       "deir-hasakeh-1926-bridge-record",
       "deir-saib-first-name-and-birth-record",
       "locate-karo-1925",
-      "jubayn-court-and-marriage-register"
+      "jubayn-court-and-marriage-register",
+      "furat-jazira-order-number-1930",
+      "karo-kabro-cartographic-witness",
+      "makram-atassi-deir-governorship-decrees",
+      "makram-atassi-family-kinship-records"
     ]
   },
   {
@@ -2049,7 +2136,10 @@
     "articles": [
       "deir-western-road-khans-tabni-meskene",
       "deir-flood-water-plants-september-2026",
-      "deir-grain-receiving-centres-june-2026"
+      "deir-grain-receiving-centres-june-2026",
+      "furat-three-qadas-table-1932",
+      "furat-suwar-tabna-kasra-revision-1933",
+      "deir-courts-service-resumption-june-2025"
     ],
     "questions": [
       "deir-western-road-khan-inventory",
@@ -2400,10 +2490,116 @@
     ],
     "articles": [
       "deir-suwar-school-complex-october-2026",
+      "deir-nahiya-directors-decree-95-1925",
+      "furat-three-qadas-table-1932",
+      "furat-suwar-tabna-kasra-revision-1933"
+    ],
+    "questions": [
+      "deir-suwar-class-roster-and-rehabilitation",
+      "furat-932-official-text"
+    ]
+  },
+  {
+    "id": "qamishli-city",
+    "name": "القامشلي",
+    "aliases": [
+      "قامشلي",
+      "Qamishli"
+    ],
+    "kind": "مدينة",
+    "description": "يسمّي قرار أيلول 1930 قضاء القامشلي بين القضاءين المفصولين عن لواء دير الزور لتشكيل لواء الجزيرة.",
+    "precision": "مستوى اسم المركز كما في قراري إعادة التشكيل.",
+    "area": "far",
+    "lat": null,
+    "lon": null,
+    "reference": null,
+    "sources": [
+      "sader-furat-jazira-separation-1930",
+      "syrmh-jazira-order-2393-1930"
+    ],
+    "articles": [
+      "furat-and-jazira-separation-1930"
+    ],
+    "questions": [
+      "furat-jazira-order-number-1930"
+    ]
+  },
+  {
+    "id": "ras-al-ayn-jazira",
+    "name": "رأس العين",
+    "aliases": [
+      "راس العين",
+      "Resülayn",
+      "Ras al-Ayn"
+    ],
+    "kind": "بلدة",
+    "description": "يقيدها قرار سنة 1930 ناحية مربوطة مباشرة بمركز لواء الجزيرة. وتظهر في وصف منبع الخابور في لائحة نيابة الزور لسنة 1884.",
+    "precision": "مستوى البلدة والناحية بحسب النصّ التاريخيّ.",
+    "area": "far",
+    "lat": null,
+    "lon": null,
+    "reference": null,
+    "sources": [
+      "sader-furat-jazira-separation-1930",
+      "bostan-1884-khabur-first-sections"
+    ],
+    "articles": [
+      "furat-and-jazira-separation-1930",
+      "khabur-headwaters-and-busayrah-confluence-1884"
+    ],
+    "questions": []
+  },
+  {
+    "id": "shaddadi-nahiya-jazira",
+    "name": "الشدّادة",
+    "aliases": [
+      "الشدادي",
+      "شداده",
+      "الشدادة",
+      "Al-Shaddadi"
+    ],
+    "kind": "ناحية تاريخيّة",
+    "description": "ترد في جدول صلاحيات التشكيل سنة 1930 مربوطة مباشرة بمركز لواء الجزيرة، وذكرها قرار تعيينات النواحي في 1925.",
+    "precision": "مستوى الناحية التاريخيّة بحسب القرارَين.",
+    "area": "far",
+    "lat": null,
+    "lon": null,
+    "reference": null,
+    "sources": [
+      "sader-furat-jazira-separation-1930",
+      "syrmh-zor-nahiya-appointments-95"
+    ],
+    "articles": [
+      "furat-and-jazira-separation-1930",
+      "deir-nahiya-directors-decree-95-1925"
+    ],
+    "questions": []
+  },
+  {
+    "id": "al-kasra-nahiya-deir",
+    "name": "الكسرة",
+    "aliases": [
+      "كسرة",
+      "Al Kasra"
+    ],
+    "kind": "ناحية تاريخيّة",
+    "description": "تَرِدُ الكسرة مع الصور وتبنة في جدول 1932، وتبقى في بند النواحي عند تعديل 1933.",
+    "precision": "مستوى الناحية الواردة في جدول التقسيم الإداريّ.",
+    "area": "far",
+    "lat": null,
+    "lon": null,
+    "reference": null,
+    "sources": [
+      "syrmh-furat-districts-table-1932",
+      "syrmh-furat-nahiya-revision-932"
+    ],
+    "articles": [
+      "furat-three-qadas-table-1932",
+      "furat-suwar-tabna-kasra-revision-1933",
       "deir-nahiya-directors-decree-95-1925"
     ],
     "questions": [
-      "deir-suwar-class-roster-and-rehabilitation"
+      "furat-932-official-text"
     ]
   }
 ]

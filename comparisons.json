@@ -843,5 +843,65 @@
     },
     "synthesis": "يُقرأ القبول الفعليّ عند إتاحة إحصاء المسجّلين.",
     "followup": "deir-busayrah-nursing-first-enrollment"
+  },
+  {
+    "id": "furat-jazira-order-number-two-editions",
+    "title": "رقم قرار الفرات والجزيرة في نسختين",
+    "question": "ما الرقم الذي يثبته صدر النشر الرسميّ؟",
+    "left": {
+      "source": "sader-furat-jazira-separation-1930",
+      "finding": "تُقرأ 2392 في عنوان مجموعة صادر."
+    },
+    "right": {
+      "source": "syrmh-jazira-order-2393-1930",
+      "finding": "يعطي النقل الرقميّ 2393 للتاريخ نفسه."
+    },
+    "synthesis": "تتّفق النسختان في فصل القضاءين، وتنتظر قراءة الرقم صورة العدد 17.",
+    "followup": "furat-jazira-order-number-1930"
+  },
+  {
+    "id": "karo-kabro-1925-1926-comparison",
+    "title": "كرو وكبرو في قيدَي سنتين",
+    "question": "كيف يمكن تعيين الموضع في سجلّ إداريّ وخريطة؟",
+    "left": {
+      "source": "sader-zor-six-qadas-p83",
+      "finding": "تضع مجموعة صادر اسم كرو في مراكز الأقضية الستّة."
+    },
+    "right": {
+      "source": "sader-upper-jazira-finance-285",
+      "finding": "تذكر الديباجة الحسكة وكبرو في نطاق الجزيرة العليا."
+    },
+    "synthesis": "يُطلب اسم المركز من خريطة معاصرة ترافق نصوص التنظيم الإداريّ.",
+    "followup": "karo-kabro-cartographic-witness"
+  },
+  {
+    "id": "deir-furat-centre-1932-1933-comparison",
+    "title": "نواحي مركز الفرات في جدول 1932 وتعديل 1933",
+    "question": "كيف تغيّرت صيغة إدراج الصور وتبنة؟",
+    "left": {
+      "source": "syrmh-furat-districts-table-1932",
+      "finding": "يضع الجدول الصور وتبنة والكسرة تحت المركز."
+    },
+    "right": {
+      "source": "syrmh-furat-nahiya-revision-932",
+      "finding": "يضيف النقل وصف السابقة إلى الصور وتبنة ويذكر استمرار الكسرة."
+    },
+    "synthesis": "تُقابل العبارة بصورة المرسوم عند العثور على العدد الرسميّ.",
+    "followup": "furat-932-official-text"
+  },
+  {
+    "id": "deir-bar-board-two-orders-2025",
+    "title": "تشكيل مجلس محامي الدير في شباط 2025",
+    "question": "ما الأثر الموثّق لكلّ قرار؟",
+    "left": {
+      "source": "syrianmemory-deir-bar-board-101-2025",
+      "finding": "يحلّ المجلس ويُسمّي بديلًا ويأمر بالتسليم."
+    },
+    "right": {
+      "source": "syrianmemory-deir-bar-reshuffle-40-2025",
+      "finding": "يعيد تشكيل المجلس ويسمّي الرئيس والمناصب اللاحقة."
+    },
+    "synthesis": "يُطلب محضر الاستلام لمعرفة تاريخ المباشرة العمليّة لكلّ تشكيل.",
+    "followup": "deir-bar-council-handover-february-2025"
   }
 ]

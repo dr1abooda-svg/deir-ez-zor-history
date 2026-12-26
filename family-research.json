@@ -1125,5 +1125,137 @@
         "question": "jubayn-court-and-marriage-register"
       }
     }
+  ],
+  "family-jundi-deir": [
+    {
+      "id": "muhammad-father",
+      "section": "branches",
+      "text": "تسمّي الترجمة محمّد أفندي والد أبي الخير الجندي في خبر حمص.",
+      "profile": "aboul-khair-jundi",
+      "refs": [
+        "syrmh-abul-khair-al-jundi-biography"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "syrmh-abul-khair-al-jundi-biography",
+            "type": "text",
+            "locator": "فقرة الإقامة في حمص ومعرفة أبي خليل القبّاني"
+          }
+        ],
+        "gap": "يُطلب قيد تاريخيّ علنيّ يثبت اسم الأب.",
+        "question": "abul-khair-jundi-named-relatives"
+      }
+    },
+    {
+      "id": "muhyiddin-cousin",
+      "section": "branches",
+      "text": "محيي الدين الجندي ابن عمّ أبي الخير بحسب عبارة الترجمة قبل مرثيّته.",
+      "profile": "aboul-khair-jundi",
+      "refs": [
+        "syrmh-abul-khair-al-jundi-biography"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "syrmh-abul-khair-al-jundi-biography",
+            "type": "text",
+            "locator": "خبر الوفاة، والسطر الذي يسبق مطلع المرثيّة"
+          }
+        ],
+        "gap": "يُطلب موضع نشر المرثيّة أو سند مستقلّ للقرابة.",
+        "question": "abul-khair-jundi-named-relatives"
+      }
+    }
+  ],
+  "family-mallah-deir": [
+    {
+      "id": "saleh-father",
+      "section": "branches",
+      "text": "تنسب الترجمة محمّد مرعي إلى والده الحاج صالح آغا الملاّح.",
+      "profile": "marei-mallah-deir",
+      "refs": [
+        "syrmh-marei-mallah-roles-and-family"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "syrmh-marei-mallah-roles-and-family",
+            "type": "text",
+            "locator": "سطر مولده في افتتاح الترجمة"
+          }
+        ],
+        "gap": "تُطلب وثيقة مسمّاة أو ترجمة مستقلّة تثبت الصلة.",
+        "question": "marei-mallah-family-record-links"
+      }
+    },
+    {
+      "id": "nasih-son",
+      "section": "branches",
+      "text": "تذكر الترجمة عبد القادر ناصح بين أبناء مرعي الملاّح.",
+      "profile": "marei-mallah-deir",
+      "refs": [
+        "syrmh-marei-mallah-roles-and-family"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "syrmh-marei-mallah-roles-and-family",
+            "type": "text",
+            "locator": "سطرا الأبناء وخبر سنة 1926"
+          }
+        ],
+        "gap": "فقرتا الشاهد في ترجمة واحدة، ويُطلب توثيق مستقلّ.",
+        "question": "marei-mallah-family-record-links"
+      }
+    }
+  ],
+  "family-atassi-deir": [
+    {
+      "id": "hashim-uncle",
+      "section": "branches",
+      "text": "تسمّي الترجمة هاشم الأتاسي عمّ مكرم في خبر المقعد النيابي.",
+      "profile": "makram-atassi-deir",
+      "refs": [
+        "syrmh-makram-atassi-deir-career"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "syrmh-makram-atassi-deir-career",
+            "type": "text",
+            "locator": "فقرة انتخاب هاشم وتولّي مكرم المقعد"
+          }
+        ],
+        "gap": "يُطلب محضر أو ترجمة مستقلّة تسمّي صلة العمومة.",
+        "question": "makram-atassi-family-kinship-records"
+      }
+    },
+    {
+      "id": "bahija-mother",
+      "section": "branches",
+      "text": "بهيجة بنت عبد اللطيف الأتاسي والدة مكرم وفق الترجمة.",
+      "profile": "makram-atassi-deir",
+      "refs": [
+        "syrmh-makram-atassi-deir-career"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "syrmh-makram-atassi-deir-career",
+            "type": "text",
+            "locator": "فقرة العائلة، سطر الوالدة والزوجة"
+          }
+        ],
+        "gap": "تعيين شاهد مستقلّ على اسم الوالدة مطلوب.",
+        "question": "makram-atassi-family-kinship-records"
+      }
+    }
   ]
 }

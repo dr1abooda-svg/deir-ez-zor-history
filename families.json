@@ -696,5 +696,90 @@
         "place": "deir"
       }
     ]
+  },
+  {
+    "id": "family-jundi-deir",
+    "name": "الجندي",
+    "variants": [
+      "آل الجندي",
+      "أبو الخير الجندي"
+    ],
+    "entryType": "family",
+    "articles": [
+      "abul-khair-jundi-deir-appointment-1929",
+      "abul-khair-jundi-kinship-in-biographical-account"
+    ],
+    "see": [],
+    "evidence": [
+      {
+        "kind": "record",
+        "source": "syrmh-abul-khair-jundi-decree-1248",
+        "info": "اسم أبي الخير الجندي في قرار التعيين لمتصرّفيّة الدير.",
+        "place": "deir"
+      },
+      {
+        "kind": "kin",
+        "source": "syrmh-abul-khair-al-jundi-biography",
+        "info": "محمّد أفندي الجندي والد أبي الخير، ومحيي الدين الجندي ابن عمّه كما تذكر الترجمة.",
+        "place": "deir"
+      }
+    ]
+  },
+  {
+    "id": "family-mallah-deir",
+    "name": "الملاّح",
+    "variants": [
+      "آل الملاّح",
+      "الملاح",
+      "مرعي الملاّح"
+    ],
+    "entryType": "family",
+    "articles": [
+      "marei-mallah-arab-mutassarif-arrival-1918",
+      "marei-mallah-deir-and-aleppo-title-1924"
+    ],
+    "see": [],
+    "evidence": [
+      {
+        "kind": "record",
+        "source": "syrmh-deir-municipal-interim-board-1924",
+        "info": "أُثبت اسم مرعي في قرار تشكيل لجنة البلديّة المؤقّتة بصفته حاكم دولة حلب.",
+        "place": "deir"
+      },
+      {
+        "kind": "kin",
+        "source": "syrmh-marei-mallah-roles-and-family",
+        "info": "تنصّ الترجمة على أبوّة صالح آغا لمرعي، وتسمّي عبد القادر ناصح بين أبناء مرعي.",
+        "place": "deir"
+      }
+    ]
+  },
+  {
+    "id": "family-atassi-deir",
+    "name": "الأتاسي",
+    "variants": [
+      "آل الأتاسي",
+      "الاتاسي",
+      "مكرم الأتاسي"
+    ],
+    "entryType": "family",
+    "articles": [
+      "makram-atassi-deir-governor-dating"
+    ],
+    "see": [],
+    "evidence": [
+      {
+        "kind": "record",
+        "source": "syrmh-makram-atassi-deir-career",
+        "info": "تربط ترجمة مكرم الأتاسي بين الولاية في الجزيرة ودير الزور.",
+        "place": "deir"
+      },
+      {
+        "kind": "kin",
+        "source": "syrmh-makram-atassi-deir-career",
+        "info": "تسمّي الترجمة هاشم الأتاسي عمّ مكرم الأتاسي، وبهيجة والدته.",
+        "place": "deir"
+      }
+    ]
   }
 ]

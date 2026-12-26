@@ -1026,5 +1026,148 @@
     "links": [],
     "period": "modern",
     "type": "شخص"
+  },
+  {
+    "id": "aboul-khair-jundi",
+    "name": "أبو الخير الجندي",
+    "aliases": [
+      "أبو الخير بن محمّد الجندي",
+      "ابو الخير الجندي"
+    ],
+    "summary": "متصرّف لواء دير الزور من الدرجة الثالثة في خلاصة القرار 1248.",
+    "relation": "تربط خلاصة التعيين بينه وبين لواء الدير في تمّوز 1929.",
+    "refs": [
+      "syrmh-abul-khair-jundi-decree-1248",
+      "syrmh-abul-khair-al-jundi-biography",
+      "syrmh-deir-governor-list-early-twentieth"
+    ],
+    "places": [
+      "deir",
+      "hasakeh-city"
+    ],
+    "articles": [
+      "abul-khair-jundi-deir-appointment-1929",
+      "abul-khair-jundi-kinship-in-biographical-account"
+    ],
+    "events": [
+      "deir-mutassarif-jundi-appointment-1929"
+    ],
+    "roles": [
+      {
+        "label": "متصرّف اللواء",
+        "detail": "تسمّيه خلاصة القرار 1248 متصرّفًا من الدرجة الثالثة.",
+        "source": "syrmh-abul-khair-jundi-decree-1248"
+      }
+    ],
+    "links": [],
+    "period": "modern",
+    "type": "شخص"
+  },
+  {
+    "id": "marei-mallah-deir",
+    "name": "مرعي باشا الملاّح",
+    "aliases": [
+      "محمّد مرعي الملاّح",
+      "مرعي الملاح"
+    ],
+    "summary": "متصرّف الدير في كانون الأوّل 1918، وحاكم دولة حلب الموقّع قرار لجنتها البلديّة سنة 1924.",
+    "relation": "تظهر صفته في كلّ مرحلة من خلال نوع القرار والجهة التي مثّلها.",
+    "refs": [
+      "syrmh-marei-mallah-roles-and-family",
+      "syrmh-deir-municipal-interim-board-1924",
+      "syrmh-mallah-deir-arrival-december-1918"
+    ],
+    "places": [
+      "deir",
+      "mayadin",
+      "abu-kamal"
+    ],
+    "articles": [
+      "marei-mallah-arab-mutassarif-arrival-1918",
+      "marei-mallah-deir-and-aleppo-title-1924"
+    ],
+    "events": [
+      "deir-marei-mallah-arrival-1918",
+      "deir-interim-municipal-board-1924-event"
+    ],
+    "roles": [
+      {
+        "label": "متصرّف الدير",
+        "detail": "شارك في تنظيم الدوائر، وتذكر ترجمته تعيين قائمقامي الميادين والبوكمال.",
+        "source": "syrmh-marei-mallah-roles-and-family"
+      },
+      {
+        "label": "حاكم دولة حلب",
+        "detail": "وقّع قرار تسمية لجنة بلديّة دير الزور في حزيران 1924.",
+        "source": "syrmh-deir-municipal-interim-board-1924"
+      }
+    ],
+    "links": [],
+    "period": "modern",
+    "type": "شخص"
+  },
+  {
+    "id": "makram-atassi-deir",
+    "name": "مكرم الأتاسي",
+    "aliases": [
+      "مكرم الاتاسي",
+      "Makram al-Atassi"
+    ],
+    "summary": "ترتبط ترجمته بمحافظتَي الجزيرة ودير الزور، مع اختلاف الشواهد في تاريخ تولّيه الدير.",
+    "relation": "تسند القائمة المحليّة إليه سنة 1947، وتذكر ترجمته انتقالًا إلى الدير بعد الجزيرة.",
+    "refs": [
+      "syrmh-makram-atassi-deir-career",
+      "syrmh-deir-governor-list-early-twentieth",
+      "kurdish-studies-deir-governor-1947"
+    ],
+    "places": [
+      "deir",
+      "hasakeh-city"
+    ],
+    "articles": [
+      "makram-atassi-deir-governor-dating"
+    ],
+    "events": [],
+    "roles": [
+      {
+        "label": "محافظ",
+        "detail": "تذكر ترجمة الأتاسي تولّيه الجزيرة ثمّ دير الزور.",
+        "source": "syrmh-makram-atassi-deir-career"
+      }
+    ],
+    "links": [],
+    "period": "modern",
+    "type": "شخص"
+  },
+  {
+    "id": "madhar-raslan-deir",
+    "name": "مظهر رسلان",
+    "aliases": [
+      "مظهر بن مصطفى رسلان",
+      "مظهر باشا رسلان"
+    ],
+    "summary": "ظهر في دير الزور معاونًا لمولود مخلص بصفة الحاكم الإداريّ سنة 1920.",
+    "relation": "تتّفق ترجمتاه في صفة العمل ويختلف تأريخهما لشهر تولّيه.",
+    "refs": [
+      "syrmh-madhar-raslan-appointment-1920",
+      "dohainstitute-madhar-raslan-deir-appointment"
+    ],
+    "places": [
+      "deir"
+    ],
+    "articles": [
+      "madhar-raslan-deir-civil-governor-1920"
+    ],
+    "events": [],
+    "roles": [
+      {
+        "label": "المعاونيّة الإداريّة",
+        "detail": "تعطي الترجمة الموسوعيّة صفة الحاكم الإداريّ في لواء دير الزور.",
+        "source": "dohainstitute-madhar-raslan-deir-appointment"
+      }
+    ],
+    "links": [],
+    "period": "modern",
+    "type": "شخص"
   }
 ]

@@ -1928,5 +1928,287 @@
     "period": "ottoman",
     "axis": "institutions",
     "iso": "1892-08-02"
+  },
+  {
+    "id": "deir-marei-mallah-arrival-1918",
+    "title": "وصول مرعي الملاّح إلى الدير لتولّي المتصرّفيّة",
+    "date": "٧ كانون الأوّل ١٩١٨",
+    "iso": "1918-12-07",
+    "sort": 1918.931507,
+    "precision": "day",
+    "source": "syrmh-mallah-deir-arrival-december-1918",
+    "article": "marei-mallah-arab-mutassarif-arrival-1918",
+    "places": [
+      "deir"
+    ],
+    "where": "دير الزور",
+    "description": "يؤرّخ الخبر المحلّي الوصول، وتفتتح دراسة الأنبار به الفترة التي تبحثها.",
+    "topic": "المتصرّفيّة",
+    "period": "modern",
+    "axis": "institutions"
+  },
+  {
+    "id": "deir-interim-municipal-board-1924-event",
+    "title": "تسمية أعضاء لجنة بلديّة الدير المؤقّتة",
+    "date": "٢٨ حزيران ١٩٢٤",
+    "iso": "1924-06-28",
+    "sort": 1924.489071,
+    "precision": "day",
+    "source": "syrmh-deir-municipal-interim-board-1924",
+    "article": "deir-interim-municipal-board-1924",
+    "places": [
+      "deir"
+    ],
+    "where": "دير الزور",
+    "description": "وقّع حاكم دولة حلب قرار تسمية وكيل الرئيس والأعضاء، وعهد بتنفيذه إلى المتصرّف.",
+    "topic": "البلديّة",
+    "period": "modern",
+    "axis": "institutions"
+  },
+  {
+    "id": "raqqa-hasakeh-qaimmaqam-order-1925",
+    "title": "تعيين قائمقامَي الرقة والحسكة",
+    "date": "٦ حزيران ١٩٢٥",
+    "iso": "1925-06-06",
+    "sort": 1925.427397,
+    "precision": "day",
+    "source": "syrmh-raqqa-hasakeh-qaimmaqam-160",
+    "article": "qaimmaqam-postings-raqqa-hasakeh-160-1925",
+    "places": [
+      "raqqa",
+      "hasakeh-city"
+    ],
+    "where": "الرقة والحسكة",
+    "description": "ينقل القرار عارف الدهنة إلى الحسكة ويسمّي أمين الحشيمي للرقة.",
+    "topic": "القائمقاميّة",
+    "period": "modern",
+    "axis": "institutions"
+  },
+  {
+    "id": "upper-jazira-fiscal-chapter-1926-event",
+    "title": "تعديل الفصل الماليّ لقانون الجزيرة العليا",
+    "date": "٢٦ حزيران ١٩٢٦",
+    "iso": "1926-06-26",
+    "sort": 1926.482192,
+    "precision": "day",
+    "source": "sader-upper-jazira-finance-285",
+    "article": "upper-jazira-fiscal-chapter-285-1926",
+    "places": [
+      "deir",
+      "hasakeh-city"
+    ],
+    "where": "الجزيرة العليا",
+    "description": "يحدّد القرار 285 قواعد التقدير والاعتراض ويذكر أصل أعشار لواء الدير.",
+    "topic": "التنظيم الماليّ",
+    "period": "modern",
+    "axis": "economy"
+  },
+  {
+    "id": "deir-mutassarif-jundi-appointment-1929",
+    "title": "قرار تعيين أبي الخير الجندي متصرّفًا للدير",
+    "date": "٦ تمّوز ١٩٢٩",
+    "iso": "1929-07-06",
+    "sort": 1929.509589,
+    "precision": "day",
+    "source": "syrmh-abul-khair-jundi-decree-1248",
+    "article": "abul-khair-jundi-deir-appointment-1929",
+    "places": [
+      "deir"
+    ],
+    "where": "لواء دير الزور",
+    "description": "هذا تاريخ القرار 1248 في خلاصته، وتبقى مباشرة المنصب قيد المقابلة.",
+    "topic": "المتصرّفيّة",
+    "period": "modern",
+    "axis": "institutions"
+  },
+  {
+    "id": "furat-jazira-reorganization-1930",
+    "title": "فصل الجزيرة وتسمية لواء الفرات",
+    "date": "١ أيلول ١٩٣٠",
+    "iso": "1930-09-01",
+    "sort": 1930.665753,
+    "precision": "day",
+    "source": "sader-furat-jazira-separation-1930",
+    "article": "furat-and-jazira-separation-1930",
+    "places": [
+      "deir",
+      "hasakeh-city",
+      "qamishli-city",
+      "ras-al-ayn-jazira",
+      "shaddadi-nahiya-jazira"
+    ],
+    "where": "دير الزور والجزيرة",
+    "description": "فُصل قضاءا الحسكة والقامشلي واتّخذ اللواء الباقي اسم الفرات.",
+    "topic": "التشكيلات الإداريّة",
+    "period": "modern",
+    "axis": "geography"
+  },
+  {
+    "id": "furat-centre-nahiya-revision-1933",
+    "title": "تعديل قيد نواحي مركز لواء الفرات",
+    "date": "٢٥ شباط ١٩٣٣",
+    "iso": "1933-02-25",
+    "sort": 1933.150685,
+    "precision": "day",
+    "source": "syrmh-furat-nahiya-revision-932",
+    "article": "furat-suwar-tabna-kasra-revision-1933",
+    "places": [
+      "deir",
+      "al-suwar-town",
+      "tabni-town",
+      "al-kasra-nahiya-deir"
+    ],
+    "where": "مركز لواء الفرات",
+    "description": "يتناول المرسوم 932 الصور وتبنة والكسرة في جدول مركز اللواء.",
+    "topic": "التشكيلات الإداريّة",
+    "period": "modern",
+    "axis": "geography"
+  },
+  {
+    "id": "furat-governorate-order-1936",
+    "title": "محافظة الفرات في قرار تقسيم المحافظات",
+    "date": "١٠ كانون الثاني ١٩٣٦",
+    "iso": "1936-01-10",
+    "sort": 1936.02459,
+    "precision": "day",
+    "source": "syrmh-syria-governorate-order-5-1936",
+    "article": "furat-governorate-administrative-bodies-1936",
+    "places": [
+      "deir",
+      "hasakeh-city"
+    ],
+    "where": "دير الزور",
+    "description": "أدرج القرار محافظة الفرات مركزها الدير والجزيرة مركزها الحسكة.",
+    "topic": "تنظيم المحافظات",
+    "period": "modern",
+    "axis": "institutions"
+  },
+  {
+    "id": "mayadin-waqf-committee-order-1946",
+    "title": "تسمية مدير أوقاف الميادين وأعضاء لجنتها",
+    "date": "١٩ كانون الثاني ١٩٤٦",
+    "iso": "1946-01-19",
+    "sort": 1946.049315,
+    "precision": "day",
+    "source": "khafaji-mayadin-official-postings-1939-1946",
+    "article": "mayadin-waqf-administration-committee-1946",
+    "places": [
+      "mayadin"
+    ],
+    "where": "الميادين",
+    "description": "حدّد القرار التكليف الفخريّ للإدارة وتمثيل الفئات الثلاث.",
+    "topic": "الأوقاف",
+    "period": "modern",
+    "axis": "institutions"
+  },
+  {
+    "id": "deir-governor-awad-amiri-transfer-1955",
+    "title": "مرسوم نقل عوض العامري من محافظة الدير",
+    "date": "١١ أيّار ١٩٥٥",
+    "iso": "1955-05-11",
+    "sort": 1955.356164,
+    "precision": "day",
+    "source": "syrmh-awad-amiri-transfer-1408",
+    "article": "deir-governor-transfers-may-1955",
+    "places": [
+      "deir"
+    ],
+    "where": "محافظة دير الزور",
+    "description": "سمّى المرسوم وظيفته الجديدة في مديريّة العشائر العامّة وأثبت المرتبة والدرجة.",
+    "topic": "تداول الإدارة",
+    "period": "modern",
+    "axis": "institutions"
+  },
+  {
+    "id": "deir-bar-new-board-february-2025-event",
+    "title": "تشكيل مجلس فرع محامي دير الزور",
+    "date": "٦ شباط ٢٠٢٥",
+    "iso": "2025-02-06",
+    "sort": 2025.09863,
+    "precision": "day",
+    "source": "syrianmemory-deir-bar-board-101-2025",
+    "article": "deir-bar-branch-two-board-decisions-february-2025",
+    "places": [
+      "deir"
+    ],
+    "where": "دير الزور",
+    "description": "صدر قرار حلّ المجلس وتسمية بديل وإجراء الاستلام والتسليم.",
+    "topic": "النقابة",
+    "period": "recent",
+    "axis": "institutions"
+  },
+  {
+    "id": "deir-bar-board-reformed-february-2025-event",
+    "title": "إعادة تشكيل مجلس فرع المحامين في دير الزور",
+    "date": "١٨ شباط ٢٠٢٥",
+    "iso": "2025-02-18",
+    "sort": 2025.131507,
+    "precision": "day",
+    "source": "syrianmemory-deir-bar-reshuffle-40-2025",
+    "article": "deir-bar-branch-two-board-decisions-february-2025",
+    "places": [
+      "deir"
+    ],
+    "where": "دير الزور",
+    "description": "تحدّد وثيقة القرار 40 توزيع وظائف المجلس الجديد.",
+    "topic": "النقابة",
+    "period": "recent",
+    "axis": "institutions"
+  },
+  {
+    "id": "deir-judicial-record-office-2025-event",
+    "title": "افتتاح قسم السجلّ العدليّ في دير الزور",
+    "date": "٢ حزيران ٢٠٢٥",
+    "iso": "2025-06-02",
+    "sort": 2025.416438,
+    "precision": "day",
+    "source": "sana-deir-judicial-record-office-2025",
+    "article": "deir-judicial-record-office-opened-2025",
+    "places": [
+      "deir"
+    ],
+    "where": "مدينة دير الزور",
+    "description": "أُعلن افتتاح قسم لإصدار خلاصة السجلّ العدليّ محلّيًّا.",
+    "topic": "السجلّ العدليّ",
+    "period": "recent",
+    "axis": "institutions"
+  },
+  {
+    "id": "deir-adliya-court-report-2025",
+    "title": "معاينة سير العمل بعد إعادة تفعيل عدليّة الدير",
+    "date": "١٦ حزيران ٢٠٢٥",
+    "iso": "2025-06-16",
+    "sort": 2025.454795,
+    "precision": "day",
+    "source": "sana-deir-adliya-service-resumption-june-2025",
+    "article": "deir-courts-service-resumption-june-2025",
+    "places": [
+      "deir"
+    ],
+    "where": "قصر العدليّة",
+    "description": "يؤرّخ التقرير معاينة الغرف والدواوين في الدير بعد التفعيل.",
+    "topic": "العدليّة",
+    "period": "recent",
+    "axis": "institutions"
+  },
+  {
+    "id": "deir-postal-judicial-record-announcement-2026-event",
+    "title": "إعلان توسعة إصدار خلاصة السجلّ العدليّ في دير الزور",
+    "date": "٢٣ نيسان ٢٠٢٦",
+    "iso": "2026-04-23",
+    "sort": 2026.306849,
+    "precision": "day",
+    "source": "sana-deir-postal-judicial-record-expansion-2026",
+    "article": "deir-postal-judicial-record-service-expansion-2026",
+    "places": [
+      "deir",
+      "mayadin",
+      "abu-kamal"
+    ],
+    "where": "البريد في دير الزور والميادين والبوكمال",
+    "description": "يورد الإعلان ثلاثة مواقع جديدة في المحافظة.",
+    "topic": "السجلّ العدليّ",
+    "period": "recent",
+    "axis": "institutions"
   }
 ]

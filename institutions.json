@@ -947,5 +947,172 @@
       "syrmh-hasakeh-tell-sholeq-court-297",
       "sader-court-centres-table-1931"
     ]
+  },
+  {
+    "id": "deir-ottoman-and-arab-mutassarifiya",
+    "title": "متصرّفيّة دير الزور",
+    "type": "دائرة إداريّة تاريخيّة",
+    "summary": "تتبع البطاقة مرحلتَي عمل المتصرّفيّة من سجلاتها العثمانيّة وخبر تولّي الإدارة الفيصليّة إلى إعادة تنظيم اللواء.",
+    "places": [
+      "deir",
+      "mayadin",
+      "abu-kamal",
+      "hasakeh-city"
+    ],
+    "articles": [
+      "marei-mallah-arab-mutassarif-arrival-1918",
+      "marei-mallah-deir-and-aleppo-title-1924",
+      "abul-khair-jundi-deir-appointment-1929",
+      "abul-khair-jundi-kinship-in-biographical-account",
+      "madhar-raslan-deir-civil-governor-1920",
+      "mutassarif-and-judicial-offices-4151-1932",
+      "furat-and-jazira-separation-1930"
+    ],
+    "people": [
+      "marei-mallah-deir",
+      "aboul-khair-jundi",
+      "madhar-raslan-deir"
+    ],
+    "events": [
+      "deir-marei-mallah-arrival-1918",
+      "deir-mutassarif-jundi-appointment-1929",
+      "furat-jazira-reorganization-1930"
+    ],
+    "docs": [
+      "syrmh-marei-mallah-roles-and-family",
+      "syrmh-abul-khair-jundi-decree-1248",
+      "sader-furat-jazira-separation-1930"
+    ]
+  },
+  {
+    "id": "furat-governorate-1936-institution",
+    "title": "محافظة الفرات ومركزها دير الزور",
+    "type": "هيئة إداريّة تاريخيّة",
+    "summary": "يسمّي القرار 5 لسنة 1936 محافظة الفرات ومركزها، ويبيّن صلاحيّات الهيئة الإداريّة للمحافظة.",
+    "places": [
+      "deir",
+      "mayadin",
+      "abu-kamal",
+      "raqqa"
+    ],
+    "articles": [
+      "furat-governorate-administrative-bodies-1936",
+      "deir-governor-transfers-may-1955",
+      "makram-atassi-deir-governor-dating"
+    ],
+    "people": [
+      "makram-atassi-deir"
+    ],
+    "events": [
+      "furat-governorate-order-1936",
+      "deir-governor-awad-amiri-transfer-1955"
+    ],
+    "docs": [
+      "syrmh-syria-governorate-order-5-1936",
+      "syrmh-awad-amiri-transfer-1408",
+      "syrmh-makram-atassi-deir-career"
+    ]
+  },
+  {
+    "id": "deir-justice-saray-historic",
+    "title": "سراي العدليّة التاريخيّة في الدير",
+    "type": "مبنى عدليّ تاريخيّ",
+    "summary": "يسمّيه تقرير الحكومة عن 1928–1931 في جملة أشغال اللواء، ويعرض ناقل التقرير صورتين منسوبتين إلى السراي.",
+    "places": [
+      "deir"
+    ],
+    "articles": [
+      "deir-justice-saray-government-report-1931",
+      "deir-court-centres-table-1931"
+    ],
+    "people": [],
+    "events": [],
+    "docs": [
+      "khafaji-government-works-deir-1928-1931",
+      "sader-court-centres-table-1931"
+    ]
+  },
+  {
+    "id": "deir-justice-palace-modern",
+    "title": "قصر العدليّة في دير الزور",
+    "type": "مرفق قضائيّ معاصر",
+    "summary": "يذكر تقرير 16 حزيران 2025 عودة العمل في مبنى العدليّة بعد التوقّف، ويصف جولةً في الغرف القضائيّة والدواوين.",
+    "places": [
+      "deir"
+    ],
+    "articles": [
+      "deir-courts-service-resumption-june-2025"
+    ],
+    "people": [],
+    "events": [
+      "deir-adliya-court-report-2025"
+    ],
+    "docs": [
+      "sana-deir-adliya-service-resumption-june-2025"
+    ]
+  },
+  {
+    "id": "deir-judicial-record-service",
+    "title": "قسم السجلّ العدليّ في دير الزور",
+    "type": "مكتب خدمة عامّة",
+    "summary": "افتتح في 2 حزيران 2025 لخدمة إصدار الخلاصة. وفي نيسان 2026 سُمّيت مواقع بريديّة في الدير والميادين والبوكمال ضمن إعلان لاحق.",
+    "places": [
+      "deir",
+      "mayadin",
+      "abu-kamal"
+    ],
+    "articles": [
+      "deir-judicial-record-office-opened-2025",
+      "deir-postal-judicial-record-service-expansion-2026"
+    ],
+    "people": [],
+    "events": [
+      "deir-judicial-record-office-2025-event",
+      "deir-postal-judicial-record-announcement-2026-event"
+    ],
+    "docs": [
+      "sana-deir-judicial-record-office-2025",
+      "sana-deir-postal-judicial-record-expansion-2026"
+    ]
+  },
+  {
+    "id": "deir-bar-branch",
+    "title": "فرع نقابة المحامين في دير الزور",
+    "type": "فرع نقابيّ",
+    "summary": "حفظت الذاكرة السوريّة قرارَي تشكيل مجلس الفرع وإعادة تشكيله في شباط 2025.",
+    "places": [
+      "deir"
+    ],
+    "articles": [
+      "deir-bar-branch-two-board-decisions-february-2025"
+    ],
+    "people": [],
+    "events": [
+      "deir-bar-new-board-february-2025-event",
+      "deir-bar-board-reformed-february-2025-event"
+    ],
+    "docs": [
+      "syrianmemory-deir-bar-board-101-2025",
+      "syrianmemory-deir-bar-reshuffle-40-2025"
+    ]
+  },
+  {
+    "id": "mayadin-waqf-committee-archive",
+    "title": "لجنة أوقاف الميادين",
+    "type": "لجنة أوقاف تاريخيّة",
+    "summary": "سمّى القرار 4 في كانون الثاني 1946 مديرًا فخريًّا وأعضاء يمثّلون العلماء وأصحاب الأملاك والتجّار.",
+    "places": [
+      "mayadin"
+    ],
+    "articles": [
+      "mayadin-waqf-administration-committee-1946"
+    ],
+    "people": [],
+    "events": [
+      "mayadin-waqf-committee-order-1946"
+    ],
+    "docs": [
+      "khafaji-mayadin-official-postings-1939-1946"
+    ]
   }
 ]
