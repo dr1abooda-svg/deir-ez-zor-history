@@ -105,5 +105,23 @@
     "article": "busayrah-route",
     "question": "bank-toponym",
     "precision": "day"
+  },
+  {
+    "id": "zor-member-election",
+    "sort": 1908.867,
+    "iso": "1908-11-12",
+    "date": "١٢ تشرين الثاني ١٩٠٨ بحسب ألبوم النواب",
+    "period": "ottoman",
+    "axis": "islamic",
+    "topic": "التمثيل النيابي",
+    "title": "انتخاب خضر لطفي نائبًا عن الزور",
+    "description": "تعيّن ترجمة النائب تاريخ الانتخاب. ويثبت محضر من ١٩١١ صفته النيابيّة في تلك الدورة.",
+    "places": [
+      "deir"
+    ],
+    "where": "سنجق الزور",
+    "source": "tbmm-zor-album",
+    "article": "local-committee-1909",
+    "precision": "day"
   }
 ]

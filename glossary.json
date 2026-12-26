@@ -78,5 +78,15 @@
     "example": "يظهر رسم Der في تفريغ يوميّة غيرترود بِلّ.",
     "path": "place-deir.html",
     "keywords": "ديرالزور Dayr az Zawr Deir ez-Zor Deyrizor"
+  },
+  {
+    "id": "mebus",
+    "category": "المصطلحات التاريخية والإدارية",
+    "term": "المبعوث",
+    "display": "المَبْعوث",
+    "definition": "تسمية النائب في مجلس المبعوثان العثماني. ويعيّن القيد اسم موضع تمثيله وصفته.",
+    "example": "يَرِد Hızır Lütfi في جدول أسماء الأعضاء بصفة Zor Mebusu.",
+    "path": "article-local-committee-1909.html#section-member",
+    "keywords": "مبعوثان مجلس النواب لطفي mebus"
   }
 ]

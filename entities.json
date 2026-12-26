@@ -11,7 +11,8 @@
     "summary": "رحّالة زارت الدير في آذار ١٩٠٩، وتصف يوميّاتها معابر الفرات والبساتين عند المدينة.",
     "refs": [
       "bell-1909",
-      "bell-busayrah"
+      "bell-busayrah",
+      "bell-1909-next"
     ],
     "places": [
       "deir",
@@ -21,7 +22,8 @@
       "euphrates-crossings",
       "zor-name",
       "busayrah-route",
-      "river-irrigation"
+      "river-irrigation",
+      "local-committee-1909"
     ],
     "events": [
       "bell-crossing",
@@ -70,6 +72,63 @@
     ],
     "articles": [
       "karawan-studio"
+    ],
+    "events": [],
+    "links": []
+  },
+  {
+    "id": "hizir-lutfi",
+    "type": "شخص",
+    "name": "خضر لطفي بك",
+    "aliases": [
+      "خضر لطفي أفندي",
+      "Hızır Lütfi",
+      "Hizir Lutfi",
+      "Hızır Lütfi Bey"
+    ],
+    "period": "ottoman",
+    "summary": "انتُخب نائبًا عن الزور سنة ١٩٠٨ بحسب ألبوم مجلس المبعوثان، وسمّاه محضر من سنة ١٩١١ بصفة نائب الزور.",
+    "refs": [
+      "tbmm-zor-album",
+      "tbmm-dec-1911"
+    ],
+    "places": [
+      "deir"
+    ],
+    "articles": [
+      "local-committee-1909"
+    ],
+    "events": [
+      "zor-member-election"
+    ],
+    "links": [],
+    "roles": [
+      {
+        "label": "نائب الزور",
+        "detail": "صف نائب الزور في جدول الأسماء، الجلسة ٣٠، المجلّد الثاني.",
+        "source": "tbmm-dec-1911"
+      }
+    ]
+  },
+  {
+    "id": "wali-effend-ibn-nijris",
+    "type": "شخص",
+    "name": "Wali Effend ibn Nijris",
+    "aliases": [
+      "Wali ibn Nijris",
+      "ابن نجرس",
+      "ولي أفندي"
+    ],
+    "period": "ottoman",
+    "summary": "زائرٌ سمّاه تفريغ يوميّة غيرترود بِلّ في خبر لقائهما بدير الزور يوم ٥ آذار ١٩٠٩. الرسم العربي في الفهرس صيغة للبحث، ويظلّ ضبط الاسم وصلة الزائر باللجنة قيد التحقيق.",
+    "refs": [
+      "bell-1909-next"
+    ],
+    "places": [
+      "deir"
+    ],
+    "articles": [
+      "local-committee-1909"
     ],
     "events": [],
     "links": []

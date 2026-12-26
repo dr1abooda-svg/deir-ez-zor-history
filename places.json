@@ -17,7 +17,10 @@
     "sources": [
       "bell-1909",
       "arab-ency",
-      "un-city-profile"
+      "un-city-profile",
+      "bell-1909-next",
+      "tbmm-zor-album",
+      "tbmm-dec-1911"
     ],
     "articles": [
       "euphrates-crossings",
@@ -26,13 +29,15 @@
       "covered-souk",
       "karawan-studio",
       "river-irrigation",
-      "busayrah-route"
+      "busayrah-route",
+      "local-committee-1909"
     ],
     "questions": [
       "identify-crossings",
       "first-admin-name",
       "old-city-boundaries",
-      "market-trades"
+      "market-trades",
+      "local-committee-name"
     ],
     "area": "city",
     "lat": 35.33117867,
