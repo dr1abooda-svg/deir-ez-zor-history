@@ -52,6 +52,39 @@
       "article": "karawan-studio",
       "period": "modern",
       "place": "deir"
+    },
+    {
+      "id": "museum-heritage-deir",
+      "title": "عرض أدوات التراث في متحف دير الزور",
+      "date": "آب ٢٠٢٦، بحسب التقرير",
+      "source": "sana-heritage-exhibit",
+      "place": "deir",
+      "kind": "صورة فوتوغرافية",
+      "note": "يصف التقرير أصناف المعروضات. تبقى الصور لدى الجهة التي نشرتها.",
+      "article": "exhibiting-euphrates-memory",
+      "period": "recent"
+    },
+    {
+      "id": "dura-photos-salihya",
+      "title": "صور عمّال الحفريّات في الصالحية",
+      "date": "صور من الثلاثينيّات، عُرضت في آب ٢٠٢٦",
+      "source": "birkbeck-salihya-exhibit",
+      "place": "salihya-dura",
+      "kind": "صورة فوتوغرافية",
+      "note": "يعرض التقرير جانبًا من فعاليّة الصالحية ونقاش الصور مع أبناء المنطقة.",
+      "article": "exhibiting-euphrates-memory",
+      "period": "recent"
+    },
+    {
+      "id": "dura-photos-damascus",
+      "title": "صور حفريّات دورا أوروبوس في دمشق",
+      "date": "تشرين الأول ٢٠٢٦، زمن العرض",
+      "source": "sana-dura-exhibit",
+      "place": "damascus-museum",
+      "kind": "صورة فوتوغرافية",
+      "note": "تميّز بطاقة المصدر بين زمن العرض وزمن التصوير التاريخي.",
+      "article": "exhibiting-euphrates-memory",
+      "period": "recent"
     }
   ],
   "testimonies": [
@@ -85,6 +118,24 @@
         }
       ],
       "conclusion": "يوصف كلّ معبر في حدود ما يدلّ عليه شاهده. يُطلب لتعيين الصلة رسمٌ مؤرّخ لموضعَي العبور."
+    },
+    {
+      "id": "dura-two-exhibitions",
+      "title": "صور الحفريّات في الصالحية ودمشق",
+      "type": "مقارنة عرضين",
+      "items": [
+        {
+          "source": "birkbeck-salihya-exhibit",
+          "article": "exhibiting-euphrates-memory",
+          "detail": "يصف فريقُ المشروع فعاليّة آب في الصالحية وإشراك من يعرف الصور وأصحابها."
+        },
+        {
+          "source": "sana-dura-exhibit",
+          "article": "exhibiting-euphrates-memory",
+          "detail": "يصف تقرير سانا العرض في المتحف الوطني بدمشق في تشرين الأول."
+        }
+      ],
+      "conclusion": "يُسمّى مقرّ كلّ عرض وتاريخه بحسب الشاهد. ويُطلب جرد المعروضات لتعيين ما اشترك فيه العرضان."
     }
   ]
 }

@@ -32,7 +32,8 @@ create.addEventListener("click", () => {
   if (localItem) lines.push("المادّة · " + new URL(material, location.href).href);
   lines.push("", values.get("body").trim(), "");
   for (const [name, label] of [
-    ["where", "المكان أو التاريخ"], ["reference", "المرجع"], ["material", "وصف المرفق"],
+    ["where", "المكان"], ["date", "التاريخ"], ["locator", "اسم المرجع وموضع الشاهد"],
+    ["reference", "رابط المرجع"], ["material", "وصف المرفق"],
     ["credit", "نسبة المساهمة"], ["contact", "وسيلة التواصل"],
   ]) {
     const value = values.get(name).trim();

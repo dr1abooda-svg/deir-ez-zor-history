@@ -42,5 +42,47 @@
       "uqam-zor-post",
       "qdl-euphrates-telegraph"
     ]
+  },
+  {
+    "id": "national-museum-deir",
+    "title": "المتحف الوطني بدير الزور",
+    "type": "متحف",
+    "summary": "يعيّنه تقرير سانا مقرًّا لعرض أدوات التراث المحلّي في آب ٢٠٢٦. يؤرّخ الخبر الإتاحة ويصف أصناف المعروضات.",
+    "places": [
+      "deir"
+    ],
+    "articles": [
+      "exhibiting-euphrates-memory"
+    ],
+    "people": [],
+    "events": [
+      "deir-exhibition-report"
+    ],
+    "docs": [
+      "sana-heritage-exhibit"
+    ]
+  },
+  {
+    "id": "dura-exhibition-program",
+    "title": "مشروع «وجوه من دورا أوروبوس»",
+    "type": "مشروع توثيق تراثي",
+    "summary": "يعرض المشروع صور حفريّات دورا أوروبوس ويدعو أهل المنطقة إلى مراجعة أسماء الأشخاص في الصور. شوهدت عروضه في الصالحية ودمشق خلال سنة ٢٠٢٦ بحسب خبرَي الفعاليتين.",
+    "places": [
+      "salihya-dura",
+      "dura-europos",
+      "damascus-museum"
+    ],
+    "articles": [
+      "exhibiting-euphrates-memory"
+    ],
+    "people": [],
+    "events": [
+      "salihya-photo-exhibition",
+      "dura-damascus-exhibition"
+    ],
+    "docs": [
+      "birkbeck-salihya-exhibit",
+      "sana-dura-exhibit"
+    ]
   }
 ]

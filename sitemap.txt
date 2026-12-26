@@ -2,6 +2,8 @@ https://dr1abooda-svg.github.io/deir-ez-zor-history/memory.html
 https://dr1abooda-svg.github.io/deir-ez-zor-history/institutions.html
 https://dr1abooda-svg.github.io/deir-ez-zor-history/institution-karawan-studio.html
 https://dr1abooda-svg.github.io/deir-ez-zor-history/institution-ottoman-post-office.html
+https://dr1abooda-svg.github.io/deir-ez-zor-history/institution-national-museum-deir.html
+https://dr1abooda-svg.github.io/deir-ez-zor-history/institution-dura-exhibition-program.html
 https://dr1abooda-svg.github.io/deir-ez-zor-history/library.html
 https://dr1abooda-svg.github.io/deir-ez-zor-history/document-bell-1909.html
 https://dr1abooda-svg.github.io/deir-ez-zor-history/document-berrurier-bridge.html
@@ -18,6 +20,10 @@ https://dr1abooda-svg.github.io/deir-ez-zor-history/document-tbmm-zor-album.html
 https://dr1abooda-svg.github.io/deir-ez-zor-history/document-tbmm-dec-1911.html
 https://dr1abooda-svg.github.io/deir-ez-zor-history/document-uqam-zor-post.html
 https://dr1abooda-svg.github.io/deir-ez-zor-history/document-qdl-euphrates-telegraph.html
+https://dr1abooda-svg.github.io/deir-ez-zor-history/document-sana-heritage-exhibit.html
+https://dr1abooda-svg.github.io/deir-ez-zor-history/document-sana-dura-exhibit.html
+https://dr1abooda-svg.github.io/deir-ez-zor-history/document-unesco-dura-mari.html
+https://dr1abooda-svg.github.io/deir-ez-zor-history/document-birkbeck-salihya-exhibit.html
 https://dr1abooda-svg.github.io/deir-ez-zor-history/families.html
 https://dr1abooda-svg.github.io/deir-ez-zor-history/families-review.html
 https://dr1abooda-svg.github.io/deir-ez-zor-history/people.html
@@ -32,6 +38,9 @@ https://dr1abooda-svg.github.io/deir-ez-zor-history/place-old-deir.html
 https://dr1abooda-svg.github.io/deir-ez-zor-history/place-covered-market.html
 https://dr1abooda-svg.github.io/deir-ez-zor-history/place-suspension-bridge.html
 https://dr1abooda-svg.github.io/deir-ez-zor-history/place-busayrah.html
+https://dr1abooda-svg.github.io/deir-ez-zor-history/place-dura-europos.html
+https://dr1abooda-svg.github.io/deir-ez-zor-history/place-salihya-dura.html
+https://dr1abooda-svg.github.io/deir-ez-zor-history/place-damascus-museum.html
 https://dr1abooda-svg.github.io/deir-ez-zor-history/
 https://dr1abooda-svg.github.io/deir-ez-zor-history/articles.html
 https://dr1abooda-svg.github.io/deir-ez-zor-history/sources.html
@@ -51,6 +60,7 @@ https://dr1abooda-svg.github.io/deir-ez-zor-history/article-river-irrigation.htm
 https://dr1abooda-svg.github.io/deir-ez-zor-history/article-busayrah-route.html
 https://dr1abooda-svg.github.io/deir-ez-zor-history/article-local-committee-1909.html
 https://dr1abooda-svg.github.io/deir-ez-zor-history/article-bell-telegraph.html
+https://dr1abooda-svg.github.io/deir-ez-zor-history/article-exhibiting-euphrates-memory.html
 https://dr1abooda-svg.github.io/deir-ez-zor-history/source-bell-1909.html
 https://dr1abooda-svg.github.io/deir-ez-zor-history/source-berrurier-bridge.html
 https://dr1abooda-svg.github.io/deir-ez-zor-history/source-arab-ency.html
@@ -66,6 +76,10 @@ https://dr1abooda-svg.github.io/deir-ez-zor-history/source-tbmm-zor-album.html
 https://dr1abooda-svg.github.io/deir-ez-zor-history/source-tbmm-dec-1911.html
 https://dr1abooda-svg.github.io/deir-ez-zor-history/source-uqam-zor-post.html
 https://dr1abooda-svg.github.io/deir-ez-zor-history/source-qdl-euphrates-telegraph.html
+https://dr1abooda-svg.github.io/deir-ez-zor-history/source-sana-heritage-exhibit.html
+https://dr1abooda-svg.github.io/deir-ez-zor-history/source-sana-dura-exhibit.html
+https://dr1abooda-svg.github.io/deir-ez-zor-history/source-unesco-dura-mari.html
+https://dr1abooda-svg.github.io/deir-ez-zor-history/source-birkbeck-salihya-exhibit.html
 https://dr1abooda-svg.github.io/deir-ez-zor-history/question-identify-crossings.html
 https://dr1abooda-svg.github.io/deir-ez-zor-history/question-first-admin-name.html
 https://dr1abooda-svg.github.io/deir-ez-zor-history/question-old-city-boundaries.html
@@ -73,3 +87,4 @@ https://dr1abooda-svg.github.io/deir-ez-zor-history/question-market-trades.html
 https://dr1abooda-svg.github.io/deir-ez-zor-history/question-bank-toponym.html
 https://dr1abooda-svg.github.io/deir-ez-zor-history/question-local-committee-name.html
 https://dr1abooda-svg.github.io/deir-ez-zor-history/question-postal-registry.html
+https://dr1abooda-svg.github.io/deir-ez-zor-history/question-exhibition-catalogue.html

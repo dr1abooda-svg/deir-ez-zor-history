@@ -22,7 +22,8 @@
       "tbmm-zor-album",
       "tbmm-dec-1911",
       "uqam-zor-post",
-      "qdl-euphrates-telegraph"
+      "qdl-euphrates-telegraph",
+      "sana-heritage-exhibit"
     ],
     "articles": [
       "euphrates-crossings",
@@ -33,7 +34,8 @@
       "river-irrigation",
       "busayrah-route",
       "local-committee-1909",
-      "bell-telegraph"
+      "bell-telegraph",
+      "exhibiting-euphrates-memory"
     ],
     "questions": [
       "identify-crossings",
@@ -41,7 +43,8 @@
       "old-city-boundaries",
       "market-trades",
       "local-committee-name",
-      "postal-registry"
+      "postal-registry",
+      "exhibition-catalogue"
     ],
     "area": "city",
     "lat": 35.33117867,
@@ -148,5 +151,71 @@
       "bank-toponym"
     ],
     "area": "near"
+  },
+  {
+    "id": "dura-europos",
+    "name": "دورا أوروبوس",
+    "aliases": [
+      "دورا أوروبس",
+      "Dura-Europos",
+      "Europos-Dura"
+    ],
+    "kind": "موقع أثري",
+    "description": "تعيّن بطاقة اليونسكو موقع دورا أوروبوس. وتذكر هبة الخلف عرض صور حفريّاته في الصالحية المجاورة سنة ٢٠٢٦.",
+    "sources": [
+      "unesco-dura-mari",
+      "birkbeck-salihya-exhibit"
+    ],
+    "articles": [
+      "exhibiting-euphrates-memory"
+    ],
+    "questions": [],
+    "area": "far",
+    "lat": 34.74781111111111,
+    "lon": 40.73014722222222,
+    "reference": "https://whc.unesco.org/en/tentativelists/5702/",
+    "precision": "موضع أثري، إحداثيّات القائمة الإرشاديّة"
+  },
+  {
+    "id": "salihya-dura",
+    "name": "الصالحية قرب دورا أوروبوس",
+    "aliases": [
+      "الصالحية",
+      "Salihya"
+    ],
+    "kind": "قرية",
+    "description": "تصف هبة الخلف عرضًا لصور الحفريّات في الصالحية في آب ٢٠٢٦. تُعرض القرية في دليل المواضع إلى أن يتعيّن موضع مكان العرض.",
+    "sources": [
+      "birkbeck-salihya-exhibit"
+    ],
+    "articles": [
+      "exhibiting-euphrates-memory"
+    ],
+    "questions": [],
+    "area": "far",
+    "lat": null,
+    "lon": null,
+    "precision": "موضع العرض غير معيّن على الخريطة"
+  },
+  {
+    "id": "damascus-museum",
+    "name": "المتحف الوطني بدمشق",
+    "aliases": [
+      "متحف دمشق",
+      "National Museum of Damascus"
+    ],
+    "kind": "متحف",
+    "description": "يسمّي خبر سانا المتحف في دمشق مقرًّا لعرض صور حفريّات دورا أوروبوس في تشرين الأول ٢٠٢٦.",
+    "sources": [
+      "sana-dura-exhibit"
+    ],
+    "articles": [
+      "exhibiting-euphrates-memory"
+    ],
+    "questions": [],
+    "area": "far",
+    "lat": null,
+    "lon": null,
+    "precision": "تُقرأ بطاقة الموضع من خبر العرض وحده"
   }
 ]

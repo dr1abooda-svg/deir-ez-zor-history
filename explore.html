@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="استكشف مواضع دير الزور وجوارها، واربط الأحداث والمصادر بالمكان والزمن.">
 
+
   <link rel="canonical" href="https://dr1abooda-svg.github.io/deir-ez-zor-history/explore.html">
   <link rel="icon" href="data:,">
   <title>الخريطة والخط الزمني | أرشيف دير الزور</title>
@@ -49,7 +50,7 @@
       data-kind="مدينة" data-area="city" data-lat="35.33117867" data-lon="40.12394168" data-radius="0" data-search="دير الزّور ديرالزور الدير Deir ez-Zor Deir Ezzor Dayr az Zawr Deyrizor Der">
         <a href="place-deir.html">دير الزور</a>
         <span>مدينة · نقطة تمثيلية</span>
-        <span>الملفات · ٩</span>
+        <span>الملفات · ١٠</span>
         <button type="button" class="locate" hidden>حدّد على الخريطة</button>
         <button type="button" data-select-place="deir" hidden>أحداث دير الزور</button>
       </div><div class="place-chip" data-place="old-deir"
@@ -80,6 +81,27 @@
         <span>الملفات · ٢</span>
         <button type="button" class="locate" hidden>حدّد على الخريطة</button>
         <button type="button" data-select-place="busayrah" hidden>أحداث البصيرة</button>
+      </div><div class="place-chip" data-place="dura-europos"
+      data-kind="موقع أثري" data-area="far" data-lat="34.74781111111111" data-lon="40.73014722222222" data-radius="0" data-search="دورا أوروبس Dura-Europos Europos-Dura">
+        <a href="place-dura-europos.html">دورا أوروبوس</a>
+        <span>موقع أثري · نقطة تمثيلية</span>
+        <span>الملفات · ١</span>
+        <button type="button" class="locate" hidden>حدّد على الخريطة</button>
+        <button type="button" data-select-place="dura-europos" hidden>أحداث دورا أوروبوس</button>
+      </div><div class="place-chip" data-place="salihya-dura"
+      data-kind="قرية" data-area="far" data-lat="" data-lon="" data-radius="0" data-search="الصالحية Salihya">
+        <a href="place-salihya-dura.html">الصالحية قرب دورا أوروبوس</a>
+        <span>قرية · موضع غير معيّن</span>
+        <span>الملفات · ١</span>
+
+        <button type="button" data-select-place="salihya-dura" hidden>أحداث الصالحية قرب دورا أوروبوس</button>
+      </div><div class="place-chip" data-place="damascus-museum"
+      data-kind="متحف" data-area="far" data-lat="" data-lon="" data-radius="0" data-search="متحف دمشق National Museum of Damascus">
+        <a href="place-damascus-museum.html">المتحف الوطني بدمشق</a>
+        <span>متحف · موضع غير معيّن</span>
+        <span>الملفات · ١</span>
+
+        <button type="button" data-select-place="damascus-museum" hidden>أحداث المتحف الوطني بدمشق</button>
       </div></div>
   </section>
   <section class="timeline" aria-labelledby="timeline-heading">
@@ -87,13 +109,13 @@
     <p>تُرتّب الفترات بحسب بدايتها والتقديرات في موضعها التقريبي. راجع تاريخ الشاهد أسفل كل واقعة. اختر مرشّحًا أو اجمع بين أكثر من واحد.</p>
     <button type="button" id="reset-timeline" class="map-event" hidden>أظهر كل الأحداث</button>
     <div id="timeline-filters" class="timeline-filters" hidden>
-      <label>المكان<select id="event-place"><option value="">جميع المواضع</option><option value="deir">دير الزور</option><option value="old-deir">الدير العتيق</option><option value="covered-market">السوق المقبّي</option><option value="suspension-bridge">الجسر المعلّق</option><option value="busayrah">البصيرة</option><option value="regional">نطاقات أوسع أو غير معيّنة</option></select></label>
+      <label>المكان<select id="event-place"><option value="">جميع المواضع</option><option value="deir">دير الزور</option><option value="old-deir">الدير العتيق</option><option value="covered-market">السوق المقبّي</option><option value="suspension-bridge">الجسر المعلّق</option><option value="busayrah">البصيرة</option><option value="dura-europos">دورا أوروبوس</option><option value="salihya-dura">الصالحية قرب دورا أوروبوس</option><option value="damascus-museum">المتحف الوطني بدمشق</option><option value="regional">نطاقات أوسع أو غير معيّنة</option></select></label>
       <label>الفترة<select id="event-period"><option value="">كل الفترات</option><option value="ancient">العصور القديمة</option><option value="medieval">العصور الإسلامية والوسيطة</option><option value="ottoman">العهد العثماني</option><option value="modern">من ١٩١٨ إلى ٢٠١٠</option><option value="recent">منذ ٢٠١١</option></select></label>
       <label>المحور<select id="event-axis"><option value="">كل المحاور</option><option value="islamic">التاريخ الإسلامي والعثماني</option><option value="geography">الجغرافيا والأحياء والمعالم</option><option value="heritage">الحياة الاجتماعية والتراث الشعبي</option><option value="institutions">المؤسّسات والتعليم ودور العبادة</option></select></label>
       <label>من سنة ميلادية<input type="number" id="event-from" inputmode="numeric"></label>
       <label>إلى سنة ميلادية<input type="number" id="event-to" inputmode="numeric"></label>
       <label>دقّة التاريخ<select id="event-precision"><option value="">كل التواريخ</option><option value="day">يوم محدد</option><option value="month">شهر</option><option value="year">سنة</option><option value="range">فترة</option><option value="approx">تقدير</option><option value="disputed">تاريخ مختلف عليه</option></select></label>
-      <label>الموضوع<select id="event-topic"><option value="">كل الموضوعات</option><option>الإدارة</option><option>العمران والمعابر</option><option>الذاكرة</option><option>الطرق والرحلات</option><option>التمثيل النيابي</option><option>البريد والبرق</option></select></label>
+      <label>الموضوع<select id="event-topic"><option value="">كل الموضوعات</option><option>الإدارة</option><option>العمران والمعابر</option><option>الذاكرة</option><option>الطرق والرحلات</option><option>التمثيل النيابي</option><option>البريد والبرق</option><option>معارض وذاكرة</option></select></label>
     </div>
     <p id="timeline-status" role="status" hidden></p>
     <div class="event-stream"><article class="event" id="event-zor-centre" data-places="deir"
@@ -204,6 +226,42 @@
 
     </ul>
     <button class="map-event" type="button" hidden>اعرض المواضع على الخريطة</button>
+  </article><article class="event" id="event-salihya-photo-exhibition" data-places="salihya-dura dura-europos"
+    data-start="2026.643" data-end="2026.643" data-periods="recent" data-axis="heritage" data-precision="month" data-period="recent" data-topic="معارض وذاكرة">
+    <p class="event-date">آب ٢٠٢٦، بحسب فريق المشروع · شهر</p>
+    <span>الحياة الاجتماعية والتراث الشعبي</span>
+    <h3>عرض صور حفريّات دورا أوروبوس في الصالحية</h3><nav class="org-links" aria-label="مسارات المؤسسات"><strong>مسارات المؤسسات</strong> <a href="institution-dura-exhibition-program.html">مشروع «وجوه من دورا أوروبوس»</a></nav><p>تصف هبة الخلف عرض صورٍ من تنقيبات دورا أوروبوس في الصالحية في آب ٢٠٢٦، ودعوة المجتمع إلى التعرّف على أصحاب الصور. تُقرأ الصور في موقع الجهة الناشرة.</p>
+    <p class="record-meta">الصالحية، قرب دورا أوروبوس · معارض وذاكرة</p>
+    <ul class="citations">
+      <li>تاريخ الشاهد · ٢٩ أيلول ٢٠٢٦، تاريخ نشر الشهادة<br><a href="source-birkbeck-salihya-exhibit.html">صور الحفريات في معرض الصالحية</a></li>
+      <li><a href="article-exhibiting-euphrates-memory.html">اقرأ المقال</a></li>
+
+    </ul>
+    <button class="map-event" type="button" hidden>اعرض المواضع على الخريطة</button>
+  </article><article class="event" id="event-deir-exhibition-report" data-places="deir"
+    data-start="2026.648" data-end="2026.648" data-periods="recent" data-axis="heritage" data-precision="day" data-period="recent" data-topic="معارض وذاكرة">
+    <p class="event-date"><time datetime="2026-08-25">٢٥ آب ٢٠٢٦، تاريخ نشر الخبر</time> · يوم محدد</p>
+    <span>الحياة الاجتماعية والتراث الشعبي</span>
+    <h3>نشر خبر معرض التراث في متحف دير الزور</h3><nav class="org-links" aria-label="مسارات المؤسسات"><strong>مسارات المؤسسات</strong> <a href="institution-national-museum-deir.html">المتحف الوطني بدير الزور</a></nav><p>يصف التقرير العرض ويعيّن المتحف مقرًّا له. يبقى تاريخ الافتتاح الفعلي بحاجة إلى برنامج المعرض.</p>
+    <p class="record-meta">المتحف الوطني بدير الزور · معارض وذاكرة</p>
+    <ul class="citations">
+      <li>تاريخ الشاهد · ٢٥ آب ٢٠٢٦، تاريخ النشر<br><a href="source-sana-heritage-exhibit.html">معرض للتراث في المتحف الوطني بدير الزور</a></li>
+      <li><a href="article-exhibiting-euphrates-memory.html">اقرأ المقال</a></li>
+      <li><a href="question-exhibition-catalogue.html">تابع التحقيق</a></li>
+    </ul>
+    <button class="map-event" type="button" hidden>اعرض المواضع على الخريطة</button>
+  </article><article class="event" id="event-dura-damascus-exhibition" data-places="damascus-museum"
+    data-start="2026.819" data-end="2026.819" data-periods="recent" data-axis="heritage" data-precision="day" data-period="recent" data-topic="معارض وذاكرة">
+    <p class="event-date"><time datetime="2026-10-26">٢٦ تشرين الأول ٢٠٢٦ بحسب تعليق الصورة</time> · يوم محدد</p>
+    <span>الحياة الاجتماعية والتراث الشعبي</span>
+    <h3>صور دورا أوروبوس في المتحف الوطني بدمشق</h3><nav class="org-links" aria-label="مسارات المؤسسات"><strong>مسارات المؤسسات</strong> <a href="institution-dura-exhibition-program.html">مشروع «وجوه من دورا أوروبوس»</a></nav><p>يؤرّخ تعليق الصورة المعرض في دمشق. نُشر الخبر في اليوم التالي بحسب رأس الصفحة.</p>
+    <p class="record-meta">المتحف الوطني بدمشق · معارض وذاكرة</p>
+    <ul class="citations">
+      <li>تاريخ الشاهد · ٢٧ تشرين الأول ٢٠٢٦، تاريخ النشر<br><a href="source-sana-dura-exhibit.html">معرض صور دورا أوروبوس في دمشق</a></li>
+      <li><a href="article-exhibiting-euphrates-memory.html">اقرأ المقال</a></li>
+
+    </ul>
+
   </article></div>
   </section></main>
   <footer class="shell site-footer">

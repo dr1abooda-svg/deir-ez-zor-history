@@ -160,5 +160,60 @@
     "article": "bell-telegraph",
     "question": "postal-registry",
     "precision": "day"
+  },
+  {
+    "id": "salihya-photo-exhibition",
+    "sort": 2026.643,
+    "date": "آب ٢٠٢٦، بحسب فريق المشروع",
+    "period": "recent",
+    "axis": "heritage",
+    "topic": "معارض وذاكرة",
+    "title": "عرض صور حفريّات دورا أوروبوس في الصالحية",
+    "description": "تصف هبة الخلف عرض صورٍ من تنقيبات دورا أوروبوس في الصالحية في آب ٢٠٢٦، ودعوة المجتمع إلى التعرّف على أصحاب الصور. تُقرأ الصور في موقع الجهة الناشرة.",
+    "places": [
+      "salihya-dura",
+      "dura-europos"
+    ],
+    "where": "الصالحية، قرب دورا أوروبوس",
+    "source": "birkbeck-salihya-exhibit",
+    "article": "exhibiting-euphrates-memory",
+    "precision": "month"
+  },
+  {
+    "id": "deir-exhibition-report",
+    "sort": 2026.648,
+    "iso": "2026-08-25",
+    "date": "٢٥ آب ٢٠٢٦، تاريخ نشر الخبر",
+    "period": "recent",
+    "axis": "heritage",
+    "topic": "معارض وذاكرة",
+    "title": "نشر خبر معرض التراث في متحف دير الزور",
+    "description": "يصف التقرير العرض ويعيّن المتحف مقرًّا له. يبقى تاريخ الافتتاح الفعلي بحاجة إلى برنامج المعرض.",
+    "places": [
+      "deir"
+    ],
+    "where": "المتحف الوطني بدير الزور",
+    "source": "sana-heritage-exhibit",
+    "article": "exhibiting-euphrates-memory",
+    "question": "exhibition-catalogue",
+    "precision": "day"
+  },
+  {
+    "id": "dura-damascus-exhibition",
+    "sort": 2026.819,
+    "iso": "2026-10-26",
+    "date": "٢٦ تشرين الأول ٢٠٢٦ بحسب تعليق الصورة",
+    "period": "recent",
+    "axis": "heritage",
+    "topic": "معارض وذاكرة",
+    "title": "صور دورا أوروبوس في المتحف الوطني بدمشق",
+    "description": "يؤرّخ تعليق الصورة المعرض في دمشق. نُشر الخبر في اليوم التالي بحسب رأس الصفحة.",
+    "places": [
+      "damascus-museum"
+    ],
+    "where": "المتحف الوطني بدمشق",
+    "source": "sana-dura-exhibit",
+    "article": "exhibiting-euphrates-memory",
+    "precision": "day"
   }
 ]

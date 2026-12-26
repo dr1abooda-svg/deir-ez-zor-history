@@ -233,7 +233,7 @@ function validateContent() {
     } else {
       assert.ok(Number.isFinite(place.lat) && Math.abs(place.lat) <= 90, place.id);
       assert.ok(Number.isFinite(place.lon) && Math.abs(place.lon) <= 180, place.id);
-      assert.ok(["www.openstreetmap.org","mapcarta.com","gertrudebell.ncl.ac.uk"].includes(new URL(place.reference).hostname), place.id);
+      assert.ok(["www.openstreetmap.org","mapcarta.com","gertrudebell.ncl.ac.uk","whc.unesco.org"].includes(new URL(place.reference).hostname), place.id);
     }
     validateReferences({ ...place, refs: place.sources });
     for (const id of place.articles) assert.ok(articles.some(item => item.id === id), id);
@@ -321,6 +321,7 @@ function page(path, title, description, body, { search = false, atlas = false, l
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="${html(description)}">
+  ${path === "index.html" ? '<meta name="google-site-verification" content="D7kgadDrrdnB3zpKI3mFbXgS_pk0qoxIMCq4gVQQ17U">' : ""}
   ${path === "contribute.html" ? '<meta http-equiv="Content-Security-Policy" content="form-action \'none\'; connect-src \'none\'">' : ""}
   <link rel="canonical" href="${canonical}">
   <link rel="icon" href="data:,">
@@ -886,12 +887,15 @@ page("contribute.html", "أعدّ مسوّدة مساهمة", "صحّح خبرً
     <label>نوع المساهمة<select name="kind"><option>تصحيح معلومة أو رابط</option><option>إضافة معلومة أو مرجع</option><option>تعليق</option><option>وصف صورة</option><option>وصف وثيقة</option></select></label>
     <label>العنوان <input name="title" required maxlength="180"></label>
     <label>نصّ المساهمة وموضع التصحيح <textarea name="body" rows="5" required maxlength="6000"></textarea></label>
-    <label>المكان أو التاريخ التقريبي <input name="where" maxlength="180"></label>
+    <label>المكان <input name="where" maxlength="180"></label>
+    <label>التاريخ أو الفترة التقريبية <input name="date" maxlength="100"></label>
+    <label>اسم المرجع والصفحة أو رقم القيد <input name="locator" maxlength="300"></label>
     <label>رابط المرجع <input name="reference" type="url" maxlength="500"></label>
     <label>وصف المرفق والجهة الحافظة <input name="material" maxlength="400"></label>
     <label>اسم النسبة (اختياري) <input name="credit" maxlength="180"></label>
     <label>وسيلة اتصال اختيارية <input name="contact" maxlength="180"></label>
     <fieldset><legend>أوجه الإذن عند تسليم المادّة</legend>
+      <p>اختر الإذن الذي تمنحه عند تسليم المادّة. يُراعى حقّ صاحب الصورة أو الوثيقة في عرضها.</p>
       <label><input name="permissions" type="checkbox" value="المراجعة الخاصة"> المراجعة الخاصة</label>
       <label><input name="permissions" type="checkbox" value="حفظ الأصل"> حفظ الأصل</label>
       <label><input name="permissions" type="checkbox" value="عرض ما أملك حقّ نشره بعد الاعتماد"> عرض ما أملك حقّ نشره بعد الاعتماد</label>
