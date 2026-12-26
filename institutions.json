@@ -620,5 +620,68 @@
       "thawra-futuwa-municipal-stadium-november-2024",
       "ultrasyria-futuwa-training-march-2025"
     ]
+  },
+  {
+    "id": "yusuf-al-azma-school-deir",
+    "title": "مدرسة يوسف العظمة",
+    "type": "مدرسة ابتدائيّة",
+    "summary": "ظهرت المدرسة في خبر انتخاب المعلّمين سنة ١٩٤٧ وفي خبر افتتاح غرفة مصادر سنة ٢٠٢٢. وتؤرّخ الرواية المحليّة إنشاءها بسنة ١٩٢٣.",
+    "places": [
+      "deir",
+      "yusuf-al-azma-school-place"
+    ],
+    "articles": [
+      "deir-yusuf-al-azma-school-in-three-witnesses",
+      "deir-teachers-committee-election-january-1947"
+    ],
+    "people": [],
+    "events": [
+      "deir-teachers-election-january-1947-event",
+      "deir-yusuf-azma-resource-room-2022-event"
+    ],
+    "docs": [
+      "khafaji-deir-schools-to-1930-ayyash-account",
+      "marifa-deir-primary-teacher-election-1947",
+      "furat-yusuf-azma-resource-room-2022"
+    ]
+  },
+  {
+    "id": "al-zahra-girls-school-deir",
+    "title": "مدرسة الزهراء للإناث",
+    "type": "مدرسة ابتدائيّة",
+    "summary": "سمّاها الخفاجي في نقله عن صوت الفرات، وقيّد إنشاءها بسنة ١٩٢٢. يُطلب سجلّ التأسيس لتعيين المبنى وتاريخ التسمية.",
+    "places": [
+      "deir",
+      "al-zahra-girls-school-place"
+    ],
+    "articles": [
+      "deir-al-zahra-girls-school-name-1922"
+    ],
+    "people": [],
+    "events": [],
+    "docs": [
+      "khafaji-deir-schools-to-1930-ayyash-account",
+      "aco-husri-syria-education-1944-primary"
+    ]
+  },
+  {
+    "id": "deir-primary-teaching-body",
+    "title": "هيئة التعليم الابتدائيّ في دير الزور",
+    "type": "هيئة مهنيّة",
+    "summary": "تورد مجلّة المعرفة اجتماع ممثّلي المدارس وانتخاب لجنة الهيئة في مدرسة يوسف العظمة في كانون الثاني ١٩٤٧.",
+    "places": [
+      "deir",
+      "yusuf-al-azma-school-place"
+    ],
+    "articles": [
+      "deir-teachers-committee-election-january-1947"
+    ],
+    "people": [],
+    "events": [
+      "deir-teachers-election-january-1947-event"
+    ],
+    "docs": [
+      "marifa-deir-primary-teacher-election-1947"
+    ]
   }
 ]

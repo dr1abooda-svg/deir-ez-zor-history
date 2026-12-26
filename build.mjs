@@ -95,6 +95,16 @@ const familyPath = id => id + ".html";
 const familyLink = id => `<a href="${familyPath(id)}">${html(byFamily.get(id).name)}</a>`;
 const familyLabels = {record:"ذكر في شاهد", note:"قراءة في المصدر", kin:"خبر قرابة", branch:"خبر فرع", journey:"رواية القدوم"};
 const filtersFamily = familyLabels;
+const familyEntryTypes = {
+  family: "أسرة",
+  branch: "فرع",
+  clan: "عشيرة",
+  label: "لقب",
+  nisba: "نسبة إلى موضع",
+  recordedName: "اسم في شاهد",
+};
+const familyType = family => family.entryType ?? "family";
+const familyTypeLabel = family => familyEntryTypes[familyType(family)];
 function familyTags(family) {
   return [...new Set(family.evidence.map(evidence => evidence.kind))];
 }
@@ -103,7 +113,7 @@ function familyText(evidence) {
 }
 function familyWords(family) {
   return [
-    family.name, ...family.variants, ...(family.lookupForms || []),
+    family.name, familyTypeLabel(family), ...family.variants, ...(family.lookupForms || []),
     ...family.evidence.flatMap(evidence => [
       evidence.info, evidence.detail, sourcesById.get(evidence.source).year,
       placesById.get(evidence.place)?.name,
@@ -126,9 +136,9 @@ function familyCard(f){
   }).join("");
   const key=surname(f.name).charAt(0);
   const related=f.articles.map(id=>`<a href="${articlePath(id)}">${html(byArticle.get(id).title)}</a>`);
-  return `<details class="family-row" id="${f.id}" data-tags="${familyTags(f).join(" ")}" data-letter="${html(key)}"
+  return `<details class="family-row" id="${f.id}" data-tags="${familyTags(f).join(" ")}" data-letter="${html(key)}" data-entry-type="${familyType(f)}"
     data-words="${html(familyWords(f).join(" "))}">
-    <summary><strong>${html(f.name)}</strong><span>${html(f.evidence.find(e=>e.kind==="journey")?.info || familyLabels[f.evidence.find(e=>["historic","harna","margin","note","parent","roll"].includes(e.kind))?.kind||f.evidence[0].kind])}</span></summary>
+    <summary><strong>${html(f.name)}</strong><span>${html(familyTypeLabel(f))}</span></summary>
     <div class="family-body">
       <a class="primary-link" href="${familyPath(f.id)}">اقرأ صفحة ${html(f.name)}</a>
       ${f.variants.length?`<p>صيغ للبحث · ${f.variants.map(html).join("، ")}</p>`:""}
@@ -146,7 +156,7 @@ const familyRecords=families.map(f=>{
   if(tags.includes("index")||tags.includes("oral")||tags.includes("blog")||tags.includes("alpha"))periods.add("recent");
   const head=familyResearch[f.id]?.find(note=>note.section==="history") || f.evidence.find(e=>e.kind==="note")||f.evidence.find(e=>e.kind==="journey")||f.evidence[0];
   return {path:familyPath(f.id),title:f.name,text:head.text || familyText(head),group:"العائلات",periods:[...periods],places:[...new Set(f.evidence.map(e => e.place).filter(Boolean))],
-    keywords:["آل "+f.name,"عائلة "+f.name,"أسرة "+f.name,...familyWords(f)].join("\n")};
+    keywords:[...(familyType(f) === "family" ? ["آل "+f.name,"عائلة "+f.name,"أسرة "+f.name] : []),...familyWords(f)].join("\n")};
 });
 
 function validateContent() {
@@ -187,6 +197,7 @@ function validateContent() {
   }
   for(const f of families){
     assert.ok(f.evidence.length && f.articles.every(id=>byArticle.has(id)), f.id);
+    assert.ok(Object.hasOwn(familyEntryTypes, familyType(f)), f.id);
     assert.ok(f.see.every(id=>byFamily.has(id)&&id!==f.id),f.id);
     if (f.lookupForms) {
       assert.ok(f.lookupForms.every(form=>typeof form==="string"&&form.trim()),f.id);
@@ -571,12 +582,13 @@ page("families.html","فهرس عائلات دير الزور","الأسماء �
   <div class="breadcrumbs"><a href="people.html">الأعلام والعائلات</a><span>معجم الأسماء</span></div>
   ${heading("عائلات دير الزور", "ابحث باللقب أو الفرع أو موطن القدوم. افتح الاسم لتجد الشواهد، وتتبّع صلاته كما ترويها المصادر.")}
   <div class="family-intro">
-    <section><h2>كيف نقرأ صلة الأسرة بالمدينة؟</h2><p>تُفتح الصفحة عند وجود شاهد يسمّي الأسرة ويبيّن صلتها بدير الزور. لكلّ خبر قراءة وسند ودرجة ثبوت.</p>
+    <section><h2>كيف نقرأ صلة الاسم بالمدينة؟</h2><p>تبيّن كلّ صفحة صفة الاسم في الشاهد وصلته بدير الزور. لكلّ خبر قراءة وسند ودرجة ثبوت.</p>
     <a href="method.html#family-documentation">درجات توثيق أخبار العائلات</a></section>
-    <section><h2>حصيلة الفحص</h2><p>${number(families.length)} صفحة أسرة في هذه النسخة.</p><a href="families-review.html">القراءات والشواهد</a></section>
+    <section><h2>حصيلة الفحص</h2><p>${number(families.length)} مدخلًا في هذه النسخة.</p><a href="families-review.html">القراءات والشواهد</a></section>
   </div>
   <div id="family-tools" hidden>
     <div class="family-fields"><label>الاسم أو الموطن أو تاريخ الذكر<input id="f-name" type="search" maxlength="100" autocomplete="off" placeholder="ابحث باسم مسنَد"></label>
+    <label>صفة المدخل<select id="f-entry-type"><option value="">كلّ المداخل</option>${Object.entries(familyEntryTypes).filter(([id])=>families.some(family=>familyType(family)===id)).map(([id,label])=>`<option value="${id}">${label}</option>`).join("")}</select></label>
     <label>نوع الشاهد<select id="f-kind"><option value="">كلّ الشواهد</option>${Object.entries(filtersFamily).map(([id,v])=>`<option value="${id}">${v}</option>`).join("")}</select></label>
     <button type="button" id="f-reset">عرض الجميع</button></div>
     <div id="f-letters" aria-label="أوائل الأسماء">${[...new Set(families.map(f=>surname(f.name).charAt(0)))].map(x=>`<button type="button" aria-pressed="false">${html(x)}</button>`).join("")}</div>
@@ -615,8 +627,9 @@ function renderFamilySection(family, id, title) {
     ${note.profile ? ` <a href="${entityPath(note.profile)}">بطاقة الشخصية</a>` : ""}
     ${note.relatedFamily ? ` · ${familyLink(note.relatedFamily)}` : ""}</p>
     ${note.assessment ? familyAssessment(note.assessment) : `<div class="proof">${citations(note.refs)}</div>`}</div>`).join("");
+  const gap = familyGaps[id] && ["family", "branch", "clan"].includes(familyType(family)) ? familyGaps[id] : "";
   return `<section id="${id}"><h2>${title}</h2>${references}${evidence}
-    ${!references && !evidence && familyGaps[id] ? `<p class="family-gap">${familyGaps[id]}</p>` : ""}</section>`;
+    ${!references && !evidence ? `<p class="family-gap">${gap || "تُعرض هنا الشواهد المتعلّقة بهذا الاسم عند توفّرها."}</p>` : ""}</section>`;
 }
 
 function familyAssessment({grade, witnesses, gap, question}) {
@@ -635,12 +648,12 @@ for (const family of families) {
   const indexLink = "families.html#" + family.id;
   const refs = [...new Set([...family.evidence.map(e => e.source), ...(familyResearch[family.id] || []).flatMap(n => n.refs)])];
   const periodNote = recorded
-    ? "قراءات للشواهد المتاحة وما يلزم للتحقق من تاريخ الاسم وفروعه وأماكن وروده."
+    ? "قراءات للشواهد المتاحة وما يلزم للتحقّق من تاريخ استعمال الاسم وأماكن وروده."
     : "مواضع ورود الاسم في القوائم والشواهد المتاحة.";
   page(familyPath(family.id), family.name + " · عائلات دير الزور", description, `
     <div class="breadcrumbs"><a href="families.html">عائلات دير الزور</a><span>${html(family.name)}</span></div>
     <header class="page-heading family-heading">
-      <p class="place-label">عائلات دير الزور</p>
+      <p class="place-label">${html(familyTypeLabel(family))}</p>
       <h1>${html(family.name)}</h1><p>${periodNote}</p>
       ${family.variants.length ? `<p>صيغ وردت في المراجع · ${family.variants.map(html).join("، ")}</p>` : ""}
       ${family.lookupForms?.length ? `<p>صيغ للمقارنة في البحث · ${family.lookupForms.map(html).join("، ")}</p>` : ""}
@@ -671,7 +684,8 @@ page("families-review.html", "حصيلة توثيق عائلات دير الزو
   ${heading("حصيلة توثيق عائلات دير الزور", "تُحصى الصفحات والقراءات والمصادر كلٌّ على حدة.")}
   <article class="reading">
     <dl class="source-facts">
-      <div><dt>صفحات الأسر</dt><dd>${number(families.length)}</dd></div>
+      <div><dt>مداخل الفهرس</dt><dd>${number(families.length)}</dd></div>
+      <div><dt>الأسر</dt><dd>${number(families.filter(family=>familyType(family)==="family").length)}</dd></div>
       <div><dt>القراءات المسندة</dt><dd>${number(familyReviewNotes.length)}</dd></div>
       <div><dt>بطاقات المصادر</dt><dd>${number(new Set(familyReviewNotes.flatMap(note => note.refs)).size)}</dd></div>
     </dl>

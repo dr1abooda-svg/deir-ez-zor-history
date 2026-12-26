@@ -223,7 +223,32 @@
       "deyr-rahba-ottoman-name-guide",
       "britannica-deir-town-and-sanjak",
       "muhammad-hilal-zor-court-and-report",
-      "zor-armenian-arrivals-telegram-1916"
+      "zor-armenian-arrivals-telegram-1916",
+      "deir-saib-family-name-and-documented-kin",
+      "deir-saib-al-jawl-newspaper-issue-records",
+      "deir-arfi-father-name-and-rashdiyah",
+      "deir-furati-name-in-print-and-biography",
+      "deir-furati-printed-poetry-1931-1959",
+      "deir-furati-awqaf-library-service-1949",
+      "deir-furati-gulistan-1961-1962",
+      "deir-hussein-azawi-azhari-teaching-label",
+      "deir-ahmad-jalal-saeed-sayyid-family",
+      "deir-jalal-sayyid-local-press-titles",
+      "deir-kharshan-name-as-clan-in-historical-sources",
+      "deir-jalal-sayyid-and-constituent-roll-1949",
+      "deir-government-school-zabadani-properties-1927",
+      "deir-primary-schools-finance-plan-late-1927",
+      "deir-primary-pupils-three-school-sectors-1944",
+      "deir-furat-kuttab-enrolment-in-husri-1944",
+      "deir-secondary-school-five-grades-1944",
+      "deir-ali-saib-manuscript-parts",
+      "deir-saad-saib-print-and-literary-congress",
+      "deir-yusuf-al-azma-school-in-three-witnesses",
+      "deir-teachers-committee-election-january-1947",
+      "deir-al-zahra-girls-school-name-1922",
+      "deir-fish-duty-finance-table-1928",
+      "deir-municipal-treasury-loan-february-1927",
+      "deir-sanjak-assessment-in-decree-641"
     ],
     "questions": [
       "identify-crossings",
@@ -293,7 +318,30 @@
       "deir-cinema-fouad-opening-day-2021",
       "deir-al-nour-first-licence-and-rooms",
       "deir-national-hospital-august-services-start",
-      "deir-memory-project-finding-aids"
+      "deir-memory-project-finding-aids",
+      "deir-saib-first-name-and-birth-record",
+      "deir-arfi-father-name-document",
+      "deir-saib-al-jawl-print-archive",
+      "deir-furati-birth-date-original",
+      "deir-awqaf-library-appointed-record",
+      "deir-azhari-teaching-ijaza",
+      "deir-furati-gulistan-catalogue-date",
+      "deir-sayyid-family-office-and-page",
+      "deir-kharshan-earlier-mention",
+      "deir-jalal-constituent-election-original",
+      "deir-al-thaqafa-student-voice-first-issue",
+      "deir-zabadani-stores-school-execution",
+      "deir-1928-primary-school-appropriation",
+      "deir-furat-kuttab-1944-numbers",
+      "deir-girls-complementary-class-register-1944",
+      "deir-saib-manuscript-shelfmarks",
+      "deir-saad-saib-congress-and-print-records",
+      "deir-yusuf-al-azma-school-opening-record",
+      "deir-teachers-committee-minutes-1947",
+      "deir-al-zahra-girls-school-founding-record",
+      "deir-finance-local-fish-contract",
+      "deir-municipal-treasury-loan-purpose-1927",
+      "deir-sanjak-assessment-ledgers-1927"
     ],
     "area": "city",
     "lat": 35.33117867,
@@ -701,7 +749,9 @@
       "deir-boukamal-river-and-steppe-town",
       "deir-boukamal-mardin-families-and-st-john",
       "deir-bukamal-sector-seven-irrigation-late-2022",
-      "deir-grain-receiving-centres-june-2026"
+      "deir-grain-receiving-centres-june-2026",
+      "deir-saib-family-name-and-documented-kin",
+      "deir-jalal-sayyid-and-constituent-roll-1949"
     ],
     "questions": [
       "deir-electricity-original-register",
@@ -709,7 +759,9 @@
       "deir-boukamal-road-segment-record",
       "deir-abu-kamal-church-mardin-documents",
       "deir-pastoral-seasonal-route-accounts",
-      "deir-sector-seven-actual-seasonal-area"
+      "deir-sector-seven-actual-seasonal-area",
+      "deir-saib-first-name-and-birth-record",
+      "deir-jalal-constituent-election-original"
     ]
   },
   {
@@ -865,13 +917,15 @@
       "deir-preparatory-school-in-government-works-1929",
       "deir-school-operations-habitat-2015",
       "deir-kleija-eid-and-kurban-workshop",
-      "deir-rashdiyah-water-fetching-photographs"
+      "deir-rashdiyah-water-fetching-photographs",
+      "deir-arfi-father-name-and-rashdiyah"
     ],
     "questions": [
       "old-deir-landing-coordinate",
       "deir-secondary-1910-1929-file",
       "deir-syriac-nd72-archive-id",
-      "deir-kurban-shop-licences"
+      "deir-kurban-shop-licences",
+      "deir-arfi-father-name-document"
     ],
     "area": "city",
     "lat": 35.33728,
@@ -1419,11 +1473,13 @@
     "articles": [
       "labiba-dakhil-teaching-and-mayadin",
       "deir-furat-school-building-chronology",
-      "deir-preparatory-school-in-government-works-1929"
+      "deir-preparatory-school-in-government-works-1929",
+      "deir-secondary-school-five-grades-1944"
     ],
     "questions": [
       "deir-secondary-1910-1929-file",
-      "deir-twenties-school-reopening-files"
+      "deir-twenties-school-reopening-files",
+      "deir-girls-complementary-class-register-1944"
     ],
     "area": "city",
     "lat": null,
@@ -1453,11 +1509,13 @@
       "deir-hamidi-mosque-dated-witnesses",
       "deir-mingana-worship-postcards",
       "deir-hamidi-annex-rehabilitation-2026",
-      "deir-clark-market-and-serail-postcards"
+      "deir-clark-market-and-serail-postcards",
+      "deir-hussein-azawi-azhari-teaching-label"
     ],
     "questions": [
       "deir-hamidi-building-dates",
-      "deir-clark-bazaar-postcard-reverse"
+      "deir-clark-bazaar-postcard-reverse",
+      "deir-azhari-teaching-ijaza"
     ]
   },
   {
@@ -1505,11 +1563,13 @@
     "articles": [
       "deir-rawi-takiyya-teaching-and-foundation",
       "deir-mingana-worship-postcards",
-      "deir-habiyya-and-eid-courtyards"
+      "deir-habiyya-and-eid-courtyards",
+      "deir-hussein-azawi-azhari-teaching-label"
     ],
     "questions": [
       "deir-rawi-waqf-and-care-records",
-      "deir-fattouri-family-records"
+      "deir-fattouri-family-records",
+      "deir-azhari-teaching-ijaza"
     ]
   },
   {
@@ -1786,10 +1846,12 @@
       "deir-areesha-refuge-and-flood-2018",
       "deir-hasakeh-khabur-bridge-trade-1926",
       "deir-khabur-two-road-corridors-1980s",
-      "deir-herams-health-services-2018-and-2024"
+      "deir-herams-health-services-2018-and-2024",
+      "deir-saib-family-name-and-documented-kin"
     ],
     "questions": [
-      "deir-hasakeh-1926-bridge-record"
+      "deir-hasakeh-1926-bridge-record",
+      "deir-saib-first-name-and-birth-record"
     ]
   },
   {
@@ -2063,5 +2125,57 @@
       "deir-mahkan-ashara-emergency-care-2025"
     ],
     "questions": []
+  },
+  {
+    "id": "yusuf-al-azma-school-place",
+    "name": "مدرسة يوسف العظمة",
+    "aliases": [
+      "مدرسة يوسف العظمة الابتدائيّة",
+      "يوسف العظمة"
+    ],
+    "kind": "مدرسة",
+    "description": "سمّت مجلّة المعرفة المدرسة مقرًّا لاجتماع معلّمي الدير سنة ١٩٤٧. ووصف الخفاجي موقعها خلف الجامع الحميديّ.",
+    "precision": "على مستوى المدرسة ومحيط الجامع الحميديّ في الوصف المنشور.",
+    "area": "city",
+    "lat": null,
+    "lon": null,
+    "reference": null,
+    "sources": [
+      "marifa-deir-primary-teacher-election-1947",
+      "khafaji-ottoman-schools-deir",
+      "furat-yusuf-azma-resource-room-2022"
+    ],
+    "articles": [
+      "deir-yusuf-al-azma-school-in-three-witnesses",
+      "deir-teachers-committee-election-january-1947"
+    ],
+    "questions": [
+      "deir-yusuf-al-azma-school-opening-record",
+      "deir-teachers-committee-minutes-1947"
+    ]
+  },
+  {
+    "id": "al-zahra-girls-school-place",
+    "name": "مدرسة الزهراء للإناث",
+    "aliases": [
+      "مدرسة الزهراء",
+      "مدرسة الزهراء الابتدائيّة"
+    ],
+    "kind": "مدرسة",
+    "description": "يرد اسم المدرسة في نقل الخفاجي عن صحافة الدير، مع تأريخ الإنشاء بسنة ١٩٢٢.",
+    "precision": "على مستوى مدينة دير الزور في الرواية. عنوان المبنى قيد البحث.",
+    "area": "city",
+    "lat": null,
+    "lon": null,
+    "reference": null,
+    "sources": [
+      "khafaji-deir-schools-to-1930-ayyash-account"
+    ],
+    "articles": [
+      "deir-al-zahra-girls-school-name-1922"
+    ],
+    "questions": [
+      "deir-al-zahra-girls-school-founding-record"
+    ]
   }
 ]

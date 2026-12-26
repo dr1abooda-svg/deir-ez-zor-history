@@ -243,7 +243,7 @@ summary { cursor: pointer; }
 .family-help summary{padding-block:.55rem}
 .family-help p{overflow-wrap:anywhere;line-height:2.15}
 #family-tools{background:var(--dark);color:white;padding:1rem 1.2rem;margin:1.6rem auto 1rem}
-.family-fields{grid-template-columns:1.4fr 1fr auto;align-items:end}
+.family-fields{grid-template-columns:1.4fr 1fr 1fr auto;align-items:end}
 .family-fields label{min-width:0}
 .family-fields input,.family-fields select,#family-tools button{font:inherit;border:1px solid var(--rule);border-radius:4px;color:var(--ink);background:var(--surface);min-height:44px}
 .family-fields input,.family-fields select{display:block;inline-size:100%;padding:.4rem .65rem}

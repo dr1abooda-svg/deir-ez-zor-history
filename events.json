@@ -1478,5 +1478,114 @@
     "axis": "recent",
     "topic": "الكتاب والنشر",
     "iso": "2026-12-20"
+  },
+  {
+    "id": "deir-finance-zabadani-school-memo-1927-event",
+    "title": "مراسلة الماليّة بشأن مبنى مدرسة في الدير",
+    "date": "١٠ آذار ١٩٢٧",
+    "sort": 1927.186,
+    "precision": "day",
+    "iso": "1927-03-10",
+    "source": "aco-syrian-finance-report-deir-schools-1928",
+    "article": "deir-government-school-zabadani-properties-1927",
+    "places": [
+      "deir"
+    ],
+    "where": "دير الزور، المدينة المقترحة للمدرسة",
+    "description": "اقترحت المراسلة تمويل مدرسة في الدير من بيع أملاك حكوميّة في الزبداني.",
+    "period": "modern",
+    "axis": "institutions",
+    "topic": "تمويل مدارس المدينة"
+  },
+  {
+    "id": "deir-finance-november-schools-1927-event",
+    "title": "مراسلة بشأن اعتمادات المدارس الابتدائيّة في الدير",
+    "date": "٢٠ تشرين الثاني ١٩٢٧",
+    "sort": 1927.885,
+    "precision": "day",
+    "iso": "1927-11-20",
+    "source": "aco-syrian-finance-report-deir-schools-1928",
+    "article": "deir-primary-schools-finance-plan-late-1927",
+    "places": [
+      "deir"
+    ],
+    "where": "دير الزور",
+    "description": "بحثت مراسلة الماليّة مقترح اعتمادات الأبنية للتعليم الابتدائيّ.",
+    "period": "modern",
+    "axis": "institutions",
+    "topic": "تمويل مدارس المدينة"
+  },
+  {
+    "id": "deir-municipal-treasury-loan-1927-event",
+    "title": "قيد قرض خزينة لبلديّة الدير",
+    "date": "شباط ١٩٢٧",
+    "sort": 1927.085,
+    "precision": "month",
+    "source": "aco-finance-deir-municipal-advance-1927",
+    "article": "deir-municipal-treasury-loan-february-1927",
+    "places": [
+      "deir"
+    ],
+    "where": "بلديّة دير الزور",
+    "description": "قيّد تقرير الماليّة مبلغ ألفي ليرة ذهبيّة باسم بلديّة الدير.",
+    "period": "modern",
+    "axis": "institutions",
+    "topic": "قروض البلديّة"
+  },
+  {
+    "id": "deir-assessment-july-1927-decree-event",
+    "title": "قرار التربيع الذي أبقى تخمينات سنجق الدير",
+    "date": "١٥ تمّوز ١٩٢٧",
+    "sort": 1927.534,
+    "precision": "day",
+    "iso": "1927-07-15",
+    "source": "aco-finance-deir-assessment-decree-641",
+    "article": "deir-sanjak-assessment-in-decree-641",
+    "places": [
+      "deir"
+    ],
+    "where": "سنجق دير الزور، نطاق البند الثالث",
+    "description": "أبقى البند الثالث من القرار رقم ٦٤١ آخر تخمينات السنجق وأملاك الدولة.",
+    "period": "modern",
+    "axis": "institutions",
+    "topic": "التخمينات الماليّة"
+  },
+  {
+    "id": "deir-teachers-election-january-1947-event",
+    "title": "انتخاب لجنة هيئة التعليم الابتدائيّ في دير الزور",
+    "date": "١٥ كانون الثاني ١٩٤٧",
+    "sort": 1947.038,
+    "precision": "day",
+    "iso": "1947-01-15",
+    "source": "marifa-deir-primary-teacher-election-1947",
+    "article": "deir-teachers-committee-election-january-1947",
+    "places": [
+      "deir",
+      "yusuf-al-azma-school-place"
+    ],
+    "where": "مدرسة يوسف العظمة",
+    "description": "اجتمع ممثّلو المدارس الابتدائيّة وانتخبوا اللجنة في اقتراع سرّيّ بحسب مجلّة المعرفة.",
+    "period": "modern",
+    "axis": "institutions",
+    "topic": "الهيئات المهنيّة في التعليم"
+  },
+  {
+    "id": "deir-yusuf-azma-resource-room-2022-event",
+    "title": "خبر افتتاح غرفة مصادر في مدرسة يوسف العظمة",
+    "date": "٦ تشرين الثاني ٢٠٢٢",
+    "sort": 2022.847,
+    "precision": "day",
+    "iso": "2022-11-06",
+    "source": "furat-yusuf-azma-resource-room-2022",
+    "article": "deir-yusuf-al-azma-school-in-three-witnesses",
+    "places": [
+      "deir",
+      "yusuf-al-azma-school-place"
+    ],
+    "where": "مدرسة يوسف العظمة",
+    "description": "نشرت الفرات خبر تجهيز غرفة مصادر تعليميّة لدعم دمج الأطفال ذوي الإعاقة.",
+    "period": "recent",
+    "axis": "institutions",
+    "topic": "الخدمات المدرسيّة"
   }
 ]

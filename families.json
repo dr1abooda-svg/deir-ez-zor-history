@@ -314,7 +314,8 @@
         "info": "يذكر التقرير محلّ قربون لصنع الكليجة في دير الزور ويصف انتقاله لاحقًا.",
         "place": "deir"
       }
-    ]
+    ],
+    "entryType": "recordedName"
   },
   {
     "id": "family-jarjees-boukamal",
@@ -359,6 +360,246 @@
         "source": "eoh-bukamal-mardin-and-parish",
         "info": "تنسب الرواية أصل الأسرة إلى ماردين من غير تأريخ محدّد للقدوم.",
         "place": "mardin-city"
+      }
+    ]
+  },
+  {
+    "id": "family-saib-deir",
+    "name": "صائب",
+    "variants": [
+      "آل صائب",
+      "أسرة صائب"
+    ],
+    "articles": [
+      "deir-saib-family-name-and-documented-kin",
+      "deir-saib-al-jawl-newspaper-issue-records",
+      "deir-ali-saib-manuscript-parts",
+      "deir-saad-saib-print-and-literary-congress"
+    ],
+    "see": [],
+    "evidence": [
+      {
+        "kind": "record",
+        "source": "aco-adham-jundi-deir-biographies-1958",
+        "info": "يعيّن كتاب أدهم الجندي سعد صائب ولدًا لعليّ في ترجمة منشورة سنة ١٩٥٨.",
+        "place": "deir"
+      },
+      {
+        "kind": "note",
+        "source": "feneks-saib-family-account-2022",
+        "info": "تربط رواية منشورة اسم صائب بعليّ بك الفرحان في أواخر العهد العثمانيّ.",
+        "place": "deir"
+      }
+    ],
+    "lookupForms": [
+      "علي صائب بن فرحان الشيخ موسى",
+      "علي بك الفرحان"
+    ],
+    "entryType": "family"
+  },
+  {
+    "id": "family-arfi-deir",
+    "name": "العرفي",
+    "variants": [
+      "آل العرفي",
+      "أسرة العرفي"
+    ],
+    "articles": [
+      "deir-arfi-father-name-and-rashdiyah",
+      "said-arfi-weaving-schools-and-academy",
+      "arfi-euphrates-club-lecture-1931"
+    ],
+    "see": [],
+    "evidence": [
+      {
+        "kind": "record",
+        "source": "aco-arfi-club-lecture-deir-1931",
+        "info": "يسمّي المطبوع محمّد سعيد العرفي في نصّ محاضرته بنادي الفرات في ١٤ أيلول ١٩٣١.",
+        "place": "deir"
+      },
+      {
+        "kind": "note",
+        "source": "arab-ency-said-arfi",
+        "info": "تضع الموسوعة مولده في الرشديّة، وتصف عمله بالنسيج في نشأته.",
+        "place": "rashdiyah"
+      }
+    ],
+    "entryType": "family"
+  },
+  {
+    "id": "family-al-furati-pen-name",
+    "entryType": "label",
+    "name": "الفراتي",
+    "variants": [
+      "محمّد الفراتي",
+      null
+    ],
+    "lookupForms": [
+      "محمد بن عطا الله بن محمود عبود"
+    ],
+    "articles": [
+      "deir-furati-name-in-print-and-biography",
+      "deir-furati-printed-poetry-1931-1959",
+      "deir-furati-gulistan-1961-1962",
+      "deir-furati-awqaf-library-service-1949"
+    ],
+    "see": [],
+    "evidence": [
+      {
+        "kind": "record",
+        "source": "aco-furati-diwan-salimiyah-deir-1958",
+        "info": "يطبع الديوان باسم محمّد الفراتي في الجزء الأوّل من طبعته الثانية.",
+        "place": "deir"
+      },
+      {
+        "kind": "note",
+        "source": "thawra-muhammad-furati-complete-works",
+        "info": "يستعمل عرض الأعمال الكاملة اسم «الفراتي» لقبًا أدبيًّا في ترجمة محمّد بن عطا الله.",
+        "place": "deir"
+      }
+    ]
+  },
+  {
+    "id": "family-al-azhari-label",
+    "entryType": "label",
+    "name": "الأزهريّ",
+    "variants": [
+      "حسين الأزهري",
+      "حسين العزّاوي البغدادي الأزهري"
+    ],
+    "articles": [
+      "deir-hussein-azawi-azhari-teaching-label"
+    ],
+    "see": [],
+    "evidence": [
+      {
+        "kind": "record",
+        "source": "yusuf-azawi-ijazat-bibliography-2025",
+        "info": "يظهر اللقب في فهرسة «عمدة الإجازات في وادي الفرات» مقرونًا باسم حسين العزّاويّ.",
+        "place": "deir"
+      },
+      {
+        "kind": "note",
+        "source": "islamicsham-azhari-diri-education",
+        "info": "تذكر الترجمة الجامع الحميديّ وتكيّة الراوي في سياق تدريسه في الدير.",
+        "place": "hamidi-mosque-place"
+      }
+    ]
+  },
+  {
+    "id": "family-al-sayyid-deir",
+    "entryType": "family",
+    "name": "السيّد",
+    "variants": [
+      "آل السيّد",
+      "آل السيد"
+    ],
+    "articles": [
+      "deir-ahmad-jalal-saeed-sayyid-family",
+      "deir-jalal-sayyid-local-press-titles",
+      "deir-jalal-sayyid-and-constituent-roll-1949"
+    ],
+    "see": [
+      "family-al-kharshan-name"
+    ],
+    "evidence": [
+      {
+        "kind": "record",
+        "source": "arabiansforum-hamad-jalal-sayyid-upbringing",
+        "info": "تذكر رواية النشأة أحمد والدًا لجلال، وترد تسمية شقيقه سعيد في نقل عن مذكّراته.",
+        "place": "deir"
+      },
+      {
+        "kind": "note",
+        "source": "baz-deir-al-sayyid-family-article",
+        "info": "تسمّي الرواية أحمد أفندي السيّد بين أعلام الأسرة وتذكر جلالًا وسعيدًا في خبر أبنائه.",
+        "place": "deir"
+      }
+    ]
+  },
+  {
+    "id": "family-al-kharshan-name",
+    "entryType": "clan",
+    "name": "الخرشان",
+    "variants": [
+      "عشيرة الخرشان"
+    ],
+    "articles": [
+      "deir-kharshan-name-as-clan-in-historical-sources",
+      "deir-ahmad-jalal-saeed-sayyid-family"
+    ],
+    "see": [
+      "family-al-sayyid-deir"
+    ],
+    "evidence": [
+      {
+        "kind": "record",
+        "source": "syrmh-deir-rulers-kharshan-1861",
+        "info": "ترد صيغة «عشيرة الخرشان» في خبر منديل الأسعد الذي وضعه السرد المحلّي تحت سنة ١٨٦١.",
+        "place": "deir"
+      },
+      {
+        "kind": "note",
+        "source": "harmoon-kharshan-deir-historical-name",
+        "info": "تورد الدراسة روايات عن حضور الخرشان في دير الزور وتطلب فحصها قبل تحديد زمن بدء الإقامة.",
+        "place": "deir"
+      }
+    ]
+  },
+  {
+    "id": "family-al-dandal-boukamal",
+    "entryType": "branch",
+    "name": "الدندل",
+    "variants": [
+      "آل الدندل"
+    ],
+    "articles": [
+      "deir-jalal-sayyid-and-constituent-roll-1949"
+    ],
+    "see": [],
+    "evidence": [
+      {
+        "kind": "branch",
+        "source": "orient-dandal-historical-branch-description",
+        "info": "تضع الإفادة المنشورة اسم الدندل ضمن فروع العسّاف في عرضها عن البوكمال.",
+        "place": "abu-kamal"
+      },
+      {
+        "kind": "record",
+        "source": "dandashli-jalal-sayyid-interview",
+        "info": "يسمّي جلال السيّد دحّام الدندل عن قضاء البوكمال في نصّ المقابلة المنشور.",
+        "place": "abu-kamal"
+      }
+    ]
+  },
+  {
+    "id": "family-al-aani-nisba",
+    "entryType": "nisba",
+    "name": "العانيّ",
+    "variants": [
+      "العاني"
+    ],
+    "lookupForms": [
+      "عبد القادر ملا حويش",
+      "ملّا حويش العاني"
+    ],
+    "articles": [
+      "mulla-huwaysh-court-and-teaching",
+      "mulla-huwaysh-bayan-al-maani-print-history"
+    ],
+    "see": [],
+    "evidence": [
+      {
+        "kind": "record",
+        "source": "fadl-abbas-mulla-huwaysh-studies",
+        "info": "تذكر ترجمة ملّا حويش مولده في عانة، وتروي خدمته في محكمة الدير.",
+        "place": "deir"
+      },
+      {
+        "kind": "note",
+        "source": "quranpedia-bayan-maani-index",
+        "info": "يظهر الاسم المؤلّف متّصلًا بكتاب «بيان المعاني» في فهرسه.",
+        "place": "deir"
       }
     ]
   }

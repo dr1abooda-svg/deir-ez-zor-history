@@ -498,5 +498,35 @@
     "path": "article-deir-dura-linked-open-data-archive.html#section-linking",
     "keywords": "رقمنة أرشيف لقى معرّف",
     "category": "مصطلحات الوثائق والإحصاء"
+  },
+  {
+    "id": "deir-nisba-term",
+    "term": "النسبة",
+    "display": "النِّسْبَةُ",
+    "definition": "صيغة في الاسم تعزو صاحبها إلى مكان أو جماعة أو عمل أو معنى آخر يعيّنه السياق.",
+    "example": "يبحث مدخل العانيّ استعمال النسبة إلى عانة في أسماء مرتبطة بالدير والفرات.",
+    "path": "family-al-aani-nisba.html",
+    "keywords": "نسبة لقب العاني عانة",
+    "category": "مصطلحات الوثائق والإحصاء"
+  },
+  {
+    "id": "deir-iltizam-term",
+    "term": "التلزيم",
+    "display": "التَّلْزِيمُ",
+    "definition": "إحالة جباية رسم أو إيراد على متعاقد لمدّة وشروط معيّنتين، بحسب وصف الوثيقة.",
+    "example": "شرح تقرير الماليّة طريقة تلزيم رسم السمك في المواضع التي جُبي فيها.",
+    "path": "article-deir-fish-duty-finance-table-1928.html#section-collection",
+    "keywords": "جباية إيراد ماليّة عقد مزايدة",
+    "category": "مصطلحات الوثائق والإحصاء"
+  },
+  {
+    "id": "deir-takhmin-term",
+    "term": "التخمين",
+    "display": "التَّخْمِينُ",
+    "definition": "تقدير ماليّ تعتمد عليه جهة الإدارة في تعيين وعاء التزام أو رسم وفق ما يبيّنه السجلّ.",
+    "example": "قضى قرار التربيع بإبقاء آخر تخمينات سنجق دير الزور وأملاك الدولة.",
+    "path": "article-deir-sanjak-assessment-in-decree-641.html#section-provision",
+    "keywords": "تقدير تربيع ماليّة ضرائب",
+    "category": "مصطلحات الوثائق والإحصاء"
   }
 ]

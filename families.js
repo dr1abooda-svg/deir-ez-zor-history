@@ -4,9 +4,9 @@
   const fold = s => s.normalize("NFKC").replace(/[ـً-ٰٟ]/g,"").replace(/[إأآٱ]/g,"ا")
     .replace(/ى/g,"ي").replace(/ة/g,"ه").replace(/[٠-٩۰-۹]/g,c=>c.charCodeAt(0)%16)
     .replace(/(^|\s)(?:عائله|اسره|ال)(?=\s)/g," ").replace(/\s+/g," ").trim();
-  const input = get("f-name"), selector = get("f-kind");
+  const input = get("f-name"), selector = get("f-kind"), entryType = get("f-entry-type");
   const entries = Array.from(document.querySelectorAll(".family-row"), el => ({
-    el, words:fold(el.dataset.words), tags:el.dataset.tags.split(" "), letter:el.dataset.letter
+    el, words:fold(el.dataset.words), tags:el.dataset.tags.split(" "), letter:el.dataset.letter, entryType:el.dataset.entryType
   }));
   let letter = "";
   const alphabet = [...get("f-letters").querySelectorAll("button")];
@@ -16,6 +16,7 @@
     const terms=fold(input.value).split(" ").filter(Boolean);
     for(const r of entries){
       r.el.hidden=Boolean((selector.value && !r.tags.includes(selector.value)) ||
+        (entryType.value && entryType.value!==r.entryType) ||
         (letter && letter!==r.letter) || terms.some(t=>!r.words.includes(t)));
       if(!r.el.hidden) count++;
     }
@@ -24,7 +25,7 @@
       : "لا توجد مطابقة. أزل المرشّحات أو جرّب اسمًا أقصر.";
   };
   function reset(){
-    input.value=""; selector.value=""; letter=""; filter();
+    input.value=""; selector.value=""; entryType.value=""; letter=""; filter();
   }
   function reveal(){
     const target=get(location.hash.slice(1));
@@ -48,6 +49,7 @@
   };
   input.oninput=filter;
   selector.onchange=filter;
+  entryType.onchange=filter;
   get("family-tools").hidden=false;
   addEventListener("hashchange",reveal);
   addEventListener("pageshow",()=>{filter();reveal()});

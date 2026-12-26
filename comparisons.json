@@ -678,5 +678,80 @@
     },
     "synthesis": "يظلّ قياس النتيجة مرتبطًا بسجلّ الإنجاز وتغطية الأحياء.",
     "followup": "deir-city-waste-transfer-completion"
+  },
+  {
+    "id": "deir-saib-part-count-comparison",
+    "title": "عدد أوعية معجم الصائب في فهرسين",
+    "question": "كيف وُصف حجم المخطوط في التراجم الببليوغرافيّة؟",
+    "left": {
+      "source": "aco-kahala-ali-saib-work-list",
+      "finding": "عدّ كحّالة أحد عشر مجلّدًا في الترجمة التي أخذها عن سعد صائب."
+    },
+    "right": {
+      "source": "mohammadkhair-ali-saib-manuscripts",
+      "finding": "نقل محمّد خير رمضان يوسف عن مروان العطيّة أنّه يقع في اثني عشر مجلّدًا."
+    },
+    "synthesis": "يسمح فهرس الحفظ المؤرّخ بمقابلة عدد الأجزاء بعدد الأوعية المجلّدة.",
+    "followup": "deir-saib-manuscript-shelfmarks"
+  },
+  {
+    "id": "deir-furati-gulistan-date-comparison",
+    "title": "تاريخ «كلستان» في صفحة العنوان والفهرس",
+    "question": "أيّ تاريخ يحمل كلّ قيد؟",
+    "left": {
+      "source": "aco-furati-gulistan-title-1962",
+      "finding": "تحمل صفحة العنوان للنسخة المصوّرة سنة ١٩٦٢."
+    },
+    "right": {
+      "source": "cinii-furati-gulistan-catalogue",
+      "finding": "يورد الفهرس بيانات نشر تتضمّن سنة ١٩٦١."
+    },
+    "synthesis": "تُفهرس النسخة المصوّرة وفق تاريخ صفحتها، وتُطلب نسخة القيد الآخر لتعيين علاقتها بها.",
+    "followup": "deir-furati-gulistan-catalogue-date"
+  },
+  {
+    "id": "deir-arfi-father-sources-comparison",
+    "title": "اسم والد العرفي في ترجمتين",
+    "question": "ما صيغتا اسم الأب في التراجم؟",
+    "left": {
+      "source": "aco-adham-jundi-deir-biographies-1958",
+      "finding": "ورد اسم الحاجّ محمّد في مطلع ترجمة محمّد سعيد العرفي."
+    },
+    "right": {
+      "source": "arab-ency-said-arfi",
+      "finding": "تورد الموسوعة العربيّة صيغة أحمد في اسم الأب."
+    },
+    "synthesis": "تُحفظ الصيغتان باسم مصدر كلّ منهما حتّى مقابلة قيد شخصيّ أو وثيقة معاصرة.",
+    "followup": "deir-arfi-father-name-document"
+  },
+  {
+    "id": "deir-treasury-water-loans-comparison",
+    "title": "قرض بلديّة الدير وقرار تمويل المياه",
+    "question": "ماذا يبيّن قيد شباط ١٩٢٧ وقرار تشرين الأوّل ١٩٢٨؟",
+    "left": {
+      "source": "aco-finance-deir-municipal-advance-1927",
+      "finding": "قيّد الجدول قرض خزينة بألفي ليرة ذهبيّة باسم البلديّة."
+    },
+    "right": {
+      "source": "deir-municipal-water-loan-1928",
+      "finding": "عيّن القرار غرض القرض بمشروع مياه دير الزور."
+    },
+    "synthesis": "يظلّ تعيين وجه صرف قرض شباط رهن العثور على عقده أو محضر البلديّة.",
+    "followup": "deir-municipal-treasury-loan-purpose-1927"
+  },
+  {
+    "id": "deir-yusuf-school-founding-use-comparison",
+    "title": "تاريخ الإنشاء واسم مدرسة يوسف العظمة في الشواهد",
+    "question": "ماذا نعرف عن المدرسة من رواية التأسيس ومن خبر الاقتراع؟",
+    "left": {
+      "source": "khafaji-deir-schools-to-1930-ayyash-account",
+      "finding": "نقل الخفاجي تاريخ تأسيس المدرسة في سنة ١٩٢٣ عن العدد ٢٠٠ من صوت الفرات."
+    },
+    "right": {
+      "source": "marifa-deir-primary-teacher-election-1947",
+      "finding": "أثبت الخبر المعاصر استعمال اسم المدرسة وموقعها من اجتماع المعلّمين في ١٩٤٧."
+    },
+    "synthesis": "يُقرأ كلّ تاريخ بحسب ما يثبته شاهده، ويُطلب قيد المعارف لتعزيز تاريخ التأسيس.",
+    "followup": "deir-yusuf-al-azma-school-opening-record"
   }
 ]

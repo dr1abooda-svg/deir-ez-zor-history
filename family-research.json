@@ -608,5 +608,326 @@
         "question": "deir-abu-kamal-church-mardin-documents"
       }
     }
+  ],
+  "family-saib-deir": [
+    {
+      "id": "ali-saad-kin-in-biographies",
+      "section": "history",
+      "text": "يسمّي الجندي سعدًا ولدًا لعليّ، ويوافقه عرض ترجمة سعد المنشورة في بيان الأبوة.",
+      "refs": [
+        "aco-adham-jundi-deir-biographies-1958",
+        "thawra-saad-saib-book-review"
+      ],
+      "assessment": {
+        "grade": "corroborated",
+        "witnesses": [
+          {
+            "source": "aco-adham-jundi-deir-biographies-1958",
+            "type": "text",
+            "locator": "ص ٣١، فقرة ولده سعد صائب"
+          },
+          {
+            "source": "thawra-saad-saib-book-review",
+            "type": "text",
+            "locator": "فقرة المولد والنشأة"
+          }
+        ],
+        "gap": "تبقى سنة المولد في شاهدين مختلفين وتُطلب وثيقة مدنيّة مؤرّخة.",
+        "question": "deir-saib-first-name-and-birth-record"
+      }
+    },
+    {
+      "id": "saib-name-in-local-account",
+      "section": "origins",
+      "text": "تذكر رواية عبد العزيز الأحمد بك صيغة عليّ بك الفرحان عند حديثها عن أصل اسم صائب.",
+      "refs": [
+        "feneks-saib-family-account-2022"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "feneks-saib-family-account-2022",
+            "type": "text",
+            "locator": "فقرة صيغ اسم عليّ وأصل اللقب"
+          }
+        ],
+        "gap": "يُطلب قيد عثمانيّ لتعيين رسم الاسم وصفته في ذلك الزمن.",
+        "question": "deir-saib-first-name-and-birth-record"
+      }
+    },
+    {
+      "id": "manuscript-parts",
+      "section": "people",
+      "text": "وُصف معجم عليّ صائب في أحد عشر جزءًا عند الجندي، ونقل محمّد خير رمضان يوسف وصفه في اثني عشر مجلّدًا عن مروان العطيّة.",
+      "refs": [
+        "aco-adham-jundi-deir-biographies-1958",
+        "mohammadkhair-ali-saib-manuscripts"
+      ],
+      "assessment": {
+        "grade": "conflicting",
+        "witnesses": [
+          {
+            "source": "aco-adham-jundi-deir-biographies-1958",
+            "type": "text",
+            "locator": "ج ٢، ص ٣٠، مؤلّفات عليّ صائب"
+          },
+          {
+            "source": "mohammadkhair-ali-saib-manuscripts",
+            "type": "text",
+            "locator": "ج ٤، ص ٦١٥، قيد معجم الصائب"
+          }
+        ],
+        "gap": "تُقابل وحدات التجليد بالأجزاء عند العثور على فهرس الحفظ.",
+        "question": "deir-saib-manuscript-shelfmarks"
+      }
+    }
+  ],
+  "family-arfi-deir": [
+    {
+      "id": "arfi-father-in-two-biographies",
+      "section": "history",
+      "text": "يسمّي الجندي الوالد بالحاج محمّد، وتقدّم الموسوعة اسم أحمد في صدر الترجمة.",
+      "refs": [
+        "aco-adham-jundi-deir-biographies-1958",
+        "arab-ency-said-arfi"
+      ],
+      "assessment": {
+        "grade": "conflicting",
+        "witnesses": [
+          {
+            "source": "aco-adham-jundi-deir-biographies-1958",
+            "type": "text",
+            "locator": "ص ٣١، فقرة مولده ونشأته"
+          },
+          {
+            "source": "arab-ency-said-arfi",
+            "type": "text",
+            "locator": "مطلع الترجمة في المجلّد الثالث عشر"
+          }
+        ],
+        "gap": "يُطلب قيد مؤرّخ أو إجازة بخطّ صاحبها تنصّ على الاسم المتسلسل.",
+        "question": "deir-arfi-father-name-document"
+      }
+    },
+    {
+      "id": "arfi-lecture-and-rashdiya",
+      "section": "places",
+      "text": "يثبت مطبوع ١٩٣٤ محاضرة العرفي في مدينة دير الزور، وتربط الموسوعة نشأته بالرشديّة.",
+      "refs": [
+        "aco-arfi-club-lecture-deir-1931",
+        "arab-ency-said-arfi"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "aco-arfi-club-lecture-deir-1931",
+            "type": "text",
+            "locator": "العنوان الداخليّ والتاريخ ١٤ أيلول ١٩٣١"
+          },
+          {
+            "source": "arab-ency-said-arfi",
+            "type": "text",
+            "locator": "فقرة المولد في الرشديّة"
+          }
+        ],
+        "gap": "لخبر السكن في الحيّ مصدر واحد في هذه المقابلة. وتفيد سجلات الحيّ والمدرسة في تعيين زمنه.",
+        "question": "deir-arfi-father-name-document"
+      }
+    }
+  ],
+  "family-al-furati-pen-name": [
+    {
+      "id": "furati-pen-name-print",
+      "section": "history",
+      "text": "يَرِد اسم محمّد الفراتي على طبعة دير الزور من الديوان، ويصرّح عرض الأعمال الكاملة بأنّ «الفراتي» لقب اشتهر به.",
+      "refs": [
+        "aco-furati-diwan-salimiyah-deir-1958",
+        "thawra-muhammad-furati-complete-works"
+      ],
+      "assessment": {
+        "grade": "original",
+        "witnesses": [
+          {
+            "source": "aco-furati-diwan-salimiyah-deir-1958",
+            "type": "original",
+            "locator": "صفحة العنوان الداخليّة"
+          },
+          {
+            "source": "thawra-muhammad-furati-complete-works",
+            "type": "text",
+            "locator": "فقرة المولد والنشأة"
+          }
+        ],
+        "gap": "يظل اختلاف سنة الميلاد في التراجم محتاجًا إلى قيد مؤرّخ.",
+        "question": "deir-furati-birth-date-original"
+      }
+    },
+    {
+      "id": "furati-library-place",
+      "section": "places",
+      "text": "تسمّي ترجمتان مكتبة الأوقاف في الدير ضمن مسار الفراتي المهنيّ، وتذكر إفادة أخرى المكتبة الوطنيّة.",
+      "refs": [
+        "babetin-muhammad-furati-author-entry",
+        "al-binaa-furati-library-recollection"
+      ],
+      "assessment": {
+        "grade": "conflicting",
+        "witnesses": [
+          {
+            "source": "babetin-muhammad-furati-author-entry",
+            "type": "text",
+            "locator": "مسار التعليم والعمل بعد العودة"
+          },
+          {
+            "source": "al-binaa-furati-library-recollection",
+            "type": "text",
+            "locator": "الإفادة عن عمله في المكتبة"
+          }
+        ],
+        "gap": "يُطلب قرار التعيين لتعيين اسم الجهة في زمن عمله.",
+        "question": "deir-awqaf-library-appointed-record"
+      }
+    }
+  ],
+  "family-al-azhari-label": [
+    {
+      "id": "azhari-catalogue-and-school",
+      "section": "history",
+      "text": "يربط عنوان طبعة الإجازات بين اسم حسين العزّاويّ وصيغة البغداديّ الأزهريّ؛ وتذكر الترجمة مقامه في دير الزور.",
+      "refs": [
+        "yusuf-azawi-ijazat-bibliography-2025",
+        "islamicsham-azhari-diri-education"
+      ],
+      "assessment": {
+        "grade": "corroborated",
+        "witnesses": [
+          {
+            "source": "yusuf-azawi-ijazat-bibliography-2025",
+            "type": "catalogue",
+            "locator": "قيد عنوان كتاب الإجازات"
+          },
+          {
+            "source": "islamicsham-azhari-diri-education",
+            "type": "text",
+            "locator": "فقرة انتقاله إلى دير الزور"
+          }
+        ],
+        "gap": "يُطلب سجلّ يعيّن سنة الإقامة وموضع حلقته في كلّ مرحلة.",
+        "question": "deir-azhari-teaching-ijaza"
+      }
+    }
+  ],
+  "family-al-sayyid-deir": [
+    {
+      "id": "ahmad-sayyid-children",
+      "section": "history",
+      "text": "يظهر أحمد والدًا لجلال وسعيد في روايتين منشورتين عن الأسرة.",
+      "refs": [
+        "arabiansforum-hamad-jalal-sayyid-upbringing",
+        "baz-deir-al-sayyid-family-article"
+      ],
+      "assessment": {
+        "grade": "corroborated",
+        "witnesses": [
+          {
+            "source": "arabiansforum-hamad-jalal-sayyid-upbringing",
+            "type": "text",
+            "locator": "فقرتا المولد والمقابلة العائلية"
+          },
+          {
+            "source": "baz-deir-al-sayyid-family-article",
+            "type": "text",
+            "locator": "فقرة أحمد أفندي السيّد وأبنائه"
+          }
+        ],
+        "gap": "يُطلب قيد معاصر للأسماء ووظيفة أحمد.",
+        "question": "deir-sayyid-family-office-and-page"
+      }
+    }
+  ],
+  "family-al-kharshan-name": [
+    {
+      "id": "kharshan-historical-designation",
+      "section": "history",
+      "text": "يستعمل السرد المحلّي والدراسة المنشورة اسم الخرشان لعشيرة حاضرة في تاريخ دير الزور.",
+      "refs": [
+        "syrmh-deir-rulers-kharshan-1861",
+        "harmoon-kharshan-deir-historical-name"
+      ],
+      "assessment": {
+        "grade": "corroborated",
+        "witnesses": [
+          {
+            "source": "syrmh-deir-rulers-kharshan-1861",
+            "type": "text",
+            "locator": "بند ١٨٦١"
+          },
+          {
+            "source": "harmoon-kharshan-deir-historical-name",
+            "type": "text",
+            "locator": "فقرة الخرشان وروايات بدء حضورها"
+          }
+        ],
+        "gap": "يبقى أقدم ذكر موضع تحقيق.",
+        "question": "deir-kharshan-earlier-mention"
+      }
+    }
+  ],
+  "family-al-dandal-boukamal": [
+    {
+      "id": "dandal-in-boukamal",
+      "section": "history",
+      "text": "تقترن تسمية دحّام الدندل بقضاء البوكمال في المقابلة المنشورة، وتذكر الإفادةُ الفرعَ في تصنيفها المحلّي.",
+      "refs": [
+        "dandashli-jalal-sayyid-interview",
+        "orient-dandal-historical-branch-description"
+      ],
+      "assessment": {
+        "grade": "corroborated",
+        "witnesses": [
+          {
+            "source": "dandashli-jalal-sayyid-interview",
+            "type": "text",
+            "locator": "فقرة الحديث عن التمثيل النيابيّ"
+          },
+          {
+            "source": "orient-dandal-historical-branch-description",
+            "type": "text",
+            "locator": "فقرة البوكمال وبند العسّاف"
+          }
+        ],
+        "gap": "يُطلب قيد نائب معاصر لتعيين تاريخ العضويّة والدائرة.",
+        "question": "deir-jalal-constituent-election-original"
+      }
+    }
+  ],
+  "family-al-aani-nisba": [
+    {
+      "id": "court-service",
+      "section": "places",
+      "text": "تذكر ترجمتا عبد القادر ملّا حويش خدمته في القضاء في دير الزور والميادين. يُفهرس اتصال اسمه بالمدينة في سياق التعليم والعمل القضائيّ.",
+      "refs": [
+        "fadl-abbas-mulla-huwaysh-studies",
+        "odabasham-mulla-huwaysh-career"
+      ],
+      "assessment": {
+        "grade": "corroborated",
+        "witnesses": [
+          {
+            "source": "fadl-abbas-mulla-huwaysh-studies",
+            "type": "text",
+            "locator": "فقرة المولد والتعليم والعمل القضائيّ"
+          },
+          {
+            "source": "odabasham-mulla-huwaysh-career",
+            "type": "text",
+            "locator": "فقرة الوظائف القضائيّة"
+          }
+        ],
+        "gap": "يُطلب قرار التعيين لتعيين تاريخ بدء العمل واسمه في المعاملة."
+      }
+    }
   ]
 }
