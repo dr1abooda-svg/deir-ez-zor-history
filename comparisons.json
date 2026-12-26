@@ -753,5 +753,95 @@
     },
     "synthesis": "يُقرأ كلّ تاريخ بحسب ما يثبته شاهده، ويُطلب قيد المعارف لتعزيز تاريخ التأسيس.",
     "followup": "deir-yusuf-al-azma-school-opening-record"
+  },
+  {
+    "id": "deir-rushdiya-1316-1318-count-comparison",
+    "title": "عدّ الرشديّة في طبعتَي ١٣١٦ و١٣١٨",
+    "question": "كيف طُبع عدد الطلبة في قيد رشديّة الدير؟",
+    "left": {
+      "source": "isam-maarif-zor-1316-roster",
+      "finding": "يبلغ العدد ١١٠ طالبًا في صفّ الرشديّة."
+    },
+    "right": {
+      "source": "isam-maarif-zor-1318-roster",
+      "finding": "يبلغ العدد ١١ طالبًا في الموضع نفسه."
+    },
+    "synthesis": "يُحفظ الرقمان كما طُبعا، وتُطلب دفاتر القيد وتاريخ الحصر.",
+    "followup": "deir-rushdiya-enrolment-register"
+  },
+  {
+    "id": "zor-education-staff-date-swaps-comparison",
+    "title": "تاريخا الرتبة في سالنامتَي ١٣١٧ و١٣١٩",
+    "question": "أين وقع كلّ تاريخ في الصفّ الوظيفيّ؟",
+    "left": {
+      "source": "isam-maarif-zor-1317-roster",
+      "finding": "٠١ ش ٣١٦ مع محمّد عارف، و١٦ ر ٣١٦ مع عثمان نوري."
+    },
+    "right": {
+      "source": "isam-maarif-zor-1319-roster",
+      "finding": "١٦ ر ٣١٦ مع محمّد عارف، و٠١ ش ٣١٦ مع عثمان نوري."
+    },
+    "synthesis": "تعيّن معاملة منح الرتبة تاريخ كلّ موظّف وصيغته.",
+    "followup": "zor-education-rank-two-dates-original"
+  },
+  {
+    "id": "deir-primary-school-expenditure-print-comparison",
+    "title": "مبلغ ابتدائيّة الإناث بين طبعتين",
+    "question": "كيف طُبعت خانة مصروف ابتدائيّة القصبة؟",
+    "left": {
+      "source": "isam-maarif-zor-1316-roster",
+      "finding": "ورد ٥٠٬٩٣٢ في قيد افتتاح مدرسة الإناث."
+    },
+    "right": {
+      "source": "isam-maarif-zor-1321-roster",
+      "finding": "ورد ٥٠٬٦٣٢ في القيد المقابل مع تعيين القرش وحدةً للعمود."
+    },
+    "synthesis": "يظلّ تعيين المبلغ في كشف الافتتاح الأصليّ.",
+    "followup": "deir-primary-girls-expenditure-source"
+  },
+  {
+    "id": "zor-school-tribal-quota-admissions-comparison",
+    "title": "حصة الزور وعدد الأسماء في مدرسة العشائر",
+    "question": "أيّ عدد يرد في قرار التوزيع وفي قائمة الطلبة؟",
+    "left": {
+      "source": "maarif-encyclopedia-tribal-school-quota",
+      "finding": "تذكر الموسوعة تخصيص أربعة طلاب للزور."
+    },
+    "right": {
+      "source": "aub-neyzi-zor-cohort-1892",
+      "finding": "يورد البحث خمسة أسماء بأرقام ٢١ إلى ٢٥."
+    },
+    "synthesis": "تُقرأ الحصّة في سياق التنظيم، وتُقابل الأسماء بالكشف الفعليّ.",
+    "followup": "zor-tribal-school-first-roll-original"
+  },
+  {
+    "id": "deir-shallash-graduation-sources-comparison",
+    "title": "تاريخ تخرّج رمضان شلاش من مدرسة العشائر",
+    "question": "ما سنة التخرّج المذكورة في الدراستين؟",
+    "left": {
+      "source": "aub-neyzi-zor-tribal-school-marks-1894",
+      "finding": "تذكر رسالة نَيْزي في الترجمة ١٨٩٧."
+    },
+    "right": {
+      "source": "eup-provence-ramadan-shallash-career",
+      "finding": "يؤرّخ بروفانس التخرّج والالتحاق بالحربيّة بسنة ١٨٩٨."
+    },
+    "synthesis": "تُطلب الشهادة أو كشف التخرّج مع سجلّ المدرسة الحربيّة.",
+    "followup": "deir-shallash-school-graduation-original"
+  },
+  {
+    "id": "deir-busayrah-nursing-decision-opening-comparison",
+    "title": "قرار الشعبة وافتتاحها في البصيرة",
+    "question": "ما المرحلة التي يؤرّخها كلّ مستند؟",
+    "left": {
+      "source": "nawafith-nursing-sections-decree-17t-2026",
+      "finding": "يسمّي القرار البصيرة والبوكمال ضمن مواقع الشعب."
+    },
+    "right": {
+      "source": "sana-busayrah-nursing-section-december-2026",
+      "finding": "يؤرّخ خبر البصيرة الافتتاح ويذكر السعة بعشرين طالبًا وطالبة."
+    },
+    "synthesis": "يُقرأ القبول الفعليّ عند إتاحة إحصاء المسجّلين.",
+    "followup": "deir-busayrah-nursing-first-enrollment"
   }
 ]

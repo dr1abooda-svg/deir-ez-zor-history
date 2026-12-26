@@ -528,5 +528,35 @@
     "path": "article-deir-sanjak-assessment-in-decree-641.html#section-provision",
     "keywords": "تقدير تربيع ماليّة ضرائب",
     "category": "مصطلحات الوثائق والإحصاء"
+  },
+  {
+    "id": "deir-rushdiya-term",
+    "term": "المكتب الرشديّ",
+    "display": "المَكْتَبُ الرُّشْدِيُّ",
+    "definition": "مرتبة من المدارس العثمانيّة، تظهر في كشوف المعارف بصفّ مستقلّ عن الابتدائيّ والإعداديّ.",
+    "example": "تسمّي السالنامة معلّمي رشديّة الدير وصفاتهم وعدد طلبتها.",
+    "path": "article-deir-rushdiya-staff-in-three-yearbooks.html",
+    "keywords": "رشديّة رُشديّة رشتية سالنامة مدارس تعليم",
+    "category": "مصطلحات الوثائق والإحصاء"
+  },
+  {
+    "id": "deir-idadi-term",
+    "term": "المكتب الإعداديّ",
+    "display": "المَكْتَبُ الإِعْدادِيُّ",
+    "definition": "مرتبة تعليميّة لها عنوان مستقلّ في تنظيم المعارف العثمانيّة، وتُقرأ بحسب اصطلاح السجلّ.",
+    "example": "تورد سالنامة الزور لها خانة، وتُفرد عنوانًا آخر لرشديّة الدير.",
+    "path": "article-zor-no-idadi-entry-and-preparatory-school-works.html",
+    "keywords": "إعدادي إعداديّة إعداد سالنامة تعليم",
+    "category": "مصطلحات الوثائق والإحصاء"
+  },
+  {
+    "id": "deir-salname-running-header-term",
+    "term": "الرأس الجاري",
+    "display": "الرَّأْسُ الجَارِي",
+    "definition": "عنوان طباعيّ في أعلى صفحات الكتاب قد يستمرّ حين يبدأ باب آخر في متن الصفحة.",
+    "example": "تحمل ص ٩٦٣ من سالنامة ١٣١٩ عنوان إزميت في رأسها والـزور في المتن.",
+    "path": "article-zor-educational-yearbook-izmit-running-header.html",
+    "keywords": "ترويسة رأس الصفحة عنوان باب فهرس",
+    "category": "مصطلحات الوثائق والإحصاء"
   }
 ]

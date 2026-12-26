@@ -748,5 +748,179 @@
     "links": [],
     "period": "modern",
     "type": "شخص"
+  },
+  {
+    "id": "ramadan-shallash",
+    "name": "رمضان شلاش",
+    "aliases": [
+      "رمضان باشا الشلاش",
+      "رمضان بن شلاش",
+      "Ramadan Shallash"
+    ],
+    "summary": "من أبناء الشميطيّة بحسب التراجم. يظهر اسمه في وصف سجلات دفعة الزور الأولى في مدرسة العشائر بإسطنبول.",
+    "relation": "تشهد مراسلات القبول لحضوره المدرسيّ، وتربط التراجم مولده ونشأته بالشميطيّة.",
+    "refs": [
+      "aub-neyzi-zor-cohort-1892",
+      "aub-neyzi-zor-tribal-school-marks-1894",
+      "eup-provence-ramadan-shallash-career",
+      "khafaji-ramadan-shallash-shumaytiyya"
+    ],
+    "places": [
+      "deir",
+      "shumaytiyya-village"
+    ],
+    "articles": [
+      "deir-ramadan-shallash-birth-and-residence",
+      "deir-ramadan-shallash-graduation-dates",
+      "zor-tribal-school-exam-roll-1894"
+    ],
+    "events": [],
+    "roles": [
+      {
+        "label": "طالب في مدرسة العشائر",
+        "detail": "تذكره مراسلات ١٨٩٢، ويظهر في وصف كشف الصفّ الثاني سنة ١٨٩٤.",
+        "source": "aub-neyzi-zor-tribal-school-marks-1894"
+      }
+    ],
+    "links": [],
+    "period": "ottoman",
+    "type": "شخص"
+  },
+  {
+    "id": "muhammad-arif-zor-education",
+    "name": "محمّد عارف أفندي",
+    "aliases": [
+      "محمد عارف",
+      "Mehmed Arif Efendi"
+    ],
+    "summary": "رئيس لجنة المعارف في سنجق الزور في الطبعات الخمس المعاينة من سالنامة المعارف.",
+    "relation": "تقيد السالنامة الاسم في صفّ وظيفته ضمن معارف سنجق الزور.",
+    "refs": [
+      "isam-maarif-zor-1316-roster",
+      "isam-maarif-zor-1317-roster",
+      "isam-maarif-zor-1318-roster",
+      "isam-maarif-zor-1319-roster",
+      "isam-maarif-zor-1321-roster"
+    ],
+    "places": [
+      "deir"
+    ],
+    "articles": [
+      "deir-education-commission-staff-1316-to-1321",
+      "zor-education-office-dates-in-1317-1319"
+    ],
+    "events": [],
+    "roles": [
+      {
+        "label": "رئيس لجنة المعارف",
+        "detail": "رئيس لجنة المعارف في سنجق الزور في الطبعات الخمس المعاينة من سالنامة المعارف.",
+        "source": "isam-maarif-zor-1321-roster"
+      }
+    ],
+    "links": [],
+    "period": "ottoman",
+    "type": "شخص"
+  },
+  {
+    "id": "osman-nuri-deir-rushdiya",
+    "name": "عثمان نوري أفندي",
+    "aliases": [
+      "عثمان نوري",
+      "Osman Nuri Efendi"
+    ],
+    "summary": "معلّم أوّل في رشديّة الدير من قيد ١٣١٦هـ إلى طبعة ١٣١٩هـ بحسب قوائم الرشديّة المطبوعة.",
+    "relation": "تقيد السالنامة الاسم في صفّ وظيفته ضمن معارف سنجق الزور.",
+    "refs": [
+      "isam-maarif-zor-1316-roster",
+      "isam-maarif-zor-1317-roster",
+      "isam-maarif-zor-1318-roster",
+      "isam-maarif-zor-1319-roster"
+    ],
+    "places": [
+      "deir"
+    ],
+    "articles": [
+      "deir-rushdiya-staff-in-three-yearbooks",
+      "zor-education-office-dates-in-1317-1319"
+    ],
+    "events": [],
+    "roles": [
+      {
+        "label": "المعلّم الأوّل في الرشديّة",
+        "detail": "معلّم أوّل في رشديّة الدير من قيد ١٣١٦هـ إلى طبعة ١٣١٩هـ بحسب قوائم الرشديّة المطبوعة.",
+        "source": "isam-maarif-zor-1319-roster"
+      }
+    ],
+    "links": [],
+    "period": "ottoman",
+    "type": "شخص"
+  },
+  {
+    "id": "ahmad-rasim-deir-rushdiya",
+    "name": "أحمد راسم أفندي",
+    "aliases": [
+      "أحمد راسم",
+      "Ahmed Rasim Efendi"
+    ],
+    "summary": "ظهر معلّمًا ثالثًا في رشديّة الدير بجدول ١٣١٦هـ، ومعلّمًا ثانيًا في الطبعات اللاحقة المعاينة.",
+    "relation": "تقيد السالنامة الاسم في صفّ وظيفته ضمن معارف سنجق الزور.",
+    "refs": [
+      "isam-maarif-zor-1316-roster",
+      "isam-maarif-zor-1317-roster",
+      "isam-maarif-zor-1318-roster",
+      "isam-maarif-zor-1319-roster",
+      "isam-maarif-zor-1321-roster"
+    ],
+    "places": [
+      "deir"
+    ],
+    "articles": [
+      "deir-rushdiya-staff-in-three-yearbooks"
+    ],
+    "events": [],
+    "roles": [
+      {
+        "label": "التدريس في رشديّة الدير",
+        "detail": "ظهر معلّمًا ثالثًا في رشديّة الدير بجدول ١٣١٦هـ، ومعلّمًا ثانيًا في الطبعات اللاحقة المعاينة.",
+        "source": "isam-maarif-zor-1321-roster"
+      }
+    ],
+    "links": [],
+    "period": "ottoman",
+    "type": "شخص"
+  },
+  {
+    "id": "muhammad-rasim-deir-rushdiya",
+    "name": "محمّد راسم أفندي",
+    "aliases": [
+      "محمد راسم",
+      "Mehmed Rasim Efendi"
+    ],
+    "summary": "معلّم الخطّ في رشديّة الدير بحسب صفّ مستقلّ في السالنامات.",
+    "relation": "تقيد السالنامة الاسم في صفّ وظيفته ضمن معارف سنجق الزور.",
+    "refs": [
+      "isam-maarif-zor-1316-roster",
+      "isam-maarif-zor-1317-roster",
+      "isam-maarif-zor-1318-roster",
+      "isam-maarif-zor-1319-roster",
+      "isam-maarif-zor-1321-roster"
+    ],
+    "places": [
+      "deir"
+    ],
+    "articles": [
+      "deir-rushdiya-staff-in-three-yearbooks"
+    ],
+    "events": [],
+    "roles": [
+      {
+        "label": "تعليم الخطّ في الرشديّة",
+        "detail": "معلّم الخطّ في رشديّة الدير بحسب صفّ مستقلّ في السالنامات.",
+        "source": "isam-maarif-zor-1321-roster"
+      }
+    ],
+    "links": [],
+    "period": "ottoman",
+    "type": "شخص"
   }
 ]

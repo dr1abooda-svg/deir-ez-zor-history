@@ -248,7 +248,29 @@
       "deir-al-zahra-girls-school-name-1922",
       "deir-fish-duty-finance-table-1928",
       "deir-municipal-treasury-loan-february-1927",
-      "deir-sanjak-assessment-in-decree-641"
+      "deir-sanjak-assessment-in-decree-641",
+      "deir-capuchin-station-and-school-network-1931",
+      "deir-rushdiya-supply-and-enumeration-1875-1890",
+      "deir-cuinet-school-table-1891",
+      "deir-public-school-expenses-in-ottoman-register-1308",
+      "deir-rushdiya-staff-in-three-yearbooks",
+      "deir-education-commission-staff-1316-to-1321",
+      "deir-rushdiya-student-counts-in-yearbooks",
+      "deir-town-boys-and-girls-primary-openings",
+      "zor-school-enrolment-ratio-in-yearbook-1321",
+      "deir-teaching-languages-at-cuinet",
+      "zor-education-office-dates-in-1317-1319",
+      "zor-educational-yearbook-izmit-running-header",
+      "zor-village-school-grouped-and-named-openings",
+      "zor-no-idadi-entry-and-preparatory-school-works",
+      "zor-tribal-school-quota-and-roll-1892",
+      "zor-tribal-school-arrival-september-1892",
+      "zor-tribal-school-turki-fifth-place",
+      "zor-tribal-school-exam-roll-1894",
+      "deir-ramadan-shallash-graduation-dates",
+      "deir-ramadan-shallash-birth-and-residence",
+      "deir-city-school-rehabilitation-plan-september-2026",
+      "deir-busayrah-nursing-section-opening-2026"
     ],
     "questions": [
       "identify-crossings",
@@ -341,7 +363,28 @@
       "deir-al-zahra-girls-school-founding-record",
       "deir-finance-local-fish-contract",
       "deir-municipal-treasury-loan-purpose-1927",
-      "deir-sanjak-assessment-ledgers-1927"
+      "deir-sanjak-assessment-ledgers-1927",
+      "deir-capuchin-station-local-school-register",
+      "deir-rushdiya-founding-and-material-order",
+      "deir-cuinet-schools-school-by-school",
+      "deir-school-expenses-register-720-61-original",
+      "deir-rushdiya-teacher-service-records",
+      "deir-education-commission-appointment-archive",
+      "deir-rushdiya-enrolment-register",
+      "deir-primary-girls-expenditure-source",
+      "zor-1321-education-enumeration-scope",
+      "deir-armenian-girls-school-early-register",
+      "zor-education-rank-two-dates-original",
+      "zor-1319-school-head-title-counterpart",
+      "zor-village-schools-1314-named-list",
+      "deir-education-level-transition-local-records",
+      "zor-tribal-school-first-roll-original",
+      "zor-tribal-school-press-issue-4259",
+      "zor-tribal-school-turki-request-original",
+      "zor-tribal-school-1894-mark-sheet-original",
+      "deir-shallash-school-graduation-original",
+      "deir-ramadan-shallash-birth-original",
+      "deir-september-city-school-plan-completion"
     ],
     "area": "city",
     "lat": 35.33117867,
@@ -495,11 +538,13 @@
       "bell-khabur-crossing-march7",
       "bell-busayrah-building-survey",
       "bell-inflated-skins-euphrates",
-      "qirqisiya-confluence-yaqut"
+      "qirqisiya-confluence-yaqut",
+      "deir-busayrah-nursing-section-opening-2026"
     ],
     "questions": [
       "bank-toponym",
-      "deir-photo-glass-plates-lot-294"
+      "deir-photo-glass-plates-lot-294",
+      "deir-busayrah-nursing-first-enrollment"
     ],
     "area": "near"
   },
@@ -710,9 +755,12 @@
       "deir-rural-electrification-1970s",
       "deir-three-eastern-schools-rehab-2025",
       "deir-may-2026-flood-local-riverbanks",
-      "deir-mahkan-ashara-emergency-care-2025"
+      "deir-mahkan-ashara-emergency-care-2025",
+      "ashara-and-its-villages-primary-schools-1321"
     ],
-    "questions": []
+    "questions": [
+      "ashara-village-school-opening-records"
+    ]
   },
   {
     "id": "abu-kamal",
@@ -751,7 +799,10 @@
       "deir-bukamal-sector-seven-irrigation-late-2022",
       "deir-grain-receiving-centres-june-2026",
       "deir-saib-family-name-and-documented-kin",
-      "deir-jalal-sayyid-and-constituent-roll-1949"
+      "deir-jalal-sayyid-and-constituent-roll-1949",
+      "deir-cuinet-school-table-1891",
+      "zor-village-school-grouped-and-named-openings",
+      "deir-busayrah-nursing-section-opening-2026"
     ],
     "questions": [
       "deir-electricity-original-register",
@@ -761,7 +812,9 @@
       "deir-pastoral-seasonal-route-accounts",
       "deir-sector-seven-actual-seasonal-area",
       "deir-saib-first-name-and-birth-record",
-      "deir-jalal-constituent-election-original"
+      "deir-jalal-constituent-election-original",
+      "zor-village-schools-1314-named-list",
+      "deir-busayrah-nursing-first-enrollment"
     ]
   },
   {
@@ -812,9 +865,12 @@
       "bell-abu-hardub-8"
     ],
     "articles": [
-      "bell-abu-hardub-lifting"
+      "bell-abu-hardub-lifting",
+      "ashara-and-its-villages-primary-schools-1321"
     ],
-    "questions": []
+    "questions": [
+      "ashara-village-school-opening-records"
+    ]
   },
   {
     "id": "raqqa",
@@ -918,14 +974,18 @@
       "deir-school-operations-habitat-2015",
       "deir-kleija-eid-and-kurban-workshop",
       "deir-rashdiyah-water-fetching-photographs",
-      "deir-arfi-father-name-and-rashdiyah"
+      "deir-arfi-father-name-and-rashdiyah",
+      "deir-capuchin-station-and-school-network-1931",
+      "deir-rushdiya-supply-and-enumeration-1875-1890"
     ],
     "questions": [
       "old-deir-landing-coordinate",
       "deir-secondary-1910-1929-file",
       "deir-syriac-nd72-archive-id",
       "deir-kurban-shop-licences",
-      "deir-arfi-father-name-document"
+      "deir-arfi-father-name-document",
+      "deir-capuchin-station-local-school-register",
+      "deir-rushdiya-founding-and-material-order"
     ],
     "area": "city",
     "lat": 35.33728,
@@ -1308,7 +1368,8 @@
       "deir-dialect-mayadin-and-abu-kamal-scope",
       "deir-eastern-khans-mayadin-boukamal",
       "deir-mayadin-boukamal-road-segments",
-      "deir-sector-five-cultivated-area-2019-2021"
+      "deir-sector-five-cultivated-area-2019-2021",
+      "deir-cuinet-school-table-1891"
     ],
     "questions": [
       "deir-electricity-original-register",
@@ -1474,12 +1535,14 @@
       "labiba-dakhil-teaching-and-mayadin",
       "deir-furat-school-building-chronology",
       "deir-preparatory-school-in-government-works-1929",
-      "deir-secondary-school-five-grades-1944"
+      "deir-secondary-school-five-grades-1944",
+      "zor-no-idadi-entry-and-preparatory-school-works"
     ],
     "questions": [
       "deir-secondary-1910-1929-file",
       "deir-twenties-school-reopening-files",
-      "deir-girls-complementary-class-register-1944"
+      "deir-girls-complementary-class-register-1944",
+      "deir-education-level-transition-local-records"
     ],
     "area": "city",
     "lat": null,
@@ -2122,9 +2185,12 @@
       "who-muhkan-ashara-emergency-health-units-2025"
     ],
     "articles": [
-      "deir-mahkan-ashara-emergency-care-2025"
+      "deir-mahkan-ashara-emergency-care-2025",
+      "ashara-and-its-villages-primary-schools-1321"
     ],
-    "questions": []
+    "questions": [
+      "ashara-village-school-opening-records"
+    ]
   },
   {
     "id": "yusuf-al-azma-school-place",
@@ -2176,6 +2242,82 @@
     ],
     "questions": [
       "deir-al-zahra-girls-school-founding-record"
+    ]
+  },
+  {
+    "id": "shumaytiyya-village",
+    "name": "الشميطيّة",
+    "aliases": [
+      "الشميطية",
+      "al-Shumaytiyya"
+    ],
+    "kind": "قرية",
+    "description": "قرية غربي مدينة دير الزور، ترد في روايات مولد رمضان شلاش ونشأته وفي خبر صلته بمدرسة العشائر.",
+    "precision": "على مستوى القرية بحسب التراجم.",
+    "area": "near",
+    "lat": null,
+    "lon": null,
+    "reference": null,
+    "sources": [
+      "khafaji-ramadan-shallash-shumaytiyya",
+      "eup-provence-ramadan-shallash-career"
+    ],
+    "articles": [
+      "deir-ramadan-shallash-graduation-dates",
+      "deir-ramadan-shallash-birth-and-residence"
+    ],
+    "questions": [
+      "deir-shallash-school-graduation-original",
+      "deir-ramadan-shallash-birth-original"
+    ]
+  },
+  {
+    "id": "duwair-town",
+    "name": "الدوير",
+    "aliases": [
+      "بلدة الدوير",
+      "الدوير بريف دير الزور"
+    ],
+    "kind": "بلدة",
+    "description": "بلدة في ريف دير الزور الشرقيّ، أعلنت وزارة التربية افتتاح مدرستها للحلقتين الأولى والثانية بعد التأهيل.",
+    "precision": "على مستوى البلدة المذكورة في الخبر.",
+    "area": "far",
+    "lat": null,
+    "lon": null,
+    "reference": null,
+    "sources": [
+      "moed-deir-duwair-school-reopening-2026",
+      "sana-duwair-school-capacity-october-2026"
+    ],
+    "articles": [
+      "deir-duwair-school-reopening-october-2026"
+    ],
+    "questions": [
+      "deir-duwair-school-active-classes"
+    ]
+  },
+  {
+    "id": "al-suwar-town",
+    "name": "الصور",
+    "aliases": [
+      "مدينة الصور",
+      "مجمع الصور التربويّ"
+    ],
+    "kind": "بلدة",
+    "description": "مدينة شمال دير الزور تحمل اسم المجمّع التربويّ في تقرير حالة الأبنية والشعب.",
+    "precision": "على مستوى المدينة؛ يمتدّ المجمّع إلى مواضع أخرى.",
+    "area": "far",
+    "lat": null,
+    "lon": null,
+    "reference": null,
+    "sources": [
+      "sana-suwar-complex-and-pupil-numbers-october-2026"
+    ],
+    "articles": [
+      "deir-suwar-school-complex-october-2026"
+    ],
+    "questions": [
+      "deir-suwar-class-roster-and-rehabilitation"
     ]
   }
 ]

@@ -602,5 +602,35 @@
         "place": "deir"
       }
     ]
+  },
+  {
+    "id": "family-shallash-shumaytiyya",
+    "name": "شلاش",
+    "variants": [
+      "آل شلاش",
+      "الشلاش",
+      "Shallash"
+    ],
+    "entryType": "family",
+    "articles": [
+      "deir-ramadan-shallash-birth-and-residence",
+      "deir-ramadan-shallash-graduation-dates",
+      "zor-tribal-school-quota-and-roll-1892"
+    ],
+    "see": [],
+    "evidence": [
+      {
+        "kind": "record",
+        "source": "khafaji-ramadan-shallash-shumaytiyya",
+        "info": "ترتبط ترجمة رمضان شلاش بالشميطيّة في خبر المولد والنشأة.",
+        "place": "shumaytiyya-village"
+      },
+      {
+        "kind": "kin",
+        "source": "aub-neyzi-zor-cohort-1892",
+        "info": "يسمّي البحث رمضان وأحمد ولدَي شلاش العبد الله في خبر قبولهما بمدرسة العشائر.",
+        "place": "deir"
+      }
+    ]
   }
 ]

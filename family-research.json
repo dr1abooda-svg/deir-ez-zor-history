@@ -929,5 +929,80 @@
         "gap": "يُطلب قرار التعيين لتعيين تاريخ بدء العمل واسمه في المعاملة."
       }
     }
+  ],
+  "family-shallash-shumaytiyya": [
+    {
+      "id": "village",
+      "section": "places",
+      "text": "تظهر الشميطيّة في ترجمة الخفاجي موضعًا لمولد رمضان شلاش، وفي دراسة بروفانس موضعًا لاتصال الأسرة بالقرية عند إرسال الطالب إلى إسطنبول.",
+      "refs": [
+        "khafaji-ramadan-shallash-shumaytiyya",
+        "eup-provence-ramadan-shallash-career"
+      ],
+      "assessment": {
+        "grade": "corroborated",
+        "witnesses": [
+          {
+            "source": "khafaji-ramadan-shallash-shumaytiyya",
+            "type": "text",
+            "locator": "مطلع الترجمة"
+          },
+          {
+            "source": "eup-provence-ramadan-shallash-career",
+            "type": "text",
+            "locator": "ص ٣٣٥–٣٣٦، فقرة النشأة"
+          }
+        ],
+        "gap": "ضبط سنة المولد يحتاج إلى قيد معاصر.",
+        "question": "deir-ramadan-shallash-birth-original"
+      }
+    },
+    {
+      "id": "two-students",
+      "section": "branches",
+      "text": "ينقل نَيْزي أنّ رمضان وأحمد أخوان، ويورد رقمي قيدهما ٢٣ و٢٤.",
+      "refs": [
+        "aub-neyzi-zor-cohort-1892"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "aub-neyzi-zor-cohort-1892",
+            "type": "excerpt",
+            "locator": "ص ١٢٧–١٢٨، الحاشية ٢٨٠"
+          }
+        ],
+        "gap": "تُطلب صورة المراسلة لمقابلة رسم اسم الأب والابنَين.",
+        "question": "zor-tribal-school-first-roll-original"
+      }
+    },
+    {
+      "id": "graduation",
+      "section": "people",
+      "text": "تختلف الدراسات في سنة تخرّج رمضان شلاش من مدرسة العشائر بين ١٨٩٧ و١٨٩٨.",
+      "profile": "ramadan-shallash",
+      "refs": [
+        "aub-neyzi-zor-tribal-school-marks-1894",
+        "eup-provence-ramadan-shallash-career"
+      ],
+      "assessment": {
+        "grade": "conflicting",
+        "witnesses": [
+          {
+            "source": "aub-neyzi-zor-tribal-school-marks-1894",
+            "type": "text",
+            "locator": "ص ١٢٨، فقرة التخرّج"
+          },
+          {
+            "source": "eup-provence-ramadan-shallash-career",
+            "type": "text",
+            "locator": "ص ٣٣٦، فقرة التخرّج"
+          }
+        ],
+        "gap": "يُطلب دفتر الشهادات وقيد الالتحاق بالحربيّة.",
+        "question": "deir-shallash-school-graduation-original"
+      }
+    }
   ]
 }

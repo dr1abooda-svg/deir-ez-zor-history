@@ -1,5 +1,5 @@
 {
-  "version": "16.0.0",
+  "version": "17.0.0",
   "periods": [
     {
       "id": "ancient",
@@ -4246,6 +4246,284 @@
       "url": "https://mc.dlib.nyu.edu/files/books/aub_aco003600/aub_aco003600_hi.pdf#page=126",
       "note": "يورد البند الثالث حكم إبقاء التخمينات الأخيرة الخاصّة بسنجق دير الزور وأملاك الدولة.",
       "workTitle": "تقرير بأعمال وزارة الماليّة في الدولة السوريّة في عهد وزير الماليّة السابق حمدي النصر"
+    },
+    {
+      "id": "webaram-capuchins-deir-station-city-view-1931",
+      "title": "دير الزور في إحصاء محطّات الكبّوشيّين وصورة المدينة",
+      "by": "الأب كونستان، نسخة محفوظات جمعية البحث والأرشفة للذاكرة الأرمنيّة",
+      "year": "١٩٣١ بحسب توصيف النسخة الرقميّة",
+      "type": "كتاب مؤسّسيّ مصوّر",
+      "locator": "ص ٣٣ و١١٦–١١٧ المطبوعة؛ ص ١١٦ لقائمة المحطّات وتعليق الصورة",
+      "url": "https://archives.webaram.com/dvdk_new/fra/capucins_missionnaires_syrie_liban_turquie_1931_OCR.pdf#page=116",
+      "note": "يسمّي الكتاب دير الزور في عداد المحطّات، ويورد صورة باسم المدينة، ويذكر للمدارس مجموعًا خاصًّا بالبعثة.",
+      "workTitle": "Capucins missionnaires. Syrie, Liban, Turquie"
+    },
+    {
+      "id": "dion-deir-rushdiya-supply-file-1292",
+      "title": "طلب لوازم رشديّة الدير في ملفّ المعارف رقم ٢٥/٣٨",
+      "by": "جان لو كاستونغاي ديون، مستودع جامعة كيبيك في مونتريال",
+      "year": "٢٠١٥؛ الإحالة إلى مراسلة سنة ١٢٩٢هـ",
+      "type": "بحث جامعيّ يحيل إلى وثيقة",
+      "locator": "ص ٦٩ و٧٢، الحاشيتان ١٩٩ و٢٠٨؛ MF.MKT 25/38",
+      "url": "https://archipel.uqam.ca/8090/1/M14030.pdf#page=79",
+      "note": "يورد صاحب البحث رقم وثيقة طلب إرسال أقلام ودفاتر إلى رشديّة دير الزور، ويؤرّخها في الحاشية بالرابع من محرّم ١٢٩٢هـ.",
+      "workTitle": "Contrôle étatique en Syrie ottomane durant l’ère des Tanzimat"
+    },
+    {
+      "id": "menekse-ottoman-rushdiya-zor-roster-1307",
+      "title": "قيد رشديّة الزور في إحصاء المعارف لسنة ١٣٠٧هـ",
+      "by": "متين منقشة، مجلّة التاريخ والمستقبل، مج ٨ ع ٣",
+      "year": "أيلول ٢٠٢٢؛ الإحصاء عن ١٣٠٧هـ",
+      "type": "بحث علميّ ينشر جداول من سجلّ أرشيفيّ",
+      "locator": "ص ٦٨٥ و٦٩٣ المطبوعة، الصورة ٢١ لقيد اسم المدرسة؛ BOA, MF.İBT. 29/123",
+      "url": "https://dergipark.org.tr/tr/download/article-file/2619031#page=21",
+      "note": "يضع الجدول المفصّل أمام سنجق الزور مدرسة واحدة باسم Zor Rüşdiyesi، ويورد الإحصاء العامّ رقمًا مطابقًا لمدارس الذكور في السنجق.",
+      "workTitle": "1889-1890 Yıllarında Osmanlı Devleti’nde Mevcut Olan Rüşdiye Mekteplerine Dair Tespit Edilen Bir İstatistiğin İncelenmesi"
+    },
+    {
+      "id": "cuinet-school-table-reproduced-by-dion",
+      "title": "جدول كوينه لمدارس سنجق الزور في صورة من المطبوع",
+      "by": "جان لو كاستونغاي ديون، مستودع جامعة كيبيك في مونتريال، صورة صفحة فيتال كوينه",
+      "year": "١٨٩١ كما يؤرّخ الباحث الجدول؛ صورة في بحث ٢٠١٥",
+      "type": "صورة جدول مطبوع معاصر",
+      "locator": "ص ٧١ من الرسالة، الشكل ٥٫١، عن ص ٢٨٢ من كوينه",
+      "url": "https://archipel.uqam.ca/8090/1/M14030.pdf#page=81",
+      "note": "تعرض الصورة صفوف المدينة وأقضية السنجق، مع أعمدة المدارس الثانويّة والابتدائيّة والتلاميذ.",
+      "workTitle": "Contrôle étatique en Syrie ottomane durant l’ère des Tanzimat"
+    },
+    {
+      "id": "dion-zor-public-school-expenses-1308",
+      "title": "نفقات مدارس سنجق الزور في وصف كشف المعارف ٧٢٠/٦١",
+      "by": "جان لو كاستونغاي ديون، مستودع جامعة كيبيك في مونتريال",
+      "year": "٢٠١٥؛ الكشف مؤرّخ في الإحالة بسنة ١٣٠٨هـ",
+      "type": "بحث جامعيّ يحيل إلى وثيقة",
+      "locator": "ص ٧١–٧٢، الحاشية ٢٠٦؛ MF.MKT 720/61",
+      "url": "https://archipel.uqam.ca/8090/1/M14030.pdf#page=82",
+      "note": "يصف الباحث كشفًا يضمّ مدارس حكوميّة ومكتب لجنة المعارف. ويبيّن اختصاصات العاملين في ابتدائيّة الإناث ورشديّة الدير.",
+      "workTitle": "Contrôle étatique en Syrie ottomane durant l’ère des Tanzimat"
+    },
+    {
+      "id": "isam-maarif-zor-1316-roster",
+      "title": "لجنة المعارف ورشديّة الدير وافتتاح الابتدائيّات في سالنامة ١٣١٦هـ",
+      "by": "نظارة المعارف العموميّة العثمانيّة، نسخة مكتبة مركز الدراسات الإسلاميّة في إسطنبول",
+      "year": "١٣١٦هـ / ١٨٩٨م",
+      "type": "سالنامة رسميّة مصوّرة",
+      "locator": "ص ١٢٤٤، الصورة ١٢٤٨، باب سنجق الزور",
+      "url": "https://isamveri.org/pdfsal/indir.php?kodno=D02473131600000001#page=1248",
+      "note": "تسمّي السالنامة موظّفي المعارف وهيئة الرشديّة، وتورد عدد طلّابها، وتعرض قيود افتتاح ابتدائيّات في قصبة الدير واللواء.",
+      "workTitle": "سالنامة نظارة المعارف العموميّة"
+    },
+    {
+      "id": "isam-maarif-zor-1318-roster",
+      "title": "مدرّسو الرشديّة ولجنة المعارف في سالنامة ١٣١٨هـ",
+      "by": "نظارة المعارف العموميّة العثمانيّة، نسخة مكتبة مركز الدراسات الإسلاميّة في إسطنبول",
+      "year": "١٣١٨هـ / ١٩٠٠م",
+      "type": "سالنامة رسميّة مصوّرة",
+      "locator": "ص ١٦٤٤، الصورة ١٦٥٨، باب سنجق الزور",
+      "url": "https://isamveri.org/pdfsal/indir.php?kodno=D02473131800000003#page=1658",
+      "note": "تتيح الصفحة مقابلة الوظائف والتلاميذ وقيود الإنشاء بطبعتَي ١٣١٦ و١٣٢١.",
+      "workTitle": "سالنامة نظارة المعارف العموميّة"
+    },
+    {
+      "id": "isam-maarif-zor-1321-roster",
+      "title": "معارف سنجق الزور في سالنامة ١٣٢١هـ",
+      "by": "نظارة المعارف العموميّة العثمانيّة، نسخة مكتبة مركز الدراسات الإسلاميّة في إسطنبول",
+      "year": "١٣٢١هـ / ١٩٠٣م",
+      "type": "سالنامة رسميّة مصوّرة",
+      "locator": "ص ٧٢٥، الصورة ٧٥٥، قيد السكّان والمدارس والموظّفين",
+      "url": "https://isamveri.org/pdfsal/indir.php?kodno=D02473132100000006#page=755",
+      "note": "تتصدّر الصفحة ثلاثة حقول للسنجق، ثمّ قيد لجنة المعارف والرشديّة، ثمّ صدر بيان افتتاح المدارس ومصروفاته.",
+      "workTitle": "سالنامة نظارة المعارف العموميّة"
+    },
+    {
+      "id": "isam-maarif-zor-1321-schools-continuation",
+      "title": "قرى قضاءَي الزور والعشارة في تتمّة كشف مدارس ١٣٢١هـ",
+      "by": "نظارة المعارف العموميّة العثمانيّة، نسخة مكتبة مركز الدراسات الإسلاميّة في إسطنبول",
+      "year": "١٣٢١هـ / ١٩٠٣م",
+      "type": "جدول في سالنامة رسميّة مصوّرة",
+      "locator": "ص ٧٢٦، الصورة ٧٥٦، تتمّة كشف الافتتاح ومقدار المصروف",
+      "url": "https://isamveri.org/pdfsal/indir.php?kodno=D02473132100000006#page=756",
+      "note": "تجمع الصفحة أسماء المواضع تحت قضاءاتها، ومنها مُحكان والقوريّة وأبو حردوب، مع سنوات تكرّرها علامات الجدول.",
+      "workTitle": "سالنامة نظارة المعارف العموميّة"
+    },
+    {
+      "id": "cuinet-deir-school-languages-1891",
+      "title": "مدارس مدينة الدير ولغات القراءة والكتابة عند فيتال كوينه",
+      "by": "فيتال كوينه، مكتبة المعهد الكرديّ بباريس",
+      "year": "١٨٩١م، تاريخ المجلّد الثاني",
+      "type": "جغرافيا إدارية وإحصاء معاصر",
+      "locator": "ص ٢٨١–٢٨٢ و٢٩٧–٢٩٨، الصور ٢٨٩–٢٩٠ و٣٠٥–٣٠٦؛ وصف المدارس وجدولا السنجق والمدينة",
+      "url": "https://bnk.institutkurde.org/images/pdf/5SKVRX2YHW.pdf#page=290",
+      "note": "يعطي كوينه نطاقًا عدديًّا للمدينة والسنجق ويصف التعليم في الرشديّة ومدارس الابتدائيّ ومدرسة الأرمن الكاثوليك للإناث.",
+      "workTitle": "La Turquie d’Asie. Géographie administrative, tome II"
+    },
+    {
+      "id": "isam-maarif-zor-1317-roster",
+      "title": "أسماء المعلّمين وكشف افتتاح المدارس في سالنامة الزور ١٣١٧هـ",
+      "by": "نظارة المعارف العموميّة العثمانيّة، نسخة مكتبة مركز الدراسات الإسلاميّة في إسطنبول",
+      "year": "١٣١٧هـ / ١٨٩٩م",
+      "type": "سالنامة رسميّة مصوّرة",
+      "locator": "ص ١٤٦٨، الصورة ١٤٨١، جدول إدارة المعارف والرشديّة وابتدائيّات السنجق",
+      "url": "https://isamveri.org/pdfsal/indir.php?kodno=D02473131700000002#page=1481",
+      "note": "يذكر القيد أسماء رئيس لجنة المعارف ومعلّمي الرشديّة وتواريخ في عمود الرتبة، ويجمع عددًا من الابتدائيّات تحت موضع إجماليّ.",
+      "workTitle": "سالنامة نظارة المعارف العموميّة"
+    },
+    {
+      "id": "isam-maarif-zor-1319-roster",
+      "title": "معارف سنجق الزور في سالنامة ١٣١٩هـ",
+      "by": "نظارة المعارف العموميّة العثمانيّة، نسخة مكتبة مركز الدراسات الإسلاميّة في إسطنبول",
+      "year": "١٣١٩هـ / ١٩٠١م",
+      "type": "سالنامة رسميّة مصوّرة",
+      "locator": "ص ٩٦٣، الصورة ٩٦٥، عنوان المتن وحقول تاريخ الرتب والإحصاء",
+      "url": "https://isamveri.org/pdfsal/indir.php?kodno=D02473131900000004#page=965",
+      "note": "يبدأ باب الزور في متن الصفحة، ويحمل الرأس الجاري اسم إزميت. ويقيّد المتن أسماء الموظّفين وعدد الطلبة في السنجق والرشديّة.",
+      "workTitle": "سالنامة نظارة المعارف العموميّة"
+    },
+    {
+      "id": "maarif-encyclopedia-tribal-school-quota",
+      "title": "متصرّفية الزور في حصص افتتاح مدرسة العشائر",
+      "by": "موسوعة المعارف التركيّة",
+      "year": "مادّة مرجعيّة رقميّة؛ الحصص عن سنة ١٨٩٢",
+      "type": "مدخل موسوعيّ يحيل إلى وثائق عثمانيّة",
+      "locator": "فقرة أنصبة الولايات والمتصرّفيّات ضمن توزيع المقبولين",
+      "url": "https://turkmaarifansiklopedisi.org.tr/asiret-mektebi/",
+      "note": "يضع مدخل الموسوعة الزور مع الجهات التي خُصّص لكلّ منها أربعة أماكن في التصوّر الأوّل.",
+      "workTitle": "Türk Maarif Ansiklopedisi"
+    },
+    {
+      "id": "aub-neyzi-zor-cohort-1892",
+      "title": "المجموعة الأولى من طلبة الزور في مدرسة العشائر",
+      "by": "محمّد علي نَيْزي، مستودع الجامعة الأميركيّة في بيروت",
+      "year": "رسالة جامعيّة، ٢٠٢١ بحسب بطاقة المستودع؛ القيد عن ١٨٩٢–١٨٩٤",
+      "type": "بحث يحيل إلى مراسلات الأرشيف العثمانيّ",
+      "locator": "ص ١٢٧–١٢٨ المطبوعة، الصورتان ١٣١–١٣٢؛ الحواشي ٢٨٠–٢٨٣",
+      "url": "https://scholarworks.aub.edu.lb/server/api/core/bitstreams/f327ea84-d4c7-4778-af2b-fc345abbbbf3/content#page=131",
+      "note": "ينقل البحث أسماء الطلبة وأرقامهم ويذكر تغيّر المخصّص من سنّة إلى أخرى، مع الإحالة إلى معاملات الترشّح والقبول.",
+      "workTitle": "Aşiret Mektebi: The Imperial School for Tribes, 1892–1907"
+    },
+    {
+      "id": "necmettin-guler-zor-tribal-school-press",
+      "title": "خبر وصول طلبة من الزور في «ترجمان حقيقت»",
+      "by": "يونس غولر، مستودع جامعة نجم الدين أربكان",
+      "year": "٢٠٢٤؛ الخبر المحال إليه في ٢٠ أيلول ١٨٩٢",
+      "type": "رسالة جامعيّة تنقل خبرًا صحفيًّا عثمانيًّا",
+      "locator": "ص ١٧٦، الصورة ١٨٩؛ صحيفة ترجمان حقيقت، العدد ٤٢٥٩، ص ٢",
+      "url": "https://acikerisim.erbakan.edu.tr/server/api/core/bitstreams/40c9b5c1-a67e-46ac-90d0-2104c71a16b8/content#page=189",
+      "note": "ينقل غولر خبر وصول دفعة إلى إسطنبول في ١٩ أيلول، ويذكر الزور وحلب والبصرة في النصّ ويعيّن عدد الصحيفة.",
+      "workTitle": "II. Abdülhamid Dönemi Devlet-Kabile İlişkisi, Aşiret Mektebi Örneği"
+    },
+    {
+      "id": "aub-neyzi-turki-additional-admission",
+      "title": "ترشّح تركي في مراسلة الزور عن الدفعة الأولى",
+      "by": "محمّد علي نَيْزي، مستودع الجامعة الأميركيّة في بيروت",
+      "year": "٢٠٢١؛ المراسلة المحال إليها في أيلول ١٨٩٢",
+      "type": "بحث يحيل إلى وثيقة عثمانيّة",
+      "locator": "ص ٦٠–٦١، الصورتان ٦٤–٦٥؛ الحاشيتان ١٠٦ و١٠٧، Y.PRK.DH 5/60 وY.MTV 67/90",
+      "url": "https://scholarworks.aub.edu.lb/server/api/core/bitstreams/f327ea84-d4c7-4778-af2b-fc345abbbbf3/content#page=64",
+      "note": "ينقل البحث خبر طلب عليّ النجرس إلحاق ابنه تركي بدفعة الزور الأولى بعد اختيار أربعة.",
+      "workTitle": "Aşiret Mektebi: The Imperial School for Tribes, 1892–1907"
+    },
+    {
+      "id": "aub-neyzi-zor-tribal-school-marks-1894",
+      "title": "صفوف طلبة الزور في كشف مدرسة العشائر سنة ١٨٩٤",
+      "by": "محمّد علي نَيْزي، مستودع الجامعة الأميركيّة في بيروت",
+      "year": "٢٠٢١؛ الكشف المحال إليه في ١٤ آب ١٨٩٤",
+      "type": "بحث ينقل عن كشف مدرسيّ مؤرّخ",
+      "locator": "ص ١٢٨، الصورة ١٣٢، الحاشية ٢٨٣؛ Y.MTV 102/88/3",
+      "url": "https://scholarworks.aub.edu.lb/server/api/core/bitstreams/f327ea84-d4c7-4778-af2b-fc345abbbbf3/content#page=132",
+      "note": "يورد البحث صفوف طلبة الزور في كشف الدرجات، ويذكر امتحان الإملاء التكميليّ لِتركي.",
+      "workTitle": "Aşiret Mektebi: The Imperial School for Tribes, 1892–1907"
+    },
+    {
+      "id": "eup-provence-ramadan-shallash-career",
+      "title": "دراسة ميخائيل بروفانس عن تعلّم رمضان شلاش",
+      "by": "ميخائيل بروفانس، مطبعة جامعة إدنبرة",
+      "year": "٢٠٢١",
+      "type": "فصل بحثيّ متاح للقراءة",
+      "locator": "ص ٣٣٥–٣٣٧، فقرة الدراسة وملاحظة تاريخ المولد",
+      "url": "https://www.degruyterbrill.com/document/doi/10.1515/9781474462648-015/html",
+      "note": "يتتبّع الفصل دراسة رمضان شلاش بين مدرسة العشائر والمدرسة الحربيّة ويقابل روايات المولد.",
+      "workTitle": "A Man of the Frontier: Ramadan Shallash and the Making of the Post-Ottoman Arab East"
+    },
+    {
+      "id": "khafaji-ramadan-shallash-shumaytiyya",
+      "title": "مولد رمضان شلاش في الشميطيّة في ترجمة الخفاجي",
+      "by": "غسّان الشيخ الخفاجي، حضارة وتراث دير الزور",
+      "year": "٧ أيلول ٢٠١٨",
+      "type": "ترجمة محليّة منشورة",
+      "locator": "مطلع الترجمة وفقرة النشأة في الشميطيّة",
+      "url": "https://www.deirez-zor.com/2018/09/07/%D8%B1%D9%85%D8%B6%D8%A7%D9%86-%D8%A8%D8%A7%D8%B4%D8%A7-%D8%B4%D9%84%D8%A7%D8%B4-%D9%82%D8%A7%D8%A6%D8%AF-%D8%A3%D9%88%D9%84-%D8%AB%D9%88%D8%B1%D8%A9-%D8%A8%D8%A7%D9%84%D9%82%D8%B1%D9%86-%D8%A7/",
+      "note": "يسمّي المقال الشميطيّة موضع المولد ويروي النشأة فيها ويضع المولد في سنة ١٨٨٢."
+    },
+    {
+      "id": "sana-deir-school-readiness-september-2026",
+      "title": "إجمال أبنية المدارس وحالتها في إعلان التربية",
+      "by": "الوكالة العربيّة السوريّة للأنباء",
+      "year": "٦ أيلول ٢٠٢٦، تاريخ النشر",
+      "type": "خبر عن تصريح مديريّة التربية",
+      "locator": "فقرة أعداد الأبنية والخارجة من الخدمة والمؤهّلة",
+      "url": "https://sana.sy/governorates/2573241/",
+      "note": "ينقل الخبر أعداد الأبنية المدرسيّة في المحافظة ويذكر نطاق التأهيل وخطة توزيع الكتب."
+    },
+    {
+      "id": "sana-deir-city-three-school-plans-september-2026",
+      "title": "أسماء ثلاث مدارس مدينة في خطّة تأهيل أيلول ٢٠٢٦",
+      "by": "الوكالة العربيّة السوريّة للأنباء",
+      "year": "١٤ أيلول ٢٠٢٦",
+      "type": "خبر عن خطّة تأهيل معلنة",
+      "locator": "فقرات تسمية مدارس المدينة والغرف الجاهزة وهدف المحافظة",
+      "url": "https://sana.sy/education/2580755/",
+      "note": "يعيّن الخبر ثلاث مدارس في المدينة، ويورد هدفًا أوسع للتأهيل على مستوى المحافظة في الفصل الأوّل."
+    },
+    {
+      "id": "moed-deir-duwair-school-reopening-2026",
+      "title": "إعادة افتتاح مدرسة الدوير للحلقتين الأولى والثانية",
+      "by": "وزارة التربية والتعليم السوريّة",
+      "year": "تشرين الأوّل ٢٠٢٦",
+      "type": "خبر رسميّ عن استكمال تأهيل",
+      "locator": "فقرتا الافتتاح وعدد الشعب والطاقة الاستيعابيّة",
+      "url": "https://moed.gov.sy/news/11429",
+      "note": "تعلن الوزارة الافتتاح بعد التأهيل، وتذكر ١٦ شعبة وسعة تقارب ٦٥٠ طالبًا وطالبة."
+    },
+    {
+      "id": "sana-duwair-school-capacity-october-2026",
+      "title": "مدرسة الدوير والطاقة المعلنة في مفكّرة ١٥ تشرين الأوّل",
+      "by": "الوكالة العربيّة السوريّة للأنباء",
+      "year": "١٥ تشرين الأوّل ٢٠٢٦",
+      "type": "مادّة خبرية قصيرة",
+      "locator": "تاريخ النشر وسطر افتتاح المدرسة بعد التأهيل",
+      "url": "https://sana.sy/infographic/2607442/",
+      "note": "يؤرّخ الخبر نشر متابعة افتتاح المدرسة، ويذكر رقم ٦٥٠ في وصف استقبالها."
+    },
+    {
+      "id": "sana-suwar-complex-and-pupil-numbers-october-2026",
+      "title": "مجمع الصور وأعداد المدارس والطلّاب في تشرين الأوّل",
+      "by": "الوكالة العربيّة السوريّة للأنباء",
+      "year": "١٤ تشرين الأوّل ٢٠٢٦",
+      "type": "تقرير ميدانيّ منشور",
+      "locator": "فقرتا عدد مدارس المجمع والاكتظاظ في شعب من المدينة",
+      "url": "https://sana.sy/locals/2606978/",
+      "note": "يفصل الخبر بين أعداد المجمع وحالة مدارس منه، وينسب وصف عدد الطلاب بالشعبة إلى شهادات المعلّمين."
+    },
+    {
+      "id": "sana-busayrah-nursing-section-december-2026",
+      "title": "افتتاح شعبة التمريض والقبالة في البصيرة",
+      "by": "الوكالة العربيّة السوريّة للأنباء",
+      "year": "٢٠ كانون الأوّل ٢٠٢٦",
+      "type": "خبر افتتاح منشور",
+      "locator": "صدر الخبر وفقرة السعة وتفاصيل الإشارة إلى البوكمال",
+      "url": "https://sana.sy/health/2670619/",
+      "note": "يسمّي خبر الافتتاح شعبة البصيرة ويحدّد طاقتها المعلنة بعشرين طالبًا وطالبة."
+    },
+    {
+      "id": "nawafith-nursing-sections-decree-17t-2026",
+      "title": "قرار فتح شعب التمريض والقبالة رقم ١٧/ت",
+      "by": "وزارة الصحة السوريّة؛ تفريغ منشور في فهرس نوافذ",
+      "year": "٨ تشرين الأوّل ٢٠٢٦؛ النشر في الجريدة الرسميّة في ٤ تشرين الثاني",
+      "type": "تفريغ قرار تنظيميّ منشور",
+      "locator": "الجريدة الرسميّة، العدد ٤٣، المادتان الأولى والثانية",
+      "url": "https://gov.nawafith.net/ar/decrees/2026-43-17-t",
+      "note": "يذكر القرار البصيرة والبوكمال ضمن شعب مدرسة التمريض بدير الزور، ويبيّن الصفوف المستهدفة بالقبول."
     }
   ],
   "questions": [
@@ -6311,6 +6589,480 @@
         "deir"
       ],
       "period": "modern"
+    },
+    {
+      "id": "deir-capuchin-station-local-school-register",
+      "title": "أين حُفظ سجلّ مدرسة محطّة الكبّوشيّين في دير الزور؟",
+      "summary": "يذكر الكتاب دير الزور محطّةً ويعرض عدد مدارس البعثة إجمالًا. ويضع صورة للمدينة تسمّيها من غير تاريخ التقاط.",
+      "next": "يُطلب سجلّ عمل المحطّة بالمدينة، وبيان مدرسة أو صفوف إذا سمّاها، ثمّ تُقابل الصورة بخريطة وصور مؤرّخة.",
+      "refs": [
+        "webaram-capuchins-deir-station-city-view-1931",
+        "khafaji-capuchin-church-deir"
+      ],
+      "places": [
+        "deir",
+        "rashdiyah"
+      ],
+      "works": [
+        "deir-capuchin-station-and-school-network-1931"
+      ],
+      "period": "modern",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-rushdiya-founding-and-material-order",
+      "title": "متى أُنشئت رشديّة الدير وأين ورد طلب لوازمها؟",
+      "summary": "أُحيل على مراسلة سنة ١٢٩٢هـ، وظهر اسم المدرسة في إحصاء ١٣٠٧هـ.",
+      "next": "يُطلب أصل طلب اللوازم وقرار إنشاء المدرسة ومحاضر تعيين المعلّمين فيها.",
+      "refs": [
+        "dion-deir-rushdiya-supply-file-1292",
+        "menekse-ottoman-rushdiya-zor-roster-1307"
+      ],
+      "works": [
+        "deir-rushdiya-supply-and-enumeration-1875-1890"
+      ],
+      "places": [
+        "deir",
+        "rashdiyah"
+      ],
+      "period": "ottoman",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-cuinet-schools-school-by-school",
+      "title": "ما أسماء المدارس التي أحصاها كوينه في مدينة الدير؟",
+      "summary": "يوزّع الجدول المدارس بحسب الفئة والموضع ويعطي عدد التلاميذ إجمالًا لكلّ سطر.",
+      "next": "تُقابل الأعمدة بجدول معارف مسمّى المدارس وبقيود المدارس الأهليّة في المدينة.",
+      "refs": [
+        "cuinet-school-table-reproduced-by-dion",
+        "dion-zor-public-school-expenses-1308"
+      ],
+      "works": [
+        "deir-cuinet-school-table-1891"
+      ],
+      "places": [
+        "deir"
+      ],
+      "period": "ottoman",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-school-expenses-register-720-61-original",
+      "title": "كيف أُرّخ كشف نفقات المعارف، وما تفاصيل أجور العاملين؟",
+      "summary": "يصف البحث وظائف التعليم في الدير ويورد تاريخًا ميلاديًّا في المتن وقيدًا مختصرًا في الحاشية.",
+      "next": "يُطلب أصل الكشف رقم ٧٢٠/٦١ لقراءة التاريخ والترويسة والمدد والأجور بحسب أعمدته.",
+      "refs": [
+        "dion-zor-public-school-expenses-1308"
+      ],
+      "works": [
+        "deir-public-school-expenses-in-ottoman-register-1308"
+      ],
+      "places": [
+        "deir"
+      ],
+      "period": "ottoman",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-rushdiya-teacher-service-records",
+      "title": "ما قيود خدمة معلّمي رشديّة الدير؟",
+      "summary": "تعيّن السالنامات وظيفة كلّ اسم في سنة نشرها.",
+      "next": "تُطلب أوامر التعيين أو النقول التي تذكر الوظيفة وبدءها وموضعها، وتُقابل صيغ الاسم في الملفّ ذاته.",
+      "refs": [
+        "isam-maarif-zor-1316-roster",
+        "isam-maarif-zor-1318-roster",
+        "isam-maarif-zor-1321-roster",
+        "isam-maarif-zor-1317-roster",
+        "isam-maarif-zor-1319-roster"
+      ],
+      "works": [
+        "deir-rushdiya-staff-in-three-yearbooks"
+      ],
+      "places": [
+        "deir"
+      ],
+      "period": "ottoman",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-education-commission-appointment-archive",
+      "title": "ما تواريخ تعيين رئيس معارف الزور وكاتب اللجنة؟",
+      "summary": "يحمل الجدول أسماء الموظّفين وصفة الخدمة ورتبة الرئيس في الطبعات الخمس.",
+      "next": "تُبحث معاملات التعيين ودفتر الصندوق لتأريخ بدء الخدمة وتبدّل الكتّاب.",
+      "refs": [
+        "isam-maarif-zor-1316-roster",
+        "isam-maarif-zor-1318-roster",
+        "isam-maarif-zor-1321-roster",
+        "isam-maarif-zor-1317-roster",
+        "isam-maarif-zor-1319-roster"
+      ],
+      "works": [
+        "deir-education-commission-staff-1316-to-1321"
+      ],
+      "places": [
+        "deir"
+      ],
+      "period": "ottoman",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-rushdiya-enrolment-register",
+      "title": "كيف قيّد دفتر الرشديّة عدد طلّابها عند إعداد سالنامتَي ١٣١٨ و١٣١٩هـ؟",
+      "summary": "يظهر ١١ في طبعتَي ١٣١٨ و١٣١٩ بعد ١١٠ في طبعتَي ١٣١٦ و١٣١٧، وقبل ١٠٠ في طبعة ١٣٢١.",
+      "next": "يُطلب كشف العدد بتاريخ تحريره أو نسخة أخرى من الطبعة ذاتها.",
+      "refs": [
+        "isam-maarif-zor-1316-roster",
+        "isam-maarif-zor-1318-roster",
+        "isam-maarif-zor-1321-roster",
+        "isam-maarif-zor-1317-roster",
+        "isam-maarif-zor-1319-roster"
+      ],
+      "works": [
+        "deir-rushdiya-student-counts-in-yearbooks"
+      ],
+      "places": [
+        "deir"
+      ],
+      "period": "ottoman",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-primary-girls-expenditure-source",
+      "title": "ما مبلغ حساب افتتاح ابتدائيّة الإناث في قصبة الدير؟",
+      "summary": "يتّفق تاريخ الافتتاح في الطبعات الخمس وتختلف خانة المصروف بين ٥٠٬٩٣٢ و٥٠٬٦٣٢.",
+      "next": "يُطلب حساب الافتتاح أو الشراء بسنة ١٣٠٢ لقراءة رقمه وتحديد ما يشمله.",
+      "refs": [
+        "isam-maarif-zor-1316-roster",
+        "isam-maarif-zor-1318-roster",
+        "isam-maarif-zor-1321-roster",
+        "isam-maarif-zor-1317-roster",
+        "isam-maarif-zor-1319-roster"
+      ],
+      "works": [
+        "deir-town-boys-and-girls-primary-openings"
+      ],
+      "places": [
+        "deir"
+      ],
+      "period": "ottoman",
+      "status": "مفتوح"
+    },
+    {
+      "id": "zor-1321-education-enumeration-scope",
+      "title": "ما المدارس الداخلة في عدّ تلاميذ السنجق سنة ١٣٢١هـ؟",
+      "summary": "الإجمال المطبوع ٢٩٩، وعدد الرشديّة في سطرها ١٠٠.",
+      "next": "يُطلب أصل البيان بما فيه أسماء المدارس والفئات وتاريخ الحصر.",
+      "refs": [
+        "isam-maarif-zor-1321-roster"
+      ],
+      "works": [
+        "zor-school-enrolment-ratio-in-yearbook-1321"
+      ],
+      "places": [
+        "deir"
+      ],
+      "period": "ottoman",
+      "status": "مفتوح"
+    },
+    {
+      "id": "ashara-village-school-opening-records",
+      "title": "أين حُفظت كشوف افتتاح ابتدائيّات قضاء العشارة؟",
+      "summary": "يحفظ الجدول أسماء قرى وافتتاحات في السنوات التي يذكرها.",
+      "next": "تُبحث قيود معماريّة أو إداريّة تسمّي المدرسة والمعلم وموقع المبنى في الموضع نفسه.",
+      "refs": [
+        "isam-maarif-zor-1321-schools-continuation"
+      ],
+      "works": [
+        "ashara-and-its-villages-primary-schools-1321"
+      ],
+      "places": [
+        "ashara-terqa",
+        "mahkan-town",
+        "abu-hardub"
+      ],
+      "period": "ottoman",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-armenian-girls-school-early-register",
+      "title": "أين حُفظت أسماء معلّمات مدرسة البنات التي ذكرها كوينه؟",
+      "summary": "يصف كوينه لغة التعليم ومديرة المدرسة، وتقيّد السالنامة تعليم غير المسلمين بصورة مختلفة.",
+      "next": "تُطلب رخصة المدرسة وسجلّها وتقارير الجهة الحافظة لتعيين مدّة عملها ونطاق التسجيل.",
+      "refs": [
+        "cuinet-deir-school-languages-1891",
+        "isam-maarif-zor-1316-roster",
+        "isam-maarif-zor-1321-roster"
+      ],
+      "works": [
+        "deir-teaching-languages-at-cuinet"
+      ],
+      "places": [
+        "deir"
+      ],
+      "period": "ottoman",
+      "status": "مفتوح"
+    },
+    {
+      "id": "zor-education-rank-two-dates-original",
+      "title": "لأيّ موظّف يعود كلّ من التاريخين في خانة الرتبة؟",
+      "summary": "تختلف طبعة ١٣١٩ عن موضع تاريخَي الرتبة في طبعتَي ١٣١٧ و١٣١٨.",
+      "next": "تُطلب معاملة رتبة محمّد عارف وسجلّ عثمان نوري لمقابلة قيد كلّ منهما.",
+      "refs": [
+        "isam-maarif-zor-1317-roster",
+        "isam-maarif-zor-1318-roster",
+        "isam-maarif-zor-1319-roster"
+      ],
+      "works": [
+        "zor-education-office-dates-in-1317-1319"
+      ],
+      "places": [
+        "deir"
+      ],
+      "period": "ottoman",
+      "status": "مفتوح"
+    },
+    {
+      "id": "zor-1319-school-head-title-counterpart",
+      "title": "كيف تُقرأ صفحة سنجق الزور في نسخ أخرى من سالنامة ١٣١٩هـ؟",
+      "summary": "يظهر اسم إزميت في الرأس واسم الزور في متن الصفحة.",
+      "next": "تُقابل الصفحات مع نسخة أخرى من الطبعة لمعرفة مدى ثبات هذا الاختلاف بين المسوح.",
+      "refs": [
+        "isam-maarif-zor-1319-roster",
+        "isam-maarif-zor-1321-roster"
+      ],
+      "works": [
+        "zor-educational-yearbook-izmit-running-header"
+      ],
+      "places": [
+        "deir"
+      ],
+      "period": "ottoman",
+      "status": "مفتوح"
+    },
+    {
+      "id": "zor-village-schools-1314-named-list",
+      "title": "ما أسماء مدارس قرى الزور التي افتُتحت سنة ١٣١٤؟",
+      "summary": "تختلف سالنامتان في العدد المطبوع لصفّ القرى الإجماليّ، وتسمّي طبعة لاحقة قرًى في صفوف مستقلّة.",
+      "next": "يُطلب كشف افتتاحات ١٣١٤ أو حساب أبنيتها مع المواضع وأعمدة المبلغ والتاريخ.",
+      "refs": [
+        "isam-maarif-zor-1317-roster",
+        "isam-maarif-zor-1318-roster",
+        "isam-maarif-zor-1321-roster",
+        "isam-maarif-zor-1321-schools-continuation"
+      ],
+      "works": [
+        "zor-village-school-grouped-and-named-openings"
+      ],
+      "places": [
+        "deir",
+        "abu-kamal"
+      ],
+      "period": "ottoman",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-education-level-transition-local-records",
+      "title": "كيف تعاقبت أسماء الرشديّة والسلطانيّ والتجهيز في سجلات الدير؟",
+      "summary": "تفرد السالنامات قيدًا للرشديّة، وتسمّي وثائق الأشغال مدرسة التجهيز في مرحلة لاحقة.",
+      "next": "تُبحث قرارات فتح المدارس وتغيير أسمائها وأعمال مبانيها لتعيين علاقة قيد بكلّ قيد.",
+      "refs": [
+        "isam-maarif-zor-1321-roster",
+        "deir-works-1928-1931-excerpts",
+        "khafaji-furat-secondary-2019"
+      ],
+      "works": [
+        "zor-no-idadi-entry-and-preparatory-school-works"
+      ],
+      "places": [
+        "deir",
+        "furat-secondary-place"
+      ],
+      "period": "ottoman",
+      "status": "مفتوح"
+    },
+    {
+      "id": "zor-tribal-school-first-roll-original",
+      "title": "أين كشف الالتحاق الأوّل لطلبة الزور في مدرسة العشائر؟",
+      "summary": "تصف المراجع حصة أربعة وأسماء خمسة. وتورد الرسالة رقم كلّ طالب بحسب جدولها.",
+      "next": "تُقابل معاملة الترشيح بكشف القيد لمعرفة المراحل التي مرّ بها كلّ اسم.",
+      "refs": [
+        "maarif-encyclopedia-tribal-school-quota",
+        "aub-neyzi-zor-cohort-1892"
+      ],
+      "works": [
+        "zor-tribal-school-quota-and-roll-1892"
+      ],
+      "places": [
+        "deir"
+      ],
+      "period": "ottoman",
+      "status": "مفتوح"
+    },
+    {
+      "id": "zor-tribal-school-press-issue-4259",
+      "title": "ما عبارة وصول طلبة الزور في العدد ٤٢٥٩؟",
+      "summary": "وردت البصرة واليمن في موضعين من دراسة نَيْزي، ونقل غولر صيغة تسمي البصرة.",
+      "next": "يُطلب العدد المؤرّخ في ٢٠ أيلول ١٨٩٢ لمقابلة صفحته الثانية بنقول الدراسات.",
+      "refs": [
+        "necmettin-guler-zor-tribal-school-press",
+        "aub-neyzi-zor-cohort-1892",
+        "aub-neyzi-turki-additional-admission"
+      ],
+      "works": [
+        "zor-tribal-school-arrival-september-1892"
+      ],
+      "places": [
+        "deir"
+      ],
+      "period": "ottoman",
+      "status": "مفتوح"
+    },
+    {
+      "id": "zor-tribal-school-turki-request-original",
+      "title": "كيف كُتب اسم تركي واسم أبيه في طلب إلحاقه؟",
+      "summary": "يعيّن نقل نَيْزي علاقة الابن بالأب ويعطي للطالب رقم ٢٥.",
+      "next": "تُطلب صورتا الإحالة Y.PRK.DH 5/60 وY.MTV 67/90 لمقابلتهما بسجل المدرسة.",
+      "refs": [
+        "aub-neyzi-turki-additional-admission",
+        "aub-neyzi-zor-cohort-1892"
+      ],
+      "works": [
+        "zor-tribal-school-turki-fifth-place"
+      ],
+      "places": [
+        "deir"
+      ],
+      "period": "ottoman",
+      "status": "مفتوح"
+    },
+    {
+      "id": "zor-tribal-school-1894-mark-sheet-original",
+      "title": "أين أصل كشف صفوف طلبة الزور في آب ١٨٩٤؟",
+      "summary": "توزّع الأسماء على صفّين بحسب وصف الكشف المنشور.",
+      "next": "تُقرأ المعاملة Y.MTV 102/88/3 مع أصل جدول النتائج أو الإعلان المرتبط به.",
+      "refs": [
+        "aub-neyzi-zor-tribal-school-marks-1894",
+        "aub-neyzi-zor-cohort-1892"
+      ],
+      "works": [
+        "zor-tribal-school-exam-roll-1894"
+      ],
+      "places": [
+        "deir"
+      ],
+      "period": "ottoman",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-shallash-school-graduation-original",
+      "title": "ما سنة تسلّم رمضان شلاش شهادة مدرسة العشائر؟",
+      "summary": "ذكر نَيْزي سنة ١٨٩٧، وأورد بروفانس سنة ١٨٩٨.",
+      "next": "يُطلب دفتر التخرّج في المدرسة وقيد الالتحاق بالحربيّة لمقابلة التاريخين.",
+      "refs": [
+        "aub-neyzi-zor-tribal-school-marks-1894",
+        "eup-provence-ramadan-shallash-career"
+      ],
+      "works": [
+        "deir-ramadan-shallash-graduation-dates"
+      ],
+      "places": [
+        "deir",
+        "shumaytiyya-village"
+      ],
+      "period": "ottoman",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-ramadan-shallash-birth-original",
+      "title": "ما سنة مولد رمضان شلاش في قيد معاصر؟",
+      "summary": "في الروايات ثلاث سنوات محتملة، وفي مراسلات المدرسة ذكر مؤرّخ سنة ١٨٩٢.",
+      "next": "يُبحث عن قيد نفوس أو سجلّ طالب يعيّن المولد ومكانه، ثمّ تُقابل به روايات التراجم.",
+      "refs": [
+        "khafaji-ramadan-shallash-shumaytiyya",
+        "eup-provence-ramadan-shallash-career",
+        "aub-neyzi-zor-cohort-1892"
+      ],
+      "works": [
+        "deir-ramadan-shallash-birth-and-residence"
+      ],
+      "places": [
+        "deir",
+        "shumaytiyya-village"
+      ],
+      "period": "ottoman",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-september-city-school-plan-completion",
+      "title": "ما حصيلة تأهيل مدارس المدينة الثلاث بعد إعلان أيلول؟",
+      "summary": "سمّى الإعلان المدارس وعرض مقترح الغرف الجاهزة وهدفًا على مستوى المحافظة.",
+      "next": "تُقابل القائمة بكشوف تسليم الأبنية وتواريخ استقبال الطلبة في كلّ مدرسة.",
+      "refs": [
+        "sana-deir-school-readiness-september-2026",
+        "sana-deir-city-three-school-plans-september-2026"
+      ],
+      "works": [
+        "deir-city-school-rehabilitation-plan-september-2026"
+      ],
+      "places": [
+        "deir"
+      ],
+      "period": "recent",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-duwair-school-active-classes",
+      "title": "كم طالبًا التحق بمدرسة الدوير بعد افتتاحها؟",
+      "summary": "أعلنت الوزارة إعداد ١٦ شعبة بطاقة تبلغ نحو ٦٥٠ طالبًا وطالبة.",
+      "next": "يُبحث عن إجماليّات الفصل الأوّل على مستوى الحلقة والشعبة لقياس الإشغال.",
+      "refs": [
+        "moed-deir-duwair-school-reopening-2026",
+        "sana-duwair-school-capacity-october-2026"
+      ],
+      "works": [
+        "deir-duwair-school-reopening-october-2026"
+      ],
+      "places": [
+        "duwair-town"
+      ],
+      "period": "recent",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-suwar-class-roster-and-rehabilitation",
+      "title": "أيّ مدارس مجمّع الصور أُعيد تأهيلها أو استحداثها؟",
+      "summary": "أورد التقرير حصيلة المجمّع وشهادات عن الاكتظاظ وخطّة صيانة سبع مدارس.",
+      "next": "تُطلب قائمة الترميم وحالة التشغيل وعدد الشعب لكلّ مبنى قبيل الفصل الثاني.",
+      "refs": [
+        "sana-suwar-complex-and-pupil-numbers-october-2026"
+      ],
+      "works": [
+        "deir-suwar-school-complex-october-2026"
+      ],
+      "places": [
+        "al-suwar-town"
+      ],
+      "period": "recent",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-busayrah-nursing-first-enrollment",
+      "title": "كم بلغ عدد المقبولين في شعبة التمريض بالبصيرة؟",
+      "summary": "أُعلن افتتاح الشعبة بسعة عشرين في كانون الأوّل، ووردت في قرار فتح الشعب.",
+      "next": "تُطلب إحصاءات القيد السنويّة والمواد المنفّذة في الشعبة من الجهة المشرفة.",
+      "refs": [
+        "nawafith-nursing-sections-decree-17t-2026",
+        "sana-busayrah-nursing-section-december-2026"
+      ],
+      "works": [
+        "deir-busayrah-nursing-section-opening-2026"
+      ],
+      "places": [
+        "busayrah",
+        "abu-kamal"
+      ],
+      "period": "recent",
+      "status": "مفتوح"
     }
   ],
   "articles": [
@@ -20726,6 +21478,1369 @@
         "deir"
       ],
       "question": "deir-sanjak-assessment-ledgers-1927"
+    },
+    {
+      "id": "deir-capuchin-station-and-school-network-1931",
+      "title": "دير الزور في سجلّ محطّات الكبّوشيّين سنة ١٩٣١",
+      "summary": "يذكر كتاب الأب كونستان دير الزور في قائمة محطّات البعثة، ويضع صورة للمدينة إلى جوار إحصاء مدارس البعثة. تفصل الدراسة بين نطاق القائمة ونطاق الإحصاء.",
+      "scope": "مدينة دير الزور في ص ٣٣ و١١٦–١١٧ من كتاب عن بعثة الكبّوشيّين في سورية ولبنان وتركيا.",
+      "related": [
+        "deir-capuchin-jesus-king-chronology",
+        "deir-primary-pupils-three-school-sectors-1944",
+        "deir-1921-glass-plate-catalogue"
+      ],
+      "sections": [
+        {
+          "id": "station",
+          "title": "الدير في قائمتين",
+          "text": "يضع الأب كونستان دير الزور مع أنطاكية وخضربك والحسكة في قائمة دور البعثة ضمن سورية في ص ٣٣. ويعيد ذكرها في ص ١١٦ ضمن محطّات البعثة بعد الحرب. ويأتي تاريخ ١٩٠٣ في صدر القائمة الأولى مرتبطًا بتسلّم رهبان إقليم ليون شؤون البعثة.",
+          "grade": "original",
+          "refs": [
+            "webaram-capuchins-deir-station-city-view-1931"
+          ]
+        },
+        {
+          "id": "schools",
+          "title": "إجمال المدارس في البعثة",
+          "text": "يذكر الكتاب تسعًا وعشرين مدرسة يدرس فيها ١٬٦٩٩ تلميذًا، ويخصّ كلّيّة أنطاكية بعدد ١٧٦ تلميذًا في سنة ١٩٣١. يقع ذكر دير الزور تحت عنوان المحطّات، ويُطلب قيد مستقلّ لتعيين مدرسة البعثة أو تلاميذها في المدينة.",
+          "grade": "original",
+          "refs": [
+            "webaram-capuchins-deir-station-city-view-1931"
+          ]
+        },
+        {
+          "id": "photograph",
+          "title": "صورة باسم المدينة",
+          "text": "يعرّف التعليق الصورة باسم «Deir-el-Zor (Syrie)». يظهر فيها مركب في المقدّمة وأبنية على الضفّة في الخلف. ويرشد التعليق إلى المدينة، ويحتاج تعيين موضع الالتقاط ومعالم الضفّة إلى صورة أفصل أو مقارنة بخريطة مؤرّخة.",
+          "grade": "original",
+          "refs": [
+            "webaram-capuchins-deir-station-city-view-1931"
+          ]
+        },
+        {
+          "id": "building",
+          "title": "الشاهد المؤسّسيّ وتاريخ المبنى",
+          "text": "يسمّي الكتاب المحطّة ويدرج الكنيسة أو المصلّى في وصف عامّ لعمل المحطّات. أمّا مراحل مبنى كنيسة يسوع الملك في الرشديّة فلها رواياتها المحليّة، ويمكن مقابلتها بسجلّ تأسيس المحطّة ودفاتر المباني متى أمكنت قراءتها.",
+          "grade": "unresolved",
+          "refs": [
+            "webaram-capuchins-deir-station-city-view-1931",
+            "khafaji-capuchin-church-deir"
+          ]
+        }
+      ],
+      "also": [],
+      "axis": "institutions",
+      "period": "modern",
+      "topic": "محطّة دير الزور في سجلّ الكبّوشيّين",
+      "focus": "تاريخ البعثة، وإجمال المدارس، وتعليق الصورة",
+      "batch": 6,
+      "edition": 17,
+      "places": [
+        "deir",
+        "rashdiyah"
+      ],
+      "question": "deir-capuchin-station-local-school-register"
+    },
+    {
+      "id": "deir-rushdiya-supply-and-enumeration-1875-1890",
+      "title": "رشديّة الدير بين مراسلة اللوازم وإحصاء المعارف",
+      "summary": "سمّت مراسلة لوازم المدرسة سنة ١٢٩٢هـ بحسب وصفها المنشور. ويثبت قيد سنة ١٣٠٧هـ اسم «رشديّة الزور» في جدول مدارس الذكور.",
+      "scope": "رشديّة دير الزور في مراسلة المعارف المؤرّخة في ١٢٩٢هـ وإحصاء ١٣٠٧هـ.",
+      "related": [
+        "deir-furat-school-building-chronology",
+        "deir-ottoman-girls-school-and-crafts-school",
+        "deir-cuinet-school-table-1891"
+      ],
+      "sections": [
+        {
+          "id": "supplies",
+          "title": "مراسلة اللوازم",
+          "text": "أحال كاستونغاي ديون على المعاملة رقم ٢٥/٣٨ في مجموعة مكاتبات المعارف، المؤرّخة بالرابع من محرّم ١٢٩٢هـ. وذكر أنّها تخاطب حاكم إسكندرون بطلب إرسال أقلام ودفاتر إلى رشديّة الدير.",
+          "grade": "single",
+          "refs": [
+            "dion-deir-rushdiya-supply-file-1292"
+          ]
+        },
+        {
+          "id": "roster",
+          "title": "اسم المدرسة في إحصاء ١٣٠٧هـ",
+          "text": "أثبت متين منقشة في جدوله التفصيليّ «Zor Rüşdiyesi» بإزاء سنجق الزور، وأعطاها قيدًا واحدًا. ويظهر في جدول مجموع مدارس الذكور في الولايات والألوية العدد نفسه للسنجق.",
+          "grade": "single",
+          "refs": [
+            "menekse-ottoman-rushdiya-zor-roster-1307"
+          ]
+        },
+        {
+          "id": "opening",
+          "title": "تاريخ العمل وتاريخ الإنشاء",
+          "text": "يذكر الشاهد الأوّل إدارة لوازم المدرسة، ويحصيها الشاهد الثاني باسمها في السنجق. ولتعيين تاريخ إنشائها وموضع مبناها ومراحل انتقاله يُطلب قرار التأسيس ومراسلات تعيين المدرّسين.",
+          "grade": "unresolved",
+          "refs": [
+            "dion-deir-rushdiya-supply-file-1292",
+            "menekse-ottoman-rushdiya-zor-roster-1307"
+          ]
+        }
+      ],
+      "also": [],
+      "axis": "institutions",
+      "period": "ottoman",
+      "topic": "رشديّة دير الزور",
+      "focus": "اسم المدرسة ووظيفة كلّ شاهد",
+      "batch": 6,
+      "edition": 17,
+      "places": [
+        "deir",
+        "rashdiyah"
+      ],
+      "question": "deir-rushdiya-founding-and-material-order"
+    },
+    {
+      "id": "deir-cuinet-school-table-1891",
+      "title": "مدارس المدينة والسنجق في جدول كوينه",
+      "summary": "يتيح جدول كوينه عدّ مدارس مدينة الدير داخل سنجق الزور، وقراءة أعمدة المدارس والتلاميذ بحسب الجماعات والمواضع التي قيّدها.",
+      "scope": "مدينة دير الزور وأقضية السنجق في جدول كوينه عن أواخر القرن التاسع عشر.",
+      "related": [
+        "cuinet-deir-population-three-scales",
+        "deir-rushdiya-supply-and-enumeration-1875-1890",
+        "deir-public-school-expenses-in-ottoman-register-1308"
+      ],
+      "sections": [
+        {
+          "id": "city",
+          "title": "صفوف المدينة",
+          "text": "يُسند الجدول إلى مدينة دير الزور ثلاث خانات بحسب الجماعات. ويقيد مدرسة في عمود الثانويّ وأربعًا في عمود الابتدائيّ. وتجمع أرقام التلاميذ في خانات المدينة إلى مئة، منهم عشرون في السطر الموسوم بالبنات.",
+          "grade": "original",
+          "refs": [
+            "cuinet-school-table-reproduced-by-dion"
+          ]
+        },
+        {
+          "id": "district",
+          "title": "إجمال السنجق",
+          "text": "ينتهي الجدول إلى مدرسة واحدة في عمود الثانويّ وثلاث عشرة في عمود الابتدائيّ و١٧٠ تلميذًا. وتدخل في الحصيلة صفوف خارج المدينة، منها البصيرة ضمن الميادين وأبو كمال في صفّ مستقلّ.",
+          "grade": "original",
+          "refs": [
+            "cuinet-school-table-reproduced-by-dion"
+          ]
+        },
+        {
+          "id": "scope",
+          "title": "مقابلته بجداول المعارف",
+          "text": "تختلف خانات كوينه بحسب الجماعة، في حين يسرد كشف المعارف اختصاصات ومصروفات في مؤسّسات حكوميّة مسمّاة. وتحتاج مطابقة المدارس واحدة واحدة إلى قيد يسمّي المبنى أو المدرسة وتاريخ تسجيلها.",
+          "grade": "unresolved",
+          "refs": [
+            "cuinet-school-table-reproduced-by-dion",
+            "dion-zor-public-school-expenses-1308"
+          ]
+        }
+      ],
+      "also": [],
+      "axis": "institutions",
+      "period": "ottoman",
+      "topic": "جداول مدارس سنجق الزور",
+      "focus": "فصل صفوف المدينة وإجمال السنجق ووحدة العدّ",
+      "batch": 6,
+      "edition": 17,
+      "places": [
+        "deir",
+        "mayadin",
+        "abu-kamal"
+      ],
+      "question": "deir-cuinet-schools-school-by-school"
+    },
+    {
+      "id": "deir-public-school-expenses-in-ottoman-register-1308",
+      "title": "المعلّمات ومكتب المعارف في كشف نفقات السنجق",
+      "summary": "يصف بحث جامعيّ كشفًا عثمانيًّا لسبعة بنود في التعليم الحكوميّ، بينها ابتدائيّة الإناث ورشديّة دير الزور ومكتب لجنة المعارف.",
+      "scope": "دير الزور والسنجق بحسب كشف المعارف الذي يورده كاستونغاي ديون في ص ٧١–٧٢.",
+      "related": [
+        "deir-ottoman-girls-school-and-crafts-school",
+        "deir-cuinet-school-table-1891",
+        "deir-rushdiya-supply-and-enumeration-1875-1890"
+      ],
+      "sections": [
+        {
+          "id": "units",
+          "title": "المدارس ومكتب اللجنة",
+          "text": "يعدّ كاستونغاي ديون خمس ابتدائيّات في كشف النفقات، منها اثنتان بدير الزور للأولاد والبنات. ويُضاف إليهما في الدير بند الرشديّة وبند مكتب لجنة المعارف. بهذا يضمّ الكشف وحدات صرف إداريّة إلى جانب المدارس.",
+          "grade": "single",
+          "refs": [
+            "dion-zor-public-school-expenses-1308"
+          ]
+        },
+        {
+          "id": "staff",
+          "title": "اختصاصات العاملين",
+          "text": "يذكر وصف ابتدائيّة الإناث معلّمتين إحداهما للقراءة والأخرى للفنون، ويذكر أجرة بوّاب. ويورد في الرشديّة معلّمين لثلاثة مستويات ومعلّمًا للخطّ. تبيّن الأوصاف نوع العمل الذي يظهر في الكشف الإداريّ.",
+          "grade": "single",
+          "refs": [
+            "dion-zor-public-school-expenses-1308"
+          ]
+        },
+        {
+          "id": "date",
+          "title": "موضع التاريخ في المتن والحاشية",
+          "text": "يؤرّخ متن البحث الوثيقة بالأوّل من تمّوز ١٨٩٠، وتطبع الحاشية صيغتها «21 M 1308». تُحفظ كلّ صيغة في موضعها إلى حين مقابلة رأس الكشف وختمه وتعيين تاريخ القيد.",
+          "grade": "unresolved",
+          "refs": [
+            "dion-zor-public-school-expenses-1308"
+          ]
+        }
+      ],
+      "also": [],
+      "axis": "institutions",
+      "period": "ottoman",
+      "topic": "كشف نفقات المعارف في سنجق الزور",
+      "focus": "جهات القيد ووظائف التدريس وصيغة التاريخ",
+      "batch": 6,
+      "edition": 17,
+      "places": [
+        "deir"
+      ],
+      "question": "deir-school-expenses-register-720-61-original"
+    },
+    {
+      "id": "deir-rushdiya-staff-in-three-yearbooks",
+      "title": "معلّمو رشديّة الدير في خمس سالنامات",
+      "summary": "تتيح طبعات المعارف من ١٣١٦ إلى ١٣٢١هـ تتبّع أسماء المعلّم الأوّل والثاني والثالث ومعلّم الخطّ في رشديّة الدير.",
+      "scope": "رشديّة الدير، باب سنجق الزور في خمس طبعات من سالنامة نظارة المعارف.",
+      "related": [
+        "deir-rushdiya-supply-and-enumeration-1875-1890",
+        "deir-public-school-expenses-in-ottoman-register-1308"
+      ],
+      "sections": [
+        {
+          "id": "first",
+          "title": "المعلّم الأوّل",
+          "text": "سمّت الطبعات من ١٣١٦ إلى ١٣١٩ عثمان نوري أفندي معلّمًا أوّل في رشديّة الدير. ويشغل عبد اللطيف أفندي الخانة نفسها في طبعة ١٣٢١. تُؤرّخ الطبعات ورود كلّ اسم في صفّ وظيفته.",
+          "grade": "original",
+          "refs": [
+            "isam-maarif-zor-1316-roster",
+            "isam-maarif-zor-1318-roster",
+            "isam-maarif-zor-1321-roster",
+            "isam-maarif-zor-1317-roster",
+            "isam-maarif-zor-1319-roster"
+          ]
+        },
+        {
+          "id": "second",
+          "title": "المعلّمان الثاني والثالث",
+          "text": "في طبعة ١٣١٦ يرد محمّد حيدر معلّمًا ثانيًا وأحمد راسم معلّمًا ثالثًا. وفي الطبعات اللاحقة المعاينة يظهر أحمد راسم في وظيفة المعلّم الثاني. تثبت القوائم الاسم والوظيفة كما طُبعا في كلّ سنة.",
+          "grade": "original",
+          "refs": [
+            "isam-maarif-zor-1316-roster",
+            "isam-maarif-zor-1318-roster",
+            "isam-maarif-zor-1321-roster",
+            "isam-maarif-zor-1317-roster",
+            "isam-maarif-zor-1319-roster"
+          ]
+        },
+        {
+          "id": "writing",
+          "title": "معلّم الخطّ",
+          "text": "تورد الطبعات الخمس محمّد راسم في صفّ تعليم الخطوط أو حسن الخطّ. وتفصل بنية الجدول هذا الاسم وعمله عن صفّ أحمد راسم. وتبقى صلة الاسمين من مسائل البحث في قيود التعيين والتراجم.",
+          "grade": "original",
+          "refs": [
+            "isam-maarif-zor-1316-roster",
+            "isam-maarif-zor-1318-roster",
+            "isam-maarif-zor-1321-roster",
+            "isam-maarif-zor-1317-roster",
+            "isam-maarif-zor-1319-roster"
+          ]
+        }
+      ],
+      "also": [],
+      "axis": "people",
+      "period": "ottoman",
+      "topic": "هيئة الرشديّة",
+      "focus": "مقابلة وظائف الأعلام وأسماء أصحابها",
+      "batch": 6,
+      "edition": 17,
+      "places": [
+        "deir"
+      ],
+      "question": "deir-rushdiya-teacher-service-records"
+    },
+    {
+      "id": "deir-education-commission-staff-1316-to-1321",
+      "title": "رئيس لجنة معارف الزور وكاتبها في السالنامات",
+      "summary": "يتكرّر محمّد عارف أفندي رئيسًا للجنة المعارف. وتقابل الطبعات اسم الكاتب وأمين الصندوق في موضع واحد من الجدول.",
+      "scope": "إدارة معارف سنجق الزور في خمس طبعات من ١٣١٦ إلى ١٣٢١هـ.",
+      "related": [
+        "deir-rushdiya-staff-in-three-yearbooks",
+        "cuinet-zor-appointments-and-councils"
+      ],
+      "sections": [
+        {
+          "id": "head",
+          "title": "اسم رئيس اللجنة",
+          "text": "تصدّر محمّد عارف أفندي صفّ رئاسة لجنة المعارف في الطبعات الخمس. وتظهر إلى جانبه الرتبة الثالثة في طبعة ١٣١٦، والثانية من طبعة ١٣١٧ إلى طبعة ١٣٢١، بحسب الحقل المخصّص للرتبة.",
+          "grade": "original",
+          "refs": [
+            "isam-maarif-zor-1316-roster",
+            "isam-maarif-zor-1318-roster",
+            "isam-maarif-zor-1321-roster",
+            "isam-maarif-zor-1317-roster",
+            "isam-maarif-zor-1319-roster"
+          ]
+        },
+        {
+          "id": "clerk",
+          "title": "الكتابة وأمانة الصندوق",
+          "text": "جمع جدول إدارة المعارف بين الكتابة وأمانة الصندوق في صفّ واحد. يظهر عبد الرحمن بهجت أفندي في تلك الخانة في طبعة ١٣١٦، ثمّ يظهر محمّد رضا أفندي بدءًا من طبعة ١٣١٧.",
+          "grade": "original",
+          "refs": [
+            "isam-maarif-zor-1316-roster",
+            "isam-maarif-zor-1318-roster",
+            "isam-maarif-zor-1321-roster",
+            "isam-maarif-zor-1317-roster",
+            "isam-maarif-zor-1319-roster"
+          ]
+        },
+        {
+          "id": "limits",
+          "title": "تاريخ الرتبة والعمل",
+          "text": "يتجاور في النسخة عمودا الرتبة والتاريخ. ويطلب سجلّ التعيينات لتعيين تاريخ بدء الخدمة في الدير ومدّتها، ولربط الأسماء بتراجم مستقلة إذا سمّت المدينة والوظيفة.",
+          "grade": "unresolved",
+          "refs": [
+            "isam-maarif-zor-1316-roster",
+            "isam-maarif-zor-1318-roster",
+            "isam-maarif-zor-1321-roster",
+            "isam-maarif-zor-1317-roster",
+            "isam-maarif-zor-1319-roster"
+          ]
+        }
+      ],
+      "also": [],
+      "axis": "people",
+      "period": "ottoman",
+      "topic": "لجنة معارف سنجق الزور",
+      "focus": "تمييز أسماء شاغلي الوظيفة من حقول الرتبة وتاريخها",
+      "batch": 6,
+      "edition": 17,
+      "places": [
+        "deir"
+      ],
+      "question": "deir-education-commission-appointment-archive"
+    },
+    {
+      "id": "deir-rushdiya-student-counts-in-yearbooks",
+      "title": "عدد طلّاب رشديّة الدير في خمس طبعات",
+      "summary": "تتباين أعداد طلّاب الرشديّة في سالنامات المعارف. تحفظ الدراسة الرقم في موضعه وتعيّن الدفتر المطلوب لمقابلة الفروق.",
+      "scope": "قيد الرشديّة في خمس طبعات لنظارة المعارف من ١٣١٦ إلى ١٣٢١هـ.",
+      "related": [
+        "deir-rushdiya-staff-in-three-yearbooks",
+        "deir-cuinet-school-table-1891"
+      ],
+      "sections": [
+        {
+          "id": "numbers",
+          "title": "الأعداد المطبوعة",
+          "text": "تطبع نسختا ١٣١٦ و١٣١٧ العدد ١١٠ في سطر طلبة الرشديّة، وتطبع نسختا ١٣١٨ و١٣١٩ العدد ١١. وتورد نسخة ١٣٢١ العدد ١٠٠. وتقيد الطبعات الخمس واحدًا في سطر الخدمة المقابل.",
+          "grade": "original",
+          "refs": [
+            "isam-maarif-zor-1316-roster",
+            "isam-maarif-zor-1318-roster",
+            "isam-maarif-zor-1321-roster",
+            "isam-maarif-zor-1317-roster",
+            "isam-maarif-zor-1319-roster"
+          ]
+        },
+        {
+          "id": "different-survey",
+          "title": "قيد كوينه للمدينة",
+          "text": "في جدول المدينة عند كوينه يظهر عشرون تلميذًا في سطر المدرسة الثانويّة، وثلاثون في سطر الابتدائيّ لنفس الفئة. أما السالنامات فتورد أعدادًا في باب الرشديّة بمفردها وبزمن نشر مختلف.",
+          "grade": "original",
+          "refs": [
+            "cuinet-deir-school-languages-1891",
+            "isam-maarif-zor-1316-roster",
+            "isam-maarif-zor-1318-roster",
+            "isam-maarif-zor-1321-roster",
+            "isam-maarif-zor-1317-roster",
+            "isam-maarif-zor-1319-roster"
+          ]
+        },
+        {
+          "id": "register",
+          "title": "مقابلة سجلّ القيد",
+          "text": "تتطلّب قراءة سبب الفرق في طبعتَي ١٣١٨ و١٣١٩ مقابل الرقم في الطبعتين السابقتين سجلّ تلاميذ المدرسة أو مسوّدات السالنامات. يمكن حينها تعيين تاريخ العدّ وإثبات ما إذا كان العدد المطبوع يخصّ سنة أو فئة بعينها.",
+          "grade": "unresolved",
+          "refs": [
+            "isam-maarif-zor-1316-roster",
+            "isam-maarif-zor-1318-roster",
+            "isam-maarif-zor-1321-roster",
+            "isam-maarif-zor-1317-roster",
+            "isam-maarif-zor-1319-roster"
+          ]
+        }
+      ],
+      "also": [],
+      "axis": "institutions",
+      "period": "ottoman",
+      "topic": "عدّ التلاميذ في الرشديّة",
+      "focus": "الرقم المطبوع في كلّ طبعة وحدود المقارنة",
+      "batch": 6,
+      "edition": 17,
+      "places": [
+        "deir"
+      ],
+      "question": "deir-rushdiya-enrolment-register"
+    },
+    {
+      "id": "deir-town-boys-and-girls-primary-openings",
+      "title": "افتتاح ابتدائيّتَي الذكور والإناث في قصبة الدير",
+      "summary": "تسجّل جداول المعارف تاريخين لافتتاح مدرستَي القصبة ونفقات كلّ منهما. وتتّفق الطبعات في العامين وتختلف في رقم من مبلغ ابتدائيّة الإناث.",
+      "scope": "قصبة الدير في جداول افتتاح المدارس بباب سنجق الزور.",
+      "related": [
+        "deir-ottoman-girls-school-and-crafts-school",
+        "deir-public-school-expenses-in-ottoman-register-1308"
+      ],
+      "sections": [
+        {
+          "id": "openings",
+          "title": "تاريخا الافتتاح",
+          "text": "يضع الجدول ١٣٠٥ أمام ابتدائيّة الذكور في قصبة الدير، و١٣٠٢ أمام ابتدائيّة الإناث. ويتكرّر الترتيب في الطبعات الخمس. وتحمل الخانتان عنوان تاريخ افتتاح المدرسة.",
+          "grade": "original",
+          "refs": [
+            "isam-maarif-zor-1316-roster",
+            "isam-maarif-zor-1318-roster",
+            "isam-maarif-zor-1321-roster",
+            "isam-maarif-zor-1317-roster",
+            "isam-maarif-zor-1319-roster"
+          ]
+        },
+        {
+          "id": "entries",
+          "title": "قراءات المصروف",
+          "text": "في الصفّ الأوّل تقيد الطبعات ٦٬٢٥٠، وتصرّح الطبعات المتأخّرة بالقرش وحدةً للمصروف. وفي الصفّ الثاني تقرأ طبعة ١٣١٦ المبلغ ٥٠٬٩٣٢، بينما تظهر ٥٠٬٦٣٢ في الطبعات الأربع اللاحقة.",
+          "grade": "conflicting",
+          "refs": [
+            "isam-maarif-zor-1316-roster",
+            "isam-maarif-zor-1318-roster",
+            "isam-maarif-zor-1321-roster",
+            "isam-maarif-zor-1317-roster",
+            "isam-maarif-zor-1319-roster"
+          ]
+        },
+        {
+          "id": "meaning",
+          "title": "المدرسة والمبنى في صياغة الجدول",
+          "text": "يقدّم عنوان الكشف المبكّر المدارس المفتتحة بإنشاء جديد أو شراء. ويُطلب لكلّ صفّ سجلّ افتتاح أو حساب بناء لتعريف موقع المدرسة وتعيين مرحلة العمل التي قيّدها المصروف.",
+          "grade": "unresolved",
+          "refs": [
+            "isam-maarif-zor-1316-roster",
+            "isam-maarif-zor-1318-roster",
+            "isam-maarif-zor-1321-roster",
+            "isam-maarif-zor-1317-roster",
+            "isam-maarif-zor-1319-roster"
+          ]
+        }
+      ],
+      "also": [],
+      "axis": "institutions",
+      "period": "ottoman",
+      "topic": "ابتدائيّتا قصبة الدير",
+      "focus": "قراءة صفَّي الجنس وتواريخ الافتتاح والمصروف",
+      "batch": 6,
+      "edition": 17,
+      "places": [
+        "deir"
+      ],
+      "question": "deir-primary-girls-expenditure-source"
+    },
+    {
+      "id": "zor-school-enrolment-ratio-in-yearbook-1321",
+      "title": "الطلّاب والسكّان في صدر سالنامة الزور لسنة ١٣٢١هـ",
+      "summary": "يفصل المدخل بين رقم السكّان وإجمال التلاميذ في السنجق وعدد طلّاب الرشديّة في صفّها الخاصّ.",
+      "scope": "لواء الزور في صدر ص ٧٢٥ من سالنامة المعارف ١٣٢١هـ.",
+      "related": [
+        "deir-rushdiya-student-counts-in-yearbooks",
+        "cuinet-deir-population-three-scales"
+      ],
+      "sections": [
+        {
+          "id": "header",
+          "title": "إجمال السنجق",
+          "text": "في صدر باب الزور ١٠٠٬٠٠٠ في خانة مجموع السكّان، و٢٩٩ في خانة التلاميذ الذين يتعلّمون في المدارس. وفي خانة النسبة تورد السالنامة ٢٫٩٩ إلى ألف، وهو حاصل قسمة العدد الثاني على الأوّل وضربه في ألف.",
+          "grade": "original",
+          "refs": [
+            "isam-maarif-zor-1321-roster"
+          ]
+        },
+        {
+          "id": "school",
+          "title": "قيد الرشديّة",
+          "text": "يأتي أسفل الصفحة عدد الرشديّة، وهو ١٠٠، بعد جدول المدرّسين. يخصّ هذا الرقم المدرسة المسمّاة، فيما يرتبط الرقم ٢٩٩ بعنوان السنجق في أعلى الصفحة.",
+          "grade": "original",
+          "refs": [
+            "isam-maarif-zor-1321-roster"
+          ]
+        },
+        {
+          "id": "coverage",
+          "title": "حدود الحصر",
+          "text": "يمثّل الرقم المنشور نسبة الطلّاب الذين أحصتهم إدارة المعارف إلى مجموع السكّان الذي استعملته. وتحتاج معرفة الفئات الداخلة في العدّ وتاريخ الحصر إلى أوراق الإحصاء التي سبقت نشر السالنامة.",
+          "grade": "unresolved",
+          "refs": [
+            "isam-maarif-zor-1321-roster"
+          ]
+        }
+      ],
+      "also": [],
+      "axis": "institutions",
+      "period": "ottoman",
+      "topic": "إجماليّات المعارف في السنجق",
+      "focus": "تحديد وحدة العدّ وحساب النسبة المطبوعة",
+      "batch": 6,
+      "edition": 17,
+      "places": [
+        "deir"
+      ],
+      "question": "zor-1321-education-enumeration-scope"
+    },
+    {
+      "id": "ashara-and-its-villages-primary-schools-1321",
+      "title": "ابتدائيّات قضاء العشارة في سالنامة ١٣٢١هـ",
+      "summary": "تسرد السالنامة مُحكان والقوريّة وأبا حردوب بين مواضع المدارس، وتصل كلّ صفّ بالقضاء والسنة في عمودَين منفصلين.",
+      "scope": "قضاء العشارة في تتمّة جدول افتتاح المدارس في سالنامة ١٣٢١هـ.",
+      "related": [
+        "deir-public-school-expenses-in-ottoman-register-1308",
+        "deir-cuinet-school-table-1891"
+      ],
+      "sections": [
+        {
+          "id": "ashara",
+          "title": "العشارة في صدر مجموعة مواضع",
+          "text": "تورد الصفحة قضاء العشارة وعند مقابله موضع العشارة، ثمّ مُحكان والقوريّة في الصفّين التاليين. ويظهر رقم ١٣١٨ في صدر مجموعة صفوف، وتدلّ علامات الإعادة على تكراره في هذه الصفوف.",
+          "grade": "original",
+          "refs": [
+            "isam-maarif-zor-1321-schools-continuation"
+          ]
+        },
+        {
+          "id": "hardub",
+          "title": "أبو حردوب في مجموعة ١٣١٧",
+          "text": "بعد انتقال خانة السنة إلى ١٣١٧ تظهر أسماء من القضاء منها طيّانة وجديد عكيدات وحردوب وخشام. وتقابل الدراسة صيغة «حردوب» في حقل الموضع المطبوع باسم أبي حردوب المعروف على الفرات.",
+          "grade": "original",
+          "refs": [
+            "isam-maarif-zor-1321-schools-continuation"
+          ]
+        },
+        {
+          "id": "fields",
+          "title": "تتمّة القيد في المحفوظات",
+          "text": "يعيّن الجدول صفّ المدرسة ودرجة التعليم وسنة الافتتاح. وتطلب قراءة المبنى وأسماء المعلّمين وأمد العمل دفتر القيد عن كلّ موضع، وتُستعمل صيغة الموضع المطبوعة للبحث عنه.",
+          "grade": "unresolved",
+          "refs": [
+            "isam-maarif-zor-1321-schools-continuation"
+          ]
+        }
+      ],
+      "also": [],
+      "axis": "institutions",
+      "period": "ottoman",
+      "topic": "ابتدائيّات قضاء العشارة",
+      "focus": "تعيين اسم الموضع وتاريخ افتتاحه من عمودَي الجدول",
+      "batch": 6,
+      "edition": 17,
+      "places": [
+        "ashara-terqa",
+        "mahkan-town",
+        "abu-hardub"
+      ],
+      "question": "ashara-village-school-opening-records"
+    },
+    {
+      "id": "deir-teaching-languages-at-cuinet",
+      "title": "لغات القراءة والكتابة في مدارس الدير عند كوينه",
+      "summary": "يميّز شاهد القرن التاسع عشر بين ما يُدرّس في رشديّة الدير والمدارس الابتدائيّة، ويصف تعليم البنات عند الأرمن الكاثوليك.",
+      "scope": "مدارس مدينة دير الزور كما وصفها كوينه في مجلّده الثاني.",
+      "related": [
+        "deir-cuinet-school-table-1891",
+        "deir-syriac-school-licensing-dossiers"
+      ],
+      "sections": [
+        {
+          "id": "rushdiye",
+          "title": "القراءة والكتابة في الرشديّة",
+          "text": "ينسب كوينه الرشديّة إلى إشراف نظارة المعارف، ويذكر تعليم القراءة والكتابة بالعربيّة والتركيّة. ويضع العربيّة وقراءة القرآن في وصفه للابتدائيّات الملحقة بالمساجد أو الأحياء.",
+          "grade": "original",
+          "refs": [
+            "cuinet-deir-school-languages-1891"
+          ]
+        },
+        {
+          "id": "girls",
+          "title": "مدرسة البنات عند الأرمن الكاثوليك",
+          "text": "يذكر كوينه في وصف المدرسة القراءة والكتابة بالأرمنيّة والعربيّة والتركيّة. ويذكر أن المديرة أرمنيّة من القسطنطينيّة. ويصف قبول الرشديّة ومدرسة البنات لأطفال جماعات مختلفة.",
+          "grade": "original",
+          "refs": [
+            "cuinet-deir-school-languages-1891"
+          ]
+        },
+        {
+          "id": "comparison",
+          "title": "مدرسة مذكورة وقيد إداريّ مختلف",
+          "text": "يذكر كوينه المدرستين الأرمنيّتين في جدوله. وتورد السالنامة اللاحقة عبارة عن عدم وجود مدارس غير المسلمين والمدارس الأجنبيّة بالسنجق. يظلّ اختلاف الفترة ونطاق القيد محتاجًا إلى سجلات الترخيص والمدارس نفسها.",
+          "grade": "conflicting",
+          "refs": [
+            "cuinet-deir-school-languages-1891",
+            "isam-maarif-zor-1316-roster",
+            "isam-maarif-zor-1321-roster"
+          ]
+        }
+      ],
+      "also": [],
+      "axis": "institutions",
+      "period": "ottoman",
+      "topic": "اللغات المدرسيّة في دير الزور",
+      "focus": "تمييز وصف المقرّر من وصف القبول والقيود الإدارية",
+      "batch": 6,
+      "edition": 17,
+      "places": [
+        "deir"
+      ],
+      "question": "deir-armenian-girls-school-early-register"
+    },
+    {
+      "id": "zor-education-office-dates-in-1317-1319",
+      "title": "تاريخان في حقول رتب محمّد عارف وعثمان نوري",
+      "summary": "تثبت أسماء رئيس لجنة المعارف ومعلّم الرشديّة في ثلاث نسخ، ويتبدّل موضع تاريخين بين صفّيهما في طبعة ١٣١٩.",
+      "scope": "إدارة معارف الزور ورشديّة الدير في طبعات ١٣١٧ و١٣١٨ و١٣١٩هـ.",
+      "related": [
+        "deir-education-commission-staff-1316-to-1321",
+        "deir-rushdiya-staff-in-three-yearbooks"
+      ],
+      "sections": [
+        {
+          "id": "preceding",
+          "title": "التاريخان في طبعتين",
+          "text": "في طبعتَي ١٣١٧ و١٣١٨ يقع تاريخ «١ ش ٣١٦» في سطر محمّد عارف أفندي، ويقع «١٦ ر ٣١٦» في سطر عثمان نوري أفندي. يرد التاريخان إلى جوار خانة الرتبة.",
+          "grade": "original",
+          "refs": [
+            "isam-maarif-zor-1317-roster",
+            "isam-maarif-zor-1318-roster"
+          ]
+        },
+        {
+          "id": "changed",
+          "title": "موضعهما في طبعة ١٣١٩",
+          "text": "تحفظ طبعة ١٣١٩ ترتيب الوظيفتين والأسماء، وتضع «١٦ ر ٣١٦» في صفّ رئيس اللجنة و«١ ش ٣١٦» في صفّ المعلّم الأوّل. يستدعي تبادل الموضع مقابلة ملفَّي الخدمة.",
+          "grade": "conflicting",
+          "refs": [
+            "isam-maarif-zor-1317-roster",
+            "isam-maarif-zor-1318-roster",
+            "isam-maarif-zor-1319-roster"
+          ]
+        },
+        {
+          "id": "meaning",
+          "title": "صلة التاريخ بالرتبة",
+          "text": "تظهر في السالنامة رتبة رئيس اللجنة في حقل مستقلّ، ويتلوها حقل تاريخها. يستفيد التحقيق من سجلّ الرتب وأمر التعيين معًا ليضبط تاريخ منح الرتبة وتاريخ بدء الوظيفة.",
+          "grade": "unresolved",
+          "refs": [
+            "isam-maarif-zor-1317-roster",
+            "isam-maarif-zor-1318-roster",
+            "isam-maarif-zor-1319-roster"
+          ]
+        }
+      ],
+      "also": [],
+      "axis": "people",
+      "period": "ottoman",
+      "topic": "حقول الرتبة وتاريخها",
+      "focus": "مقابلة اسم الموظّف بالصفّ والتاريخ وحفظ رسم الشهر",
+      "batch": 6,
+      "edition": 17,
+      "places": [
+        "deir"
+      ],
+      "question": "zor-education-rank-two-dates-original"
+    },
+    {
+      "id": "zor-educational-yearbook-izmit-running-header",
+      "title": "عنوان الزور ورأس إزميت في صفحة المعارف ١٣١٩",
+      "summary": "يحمل رأس الصفحة اسم إزميت، ويبدأ متنها باب سنجق الزور. تقابل الدراسة شاهد الفهرسة بقيد السكان ومدرّسي الرشديّة.",
+      "scope": "صفحة ٩٦٣ من سالنامة المعارف لسنة ١٣١٩هـ، ومقابلها في طبعة ١٣٢١هـ.",
+      "related": [
+        "zor-school-enrolment-ratio-in-yearbook-1321",
+        "deir-rushdiya-staff-in-three-yearbooks"
+      ],
+      "sections": [
+        {
+          "id": "two-headings",
+          "title": "عنوانين في صفحة واحدة",
+          "text": "يظهر اسم إزميت في الرأس الجاري أعلى ص ٩٦٣ من سالنامة ١٣١٩. وتحت الزخرفة يبدأ الباب بعنوان سنجق الزور. ويسمّي المتن رشديّة الدير ورئيس لجنة معارف الزور، فيتعيّن موقع القيد عند قراءته ببنيته.",
+          "grade": "original",
+          "refs": [
+            "isam-maarif-zor-1319-roster"
+          ]
+        },
+        {
+          "id": "parallel",
+          "title": "الباب في الطبعة التالية المتاحة",
+          "text": "تبدأ طبعة ١٣٢١ باب الزور بعنوانه في الرأس والمتن. وتحمل الجدول العدديّ نفسه، ١٠٠٬٠٠٠ نسمة و٢٩٩ طالبًا ونسبة ٢٫٩٩ في الألف. تتّفق الأرقام المنشورة في الطبعتين ويحتاج تاريخ جمعها إلى كشف سابق عليهما.",
+          "grade": "original",
+          "refs": [
+            "isam-maarif-zor-1319-roster",
+            "isam-maarif-zor-1321-roster"
+          ]
+        },
+        {
+          "id": "citation",
+          "title": "تعيين صفحة الاستشهاد",
+          "text": "تساعد الإحالة التي تجمع رقم الصفحة وعنوان الباب واسم المدرسة على تمييز قيد الدير حين يُقرأ رأس الصفحة وحده. وتُذكر نسخة السالنامة ورقم صورتها عند الإحالة إلى المسح.",
+          "grade": "original",
+          "refs": [
+            "isam-maarif-zor-1319-roster",
+            "isam-maarif-zor-1321-roster"
+          ]
+        }
+      ],
+      "also": [],
+      "axis": "institutions",
+      "period": "ottoman",
+      "topic": "تعريف باب سنجق الزور في السالنامة",
+      "focus": "تمييز الرأس الجاري من باب المتن عند الاستشهاد",
+      "batch": 6,
+      "edition": 17,
+      "places": [
+        "deir"
+      ],
+      "question": "zor-1319-school-head-title-counterpart"
+    },
+    {
+      "id": "zor-village-school-grouped-and-named-openings",
+      "title": "مدارس القرى في كشوف افتتاح المعارف",
+      "summary": "تجمع طبعات مبكّرة مدارس قرى الزور في صفّ إجماليّ، فيما تُظهر طبعة ١٣٢١هـ أسماء قرى على صفوف مستقلّة.",
+      "scope": "قضاء الزور وفق جداول افتتاح ابتدائيّات القرى في طبعات المعارف.",
+      "related": [
+        "ashara-and-its-villages-primary-schools-1321",
+        "deir-town-boys-and-girls-primary-openings"
+      ],
+      "sections": [
+        {
+          "id": "group",
+          "title": "قيد يضمّ قرًى مختلفة",
+          "text": "تسجّل طبعتا ١٣١٧ و١٣١٨ في آخر باب الزور افتتاح ابتدائيّات في قرًى مختلفة تحت سنة ١٣١٤. وتطبع الأولى ستّ عشرة مدرسة في هذا الصفّ الإجماليّ، وتطبع الأخرى سبعًا.",
+          "grade": "conflicting",
+          "refs": [
+            "isam-maarif-zor-1317-roster",
+            "isam-maarif-zor-1318-roster"
+          ]
+        },
+        {
+          "id": "list",
+          "title": "أسماء في الصفوف المفصّلة",
+          "text": "ترد حطلة في ص ٧٢٥ سنة ١٣٢١ ضمن قضاء الزور، وترد البوكمال تحت قضاء أبي كمال. وفي ص ٧٢٦ تظهر الخريطة وعيّاش ضمن قضاء الزور، ويقع كلّ منهما في مجموعة سنة ١٣١٥.",
+          "grade": "original",
+          "refs": [
+            "isam-maarif-zor-1321-roster",
+            "isam-maarif-zor-1321-schools-continuation"
+          ]
+        },
+        {
+          "id": "match",
+          "title": "مطابقة القائمة بالصفّ الإجماليّ",
+          "text": "تؤدّي الحقول المسماة عملًا مختلفًا عن صفّ القرى الإجماليّ. ويُطلب كشفٌ يسمّي مدارس دفعة ١٣١٤ لتعيين ما يدخل من الأسماء في عدد سبعة أو ستّة عشر.",
+          "grade": "unresolved",
+          "refs": [
+            "isam-maarif-zor-1317-roster",
+            "isam-maarif-zor-1318-roster",
+            "isam-maarif-zor-1321-roster",
+            "isam-maarif-zor-1321-schools-continuation"
+          ]
+        }
+      ],
+      "also": [],
+      "axis": "institutions",
+      "period": "ottoman",
+      "topic": "افتتاح ابتدائيّات قرى قضاء الزور",
+      "focus": "تمييز الصفّ الإجماليّ من قائمة المواضع المسماة",
+      "batch": 6,
+      "edition": 17,
+      "places": [
+        "deir",
+        "abu-kamal"
+      ],
+      "question": "zor-village-schools-1314-named-list"
+    },
+    {
+      "id": "zor-no-idadi-entry-and-preparatory-school-works",
+      "title": "من خانة الإعداديّ في السالنامة إلى مدرسة التجهيز",
+      "summary": "تورد السالنامات عبارة عن الإعداديّ وتفرد قيدًا للرشديّة. وتُظهر وثائق الأشغال اللاحقة مرحلة تخصّ مدرسة التجهيز.",
+      "scope": "سنجق الزور في سالنامات المعارف ومدينة الدير في وثائق الأشغال سنة ١٩٢٩.",
+      "related": [
+        "deir-preparatory-school-in-government-works-1929",
+        "deir-furat-school-building-chronology",
+        "deir-rushdiya-staff-in-three-yearbooks"
+      ],
+      "sections": [
+        {
+          "id": "wording",
+          "title": "خانة الإعداديّ",
+          "text": "تسبق في سالنامات الزور قوائمَ الرشديّة عبارة تفيد بأنّ السنجق خلا من المكاتب الإعداديّة في القيد المنشور. ويفرد المدخل بعد هذه العبارة عنوانًا وموظّفين وعدد طلبة لرشديّة الدير.",
+          "grade": "original",
+          "refs": [
+            "isam-maarif-zor-1316-roster",
+            "isam-maarif-zor-1317-roster",
+            "isam-maarif-zor-1318-roster",
+            "isam-maarif-zor-1319-roster",
+            "isam-maarif-zor-1321-roster"
+          ]
+        },
+        {
+          "id": "works",
+          "title": "مبنى التجهيز في كتب الأشغال",
+          "text": "في متابعة أعمال الدولة اللاحقة يرد اسم مدرسة التجهيز في دير الزور ضمن ما نُفِّذ سنة ١٩٢٩. وتفيد العبارة تأريخ مرحلة من أعمال المبنى، فيما تحيل أسماء المدارس الأسبق إلى طبقات تعليميّة أخرى.",
+          "grade": "original",
+          "refs": [
+            "deir-works-1928-1931-excerpts"
+          ]
+        },
+        {
+          "id": "transitions",
+          "title": "تبدّل الاسم والمرحلة",
+          "text": "تحتاج مقابلة الرشديّة والمكتب السلطانيّ والتجهيز إلى سجلات تحدّد مكان كلّ مدرسة ودرجة التعليم وتاريخ تغيير الاسم. وفي هذه المقابلة يُقرأ اسم المدرسة بحسب السجلّ الذي سجّله.",
+          "grade": "unresolved",
+          "refs": [
+            "isam-maarif-zor-1321-roster",
+            "khafaji-furat-secondary-2019",
+            "deir-works-1928-1931-excerpts"
+          ]
+        }
+      ],
+      "also": [],
+      "axis": "institutions",
+      "period": "ottoman",
+      "topic": "تمييز درجات التعليم في السجلات",
+      "focus": "تعيين نوع المدرسة وزمن الشاهد عند مقارنة المطبوعات",
+      "batch": 6,
+      "edition": 17,
+      "places": [
+        "deir",
+        "furat-secondary-place"
+      ],
+      "question": "deir-education-level-transition-local-records"
+    },
+    {
+      "id": "zor-tribal-school-quota-and-roll-1892",
+      "title": "حصّة الزور وقيد الأسماء في مدرسة العشائر",
+      "summary": "خُصّص للزور أربعة أماكن في فتح المدرسة. ويعرض البحث الجامعيّ خمسة أسماء مرتبطة بقيد الدفعة الأولى.",
+      "scope": "متصرّفيّة الزور ومدرسة العشائر في إسطنبول في سنة ١٨٩٢.",
+      "related": [
+        "deir-rushdiya-staff-in-three-yearbooks",
+        "zor-tribal-school-turki-fifth-place"
+      ],
+      "sections": [
+        {
+          "id": "quota",
+          "title": "الحصّة في نظام التوزيع",
+          "text": "تضع موسوعة المعارف التركيّة متصرّفيّة الزور بين الوحدات التي خُصّص لكلٍّ منها أربعة أماكن في التصوّر الأوّل للمدرسة. وتدخل الحصّة في مجموع مخطّط بلغ خمسين طالبًا.",
+          "grade": "single",
+          "refs": [
+            "maarif-encyclopedia-tribal-school-quota"
+          ]
+        },
+        {
+          "id": "roll",
+          "title": "أرقام القيد",
+          "text": "ينقل نَيْزي تسلسل أرقام طلبة الزور من ٢١ إلى ٢٥. وتظهر في هذا الترتيب أسماء محمّد وعيسى ورمضان شلاش وأحمد شلاش وتركي. ويذكر البحث اسمَي أبَوَي محمّد وعيسى في وصف الترشّح.",
+          "grade": "single",
+          "refs": [
+            "aub-neyzi-zor-cohort-1892"
+          ]
+        },
+        {
+          "id": "reading",
+          "title": "كيف تُقابَل الحصّة بالأسماء؟",
+          "text": "تصف الحصّة ما قرّرته الإدارة في البداية، وتصف قائمة الأسماء من ربطهم البحث بسجلّ المدرسة. وتُطلب صورة كشف الأسماء بالتواريخ والرقم لكلّ طالب لمتابعة التمييز بين قرارات التوزيع والقبول الفعليّ.",
+          "grade": "unresolved",
+          "refs": [
+            "maarif-encyclopedia-tribal-school-quota",
+            "aub-neyzi-zor-cohort-1892"
+          ]
+        }
+      ],
+      "also": [],
+      "axis": "institutions",
+      "period": "ottoman",
+      "topic": "مدرسة العشائر وأنصبة القبول",
+      "focus": "الفصل بين الحصّة الإداريّة وقيد الطلبة",
+      "batch": 6,
+      "edition": 17,
+      "places": [
+        "deir"
+      ],
+      "question": "zor-tribal-school-first-roll-original"
+    },
+    {
+      "id": "zor-tribal-school-arrival-september-1892",
+      "title": "وصول دفعة من الزور في صحيفة «ترجمان حقيقت»",
+      "summary": "ينقل يونس غولر عن الصحيفة خبر وصول دفعة في ١٩ أيلول ١٨٩٢. ويمكن تعيين رقم العدد وصفحته وموضع استقبال الطلبة.",
+      "scope": "طلبة الزور في خبر إسطنبول المؤرّخ في أيلول ١٨٩٢.",
+      "related": [
+        "zor-tribal-school-quota-and-roll-1892",
+        "zor-tribal-school-exam-roll-1894"
+      ],
+      "sections": [
+        {
+          "id": "dates",
+          "title": "الوصول في ١٩ أيلول والنشر في ٢٠ أيلول",
+          "text": "ينقل غولر عن العدد ٤٢٥٩ أنّ أربعة عشر طالبًا من الزور وحلب والبصرة وصلوا في ١٩ أيلول ١٨٩٢. وينسب الخبر إلى ص ٢ من عدد اليوم التالي.",
+          "grade": "single",
+          "refs": [
+            "necmettin-guler-zor-tribal-school-press"
+          ]
+        },
+        {
+          "id": "reading",
+          "title": "البصرة واليمن في النقول",
+          "text": "يورد نَيْزي البصرة في فصل عرضه لطلبة الزور، ويورد اليمن في فصل يصف يوميّات الوصول. ويفصل النصّ المنقول عند غولر بين مجموعة الزور وحلب والبصرة وبين خبر ترتيب قدوم طلبة اليمن.",
+          "grade": "conflicting",
+          "refs": [
+            "aub-neyzi-zor-cohort-1892",
+            "aub-neyzi-turki-additional-admission",
+            "necmettin-guler-zor-tribal-school-press"
+          ]
+        },
+        {
+          "id": "reception",
+          "title": "الاستقبال قبل فتح المدرسة",
+          "text": "يذكر نصّ الخبر كما نقله غولر أنّ القادمين نزلوا ضيوفًا في المدرسة الملكيّة قبل انتقالهم إلى مدرستهم. ويثبت هذا أن تاريخ وصول الدفعة يسبق بدء الدروس.",
+          "grade": "single",
+          "refs": [
+            "necmettin-guler-zor-tribal-school-press"
+          ]
+        }
+      ],
+      "also": [],
+      "axis": "institutions",
+      "period": "ottoman",
+      "topic": "رحلة طلبة الزور إلى إسطنبول",
+      "focus": "تمييز يوم الوصول من النشر والقراءة المختلف عليها",
+      "batch": 6,
+      "edition": 17,
+      "places": [
+        "deir"
+      ],
+      "question": "zor-tribal-school-press-issue-4259"
+    },
+    {
+      "id": "zor-tribal-school-turki-fifth-place",
+      "title": "قيد تركي والموضع الخامس في دفعة الزور",
+      "summary": "تنقل الرسالة الجامعيّة طلب عليّ النجرس قبول ابنه تركي، وتسجّل للطالب رقمًا في كشف المجموعة الأولى.",
+      "scope": "سنجق الزور وإسطنبول، مراسلات ترشيح طلبة مدرسة العشائر.",
+      "related": [
+        "zor-tribal-school-quota-and-roll-1892",
+        "zor-tribal-school-exam-roll-1894"
+      ],
+      "sections": [
+        {
+          "id": "request",
+          "title": "طلب الإلحاق",
+          "text": "يورد نَيْزي من مراسلات أيلول ١٨٩٢ أنّ عليّ النجرس قدّم ابنه تركي للقبول عندما كان أربعة طلبة من الزور قد اختيروا. ويعطي وصفه اسم الأب والابن معًا.",
+          "grade": "single",
+          "refs": [
+            "aub-neyzi-turki-additional-admission"
+          ]
+        },
+        {
+          "id": "number",
+          "title": "القيد الخامس",
+          "text": "يظهر تركي في نهاية مجموعة الأرقام المتتابعة المنسوبة لطلبة الزور، ورقمه ٢٥ عند الباحث. ويتيح رقم القيد البحث في قوائم الصفوف من غير توسيع قراءة الاسم إلى معاصرين يحملونه.",
+          "grade": "single",
+          "refs": [
+            "aub-neyzi-zor-cohort-1892",
+            "aub-neyzi-zor-tribal-school-marks-1894"
+          ]
+        },
+        {
+          "id": "signature",
+          "title": "مقابلة نصّ المعاملة",
+          "text": "أحال الباحث إلى مجموعتين عثمانيّتين لنصّ المعاملة. ويُطلب الأصل لقراءة رسم الاسم والصفة التي ورد بها ورقم الورقة، ثمّ يقابل بقيد المدرسة.",
+          "grade": "unresolved",
+          "refs": [
+            "aub-neyzi-turki-additional-admission",
+            "aub-neyzi-zor-cohort-1892"
+          ]
+        }
+      ],
+      "also": [],
+      "axis": "people",
+      "period": "ottoman",
+      "topic": "ترشيح تركي بن عليّ النجرس",
+      "focus": "شاهد تسمية الأب وذكر الطالب في السجلّ",
+      "batch": 6,
+      "edition": 17,
+      "places": [
+        "deir"
+      ],
+      "question": "zor-tribal-school-turki-request-original"
+    },
+    {
+      "id": "zor-tribal-school-exam-roll-1894",
+      "title": "طلبة الزور في كشف صفوف مدرسة العشائر سنة ١٨٩٤",
+      "summary": "توزّع طلبة الزور في كشف رواه نَيْزي على الصفّين الثاني والثالث. يبيّن الكشف ما يزيده سجلّ الدرجات على قائمة الوصول.",
+      "scope": "الطلبة المرتبطون بالزور في كشف ١٤ آب ١٨٩٤.",
+      "related": [
+        "zor-tribal-school-quota-and-roll-1892",
+        "zor-tribal-school-turki-fifth-place"
+      ],
+      "sections": [
+        {
+          "id": "classes",
+          "title": "صفّان لمجموعة واحدة",
+          "text": "في وصف كشف ١٤ آب يرد محمّد وعيسى في الصفّ الثالث، ورمضان وأحمد شلاش وتركي في الصفّ الثاني. وتتّصل الأسماء بقيد دفعة الزور الأولى في الرسالة.",
+          "grade": "single",
+          "refs": [
+            "aub-neyzi-zor-cohort-1892",
+            "aub-neyzi-zor-tribal-school-marks-1894"
+          ]
+        },
+        {
+          "id": "exam",
+          "title": "صفة اختبار تركي",
+          "text": "يذكر نَيْزي أن كشف الصفّ الثاني أشار إلى إعادة اختبار الإملاء لتركي. يفيد بيان الاختبار في قراءة المرحلة التي بلغها، ويُطلب كشف لاحق لتعيين نتيجته.",
+          "grade": "single",
+          "refs": [
+            "aub-neyzi-zor-tribal-school-marks-1894"
+          ]
+        },
+        {
+          "id": "follow",
+          "title": "أصل الكشف",
+          "text": "حدّد نَيْزي معاملة الأرشيف بصيغة Y.MTV 102/88/3. ويمكن بمقابلة الأصل تمييز عنوان الصفّ وحقول السجلّ ورسم الأسماء من تلخيص الباحث.",
+          "grade": "unresolved",
+          "refs": [
+            "aub-neyzi-zor-tribal-school-marks-1894"
+          ]
+        }
+      ],
+      "also": [],
+      "axis": "institutions",
+      "period": "ottoman",
+      "topic": "كشف صفوف مدرسة العشائر",
+      "focus": "تتبّع الطالب من رقم القيد إلى مرحلة التعليم",
+      "batch": 6,
+      "edition": 17,
+      "places": [
+        "deir"
+      ],
+      "question": "zor-tribal-school-1894-mark-sheet-original"
+    },
+    {
+      "id": "deir-ramadan-shallash-graduation-dates",
+      "title": "تخرّج رمضان شلاش في روايتَي ١٨٩٧ و١٨٩٨",
+      "summary": "تتّفق الدراسات في انتقال شلاش إلى الحربيّة بعد مدرسة العشائر. وتختلف في سنة فراغه من المدرسة الأولى.",
+      "scope": "رمضان شلاش في المدرسة العشائريّة والمدرسة الحربيّة في إسطنبول.",
+      "related": [
+        "zor-tribal-school-exam-roll-1894",
+        "deir-ramadan-shallash-birth-and-residence"
+      ],
+      "sections": [
+        {
+          "id": "school",
+          "title": "المدرسة الأولى في قيد مؤرّخ",
+          "text": "يرد رمضان شلاش في وصف كشف ١٨٩٤ طالبًا في الصفّ الثاني. ويظهر في السلسلة الاسميّة برقم ٢٣، بين عيسى وأحمد شلاش بحسب نقل نَيْزي.",
+          "grade": "single",
+          "refs": [
+            "aub-neyzi-zor-cohort-1892",
+            "aub-neyzi-zor-tribal-school-marks-1894"
+          ]
+        },
+        {
+          "id": "graduation",
+          "title": "قراءتان لسنة التخرّج",
+          "text": "يؤرّخ نَيْزي التخرّج في مدرسة العشائر بسنة ١٨٩٧. ويذكر ميخائيل بروفانس سنة ١٨٩٨، ويضع الالتحاق بالحربيّة في العام نفسه. تُنسب كلّ قراءة إلى موضعها في البحث.",
+          "grade": "conflicting",
+          "refs": [
+            "aub-neyzi-zor-tribal-school-marks-1894",
+            "eup-provence-ramadan-shallash-career"
+          ]
+        },
+        {
+          "id": "archive",
+          "title": "الملفّ المطلوب",
+          "text": "يُطلب دفتر الشهادات أو إعلان توزيعها، وقيد الدخول إلى الحربيّة. وتعين مقابلة الوثيقتين على تأريخ كلّ مرحلة مستقلة.",
+          "grade": "unresolved",
+          "refs": [
+            "aub-neyzi-zor-tribal-school-marks-1894",
+            "eup-provence-ramadan-shallash-career"
+          ]
+        }
+      ],
+      "also": [],
+      "axis": "people",
+      "period": "ottoman",
+      "topic": "تعليم رمضان شلاش في إسطنبول",
+      "focus": "ترتيب مرحلتَي الدراسة وتعيين سنة التخرّج",
+      "batch": 6,
+      "edition": 17,
+      "places": [
+        "deir",
+        "shumaytiyya-village"
+      ],
+      "question": "deir-shallash-school-graduation-original"
+    },
+    {
+      "id": "deir-ramadan-shallash-birth-and-residence",
+      "title": "رمضان شلاش والشميطيّة في روايات المولد والنشأة",
+      "summary": "تتّصل ترجمة رمضان شلاش بالشميطيّة غربي الدير. وتحفظ المصادر أكثر من سنة للمولد، وتثبت مراسلات المدرسة حضور اسمه في أيلول ١٨٩٢.",
+      "scope": "قرية الشميطيّة ودير الزور قبل انتقال رمضان شلاش إلى إسطنبول.",
+      "related": [
+        "deir-ramadan-shallash-graduation-dates",
+        "zor-tribal-school-arrival-september-1892"
+      ],
+      "sections": [
+        {
+          "id": "village",
+          "title": "الشميطيّة في التراجم",
+          "text": "يُعيّن غسّان الخفاجي الشميطيّة مكان المولد والنشأة. ويصف بروفانس القرية في خبر دعوة صاحبها إلى إرسال الأبناء إلى مدرسة العشائر، وينقل عن ابن رمضان رواية المولد سنة ١٨٨٢.",
+          "grade": "corroborated",
+          "refs": [
+            "khafaji-ramadan-shallash-shumaytiyya",
+            "eup-provence-ramadan-shallash-career"
+          ]
+        },
+        {
+          "id": "years",
+          "title": "تعدّد سنوات المولد",
+          "text": "يروي الخفاجي سنة ١٨٨٢، وهي السنة التي ذكرها ابن رمضان لبروفانس. ويورد بروفانس أيضًا ١٨٧٩ في بعض السجلات و١٨٦٩ في ترجمتين مطبوعتين، ويرجّح عدم صحّة التاريخ الأقدم.",
+          "grade": "conflicting",
+          "refs": [
+            "khafaji-ramadan-shallash-shumaytiyya",
+            "eup-provence-ramadan-shallash-career"
+          ]
+        },
+        {
+          "id": "presence",
+          "title": "الشاهد المؤرّخ على التعلّم",
+          "text": "تذكر مراسلات القبول التي أحال إليها نَيْزي رمضان وأحمد من طلبة الدفعة الأولى سنة ١٨٩٢. وتصلح المراسلة شاهدًا على الترشّح للحضور المدرسيّ، ويظلّ قيد المولد مطلوبًا لتحديد سنة الولادة.",
+          "grade": "single",
+          "refs": [
+            "aub-neyzi-zor-cohort-1892"
+          ]
+        }
+      ],
+      "also": [],
+      "axis": "people",
+      "period": "ottoman",
+      "topic": "مولد رمضان شلاش ونشأته",
+      "focus": "المكان وصيغ التاريخ وشاهد التعليم المبكر",
+      "batch": 6,
+      "edition": 17,
+      "places": [
+        "deir",
+        "shumaytiyya-village"
+      ],
+      "question": "deir-ramadan-shallash-birth-original"
+    },
+    {
+      "id": "deir-city-school-rehabilitation-plan-september-2026",
+      "title": "ثلاث مدارس في خطّة تأهيل مدينة دير الزور",
+      "summary": "سمّى إعلان أيلول ٢٠٢٦ ثلاث مدارس في المدينة، وربط خطّة التأهيل المرحليّة بالغرف الجاهزة وأعداد الأبنية على مستوى المحافظة.",
+      "scope": "مدينة دير الزور في أخبار بداية العام الدراسيّ ٢٠٢٦–٢٠٢٧.",
+      "related": [
+        "deir-three-schools-maintenance-2026",
+        "deir-school-operations-habitat-2015"
+      ],
+      "sections": [
+        {
+          "id": "buildings",
+          "title": "المدارس الثلاث في خبر الخطّة",
+          "text": "أوردت سانا عن مديريّة التربية في ١٤ أيلول أسماء خالد بشّار، ومحمّد أمين مرزوق، ومحمّد الصالح المخصّصة للإناث. وردت المدارس في بيان المواقع التي يُنتظر تأهيلها في المدينة.",
+          "grade": "original",
+          "refs": [
+            "sana-deir-city-three-school-plans-september-2026"
+          ]
+        },
+        {
+          "id": "interim",
+          "title": "الغرف الجاهزة والفصل الدراسيّ",
+          "text": "بحثت المديريّة عن موضع لغرف جاهزة تستوعب الحلقة الأولى على الأقلّ في أيلول. وذكر الخبر أيضًا هدفًا يتجاوز ثلاثين مدرسة في المحافظة خلال الفصل الأوّل، وهو نطاق أوسع من قائمة المدينة.",
+          "grade": "original",
+          "refs": [
+            "sana-deir-city-three-school-plans-september-2026"
+          ]
+        },
+        {
+          "id": "inventory",
+          "title": "الإجماليّ على مستوى المحافظة",
+          "text": "سبق ذلك نشر إحصاء يورد ١٬٢٨٩ مبنًى مدرسيًّا في المحافظة، منها ٢٨١ خارج الخدمة، ونحو ١٤٠ دخلت في التأهيل والتفعيل. ويُطلب جدولٌ تفصيليّ لتعيين نتيجة التأهيل لكلّ مدرسة في قائمة المدينة.",
+          "grade": "original",
+          "refs": [
+            "sana-deir-school-readiness-september-2026",
+            "sana-deir-city-three-school-plans-september-2026"
+          ]
+        }
+      ],
+      "also": [],
+      "axis": "institutions",
+      "period": "recent",
+      "topic": "أسماء مدارس مدينة دير الزور في خطّة التأهيل",
+      "focus": "مرحلة الإعلان وفصل أعداد المدينة والمحافظة",
+      "batch": 6,
+      "edition": 17,
+      "places": [
+        "deir"
+      ],
+      "question": "deir-september-city-school-plan-completion"
+    },
+    {
+      "id": "deir-duwair-school-reopening-october-2026",
+      "title": "إعادة افتتاح مدرسة الدوير في تشرين الأوّل ٢٠٢٦",
+      "summary": "يوثّق خبر الافتتاح إعادة تشغيل مدرسة الدوير للحلقتين الأولى والثانية، ويقدّم بيان الوزارة عدد الشعب والسعة.",
+      "scope": "بلدة الدوير بريف دير الزور الشرقيّ، تشرين الأوّل ٢٠٢٦.",
+      "related": [
+        "deir-three-eastern-schools-rehab-2025",
+        "deir-city-school-rehabilitation-plan-september-2026"
+      ],
+      "sections": [
+        {
+          "id": "opening",
+          "title": "الافتتاح بعد التأهيل",
+          "text": "تعلن وزارة التربية إعادة افتتاح مدرسة الدوير للحلقتين الأولى والثانية بعد أعمال التأهيل بالتعاون مع المجتمع المحلّي. وأوردت سانا خبر افتتاحها في ١٥ تشرين الأوّل ٢٠٢٦.",
+          "grade": "corroborated",
+          "refs": [
+            "moed-deir-duwair-school-reopening-2026",
+            "sana-duwair-school-capacity-october-2026"
+          ]
+        },
+        {
+          "id": "rooms",
+          "title": "ستّ عشرة شعبة",
+          "text": "عدّت الوزارة ستّ عشرة شعبة صفيّة، وقدّرت طاقة المدرسة بنحو ٦٥٠ طالبًا وطالبة. وتبلغ القسمة التقريبيّة للسعة على عدد الشعب ٤١ في الشعبة، بوصفها وصفًا حسابيًّا للسعة المعلنة.",
+          "grade": "original",
+          "refs": [
+            "moed-deir-duwair-school-reopening-2026"
+          ]
+        },
+        {
+          "id": "attendance",
+          "title": "سجلّ الالتحاق بعد الافتتاح",
+          "text": "تفيد السعة في تعريف نطاق المنشأة حال التأهيل. ولتعيين الإشغال الفعليّ لكلّ حلقة وتوزّع الحصص على الشعب يُطلب سجلّ المدرسة في الفصل الأول.",
+          "grade": "unresolved",
+          "refs": [
+            "moed-deir-duwair-school-reopening-2026",
+            "sana-duwair-school-capacity-october-2026"
+          ]
+        }
+      ],
+      "also": [],
+      "axis": "institutions",
+      "period": "recent",
+      "topic": "عودة مدرسة الدوير إلى العمل",
+      "focus": "عدد الشعب والطاقة التي أعلنها خبر الافتتاح",
+      "batch": 6,
+      "edition": 17,
+      "places": [
+        "duwair-town"
+      ],
+      "question": "deir-duwair-school-active-classes"
+    },
+    {
+      "id": "deir-suwar-school-complex-october-2026",
+      "title": "مدارس مجمّع الصور والاكتظاظ الصفيّ في تشرين الأوّل",
+      "summary": "يورد التقرير حصيلة مدارس المجمّع، ويذكر شهادات عن أحجام صفوف بعينها. وتبيّن المقابلة نطاق كلّ عدد.",
+      "scope": "مجمّع الصور التربويّ شمال دير الزور عند افتتاح العام الدراسيّ ٢٠٢٦–٢٠٢٧.",
+      "related": [
+        "deir-city-school-rehabilitation-plan-september-2026",
+        "deir-duwair-school-reopening-october-2026"
+      ],
+      "sections": [
+        {
+          "id": "complex",
+          "title": "المدارس على مستوى المجمّع",
+          "text": "ينقل تقرير ١٤ تشرين الأوّل عن مشرف المجمّع أنّ من أصل ٩٦ مدرسة في نطاقه ٨٦ مؤهّلة وعشرًا خارج الخدمة. وتجمع الحصيلة المراحل الابتدائيّة والإعداديّة والثانويّة.",
+          "grade": "original",
+          "refs": [
+            "sana-suwar-complex-and-pupil-numbers-october-2026"
+          ]
+        },
+        {
+          "id": "classes",
+          "title": "الاكتظاظ في شعب معيّنة",
+          "text": "يضع المشرف مجموع طلبة المنطقة فوق ١١ ألفًا. ويصف المعلّمون بعض الشعب بأنها تستقبل أكثر من ٩٠ طالبًا وطالبة، وأخرى بين ٧٠ و٨٠. وتظلّ كلّ إفادة مرتبطة بنطاقها وطريقة ورودها.",
+          "grade": "original",
+          "refs": [
+            "sana-suwar-complex-and-pupil-numbers-october-2026"
+          ]
+        },
+        {
+          "id": "maintenance",
+          "title": "مشروعات الصيانة وحصيلة التشغيل",
+          "text": "ذكر المشرف تعهّدًا بصيانة سبع مدارس في مدينة الصور، وأشار إلى تأهيل مدارس بمبادرات أهليّة في الحريجي وأبي النتيل. وتُطلب كشوف المجمّع لتعيين المباني ومرحلة التأهيل والتشغيل في كلّ موضع.",
+          "grade": "original",
+          "refs": [
+            "sana-suwar-complex-and-pupil-numbers-october-2026"
+          ]
+        }
+      ],
+      "also": [],
+      "axis": "institutions",
+      "period": "recent",
+      "topic": "أعداد المدارس والشعب في الصور",
+      "focus": "الفرق بين نطاق المجمّع وحجم الشعبة في إفادات المعلّمين",
+      "batch": 6,
+      "edition": 17,
+      "places": [
+        "al-suwar-town"
+      ],
+      "question": "deir-suwar-class-roster-and-rehabilitation"
+    },
+    {
+      "id": "deir-busayrah-nursing-section-opening-2026",
+      "title": "شعبة التمريض والقبالة في البصيرة من القرار إلى الافتتاح",
+      "summary": "سمّى القرار الوزاريّ البصيرة والبوكمال في تشرين الأوّل. وذكر خبر كانون الأوّل افتتاح شعبة البصيرة بطاقة معلنة تبلغ عشرين طالبًا وطالبة.",
+      "scope": "مدرسة التمريض والقبالة بدير الزور وشعبتاها المذكورتان في قرار ٢٠٢٦.",
+      "related": [
+        "deir-city-school-rehabilitation-plan-september-2026",
+        "deir-duwair-school-reopening-october-2026"
+      ],
+      "sections": [
+        {
+          "id": "decision",
+          "title": "الشعبة في قرار تشرين الأوّل",
+          "text": "سمّى القرار ١٧/ت، المؤرّخ في ٨ تشرين الأوّل ٢٠٢٦، البصيرة والبوكمال ضمن الشعب التابعة لمدرسة تمريض دير الزور. ونُشر القرار وفق الفهرس في العدد ٤٣ من الجريدة الرسميّة في ٤ تشرين الثاني.",
+          "grade": "single",
+          "refs": [
+            "nawafith-nursing-sections-decree-17t-2026"
+          ]
+        },
+        {
+          "id": "opening",
+          "title": "افتتاح شعبة البصيرة",
+          "text": "أوردت سانا في ٢٠ كانون الأوّل افتتاح شعبة لمدرسة التمريض والقبالة في البصيرة بطاقة استيعابيّة تبلغ عشرين طالبًا وطالبة. وذكر الخبر في سياقه شعب البوكمال مع تباين الإقبال المبلّغ عنه.",
+          "grade": "original",
+          "refs": [
+            "sana-busayrah-nursing-section-december-2026"
+          ]
+        },
+        {
+          "id": "places",
+          "title": "نطاق القبول والتنفيذ",
+          "text": "تتيح المادة الثانية من القرار القبول لطلبة السنة الأولى المسجّلين في مفاضلة ٢٠٢٦–٢٠٢٧ ومتابعة دراستهم إلى السنة الثالثة. وتبيّن كشوف التسجيل الفعليّ حجم الدفعة وموقع الدراسة في كلّ شعبة.",
+          "grade": "single",
+          "refs": [
+            "nawafith-nursing-sections-decree-17t-2026",
+            "sana-busayrah-nursing-section-december-2026"
+          ]
+        }
+      ],
+      "also": [],
+      "axis": "institutions",
+      "period": "recent",
+      "topic": "التعليم المهنيّ الصحّي في البصيرة",
+      "focus": "تاريخ القرار والنشر والافتتاح وصفة الشعبة",
+      "batch": 6,
+      "edition": 17,
+      "places": [
+        "deir",
+        "busayrah",
+        "abu-kamal"
+      ],
+      "question": "deir-busayrah-nursing-first-enrollment"
     }
   ],
   "releases": [
@@ -20808,6 +22923,11 @@
       "edition": 16,
       "count": 25,
       "notes": "خمس وعشرون دراسة تفتح الدفعة السادسة من الموسوعة. أضيف تصنيف مداخل فهرس العائلات، وتحقّقت أسماء وألقاب في التراجم والمطبوعات. وربطت الدفعة تقريرَي المعارف والماليّة بمدارس الدير وقيود البلديّة، ودوّنت اختلافات الأرقام وتواريخ الشواهد في باب التحقيق."
+    },
+    {
+      "edition": 17,
+      "count": 25,
+      "notes": "خمس وعشرون دراسة تُتمّ الدفعة السادسة «مدارس المدينة وأوقافها». تقابل الدفعة خمس سالنامات للمعارف وتقرأ كشوف الرشديّة وافتتاح الابتدائيّات والقيود المؤرّخة لطلبة الزور في مدرسة العشائر. ووثّقت مصادرها المعاصرة أعمال التعليم في الدوير والصور والبصيرة، وربطت القيود القديمة بأسماء أصحابها ووظائفهم."
     }
   ]
 }

@@ -683,5 +683,176 @@
     "docs": [
       "marifa-deir-primary-teacher-election-1947"
     ]
+  },
+  {
+    "id": "duwair-basic-school",
+    "title": "مدرسة الدوير الأساسيّة",
+    "type": "مدرسة تعليم أساسيّ",
+    "summary": "أعلنت وزارة التربية إعادة افتتاح المدرسة للحلقتين الأولى والثانية بعد تأهيلها. وتضمّ ستّ عشرة شعبة بحسب بيانها.",
+    "places": [
+      "duwair-town"
+    ],
+    "articles": [
+      "deir-duwair-school-reopening-october-2026"
+    ],
+    "people": [],
+    "events": [
+      "deir-duwair-school-reopening-october-2026-event"
+    ],
+    "docs": [
+      "moed-deir-duwair-school-reopening-2026",
+      "sana-duwair-school-capacity-october-2026"
+    ]
+  },
+  {
+    "id": "al-suwar-school-complex",
+    "title": "مجمّع الصور التربويّ",
+    "type": "مجمّع تربويّ",
+    "summary": "أحصى المشرف ٩٦ مدرسة ضمن نطاق المجمّع في تقرير تشرين الأوّل ٢٠٢٦، بينها عشرٌ خارج الخدمة.",
+    "places": [
+      "al-suwar-town"
+    ],
+    "articles": [
+      "deir-suwar-school-complex-october-2026"
+    ],
+    "people": [],
+    "events": [
+      "deir-suwar-school-complex-october-2026-event"
+    ],
+    "docs": [
+      "sana-suwar-complex-and-pupil-numbers-october-2026"
+    ]
+  },
+  {
+    "id": "deir-nursing-and-midwifery-school",
+    "title": "مدرسة التمريض والقبالة في دير الزور",
+    "type": "مدرسة مهنيّة صحّيّة",
+    "summary": "يسمّي قرار ١٧/ت موضعَي البصيرة والبوكمال ضمن الشعب التابعة لمدرسة دير الزور. وأُعلن افتتاح شعبة البصيرة في كانون الأوّل ٢٠٢٦.",
+    "places": [
+      "deir",
+      "busayrah",
+      "abu-kamal"
+    ],
+    "articles": [
+      "deir-busayrah-nursing-section-opening-2026"
+    ],
+    "people": [],
+    "events": [
+      "deir-nursing-sections-decree-2026-event",
+      "deir-busayrah-nursing-section-opening-2026-event"
+    ],
+    "docs": [
+      "nawafith-nursing-sections-decree-17t-2026",
+      "sana-busayrah-nursing-section-december-2026"
+    ]
+  },
+  {
+    "id": "deir-ottoman-rushdiya",
+    "title": "رشديّة دير الزور",
+    "type": "مدرسة رشديّة",
+    "summary": "ترد الرشديّة في مراسلة للوازمها وفي إحصاء المعارف، وتورد السالنامات أسماء مدرّسيها وعدد طلّابها. تُطلب قيود المدرسة لتأريخ مراحل المبنى.",
+    "places": [
+      "deir"
+    ],
+    "articles": [
+      "deir-rushdiya-supply-and-enumeration-1875-1890",
+      "deir-rushdiya-staff-in-three-yearbooks",
+      "deir-rushdiya-student-counts-in-yearbooks",
+      "deir-teaching-languages-at-cuinet",
+      "zor-no-idadi-entry-and-preparatory-school-works"
+    ],
+    "people": [
+      "osman-nuri-deir-rushdiya",
+      "ahmad-rasim-deir-rushdiya",
+      "muhammad-rasim-deir-rushdiya"
+    ],
+    "events": [
+      "deir-rushdiya-school-supplies-1875-event",
+      "deir-rushdiya-yearbook-first-staff-1316-event"
+    ],
+    "docs": [
+      "dion-deir-rushdiya-supply-file-1292",
+      "menekse-ottoman-rushdiya-zor-roster-1307",
+      "isam-maarif-zor-1316-roster",
+      "isam-maarif-zor-1317-roster",
+      "isam-maarif-zor-1318-roster",
+      "isam-maarif-zor-1319-roster",
+      "isam-maarif-zor-1321-roster"
+    ]
+  },
+  {
+    "id": "zor-ottoman-education-commission",
+    "title": "لجنة معارف سنجق الزور",
+    "type": "إدارة معارف",
+    "summary": "تفرد السالنامات صفًّا للرئيس وصفًّا للكاتب وأمين الصندوق، وتورد كشفًا منفصلًا بأسماء معلّمي الرشديّة.",
+    "places": [
+      "deir"
+    ],
+    "articles": [
+      "deir-education-commission-staff-1316-to-1321",
+      "zor-education-office-dates-in-1317-1319",
+      "zor-educational-yearbook-izmit-running-header"
+    ],
+    "people": [
+      "muhammad-arif-zor-education"
+    ],
+    "events": [
+      "deir-rushdiya-yearbook-first-staff-1316-event"
+    ],
+    "docs": [
+      "isam-maarif-zor-1316-roster",
+      "isam-maarif-zor-1317-roster",
+      "isam-maarif-zor-1318-roster",
+      "isam-maarif-zor-1319-roster",
+      "isam-maarif-zor-1321-roster"
+    ]
+  },
+  {
+    "id": "imperial-tribal-school-zor-intake",
+    "title": "مدرسة العشائر في إسطنبول وطلبة الزور",
+    "type": "مدرسة",
+    "summary": "تظهر أسماء من الزور في قوائم الدفعة الأولى سنة ١٨٩٢ وكشف الصفوف سنة ١٨٩٤. تُقرأ الإحالات المؤرّخة بحسب ما يثبته كلّ قيد.",
+    "places": [
+      "deir",
+      "shumaytiyya-village"
+    ],
+    "articles": [
+      "zor-tribal-school-quota-and-roll-1892",
+      "zor-tribal-school-arrival-september-1892",
+      "zor-tribal-school-exam-roll-1894",
+      "deir-ramadan-shallash-graduation-dates"
+    ],
+    "people": [
+      "ramadan-shallash"
+    ],
+    "events": [
+      "zor-tribal-school-arrival-1892-event",
+      "zor-tribal-school-marks-1894-event"
+    ],
+    "docs": [
+      "maarif-encyclopedia-tribal-school-quota",
+      "aub-neyzi-zor-cohort-1892",
+      "necmettin-guler-zor-tribal-school-press",
+      "aub-neyzi-zor-tribal-school-marks-1894"
+    ]
+  },
+  {
+    "id": "deir-capuchin-mission-station-early-modern",
+    "title": "محطّة الكبّوشيّين في دير الزور",
+    "type": "محطّة رعويّة",
+    "summary": "يذكرها كتاب الأب كونستان في قوائم المحطّات ويضع صورة للمدينة إلى جوار إحصاء أعمال البعثة.",
+    "places": [
+      "deir"
+    ],
+    "articles": [
+      "deir-capuchin-station-and-school-network-1931",
+      "deir-capuchin-jesus-king-chronology"
+    ],
+    "people": [],
+    "events": [],
+    "docs": [
+      "webaram-capuchins-deir-station-city-view-1931",
+      "khafaji-capuchin-church-deir"
+    ]
   }
 ]

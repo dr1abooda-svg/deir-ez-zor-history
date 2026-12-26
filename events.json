@@ -1587,5 +1587,167 @@
     "period": "recent",
     "axis": "institutions",
     "topic": "الخدمات المدرسيّة"
+  },
+  {
+    "id": "deir-school-rehab-plan-september-2026-event",
+    "title": "إعلان خطّة تأهيل مدارس في مدينة دير الزور",
+    "date": "١٤ أيلول ٢٠٢٦",
+    "iso": "2026-09-14",
+    "sort": 2026.7,
+    "source": "sana-deir-city-three-school-plans-september-2026",
+    "article": "deir-city-school-rehabilitation-plan-september-2026",
+    "places": [
+      "deir"
+    ],
+    "where": "مدينة دير الزور",
+    "description": "سمّى خبر مديريّة التربية ثلاث مدارس ضمن خطّة التأهيل.",
+    "topic": "مدارس المدينة",
+    "period": "recent",
+    "axis": "institutions",
+    "precision": "day"
+  },
+  {
+    "id": "deir-duwair-school-reopening-october-2026-event",
+    "title": "نشر خبر إعادة افتتاح مدرسة الدوير",
+    "date": "١٥ تشرين الأوّل ٢٠٢٦",
+    "iso": "2026-10-15",
+    "sort": 2026.786,
+    "source": "sana-duwair-school-capacity-october-2026",
+    "article": "deir-duwair-school-reopening-october-2026",
+    "places": [
+      "duwair-town"
+    ],
+    "where": "بلدة الدوير",
+    "description": "أُعلن تشغيل المدرسة للحلقتين الأولى والثانية بعد التأهيل.",
+    "topic": "مدارس الريف الشرقيّ",
+    "period": "recent",
+    "axis": "institutions",
+    "precision": "day"
+  },
+  {
+    "id": "deir-suwar-school-complex-october-2026-event",
+    "title": "نشر تقرير أبنية المدارس في مجمّع الصور",
+    "date": "١٤ تشرين الأوّل ٢٠٢٦",
+    "iso": "2026-10-14",
+    "sort": 2026.783,
+    "source": "sana-suwar-complex-and-pupil-numbers-october-2026",
+    "article": "deir-suwar-school-complex-october-2026",
+    "places": [
+      "al-suwar-town"
+    ],
+    "where": "مدينة الصور",
+    "description": "تضمّن التقرير إحصاء المجمّع ووصف اكتظاظ عدد من الشعب.",
+    "topic": "مدارس شمال دير الزور",
+    "period": "recent",
+    "axis": "institutions",
+    "precision": "day"
+  },
+  {
+    "id": "deir-nursing-sections-decree-2026-event",
+    "title": "قرار فتح شعب التمريض والقبالة في دير الزور",
+    "date": "٨ تشرين الأوّل ٢٠٢٦",
+    "iso": "2026-10-08",
+    "sort": 2026.767,
+    "source": "nawafith-nursing-sections-decree-17t-2026",
+    "article": "deir-busayrah-nursing-section-opening-2026",
+    "places": [
+      "deir",
+      "busayrah",
+      "abu-kamal"
+    ],
+    "where": "البصيرة والبوكمال في قيد دير الزور",
+    "description": "سمّى القرار موضعَي الشعب التابعة لمدرسة تمريض دير الزور.",
+    "topic": "التعليم المهنيّ الصحّي",
+    "period": "recent",
+    "axis": "institutions",
+    "precision": "day"
+  },
+  {
+    "id": "deir-busayrah-nursing-section-opening-2026-event",
+    "title": "افتتاح شعبة التمريض والقبالة في البصيرة",
+    "date": "٢٠ كانون الأوّل ٢٠٢٦",
+    "iso": "2026-12-20",
+    "sort": 2026.968,
+    "source": "sana-busayrah-nursing-section-december-2026",
+    "article": "deir-busayrah-nursing-section-opening-2026",
+    "places": [
+      "busayrah"
+    ],
+    "where": "مدينة البصيرة",
+    "description": "أعلن الخبر افتتاح الشعبة بطاقة عشرين طالبًا وطالبة.",
+    "topic": "التعليم المهنيّ الصحّي",
+    "period": "recent",
+    "axis": "institutions",
+    "precision": "day"
+  },
+  {
+    "id": "deir-rushdiya-school-supplies-1875-event",
+    "title": "طلب لوازم لرشديّة الدير",
+    "date": "١٢٩٢هـ / ١٨٧٥م",
+    "sort": 1875,
+    "precision": "year",
+    "source": "dion-deir-rushdiya-supply-file-1292",
+    "article": "deir-rushdiya-supply-and-enumeration-1875-1890",
+    "places": [
+      "deir"
+    ],
+    "where": "رشديّة دير الزور",
+    "description": "أحال البحث إلى طلب إرسال لوازم مدرسيّة للرشديّة.",
+    "topic": "مدارس السنجق",
+    "period": "ottoman",
+    "axis": "institutions"
+  },
+  {
+    "id": "deir-rushdiya-yearbook-first-staff-1316-event",
+    "title": "نشر قائمة معلّمي الرشديّة في سالنامة ١٣١٦هـ",
+    "date": "١٣١٦هـ / ١٨٩٨م",
+    "sort": 1898,
+    "precision": "year",
+    "source": "isam-maarif-zor-1316-roster",
+    "article": "deir-rushdiya-staff-in-three-yearbooks",
+    "places": [
+      "deir"
+    ],
+    "where": "رشديّة دير الزور",
+    "description": "سمّت السالنامة أربعة معلّمين وفصلت وظائفهم في جدول المدرسة.",
+    "topic": "مدارس السنجق",
+    "period": "ottoman",
+    "axis": "institutions"
+  },
+  {
+    "id": "zor-tribal-school-arrival-1892-event",
+    "title": "خبر وصول دفعة طلبة من الزور وحلب والبصرة",
+    "date": "١٩ أيلول ١٨٩٢",
+    "sort": 1892.716,
+    "precision": "day",
+    "source": "necmettin-guler-zor-tribal-school-press",
+    "article": "zor-tribal-school-arrival-september-1892",
+    "places": [
+      "deir"
+    ],
+    "where": "إسطنبول؛ الزور ضمن مواضع القدوم",
+    "description": "ورد يوم الوصول في النصّ الذي نقله غولر عن العدد ٤٢٥٩ من ترجمان حقيقت.",
+    "topic": "مدرسة العشائر",
+    "period": "ottoman",
+    "axis": "institutions",
+    "iso": "1892-09-19"
+  },
+  {
+    "id": "zor-tribal-school-marks-1894-event",
+    "title": "قيد صفوف طلبة الزور في مدرسة العشائر",
+    "date": "١٤ آب ١٨٩٤",
+    "sort": 1894.615,
+    "precision": "day",
+    "source": "aub-neyzi-zor-tribal-school-marks-1894",
+    "article": "zor-tribal-school-exam-roll-1894",
+    "places": [
+      "deir"
+    ],
+    "where": "مدرسة العشائر في إسطنبول",
+    "description": "يؤرّخ نَيْزي كشف الدرجات ويورد الصفّين اللذين ظهر فيهما طلبة الزور.",
+    "topic": "مدرسة العشائر",
+    "period": "ottoman",
+    "axis": "institutions",
+    "iso": "1894-08-14"
   }
 ]
