@@ -49,7 +49,7 @@
       data-kind="مدينة" data-area="city" data-lat="35.33117867" data-lon="40.12394168" data-radius="0" data-search="دير الزّور ديرالزور الدير Deir ez-Zor Deir Ezzor Dayr az Zawr Deyrizor Der">
         <a href="place-deir.html">دير الزور</a>
         <span>مدينة · نقطة تمثيلية</span>
-        <span>الملفات · ٥</span>
+        <span>الملفات · ٧</span>
         <button type="button" class="locate" hidden>حدّد على الخريطة</button>
         <button type="button" data-select-place="deir" hidden>أحداث دير الزور</button>
       </div><div class="place-chip" data-place="old-deir"
@@ -73,6 +73,13 @@
         <span>الملفات · ١</span>
 
         <button type="button" data-select-place="suspension-bridge" hidden>أحداث الجسر المعلّق</button>
+      </div><div class="place-chip" data-place="busayrah"
+      data-kind="بلدة على الفرات" data-area="near" data-lat="35.15527647" data-lon="40.42684443" data-radius="0" data-search="بصيرة Al Busayrah Al-Busayrah">
+        <a href="place-busayrah.html">البصيرة</a>
+        <span>بلدة على الفرات · نقطة تمثيلية</span>
+        <span>الملفات · ٢</span>
+        <button type="button" class="locate" hidden>حدّد على الخريطة</button>
+        <button type="button" data-select-place="busayrah" hidden>أحداث البصيرة</button>
       </div></div>
   </section>
   <section class="timeline" aria-labelledby="timeline-heading">
@@ -80,13 +87,13 @@
     <p>تُرتّب الفترات بحسب بدايتها والتقديرات في موضعها التقريبي. راجع تاريخ الشاهد أسفل كل واقعة. اختر مرشّحًا أو اجمع بين أكثر من واحد.</p>
     <button type="button" id="reset-timeline" class="map-event" hidden>أظهر كل الأحداث</button>
     <div id="timeline-filters" class="timeline-filters" hidden>
-      <label>المكان<select id="event-place"><option value="">جميع المواضع</option><option value="deir">دير الزور</option><option value="old-deir">الدير العتيق</option><option value="covered-market">السوق المقبّي</option><option value="suspension-bridge">الجسر المعلّق</option><option value="regional">نطاقات أوسع أو غير معيّنة</option></select></label>
+      <label>المكان<select id="event-place"><option value="">جميع المواضع</option><option value="deir">دير الزور</option><option value="old-deir">الدير العتيق</option><option value="covered-market">السوق المقبّي</option><option value="suspension-bridge">الجسر المعلّق</option><option value="busayrah">البصيرة</option><option value="regional">نطاقات أوسع أو غير معيّنة</option></select></label>
       <label>الفترة<select id="event-period"><option value="">كل الفترات</option><option value="ancient">العصور القديمة</option><option value="medieval">العصور الإسلامية والوسيطة</option><option value="ottoman">العهد العثماني</option><option value="modern">من ١٩١٨ إلى ٢٠١٠</option><option value="recent">منذ ٢٠١١</option></select></label>
       <label>المحور<select id="event-axis"><option value="">كل المحاور</option><option value="islamic">التاريخ الإسلامي والعثماني</option><option value="geography">الجغرافيا والأحياء والمعالم</option><option value="heritage">الحياة الاجتماعية والتراث الشعبي</option></select></label>
       <label>من سنة ميلادية<input type="number" id="event-from" inputmode="numeric"></label>
       <label>إلى سنة ميلادية<input type="number" id="event-to" inputmode="numeric"></label>
       <label>دقّة التاريخ<select id="event-precision"><option value="">كل التواريخ</option><option value="day">يوم محدد</option><option value="month">شهر</option><option value="year">سنة</option><option value="range">فترة</option><option value="approx">تقدير</option><option value="disputed">تاريخ مختلف عليه</option></select></label>
-      <label>الموضوع<select id="event-topic"><option value="">كل الموضوعات</option><option>الإدارة</option><option>العمران والمعابر</option><option>الذاكرة</option></select></label>
+      <label>الموضوع<select id="event-topic"><option value="">كل الموضوعات</option><option>الإدارة</option><option>العمران والمعابر</option><option>الذاكرة</option><option>الطرق والرحلات</option></select></label>
     </div>
     <p id="timeline-status" role="status" hidden></p>
     <div class="event-stream"><article class="event" id="event-zor-centre" data-places="deir"
@@ -111,6 +118,18 @@
       <li>تاريخ الشاهد · ٤ آذار ١٩٠٩<br><a href="source-bell-1909.html">الجسران في يوميّة ٤ آذار ١٩٠٩</a></li>
       <li><a href="article-euphrates-crossings.html">اقرأ المقال</a></li>
 
+    </ul>
+    <button class="map-event" type="button" hidden>اعرض المواضع على الخريطة</button>
+  </article><article class="event" id="event-bell-busayrah-road" data-places="deir busayrah"
+    data-start="1909.178" data-end="1909.178" data-periods="ottoman" data-axis="geography" data-precision="day" data-period="ottoman" data-topic="الطرق والرحلات">
+    <p class="event-date"><time datetime="1909-03-06">٦ آذار ١٩٠٩</time> · يوم محدد</p>
+    <span>الجغرافيا والأحياء والمعالم</span>
+    <h3>بِلّ تكتب أسماء المواضع على طريق البصيرة</h3><p>يُرتّب التفريغ أسماء القرى على المسير، ويُحفظ فيه الفرق بين ما رأته الرحّالة وما بلَغها من اسم.</p>
+    <p class="record-meta">من الدير على طريق البصيرة · الطرق والرحلات</p>
+    <ul class="citations">
+      <li>تاريخ الشاهد · ٦ آذار ١٩٠٩<br><a href="source-bell-busayrah.html">الطريق من الدير في يوميّة ٦ آذار ١٩٠٩</a></li>
+      <li><a href="article-busayrah-route.html">اقرأ المقال</a></li>
+      <li><a href="question-bank-toponym.html">تابع التحقيق</a></li>
     </ul>
     <button class="map-event" type="button" hidden>اعرض المواضع على الخريطة</button>
   </article><article class="event" id="event-bridge-photo" data-places="suspension-bridge deir"

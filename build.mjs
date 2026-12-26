@@ -792,7 +792,7 @@ page("index.html", siteName, "موسوعة تاريخية موثّقة عن دي
       <figcaption><a href="article-euphrates-crossings.html">معابر الفرات عند الدير</a><span>صورة الجسر المعلّق نحو ١٩٣٥، بيير أنطوان برورييه. <a href="source-berrurier-bridge.html">بطاقة الصورة</a></span></figcaption>
     </figure>
   </section>
-  <div class="axis-bar"><a href="topics.html">محاور الموسوعة</a><span>${number(articles.length)} دراسة مكتملة</span><a href="releases.html">الإصدار <bdi>${html(data.version)}</bdi></a></div>
+  <div class="axis-bar"><a href="topics.html">محاور الموسوعة</a><span>${number(articles.length)} موادّ في الموسوعة</span><a href="releases.html">الإصدار <bdi>${html(data.version)}</bdi></a></div>
   <div class="home-sections">
     <section><div class="section-heading"><h2>من الموسوعة</h2><a href="articles.html">كلّ الدراسات</a></div>${list(articles.slice(-5).reverse(), articlePath)}</section>
     <aside><div class="section-heading"><h2>قيد التحقيق</h2><a href="questions.html">كلّ المسائل</a></div>${list(questions.slice(0,3), questionPath)}</aside>

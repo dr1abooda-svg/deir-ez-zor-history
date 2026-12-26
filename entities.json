@@ -10,17 +10,22 @@
     "period": "ottoman",
     "summary": "رحّالة زارت الدير في آذار ١٩٠٩، وتصف يوميّاتها معابر الفرات والبساتين عند المدينة.",
     "refs": [
-      "bell-1909"
+      "bell-1909",
+      "bell-busayrah"
     ],
     "places": [
-      "deir"
+      "deir",
+      "busayrah"
     ],
     "articles": [
       "euphrates-crossings",
-      "zor-name"
+      "zor-name",
+      "busayrah-route",
+      "river-irrigation"
     ],
     "events": [
-      "bell-crossing"
+      "bell-crossing",
+      "bell-busayrah-road"
     ],
     "links": []
   },

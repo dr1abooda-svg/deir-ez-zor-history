@@ -85,5 +85,25 @@
     "source": "un-city-profile",
     "article": "city-expansion",
     "precision": "month"
+  },
+  {
+    "id": "bell-busayrah-road",
+    "sort": 1909.178,
+    "iso": "1909-03-06",
+    "date": "٦ آذار ١٩٠٩",
+    "period": "ottoman",
+    "axis": "geography",
+    "topic": "الطرق والرحلات",
+    "title": "بِلّ تكتب أسماء المواضع على طريق البصيرة",
+    "description": "يُرتّب التفريغ أسماء القرى على المسير، ويُحفظ فيه الفرق بين ما رأته الرحّالة وما بلَغها من اسم.",
+    "places": [
+      "deir",
+      "busayrah"
+    ],
+    "where": "من الدير على طريق البصيرة",
+    "source": "bell-busayrah",
+    "article": "busayrah-route",
+    "question": "bank-toponym",
+    "precision": "day"
   }
 ]

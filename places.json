@@ -24,7 +24,9 @@
       "zor-name",
       "city-expansion",
       "covered-souk",
-      "karawan-studio"
+      "karawan-studio",
+      "river-irrigation",
+      "busayrah-route"
     ],
     "questions": [
       "identify-crossings",
@@ -111,5 +113,31 @@
     "lon": null,
     "reference": null,
     "precision": "موضع تاريخي لم يُضبط على خريطة"
+  },
+  {
+    "id": "busayrah",
+    "name": "البصيرة",
+    "aliases": [
+      "بصيرة",
+      "Al Busayrah",
+      "Al-Busayrah"
+    ],
+    "kind": "بلدة على الفرات",
+    "precision": "علامة تمثيلية من فهرس اليوميّة",
+    "lat": 35.15527647,
+    "lon": 40.42684443,
+    "reference": "https://gertrudebell.ncl.ac.uk/d/GB-2-11-3-6",
+    "description": "يُعيّن فهرس جامعة نيوكاسل البصيرة موضعًا ليوميّة غيرترود بِلّ في السادس من آذار ١٩٠٩. تحمل العلامة على موضع البلدة في الفهرس.",
+    "sources": [
+      "bell-busayrah"
+    ],
+    "articles": [
+      "busayrah-route",
+      "river-irrigation"
+    ],
+    "questions": [
+      "bank-toponym"
+    ],
+    "area": "near"
   }
 ]

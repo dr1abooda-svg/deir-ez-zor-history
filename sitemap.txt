@@ -11,6 +11,7 @@ https://dr1abooda-svg.github.io/deir-ez-zor-history/document-un-city-profile.htm
 https://dr1abooda-svg.github.io/deir-ez-zor-history/document-sana-covered-souk.html
 https://dr1abooda-svg.github.io/deir-ez-zor-history/document-karawan-exhibition.html
 https://dr1abooda-svg.github.io/deir-ez-zor-history/document-k421-deir.html
+https://dr1abooda-svg.github.io/deir-ez-zor-history/document-bell-busayrah.html
 https://dr1abooda-svg.github.io/deir-ez-zor-history/families.html
 https://dr1abooda-svg.github.io/deir-ez-zor-history/families-review.html
 https://dr1abooda-svg.github.io/deir-ez-zor-history/people.html
@@ -22,6 +23,7 @@ https://dr1abooda-svg.github.io/deir-ez-zor-history/place-deir.html
 https://dr1abooda-svg.github.io/deir-ez-zor-history/place-old-deir.html
 https://dr1abooda-svg.github.io/deir-ez-zor-history/place-covered-market.html
 https://dr1abooda-svg.github.io/deir-ez-zor-history/place-suspension-bridge.html
+https://dr1abooda-svg.github.io/deir-ez-zor-history/place-busayrah.html
 https://dr1abooda-svg.github.io/deir-ez-zor-history/
 https://dr1abooda-svg.github.io/deir-ez-zor-history/articles.html
 https://dr1abooda-svg.github.io/deir-ez-zor-history/sources.html
@@ -37,6 +39,8 @@ https://dr1abooda-svg.github.io/deir-ez-zor-history/article-zor-name.html
 https://dr1abooda-svg.github.io/deir-ez-zor-history/article-city-expansion.html
 https://dr1abooda-svg.github.io/deir-ez-zor-history/article-covered-souk.html
 https://dr1abooda-svg.github.io/deir-ez-zor-history/article-karawan-studio.html
+https://dr1abooda-svg.github.io/deir-ez-zor-history/article-river-irrigation.html
+https://dr1abooda-svg.github.io/deir-ez-zor-history/article-busayrah-route.html
 https://dr1abooda-svg.github.io/deir-ez-zor-history/source-bell-1909.html
 https://dr1abooda-svg.github.io/deir-ez-zor-history/source-berrurier-bridge.html
 https://dr1abooda-svg.github.io/deir-ez-zor-history/source-arab-ency.html
@@ -46,7 +50,9 @@ https://dr1abooda-svg.github.io/deir-ez-zor-history/source-un-city-profile.html
 https://dr1abooda-svg.github.io/deir-ez-zor-history/source-sana-covered-souk.html
 https://dr1abooda-svg.github.io/deir-ez-zor-history/source-karawan-exhibition.html
 https://dr1abooda-svg.github.io/deir-ez-zor-history/source-k421-deir.html
+https://dr1abooda-svg.github.io/deir-ez-zor-history/source-bell-busayrah.html
 https://dr1abooda-svg.github.io/deir-ez-zor-history/question-identify-crossings.html
 https://dr1abooda-svg.github.io/deir-ez-zor-history/question-first-admin-name.html
 https://dr1abooda-svg.github.io/deir-ez-zor-history/question-old-city-boundaries.html
 https://dr1abooda-svg.github.io/deir-ez-zor-history/question-market-trades.html
+https://dr1abooda-svg.github.io/deir-ez-zor-history/question-bank-toponym.html
