@@ -1114,5 +1114,65 @@
     "docs": [
       "khafaji-mayadin-official-postings-1939-1946"
     ]
+  },
+  {
+    "id": "deir-house-2021-exhibit",
+    "title": "معرض البيت الديريّ سنة 2021",
+    "type": "عرض تراثيّ مؤقّت",
+    "summary": "نظّمته مديريّة الثقافة ضمن أسواق العيلة، وحاكى غرف البيت بما وضع فيها من لباس وأثاث وأوانٍ.",
+    "places": [
+      "deir"
+    ],
+    "articles": [
+      "deir-house-exhibit-2021-room-by-room",
+      "deir-qaada-living-room-changing-use"
+    ],
+    "people": [],
+    "events": [
+      "deir-house-exhibit-august-2021-event"
+    ],
+    "docs": [
+      "furat-deir-house-exhibition-2021",
+      "khafaji-deir-living-room-inventory-2021"
+    ]
+  },
+  {
+    "id": "kasra-cultural-centre-heritage",
+    "title": "المركز الثقافيّ في الكسرة",
+    "type": "مركز ثقافيّ",
+    "summary": "ذكره خبر معرض الفرات التراثيّ بصفته منظّم عرض أدوات الحياة اليوميّة في أيلول 2026.",
+    "places": [
+      "al-kasra-nahiya-deir"
+    ],
+    "articles": [
+      "kasra-cultural-centre-euphrates-heritage-exhibit-2026"
+    ],
+    "people": [],
+    "events": [
+      "kasra-euphrates-heritage-exhibit-2026-event"
+    ],
+    "docs": [
+      "sana-kasra-heritage-exhibition-september-2026"
+    ]
+  },
+  {
+    "id": "kasra-muna-cooperative",
+    "title": "بيت المؤونة في خبر لجنة الكسرة",
+    "type": "تعاونيّة لإعداد المؤونة",
+    "summary": "يؤرّخ خبر 2019 شروع مجموعة من أربع نساء في إنتاج المؤونة لتسويقها؛ ويذكر لجنة اقتصاد المرأة في الكسرة.",
+    "places": [
+      "deir",
+      "al-kasra-nahiya-deir"
+    ],
+    "articles": [
+      "kasra-women-seasonal-muna-cooperative-2019"
+    ],
+    "people": [],
+    "events": [
+      "deir-muna-cooperative-opening-2019-event"
+    ],
+    "docs": [
+      "kongra-kasra-muna-cooperative-2019"
+    ]
   }
 ]

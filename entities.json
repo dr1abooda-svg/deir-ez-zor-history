@@ -1169,5 +1169,127 @@
     "links": [],
     "period": "modern",
     "type": "شخص"
+  },
+  {
+    "id": "amsha-dadouni",
+    "name": "عمشة الدعدوني",
+    "aliases": [
+      "عمشة الدعدونيّة",
+      "الدعدوني"
+    ],
+    "summary": "تاجرة يذكرها غسّان رمضان في وصف الانتقال من نزلة الرديسات إلى الدير العتيق.",
+    "relation": "يعيّن الشاهد موضع البيع ونوع السلع، ويربط اسمها بالميادين ومدينة الدير.",
+    "refs": [
+      "salman-deir-women-trades-and-rudaysat-2018"
+    ],
+    "places": [
+      "deir",
+      "old-deir",
+      "rashdiyah",
+      "mayadin"
+    ],
+    "articles": [
+      "amsha-dadouni-rudaysat-old-deir-trade"
+    ],
+    "events": [],
+    "roles": [
+      {
+        "label": "بيع الأقمشة والزينة",
+        "detail": "تسرد الرواية القزّيّة والقماش المدرّج بين ما باعته.",
+        "source": "salman-deir-women-trades-and-rudaysat-2018"
+      }
+    ],
+    "links": [],
+    "period": "modern",
+    "type": "شخص"
+  },
+  {
+    "id": "khayura-albalous",
+    "name": "خيورة البلوص",
+    "aliases": [
+      "خيورة"
+    ],
+    "summary": "من تاجرات القماش في الدير كما ورد اسمها عند جودت السلمان.",
+    "relation": "يربط الشاهد الاسم بمحلات النسيج، فيما يُطلب ما يعيّن الحارة والدكّان.",
+    "refs": [
+      "salman-deir-women-trades-and-rudaysat-2018"
+    ],
+    "places": [
+      "deir"
+    ],
+    "articles": [
+      "deir-women-cloth-merchants-khatun-khayura"
+    ],
+    "events": [],
+    "roles": [
+      {
+        "label": "تجارة القماش",
+        "detail": "ترد مع خاتون ضمن تاجرات النسيج في الشهادة المنشورة.",
+        "source": "salman-deir-women-trades-and-rudaysat-2018"
+      }
+    ],
+    "links": [],
+    "period": "modern",
+    "type": "شخص"
+  },
+  {
+    "id": "hadi-hassan-pastry",
+    "name": "هادي الحسن",
+    "aliases": [
+      "هادي حسن"
+    ],
+    "summary": "صاحب محلّ معجّنات يستعيد في مقابلته بداية الصناعة مع أولاده.",
+    "relation": "يذكر عمله في سوق المدينة والريف وتعلّم الصنعة عن أسرته.",
+    "refs": [
+      "mashhad-hadi-hassan-deir-pastries-2021"
+    ],
+    "places": [
+      "deir"
+    ],
+    "articles": [
+      "hadi-hassan-pastry-workshop-deir-2005-2021"
+    ],
+    "events": [],
+    "roles": [
+      {
+        "label": "صناعة المعجّنات",
+        "detail": "يذكر الكليجة والأقراص الديريّة ضمن ما يقدّمه المحلّ.",
+        "source": "mashhad-hadi-hassan-deir-pastries-2021"
+      }
+    ],
+    "links": [],
+    "period": "recent",
+    "type": "شخص"
+  },
+  {
+    "id": "deeb-al-khalaf-fur",
+    "name": "ديب الخلف",
+    "aliases": [
+      "أبو خالد"
+    ],
+    "summary": "صاحب ورشة فراء في الحميديّة بريف دير الزور الغربيّ في تحقيق سنة 2024.",
+    "relation": "ينسب تعلّمه الصنعة إلى أبيه وجدّه في حديثه إلى الصحيفة.",
+    "refs": [
+      "enab-deir-fur-retail-and-workshops-2024",
+      "enab-print-west-deir-fur-issue-665"
+    ],
+    "places": [
+      "deir"
+    ],
+    "articles": [
+      "deir-fur-tailor-workshop-hamidiyya-west-2024",
+      "deir-fur-cloth-west-road-stalls-2024"
+    ],
+    "events": [],
+    "roles": [
+      {
+        "label": "صناعة الفروة",
+        "detail": "يروي تنوّع الخامات في ورشته ومسار البيع في التحقيق.",
+        "source": "enab-deir-fur-retail-and-workshops-2024"
+      }
+    ],
+    "links": [],
+    "period": "recent",
+    "type": "شخص"
   }
 ]

@@ -1257,5 +1257,139 @@
         "question": "makram-atassi-family-kinship-records"
       }
     }
+  ],
+  "family-hassan-pastry-deir": [
+    {
+      "id": "father-sons-and-pastries",
+      "section": "branches",
+      "text": "يذكر هادي الحسن أنّ والده مارس المهنة وأن أولاده عملوا معه منذ بدايته سنة 2005.",
+      "refs": [
+        "mashhad-hadi-hassan-deir-pastries-2021"
+      ],
+      "profile": "hadi-hassan-pastry",
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "mashhad-hadi-hassan-deir-pastries-2021",
+            "type": "text",
+            "locator": "مطلع كلامه عن بدايات المعجّنات"
+          }
+        ],
+        "gap": "تسمية أفراد الأسرة تتطلّب سجلّ محلّ أو شهادة أخرى.",
+        "question": "deir-hadi-hassan-workshop-family-record"
+      }
+    }
+  ],
+  "family-khalaf-fur-workshop": [
+    {
+      "id": "father-grandfather-and-fur",
+      "section": "branches",
+      "text": "يقول صاحب الورشة ديب الخلف إنّ الصنعة وصلته عن أبيه وجدّه.",
+      "refs": [
+        "enab-deir-fur-retail-and-workshops-2024"
+      ],
+      "profile": "deeb-al-khalaf-fur",
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "enab-deir-fur-retail-and-workshops-2024",
+            "type": "text",
+            "locator": "فقرة طريق تعلّم صناعة الفروة في الحميديّة الريفيّة"
+          }
+        ],
+        "gap": "الاسمان غير مذكورين، ويُطلب قيد عمل مسمّى.",
+        "question": "deir-fur-workshop-family-witnesses"
+      }
+    }
+  ],
+  "family-fayyad-rashdiyah-house-names": [
+    {
+      "id": "salih-photo-caption",
+      "section": "places",
+      "text": "يسمّي متن صفحة صورة 2011 البيت على اسم صالح الفرحان الفيّاض.",
+      "refs": [
+        "khafaji-fayyad-house-2011-photo-and-caption"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "khafaji-fayyad-house-2011-photo-and-caption",
+            "type": "text",
+            "locator": "العنوان الداخليّ وصورة أبي غيث"
+          }
+        ],
+        "gap": "تحديد موضع الدار وعلاقتها بالديوان يحتاج إلى قيد عقاريّ تاريخيّ.",
+        "question": "rashdiyah-fayyad-house-divan-record"
+      }
+    },
+    {
+      "id": "abdalrazzaq-divan",
+      "section": "places",
+      "text": "يستعمل وصف الرشديّة اسم عبد الرزّاق الفرحان الفيّاض علامةً لبيت وديوان في الحيّ.",
+      "refs": [
+        "khafaji-rashdiyah-fayyad-divan-2018"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "khafaji-rashdiyah-fayyad-divan-2018",
+            "type": "text",
+            "locator": "فقرة حدود الرشديّة بين أسماء أصحاب البيوت"
+          }
+        ],
+        "gap": "ذكر تشابه أجزاء الاسمين قرينة بحث، وصلة الشخصين تحتاج إلى شاهد يسمّيهما.",
+        "question": "rashdiyah-fayyad-house-divan-record"
+      }
+    }
+  ],
+  "family-dadouni-name-deir": [
+    {
+      "id": "rudaysat-old-market",
+      "section": "places",
+      "text": "تروي شهادة غسّان رمضان إقامة عمشة الدعدوني بنزلة الرديسات وبيعها في الدير العتيق.",
+      "refs": [
+        "salman-deir-women-trades-and-rudaysat-2018"
+      ],
+      "profile": "amsha-dadouni",
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "salman-deir-women-trades-and-rudaysat-2018",
+            "type": "text",
+            "locator": "فقرة عمشة ومواطن المولد والسكن والبيع"
+          }
+        ],
+        "gap": "يُطلب شاهد مستقلّ يعين البيت وموضع البيع.",
+        "question": "amsha-dadouni-dwelling-and-witness"
+      }
+    }
+  ],
+  "family-balous-name-khayura": [
+    {
+      "id": "cloth-merchant",
+      "section": "people",
+      "text": "يسمّي جودت السلمان خيورة البلوص بصفتها إحدى تاجرات القماش في الدير.",
+      "refs": [
+        "salman-deir-women-trades-and-rudaysat-2018"
+      ],
+      "profile": "khayura-albalous",
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "salman-deir-women-trades-and-rudaysat-2018",
+            "type": "text",
+            "locator": "فقرة تاجرتَي القماش قبل خبر الذراع"
+          }
+        ],
+        "gap": "يُطلب تحديد الحارة واسم المحلّ من قيد أو إفادة أخرى.",
+        "question": "deir-khatun-khayura-shop-locator"
+      }
+    }
   ]
 }

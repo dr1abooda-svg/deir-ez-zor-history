@@ -558,5 +558,85 @@
     "path": "article-zor-educational-yearbook-izmit-running-header.html",
     "keywords": "ترويسة رأس الصفحة عنوان باب فهرس",
     "category": "مصطلحات الوثائق والإحصاء"
+  },
+  {
+    "id": "deir-khabn-abaya-term",
+    "term": "الخَبْن",
+    "display": "الخَبْن",
+    "definition": "تعديل أطراف العباءة وتدويرها لزيادة استوائها عند ارتدائها على الرأس في وصف الخَرّاجات.",
+    "example": "ترد العمليّة في سياق عمل ثلاث خرّاجات مسمّيات.",
+    "path": "article-deir-abaya-women-kharraja-order-marks.html",
+    "keywords": "الخراجة أطراف العباءة الخياطة",
+    "category": "ألفاظ البيت والحِرَف"
+  },
+  {
+    "id": "deir-hama-abaya-term",
+    "term": "الهامة",
+    "display": "الهامة",
+    "definition": "قطعة صغيرة قرب الرأس تستعملها الخيّاطة علامةً للطلب في روايتين عن العباءة.",
+    "example": "تميّز الخَرّاجة بها عباءة زبونة عن الطلبات الأخرى.",
+    "path": "article-deir-abaya-women-kharraja-order-marks.html",
+    "keywords": "عباية الرأس علامة خياطة",
+    "category": "ألفاظ البيت والحِرَف"
+  },
+  {
+    "id": "deir-jishj-muna-term",
+    "term": "الجَشْج",
+    "display": "الجَشْج",
+    "definition": "لفظ ديريّ يطلقه شاهد الفرات على كشك المؤونة الصيفيّة.",
+    "example": "يدخل الجشج المجفّف في طبق الفورة في الوصف المحلّي.",
+    "path": "article-deir-jishj-summer-preserving.html",
+    "keywords": "الجشج الكشك مونة الجميد",
+    "category": "ألفاظ البيت والحِرَف"
+  },
+  {
+    "id": "deir-layyan-furnishings-term",
+    "term": "الليّان",
+    "display": "الليّان",
+    "definition": "طاولة خشبيّة منخفضة توضَع عليها النضيدة من الفرش في وصف الخفاجي.",
+    "example": "يسمّيها الجرد أيضًا الكرويتة.",
+    "path": "article-deir-wool-bedding-layyan-buqja-objects.html",
+    "keywords": "الليان الكرويته النضيدة فراش",
+    "category": "ألفاظ البيت والحِرَف"
+  },
+  {
+    "id": "deir-asaya-headwear-term",
+    "term": "العصاية",
+    "display": "العصاية",
+    "definition": "قطعة توضع فوق الهبريّة في وصف لباس نساء الميادين.",
+    "example": "ترد بجوار القنوع والعباءة في وصف الميادين.",
+    "path": "article-mayadin-qunu-and-asaya-womens-dress.html",
+    "keywords": "عصاية هبرية قنوع الميادين",
+    "category": "ألفاظ البيت والحِرَف"
+  },
+  {
+    "id": "deir-hawfa-tent-term",
+    "term": "الحَوْفة",
+    "display": "الحَوْفة",
+    "definition": "حاجز من البردي يرد في وصف ستائر بيت الشعر في الجزيرة الفراتيّة.",
+    "example": "تُذكر الحوفة أيضًا في تجهيز موضع العروس في أسبوع الزفاف.",
+    "path": "article-euphrates-tent-reed-bardi-hawfa.html",
+    "keywords": "حوفة قصب بردي زروب بيت الشعر",
+    "category": "ألفاظ البيت والحِرَف"
+  },
+  {
+    "id": "deir-taabout-door-term",
+    "term": "التابوت",
+    "display": "التابوت",
+    "definition": "اسم القفل الخشبيّ في وصف طوني شاهين لباب البيت الديريّ العتيق.",
+    "example": "يذكره الوصف مع المسامير الديريّة وفتحة السكّر.",
+    "path": "article-deir-house-door-lock-and-air-openings.html",
+    "keywords": "تابوت السكّر باب قفل أبواب البيت",
+    "category": "ألفاظ البيت والحِرَف"
+  },
+  {
+    "id": "deir-janadat-belt",
+    "term": "الجنادات",
+    "display": "الجنادات",
+    "definition": "اسم لحزام يلبسه الرجل فوق القنباز كما في وصف ريف الدير.",
+    "example": "يتلو الحزام القنباز في تعداد قطع اللباس.",
+    "path": "article-deir-mens-qanbaz-hajiya-fur-seasons.html",
+    "keywords": "حزام جنادات زبون قنباز",
+    "category": "ألفاظ البيت والحِرَف"
   }
 ]

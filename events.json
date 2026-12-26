@@ -2210,5 +2210,115 @@
     "topic": "السجلّ العدليّ",
     "period": "recent",
     "axis": "institutions"
+  },
+  {
+    "id": "deir-house-exhibit-august-2021-event",
+    "title": "عرض البيت الديريّ في أسواق العيلة",
+    "date": "٣٠ آب ٢٠٢١",
+    "iso": "2021-08-30",
+    "sort": 2021.660274,
+    "precision": "day",
+    "source": "furat-deir-house-exhibition-2021",
+    "article": "deir-house-exhibit-2021-room-by-room",
+    "places": [
+      "deir"
+    ],
+    "where": "دير الزور",
+    "description": "أرّخ خبر الفرات غرف العرض والأزياء وأدوات المطبخ والمونة.",
+    "topic": "معارض البيت",
+    "period": "recent",
+    "axis": "heritage"
+  },
+  {
+    "id": "deir-muna-cooperative-opening-2019-event",
+    "title": "خبر افتتاح تعاونيّة بيت المؤونة",
+    "date": "٦ تشرين الأوّل ٢٠١٩",
+    "iso": "2019-10-06",
+    "sort": 2019.761644,
+    "precision": "day",
+    "source": "kongra-kasra-muna-cooperative-2019",
+    "article": "kasra-women-seasonal-muna-cooperative-2019",
+    "places": [
+      "deir",
+      "al-kasra-nahiya-deir"
+    ],
+    "where": "دير الزور",
+    "description": "يؤرّخ خبر الافتتاح عمل مجموعة من أربع نساء وإنتاج المونة الموسميّة.",
+    "topic": "التعاونيّات",
+    "period": "recent",
+    "axis": "economy"
+  },
+  {
+    "id": "deir-granij-tayba-muna-report-2024-event",
+    "title": "نشر شهادتين عن مؤونة البيوت في غرانيج والطيبة",
+    "date": "١ أيلول ٢٠٢٤",
+    "iso": "2024-09-01",
+    "sort": 2024.666667,
+    "precision": "day",
+    "source": "enab-deir-muna-granij-tayba-2024",
+    "article": "deir-muna-granij-tayba-household-stories-2024",
+    "places": [
+      "gharanij-tannur-place",
+      "al-tayba-muna-village"
+    ],
+    "where": "الريف الشرقيّ",
+    "description": "يصف التحقيق تغيّر التحضير والمخزون عند أسرتين في الموسم.",
+    "topic": "المؤونة",
+    "period": "recent",
+    "axis": "economy"
+  },
+  {
+    "id": "deir-ramadan-food-table-report-2026-event",
+    "title": "نشر وصف مائدة رمضان الديريّة في العدد 70 من الثورة",
+    "date": "٨ آذار ٢٠٢٦",
+    "iso": "2026-03-08",
+    "sort": 2026.180822,
+    "precision": "day",
+    "source": "thawra-deir-ramadan-table-2026",
+    "article": "deir-iftar-table-arouq-and-sammun-2026",
+    "places": [
+      "deir"
+    ],
+    "where": "دير الزور",
+    "description": "يسمّي التحقيق من الأطعمة العروق والصمّون وخبزة رمضان وبعض المشروبات.",
+    "topic": "الطعام الموسميّ",
+    "period": "recent",
+    "axis": "heritage"
+  },
+  {
+    "id": "kasra-euphrates-heritage-exhibit-2026-event",
+    "title": "معرض الفرات التراثيّ بالكسرة",
+    "date": "٩ أيلول ٢٠٢٦",
+    "iso": "2026-09-09",
+    "sort": 2026.687671,
+    "precision": "day",
+    "source": "sana-kasra-heritage-exhibition-september-2026",
+    "article": "kasra-cultural-centre-euphrates-heritage-exhibit-2026",
+    "places": [
+      "al-kasra-nahiya-deir"
+    ],
+    "where": "المركز الثقافيّ بالكسرة",
+    "description": "عرض المركز مقتنيات الاستعمال اليوميّ المستعملة سابقًا في المنطقة.",
+    "topic": "معارض الريف",
+    "period": "recent",
+    "axis": "heritage"
+  },
+  {
+    "id": "deir-qahtani-collection-interview-2026-event",
+    "title": "نشر شهادة عمير القحطاني عن مقتنياته المنزليّة",
+    "date": "١٩ تشرين الثاني ٢٠٢٦",
+    "iso": "2026-11-19",
+    "sort": 2026.882192,
+    "precision": "day",
+    "source": "northpress-umair-qahtani-house-collection-2026",
+    "article": "deir-umair-qahtani-household-collection-provenance",
+    "places": [
+      "deir"
+    ],
+    "where": "دير الزور",
+    "description": "يشرح الجامع انتقال بعض المقتنيات إليه بالإرث واقتناء أخرى من السكّان.",
+    "topic": "المجموعات المنزليّة",
+    "period": "recent",
+    "axis": "heritage"
   }
 ]

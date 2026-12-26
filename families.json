@@ -781,5 +781,131 @@
         "place": "deir"
       }
     ]
+  },
+  {
+    "id": "family-hassan-pastry-deir",
+    "name": "الحسن في شهادة هادي",
+    "variants": [
+      "هادي الحسن",
+      "آل الحسن في المعجّنات"
+    ],
+    "entryType": "family",
+    "articles": [
+      "hadi-hassan-pastry-workshop-deir-2005-2021"
+    ],
+    "see": [],
+    "evidence": [
+      {
+        "kind": "record",
+        "source": "mashhad-hadi-hassan-deir-pastries-2021",
+        "info": "يؤرّخ هادي الحسن بدء عمله مع أولاده في المعجّنات بسنة 2005.",
+        "place": "deir"
+      },
+      {
+        "kind": "kin",
+        "source": "mashhad-hadi-hassan-deir-pastries-2021",
+        "info": "يقول الحسن إنّ والده مارس المهنة قبله.",
+        "place": "deir"
+      }
+    ]
+  },
+  {
+    "id": "family-khalaf-fur-workshop",
+    "name": "الخلف في شهادة ديب",
+    "variants": [
+      "ديب الخلف",
+      "أبو خالد",
+      "الخلف صناعة الفروة"
+    ],
+    "entryType": "family",
+    "articles": [
+      "deir-fur-tailor-workshop-hamidiyya-west-2024",
+      "deir-fur-cloth-west-road-stalls-2024"
+    ],
+    "see": [],
+    "evidence": [
+      {
+        "kind": "record",
+        "source": "enab-deir-fur-retail-and-workshops-2024",
+        "info": "ينسب التقرير إلى ديب الخلف ورشة للفراء في ريف دير الزور الغربيّ.",
+        "place": "deir"
+      },
+      {
+        "kind": "kin",
+        "source": "enab-deir-fur-retail-and-workshops-2024",
+        "info": "يُسند ديب تعلّم الصنعة إلى أبيه وجدّه في المقابلة.",
+        "place": "deir"
+      }
+    ]
+  },
+  {
+    "id": "family-fayyad-rashdiyah-house-names",
+    "name": "الفيّاض في قيود دور الرشديّة",
+    "variants": [
+      "صالح الفرحان الفيّاض",
+      "عبد الرزاق الفرحان الفياض",
+      "بيت الفياض"
+    ],
+    "entryType": "recordedName",
+    "articles": [
+      "fayyad-house-rashdiyah-caption-and-ownership"
+    ],
+    "see": [],
+    "evidence": [
+      {
+        "kind": "record",
+        "source": "khafaji-fayyad-house-2011-photo-and-caption",
+        "info": "تسمّي بطاقة أبي غيث الدار المصوّرة بيت صالح الفرحان الفيّاض.",
+        "place": "deir"
+      },
+      {
+        "kind": "record",
+        "source": "khafaji-rashdiyah-fayyad-divan-2018",
+        "info": "يذكر وصف الحيّ بيت عبد الرزّاق الفرحان الفيّاض وديوانه.",
+        "place": "rashdiyah"
+      }
+    ]
+  },
+  {
+    "id": "family-dadouni-name-deir",
+    "name": "الدعدوني في رواية عمشة",
+    "variants": [
+      "عمشة الدعدوني",
+      "الدعدونيّة"
+    ],
+    "entryType": "recordedName",
+    "articles": [
+      "amsha-dadouni-rudaysat-old-deir-trade"
+    ],
+    "see": [],
+    "evidence": [
+      {
+        "kind": "record",
+        "source": "salman-deir-women-trades-and-rudaysat-2018",
+        "info": "تذكر الرواية ولادة عمشة الدعدوني في الدير وبيعها الأقمشة والزينة في الدير العتيق.",
+        "place": "old-deir"
+      }
+    ]
+  },
+  {
+    "id": "family-balous-name-khayura",
+    "name": "البلوص في رواية خيورة",
+    "variants": [
+      "خيورة البلوص",
+      "خيورة"
+    ],
+    "entryType": "recordedName",
+    "articles": [
+      "deir-women-cloth-merchants-khatun-khayura"
+    ],
+    "see": [],
+    "evidence": [
+      {
+        "kind": "record",
+        "source": "salman-deir-women-trades-and-rudaysat-2018",
+        "info": "يسمّيها جودت السلمان بين تاجرات النسيج في المدينة.",
+        "place": "deir"
+      }
+    ]
   }
 ]

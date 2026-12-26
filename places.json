@@ -319,7 +319,32 @@
       "deir-courts-service-resumption-june-2025",
       "deir-judicial-record-office-opened-2025",
       "deir-postal-judicial-record-service-expansion-2026",
-      "deir-bar-branch-two-board-decisions-february-2025"
+      "deir-bar-branch-two-board-decisions-february-2025",
+      "deir-abaya-women-kharraja-order-marks",
+      "deir-fur-tailor-workshop-hamidiyya-west-2024",
+      "deir-fur-cloth-west-road-stalls-2024",
+      "kasra-women-seasonal-muna-cooperative-2019",
+      "deir-jishj-summer-preserving",
+      "deir-foura-winter-morning-meal",
+      "deir-muna-granij-tayba-household-stories-2024",
+      "hadi-hassan-pastry-workshop-deir-2005-2021",
+      "deir-iftar-table-arouq-and-sammun-2026",
+      "deir-ramadan-shared-meals-korniche-houses",
+      "deir-saj-bread-darbasiyah-azaz-workshops",
+      "deir-house-door-lock-and-air-openings",
+      "fayyad-house-rashdiyah-caption-and-ownership",
+      "deir-qaada-living-room-changing-use",
+      "deir-wool-bedding-layyan-buqja-objects",
+      "deir-house-exhibit-2021-room-by-room",
+      "kasra-cultural-centre-euphrates-heritage-exhibit-2026",
+      "deir-umair-qahtani-household-collection-provenance",
+      "deir-women-cloth-merchants-khatun-khayura",
+      "amsha-dadouni-rudaysat-old-deir-trade",
+      "mayadin-qunu-and-asaya-womens-dress",
+      "deir-mens-qanbaz-hajiya-fur-seasons",
+      "deir-abaya-hibr-fabrics-and-storage",
+      "deir-wool-shearing-and-bedding-hamda-sbeil",
+      "euphrates-tent-reed-bardi-hawfa"
     ],
     "questions": [
       "identify-crossings",
@@ -465,7 +490,23 @@
       "deir-post-judicial-record-first-issues-2026",
       "deir-bar-council-handover-february-2025",
       "marei-mallah-family-record-links",
-      "makram-atassi-family-kinship-records"
+      "makram-atassi-family-kinship-records",
+      "deir-kharraja-named-workshop-records",
+      "deir-fur-workshop-family-witnesses",
+      "deir-hussan-fur-cart-photograph-date",
+      "kasra-muna-coop-members-and-location-2019",
+      "deir-jishj-and-jameed-local-label",
+      "deir-hadi-hassan-workshop-family-record",
+      "deir-saj-makers-migration-witnesses",
+      "deir-house-door-lock-and-opening-inventory",
+      "rashdiyah-fayyad-house-divan-record",
+      "deir-bedding-original-object-labels",
+      "deir-house-exhibit-and-kasra-loan-lists",
+      "umair-qahtani-dallah-marks-and-provenance",
+      "deir-khatun-khayura-shop-locator",
+      "amsha-dadouni-dwelling-and-witness",
+      "deir-hibr-cloth-selvedge-and-origin",
+      "euphrates-hawfa-original-folklore-study"
     ],
     "area": "city",
     "lat": 35.33117867,
@@ -508,7 +549,11 @@
       "deir-rashdiyah-water-fetching-photographs",
       "deir-souk-miri-construction-chronology",
       "deir-proverbs-table-and-place-names",
-      "deir-omer-sevki-aloe-map-and-works-1873"
+      "deir-omer-sevki-aloe-map-and-works-1873",
+      "deir-house-door-lock-and-air-openings",
+      "deir-qaada-living-room-changing-use",
+      "deir-wool-bedding-layyan-buqja-objects",
+      "amsha-dadouni-rudaysat-old-deir-trade"
     ],
     "questions": [
       "old-city-boundaries",
@@ -516,7 +561,10 @@
       "old-deir-ceramics-registry",
       "old-deir-housing-allocation",
       "deir-old-house-building-terms-source",
-      "deir-aloe-map-1873-original"
+      "deir-aloe-map-1873-original",
+      "deir-house-door-lock-and-opening-inventory",
+      "deir-bedding-original-object-labels",
+      "amsha-dadouni-dwelling-and-witness"
     ],
     "area": "city",
     "lat": null,
@@ -912,7 +960,9 @@
       "furat-governorate-administrative-bodies-1936",
       "marei-mallah-arab-mutassarif-arrival-1918",
       "deir-courts-service-resumption-june-2025",
-      "deir-postal-judicial-record-service-expansion-2026"
+      "deir-postal-judicial-record-service-expansion-2026",
+      "mayadin-qunu-and-asaya-womens-dress",
+      "deir-mens-qanbaz-hajiya-fur-seasons"
     ],
     "questions": [
       "deir-electricity-original-register",
@@ -1106,7 +1156,9 @@
       "deir-rashdiyah-water-fetching-photographs",
       "deir-arfi-father-name-and-rashdiyah",
       "deir-capuchin-station-and-school-network-1931",
-      "deir-rushdiya-supply-and-enumeration-1875-1890"
+      "deir-rushdiya-supply-and-enumeration-1875-1890",
+      "fayyad-house-rashdiyah-caption-and-ownership",
+      "amsha-dadouni-rudaysat-old-deir-trade"
     ],
     "questions": [
       "old-deir-landing-coordinate",
@@ -1115,7 +1167,9 @@
       "deir-kurban-shop-licences",
       "deir-arfi-father-name-document",
       "deir-capuchin-station-local-school-register",
-      "deir-rushdiya-founding-and-material-order"
+      "deir-rushdiya-founding-and-material-order",
+      "rashdiyah-fayyad-house-divan-record",
+      "amsha-dadouni-dwelling-and-witness"
     ],
     "area": "city",
     "lat": 35.33728,
@@ -1514,7 +1568,10 @@
       "marei-mallah-arab-mutassarif-arrival-1918",
       "mayadin-waqf-administration-committee-1946",
       "deir-courts-service-resumption-june-2025",
-      "deir-postal-judicial-record-service-expansion-2026"
+      "deir-postal-judicial-record-service-expansion-2026",
+      "amsha-dadouni-rudaysat-old-deir-trade",
+      "mayadin-qunu-and-asaya-womens-dress",
+      "deir-mens-qanbaz-hajiya-fur-seasons"
     ],
     "questions": [
       "deir-electricity-original-register",
@@ -1527,7 +1584,9 @@
       "deir-qaimmaqam-names-1918",
       "mayadin-waqf-committee-first-minutes-1946",
       "deir-adliya-resumption-dated-order-2025",
-      "deir-post-judicial-record-first-issues-2026"
+      "deir-post-judicial-record-first-issues-2026",
+      "amsha-dadouni-dwelling-and-witness",
+      "mayadin-asaya-dress-piece-photo"
     ],
     "area": "near",
     "lat": 35.0191,
@@ -2003,7 +2062,8 @@
       "ronahi-gharanij-clay-tannur"
     ],
     "articles": [
-      "deir-clay-tannur-craft"
+      "deir-clay-tannur-craft",
+      "deir-muna-granij-tayba-household-stories-2024"
     ],
     "questions": []
   },
@@ -2596,10 +2656,112 @@
     "articles": [
       "furat-three-qadas-table-1932",
       "furat-suwar-tabna-kasra-revision-1933",
-      "deir-nahiya-directors-decree-95-1925"
+      "deir-nahiya-directors-decree-95-1925",
+      "kasra-women-seasonal-muna-cooperative-2019",
+      "kasra-cultural-centre-euphrates-heritage-exhibit-2026"
     ],
     "questions": [
-      "furat-932-official-text"
+      "furat-932-official-text",
+      "kasra-muna-coop-members-and-location-2019",
+      "deir-house-exhibit-and-kasra-loan-lists"
+    ]
+  },
+  {
+    "id": "al-hussan-road-junction-fur",
+    "name": "مفرق قرية الحصان",
+    "aliases": [
+      "مفرق الحصان",
+      "عربة الفراء قرب الحصان"
+    ],
+    "kind": "مفرق طريق",
+    "description": "يسمّي تعليق صورة عنب بلدي المفرق موضعًا لعرض الفراء في ريف الدير الغربيّ.",
+    "precision": "مستوى المكان في تعليق الصورة؛ يوم الالتقاط يحتاج إلى مقابلة.",
+    "area": "far",
+    "lat": null,
+    "lon": null,
+    "reference": null,
+    "sources": [
+      "enab-deir-fur-retail-and-workshops-2024",
+      "enab-print-west-deir-fur-issue-665"
+    ],
+    "articles": [
+      "deir-fur-cloth-west-road-stalls-2024"
+    ],
+    "questions": [
+      "deir-hussan-fur-cart-photograph-date"
+    ]
+  },
+  {
+    "id": "hamidiyya-west-deir-town",
+    "name": "الحميديّة في الريف الغربيّ",
+    "aliases": [
+      "حميديّة ريف دير الزور",
+      "الحميدية الغربية"
+    ],
+    "kind": "بلدة",
+    "description": "يسمّي تحقيق صحفيّ نشر سنة 2024 البلدة موضعًا لورشة ديب الخلف لصناعة الفراء.",
+    "precision": "مستوى البلدة كما سمّاها التحقيق؛ مكان الورشة داخلها قيد التعيين.",
+    "area": "far",
+    "lat": null,
+    "lon": null,
+    "reference": null,
+    "sources": [
+      "enab-deir-fur-retail-and-workshops-2024",
+      "enab-print-west-deir-fur-issue-665"
+    ],
+    "articles": [
+      "deir-fur-tailor-workshop-hamidiyya-west-2024"
+    ],
+    "questions": [
+      "deir-fur-workshop-family-witnesses"
+    ]
+  },
+  {
+    "id": "al-tayba-muna-village",
+    "name": "الطيبة في شهادة المؤونة",
+    "aliases": [
+      "قرية الطيبة",
+      "الطيبة دير الزور"
+    ],
+    "kind": "قرية",
+    "description": "تذكرها الشهادة المنشورة في عنب بلدي موطنًا لإحدى روايتَي تحضير المؤونة في الريف الشرقيّ سنة 2024.",
+    "precision": "مستوى القرية في التحقيق الصحفيّ.",
+    "area": "far",
+    "lat": null,
+    "lon": null,
+    "reference": null,
+    "sources": [
+      "enab-deir-muna-granij-tayba-2024"
+    ],
+    "articles": [
+      "deir-muna-granij-tayba-household-stories-2024"
+    ],
+    "questions": []
+  },
+  {
+    "id": "al-rudaysat-descent-deir",
+    "name": "نزلة الرديسات",
+    "aliases": [
+      "طلعة الرديسات",
+      "الرديسات"
+    ],
+    "kind": "موضع في حيّ",
+    "description": "تظهر في وصف أحياء الدير علامةً من علامات الرشديّة، وتذكرها رواية عمشة الدعدوني موضعًا للسكن.",
+    "precision": "مستوى الوصف الحيّي، دون تعيين عقار بعينه.",
+    "area": "city",
+    "lat": null,
+    "lon": null,
+    "reference": null,
+    "sources": [
+      "salman-deir-women-trades-and-rudaysat-2018",
+      "khafaji-rashdiyah-fayyad-divan-2018"
+    ],
+    "articles": [
+      "amsha-dadouni-rudaysat-old-deir-trade",
+      "fayyad-house-rashdiyah-caption-and-ownership"
+    ],
+    "questions": [
+      "amsha-dadouni-dwelling-and-witness"
     ]
   }
 ]

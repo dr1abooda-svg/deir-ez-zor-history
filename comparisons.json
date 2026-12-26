@@ -903,5 +903,65 @@
     },
     "synthesis": "يُطلب محضر الاستلام لمعرفة تاريخ المباشرة العمليّة لكلّ تشكيل.",
     "followup": "deir-bar-council-handover-february-2025"
+  },
+  {
+    "id": "deir-kharraja-and-hibra-witnesses",
+    "title": "الهامة والتشطيب في شاهدين للعباءة",
+    "question": "ما الذي تؤرّخه الشهادتان في عمل الخيّاطة؟",
+    "left": {
+      "source": "alkhabar-deir-abaya-kharraja-and-marks",
+      "finding": "يسمّي الخبر ثلاث خرّاجات ويصف الخبن وعلامة الهامة."
+    },
+    "right": {
+      "source": "alhurriyah-deir-silk-abaya-sewing-2026",
+      "finding": "تذكر نور الهدى شلاش الهامة وتصف موضعها في العباءة."
+    },
+    "synthesis": "تُسند أسماء الصانعات إلى الخبر الذي يسمّيهنّ، وتُجمع أوصاف العلامة في ملفّ الحرفة.",
+    "followup": "deir-kharraja-named-workshop-records"
+  },
+  {
+    "id": "fayyad-houses-names-comparison",
+    "title": "صالح في بطاقة الصورة وعبد الرزّاق في حدّ الرشديّة",
+    "question": "هل يجتمع الاسمان في وثيقة عقار تاريخيّة؟",
+    "left": {
+      "source": "khafaji-fayyad-house-2011-photo-and-caption",
+      "finding": "تسمّي بطاقة الصورة صالح الفرحان الفيّاض."
+    },
+    "right": {
+      "source": "khafaji-rashdiyah-fayyad-divan-2018",
+      "finding": "يذكر وصف الرشديّة بيت عبد الرزّاق الفرحان الفيّاض وديوانه."
+    },
+    "synthesis": "تُحفظ التسميتان مستقلّتين إلى حين مقابلة سجلّ البيت أو خريطة الحيّ.",
+    "followup": "rashdiyah-fayyad-house-divan-record"
+  },
+  {
+    "id": "deir-fur-photo-captions-online-and-print",
+    "title": "تاريخ صورة الفراء في وصفَي النشر",
+    "question": "ما تاريخ التقاطها وما تاريخ نشر العدد؟",
+    "left": {
+      "source": "enab-deir-fur-retail-and-workshops-2024",
+      "finding": "يعطي شرح صفحة الخبر يوم 14 تشرين الثاني بصفته تاريخ الصورة."
+    },
+    "right": {
+      "source": "enab-print-west-deir-fur-issue-665",
+      "finding": "تضع الفهرسة النصيّة للعدد اليوم 17 في الشرح، وهو تاريخ العدد أيضًا."
+    },
+    "synthesis": "تُطلب صورة شرح القطعة من العدد وقيد المصوّر لتثبيت يوم اللقطة.",
+    "followup": "deir-hussan-fur-cart-photograph-date"
+  },
+  {
+    "id": "deir-house-exhibit-city-and-kasra-objects",
+    "title": "مقتنيات البيت الديريّ والفرات التراثيّ",
+    "question": "ما الذي تصفه مادّتا العرض من حياة البيوت؟",
+    "left": {
+      "source": "furat-deir-house-exhibition-2021",
+      "finding": "يسمي الخبر غرفًا ووظائف، ويعدّ الأدوات والمونة واللباس."
+    },
+    "right": {
+      "source": "sana-kasra-heritage-exhibition-september-2026",
+      "finding": "يصف منظّم العرض في الكسرة قطع الاستعمال اليوميّ في المنطقة."
+    },
+    "synthesis": "يفيد فهرس القطع في وصل المشهد المعروض بالبيت الذي حُفظت فيه الأداة.",
+    "followup": "deir-house-exhibit-and-kasra-loan-lists"
   }
 ]

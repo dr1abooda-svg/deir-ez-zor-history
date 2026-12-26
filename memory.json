@@ -283,6 +283,28 @@
       "note": "تُقرأ الأمثلة المصوّرة لدى الجهة الناشرة بإحالتها، ويُفهرس هنا وصف نطاق الرصد.",
       "article": "deir-may-2026-flood-local-riverbanks",
       "period": "recent"
+    },
+    {
+      "id": "deir-fayyad-house-photo-2011-memory",
+      "title": "صورة بيت للفيّاض بعدسة أبي غيث سنة ٢٠١١",
+      "date": "٢٠١١ كما في التعليق، إتاحة ٢٠٢١",
+      "source": "khafaji-fayyad-house-2011-photo-and-caption",
+      "place": "deir",
+      "kind": "صورة فوتوغرافية",
+      "note": "تُقرأ الصورة وتسميتها لدى الناشر، وتُقابل بذكر ديوان عبد الرزّاق في فهرس الرشديّة.",
+      "article": "fayyad-house-rashdiyah-caption-and-ownership",
+      "period": "recent"
+    },
+    {
+      "id": "deir-fur-cart-hussan-2024-memory",
+      "title": "عربة الفراء عند مفرق الحصان في تشرين الثاني ٢٠٢٤",
+      "date": "تشرين الثاني ٢٠٢٤؛ اليوم قيد التحقيق",
+      "source": "enab-deir-fur-retail-and-workshops-2024",
+      "place": "al-hussan-road-junction-fur",
+      "kind": "صورة فوتوغرافية",
+      "note": "يصف التعليق بيع الفراء عند المفرق، وتُذكر في بطاقة التحقيق قراءة التاريخين المطبوع والرقميّ.",
+      "article": "deir-fur-cloth-west-road-stalls-2024",
+      "period": "recent"
     }
   ],
   "testimonies": [
@@ -343,6 +365,42 @@
       "source": "jinha-euphrates-sadu-2021",
       "place": "deir",
       "article": "deir-sadu-weavers-euphrates",
+      "period": "recent"
+    },
+    {
+      "id": "deir-hassan-pastry-family-testimony",
+      "title": "هادي الحسن يستعيد توزيع المعجّنات على المحالّ",
+      "summary": "يؤرّخ بدايته مع أولاده بسنة ٢٠٠٥ ويذكر أن والده مارس الصنعة قبله.",
+      "published": "٤ أيّار ٢٠٢١",
+      "recalled": "من بداية نشاطه في ٢٠٠٥ إلى رواية المقابلة",
+      "access": "تُقرأ المقابلة في صحيفة المشهد أونلاين.",
+      "source": "mashhad-hadi-hassan-deir-pastries-2021",
+      "place": "deir",
+      "article": "hadi-hassan-pastry-workshop-deir-2005-2021",
+      "period": "recent"
+    },
+    {
+      "id": "deir-hamda-sbeil-clip-and-bedding-testimony",
+      "title": "حمدة السبيل تصف موسم قصّ الصوف",
+      "summary": "تربط القصّ بتعاون أهل القرية وتذكر الغزل واللحف والمفارش من أعمال الموسم.",
+      "published": "٢٠٢٥",
+      "recalled": "موسم قصّ الصوف ومفروشات البيت الريفيّ",
+      "access": "تُقرأ المقابلة المنشورة لدى وكالة أنباء المرأة.",
+      "source": "jinha-hamda-sbeil-wool-household-2025",
+      "place": "deir",
+      "article": "deir-wool-shearing-and-bedding-hamda-sbeil",
+      "period": "recent"
+    },
+    {
+      "id": "deir-qahtani-household-collection-testimony",
+      "title": "عمير القحطاني يصف ما ورثه من مقتنيات البيت",
+      "summary": "يسرد المقابَل طرق حصوله على أدوات المجموعة، ومنها الإرث والشراء من السكّان.",
+      "published": "١٩ تشرين الثاني ٢٠٢٦",
+      "recalled": "اقتناء ما جمعه وطريقة حفظه وقت المقابلة",
+      "access": "تُقرأ إفادة صاحب المجموعة في خبر نورث برس.",
+      "source": "northpress-umair-qahtani-house-collection-2026",
+      "place": "deir",
+      "article": "deir-umair-qahtani-household-collection-provenance",
       "period": "recent"
     }
   ],
