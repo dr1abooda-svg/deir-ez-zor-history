@@ -165,7 +165,32 @@
       "deir-proverbs-table-and-place-names",
       "deir-household-lexicon-cookware",
       "deir-ayyash-photo-exhibition-chronology",
-      "deir-birecik-khan-and-market-name"
+      "deir-birecik-khan-and-market-name",
+      "deir-bell-raqqa-jazira-pressure-1909",
+      "deir-bell-kaza-border-march2-1909",
+      "deir-halabiya-zalabiya-bell-photo-sequence",
+      "deir-meskene-and-tadmur-eastern-routes-1920",
+      "deir-bell-map-jerablus-hit-1910",
+      "deir-western-road-khans-tabni-meskene",
+      "deir-eastern-khans-mayadin-boukamal",
+      "deir-bassam-caravan-and-car-1923",
+      "deir-short-caravan-links-1930s",
+      "deir-road-connectivity-kanaan-1920-1963",
+      "deir-mayadin-boukamal-road-segments",
+      "deir-mohring-khan-july-1915",
+      "deir-meskene-derzor-forced-deportation-1915",
+      "deir-armenians-1919-rescue-photo-record",
+      "deir-return-busayrah-qusoor-november-2017",
+      "deir-areesha-refuge-and-flood-2018",
+      "deir-hajin-hol-movements-2018-2019",
+      "deir-2026-communities-return-housing",
+      "deir-population-mobility-september-2026",
+      "deir-hasakeh-khabur-bridge-trade-1926",
+      "deir-khabur-two-road-corridors-1980s",
+      "deir-euphrates-badiya-seasonal-pastoralism",
+      "deir-boukamal-river-and-steppe-town",
+      "deir-boukamal-mardin-families-and-st-john",
+      "deir-mardin-rural-migration-in-2023-report"
     ],
     "questions": [
       "identify-crossings",
@@ -216,7 +241,16 @@
       "deir-swiss-1935-clark-photographer",
       "deir-ayyash-photo-exhibition-invitation",
       "deir-photo-glass-plates-lot-294",
-      "deir-birecik-khan-market-identity"
+      "deir-birecik-khan-market-identity",
+      "deir-kaza-border-marker-1909",
+      "deir-western-road-khan-inventory",
+      "deir-eastern-khan-boundaries",
+      "deir-boukamal-road-segment-record",
+      "deir-mohring-1915-khan-identity",
+      "deir-1919-adamyan-photo-archive-number",
+      "deir-dtm-2026-shared-observation-window",
+      "deir-hasakeh-1926-bridge-record",
+      "deir-pastoral-seasonal-route-accounts"
     ],
     "area": "city",
     "lat": 35.33117867,
@@ -364,7 +398,9 @@
       "river-irrigation",
       "deir-rural-electrification-1970s",
       "deir-klash-family-and-neighborhood-workshops",
-      "deir-1921-glass-plate-catalogue"
+      "deir-1921-glass-plate-catalogue",
+      "deir-return-busayrah-qusoor-november-2017",
+      "deir-khabur-two-road-corridors-1980s"
     ],
     "questions": [
       "bank-toponym",
@@ -542,10 +578,12 @@
     ],
     "articles": [
       "halabiya-textiles",
-      "halabiya-fieldwork"
+      "halabiya-fieldwork",
+      "deir-halabiya-zalabiya-bell-photo-sequence"
     ],
     "questions": [
-      "halabiya-fabrics-catalogue"
+      "halabiya-fabrics-catalogue",
+      "deir-zalabiya-march1909-photo-order"
     ]
   },
   {
@@ -602,10 +640,20 @@
       "mulla-huwaysh-court-and-teaching",
       "ghazzi-deir-schools-and-teacher-counts",
       "deir-abu-kamal-tannur-bread-2021",
-      "deir-dialect-mayadin-and-abu-kamal-scope"
+      "deir-dialect-mayadin-and-abu-kamal-scope",
+      "deir-eastern-khans-mayadin-boukamal",
+      "deir-road-connectivity-kanaan-1920-1963",
+      "deir-mayadin-boukamal-road-segments",
+      "deir-euphrates-badiya-seasonal-pastoralism",
+      "deir-boukamal-river-and-steppe-town",
+      "deir-boukamal-mardin-families-and-st-john"
     ],
     "questions": [
-      "deir-electricity-original-register"
+      "deir-electricity-original-register",
+      "deir-eastern-khan-boundaries",
+      "deir-boukamal-road-segment-record",
+      "deir-abu-kamal-church-mardin-documents",
+      "deir-pastoral-seasonal-route-accounts"
     ]
   },
   {
@@ -687,12 +735,20 @@
       "ghazzi-deir-schools-and-teacher-counts",
       "deir-furat-university-law-2006",
       "deir-furat-university-regional-colleges-2025",
-      "deir-euphrates-sibat-housing-type"
+      "deir-euphrates-sibat-housing-type",
+      "deir-bell-raqqa-jazira-pressure-1909",
+      "deir-bell-kaza-border-march2-1909",
+      "deir-bell-map-jerablus-hit-1910",
+      "deir-western-road-khans-tabni-meskene",
+      "deir-bassam-caravan-and-car-1923",
+      "deir-road-connectivity-kanaan-1920-1963",
+      "deir-meskene-derzor-forced-deportation-1915"
     ],
     "questions": [
       "raqqa-allegiance-order",
       "deir-rail-1974-sections-and-opening",
-      "deir-sibat-village-witnesses"
+      "deir-sibat-village-witnesses",
+      "deir-kaza-border-marker-1909"
     ]
   },
   {
@@ -782,7 +838,8 @@
       "old-deir-cooperative-relocation",
       "deir-habitat-displacement-2015",
       "deir-klash-family-and-neighborhood-workshops",
-      "deir-habiyya-and-eid-courtyards"
+      "deir-habiyya-and-eid-courtyards",
+      "deir-return-busayrah-qusoor-november-2017"
     ],
     "questions": [
       "qusoor-first-zoning",
@@ -812,7 +869,8 @@
     "articles": [
       "deir-joura-thawra-western-growth",
       "deir-city-bus-lines-2026",
-      "deir-klash-family-and-neighborhood-workshops"
+      "deir-klash-family-and-neighborhood-workshops",
+      "deir-return-busayrah-qusoor-november-2017"
     ],
     "questions": [
       "deir-city-bus-court-route-2026"
@@ -1131,13 +1189,17 @@
       "ghazzi-deir-schools-and-teacher-counts",
       "deir-three-eastern-schools-rehab-2025",
       "deir-okra-thareed-and-household-stores",
-      "deir-dialect-mayadin-and-abu-kamal-scope"
+      "deir-dialect-mayadin-and-abu-kamal-scope",
+      "deir-eastern-khans-mayadin-boukamal",
+      "deir-mayadin-boukamal-road-segments"
     ],
     "questions": [
       "deir-electricity-original-register",
       "deir-futaih-family-municipal-proof",
       "labiba-school-and-family-docs",
-      "mulla-huwaysh-birth-record"
+      "mulla-huwaysh-birth-record",
+      "deir-eastern-khan-boundaries",
+      "deir-boukamal-road-segment-record"
     ],
     "area": "near",
     "lat": 35.0191,
@@ -1240,7 +1302,8 @@
       "syria-tv-hajin-reed-2024"
     ],
     "articles": [
-      "deir-reed-zall-hajin-arqoub"
+      "deir-reed-zall-hajin-arqoub",
+      "deir-hajin-hol-movements-2018-2019"
     ],
     "questions": [],
     "area": "near",
@@ -1407,10 +1470,12 @@
     ],
     "articles": [
       "deir-armenian-holy-martyrs-memorial",
-      "deir-armenian-president-memorial-visit-2010"
+      "deir-armenian-president-memorial-visit-2010",
+      "deir-armenians-1919-rescue-photo-record"
     ],
     "questions": [
-      "deir-armenian-memorial-construction-file"
+      "deir-armenian-memorial-construction-file",
+      "deir-1919-adamyan-photo-archive-number"
     ]
   },
   {
@@ -1602,5 +1667,187 @@
       "deir-clay-tannur-craft"
     ],
     "questions": []
+  },
+  {
+    "id": "meskene",
+    "name": "مسكنة",
+    "aliases": [
+      "Meskene",
+      "Meskeneh",
+      "Maskanah"
+    ],
+    "kind": "بلدة",
+    "description": "ترد مسكنة في وصف النقل بين حلب والفرات، وفي سجلّ التهجير القسريّ سنة ١٩١٥.",
+    "precision": "تمثّل الإحداثيات مركز البلدة الحديثة. يُطلب تعيين المرفأ والخان وموضع الاحتجاز كلٌّ في شواهده.",
+    "area": "far",
+    "lat": 35.96004,
+    "lon": 38.04128,
+    "reference": "https://mapcarta.com/12679838",
+    "sources": [
+      "hms-syria-palestine-eastern-routes-1920",
+      "mouradian-meskene-euphrates-1915",
+      "furat-deir-khans-ramadan-2022"
+    ],
+    "articles": [
+      "deir-meskene-and-tadmur-eastern-routes-1920",
+      "deir-western-road-khans-tabni-meskene",
+      "deir-meskene-derzor-forced-deportation-1915"
+    ],
+    "questions": [
+      "deir-western-road-khan-inventory"
+    ]
+  },
+  {
+    "id": "hasakeh-city",
+    "name": "الحسكة",
+    "aliases": [
+      "الحسجة",
+      "Hasakeh",
+      "Al-Hasakah"
+    ],
+    "kind": "مدينة",
+    "description": "تربطها أوصاف عشرينيّات القرن العشرين بتجارة منتجات البادية مع دير الزور. وتَرِد في قيود طريق الخابور والرحلات السكّانية.",
+    "precision": "نقطة وسط المدينة الحديثة. تُطلب خرائط منفصلة لتعيين مواقع المعابر القديمة.",
+    "area": "far",
+    "lat": 36.5014,
+    "lon": 40.747,
+    "reference": "https://mapcarta.com/Al-Hasakah",
+    "sources": [
+      "harmoon-barout-khabur-bridge-hasakeh",
+      "syrmh-deir-khabur-roads-eighties"
+    ],
+    "articles": [
+      "deir-areesha-refuge-and-flood-2018",
+      "deir-hasakeh-khabur-bridge-trade-1926",
+      "deir-khabur-two-road-corridors-1980s"
+    ],
+    "questions": [
+      "deir-hasakeh-1926-bridge-record"
+    ]
+  },
+  {
+    "id": "mardin-city",
+    "name": "ماردين",
+    "aliases": [
+      "Mardin",
+      "ماردين القديمة"
+    ],
+    "kind": "مدينة",
+    "description": "تظهر في رواية قدوم أسر إلى البوكمال، وفي دراسة عن قدوم مهاجرين من الريف السوريّ بعد ٢٠١٠.",
+    "precision": "نقطة المدينة. يرد اسم ماردين أحيانًا بمعنى الولاية في دراسة الهجرة الحديثة.",
+    "area": "far",
+    "lat": 37.3133,
+    "lon": 40.7354,
+    "reference": "https://mapcarta.com/Mardin",
+    "sources": [
+      "eoh-bukamal-mardin-and-parish",
+      "boell-life-migrant-mardin-deir-2023"
+    ],
+    "articles": [
+      "deir-boukamal-mardin-families-and-st-john",
+      "deir-mardin-rural-migration-in-2023-report"
+    ],
+    "questions": [
+      "deir-abu-kamal-church-mardin-documents"
+    ]
+  },
+  {
+    "id": "tabni-town",
+    "name": "التبني",
+    "aliases": [
+      "التبنّي",
+      "Tabni"
+    ],
+    "kind": "بلدة",
+    "description": "يذكرها تقرير الخانات على الطريق المتجه من دير الزور إلى حلب. تُفهرس المدرسة والخان في قيدين مختلفين.",
+    "precision": "مستوى البلدة كما في وصف المرافق. يبقى موقع الخان داخلها غير معيّن.",
+    "area": "far",
+    "lat": null,
+    "lon": null,
+    "reference": null,
+    "sources": [
+      "furat-deir-khans-ramadan-2022",
+      "unicef-tabni-school-rehab-2023"
+    ],
+    "articles": [
+      "deir-western-road-khans-tabni-meskene"
+    ],
+    "questions": [
+      "deir-western-road-khan-inventory"
+    ]
+  },
+  {
+    "id": "zalabiya",
+    "name": "زلبيّة",
+    "aliases": [
+      "Zalabiye",
+      "Zelebiyyeh",
+      "الزلبيّة"
+    ],
+    "kind": "موقع أثريّ",
+    "description": "تسمّيها بطاقات بِلّ من ٣ آذار ١٩٠٩ وتصف المشهد قرب بوّابتها باتجاه الحلبية.",
+    "precision": "موضع وصفيّ عند الفرات. تُقابل خرائط الموقع منفصلة عن إحداثيات فهرس الصور.",
+    "area": "far",
+    "lat": null,
+    "lon": null,
+    "reference": null,
+    "sources": [
+      "bell-zalabiya-gate-image-203",
+      "bell-halabiya-from-zalabiya-j202"
+    ],
+    "articles": [
+      "deir-halabiya-zalabiya-bell-photo-sequence"
+    ],
+    "questions": [
+      "deir-zalabiya-march1909-photo-order"
+    ]
+  },
+  {
+    "id": "areesha-shelter-area",
+    "name": "العريشة في تقارير الإيواء",
+    "aliases": [
+      "العريشة",
+      "Areesheh",
+      "Areesha"
+    ],
+    "kind": "ناحية",
+    "description": "تصف تقارير ٢٠١٨ و٢٠١٩ الإيواء في العريشة في محافظة الحسكة، وبين المقيمين أسر من دير الزور.",
+    "precision": "التعيين في نطاق الناحية على مستوى تاريخ التقرير.",
+    "area": "far",
+    "lat": null,
+    "lon": null,
+    "reference": null,
+    "sources": [
+      "unicef-areesha-dec2018-shelter",
+      "ocha-areesha-flood-2018-2019"
+    ],
+    "articles": [
+      "deir-areesha-refuge-and-flood-2018"
+    ],
+    "questions": []
+  },
+  {
+    "id": "abu-kamal-st-john",
+    "name": "كنيسة القدّيس يوحنّا في البوكمال",
+    "aliases": [
+      "كنيسة يوحنّا",
+      "كنيسة يو حنّا"
+    ],
+    "kind": "كنيسة",
+    "description": "تسمّيها شهادة عن البوكمال وتربط بناءها بعمل أسر استقرّت في المدينة في النصف الأوّل من القرن العشرين.",
+    "precision": "على مستوى المدينة بحسب الشهادة. يُطلب قيد الرعيّة أو رسم تاريخي للبناء.",
+    "area": "far",
+    "lat": null,
+    "lon": null,
+    "reference": null,
+    "sources": [
+      "eoh-bukamal-mardin-and-parish"
+    ],
+    "articles": [
+      "deir-boukamal-mardin-families-and-st-john"
+    ],
+    "questions": [
+      "deir-abu-kamal-church-mardin-documents"
+    ]
   }
 ]

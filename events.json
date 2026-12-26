@@ -1111,5 +1111,169 @@
     "axis": "heritage",
     "topic": "توثيق هندسة البيوت",
     "iso": "2026-03-22"
+  },
+  {
+    "id": "deir-bell-raqqa-departure-1909-event",
+    "title": "خروج غيرترود بِلّ من الرقة في طريقها إلى الدير",
+    "date": "١ آذار ١٩٠٩",
+    "sort": 1909.162,
+    "precision": "day",
+    "source": "bell-raqqa-march1-1909",
+    "article": "deir-bell-raqqa-jazira-pressure-1909",
+    "places": [
+      "raqqa",
+      "deir"
+    ],
+    "where": "الرقة وطريق الفرات نحو الدير",
+    "description": "تصف اليوميّة مغادرة الرقة وتورد رواية البرقية الآتية من حلب.",
+    "period": "ottoman",
+    "axis": "geography",
+    "topic": "رحلة الفرات",
+    "iso": "1909-03-01"
+  },
+  {
+    "id": "deir-bell-fortress-photos-1909-event",
+    "title": "تصوير الحلبية وزلبيّة في ألبوم بِلّ",
+    "date": "٣ آذار ١٩٠٩",
+    "sort": 1909.168,
+    "precision": "day",
+    "source": "bell-zalabiya-gate-image-203",
+    "article": "deir-halabiya-zalabiya-bell-photo-sequence",
+    "places": [
+      "halabiya-zenobia",
+      "zalabiya"
+    ],
+    "where": "الحلبية وزلبيّة على الفرات",
+    "description": "تسجّل بطاقات مجموعة الصور اليوم نفسه لمشاهد في الموقعين.",
+    "period": "ottoman",
+    "axis": "geography",
+    "topic": "رحلة الفرات",
+    "iso": "1909-03-03"
+  },
+  {
+    "id": "deir-rgs-bell-map-1910-event",
+    "title": "نشر خريطة طريق بِلّ بين جرابلس وهيت",
+    "date": "١٩١٠",
+    "sort": 1910,
+    "precision": "year",
+    "source": "loc-rgs-bell-euphrates-map-1910",
+    "article": "deir-bell-map-jerablus-hit-1910",
+    "places": [
+      "deir",
+      "raqqa"
+    ],
+    "where": "خريطة الفرات، طبعة لندن",
+    "description": "تُظهر الورقة مسار الرحلة على الفرات كما عرّفه العنوان.",
+    "period": "ottoman",
+    "axis": "geography",
+    "topic": "تاريخ الخرائط"
+  },
+  {
+    "id": "deir-mohring-letter-1915-event",
+    "title": "تاريخ رسالة موهرينغ عن مهجّرين في خان بالدير",
+    "date": "١٢ تموز ١٩١٥",
+    "sort": 1915.527,
+    "precision": "day",
+    "source": "mohring-der-zor-letter-1915",
+    "article": "deir-mohring-khan-july-1915",
+    "places": [
+      "deir"
+    ],
+    "where": "دير الزور في نصّ الرسالة",
+    "description": "تحمل الرسالة تاريخ تحريرها وتدوّن ما عاينته الكاتبة في الخان.",
+    "period": "ottoman",
+    "axis": "migration",
+    "topic": "وثائق التهجير",
+    "iso": "1915-07-12"
+  },
+  {
+    "id": "deir-armenian-orphans-photo-1919-event",
+    "title": "صورة مجموعة أطفال أرمن في دير الزور بحسب بطاقة الأرشيف",
+    "date": "١٩١٩ بحسب بطاقة العرض",
+    "sort": 1919,
+    "precision": "year",
+    "source": "agmi-derzor-1919-rescue-photo-caption",
+    "article": "deir-armenians-1919-rescue-photo-record",
+    "places": [
+      "deir"
+    ],
+    "where": "دير الزور على مستوى التعيين في البطاقة",
+    "description": "يؤرّخ المعهد الصورة في سياق عرض تاريخيّ عن الأطفال الناجين.",
+    "period": "modern",
+    "axis": "migration",
+    "topic": "صور الإغاثة"
+  },
+  {
+    "id": "deir-hasakeh-khabur-bridge-1926-event",
+    "title": "إنشاء جسر الخابور في الحسكة بحسب عرض تاريخيّ",
+    "date": "١٩٢٦",
+    "sort": 1926,
+    "precision": "year",
+    "source": "harmoon-barout-khabur-bridge-hasakeh",
+    "article": "deir-hasakeh-khabur-bridge-trade-1926",
+    "places": [
+      "deir",
+      "hasakeh-city"
+    ],
+    "where": "الحسكة، الخابور",
+    "description": "يربط عرض كتاب جمال باروت إنشاء الجسر بتوطّد الحركة التجاريّة مع دير الزور.",
+    "period": "modern",
+    "axis": "economy",
+    "topic": "صلة سوقي الحسكة والدير"
+  },
+  {
+    "id": "deir-busayrah-families-nov2017-event",
+    "title": "عودة أسر إلى البصيرة والريف في رصد أوتشا",
+    "date": "٢٣ تشرين الثاني ٢٠١٧",
+    "sort": 2017.894,
+    "precision": "day",
+    "source": "ocha-northeast-deir-returns-dec2017",
+    "article": "deir-return-busayrah-qusoor-november-2017",
+    "places": [
+      "deir",
+      "busayrah"
+    ],
+    "where": "البصيرة والريف في صياغة التقرير",
+    "description": "يورد التقرير نحو ٥٧٠ أسرة لموضعَي الوصف مجتمعَين.",
+    "period": "recent",
+    "axis": "migration",
+    "topic": "رصد العودة",
+    "iso": "2017-11-23"
+  },
+  {
+    "id": "deir-areesha-unicef-observation-2018",
+    "title": "نشر تقرير عن الإيواء في موقع العريشة",
+    "date": "٩ كانون الأوّل ٢٠١٨",
+    "sort": 2018.937,
+    "precision": "day",
+    "source": "unicef-areesha-dec2018-shelter",
+    "article": "deir-areesha-refuge-and-flood-2018",
+    "places": [
+      "deir",
+      "areesha-shelter-area"
+    ],
+    "where": "العريشة، محافظة الحسكة",
+    "description": "يرصد التقرير إيواء أسر نزحت من دير الزور والخدمات الموصوفة عند النشر.",
+    "period": "recent",
+    "axis": "migration",
+    "topic": "رصد النزوح",
+    "iso": "2018-12-09"
+  },
+  {
+    "id": "deir-dtm-round20-sept2026-event",
+    "title": "رصد التنقّل في محافظة دير الزور ضمن الجولة ٢٠",
+    "date": "أيلول ٢٠٢٦",
+    "sort": 2026.704,
+    "precision": "month",
+    "source": "iom-dtm-r20-deir-population-2026",
+    "article": "deir-population-mobility-september-2026",
+    "places": [
+      "deir"
+    ],
+    "where": "على مستوى محافظة دير الزور",
+    "description": "يصف جدول الجولة نسب فئات المقيمين والنازحين والعودة من نزوح داخليّ والقدوم من الخارج.",
+    "period": "recent",
+    "axis": "migration",
+    "topic": "إحصاء التنقّل"
   }
 ]

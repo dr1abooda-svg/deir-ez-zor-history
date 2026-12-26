@@ -228,6 +228,39 @@
       "note": "تُعاين الصور لدى الناشر. تُستكمل أسماء الدور وتواريخها بما يظهر من شواهد ميدانيّة مؤرّخة.",
       "article": "deir-courtyard-houses-photogrammetry",
       "period": "recent"
+    },
+    {
+      "id": "deir-rgs-bell-route-1910-memory",
+      "title": "خريطة مسار بِلّ على الفرات من جرابلس إلى هيت",
+      "date": "١٩١٠، بعد رحلة ١٩٠٩",
+      "source": "loc-rgs-bell-euphrates-map-1910",
+      "place": "deir",
+      "kind": "خريطة تاريخيّة",
+      "note": "تُراجع خريطة الجمعيّة الجغرافيّة الملكيّة في فهرس الحافظ. الورقة تخصّ جرابلس–هيت بحسب عنوانها.",
+      "article": "deir-bell-map-jerablus-hit-1910",
+      "period": "ottoman"
+    },
+    {
+      "id": "deir-bell-j202-zalabiya-memory",
+      "title": "الحلبية من باب زلبيّة في ألبوم بِلّ",
+      "date": "٣ آذار ١٩٠٩",
+      "source": "bell-halabiya-from-zalabiya-j202",
+      "place": "zalabiya",
+      "kind": "صورة فوتوغرافية",
+      "note": "تُقرأ صورة J_202 لدى محفوظات نيوكاسل ببياناتها. يعيّن التعليق موضع التصوير وموضوع المنظر.",
+      "article": "deir-halabiya-zalabiya-bell-photo-sequence",
+      "period": "ottoman"
+    },
+    {
+      "id": "deir-armenian-children-1919-memory",
+      "title": "صورة جماعيّة لأطفال أرمن في دير الزور",
+      "date": "١٩١٩ بحسب بطاقة العرض",
+      "source": "agmi-derzor-1919-rescue-photo-caption",
+      "place": "deir",
+      "kind": "صورة فوتوغرافية",
+      "note": "تسمّي البطاقة الجهة الحافظة ومجموعة الصورة. يُراجع الأصل الرقميّ لدى المتحف ضمن سياقه التاريخيّ.",
+      "article": "deir-armenians-1919-rescue-photo-record",
+      "period": "modern"
     }
   ],
   "testimonies": [
@@ -471,6 +504,42 @@
         }
       ],
       "conclusion": "يُحفظ مجال كلّ عنوان لتيسير طلب الصورة المفردة في موضعها."
+    },
+    {
+      "id": "deir-two-fortress-bell-photos-memory",
+      "title": "الحلبية وزلبيّة في صورتين مؤرّختين",
+      "type": "صورتان من ألبوم واحد",
+      "items": [
+        {
+          "source": "bell-hallabiya-image-197",
+          "article": "deir-halabiya-zalabiya-bell-photo-sequence",
+          "detail": "تسمّي البطاقة الحلبية في منظر عبر الماء."
+        },
+        {
+          "source": "bell-halabiya-from-zalabiya-j202",
+          "article": "deir-halabiya-zalabiya-bell-photo-sequence",
+          "detail": "يذكر التعليق رؤية الحلبية من باب زلبيّة."
+        }
+      ],
+      "conclusion": "يُفصل موطن التقاط الصورة عن موضع المنظر، وتثبت لكلّ منهما عبارته الفهرسيّة."
+    },
+    {
+      "id": "deir-forced-displacement-letter-and-1919-image",
+      "title": "رسالة الخان وصورة الأطفال بعد الحرب",
+      "type": "رسالة منشورة وصورة مفهرسة",
+      "items": [
+        {
+          "source": "mohring-der-zor-letter-1915",
+          "article": "deir-mohring-khan-july-1915",
+          "detail": "تصف الرسالة إيواء مهجّرين في خان بمدينة دير الزور."
+        },
+        {
+          "source": "agmi-derzor-1919-rescue-photo-caption",
+          "article": "deir-armenians-1919-rescue-photo-record",
+          "detail": "تؤرّخ بطاقة المتحف مشهد مجموعة أطفال في الدير في ١٩١٩."
+        }
+      ],
+      "conclusion": "يُقرأ الشاهدان على مستوى الفترة والموضع، وتحتاج معرفة مصير أشخاص معيّنين إلى وثائقهم."
     }
   ]
 }

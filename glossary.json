@@ -408,5 +408,55 @@
     "path": "article-deir-souk-miri-construction-chronology.html#section-miri",
     "keywords": "سوق حكومي السوق المقبي",
     "category": "ألفاظ الحرف والمهن"
+  },
+  {
+    "id": "deir-shamiyah-travel-term",
+    "term": "الشاميّة",
+    "display": "الشَّامِيَّة",
+    "definition": "تسمية مكانيّة تظهر في برقيّة طريق تنقلها غيرترود بِلّ في يوميّتها، في مقابل الجزيرة في هذا السياق.",
+    "example": "يذكر دفتر ١ آذار الشاميّة عند الكلام على جهة المسير.",
+    "path": "article-deir-bell-raqqa-jazira-pressure-1909.html#section-telegram",
+    "keywords": "الجزيرة الطريق الرقة الفرات",
+    "category": "مصطلحات العمران والجغرافيا"
+  },
+  {
+    "id": "deir-road-khan-term",
+    "term": "خان الطريق",
+    "display": "خَانُ الطَّرِيق",
+    "definition": "موضع مبيت أو استراحة عند طريق السفر، تصف بعض الروايات إقامة المسافر ومواشيه فيه.",
+    "example": "يذكر التقرير خانات على طريق الدير إلى حلب.",
+    "path": "article-deir-western-road-khans-tabni-meskene.html#section-lodging",
+    "keywords": "التبني مسكنة الخانات المبيت القوافل",
+    "category": "ألفاظ المؤسّسات"
+  },
+  {
+    "id": "deir-dtm-idp-return-term",
+    "term": "العائد من نزوح داخليّ",
+    "display": "العَائِدُ مِنْ نُزُوحٍ دَاخِلِيّ",
+    "definition": "فئة لها تعريف ومدة تجميع في مصفوفة تتبّع النزوح. يُرجع في إحصائها إلى هامش الجولة المعنية.",
+    "example": "يورد شكل الجولة ٢٠ العدد التراكميّ للمحافظة من كانون الأوّل ٢٠٢٤ حتى أيلول ٢٠٢٦.",
+    "path": "article-deir-population-mobility-september-2026.html#section-returns",
+    "keywords": "عودة نازح داخلي النزوح الإحصاء",
+    "category": "ألفاظ الرواية والتحقيق"
+  },
+  {
+    "id": "deir-urban-connectivity-term",
+    "term": "اتصال المركز",
+    "display": "اتِّصَالُ المَرْكَز",
+    "definition": "قيمة تحسب الصلات بين المراكز في نموذج لشبكة النقل. يحدد الباحث نوع الروابط وأوزانها.",
+    "example": "يفرد نموذج كنعان قيماً لدير الزور والرقة والبوكمال.",
+    "path": "article-deir-road-connectivity-kanaan-1920-1963.html#section-method",
+    "keywords": "طرق شبكة مؤشّر النقل ١٩٦٣",
+    "category": "مصطلحات العمران والجغرافيا"
+  },
+  {
+    "id": "deir-seasonal-pastoralism-term",
+    "term": "الترحال الرعويّ الموسميّ",
+    "display": "التَّرْحَالُ الرَّعَوِيُّ المَوْسِمِيُّ",
+    "definition": "انتقال من أجل المرعى في أوقات من السنة، تُوثّق جهاته ومدّته بحسب مصدره.",
+    "example": "يربط المثال الموصوف بين وادي الفرات والبادية ويذكر أثر المطر والزرع.",
+    "path": "article-deir-euphrates-badiya-seasonal-pastoralism.html#section-season",
+    "keywords": "بادية رعي قطّاع موسمي الفرات القطيع",
+    "category": "ألفاظ الحياة السوريّة المحلّيّة"
   }
 ]

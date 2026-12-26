@@ -298,7 +298,8 @@
     ],
     "articles": [
       "deir-armenian-holy-martyrs-memorial",
-      "deir-armenian-president-memorial-visit-2010"
+      "deir-armenian-president-memorial-visit-2010",
+      "deir-armenians-1919-rescue-photo-record"
     ],
     "people": [],
     "events": [
@@ -308,7 +309,8 @@
     "docs": [
       "wcc-deir-holy-martyrs-2014",
       "zaman-deir-armenian-memorial-history",
-      "armenia-president-deir-2010"
+      "armenia-president-deir-2010",
+      "agmi-derzor-1919-rescue-photo-caption"
     ]
   },
   {
@@ -455,14 +457,16 @@
     ],
     "articles": [
       "deir-red-crescent-local-structure-2024",
-      "deir-muhsina-ayyash-charity-centres"
+      "deir-muhsina-ayyash-charity-centres",
+      "deir-hajin-hol-movements-2018-2019"
     ],
     "people": [],
     "events": [],
     "docs": [
       "ifrc-sarc-2024-national-history",
       "ifrc-sarc-2024-deir-structure",
-      "ssnp-muhsina-ayyash-social-centres"
+      "ssnp-muhsina-ayyash-social-centres",
+      "ocha-hajin-hol-displacement-2018-2019"
     ]
   },
   {
@@ -528,6 +532,24 @@
       "archdaily-deir-heritage-2026-houses",
       "alkhabar-deir-serail-and-souk-2021",
       "sana-covered-souk"
+    ]
+  },
+  {
+    "id": "abu-kamal-st-john-institution",
+    "title": "كنيسة القدّيس يوحنّا في البوكمال",
+    "type": "كنيسة",
+    "summary": "ترد في شهادة منشورة عن عمران البوكمال وأسر استقرّت فيها بعد قدومها من خارج المدينة.",
+    "places": [
+      "abu-kamal",
+      "abu-kamal-st-john"
+    ],
+    "articles": [
+      "deir-boukamal-mardin-families-and-st-john"
+    ],
+    "people": [],
+    "events": [],
+    "docs": [
+      "eoh-bukamal-mardin-and-parish"
     ]
   }
 ]

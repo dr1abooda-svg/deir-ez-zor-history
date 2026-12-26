@@ -543,5 +543,80 @@
     },
     "synthesis": "تُطلب بيانات المتحف لإثبات الاتجاه والمكان وتاريخ كلّ لقطة.",
     "followup": "deir-rashdiyah-photo-caption"
+  },
+  {
+    "id": "deir-bell-border-map-and-diary",
+    "title": "علامة حدّ قضاء الدير بين الخريطة واليوميّة",
+    "question": "كيف يُعيّن التلّ المذكور في يوم ٢ آذار؟",
+    "left": {
+      "source": "bell-deir-kaza-border-march2-1909",
+      "finding": "يصف الدفتر التخييم عند الفرات بجوار التلّ."
+    },
+    "right": {
+      "source": "loc-rgs-bell-euphrates-map-1910",
+      "finding": "تعمّ الخريطة مسار جرابلس–هيت وتؤرّخ رحلة بِلّ بعد انقضائها."
+    },
+    "synthesis": "تحتاج مطابقة التلّ والحدّ إلى خريطة مقطعيّة ووثيقة إداريّة.",
+    "followup": "deir-kaza-border-marker-1909"
+  },
+  {
+    "id": "deir-road-two-segment-lengths",
+    "title": "المقطع من الميادين والمحور من دير الزور",
+    "question": "إلى أين يبدأ كلّ قياس منشور لطريق البوكمال؟",
+    "left": {
+      "source": "arabfund-deir-boukamal-road-2009",
+      "finding": "فصل المشروع طريقًا من تقاطع الميادين، يقارب ١٠٥ كم."
+    },
+    "right": {
+      "source": "rebuild-deir-boukamal-scope-dec2026",
+      "finding": "وصف الإعلان محورًا بأكمله يقارب ١٣٥ كم."
+    },
+    "synthesis": "يُراجع الرسم الطوليّ قبل مقابلة الأطوال الميدانيّة بين المشروع والمحور.",
+    "followup": "deir-boukamal-road-segment-record"
+  },
+  {
+    "id": "deir-1915-mohring-and-meskene",
+    "title": "رواية خطّ التهجير وشهادة خان المدينة سنة ١٩١٥",
+    "question": "ما وحدة الموضع في كلّ شاهد؟",
+    "left": {
+      "source": "mouradian-meskene-euphrates-1915",
+      "finding": "يصف ملخّص الفصل مراحل التهجير من حلب على الفرات."
+    },
+    "right": {
+      "source": "mohring-der-zor-letter-1915",
+      "finding": "تعاين الرسالة المهجّرين في موضع خان داخل دير الزور."
+    },
+    "synthesis": "تُطلب وثيقة يسمّي فيها صاحبها طريق المجموعة والخان الذي نزلته.",
+    "followup": "deir-mohring-1915-khan-identity"
+  },
+  {
+    "id": "deir-dtm-r13-r20-window-comparison",
+    "title": "نافذتا تجميع بيانات العودة في ٢٠٢٦",
+    "question": "هل تتساوى البداية المذكورة لفئتَي العودة والقدوم في الجدولين؟",
+    "left": {
+      "source": "iom-dtm-r13-population-deir-2026",
+      "finding": "يسمّي هامش شباط كانون الثاني ٢٠٢٤."
+    },
+    "right": {
+      "source": "iom-dtm-r20-deir-population-2026",
+      "finding": "يسمّي هامش أيلول كانون الأوّل ٢٠٢٤."
+    },
+    "synthesis": "يُطلب تفسير أو سلسلة بحدّ موحّد قبل حساب تغير الحصّة.",
+    "followup": "deir-dtm-2026-shared-observation-window"
+  },
+  {
+    "id": "deir-abu-kamal-mardin-and-modern-refuge",
+    "title": "ماردين والبوكمال في وصفين للهجرة",
+    "question": "ما اتجاه الرحلة وزمن كلّ شهادة؟",
+    "left": {
+      "source": "eoh-bukamal-mardin-and-parish",
+      "finding": "تذكر الرواية قدوم آل جرجيس من ماردين إلى البوكمال في ١٩٢٣."
+    },
+    "right": {
+      "source": "boell-life-migrant-mardin-deir-2023",
+      "finding": "تذكر مقابلة ريف دير الزور بين مواضع قدوم إلى ماردين بعد ٢٠١٠."
+    },
+    "synthesis": "تُحفظ لكل أثر جهة سفره ومجالُ سكانه وقرائنه المؤرّخة.",
+    "followup": "deir-abu-kamal-church-mardin-documents"
   }
 ]

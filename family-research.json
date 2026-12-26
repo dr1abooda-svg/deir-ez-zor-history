@@ -544,5 +544,69 @@
         "question": "deir-kurban-shop-licences"
       }
     }
+  ],
+  "family-jarjees-boukamal": [
+    {
+      "id": "mardin-to-bukamal-1923",
+      "section": "origins",
+      "text": "تروي شهادة محلّية قدوم آل جرجيس من ماردين إلى البوكمال سنة ١٩٢٣.",
+      "refs": [
+        "eoh-bukamal-mardin-and-parish"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "eoh-bukamal-mardin-and-parish",
+            "type": "text",
+            "locator": "النص العربيّ المرافق، فقرة آل جرجيس"
+          }
+        ],
+        "gap": "يُطلب قيد مدنيّ أو كنسيّ مؤرّخ يثبّت تاريخ القدوم ويحدد نطاق الأسرة المذكورة.",
+        "question": "deir-abu-kamal-church-mardin-documents"
+      }
+    }
+  ],
+  "family-naoum-nema-boukamal": [
+    {
+      "id": "trade-in-bukamal",
+      "section": "history",
+      "text": "تذكر الشهادة آل نعوم نعمة في وصف العمل التجاريّ بالبوكمال.",
+      "refs": [
+        "eoh-bukamal-mardin-and-parish"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "eoh-bukamal-mardin-and-parish",
+            "type": "text",
+            "locator": "النص العربيّ المرافق، فقرة آل نعوم نعمة"
+          }
+        ],
+        "gap": "يُطلب قيد عمل أو ملكية يثبت فترة الحضور في البلدة.",
+        "question": "deir-abu-kamal-church-mardin-documents"
+      }
+    },
+    {
+      "id": "mardin-origin-as-told",
+      "section": "origins",
+      "text": "تروي المادة أصل آل نعوم نعمة من ماردين وتذكر حضورهم في البوكمال.",
+      "refs": [
+        "eoh-bukamal-mardin-and-parish"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "eoh-bukamal-mardin-and-parish",
+            "type": "text",
+            "locator": "فقرة موطن آل نعوم نعمة وتسمية عملهم"
+          }
+        ],
+        "gap": "يُطلب أقدم قيد إقامة مُؤرّخ لتمييز تاريخ القدوم من أصل العائلة المرويّ.",
+        "question": "deir-abu-kamal-church-mardin-documents"
+      }
+    }
   ]
 }

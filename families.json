@@ -315,5 +315,51 @@
         "place": "deir"
       }
     ]
+  },
+  {
+    "id": "family-jarjees-boukamal",
+    "name": "جرجيس",
+    "variants": [
+      "آل جرجيس",
+      "Al-Jarjees"
+    ],
+    "articles": [
+      "deir-boukamal-mardin-families-and-st-john"
+    ],
+    "see": [],
+    "evidence": [
+      {
+        "kind": "journey",
+        "source": "eoh-bukamal-mardin-and-parish",
+        "info": "تورد الرواية المنشورة قدوم آل جرجيس من ماردين إلى البوكمال سنة ١٩٢٣.",
+        "place": "abu-kamal"
+      }
+    ]
+  },
+  {
+    "id": "family-naoum-nema-boukamal",
+    "name": "نعوم نعمة",
+    "variants": [
+      "آل نعوم نعمة",
+      "Naum Nema"
+    ],
+    "articles": [
+      "deir-boukamal-mardin-families-and-st-john"
+    ],
+    "see": [],
+    "evidence": [
+      {
+        "kind": "record",
+        "source": "eoh-bukamal-mardin-and-parish",
+        "info": "تذكر الشهادة آل نعوم نعمة ضمن الأسماء المرتبطة بالعمل التجاريّ في البوكمال.",
+        "place": "abu-kamal"
+      },
+      {
+        "kind": "journey",
+        "source": "eoh-bukamal-mardin-and-parish",
+        "info": "تنسب الرواية أصل الأسرة إلى ماردين من غير تأريخ محدّد للقدوم.",
+        "place": "mardin-city"
+      }
+    ]
   }
 ]
