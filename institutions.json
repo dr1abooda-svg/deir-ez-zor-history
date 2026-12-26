@@ -119,10 +119,13 @@
       "deir-municipal-council-1295-roster",
       "deir-municipal-and-local-authority-1918-1920",
       "deir-mayor-appointment-record-1925",
-      "deir-municipal-water-loan-decision-1928"
+      "deir-municipal-water-loan-decision-1928",
+      "nouri-futaih-education-and-municipality",
+      "abd-al-qadir-ayyash-law-and-city"
     ],
     "people": [
-      "muhammad-nur-hajj-abd-al-fattah"
+      "muhammad-nur-hajj-abd-al-fattah",
+      "abd-al-qadir-ayyash"
     ],
     "events": [
       "deir-mayor-appointment-1925",
@@ -132,7 +135,9 @@
       "khafaji-zor-council-register-1295",
       "syrmh-deir-local-government-1918",
       "deir-mayor-decision-1925",
-      "deir-municipal-water-loan-1928"
+      "deir-municipal-water-loan-1928",
+      "syrmh-nouri-futaih-bio",
+      "arab-ency-abd-al-qadir-ayyash"
     ]
   },
   {
@@ -155,6 +160,82 @@
     "docs": [
       "syrmh-deir-electricity-mousa",
       "ayash-electricity-inauguration-photo"
+    ]
+  },
+  {
+    "id": "deir-furat-club",
+    "title": "نادي الفرات الأدبيّ",
+    "type": "نادٍ أدبيّ",
+    "summary": "تثبته صفحة مطبوعة من محاضرة ألقاها محمد سعيد العرفي في ١٤ أيلول ١٩٣١. ويُطلب سجلّ النادي لمعرفة عنوانه وأسماء القائمين عليه.",
+    "places": [
+      "deir"
+    ],
+    "articles": [
+      "arfi-euphrates-club-lecture-1931",
+      "said-arfi-weaving-schools-and-academy"
+    ],
+    "people": [
+      "muhammad-said-arfi"
+    ],
+    "events": [
+      "deir-arfi-furat-club-1931"
+    ],
+    "docs": [
+      "aco-arfi-club-lecture-deir-1931",
+      "aco-arfi-lecture-title-1934"
+    ]
+  },
+  {
+    "id": "deir-dar-muallimat",
+    "title": "دار المعلّمات في دير الزور",
+    "type": "مؤسسة لإعداد المعلّمات",
+    "summary": "تتفق روايتان على افتتاح الدار في ١٩٥٥ وتخرج دفعة أولى سنة ١٩٥٧، وتسمّي إحداهما حيّ العثمانيّة لموضعها.",
+    "places": [
+      "deir",
+      "huweiqa"
+    ],
+    "articles": [
+      "deir-dar-al-muallimat-1955-1957",
+      "labiba-dakhil-teaching-and-mayadin"
+    ],
+    "people": [
+      "labiba-husni-dakhil"
+    ],
+    "events": [
+      "deir-dar-muallimat-opening",
+      "deir-dar-muallimat-first-class"
+    ],
+    "docs": [
+      "kalam-rasas-labiba-2015",
+      "ninar-deir-womens-education"
+    ]
+  },
+  {
+    "id": "furat-secondary-school",
+    "title": "ثانوية الفرات",
+    "type": "مدرسة",
+    "summary": "تظهر في الأخبار باسم المكتب السلطاني ومدرسة التجهيز، وترتبط بحيّ الرشديّة. احتضنت حفل تكريم لبيبة الدخيل بحسب خبر سنة ١٩٥٩.",
+    "places": [
+      "deir",
+      "rashdiyah",
+      "furat-secondary-place"
+    ],
+    "articles": [
+      "deir-furat-school-building-chronology",
+      "labiba-dakhil-teaching-and-mayadin",
+      "said-arfi-weaving-schools-and-academy"
+    ],
+    "people": [
+      "labiba-husni-dakhil",
+      "muhammad-said-arfi"
+    ],
+    "events": [
+      "labiba-deir-teachers-honor-1959"
+    ],
+    "docs": [
+      "comesyria-furat-secondary-identification",
+      "khafaji-furat-secondary-2019",
+      "khafaji-labiba-honor-1959"
     ]
   }
 ]

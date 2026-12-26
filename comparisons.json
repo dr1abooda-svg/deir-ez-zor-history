@@ -335,5 +335,63 @@
     },
     "synthesis": "تبيّن سجلات تشغيل الحافلات إن كان الخطّ قد توقّف أو تغيّر أو استؤنف.",
     "followup": "deir-city-bus-court-route-2026"
+  },
+  {
+    "id": "futaih-seat-electoral-comparison",
+    "title": "مقعد محمد نوري الفتيح في انتخابين",
+    "question": "كيف يختلف عنوان دائرة العضو في قرارَي ١٩٣٢ و١٩٣٦؟",
+    "left": {
+      "source": "syrian-election-results-1932",
+      "finding": "الاسم في صفّ دير الزور إلى جانب الحاج فاضل العبدو."
+    },
+    "right": {
+      "source": "syrian-election-results-1936",
+      "finding": "الاسم بين ستة منتخبين تحت عشائر حلب."
+    },
+    "synthesis": "يُربط كل مقعد بدورته وبالعنوان الذي يحملُه صفّه."
+  },
+  {
+    "id": "sawt-al-furat-contemporary-index",
+    "title": "سنتا إصدار «صوت الفرات» في بطاقتين",
+    "question": "ما الذي سمّاه كل شاهد بداية إصدار المجلة؟",
+    "left": {
+      "source": "syrmh-sawt-al-furat-journal",
+      "finding": "إصدارها في دير الزور سنة ١٩٤٥ واستمرارها حتى ١٩٦٧."
+    },
+    "right": {
+      "source": "awu-ayyash-sawt-al-furat-chronology",
+      "finding": "الأعداد الأولى في ١٩٥٣، بحسب المقالة."
+    },
+    "synthesis": "يُطلب تسلسل أغلفة بأرقام النشر لمعرفة فترات الصدور والاستئناف.",
+    "followup": "ayyash-sawt-periodical-issues"
+  },
+  {
+    "id": "market-khalouf-and-hibal-names",
+    "title": "خلوف والحبال بين جمع الاسمين وفصلهما",
+    "question": "كيف نقل كلّ خبر تسميتي خلوف والحبال؟",
+    "left": {
+      "source": "furat-khalouf-hibal-market-2022",
+      "finding": "خلوف (الحبال) اسم موضع تنظيف محدد."
+    },
+    "right": {
+      "source": "sana-covered-market-trades-2026",
+      "finding": "خلوف والحبال في قائمة منفصلة لأقسام السوق."
+    },
+    "synthesis": "يُطلب رسم السوق وعقود المحالّ لتعيين نطاق كل تسمية.",
+    "followup": "deir-market-trades-shop-records"
+  },
+  {
+    "id": "arfi-lecture-delivery-and-print",
+    "title": "محاضرة العرفي بين صفحة افتتاحها وبيانات الطبع",
+    "question": "أين ألقى العرفي المحاضرة وأين طُبعت؟",
+    "left": {
+      "source": "aco-arfi-club-lecture-deir-1931",
+      "finding": "النادي في دير الزور، ١٤ أيلول ١٩٣١."
+    },
+    "right": {
+      "source": "aco-arfi-lecture-title-1934",
+      "finding": "الطبع في دمشق سنة ١٩٣٤ ضمن مجلد لمحاضرتين."
+    },
+    "synthesis": "يحفظ كل تاريخ مع وظيفته في تعيين الدليل."
   }
 ]

@@ -238,5 +238,55 @@
     "path": "article-deir-water-sham-road-stations-2021.html#section-reach",
     "keywords": "مياه الضخ المستفيدون السكان",
     "category": "ألفاظ الإدارة والخدمات"
+  },
+  {
+    "id": "deir-klash",
+    "term": "الكلاش",
+    "display": "الكَلَاش الدِّيرِيّ",
+    "definition": "اسم حذاء صيفي تقليدي في دير الزور يرد في شهادات الصنّاع.",
+    "example": "تسمّي الأخبار ورشًا له في الجبيلة والشيخ ياسين والشارع العام.",
+    "path": "article-deir-klash-family-and-neighborhood-workshops.html#section-family",
+    "keywords": "حذاء الأحذية شراويخ",
+    "category": "ألفاظ المهن والتعليم"
+  },
+  {
+    "id": "deir-dok",
+    "term": "الدوك",
+    "display": "الدُّوك",
+    "definition": "لفظ يرد في شهادة حرفيّة لمغزل خشبيّ يُفتل به الصوف.",
+    "example": "تذكر عمشة المنيف تعلّم غزل الصوف على الدوك من نساء أسرتها.",
+    "path": "article-deir-sadu-weavers-euphrates.html#section-tools",
+    "keywords": "صوف غزل مغزل سدو",
+    "category": "ألفاظ المهن والتعليم"
+  },
+  {
+    "id": "euphrates-reed-zall",
+    "term": "الزلّ",
+    "display": "الزَّلّ",
+    "definition": "اسم للقصب أو الحصير القصبيّ بحسب السياق في وصف حرفة الريف الشرقيّ.",
+    "example": "يستعمل الحصير حجابًا للشمس أو سقفًا لعرائش وبعض الحظائر.",
+    "path": "article-deir-reed-zall-hajin-arqoub.html#section-market",
+    "keywords": "قصب حصر حصيرة العرقوب هجين",
+    "category": "ألفاظ المهن والتعليم"
+  },
+  {
+    "id": "deir-karmaz",
+    "term": "الكرمز",
+    "display": "الكَرْمَز",
+    "definition": "اسم محليّ لنوع من الكراسيّ الخشبيّة التي يصفها شاهد عن مهن القشّ.",
+    "example": "يذكر غسّان رمضان الكرمز في سياق أثاث البيوت والمقاهي.",
+    "path": "article-deir-straw-sulayman-chair-workshops.html#section-object",
+    "keywords": "قش كرسي مقهى",
+    "category": "ألفاظ المهن والتعليم"
+  },
+  {
+    "id": "deir-dar-muallimat-term",
+    "term": "دار المعلّمات",
+    "display": "دَارُ المُعَلِّمَات",
+    "definition": "مدرسة تؤهّل دارساتها للعمل معلّمات.",
+    "example": "تضع الروايات افتتاح دار دير الزور في ١٩٥٥.",
+    "path": "article-deir-dar-al-muallimat-1955-1957.html#section-stages",
+    "keywords": "تعليم البنات لبيبة الدخيل تدريب المعلمات",
+    "category": "ألفاظ المهن والتعليم"
   }
 ]

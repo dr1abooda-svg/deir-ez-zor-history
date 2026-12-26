@@ -75,7 +75,37 @@
       "deir-light-industry-sewer-and-streets-2024",
       "deir-takaya-industry-sewer-2026",
       "deir-city-bus-lines-2026",
-      "deir-jbeila-workers-landline-recovery-2026"
+      "deir-jbeila-workers-landline-recovery-2026",
+      "abd-al-qadir-ayyash-law-and-city",
+      "ayyash-ana-wa-al-furat-catalogue",
+      "ayyash-voice-of-euphrates-chronology",
+      "ayyash-folklore-anthology-2007",
+      "ayyash-home-museum-and-deir-museums",
+      "nouri-futaih-education-and-municipality",
+      "nouri-futaih-two-parliamentary-seats",
+      "deir-parliamentary-representation-1932",
+      "fadel-al-aboud-office-and-name",
+      "muhammad-alayish-parliament-and-local-work",
+      "muhammad-alayish-dates-in-biographies",
+      "abd-al-samad-futaih-public-work",
+      "said-arfi-weaving-schools-and-academy",
+      "covered-market-trade-names-crosscheck",
+      "mazal-copperwork-family-and-shop",
+      "deir-straw-sulayman-chair-workshops",
+      "deir-straw-craft-and-blind-association",
+      "deir-reed-zall-hajin-arqoub",
+      "deir-sadu-weavers-euphrates",
+      "deir-klash-family-and-neighborhood-workshops",
+      "deir-womens-abaya-vocabulary",
+      "labiba-dakhil-teaching-and-mayadin",
+      "deir-dar-al-muallimat-1955-1957",
+      "deir-furat-school-building-chronology",
+      "mulla-huwaysh-court-and-teaching",
+      "mulla-huwaysh-bayan-al-maani-print-history",
+      "arfi-euphrates-club-lecture-1931",
+      "etab-hreib-visual-art-and-euphrates",
+      "ayyash-hajj-name-in-family-biographies",
+      "qamar-abboud-in-ayyash-family-sources"
     ],
     "questions": [
       "identify-crossings",
@@ -93,7 +123,19 @@
       "deir-rail-1974-sections-and-opening",
       "deir-census-urban-series-boundaries",
       "deir-electricity-original-register",
-      "deir-city-bus-court-route-2026"
+      "deir-city-bus-court-route-2026",
+      "ayyash-hajj-family-acts",
+      "qamar-fadel-family-link",
+      "deir-futaih-family-municipal-proof",
+      "deir-alayish-lifespan-proofs",
+      "mazal-workshop-old-record",
+      "sulayman-chair-workshop-evidence",
+      "almahmoud-shoemakers-workshop-record",
+      "labiba-school-and-family-docs",
+      "deir-market-trades-shop-records",
+      "ayyash-sawt-periodical-issues",
+      "deir-secondary-1910-1929-file",
+      "mulla-huwaysh-birth-record"
     ],
     "area": "city",
     "lat": 35.33117867,
@@ -156,10 +198,15 @@
     ],
     "articles": [
       "covered-souk",
-      "cuinet-deir-markets-and-waqf"
+      "cuinet-deir-markets-and-waqf",
+      "covered-market-trade-names-crosscheck",
+      "mazal-copperwork-family-and-shop",
+      "deir-straw-craft-and-blind-association"
     ],
     "questions": [
-      "market-trades"
+      "market-trades",
+      "mazal-workshop-old-record",
+      "deir-market-trades-shop-records"
     ],
     "area": "city",
     "lat": null,
@@ -215,7 +262,8 @@
     "articles": [
       "busayrah-route",
       "river-irrigation",
-      "deir-rural-electrification-1970s"
+      "deir-rural-electrification-1970s",
+      "deir-klash-family-and-neighborhood-workshops"
     ],
     "questions": [
       "bank-toponym"
@@ -446,7 +494,9 @@
       "euphrates-regional-survey",
       "cuinet-zor-district-table",
       "deir-baghdad-rail-prospect",
-      "deir-rural-electrification-1970s"
+      "deir-rural-electrification-1970s",
+      "deir-parliamentary-representation-1932",
+      "mulla-huwaysh-court-and-teaching"
     ],
     "questions": [
       "deir-electricity-original-register"
@@ -574,10 +624,12 @@
     ],
     "articles": [
       "rashdiyah-upper-and-lower",
-      "rashdiyah-river-landing-local-witness"
+      "rashdiyah-river-landing-local-witness",
+      "deir-furat-school-building-chronology"
     ],
     "questions": [
-      "old-deir-landing-coordinate"
+      "old-deir-landing-coordinate",
+      "deir-secondary-1910-1929-file"
     ],
     "area": "city",
     "lat": 35.33728,
@@ -603,7 +655,8 @@
     "articles": [
       "qusoor-neighborhood-formation",
       "old-deir-cooperative-relocation",
-      "deir-habitat-displacement-2015"
+      "deir-habitat-displacement-2015",
+      "deir-klash-family-and-neighborhood-workshops"
     ],
     "questions": [
       "qusoor-first-zoning",
@@ -632,7 +685,8 @@
     ],
     "articles": [
       "deir-joura-thawra-western-growth",
-      "deir-city-bus-lines-2026"
+      "deir-city-bus-lines-2026",
+      "deir-klash-family-and-neighborhood-workshops"
     ],
     "questions": [
       "deir-city-bus-court-route-2026"
@@ -715,7 +769,8 @@
     ],
     "articles": [
       "huweiqa-othmaniya-urban-name",
-      "huweiqa-divider-and-bridge-names"
+      "huweiqa-divider-and-bridge-names",
+      "deir-dar-al-muallimat-1955-1957"
     ],
     "questions": [
       "huweiqa-street-alias"
@@ -746,10 +801,13 @@
     "articles": [
       "jbeila-baaijin-and-rdeisat",
       "deir-city-bus-lines-2026",
-      "deir-jbeila-workers-landline-recovery-2026"
+      "deir-jbeila-workers-landline-recovery-2026",
+      "deir-straw-sulayman-chair-workshops",
+      "deir-klash-family-and-neighborhood-workshops"
     ],
     "questions": [
-      "deir-city-bus-court-route-2026"
+      "deir-city-bus-court-route-2026",
+      "sulayman-chair-workshop-evidence"
     ],
     "area": "city",
     "lat": null,
@@ -932,10 +990,17 @@
       "syrmh-deir-electricity-mousa"
     ],
     "articles": [
-      "deir-rural-electrification-1970s"
+      "deir-rural-electrification-1970s",
+      "deir-parliamentary-representation-1932",
+      "abd-al-samad-futaih-public-work",
+      "labiba-dakhil-teaching-and-mayadin",
+      "mulla-huwaysh-court-and-teaching"
     ],
     "questions": [
-      "deir-electricity-original-register"
+      "deir-electricity-original-register",
+      "deir-futaih-family-municipal-proof",
+      "labiba-school-and-family-docs",
+      "mulla-huwaysh-birth-record"
     ],
     "area": "near",
     "lat": 35.0191,
@@ -992,5 +1057,108 @@
     "lat": 35.81508,
     "lon": 36.32057,
     "reference": "https://mapcarta.com/12683724"
+  },
+  {
+    "id": "sheikh-yasin",
+    "name": "حيّ الشيخ ياسين",
+    "aliases": [
+      "الشيخ ياسين",
+      "Sheikh Yasin"
+    ],
+    "kind": "حيّ",
+    "description": "يظهر في شهادة عن ورش الكلاش، وتسمّيه خريطة أحياء دير الزور في مسح الموئل.",
+    "precision": "نقطة الحيّ في الخريطة الحالية؛ يُطلب قيد تعيين الورش.",
+    "sources": [
+      "alkhabar-deir-klash-mahmoud",
+      "un-deir-neighborhood-map1"
+    ],
+    "articles": [
+      "deir-klash-family-and-neighborhood-workshops"
+    ],
+    "questions": [
+      "almahmoud-shoemakers-workshop-record"
+    ],
+    "area": "city",
+    "lat": 35.33398,
+    "lon": 40.14759,
+    "reference": "https://mapcarta.com/ar/N6153619223"
+  },
+  {
+    "id": "hajin",
+    "name": "هجين",
+    "aliases": [
+      "هجين الفرات",
+      "Hajin",
+      "Hajîne"
+    ],
+    "kind": "مدينة",
+    "description": "مدينة في الريف الشرقيّ، ترد في مقابلات الحياكة ومعارض حرفة القصب.",
+    "precision": "نقطة المدينة بحسب معرّف هجين في خريطة الشوارع المفتوحة.",
+    "sources": [
+      "enab-euphrates-reed-weaving",
+      "syria-tv-hajin-reed-2024"
+    ],
+    "articles": [
+      "deir-reed-zall-hajin-arqoub"
+    ],
+    "questions": [],
+    "area": "near",
+    "lat": 34.68941,
+    "lon": 40.8307,
+    "reference": "https://www.openstreetmap.org/node/573457573"
+  },
+  {
+    "id": "jableh",
+    "name": "جبلة",
+    "aliases": [
+      "Jableh",
+      "Jablah"
+    ],
+    "kind": "مدينة",
+    "description": "تذكر تراجم عبد القادر عيّاش انتقاله إلى جبلة مع أسرته في عهد الانتداب.",
+    "precision": "نقطة المدينة بحسب خريطة حديثة.",
+    "sources": [
+      "zirikli-abd-al-qadir-ayyash",
+      "oocities-ayyash-biographical-copy"
+    ],
+    "articles": [
+      "abd-al-qadir-ayyash-law-and-city",
+      "ayyash-hajj-name-in-family-biographies"
+    ],
+    "questions": [
+      "ayyash-hajj-family-acts"
+    ],
+    "area": "far",
+    "lat": 35.3611,
+    "lon": 35.9235,
+    "reference": "https://mapcarta.com/Jableh"
+  },
+  {
+    "id": "furat-secondary-place",
+    "name": "ثانوية الفرات",
+    "aliases": [
+      "المكتب السلطانيّ",
+      "مدرسة التجهيز",
+      "Al-Furat Secondary School"
+    ],
+    "kind": "مدرسة",
+    "description": "تربط الشواهد الثانوية بحيّ الرشديّة وتختلف في تأريخ البناء. وتظهر في خبر تكريم لبيبة الدخيل.",
+    "precision": "موضع وصفيّ في حيّ الرشديّة. تُطلب مطابقة الرسم التاريخي مع الموقع الحالي.",
+    "sources": [
+      "khafaji-furat-secondary-2019",
+      "comesyria-furat-secondary-identification",
+      "khafaji-labiba-honor-1959"
+    ],
+    "articles": [
+      "labiba-dakhil-teaching-and-mayadin",
+      "deir-furat-school-building-chronology"
+    ],
+    "questions": [
+      "deir-secondary-1910-1929-file"
+    ],
+    "area": "city",
+    "lat": null,
+    "lon": null,
+    "reference": null
   }
 ]

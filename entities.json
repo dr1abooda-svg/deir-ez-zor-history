@@ -231,29 +231,447 @@
     "name": "محمد نور الحاج عبد الفتّاح",
     "aliases": [
       "محمد نور الحاج عبد الفتاح",
-      "محمد عبد الفتاح"
+      "محمد عبد الفتاح",
+      "محمد نوري الفتيح",
+      "Nuri al-Futaih"
     ],
     "period": "modern",
-    "summary": "اختير لرئاسة بلديّة مركز لواء دير الزور بقرار مؤرّخ في ١٣ آب ١٩٢٥. تحيل صيغة القرار إلى انتخاب المجلس في حزيران من السنة نفسها.",
+    "summary": "محمد نور الحاج عبد الفتّاح في قرار رئاسة بلديّة مركز اللواء سنة ١٩٢٥. يحيل محرّر ترجمة محمد نوري الفتيح إلى القرار نفسه. ويثبت اسم محمد نوري الفتيح في نتيجة النيابة سنة ١٩٣٢ ومرسوم ١٩٣٦. يظهر سند الربط وما بقي قيد التحقيق في الدراسة.",
     "refs": [
-      "deir-mayor-decision-1925"
+      "deir-mayor-decision-1925",
+      "syrmh-nouri-futaih-bio",
+      "syrian-election-results-1932",
+      "syrian-election-results-1936"
     ],
     "places": [
       "deir"
     ],
     "articles": [
-      "deir-mayor-appointment-record-1925"
+      "deir-mayor-appointment-record-1925",
+      "nouri-futaih-education-and-municipality",
+      "nouri-futaih-two-parliamentary-seats"
     ],
     "events": [
-      "deir-mayor-appointment-1925"
+      "deir-mayor-appointment-1925",
+      "deir-parliament-1932-result",
+      "deir-deputies-1936-decree"
     ],
     "roles": [
       {
         "label": "رئيس بلديّة مركز اللواء بقرار ١٩٢٥",
         "detail": "يرد اسمه في المادة الأولى، وتوكل المادة الثانية تنفيذ القرار إلى وزير الداخلية.",
         "source": "deir-mayor-decision-1925"
+      },
+      {
+        "label": "النيابة باسم محمد نوري الفتيح",
+        "detail": "يرد الاسم تحت دير الزور سنة ١٩٣٢، ثم تحت عشائر حلب سنة ١٩٣٦.",
+        "source": "syrian-election-results-1932"
       }
     ],
-    "links": []
+    "links": [],
+    "relation": "يقع انتخاب المجلس ورئاسة بلديّة مركز اللواء ضمن تاريخ العهد المدنيّ في دير الزور."
+  },
+  {
+    "id": "abd-al-qadir-ayyash",
+    "name": "عبد القادر عيّاش",
+    "aliases": [
+      "عبدالقادر عياش",
+      "Abd al-Qadir Ayyash"
+    ],
+    "summary": "باحث ومحام وصحفيّ ديريّ، تُتبع دراسته وعمله في البلدية وكتاباته عن الفرات في الشواهد المقابلة.",
+    "relation": "وُلد في دير الزور وتذكر تراجم أسرته انتقالها مؤقّتًا إلى جبلة.",
+    "refs": [
+      "arab-ency-abd-al-qadir-ayyash",
+      "zirikli-abd-al-qadir-ayyash",
+      "alfahras-ayyash-parents",
+      "mustansiriya-ayyash-ana-wa-al-furat"
+    ],
+    "places": [
+      "deir",
+      "jableh"
+    ],
+    "articles": [
+      "abd-al-qadir-ayyash-law-and-city",
+      "ayyash-voice-of-euphrates-chronology",
+      "ayyash-home-museum-and-deir-museums",
+      "ayyash-ana-wa-al-furat-catalogue"
+    ],
+    "events": [],
+    "roles": [
+      {
+        "label": "محامٍ وعضو مجلس بلدي",
+        "detail": "تؤرّخ الموسوعة عضويّته البلديّة بسنة ١٩٤٤.",
+        "source": "arab-ency-abd-al-qadir-ayyash"
+      },
+      {
+        "label": "الباحث والمؤلّف",
+        "detail": "تثبت بطاقة الجامعة المستنصريّة «أنا والفرات» باسمه لسنة ١٩٦٧.",
+        "source": "mustansiriya-ayyash-ana-wa-al-furat"
+      }
+    ],
+    "links": [
+      {
+        "to": "qamar-abboud-al-hassan",
+        "label": "أمّه بحسب الترجمة",
+        "source": "alfahras-ayyash-parents"
+      }
+    ],
+    "period": "modern",
+    "type": "شخص"
+  },
+  {
+    "id": "qamar-abboud-al-hassan",
+    "name": "قمر العبود الحسن",
+    "aliases": [
+      "قمرة عبود الحسن",
+      "قمر عبود الحسن"
+    ],
+    "summary": "ترد قمر في تراجم عبد القادر عيّاش بصفة والدته، وتسمّيها ترجمة «الفهرس» أختًا للحاج فاضل.",
+    "relation": "ترد في خبر الأسرة بدير الزور.",
+    "refs": [
+      "oocities-ayyash-biographical-copy",
+      "alfahras-ayyash-parents"
+    ],
+    "places": [
+      "deir"
+    ],
+    "articles": [
+      "qamar-abboud-in-ayyash-family-sources",
+      "ayyash-hajj-name-in-family-biographies"
+    ],
+    "events": [],
+    "roles": [],
+    "links": [
+      {
+        "to": "abd-al-qadir-ayyash",
+        "label": "ابنها وفق الترجمة",
+        "source": "oocities-ayyash-biographical-copy"
+      },
+      {
+        "to": "fadel-al-aboud",
+        "label": "أخوها بحسب ترجمة «الفهرس»",
+        "source": "alfahras-ayyash-parents"
+      }
+    ],
+    "period": "modern",
+    "type": "شخص"
+  },
+  {
+    "id": "fadel-al-aboud",
+    "name": "الحاج فاضل العبود",
+    "aliases": [
+      "الحاج فاضل العبدو",
+      "فاضل عبود الحسن",
+      "Haj Fadel al-Aboud"
+    ],
+    "summary": "يظهر في الرواية المحلية عن مجلس ١٩١٨ وفي نص إعلان نتائج الانتخابات سنة ١٩٣٢ بصيغة العبدو.",
+    "relation": "رئيس حكومة أهليّة ونائب قيّده إعلان ١٩٣٢ تحت اسم دير الزور.",
+    "refs": [
+      "khafaji-fadel-1918-1936",
+      "syrian-election-results-1932",
+      "bell-visit-october-1919"
+    ],
+    "places": [
+      "deir"
+    ],
+    "articles": [
+      "fadel-al-aboud-office-and-name",
+      "deir-parliamentary-representation-1932"
+    ],
+    "events": [
+      "deir-parliament-1932-result"
+    ],
+    "roles": [
+      {
+        "label": "نائب عن دير الزور",
+        "detail": "تسميه نتيجة ١٩٣٢ في صفّ المدينة.",
+        "source": "syrian-election-results-1932"
+      }
+    ],
+    "links": [],
+    "period": "modern",
+    "type": "شخص"
+  },
+  {
+    "id": "abd-al-samad-futaih",
+    "name": "عبد الصمد الفتيح",
+    "aliases": [
+      "عبدالصمد الفتيح",
+      "Abd al-Samad al-Futaih"
+    ],
+    "summary": "تؤرّخ ترجمته نشاطًا مدنيًا في دير الزور والميادين، وتوثّق برقيّة سنة ١٩٥٠ توقيعه.",
+    "relation": "تربط الترجمة نشاطه في المدينة بتعلّمه فيها وبالعمل في قائممقامية الميادين.",
+    "refs": [
+      "baz-abd-al-samad-futaih",
+      "deir-signatories-1950"
+    ],
+    "places": [
+      "deir",
+      "mayadin"
+    ],
+    "articles": [
+      "abd-al-samad-futaih-public-work"
+    ],
+    "events": [],
+    "roles": [
+      {
+        "label": "عمل في دائرة الميرة والميادين",
+        "detail": "ترد الوظيفتان في الرواية المحلّيّة وتُطلب قرارات التعيين.",
+        "source": "baz-abd-al-samad-futaih"
+      }
+    ],
+    "links": [],
+    "period": "modern",
+    "type": "شخص"
+  },
+  {
+    "id": "muhammad-alayish",
+    "name": "محمد العايش",
+    "aliases": [
+      "الحاج محمد العايش",
+      "محمد بك العايش",
+      "Muhammad al-Ayish"
+    ],
+    "summary": "يظهر اسمه في إعلان ١٩٣٦ ضمن صفّ عشائر حلب، وتختلف الشواهد في سنوات مولده ووفاته.",
+    "relation": "تضع المصادر الحديثة نشاطه المدنيّ والتجاريّ في دير الزور.",
+    "refs": [
+      "syrian-election-results-1936",
+      "souriatna-muhammad-alayish-2012",
+      "syrmh-minister-muhammad-alayish",
+      "academic-syria-election-1954"
+    ],
+    "places": [
+      "deir"
+    ],
+    "articles": [
+      "muhammad-alayish-parliament-and-local-work",
+      "muhammad-alayish-dates-in-biographies"
+    ],
+    "events": [
+      "deir-deputies-1936-decree"
+    ],
+    "roles": [
+      {
+        "label": "نائب سنة ١٩٣٦",
+        "detail": "سمّاه المرسوم ١٠٠٩ في صفّ عشائر حلب.",
+        "source": "syrian-election-results-1936"
+      }
+    ],
+    "links": [],
+    "period": "modern",
+    "type": "شخص"
+  },
+  {
+    "id": "muhammad-said-arfi",
+    "name": "محمد سعيد العرفي",
+    "aliases": [
+      "سعيد العرفي",
+      "Muhammad Sa'id al-Arfi"
+    ],
+    "summary": "معلّم وباحث، بدأ في النسيج وفق ترجمته وألقى محاضرة مؤرّخة في نادي الفرات الأدبيّ.",
+    "relation": "تصف الترجمة تعلّمه وعمله بالدير، وتسمّيه صفحة المحاضرة باسم النادي في المدينة.",
+    "refs": [
+      "arab-ency-said-arfi",
+      "nathr-jawahir-said-arfi",
+      "aco-arfi-club-lecture-deir-1931",
+      "syrian-election-results-1936"
+    ],
+    "places": [
+      "deir",
+      "furat-secondary-place"
+    ],
+    "articles": [
+      "said-arfi-weaving-schools-and-academy",
+      "arfi-euphrates-club-lecture-1931",
+      "deir-furat-school-building-chronology"
+    ],
+    "events": [
+      "deir-arfi-furat-club-1931",
+      "deir-deputies-1936-decree"
+    ],
+    "roles": [
+      {
+        "label": "التعليم والثانوية",
+        "detail": "تذكر الموسوعة أنه عمل معلّمًا ثم مديرًا لثانويّة دير الزور.",
+        "source": "arab-ency-said-arfi"
+      },
+      {
+        "label": "النسيج",
+        "detail": "تذكر الترجمة العمل بالنسيج قبل وظائفه اللاحقة.",
+        "source": "nathr-jawahir-said-arfi"
+      }
+    ],
+    "links": [],
+    "period": "modern",
+    "type": "شخص"
+  },
+  {
+    "id": "labiba-husni-dakhil",
+    "name": "لبيبة حسني الدخيل",
+    "aliases": [
+      "لبيبة حسن حسني الدخيل",
+      "لبيبة حسن الدخيل",
+      "Labiba al-Dakhil"
+    ],
+    "summary": "مربّية من الميادين ارتبط عملها بإعداديّة البنات ودار المعلّمات في دير الزور.",
+    "relation": "تؤرّخ الروايتان عملها في التعليم وتورد إحداهما تكريمها على مسرح ثانوية الفرات.",
+    "refs": [
+      "kalam-rasas-labiba-2015",
+      "khafaji-labiba-honor-1959",
+      "ninar-deir-womens-education"
+    ],
+    "places": [
+      "deir",
+      "mayadin",
+      "furat-secondary-place"
+    ],
+    "articles": [
+      "labiba-dakhil-teaching-and-mayadin",
+      "deir-dar-al-muallimat-1955-1957"
+    ],
+    "events": [
+      "labiba-deir-teachers-honor-1959",
+      "deir-dar-muallimat-opening"
+    ],
+    "roles": [
+      {
+        "label": "تدريس البنات وإدارة مدرسة",
+        "detail": "يضع الملفّ عملها في إدارة مدرسة فاطمة الزهراء وفي توسعة تعليم البنات.",
+        "source": "kalam-rasas-labiba-2015"
+      }
+    ],
+    "links": [],
+    "period": "modern",
+    "type": "شخص"
+  },
+  {
+    "id": "abd-al-qadir-mulla-huwaysh",
+    "name": "عبد القادر ملّا حويش",
+    "aliases": [
+      "ملا حويش",
+      "عبد القادر ملا حويش العاني"
+    ],
+    "summary": "قاضٍ ومدرّس ومؤلّف «بيان المعاني». تختلف روايات مولده، وتتضح صلته بالمدرسة الشرعيّة ومحكمة الدير.",
+    "relation": "تذكر التراجم تحصيله وعمله في الدير والميادين وأبي كمال.",
+    "refs": [
+      "fadl-abbas-mulla-huwaysh-studies",
+      "odabasham-mulla-huwaysh-career",
+      "tafsir-printing-bayan-al-maani"
+    ],
+    "places": [
+      "deir",
+      "mayadin",
+      "abu-kamal"
+    ],
+    "articles": [
+      "mulla-huwaysh-court-and-teaching",
+      "mulla-huwaysh-bayan-al-maani-print-history"
+    ],
+    "events": [
+      "mulla-huwaysh-multiparts-1962-1965"
+    ],
+    "roles": [
+      {
+        "label": "قاضٍ شرعيّ",
+        "detail": "تذكر الترجمة دير الزور والميادين في عمله القضائي من ١٩٤١ إلى ١٩٤٩.",
+        "source": "odabasham-mulla-huwaysh-career"
+      }
+    ],
+    "links": [],
+    "period": "modern",
+    "type": "شخص"
+  },
+  {
+    "id": "ali-ismail-mazal",
+    "name": "علي إسماعيل المزعل",
+    "aliases": [
+      "علي اسماعيل المزعل",
+      "علي بن إسماعيل مزعل"
+    ],
+    "summary": "صانع دلال قهوة نحاسيّة تحدّث عن ممارسة أسرته للصنعة، ووُصف محلّه في سوق الحدّادين.",
+    "relation": "يحفظ التقرير وصف مكان عمله في صناعة الدلال داخل مدينة دير الزور.",
+    "refs": [
+      "sana-mazal-copperwork-2026",
+      "khafaji-ali-mazal-craft-interview"
+    ],
+    "places": [
+      "deir",
+      "covered-market"
+    ],
+    "articles": [
+      "mazal-copperwork-family-and-shop"
+    ],
+    "events": [],
+    "roles": [
+      {
+        "label": "صانع دلال نحاسيّة",
+        "detail": "يذكر التقرير انتقاله من التدريس إلى العمل في السوق.",
+        "source": "sana-mazal-copperwork-2026"
+      }
+    ],
+    "links": [],
+    "period": "modern",
+    "type": "شخص"
+  },
+  {
+    "id": "muhammad-tawfiq-sulayman",
+    "name": "محمد توفيق السليمان",
+    "aliases": [
+      "محمد توفيق سليمان",
+      "توفيق السليمان"
+    ],
+    "summary": "سمّاه تقرير عن ورش القشّ ضمن معلّمي صنعة الكراسي في دير الزور.",
+    "relation": "تصف شهادة غسّان رمضان محلّه وورشته والصنّاع الذين عملوا عنده.",
+    "refs": [
+      "furat-deir-straw-workshops"
+    ],
+    "places": [
+      "deir"
+    ],
+    "articles": [
+      "deir-straw-sulayman-chair-workshops"
+    ],
+    "events": [],
+    "roles": [
+      {
+        "label": "معلّم لصنع كراسيّ القشّ",
+        "detail": "يصف التقرير عمله مع أبنائه وحرفيين آخرين.",
+        "source": "furat-deir-straw-workshops"
+      }
+    ],
+    "links": [],
+    "period": "modern",
+    "type": "شخص"
+  },
+  {
+    "id": "etab-hreib",
+    "name": "عتاب حريب",
+    "aliases": [
+      "عتاب حْريب",
+      "Etab Hreib"
+    ],
+    "summary": "فنّانة تشكيليّة من دير الزور، تخصّصت في الحفر والطباعة اليدويّة ووصفت أثر ألوان الفرات في ذاكرتها.",
+    "relation": "تذكر المقابلات الميلاد في الدير والدراسة في دمشق.",
+    "refs": [
+      "qisetna-etab-hreib-interview",
+      "aljazirah-etab-hreib-colour-2011"
+    ],
+    "places": [
+      "deir"
+    ],
+    "articles": [
+      "etab-hreib-visual-art-and-euphrates"
+    ],
+    "events": [],
+    "roles": [
+      {
+        "label": "فنّانة ومدرّسة فنون",
+        "detail": "تصف الفنانة جانبًا من عملها في تعليم التعبير بالألوان.",
+        "source": "qisetna-etab-hreib-interview"
+      }
+    ],
+    "links": [],
+    "period": "recent",
+    "type": "شخص"
   }
 ]

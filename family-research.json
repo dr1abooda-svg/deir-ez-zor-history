@@ -1,1 +1,407 @@
-{}
+{
+  "family-ayyash-hajj-deir": [
+    {
+      "id": "father-forms",
+      "section": "history",
+      "text": "تتفق الترجمات في تسمية الأب وتختلف في ترتيب عناصر اسم عيّاش الحاج حسين.",
+      "refs": [
+        "arab-ency-abd-al-qadir-ayyash",
+        "alfahras-ayyash-parents",
+        "oocities-ayyash-biographical-copy"
+      ],
+      "assessment": {
+        "grade": "conflicting",
+        "witnesses": [
+          {
+            "source": "arab-ency-abd-al-qadir-ayyash",
+            "type": "text",
+            "locator": "صدر الترجمة"
+          },
+          {
+            "source": "alfahras-ayyash-parents",
+            "type": "text",
+            "locator": "فقرة المولد والوالدين"
+          },
+          {
+            "source": "oocities-ayyash-biographical-copy",
+            "type": "text",
+            "locator": "مطلع الترجمة"
+          }
+        ],
+        "gap": "يحتاج ترتيب الاسم إلى مستند معاصر لزمن الأب والابن.",
+        "question": "ayyash-hajj-family-acts"
+      }
+    },
+    {
+      "id": "qamar-mother",
+      "section": "branches",
+      "text": "تسمي تراجم قمر أو قمرة عبود الحسن أمًّا لعبد القادر عيّاش.",
+      "refs": [
+        "alfahras-ayyash-parents",
+        "oocities-ayyash-biographical-copy"
+      ],
+      "assessment": {
+        "grade": "corroborated",
+        "witnesses": [
+          {
+            "source": "alfahras-ayyash-parents",
+            "type": "text",
+            "locator": "فقرة المولد"
+          },
+          {
+            "source": "oocities-ayyash-biographical-copy",
+            "type": "text",
+            "locator": "صدر السيرة"
+          }
+        ],
+        "gap": "التثبت من صيغة الاسم يسانده قيد عائلي معاصر.",
+        "question": "qamar-fadel-family-link"
+      },
+      "profile": "qamar-abboud-al-hassan",
+      "relatedFamily": "family-abboud-al-hassan"
+    },
+    {
+      "id": "abd-al-qadir",
+      "section": "people",
+      "text": "عبد القادر عيّاش محامٍ وباحث في تاريخ وادي الفرات، وتؤرّخ المصادر تخرّجه في الحقوق بسنة ١٩٣٥.",
+      "refs": [
+        "arab-ency-abd-al-qadir-ayyash",
+        "zirikli-abd-al-qadir-ayyash"
+      ],
+      "assessment": {
+        "grade": "corroborated",
+        "witnesses": [
+          {
+            "source": "arab-ency-abd-al-qadir-ayyash",
+            "type": "text",
+            "locator": "فقرة التعليم والعمل"
+          },
+          {
+            "source": "zirikli-abd-al-qadir-ayyash",
+            "type": "text",
+            "locator": "ج ٤ ص ٤٢"
+          }
+        ]
+      },
+      "profile": "abd-al-qadir-ayyash"
+    },
+    {
+      "id": "jableh-1925",
+      "section": "places",
+      "text": "تضع ترجمة الزركلي جبلة في مسار الأسرة سنة ١٩٢٥، وتروي الصفحة المحفوظة انتقال عبد القادر مع والده.",
+      "refs": [
+        "zirikli-abd-al-qadir-ayyash",
+        "oocities-ayyash-biographical-copy"
+      ],
+      "assessment": {
+        "grade": "corroborated",
+        "witnesses": [
+          {
+            "source": "zirikli-abd-al-qadir-ayyash",
+            "type": "text",
+            "locator": "ج ٤ ص ٤٢"
+          },
+          {
+            "source": "oocities-ayyash-biographical-copy",
+            "type": "text",
+            "locator": "خبر انتقال عبد القادر مع أسرته"
+          }
+        ]
+      }
+    }
+  ],
+  "family-abboud-al-hassan": [
+    {
+      "id": "fadel-1932",
+      "section": "history",
+      "text": "تسمّي نتيجة انتخابات ١٩٣٢ الحاج فاضل العبدو في الدائرة التي عنونها الإعلان بدير الزور.",
+      "refs": [
+        "syrian-election-results-1932"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "syrian-election-results-1932",
+            "type": "excerpt",
+            "locator": "المادة الأولى، صفّ دير الزور"
+          }
+        ],
+        "gap": "الاسم مضبوط في صيغة النص المنقول. يُطلب النصّ المطبوع أو قيد يثبت صيغته العائلية.",
+        "question": "qamar-fadel-family-link"
+      },
+      "profile": "fadel-al-aboud"
+    },
+    {
+      "id": "siblings",
+      "section": "branches",
+      "text": "تقول ترجمة «الفهرس» إنّ قمرة عبود الحسن أخت الحاج فاضل العبود وأمّ عبد القادر عيّاش.",
+      "refs": [
+        "alfahras-ayyash-parents",
+        "khafaji-fadel-1918-1936"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "alfahras-ayyash-parents",
+            "type": "text",
+            "locator": "فقرة المولد والوالدين"
+          },
+          {
+            "source": "khafaji-fadel-1918-1936",
+            "type": "contextual",
+            "locator": "خبر الحاج فاضل وموقعه في المدينة"
+          }
+        ],
+        "gap": "تُطلب رواية من أحد أصحاب الصلة أو وثيقة تسمّي الأخوين.",
+        "question": "qamar-fadel-family-link"
+      },
+      "profile": "qamar-abboud-al-hassan",
+      "relatedFamily": "family-ayyash-hajj-deir"
+    }
+  ],
+  "family-futaih-deir": [
+    {
+      "id": "nouri-election-two",
+      "section": "history",
+      "text": "يظهر محمد نوري الفتيح في إعلانَي ١٩٣٢ و١٩٣٦ بمقعدَين تحت عنوانين انتخابيَّين مختلفَين.",
+      "refs": [
+        "syrian-election-results-1932",
+        "syrian-election-results-1936"
+      ],
+      "assessment": {
+        "grade": "corroborated",
+        "witnesses": [
+          {
+            "source": "syrian-election-results-1932",
+            "type": "excerpt",
+            "locator": "صفّ دير الزور"
+          },
+          {
+            "source": "syrian-election-results-1936",
+            "type": "excerpt",
+            "locator": "صفّ عشائر حلب"
+          }
+        ],
+        "gap": "تُراجع صورة المرسوم والقرار حيث تُحفظ أصولهما.",
+        "question": "deir-futaih-family-municipal-proof"
+      },
+      "profile": "muhammad-nur-hajj-abd-al-fattah"
+    },
+    {
+      "id": "abd-al-samad-son",
+      "section": "branches",
+      "text": "تصف «باز نيوز» عبد الصمد ابنًا لمحمد نوري الفتيح، وتضعه وثيقة برقية في دير الزور سنة ١٩٥٠.",
+      "refs": [
+        "baz-abd-al-samad-futaih",
+        "deir-signatories-1950"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "baz-abd-al-samad-futaih",
+            "type": "text",
+            "locator": "مطلع السيرة"
+          },
+          {
+            "source": "deir-signatories-1950",
+            "type": "contextual",
+            "locator": "توقيع عبد الصمد الفتيح"
+          }
+        ],
+        "gap": "البرقية شاهد حضور للاسم، ويُطلب شاهد مستقلّ على صلة الأبوّة.",
+        "question": "deir-futaih-family-municipal-proof"
+      },
+      "profile": "abd-al-samad-futaih"
+    }
+  ],
+  "family-mazal-copperwork": [
+    {
+      "id": "workshop-history",
+      "section": "history",
+      "text": "تذكر رواية عائلة مزعل تاريخ ١٨٠٨ لبداية صناعة الدلال في الأسرة.",
+      "refs": [
+        "khafaji-ali-mazal-craft-interview"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "khafaji-ali-mazal-craft-interview",
+            "type": "oral",
+            "locator": "فقرة بداية المهنة وأسماء الصناع"
+          }
+        ],
+        "gap": "سنة منقولة في مقابلة؛ تُطلب قطعة مؤرّخة أو وثيقة من وقتها.",
+        "question": "mazal-workshop-old-record"
+      }
+    },
+    {
+      "id": "ali-ismael",
+      "section": "people",
+      "text": "علي إسماعيل المزعل عمل في صناعة الدلال بالغًا بها إلى سوق الحدّادين في وصف الخبر.",
+      "refs": [
+        "sana-mazal-copperwork-2026",
+        "khafaji-ali-mazal-craft-interview"
+      ],
+      "assessment": {
+        "grade": "corroborated",
+        "witnesses": [
+          {
+            "source": "sana-mazal-copperwork-2026",
+            "type": "text",
+            "locator": "فقرة علي بن إسماعيل والسوق"
+          },
+          {
+            "source": "khafaji-ali-mazal-craft-interview",
+            "type": "oral",
+            "locator": "عنوان المقابلة وكلام علي إسماعيل"
+          }
+        ]
+      },
+      "profile": "ali-ismail-mazal"
+    }
+  ],
+  "family-sulayman-straw": [
+    {
+      "id": "sons-workshop",
+      "section": "history",
+      "text": "كان لمحمد توفيق السليمان ورشة للصنعة شارك فيها أبناؤه وغيرهم في شهادة غسّان رمضان.",
+      "refs": [
+        "furat-deir-straw-workshops"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "furat-deir-straw-workshops",
+            "type": "oral",
+            "locator": "قائمة صنّاع كراسي القشّ في الدير"
+          }
+        ],
+        "gap": "تُطلب وثائق تسمية الورشة أو صور العمال المعنونة.",
+        "question": "sulayman-chair-workshop-evidence"
+      }
+    },
+    {
+      "id": "tawfiq-and-ghazi",
+      "section": "branches",
+      "text": "يذكر غسّان رمضان غازي توفيق السليمان أخًا لمحمد توفيق ضمن وصف الصنّاع.",
+      "refs": [
+        "furat-deir-straw-workshops"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "furat-deir-straw-workshops",
+            "type": "oral",
+            "locator": "الفقرة التي تسرد محمد توفيق وأخاه غازي"
+          }
+        ],
+        "gap": "تُطلب وثيقة أخرى تبيّن الصلة أو تواريخ ممارسة الصنعة.",
+        "question": "sulayman-chair-workshop-evidence"
+      },
+      "profile": "muhammad-tawfiq-sulayman"
+    }
+  ],
+  "family-almahmoud-klash": [
+    {
+      "id": "ismail-shop",
+      "section": "history",
+      "text": "يروي محمود تعلّم صنع الكلاش من أبيه إسماعيل المحمود سنة ١٩٥٧.",
+      "refs": [
+        "alkhabar-deir-klash-mahmoud"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "alkhabar-deir-klash-mahmoud",
+            "type": "oral",
+            "locator": "فقرة التعلّم من الأب"
+          }
+        ],
+        "gap": "يحتاج ضبط سنة الاشتغال الأولى إلى شاهد من محلّ الأسرة أو إعلان حرفيّ.",
+        "question": "almahmoud-shoemakers-workshop-record"
+      }
+    },
+    {
+      "id": "yasin-and-sharia",
+      "section": "places",
+      "text": "تذكر المقابلة محالّ للأسرة في الشارع العام وفي حيّ الشيخ ياسين.",
+      "refs": [
+        "alkhabar-deir-klash-mahmoud"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "alkhabar-deir-klash-mahmoud",
+            "type": "oral",
+            "locator": "موضع عمل الأسرة داخل دير الزور"
+          }
+        ],
+        "gap": "يُطلب قيد محلّ أو صورة معنونة لتحديد عنوان كل ورشة.",
+        "question": "almahmoud-shoemakers-workshop-record"
+      }
+    }
+  ],
+  "family-dakhil-labiba": [
+    {
+      "id": "labiba-education",
+      "section": "history",
+      "text": "تسمّي الترجمتان لبيبة حسني الدخيل وتذكران عملها في تعليم البنات بالمدينة.",
+      "refs": [
+        "kalam-rasas-labiba-2015",
+        "khafaji-labiba-honor-1959"
+      ],
+      "assessment": {
+        "grade": "corroborated",
+        "witnesses": [
+          {
+            "source": "kalam-rasas-labiba-2015",
+            "type": "text",
+            "locator": "صورة ٣٣، فقرة إدارة المدرسة"
+          },
+          {
+            "source": "khafaji-labiba-honor-1959",
+            "type": "text",
+            "locator": "فقرة مدارس البنات"
+          }
+        ],
+        "gap": "تُطلب قوائم المدرّسات ومضابط إدارة المدارس.",
+        "question": "labiba-school-and-family-docs"
+      },
+      "profile": "labiba-husni-dakhil"
+    },
+    {
+      "id": "spouse",
+      "section": "branches",
+      "text": "تذكر ترجمتان زواج لبيبة حسني الدخيل من عبد القادر فرحان الفياض.",
+      "refs": [
+        "kalam-rasas-labiba-2015",
+        "khafaji-labiba-honor-1959"
+      ],
+      "assessment": {
+        "grade": "corroborated",
+        "witnesses": [
+          {
+            "source": "kalam-rasas-labiba-2015",
+            "type": "text",
+            "locator": "فقرة عودتها من حلب"
+          },
+          {
+            "source": "khafaji-labiba-honor-1959",
+            "type": "text",
+            "locator": "السيرة المصاحبة لصورة التكريم"
+          }
+        ],
+        "gap": "تُسجل الصلة المعينة بين الشخصين ولا يُعمّم عليها قيد حول باقي الفروع.",
+        "question": "labiba-school-and-family-docs"
+      }
+    }
+  ]
+}

@@ -1,1 +1,217 @@
-[]
+[
+  {
+    "id": "family-ayyash-hajj-deir",
+    "name": "عيّاش الحاج",
+    "variants": [
+      "أسرة عيّاش الحاج",
+      "بيت عياش الحاج"
+    ],
+    "articles": [
+      "ayyash-hajj-name-in-family-biographies",
+      "qamar-abboud-in-ayyash-family-sources",
+      "abd-al-qadir-ayyash-law-and-city"
+    ],
+    "see": [
+      "family-abboud-al-hassan"
+    ],
+    "evidence": [
+      {
+        "kind": "record",
+        "source": "arab-ency-abd-al-qadir-ayyash",
+        "info": "تذكر الترجمة ولادة عبد القادر في الدير وتسمّي أباه الحاج حسين عياش.",
+        "place": "deir"
+      },
+      {
+        "kind": "record",
+        "source": "zirikli-abd-al-qadir-ayyash",
+        "info": "يؤرّخ الزركلي انتقال عبد القادر وأسرته إلى جبلة بسنة ١٩٢٥.",
+        "place": "jableh"
+      },
+      {
+        "kind": "kin",
+        "source": "alfahras-ayyash-parents",
+        "info": "تذكر الترجمة قمرة عبود الحسن أمًّا لعبد القادر.",
+        "place": "deir",
+        "target": "family-abboud-al-hassan"
+      }
+    ]
+  },
+  {
+    "id": "family-abboud-al-hassan",
+    "name": "العبود الحسن",
+    "variants": [
+      "عبود الحسن",
+      "العبود",
+      "العبدو"
+    ],
+    "articles": [
+      "qamar-abboud-in-ayyash-family-sources",
+      "fadel-al-aboud-office-and-name"
+    ],
+    "see": [
+      "family-ayyash-hajj-deir"
+    ],
+    "evidence": [
+      {
+        "kind": "record",
+        "source": "syrian-election-results-1932",
+        "info": "يرد الحاج فاضل العبدو في صفّ دير الزور في نتيجة ١٩٣٢.",
+        "place": "deir"
+      },
+      {
+        "kind": "kin",
+        "source": "alfahras-ayyash-parents",
+        "info": "تذكر الرواية قمر أختًا للحاج فاضل وأمًّا لعبد القادر.",
+        "place": "deir",
+        "target": "family-ayyash-hajj-deir"
+      }
+    ]
+  },
+  {
+    "id": "family-futaih-deir",
+    "name": "الفتيح",
+    "variants": [
+      "آل الفتيح",
+      "الفتيّح"
+    ],
+    "articles": [
+      "nouri-futaih-education-and-municipality",
+      "nouri-futaih-two-parliamentary-seats",
+      "abd-al-samad-futaih-public-work"
+    ],
+    "see": [],
+    "evidence": [
+      {
+        "kind": "record",
+        "source": "syrian-election-results-1932",
+        "info": "محمد نوري الفتيح في صفّ دير الزور سنة ١٩٣٢.",
+        "place": "deir"
+      },
+      {
+        "kind": "kin",
+        "source": "baz-abd-al-samad-futaih",
+        "info": "تذكر الترجمة أنّ عبد الصمد ابن محمد نوري الفتيح وتصف عمله في الميادين.",
+        "place": "mayadin"
+      }
+    ]
+  },
+  {
+    "id": "family-mazal-copperwork",
+    "name": "مزعل",
+    "variants": [
+      "آل مزعل",
+      "المزعل",
+      "مزعل النحاس"
+    ],
+    "articles": [
+      "mazal-copperwork-family-and-shop",
+      "covered-market-trade-names-crosscheck"
+    ],
+    "see": [],
+    "evidence": [
+      {
+        "kind": "record",
+        "source": "khafaji-ali-mazal-craft-interview",
+        "info": "حوار مع علي إسماعيل المزعل عن تاريخ صنع الدلال في الدير.",
+        "place": "deir"
+      },
+      {
+        "kind": "kin",
+        "source": "sana-mazal-copperwork-2026",
+        "info": "يصف التقرير علي بن إسماعيل من تجارب الأسرة في سوق الحدّادين.",
+        "place": "covered-market"
+      }
+    ]
+  },
+  {
+    "id": "family-sulayman-straw",
+    "name": "السليمان",
+    "variants": [
+      "آل السليمان",
+      "توفيق السليمان"
+    ],
+    "articles": [
+      "deir-straw-sulayman-chair-workshops"
+    ],
+    "see": [],
+    "evidence": [
+      {
+        "kind": "record",
+        "source": "furat-deir-straw-workshops",
+        "info": "يسمّي غسّان رمضان ورشة محمد توفيق السليمان في دير الزور.",
+        "place": "deir"
+      },
+      {
+        "kind": "kin",
+        "source": "furat-deir-straw-workshops",
+        "info": "تذكر الشهادة غازي أخًا لمحمد توفيق في سياق الصنّاع.",
+        "place": "deir"
+      },
+      {
+        "kind": "note",
+        "source": "furat-deir-straw-workshops",
+        "info": "عمل زهير العلي مع توفيق ثم افتتح محلًّا في سوق الجبيلة بحسب الشهادة.",
+        "place": "jbeila"
+      }
+    ]
+  },
+  {
+    "id": "family-almahmoud-klash",
+    "name": "المحمود",
+    "variants": [
+      "آل المحمود",
+      "إسماعيل المحمود"
+    ],
+    "articles": [
+      "deir-klash-family-and-neighborhood-workshops"
+    ],
+    "see": [],
+    "evidence": [
+      {
+        "kind": "record",
+        "source": "alkhabar-deir-klash-mahmoud",
+        "info": "شهادة في محالّ الكلاش بالشارع العام وحي الشيخ ياسين.",
+        "place": "sheikh-yasin"
+      },
+      {
+        "kind": "kin",
+        "source": "alkhabar-deir-klash-mahmoud",
+        "info": "قال الحرفي محمود إنه تعلّم الصنعة من والده إسماعيل المحمود سنة ١٩٥٧.",
+        "place": "deir"
+      }
+    ]
+  },
+  {
+    "id": "family-dakhil-labiba",
+    "name": "الدخيل",
+    "variants": [
+      "حسني الدخيل",
+      "آل الدخيل"
+    ],
+    "articles": [
+      "labiba-dakhil-teaching-and-mayadin",
+      "deir-dar-al-muallimat-1955-1957"
+    ],
+    "see": [],
+    "evidence": [
+      {
+        "kind": "record",
+        "source": "kalam-rasas-labiba-2015",
+        "info": "تورد الترجمة مولد لبيبة حسني الدخيل في الميادين سنة ١٩١٥.",
+        "place": "mayadin"
+      },
+      {
+        "kind": "record",
+        "source": "khafaji-labiba-honor-1959",
+        "info": "تذكر الرواية حفل تكريم لبيبة حسني الدخيل في ثانوية الفرات سنة ١٩٥٩.",
+        "place": "furat-secondary-place"
+      },
+      {
+        "kind": "kin",
+        "source": "kalam-rasas-labiba-2015",
+        "info": "تسمّي الترجمة زوجها المهندس عبد القادر فرحان الفياض.",
+        "place": "deir"
+      }
+    ]
+  }
+]

@@ -151,6 +151,17 @@
       "note": "يسمّي التعليق سعد الله الجابري ومحمد العايش ومحمد نوري الفتيح وجميل طوشان. تُعرض الصورة عند ناشرها.",
       "article": "deir-electric-company-1936-1956",
       "period": "modern"
+    },
+    {
+      "id": "deir-labiba-1959-honor-photo",
+      "title": "تكريم لبيبة الدخيل في ثانوية الفرات",
+      "date": "١٩٥٩ بحسب التعليق",
+      "source": "khafaji-labiba-honor-1959",
+      "place": "furat-secondary-place",
+      "kind": "صورة فوتوغرافية",
+      "note": "تُقرأ بطاقة الصورة عند ناشرها مع سيرة المربّية ودلالة المسرح المدرسيّ في ذاكرة أجيال الدير.",
+      "article": "labiba-dakhil-teaching-and-mayadin",
+      "period": "modern"
     }
   ],
   "testimonies": [
@@ -199,6 +210,18 @@
       "source": "unicef-deir-west-water-2019",
       "place": "deir",
       "article": "deir-west-rural-water-restoration-2019",
+      "period": "recent"
+    },
+    {
+      "id": "deir-sadu-household-voice",
+      "title": "عمشة المنيف تصف انتقال الغزل على الدوك داخل الأسرة",
+      "summary": "تنسب الحرفيّة تعلّم الغزل إلى والدتها وجدّاتها، وتروي متابَعة البنات والحفيدات للعمل.",
+      "published": "٢٦ كانون الأول ٢٠٢١",
+      "recalled": "زمن تعلّمها في الأسرة، ثم ممارستها في وقت اللقاء",
+      "access": "يُقرأ الحديث في صفحة وكالة أنباء المرأة.",
+      "source": "jinha-euphrates-sadu-2021",
+      "place": "deir",
+      "article": "deir-sadu-weavers-euphrates",
       "period": "recent"
     }
   ],
@@ -274,6 +297,24 @@
         }
       ],
       "conclusion": "تحفظ المقابلة تواريخ قيام الشركة وافتتاحها وتأميمها مع نوع الإحالة لكلّ منها."
+    },
+    {
+      "id": "deir-arfi-club-print-pair",
+      "title": "صفحتا الإلقاء والطباعة لمحاضرة العرفي",
+      "type": "صفحتا عنوان في مطبوع واحد",
+      "items": [
+        {
+          "source": "aco-arfi-lecture-title-1934",
+          "article": "arfi-euphrates-club-lecture-1931",
+          "detail": "تؤرّخ طباعة المحاضرتين في دمشق لسنة ١٩٣٤."
+        },
+        {
+          "source": "aco-arfi-club-lecture-deir-1931",
+          "article": "arfi-euphrates-club-lecture-1931",
+          "detail": "تؤرّخ إلقاء محاضرة دير الزور بنادي الفرات الأدبي في ١٤ أيلول ١٩٣١."
+        }
+      ],
+      "conclusion": "يفيد الجمع بين الصفحتين في تأريخ نشاط النادي ومتابعة نشره في مدينة أخرى."
     }
   ]
 }

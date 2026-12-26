@@ -635,5 +635,134 @@
     "topic": "النقل البلدي",
     "iso": "2026-09-03",
     "question": "deir-city-bus-court-route-2026"
+  },
+  {
+    "id": "deir-arfi-furat-club-1931",
+    "title": "محاضرة محمد سعيد العرفي في نادي الفرات الأدبيّ",
+    "date": "١٤ أيلول ١٩٣١",
+    "sort": 1931.702,
+    "precision": "day",
+    "source": "aco-arfi-club-lecture-deir-1931",
+    "article": "arfi-euphrates-club-lecture-1931",
+    "places": [
+      "deir"
+    ],
+    "where": "نادي الفرات الأدبيّ في مدينة دير الزور",
+    "description": "تثبت صفحة افتتاح المحاضرة في المطبوع تاريخ الإلقاء والنادي.",
+    "period": "modern",
+    "axis": "heritage",
+    "topic": "التأليف والنشاط الأدبي",
+    "iso": "1931-09-14"
+  },
+  {
+    "id": "deir-parliament-1932-result",
+    "title": "إعلان نتائج الانتخابات النيابيّة في دير الزور",
+    "date": "٢١ كانون الثاني ١٩٣٢",
+    "sort": 1932.056,
+    "precision": "day",
+    "source": "syrian-election-results-1932",
+    "article": "deir-parliamentary-representation-1932",
+    "places": [
+      "deir",
+      "mayadin",
+      "abu-kamal"
+    ],
+    "where": "دوائر دير الزور والميادين وأبي كمال",
+    "description": "يعطي القرار الأسماء والدوائر، ويسجّل صفًّا بعنوان «عن عشائر الدير».",
+    "period": "modern",
+    "axis": "institutions",
+    "topic": "التمثيل النيابي",
+    "iso": "1932-01-21"
+  },
+  {
+    "id": "deir-deputies-1936-decree",
+    "title": "مرسوم تسمية أعضاء مجلس النواب",
+    "date": "٩ كانون الأول ١٩٣٦",
+    "sort": 1936.94,
+    "precision": "day",
+    "source": "syrian-election-results-1936",
+    "article": "nouri-futaih-two-parliamentary-seats",
+    "places": [
+      "deir"
+    ],
+    "where": "سورية؛ مقاعد تضمّ شخصيات من الدير",
+    "description": "يورد المرسوم اسم محمد نوري الفتيح والحاج محمد العايش وسعيد العرفي في صفّ عشائر حلب.",
+    "period": "modern",
+    "axis": "institutions",
+    "topic": "التمثيل النيابي",
+    "iso": "1936-12-09"
+  },
+  {
+    "id": "deir-dar-muallimat-opening",
+    "title": "افتتاح دار المعلّمات بحسب الشواهد المنشورة",
+    "date": "١٩٥٥",
+    "sort": 1955,
+    "precision": "year",
+    "source": "kalam-rasas-labiba-2015",
+    "article": "deir-dar-al-muallimat-1955-1957",
+    "places": [
+      "deir",
+      "huweiqa"
+    ],
+    "where": "حيّ العثمانيّة",
+    "description": "تضع رواية «كلام رصاص» افتتاح الدار في حيّ العثمانيّة.",
+    "period": "modern",
+    "axis": "institutions",
+    "topic": "تعليم البنات",
+    "question": "labiba-school-and-family-docs"
+  },
+  {
+    "id": "deir-dar-muallimat-first-class",
+    "title": "تخرّج دفعة دار المعلّمات الأولى",
+    "date": "١٩٥٧",
+    "sort": 1957,
+    "precision": "year",
+    "source": "ninar-deir-womens-education",
+    "article": "deir-dar-al-muallimat-1955-1957",
+    "places": [
+      "deir",
+      "huweiqa"
+    ],
+    "where": "دار المعلّمات في دير الزور",
+    "description": "تتّفق مقالتان محليّتان في تأريخ تخرّج الدفعة الأولى بسنة ١٩٥٧.",
+    "period": "modern",
+    "axis": "institutions",
+    "topic": "تعليم البنات"
+  },
+  {
+    "id": "labiba-deir-teachers-honor-1959",
+    "title": "تكريم لبيبة الدخيل في ثانوية الفرات",
+    "date": "١٩٥٩ بحسب بطاقة الصورة",
+    "sort": 1959,
+    "precision": "year",
+    "source": "khafaji-labiba-honor-1959",
+    "article": "labiba-dakhil-teaching-and-mayadin",
+    "places": [
+      "deir",
+      "furat-secondary-place"
+    ],
+    "where": "مسرح ثانوية الفرات",
+    "description": "تنسب الرواية المحليّة التصوير إلى حفل تكريم الدخيل بعد عملها في تعليم البنات.",
+    "period": "modern",
+    "axis": "people",
+    "topic": "تعليم البنات"
+  },
+  {
+    "id": "mulla-huwaysh-multiparts-1962-1965",
+    "title": "طباعة مجلّدات «بيان المعاني»",
+    "date": "١٩٦٢–١٩٦٥",
+    "sort": 1962,
+    "precision": "range",
+    "source": "tafsir-printing-bayan-al-maani",
+    "article": "mulla-huwaysh-bayan-al-maani-print-history",
+    "places": [
+      "deir"
+    ],
+    "where": "مطبعة الترقي في دمشق؛ صلة المؤلف بالدير",
+    "description": "يورد التقرير تواريخ طباعة ستة مجلّدات متتابعة ويعرض غلافًا مؤرّخًا.",
+    "period": "modern",
+    "axis": "heritage",
+    "topic": "طبعات كتب الفرات",
+    "until": 1965
   }
 ]

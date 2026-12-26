@@ -53,6 +53,7 @@ const precisionNames = {day:"يوم محدد",month:"شهر",year:"سنة",range
 const families=JSON.parse(readFileSync(resolve(root, "families.json"),"utf8"));
 const byFamily=new Map(families.map(f=>[f.id,f]));
 const familyResearch = JSON.parse(readFileSync(resolve(root, "family-research.json"), "utf8"));
+const placesById = new Map(places.map(place => [place.id, place]));
 const familyGrades = {
   original: "موثّق بالأصل",
   corroborated: "مؤيّد بمصادر مستقلة",
@@ -100,6 +101,16 @@ function familyTags(family) {
 function familyText(evidence) {
   return evidence.info;
 }
+function familyWords(family) {
+  return [
+    family.name, ...family.variants, ...(family.lookupForms || []),
+    ...family.evidence.flatMap(evidence => [
+      evidence.info, evidence.detail, sourcesById.get(evidence.source).year,
+      placesById.get(evidence.place)?.name,
+    ]),
+    ...(familyResearch[family.id] || []).map(note => note.text),
+  ].filter(Boolean);
+}
 function familyCard(f){
   const groups=new Map();
   for(const e of f.evidence){
@@ -114,10 +125,9 @@ function familyCard(f){
       <a class="f-source" href="${sourcePath(e.source)}">${html(s.title)}</a></li>`;
   }).join("");
   const key=surname(f.name).charAt(0);
-  const names=[f.name,...f.variants,...(f.lookupForms||[])];
   const related=f.articles.map(id=>`<a href="${articlePath(id)}">${html(byArticle.get(id).title)}</a>`);
   return `<details class="family-row" id="${f.id}" data-tags="${familyTags(f).join(" ")}" data-letter="${html(key)}"
-    data-words="${html([...names,...f.evidence.flatMap(e=>[e.info,e.detail])].join(" "))}">
+    data-words="${html(familyWords(f).join(" "))}">
     <summary><strong>${html(f.name)}</strong><span>${html(f.evidence.find(e=>e.kind==="journey")?.info || familyLabels[f.evidence.find(e=>["historic","harna","margin","note","parent","roll"].includes(e.kind))?.kind||f.evidence[0].kind])}</span></summary>
     <div class="family-body">
       <a class="primary-link" href="${familyPath(f.id)}">اقرأ صفحة ${html(f.name)}</a>
@@ -136,7 +146,7 @@ const familyRecords=families.map(f=>{
   if(tags.includes("index")||tags.includes("oral")||tags.includes("blog")||tags.includes("alpha"))periods.add("recent");
   const head=familyResearch[f.id]?.find(note=>note.section==="history") || f.evidence.find(e=>e.kind==="note")||f.evidence.find(e=>e.kind==="journey")||f.evidence[0];
   return {path:familyPath(f.id),title:f.name,text:head.text || familyText(head),group:"العائلات",periods:[...periods],places:[...new Set(f.evidence.map(e => e.place).filter(Boolean))],
-    keywords:[...f.variants,...(f.lookupForms||[]),"آل "+f.name,"عائلة "+f.name,"أسرة "+f.name,...f.evidence.map(e=>familyText(e)),...(familyResearch[f.id]||[]).map(note=>note.text)].join("\n")};
+    keywords:["آل "+f.name,"عائلة "+f.name,"أسرة "+f.name,...familyWords(f)].join("\n")};
 });
 
 function validateContent() {
@@ -186,6 +196,7 @@ function validateContent() {
     for(const e of f.evidence) {
       assert.ok(Object.hasOwn(familyLabels,e.kind),f.id);
       if(e.target) assert.ok(e.target!==f.id && byFamily.has(e.target),f.id);
+      if(e.place) assert.ok(placesById.has(e.place), f.id);
     }
   }
   for (const group of [axes, articles, sources, questions, periods, places, events, entities, institutions, families, memory.visuals, memory.testimonies, memory.pairs]) {
@@ -587,9 +598,14 @@ function familyPageEvidence(family, section) {
 }
 
 function familyPlaceEvidence(family) {
-  return family.evidence.filter(evidence => evidence.place).map(evidence => ({
-    place: evidence.place, source: evidence.source, text: evidence.info
-  }));
+  const items = family.evidence.filter(evidence => evidence.place);
+  if (!items.length) return "";
+  return `<ul class="family-proof">${items.map(evidence => {
+    const place = placesById.get(evidence.place);
+    const source = sourcesById.get(evidence.source);
+    return `<li><a href="${placePath(place.id)}">${html(place.name)}</a> · ${html(evidence.info)}
+      <a class="f-source" href="${sourcePath(source.id)}">${html(source.title)}</a></li>`;
+  }).join("")}</ul>`;
 }
 
 function renderFamilySection(family, id, title) {
@@ -600,7 +616,7 @@ function renderFamilySection(family, id, title) {
     ${note.relatedFamily ? ` · ${familyLink(note.relatedFamily)}` : ""}</p>
     ${note.assessment ? familyAssessment(note.assessment) : `<div class="proof">${citations(note.refs)}</div>`}</div>`).join("");
   return `<section id="${id}"><h2>${title}</h2>${references}${evidence}
-    ${!references && (!evidence || id === "places") && familyGaps[id] ? `<p class="family-gap">${familyGaps[id]}</p>` : ""}</section>`;
+    ${!references && !evidence && familyGaps[id] ? `<p class="family-gap">${familyGaps[id]}</p>` : ""}</section>`;
 }
 
 function familyAssessment({grade, witnesses, gap, question}) {
