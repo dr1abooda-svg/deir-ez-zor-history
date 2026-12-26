@@ -23,7 +23,10 @@
       "tbmm-dec-1911",
       "uqam-zor-post",
       "qdl-euphrates-telegraph",
-      "sana-heritage-exhibit"
+      "sana-heritage-exhibit",
+      "kuhne-hamad-project",
+      "kreppner-hamad-red-house",
+      "geyer-besancon-euphrates"
     ],
     "articles": [
       "euphrates-crossings",
@@ -35,7 +38,9 @@
       "busayrah-route",
       "local-committee-1909",
       "bell-telegraph",
-      "exhibiting-euphrates-memory"
+      "exhibiting-euphrates-memory",
+      "hamad-museum-partnership",
+      "euphrates-regional-survey"
     ],
     "questions": [
       "identify-crossings",
@@ -44,7 +49,9 @@
       "market-trades",
       "local-committee-name",
       "postal-registry",
-      "exhibition-catalogue"
+      "exhibition-catalogue",
+      "hamad-museum-registers",
+      "deir-ancient-site-witness"
     ],
     "area": "city",
     "lat": 35.33117867,
@@ -164,12 +171,23 @@
     "description": "تعيّن بطاقة اليونسكو موقع دورا أوروبوس. وتذكر هبة الخلف عرض صور حفريّاته في الصالحية المجاورة سنة ٢٠٢٦.",
     "sources": [
       "unesco-dura-mari",
-      "birkbeck-salihya-exhibit"
+      "birkbeck-salihya-exhibit",
+      "yale-dura-expedition",
+      "unesco-dura-1999"
     ],
     "articles": [
-      "exhibiting-euphrates-memory"
+      "exhibiting-euphrates-memory",
+      "dura-painted-shield",
+      "dura-iarhibol-altar",
+      "dura-christian-building",
+      "dura-synagogue-paintings",
+      "dura-mithra-shrine",
+      "dura-excavation-seasons",
+      "dura-site-catalogues"
     ],
-    "questions": [],
+    "questions": [
+      "dura-worker-names"
+    ],
     "area": "far",
     "lat": 34.74781111111111,
     "lon": 40.73014722222222,
@@ -186,12 +204,16 @@
     "kind": "قرية",
     "description": "تصف هبة الخلف عرضًا لصور الحفريّات في الصالحية في آب ٢٠٢٦. تُعرض القرية في دليل المواضع إلى أن يتعيّن موضع مكان العرض.",
     "sources": [
-      "birkbeck-salihya-exhibit"
+      "birkbeck-salihya-exhibit",
+      "yale-dura-expedition"
     ],
     "articles": [
-      "exhibiting-euphrates-memory"
+      "exhibiting-euphrates-memory",
+      "dura-excavation-seasons"
     ],
-    "questions": [],
+    "questions": [
+      "dura-worker-names"
+    ],
     "area": "far",
     "lat": null,
     "lon": null,
@@ -210,12 +232,154 @@
       "sana-dura-exhibit"
     ],
     "articles": [
-      "exhibiting-euphrates-memory"
+      "exhibiting-euphrates-memory",
+      "dura-synagogue-paintings",
+      "mari-cuneiform-registers"
     ],
     "questions": [],
     "area": "far",
     "lat": null,
     "lon": null,
     "precision": "تُقرأ بطاقة الموضع من خبر العرض وحده"
+  },
+  {
+    "id": "mari-tell-hariri",
+    "name": "ماري، تلّ الحريري",
+    "aliases": [
+      "تل الحريري",
+      "Mari",
+      "Tell Hariri"
+    ],
+    "kind": "موقع أثري",
+    "description": "تعيّن القائمة الإرشاديّة ماري في تلّ الحريري بالفرات. يحمل كلّ خبر عن عمليات الحفر أو حفظ اللقى معرّفًا خاصًّا في فهرس الأرشيف.",
+    "precision": "موضع أثري، إحداثيّات القائمة الإرشاديّة",
+    "area": "far",
+    "lat": 34.550308333333334,
+    "lon": 40.888752777777775,
+    "sources": [
+      "fr-mari-palace-paintings",
+      "fr-mari-palace-dig",
+      "unesco-dura-mari",
+      "fr-mari-stratigraphy"
+    ],
+    "articles": [
+      "mari-layered-city",
+      "mari-river-transport",
+      "mari-palace-excavation",
+      "mari-palace-painting",
+      "mari-ebih-il",
+      "mari-cuneiform-registers",
+      "dura-site-catalogues"
+    ],
+    "questions": [
+      "mari-palace-painting-numbers"
+    ],
+    "reference": "https://whc.unesco.org/en/tentativelists/5702/"
+  },
+  {
+    "id": "tell-sheikh-hamad",
+    "name": "تلّ الشيخ حمد",
+    "aliases": [
+      "تل الشيخ حمد",
+      "Tell Sheikh Hamad",
+      "Tell Schech Hamad",
+      "Dur Katlimmu",
+      "دور كاتلمو",
+      "مغدلو"
+    ],
+    "kind": "موقع أثري",
+    "description": "يقرأ تقرير الحفريّات اسم التلّ القديم وعمله الميداني. يذكر التقرير متحف دير الزور بين شركاء المشروع.",
+    "precision": "موضعه في الخابور بحسب وصف التقرير",
+    "area": "far",
+    "lat": null,
+    "lon": null,
+    "sources": [
+      "kuhne-hamad-project",
+      "kreppner-hamad-red-house",
+      "fr-mari-texts"
+    ],
+    "articles": [
+      "hamad-museum-partnership",
+      "hamad-ancient-names",
+      "hamad-red-house"
+    ],
+    "questions": [
+      "hamad-museum-registers",
+      "hamad-mari-name"
+    ]
+  },
+  {
+    "id": "halabiya-zenobia",
+    "name": "الحلبية، زينوبيا",
+    "aliases": [
+      "حلبية",
+      "Halabiyeh",
+      "Halabiyya",
+      "Zenobia"
+    ],
+    "kind": "موقع أثري",
+    "description": "يربط تقرير الحفر الحلبية بالفرات. ويعرّفها دوسّو بزينوبيا في مراجعة دراسة منسوجات المقبرة.",
+    "precision": "الموضع مفهرس بالاسم بحسب الأعمال المنشورة",
+    "area": "far",
+    "lat": null,
+    "lon": null,
+    "sources": [
+      "dussaud-halabiya-textiles",
+      "lauffray-halabiya-expedition"
+    ],
+    "articles": [
+      "halabiya-textiles",
+      "halabiya-fieldwork"
+    ],
+    "questions": [
+      "halabiya-fabrics-catalogue"
+    ]
+  },
+  {
+    "id": "ashara-terqa",
+    "name": "العشارة، ترقا",
+    "aliases": [
+      "العشارة",
+      "ترقا",
+      "Terqa",
+      "Ashara"
+    ],
+    "kind": "مدينة وموقع أثري",
+    "description": "يصل مشروع الحفريّات العشارة على الفرات بترقا القديمة، ويحفظ سياق العثور على الألواح في دراسات المواسم.",
+    "precision": "تعيين الموضع بحسب مشروع الحفريّات",
+    "area": "far",
+    "lat": null,
+    "lon": null,
+    "sources": [
+      "terqa-project-narrative",
+      "rouault-terqa-season3"
+    ],
+    "articles": [
+      "terqa-tablets-and-layers"
+    ],
+    "questions": []
+  },
+  {
+    "id": "abu-kamal",
+    "name": "البوكمال",
+    "aliases": [
+      "أبو كمال",
+      "Abu Kamal",
+      "Al Bukamal"
+    ],
+    "kind": "مدينة",
+    "description": "ترد البوكمال في دراسة الوادي من جهة محطّتها المناخيّة، وفي وصف مسار الفرات بين المواضع الأثرية.",
+    "precision": "يُقرأ مجال الذكر بحسب الشاهد الإقليمي",
+    "area": "far",
+    "lat": null,
+    "lon": null,
+    "sources": [
+      "geyer-besancon-euphrates",
+      "unesco-dura-mari"
+    ],
+    "articles": [
+      "euphrates-regional-survey"
+    ],
+    "questions": []
   }
 ]

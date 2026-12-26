@@ -85,6 +85,39 @@
       "note": "تميّز بطاقة المصدر بين زمن العرض وزمن التصوير التاريخي.",
       "article": "exhibiting-euphrates-memory",
       "period": "recent"
+    },
+    {
+      "id": "dura-synagogue-copy",
+      "title": "أصل رسوم كنيس دورا ونسخها عند ييل",
+      "date": "موسم ١٩٣٢–١٩٣٣ وما تلاه",
+      "source": "yale-dura-synagogue",
+      "place": "dura-europos",
+      "kind": "صورة فوتوغرافية",
+      "note": "تصف جهة العرض صور الحفر والأصل المحفوظ بدمشق، ونسخ غوت التي تعرضها بطاقة ييل.",
+      "article": "dura-synagogue-paintings",
+      "period": "modern"
+    },
+    {
+      "id": "dura-mithra-layout",
+      "title": "صورتا الحفر وإعادة تركيب مزار مِثرا",
+      "date": "١٩٣٣–١٩٣٤، ومراحل عرض لاحقة",
+      "source": "yale-dura-mithraeum",
+      "place": "dura-europos",
+      "kind": "صورة فوتوغرافية",
+      "note": "تعرض الصفحة مخطّطًا من زمن الحفر وصورًا لعمليّة إعادة التركيب، مع نسبة كلّ رسم وصورة.",
+      "article": "dura-mithra-shrine",
+      "period": "modern"
+    },
+    {
+      "id": "mari-archive-visual",
+      "title": "رسوم فناء النخلة في قصر ماري",
+      "date": "رسم أثريّ، قراءته من عرض المشروع",
+      "source": "fr-mari-palace-paintings",
+      "place": "mari-tell-hariri",
+      "kind": "صورة فوتوغرافية",
+      "note": "تُقرأ صور الرسم ومواضعه في عرض المشروع، مع بيان المتحف الذي حفظ القطعة.",
+      "article": "mari-palace-painting",
+      "period": "ancient"
     }
   ],
   "testimonies": [

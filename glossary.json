@@ -88,5 +88,45 @@
     "example": "يَرِد Hızır Lütfi في جدول أسماء الأعضاء بصفة Zor Mebusu.",
     "path": "article-local-committee-1909.html#section-member",
     "keywords": "مبعوثان مجلس النواب لطفي mebus"
+  },
+  {
+    "id": "archaeological-context",
+    "term": "السياق الأثري",
+    "display": "السِّياق الأَثَريّ",
+    "definition": "موضع العثور على القطعة وما يرافقها من طبقة ومعالم وموادّ.",
+    "example": "يُقرأ عقد من خانا مع الطبقة السكنيّة التي أخرجه التقرير منها.",
+    "path": "article-terqa-tablets-and-layers.html#section-tpr7",
+    "keywords": "طبقة طبقات حفر لقية سياق",
+    "category": "ألفاظ الرواية والتحقيق"
+  },
+  {
+    "id": "inventory-number",
+    "term": "رقم الجرد",
+    "display": "رَقْم الجَرْد",
+    "definition": "معرّف تُعطيه الجهة الحافظة للقطعة ويصلها ببيانات حفظها.",
+    "example": "يُراجع رقم 1933.715 في وصف درع دورا أوروبوس.",
+    "path": "article-dura-painted-shield.html#section-inventory",
+    "keywords": "جرد قيد رقم حفظ مقتنيات",
+    "category": "ألفاظ الرواية والتحقيق"
+  },
+  {
+    "id": "conservation-copy",
+    "term": "نسخة الرسم",
+    "display": "نُسْخَة الرَّسْم",
+    "definition": "رسمٌ ينقل صورةً سابقةً بعمل ناسخ معروف أو بطريقة تُبيّنها البطاقة.",
+    "example": "نسخ غوت رسوم كنيس دورا قبل نزعها من الجدران.",
+    "path": "article-dura-synagogue-paintings.html#section-copies",
+    "keywords": "نسخة نقل غوت رسوم أصل",
+    "category": "ألفاظ الرواية والتحقيق"
+  },
+  {
+    "id": "tentative-list",
+    "term": "القائمة الإرشاديّة",
+    "display": "القَائِمَة الإِرْشَادِيَّة",
+    "definition": "سجلّ المواقع التي تعرضها الدول للنظر في ترشيحها للتراث العالمي. يُرجع إلى بطاقة كل موقع لتعيين تاريخ تقديمه.",
+    "example": "تظهر دورا في وصف سنة ١٩٩٩ وفي ملفّ مشترك مع ماري سنة ٢٠١١.",
+    "path": "article-dura-site-catalogues.html#section-catalogue-dates",
+    "keywords": "ترشيح اليونسكو قائمة إرشادية",
+    "category": "ألفاظ الرواية والتحقيق"
   }
 ]

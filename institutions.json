@@ -47,19 +47,21 @@
     "id": "national-museum-deir",
     "title": "المتحف الوطني بدير الزور",
     "type": "متحف",
-    "summary": "يعيّنه تقرير سانا مقرًّا لعرض أدوات التراث المحلّي في آب ٢٠٢٦. يؤرّخ الخبر الإتاحة ويصف أصناف المعروضات.",
+    "summary": "يعيّنه تقرير سانا مقرًّا لعرض أدوات التراث المحلّي في آب ٢٠٢٦. يؤرّخ الخبر الإتاحة ويصف أصناف المعروضات. ويسمّي تقرير حفريّات تلّ الشيخ حمد المتحف ضمن المؤسّسات الشريكة.",
     "places": [
       "deir"
     ],
     "articles": [
-      "exhibiting-euphrates-memory"
+      "exhibiting-euphrates-memory",
+      "hamad-museum-partnership"
     ],
     "people": [],
     "events": [
       "deir-exhibition-report"
     ],
     "docs": [
-      "sana-heritage-exhibit"
+      "sana-heritage-exhibit",
+      "kuhne-hamad-project"
     ]
   },
   {

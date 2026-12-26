@@ -215,5 +215,93 @@
     "source": "sana-dura-exhibit",
     "article": "exhibiting-euphrates-memory",
     "precision": "day"
+  },
+  {
+    "id": "dura-joint-expedition",
+    "title": "بدء تعاون ييل والأكاديميّة الفرنسيّة في دورا",
+    "date": "١٥ كانون الثاني ١٩٢٨",
+    "sort": 1928.038,
+    "precision": "day",
+    "source": "yale-dura-expedition",
+    "article": "dura-excavation-seasons",
+    "places": [
+      "dura-europos"
+    ],
+    "where": "دورا أوروبوس",
+    "description": "يذكر سجلّ البعثة هذا التاريخ لبدء التعاون بين المؤسّستين.",
+    "period": "modern",
+    "axis": "modern",
+    "topic": "التنقيب وتاريخ الحفظ",
+    "iso": "1928-01-15"
+  },
+  {
+    "id": "dura-synagogue-season",
+    "title": "الكشف عن كنيس دورا في الموسم السادس",
+    "date": "١٩٣٢–١٩٣٣",
+    "sort": 1932.8,
+    "precision": "range",
+    "source": "yale-dura-synagogue",
+    "article": "dura-synagogue-paintings",
+    "places": [
+      "dura-europos"
+    ],
+    "where": "دورا أوروبوس",
+    "description": "يُذكر الموسم مع بطاقات صور الحفر والمخططات، وتُحفظ تواريخ نسخ الرسوم على حدة.",
+    "period": "modern",
+    "axis": "archaeology",
+    "topic": "التنقيب وتاريخ الحفظ",
+    "until": 1933
+  },
+  {
+    "id": "mari-palace-dig-1935",
+    "title": "بدء كشف القصر الملكي في الحملة الثانية",
+    "date": "١٩٣٥",
+    "sort": 1935,
+    "precision": "year",
+    "source": "fr-mari-palace-dig",
+    "article": "mari-palace-excavation",
+    "places": [
+      "mari-tell-hariri"
+    ],
+    "where": "تلّ الحريري",
+    "description": "يؤرّخ موقع المشروع ابتداء الكشف عن القصر بالحملة الثانية.",
+    "period": "modern",
+    "axis": "modern",
+    "topic": "التنقيب وتاريخ الحفظ"
+  },
+  {
+    "id": "halabiya-gigs",
+    "title": "أعمال الحفر في الحلبية بحسب لوفراي",
+    "date": "١٩٤٤–١٩٤٥",
+    "sort": 1944,
+    "precision": "range",
+    "source": "lauffray-halabiya-expedition",
+    "article": "halabiya-fieldwork",
+    "places": [
+      "halabiya-zenobia"
+    ],
+    "where": "الحلبية",
+    "description": "يذكر التقرير دور متحف حلب في تمويل هذين الموسمين.",
+    "period": "modern",
+    "axis": "modern",
+    "topic": "التنقيب وتاريخ الحفظ",
+    "until": 1945
+  },
+  {
+    "id": "terqa-joint-project",
+    "title": "انطلاق عمل مشروع ترقا عند العشارة",
+    "date": "١٩٧٦",
+    "sort": 1976,
+    "precision": "year",
+    "source": "terqa-project-narrative",
+    "article": "terqa-tablets-and-layers",
+    "places": [
+      "ashara-terqa"
+    ],
+    "where": "العشارة",
+    "description": "يرجع تعريف البعثة بدايات عملها الميداني إلى هذه السنة.",
+    "period": "modern",
+    "axis": "archaeology",
+    "topic": "التنقيب وتاريخ الحفظ"
   }
 ]
