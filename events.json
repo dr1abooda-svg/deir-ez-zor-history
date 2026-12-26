@@ -503,5 +503,137 @@
     "period": "recent",
     "axis": "heritage",
     "topic": "جهات توثيق العمران"
+  },
+  {
+    "id": "deir-mayor-appointment-1925",
+    "title": "صدور قرار رئاسة بلديّة مركز اللواء",
+    "date": "١٣ آب ١٩٢٥",
+    "sort": 1925.615,
+    "precision": "day",
+    "source": "deir-mayor-decision-1925",
+    "article": "deir-mayor-appointment-record-1925",
+    "places": [
+      "deir"
+    ],
+    "where": "دير الزور؛ صدر القرار في دمشق",
+    "description": "عيّن القرار محمد نور الحاج عبد الفتّاح رئيسًا لبلديّة مركز اللواء.",
+    "period": "modern",
+    "axis": "institutions",
+    "topic": "المجلس البلدي",
+    "iso": "1925-08-13",
+    "question": "deir-mayoral-office-1919-1925"
+  },
+  {
+    "id": "deir-water-loan-1928",
+    "title": "تخصيص قرض لحوض ترتيب المياه",
+    "date": "٢١ تشرين الأول ١٩٢٨",
+    "sort": 1928.805,
+    "precision": "day",
+    "source": "deir-municipal-water-loan-1928",
+    "article": "deir-municipal-water-loan-decision-1928",
+    "places": [
+      "deir"
+    ],
+    "where": "بلديّة دير الزور",
+    "description": "خصّص القرار ٦١١ قرضًا مشروطًا بموافقة المجلس البلديّ وإشراف الأشغال العامّة.",
+    "period": "modern",
+    "axis": "institutions",
+    "topic": "مياه المدينة",
+    "iso": "1928-10-21",
+    "question": "deir-water-basin-construction-record"
+  },
+  {
+    "id": "deir-electricity-inauguration-1945",
+    "title": "صورة افتتاح شركة كهرباء دير الزور",
+    "date": "١٩٤٥ بحسب تعليق الصورة",
+    "sort": 1945,
+    "precision": "year",
+    "source": "ayash-electricity-inauguration-photo",
+    "article": "deir-electric-company-1936-1956",
+    "places": [
+      "deir"
+    ],
+    "where": "دير الزور",
+    "description": "ينسب التعليق الصورة إلى مناسبة افتتاح الشركة بحضور رئيس الوزراء سعد الله الجابري.",
+    "period": "modern",
+    "axis": "institutions",
+    "topic": "كهرباء المدينة"
+  },
+  {
+    "id": "deir-railway-1974",
+    "title": "خطّ السكك إلى دير الزور في سجلّ الإنشاء",
+    "date": "١٩٧٤ بحسب ملحق الإسكوا",
+    "sort": 1974,
+    "precision": "year",
+    "source": "escwa-syria-rail-1974",
+    "article": "deir-rail-escwa-1974",
+    "places": [
+      "jisr-al-shughur",
+      "raqqa",
+      "deir"
+    ],
+    "where": "جسر الشغور وحلب والرقة ودير الزور",
+    "description": "يسجّل الملحق تاريخ إنشاء الخطّ المعياري وطوله.",
+    "period": "modern",
+    "axis": "institutions",
+    "topic": "تاريخ السكك",
+    "question": "deir-rail-1974-sections-and-opening"
+  },
+  {
+    "id": "deir-census-september-2004",
+    "title": "التعداد السوري وصفوف دير الزور",
+    "date": "٢٢ أيلول ٢٠٠٤",
+    "sort": 2004.725,
+    "precision": "day",
+    "source": "popstat-syria-2004-deir",
+    "article": "deir-census-2004-four-units",
+    "places": [
+      "deir",
+      "mayadin"
+    ],
+    "where": "محافظة دير الزور",
+    "description": "تُقرأ صفوف المدينة والناحية والمنطقة والمحافظة في تفريغ جدول التعداد.",
+    "period": "recent",
+    "axis": "geography",
+    "topic": "الأرقام السكانية",
+    "iso": "2004-09-22",
+    "question": "deir-census-urban-series-boundaries"
+  },
+  {
+    "id": "deir-sham-road-water-restarts-2021",
+    "title": "عودة محطات الضخّ على طريق الشام",
+    "date": "كانون الأول ٢٠٢١",
+    "sort": 2021.92,
+    "precision": "month",
+    "source": "unicef-deir-five-water-stations-2021",
+    "article": "deir-water-sham-road-stations-2021",
+    "places": [
+      "deir"
+    ],
+    "where": "دير الزور، طريق الشام",
+    "description": "يؤرّخ تقرير اليونيسف عودة المحطات الخمس بعد التأهيل.",
+    "period": "recent",
+    "axis": "institutions",
+    "topic": "مياه المدينة"
+  },
+  {
+    "id": "deir-workers-bus-sept-2026",
+    "title": "بدء تشغيل خطّ حافلات حيّ العمال",
+    "date": "٣ أيلول ٢٠٢٦",
+    "sort": 2026.67,
+    "precision": "day",
+    "source": "sana-deir-workers-bus-sept-2026",
+    "article": "deir-city-bus-lines-2026",
+    "places": [
+      "deir",
+      "workers-neighborhood"
+    ],
+    "where": "مدينة دير الزور، حيّ العمال",
+    "description": "وصف خبر التشغيل خطًّا داخليًّا عبر كليّة العلوم وجامع الصفا والبريد الثالث.",
+    "period": "recent",
+    "axis": "institutions",
+    "topic": "النقل البلدي",
+    "iso": "2026-09-03",
+    "question": "deir-city-bus-court-route-2026"
   }
 ]

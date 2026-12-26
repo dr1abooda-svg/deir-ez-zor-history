@@ -106,5 +106,55 @@
     "docs": [
       "archdaily-deir-heritage"
     ]
+  },
+  {
+    "id": "deir-municipality",
+    "title": "بلديّة دير الزور",
+    "type": "إدارة بلديّة",
+    "summary": "تظهر أعمالها في خبر التشكيل، وقرار رئاسة بلديّة مركز اللواء، وقرار القرض لحوض المياه. وتتيح الشواهد تتبّع أدوار المجلس والرئيس والوزارات.",
+    "places": [
+      "deir"
+    ],
+    "articles": [
+      "deir-municipal-council-1295-roster",
+      "deir-municipal-and-local-authority-1918-1920",
+      "deir-mayor-appointment-record-1925",
+      "deir-municipal-water-loan-decision-1928"
+    ],
+    "people": [
+      "muhammad-nur-hajj-abd-al-fattah"
+    ],
+    "events": [
+      "deir-mayor-appointment-1925",
+      "deir-water-loan-1928"
+    ],
+    "docs": [
+      "khafaji-zor-council-register-1295",
+      "syrmh-deir-local-government-1918",
+      "deir-mayor-decision-1925",
+      "deir-municipal-water-loan-1928"
+    ]
+  },
+  {
+    "id": "deir-electric-company",
+    "title": "شركة كهرباء دير الزور الأهليّة",
+    "type": "شركة مساهمة وخدمة مدينيّة",
+    "summary": "تذكر المصادر المحليّة تأسيسها سنة ١٩٣٦، وتورد صورة للافتتاح في ١٩٤٥ وتذكر تأميمها في ١٩٥٦.",
+    "places": [
+      "deir",
+      "mayadin"
+    ],
+    "articles": [
+      "deir-electric-company-1936-1956",
+      "deir-rural-electrification-1970s"
+    ],
+    "people": [],
+    "events": [
+      "deir-electricity-inauguration-1945"
+    ],
+    "docs": [
+      "syrmh-deir-electricity-mousa",
+      "ayash-electricity-inauguration-photo"
+    ]
   }
 ]

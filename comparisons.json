@@ -275,5 +275,65 @@
       "finding": "رُسما في وحدة مسح واحدة باسمَي علي بك وعبد العزيز."
     },
     "synthesis": "يُفهرس اختلاف الوحدة مع تاريخ كلّ مصدر."
+  },
+  {
+    "id": "deir-2004-and-2010-population",
+    "title": "تعداد ٢٠٠٤ وتقدير ٢٠١٠ للمدينة",
+    "question": "كيف نقرأ اختلاف المجال وطريقة الحصول على الرقم؟",
+    "left": {
+      "source": "popstat-syria-2004-deir",
+      "finding": "صفّ المدينة ٢١١٬٨٥٧ في تفريغ التعداد."
+    },
+    "right": {
+      "source": "unhabitat-deir-2010-baseline",
+      "finding": "٢٦٧ ألفًا تقريبًا بتقدير مبنيّ على تعداد الأحياء، مع حاشية عن المهاجرين."
+    },
+    "synthesis": "تتطلّب المقابلة مطابقة الحدود ومراجعة حساب تقدير الأحياء.",
+    "followup": "deir-census-urban-series-boundaries"
+  },
+  {
+    "id": "deir-water-decree-and-french-files",
+    "title": "قرار قرض المياه وجرد محفوظات الأشغال",
+    "question": "ما الذي يمكن طلبه لربط الحوض بملفّ الأعمال؟",
+    "left": {
+      "source": "deir-municipal-water-loan-1928",
+      "finding": "القرض المخصّص لحوض ترتيب المياه، بشرط قرار من المجلس البلدي."
+    },
+    "right": {
+      "source": "fr-mae-deir-water-and-euphrates",
+      "finding": "إدراج المدينة ضمن ملفّات تزويد المدن بالمياه برقم ٣٧٤."
+    },
+    "synthesis": "تُطلب أوراق الحوض ومرفقات القرار والمخطّط لبحث صلة الشاهدين.",
+    "followup": "deir-water-basin-construction-record"
+  },
+  {
+    "id": "deir-rail-two-560-km-figures",
+    "title": "رقم ٥٦٠ كم في مشروع ١٩٦٦ وجدول خطّ ١٩٧٤",
+    "question": "أيّ مسار يقيس كلّ شاهد؟",
+    "left": {
+      "source": "unido-syria-rail-plan-1966",
+      "finding": "طول القسم المخطّط بين حلب والقامشلي ضمن مشروع يمرّ بدير الزور."
+    },
+    "right": {
+      "source": "escwa-syria-rail-1974",
+      "finding": "طول الخطّ المعياري المؤرّخ في ١٩٧٤ من جسر الشغور إلى دير الزور."
+    },
+    "synthesis": "يُحفظ الرقم مع طرفيه وحالته في كلّ وثيقة.",
+    "followup": "deir-rail-1974-sections-and-opening"
+  },
+  {
+    "id": "deir-city-passenger-line-status",
+    "title": "المحافظة–المحكمة في خبرين من ٢٠٢٦",
+    "question": "ماذا يوضح كلّ خبر عن مرحلة تشغيل الخطّ؟",
+    "left": {
+      "source": "deir24-deir-city-bus-june-2026",
+      "finding": "خبر افتتاح الخطّ يميّز مسارَي الذهاب والإياب."
+    },
+    "right": {
+      "source": "sana-deir-workers-bus-sept-2026",
+      "finding": "يعرض بدء خطّ العمال ويضع المحافظة–المحكمة في خطة التفعيل."
+    },
+    "synthesis": "تبيّن سجلات تشغيل الحافلات إن كان الخطّ قد توقّف أو تغيّر أو استؤنف.",
+    "followup": "deir-city-bus-court-route-2026"
   }
 ]

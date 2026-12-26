@@ -188,5 +188,55 @@
     "path": "article-ali-bek-ardi-neighborhood-name.html#section-twonames",
     "keywords": "الحي خريطة المسح حدود النطاق البلدي",
     "category": "ألفاظ الرواية والتحقيق"
+  },
+  {
+    "id": "municipal-minutes",
+    "term": "مضبطة الانتخاب",
+    "display": "مَضْبَطَةُ الانْتِخَاب",
+    "definition": "المحضر الذي يُدوّن فيه انتخاب استند إليه إجراء إداري لاحق.",
+    "example": "يحيل قرار ١٩٢٥ إلى مضبطة لجنة انتخاب البلديّة رقم ٢٥.",
+    "path": "article-deir-mayor-appointment-record-1925.html#section-minutes",
+    "keywords": "محضر البلدية انتخابات المجلس",
+    "category": "ألفاظ الإدارة والخدمات"
+  },
+  {
+    "id": "census-unit",
+    "term": "وحدة العدّ",
+    "display": "وَحْدَةُ العَدّ",
+    "definition": "المكان أو المستوى الذي يخصّه الرقم في جدول إحصائي.",
+    "example": "يختلف صفّ المدينة عن صفّ الناحية في تعداد ٢٠٠٤.",
+    "path": "article-deir-census-2004-four-units.html#section-city",
+    "keywords": "السكان المدينة الناحية المنطقة المحافظة",
+    "category": "ألفاظ الإدارة والخدمات"
+  },
+  {
+    "id": "municipal-boundary",
+    "term": "الحدّ البلدي",
+    "display": "الحَدُّ البَلَدِيّ",
+    "definition": "حدود المجال الذي يخضع لاختصاص البلدية في تاريخ معيّن.",
+    "example": "اعتمد الموئل في مسح ٢٠١٥ حدّ البلدية لسنة ٢٠٠٦.",
+    "path": "article-deir-habitat-municipal-boundary-2006.html#section-extent",
+    "keywords": "البلدية الأحياء أطراف المدينة",
+    "category": "ألفاظ الإدارة والخدمات"
+  },
+  {
+    "id": "standard-rail-gauge",
+    "term": "القياس المعياري للسكّة",
+    "display": "القِيَاسُ المِعْيَارِيُّ لِلسِّكَّة",
+    "definition": "المسافة القياسية بين قضيبَي الخطّ الحديديّ.",
+    "example": "يضع ملحق الإسكوا وصلة جسر الشغور–دير الزور في عمود القياس المعياري.",
+    "path": "article-deir-rail-escwa-1974.html#section-row",
+    "keywords": "السكك الحديدية قياس الخط قطار",
+    "category": "ألفاظ الإدارة والخدمات"
+  },
+  {
+    "id": "water-service-reach",
+    "term": "نطاق وصول الخدمة",
+    "display": "نِطَاقُ وُصُولِ الخِدْمَة",
+    "definition": "وصف لعدد من تشملهم الخدمة بحسب الجهة التي أبلغت عن المشروع.",
+    "example": "يورد تقرير محطات طريق الشام أكثر من ٤٠٠ ألف شخص في وصف وصول الخدمة.",
+    "path": "article-deir-water-sham-road-stations-2021.html#section-reach",
+    "keywords": "مياه الضخ المستفيدون السكان",
+    "category": "ألفاظ الإدارة والخدمات"
   }
 ]

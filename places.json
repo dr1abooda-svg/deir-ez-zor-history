@@ -45,7 +45,37 @@
       "deir-neighborhood-lists-1918-and-2015",
       "deir-workers-employees-housing-1960s",
       "deir-city-views-photo-series",
-      "deir-regional-map-scales-comparison"
+      "deir-regional-map-scales-comparison",
+      "cuinet-deir-population-three-scales",
+      "cuinet-zor-caravans-and-river",
+      "cuinet-deir-post-and-gendarmerie",
+      "cuinet-zor-district-table",
+      "cuinet-zor-appointments-and-councils",
+      "cuinet-zor-judiciary-appeals",
+      "cuinet-zor-revenues-1890",
+      "cuinet-deir-markets-and-waqf",
+      "deir-municipal-council-1295-roster",
+      "deir-municipal-and-local-authority-1918-1920",
+      "deir-mayor-appointment-record-1925",
+      "deir-municipal-water-loan-decision-1928",
+      "deir-census-2004-four-units",
+      "deir-habitat-municipal-boundary-2006",
+      "deir-habitat-2010-population-baseline",
+      "deir-habitat-displacement-2015",
+      "mandate-homs-palmyra-euphrates-rail-study",
+      "syria-rail-latakia-qamishli-plan-1966",
+      "deir-rail-escwa-1974",
+      "deir-baghdad-rail-prospect",
+      "mandate-deir-water-works-files",
+      "deir-electric-company-1936-1956",
+      "deir-rural-electrification-1970s",
+      "deir-water-sham-road-stations-2021",
+      "deir-west-rural-water-restoration-2019",
+      "deir-dablan-solar-water-2024",
+      "deir-light-industry-sewer-and-streets-2024",
+      "deir-takaya-industry-sewer-2026",
+      "deir-city-bus-lines-2026",
+      "deir-jbeila-workers-landline-recovery-2026"
     ],
     "questions": [
       "identify-crossings",
@@ -56,7 +86,14 @@
       "postal-registry",
       "exhibition-catalogue",
       "hamad-museum-registers",
-      "deir-ancient-site-witness"
+      "deir-ancient-site-witness",
+      "deir-municipal-council-first-record",
+      "deir-mayoral-office-1919-1925",
+      "deir-water-basin-construction-record",
+      "deir-rail-1974-sections-and-opening",
+      "deir-census-urban-series-boundaries",
+      "deir-electricity-original-register",
+      "deir-city-bus-court-route-2026"
     ],
     "area": "city",
     "lat": 35.33117867,
@@ -118,7 +155,8 @@
       "sana-covered-souk"
     ],
     "articles": [
-      "covered-souk"
+      "covered-souk",
+      "cuinet-deir-markets-and-waqf"
     ],
     "questions": [
       "market-trades"
@@ -176,7 +214,8 @@
     ],
     "articles": [
       "busayrah-route",
-      "river-irrigation"
+      "river-irrigation",
+      "deir-rural-electrification-1970s"
     ],
     "questions": [
       "bank-toponym"
@@ -379,7 +418,9 @@
       "rouault-terqa-season3"
     ],
     "articles": [
-      "terqa-tablets-and-layers"
+      "terqa-tablets-and-layers",
+      "cuinet-zor-district-table",
+      "deir-rural-electrification-1970s"
     ],
     "questions": []
   },
@@ -402,9 +443,14 @@
       "unesco-dura-mari"
     ],
     "articles": [
-      "euphrates-regional-survey"
+      "euphrates-regional-survey",
+      "cuinet-zor-district-table",
+      "deir-baghdad-rail-prospect",
+      "deir-rural-electrification-1970s"
     ],
-    "questions": []
+    "questions": [
+      "deir-electricity-original-register"
+    ]
   },
   {
     "id": "rahba-castle",
@@ -479,10 +525,13 @@
     ],
     "articles": [
       "ibn-hawqal-raqqa-qirqisiya-route",
-      "raqqa-between-zor-and-haleb"
+      "raqqa-between-zor-and-haleb",
+      "syria-rail-latakia-qamishli-plan-1966",
+      "deir-rail-escwa-1974"
     ],
     "questions": [
-      "raqqa-allegiance-order"
+      "raqqa-allegiance-order",
+      "deir-rail-1974-sections-and-opening"
     ]
   },
   {
@@ -553,7 +602,8 @@
     ],
     "articles": [
       "qusoor-neighborhood-formation",
-      "old-deir-cooperative-relocation"
+      "old-deir-cooperative-relocation",
+      "deir-habitat-displacement-2015"
     ],
     "questions": [
       "qusoor-first-zoning",
@@ -581,9 +631,12 @@
       "harmoon-deir-central-west"
     ],
     "articles": [
-      "deir-joura-thawra-western-growth"
+      "deir-joura-thawra-western-growth",
+      "deir-city-bus-lines-2026"
     ],
-    "questions": [],
+    "questions": [
+      "deir-city-bus-court-route-2026"
+    ],
     "area": "city",
     "lat": null,
     "lon": null,
@@ -606,7 +659,8 @@
       "un-deir-neighborhood-map1"
     ],
     "articles": [
-      "deir-joura-thawra-western-growth"
+      "deir-joura-thawra-western-growth",
+      "deir-habitat-displacement-2015"
     ],
     "questions": [],
     "area": "city",
@@ -690,9 +744,13 @@
       "un-deir-neighborhood-map1"
     ],
     "articles": [
-      "jbeila-baaijin-and-rdeisat"
+      "jbeila-baaijin-and-rdeisat",
+      "deir-city-bus-lines-2026",
+      "deir-jbeila-workers-landline-recovery-2026"
     ],
-    "questions": [],
+    "questions": [
+      "deir-city-bus-court-route-2026"
+    ],
     "area": "city",
     "lat": null,
     "lon": null,
@@ -769,7 +827,8 @@
     ],
     "articles": [
       "takaya-street-urban-rehabilitation",
-      "mashtal-park-memory-and-use"
+      "mashtal-park-memory-and-use",
+      "deir-takaya-industry-sewer-2026"
     ],
     "questions": [],
     "area": "city",
@@ -794,12 +853,144 @@
     ],
     "articles": [
       "mashtal-park-memory-and-use",
-      "takaya-street-urban-rehabilitation"
+      "takaya-street-urban-rehabilitation",
+      "deir-takaya-industry-sewer-2026"
     ],
     "questions": [],
     "area": "city",
     "lat": null,
     "lon": null,
     "reference": null
+  },
+  {
+    "id": "muhajireen-deir",
+    "name": "حيّ المهاجرين",
+    "aliases": [
+      "المهاجرين",
+      "Al Muhajireen",
+      "Al Muhajirin"
+    ],
+    "kind": "حيّ",
+    "description": "ورد في خريطة الموئل وحاشية إلحاق الحيّ بالبلدية سنة ٢٠٠٦.",
+    "precision": "نقطة تعريف الحيّ الحالية، وتُطلب وثيقة لحدوده التاريخية.",
+    "sources": [
+      "unhabitat-deir-2010-baseline",
+      "unhabitat-deir-displacement-2015"
+    ],
+    "articles": [
+      "deir-habitat-municipal-boundary-2006",
+      "deir-habitat-2010-population-baseline",
+      "deir-habitat-displacement-2015"
+    ],
+    "questions": [
+      "deir-census-urban-series-boundaries"
+    ],
+    "area": "city",
+    "lat": 35.3455,
+    "lon": 40.11191,
+    "reference": "https://mapcarta.com/W659947788"
+  },
+  {
+    "id": "dablan",
+    "name": "الدبلان",
+    "aliases": [
+      "دبلان",
+      "Dablan",
+      "Dablānah",
+      "Deblane"
+    ],
+    "kind": "بلدة",
+    "description": "بلدة شرقي دير الزور، يؤرخ تقرير البرنامج الإنمائي مشروعًا لمياهها في كانون الثاني ٢٠٢٤.",
+    "precision": "نقطة البلدة في الخريطة الحالية.",
+    "sources": [
+      "undp-dablan-solar-water-2024",
+      "popstat-syria-2004-deir"
+    ],
+    "articles": [
+      "deir-dablan-solar-water-2024"
+    ],
+    "questions": [],
+    "area": "near",
+    "lat": 34.85942,
+    "lon": 40.5709,
+    "reference": "https://mapcarta.com/12687696"
+  },
+  {
+    "id": "mayadin",
+    "name": "الميادين",
+    "aliases": [
+      "ميادين",
+      "Mayadin",
+      "Al-Mayadeen",
+      "Meyadine"
+    ],
+    "kind": "مدينة",
+    "description": "تظهر في التعداد وفي وصف إنارة مراكز المحافظة في القرن العشرين.",
+    "precision": "نقطة المدينة في الخريطة الحالية.",
+    "sources": [
+      "popstat-syria-2004-deir",
+      "syrmh-deir-electricity-mousa"
+    ],
+    "articles": [
+      "deir-rural-electrification-1970s"
+    ],
+    "questions": [
+      "deir-electricity-original-register"
+    ],
+    "area": "near",
+    "lat": 35.0191,
+    "lon": 40.4509,
+    "reference": "https://mapcarta.com/12692638"
+  },
+  {
+    "id": "workers-neighborhood",
+    "name": "حيّ العمال",
+    "aliases": [
+      "حي العمال",
+      "العمّال",
+      "Al-Ummal",
+      "Workers neighborhood"
+    ],
+    "kind": "حيّ",
+    "description": "تسمّيه تقارير النقل والهاتف في ٢٠٢٦ عند وصف أعمال خدمية وُجّهت إلى سكانه.",
+    "precision": "تعيين وصفي من الأخبار، وتُطلب خريطة مستقلة لحدوده.",
+    "sources": [
+      "sana-deir-workers-bus-sept-2026",
+      "sana-deir-landlines-2026"
+    ],
+    "articles": [
+      "deir-city-bus-lines-2026",
+      "deir-jbeila-workers-landline-recovery-2026"
+    ],
+    "questions": [],
+    "area": "city",
+    "lat": null,
+    "lon": null,
+    "reference": null
+  },
+  {
+    "id": "jisr-al-shughur",
+    "name": "جسر الشغور",
+    "aliases": [
+      "Jisr ash-Shugūr",
+      "Jissr el Chogour",
+      "Jisr al-Shughur"
+    ],
+    "kind": "مدينة",
+    "description": "يرد طرفًا للوصلة الحديديّة إلى دير الزور في ملحق الإسكوا.",
+    "precision": "نقطة المدينة في الخريطة الحالية.",
+    "sources": [
+      "escwa-syria-rail-1974"
+    ],
+    "articles": [
+      "deir-rail-escwa-1974"
+    ],
+    "questions": [
+      "deir-rail-1974-sections-and-opening"
+    ],
+    "area": "far",
+    "lat": 35.81508,
+    "lon": 36.32057,
+    "reference": "https://mapcarta.com/12683724"
   }
 ]

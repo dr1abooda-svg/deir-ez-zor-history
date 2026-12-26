@@ -224,5 +224,36 @@
       }
     ],
     "links": []
+  },
+  {
+    "id": "muhammad-nur-hajj-abd-al-fattah",
+    "type": "شخص",
+    "name": "محمد نور الحاج عبد الفتّاح",
+    "aliases": [
+      "محمد نور الحاج عبد الفتاح",
+      "محمد عبد الفتاح"
+    ],
+    "period": "modern",
+    "summary": "اختير لرئاسة بلديّة مركز لواء دير الزور بقرار مؤرّخ في ١٣ آب ١٩٢٥. تحيل صيغة القرار إلى انتخاب المجلس في حزيران من السنة نفسها.",
+    "refs": [
+      "deir-mayor-decision-1925"
+    ],
+    "places": [
+      "deir"
+    ],
+    "articles": [
+      "deir-mayor-appointment-record-1925"
+    ],
+    "events": [
+      "deir-mayor-appointment-1925"
+    ],
+    "roles": [
+      {
+        "label": "رئيس بلديّة مركز اللواء بقرار ١٩٢٥",
+        "detail": "يرد اسمه في المادة الأولى، وتوكل المادة الثانية تنفيذ القرار إلى وزير الداخلية.",
+        "source": "deir-mayor-decision-1925"
+      }
+    ],
+    "links": []
   }
 ]

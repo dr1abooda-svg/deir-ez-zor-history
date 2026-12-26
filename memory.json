@@ -140,6 +140,17 @@
       "note": "تتيح بطاقة الفهرس صورة الورقة ومعرّفها. يفيد المقياس في قراءة الإقليم والطرق.",
       "article": "deir-regional-map-scales-comparison",
       "period": "modern"
+    },
+    {
+      "id": "deir-electricity-1945-ayash-archive",
+      "title": "صورة افتتاح شركة الكهرباء من أرشيف آل عايش",
+      "date": "١٩٤٥ بحسب تعليق الناشر",
+      "source": "ayash-electricity-inauguration-photo",
+      "place": "deir",
+      "kind": "صورة فوتوغرافية",
+      "note": "يسمّي التعليق سعد الله الجابري ومحمد العايش ومحمد نوري الفتيح وجميل طوشان. تُعرض الصورة عند ناشرها.",
+      "article": "deir-electric-company-1936-1956",
+      "period": "modern"
     }
   ],
   "testimonies": [
@@ -177,6 +188,18 @@
       "place": "rashdiyah",
       "article": "rashdiyah-river-landing-local-witness",
       "period": "modern"
+    },
+    {
+      "id": "deir-west-water-household-2019",
+      "title": "شهادة منزلية عن وقت جلب الماء في الريف الغربي",
+      "summary": "تنقل اليونيسف تجربة أسرة في جلب الماء عند تعطّل الشبكة وتغيّر العادات المنزليّة عند وصول الخدمة.",
+      "published": "٢ تشرين الأول ٢٠١٩",
+      "recalled": "السنوات السابقة للتأهيل بحسب التقرير",
+      "access": "تُقرأ الشهادة لدى ناشر تقرير اليونيسف.",
+      "source": "unicef-deir-west-water-2019",
+      "place": "deir",
+      "article": "deir-west-rural-water-restoration-2019",
+      "period": "recent"
     }
   ],
   "pairs": [
@@ -233,6 +256,24 @@
         }
       ],
       "conclusion": "يحتاج تعيين ما غطّاه كلّ بناء إلى طبقتين من المخطّطات تحملان تاريخيهما."
+    },
+    {
+      "id": "deir-electricity-two-dates-memory",
+      "title": "الصورة والمرجع المحليّ في تاريخ شركة الكهرباء",
+      "type": "صورة ومرجع تاريخيّ",
+      "items": [
+        {
+          "source": "ayash-electricity-inauguration-photo",
+          "article": "deir-electric-company-1936-1956",
+          "detail": "تؤرّخ بطاقة آل عايش المناسبة في ١٩٤٥."
+        },
+        {
+          "source": "syrmh-deir-electricity-mousa",
+          "article": "deir-electric-company-1936-1956",
+          "detail": "يورد المرجع التأسيس سنة ١٩٣٦ والتأميم سنة ١٩٥٦."
+        }
+      ],
+      "conclusion": "تحفظ المقابلة تواريخ قيام الشركة وافتتاحها وتأميمها مع نوع الإحالة لكلّ منها."
     }
   ]
 }
