@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="استكشف مواضع دير الزور وجوارها، واربط الأحداث والمصادر بالمكان والزمن.">
+
+  <link rel="canonical" href="https://dr1abooda-svg.github.io/deir-ez-zor-history/explore.html">
+  <link rel="icon" href="data:,">
+  <title>الخريطة والخط الزمني | أرشيف دير الزور</title>
+  <link rel="stylesheet" href="./archive.css">
+  <link rel="stylesheet" href="./deir.css">
+  <link rel="stylesheet" href="leaflet.css">
+
+
+
+
+  <script defer src="leaflet.js"></script><script defer src="explore.js"></script>
+
+
+</head>
+<body>
+  <a class="skip" href="#main">انتقل إلى المحتوى</a>
+  <header class="masthead">
+    <div class="shell header-row">
+      <a class="brand" href="./" aria-label="أرشيف دير الزور، الرئيسية"><span class="brand-mark" aria-hidden="true">د</span>أرشيف دير الزور</a>
+      <nav aria-label="أقسام الأرشيف"><a href="./articles.html">الموسوعة</a><a href="./sources.html">المصادر</a><a href="./questions.html">قيد التحقيق</a><a href="./explore.html" aria-current="true">الخريطة والزمن</a><a href="./people.html">الأعلام والعائلات</a><a href="./library.html">مكتبة الوثائق</a><a href="./memory.html">ذاكرة المدينة</a><a href="./glossary.html">المعجم</a><a href="./method.html">عن الأرشيف</a></nav>
+    </div>
+  </header>
+  <main class="shell" id="main">
+  <div class="page-heading"><h1>الخريطة والخط الزمني</h1><p>اختر موضعًا أو فترة لقراءة أحداث دير الزور وجوارها، وراجع شاهد كل حدث.</p></div>
+  <section class="explore-map" aria-labelledby="place-heading">
+    <div class="section-heading"><h2 id="place-heading">خريطة الأماكن</h2></div>
+    <p>اختر طبقة الطرق أو المياه المعاصرة، أو افتح بطاقة موضع وراجِع تاريخه ودقّة إحداثياته. تبقى المواضع غير المعيّنة في الدليل النصّي.</p>
+    <p class="record-meta">طبقات الطرق والمياه من <a href="https://www.openstreetmap.org/copyright">© مساهمي OpenStreetMap</a>، بحسب تاريخ اللقطة المبيّن في ملفّ البيانات. <a href="assets/deir-basemap.geojson">تنزيل البيانات المرخّصة</a></p>
+    <div id="map-choices" class="map-choices" hidden>
+      <button id="show-map" type="button">افتح الخريطة التفاعلية</button>
+      <button id="fit-map" type="button" hidden>عد إلى مدينة دير الزور</button>
+      <button id="nearby-map" type="button" hidden>اعرض دير الزور وجوارها</button>
+    </div>
+    <p id="map-status" role="status" hidden></p>
+    <div id="archive-map" role="region" aria-label="خريطة دير الزور وما يجاورها" tabindex="0" hidden></div>
+    <p id="point-note" role="status"></p>
+    <div id="place-tools" hidden><label for="place-name">دليل المواضع</label>
+      <input type="search" id="place-name" placeholder="ابحث باسم المكان">
+      <select id="place-area" aria-label="نطاق المكان"><option value="">كل المواضع</option><option value="city">داخل المدينة</option><option value="near">جوار دير الزور</option><option value="far">صلات أبعد</option><option value="unknown">بلا إحداثيات</option></select>
+      <span id="place-count" role="status"></span></div>
+    <div class="place-strip" aria-label="قائمة المواضع"><div class="place-chip" data-place="deir"
+      data-kind="مدينة" data-area="city" data-lat="35.33117867" data-lon="40.12394168" data-radius="0" data-search="دير الزّور ديرالزور الدير Deir ez-Zor Deir Ezzor Dayr az Zawr Deyrizor Der">
+        <a href="place-deir.html">دير الزور</a>
+        <span>مدينة · نقطة تمثيلية</span>
+        <span>الملفات · ٥</span>
+        <button type="button" class="locate" hidden>حدّد على الخريطة</button>
+        <button type="button" data-select-place="deir" hidden>أحداث دير الزور</button>
+      </div><div class="place-chip" data-place="old-deir"
+      data-kind="حيّ تاريخي" data-area="city" data-lat="" data-lon="" data-radius="0" data-search="الدير القديم">
+        <a href="place-old-deir.html">الدير العتيق</a>
+        <span>حيّ تاريخي · موضع غير معيّن</span>
+        <span>الملفات · ١</span>
+
+        <button type="button" data-select-place="old-deir" hidden>أحداث الدير العتيق</button>
+      </div><div class="place-chip" data-place="covered-market"
+      data-kind="سوق تاريخي" data-area="city" data-lat="" data-lon="" data-radius="0" data-search="السوق المقبي السوق المسقوف">
+        <a href="place-covered-market.html">السوق المقبّي</a>
+        <span>سوق تاريخي · موضع غير معيّن</span>
+        <span>الملفات · ١</span>
+
+        <button type="button" data-select-place="covered-market" hidden>أحداث السوق المقبّي</button>
+      </div><div class="place-chip" data-place="suspension-bridge"
+      data-kind="معبر" data-area="city" data-lat="" data-lon="" data-radius="0" data-search="جسر الفرات الجسر المعلق">
+        <a href="place-suspension-bridge.html">الجسر المعلّق</a>
+        <span>معبر · موضع غير معيّن</span>
+        <span>الملفات · ١</span>
+
+        <button type="button" data-select-place="suspension-bridge" hidden>أحداث الجسر المعلّق</button>
+      </div></div>
+  </section>
+  <section class="timeline" aria-labelledby="timeline-heading">
+    <div class="section-heading"><h2 id="timeline-heading">الخط الزمني</h2></div>
+    <p>تُرتّب الفترات بحسب بدايتها والتقديرات في موضعها التقريبي. راجع تاريخ الشاهد أسفل كل واقعة. اختر مرشّحًا أو اجمع بين أكثر من واحد.</p>
+    <button type="button" id="reset-timeline" class="map-event" hidden>أظهر كل الأحداث</button>
+    <div id="timeline-filters" class="timeline-filters" hidden>
+      <label>المكان<select id="event-place"><option value="">جميع المواضع</option><option value="deir">دير الزور</option><option value="old-deir">الدير العتيق</option><option value="covered-market">السوق المقبّي</option><option value="suspension-bridge">الجسر المعلّق</option><option value="regional">نطاقات أوسع أو غير معيّنة</option></select></label>
+      <label>الفترة<select id="event-period"><option value="">كل الفترات</option><option value="ancient">العصور القديمة</option><option value="medieval">العصور الإسلامية والوسيطة</option><option value="ottoman">العهد العثماني</option><option value="modern">من ١٩١٨ إلى ٢٠١٠</option><option value="recent">منذ ٢٠١١</option></select></label>
+      <label>المحور<select id="event-axis"><option value="">كل المحاور</option><option value="islamic">التاريخ الإسلامي والعثماني</option><option value="geography">الجغرافيا والأحياء والمعالم</option><option value="heritage">الحياة الاجتماعية والتراث الشعبي</option></select></label>
+      <label>من سنة ميلادية<input type="number" id="event-from" inputmode="numeric"></label>
+      <label>إلى سنة ميلادية<input type="number" id="event-to" inputmode="numeric"></label>
+      <label>دقّة التاريخ<select id="event-precision"><option value="">كل التواريخ</option><option value="day">يوم محدد</option><option value="month">شهر</option><option value="year">سنة</option><option value="range">فترة</option><option value="approx">تقدير</option><option value="disputed">تاريخ مختلف عليه</option></select></label>
+      <label>الموضوع<select id="event-topic"><option value="">كل الموضوعات</option><option>الإدارة</option><option>العمران والمعابر</option><option>الذاكرة</option></select></label>
+    </div>
+    <p id="timeline-status" role="status" hidden></p>
+    <div class="event-stream"><article class="event" id="event-zor-centre" data-places="deir"
+    data-start="1870" data-end="1870" data-periods="ottoman" data-axis="islamic" data-precision="year" data-period="ottoman" data-topic="الإدارة">
+    <p class="event-date">١٨٧٠ بحسب الموسوعة التركية · سنة</p>
+    <span>التاريخ الإسلامي والعثماني</span>
+    <h3>اتخاذ الدير مركزًا لسنجق الزور</h3><p>تصف المقالة الموسوعية تغيّر مرتبة المدينة في التقسيم الإداري.</p>
+    <p class="record-meta">سنجق الزور · الإدارة</p>
+    <ul class="citations">
+      <li>تاريخ الشاهد · ١٩٩٤ بحسب المادّة المطبوعة<br><a href="source-tdv-zor.html">مادّة دير الزور في الموسوعة الإسلامية التركية</a></li>
+      <li><a href="article-zor-name.html">اقرأ المقال</a></li>
+
+    </ul>
+    <button class="map-event" type="button" hidden>اعرض المواضع على الخريطة</button>
+  </article><article class="event" id="event-bell-crossing" data-places="deir"
+    data-start="1909.17" data-end="1909.17" data-periods="ottoman" data-axis="geography" data-precision="day" data-period="ottoman" data-topic="العمران والمعابر">
+    <p class="event-date"><time datetime="1909-03-04">٤ آذار ١٩٠٩</time> · يوم محدد</p>
+    <span>الجغرافيا والأحياء والمعالم</span>
+    <h3>بِلّ تصف معبرين عند الدير</h3><p>تورد اليوميّة جسرًا قيد الإنشاء وآخر على الفرع الثاني.</p>
+    <p class="record-meta">دير الزور · العمران والمعابر</p>
+    <ul class="citations">
+      <li>تاريخ الشاهد · ٤ آذار ١٩٠٩<br><a href="source-bell-1909.html">الجسران في يوميّة ٤ آذار ١٩٠٩</a></li>
+      <li><a href="article-euphrates-crossings.html">اقرأ المقال</a></li>
+
+    </ul>
+    <button class="map-event" type="button" hidden>اعرض المواضع على الخريطة</button>
+  </article><article class="event" id="event-bridge-photo" data-places="suspension-bridge deir"
+    data-start="1935" data-end="1935" data-periods="modern" data-axis="geography" data-precision="approx" data-period="modern" data-topic="العمران والمعابر">
+    <p class="event-date">نحو ١٩٣٥ · تقدير</p>
+    <span>الجغرافيا والأحياء والمعالم</span>
+    <h3>تاريخ الصورة المنسوبة إلى برورييه</h3><p>الموعد تقدير في فهرس الصورة.</p>
+    <p class="record-meta">الفرات عند دير الزور · العمران والمعابر</p>
+    <ul class="citations">
+      <li>تاريخ الشاهد · نحو ١٩٣٥<br><a href="source-berrurier-bridge.html">صورة الجسر المعلّق المنسوبة إلى بيير أنطوان برورييه</a></li>
+      <li><a href="article-euphrates-crossings.html">اقرأ المقال</a></li>
+
+    </ul>
+    <button class="map-event" type="button" hidden>اعرض المواضع على الخريطة</button>
+  </article><article class="event" id="event-studio-acquisition" data-places="deir"
+    data-start="2003" data-end="2003" data-periods="modern" data-axis="heritage" data-precision="year" data-period="modern" data-topic="الذاكرة">
+    <p class="event-date">٢٠٠٣ بحسب رواية غودو · سنة</p>
+    <span>الحياة الاجتماعية والتراث الشعبي</span>
+    <h3>غودو يروي اقتناء صور استديو الكروان</h3><nav class="org-links" aria-label="مسارات المؤسسات"><strong>مسارات المؤسسات</strong> <a href="institution-karawan-studio.html">استديو الكروان</a></nav><p>يسند الموقع زمان الاقتناء إلى رواية حائز المجموعة.</p>
+    <p class="record-meta">دير الزور · الذاكرة</p>
+    <ul class="citations">
+      <li>تاريخ الشاهد · زيارة الاقتناء سنة ٢٠٠٣ بحسب الموقع<br><a href="source-karawan-exhibition.html">معرض صور استديو الكروان</a></li>
+      <li><a href="article-karawan-studio.html">اقرأ المقال</a></li>
+
+    </ul>
+    <button class="map-event" type="button" hidden>اعرض المواضع على الخريطة</button>
+  </article><article class="event" id="event-city-survey" data-places="deir"
+    data-start="2015.27" data-end="2015.27" data-periods="recent" data-axis="geography" data-precision="month" data-period="recent" data-topic="العمران والمعابر">
+    <p class="event-date">نيسان ٢٠١٥ · شهر</p>
+    <span>الجغرافيا والأحياء والمعالم</span>
+    <h3>صدور مسح أحياء مدينة دير الزور</h3><p>يذكر نطاق الدراسة حدّ البلدية لسنة ٢٠٠٦.</p>
+    <p class="record-meta">أحياء المدينة الداخلة في التقرير · العمران والمعابر</p>
+    <ul class="citations">
+      <li>تاريخ الشاهد · نيسان ٢٠١٥<br><a href="source-un-city-profile.html">نطاق مسح أحياء دير الزور</a></li>
+      <li><a href="article-city-expansion.html">اقرأ المقال</a></li>
+
+    </ul>
+    <button class="map-event" type="button" hidden>اعرض المواضع على الخريطة</button>
+  </article></div>
+  </section></main>
+  <footer class="shell site-footer">
+    <div class="footer-row"><a href="./method.html">منهج الأرشيف</a><a href="./contribute.html">أعدّ مسوّدة</a><a href="./releases.html">سجل الإصدارات</a></div>
+  </footer>
+</body>
+</html>

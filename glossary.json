@@ -1,0 +1,82 @@
+[
+  {
+    "id": "event-date",
+    "category": "ألفاظ التأليف التاريخي",
+    "term": "تاريخ الواقعة",
+    "display": "تاريخُ الواقعة",
+    "definition": "الزمن الذي يسنده الشاهد إلى الحدث المرويّ.",
+    "example": "يؤرّخ يوم مرور الرحّالة باليوميّة، وتؤرّخ لقطة الجسر ببطاقتها.",
+    "path": "article-euphrates-crossings.html#section-arrival",
+    "keywords": "تاريخ الواقعة"
+  },
+  {
+    "id": "transcription",
+    "category": "ألفاظ الرواية والتحقيق",
+    "term": "التفريغ",
+    "display": "التَّفْرِيغ",
+    "definition": "نقل نصّ مخطوط أو مسموع إلى كتابة مقروءة، مع تعيين الجهة التي أعدّت النصّ.",
+    "example": "يحتفظ تفريغ يوميّة بِلّ بلفظ اسم الدير في موضع الورود.",
+    "path": "article-zor-name.html#section-der",
+    "keywords": "التفريغ"
+  },
+  {
+    "id": "sanjak",
+    "category": "المصطلحات التاريخية والإدارية",
+    "term": "سنجق",
+    "display": "سَنْجَق",
+    "definition": "وحدة إدارية عثمانية. تتعيّن حدودها وتبعيّتها من زمن الوثيقة.",
+    "example": "يؤرّخ المدخل التركي اتّخاذ الدير مركزًا لسنجق الزور.",
+    "path": "article-zor-name.html#section-administrative-record",
+    "keywords": "سنجق لواء الزور sancak"
+  },
+  {
+    "id": "attribution",
+    "category": "ألفاظ التراجم والأنساب",
+    "term": "النسبة",
+    "display": "النِّسْبَة",
+    "definition": "إضافة الاسم أو العمل إلى صاحبه بحسب ما يعيّنه الشاهد.",
+    "example": "تنسب بطاقة الصورة منظر الجسر إلى برورييه وتبيّن الحائز.",
+    "path": "article-euphrates-crossings.html#section-photograph",
+    "keywords": "النسبة"
+  },
+  {
+    "id": "river-branch",
+    "category": "مصطلحات العمران والجغرافيا",
+    "term": "فرع النهر",
+    "display": "فَرْعُ النَّهْر",
+    "definition": "مجرًى يتفرّع من النهر ويُعيّنه وصفُ الموضع أو رسمه.",
+    "example": "تصف بِلّ جسرًا فوق الفرع الثاني من النهر.",
+    "path": "article-euphrates-crossings.html#section-second-channel",
+    "keywords": "فرع النهر"
+  },
+  {
+    "id": "khan",
+    "category": "ألفاظ الحياة السورية المحلّية",
+    "term": "الخان",
+    "display": "الخَان",
+    "definition": "مكان في شبكة السوق يرتبط بإيواء مرتاديها أو حفظ البضائع بحسب وظيفته وشاهده.",
+    "example": "يَعدّ تقرير سانا ثلاثة خانات في أسواق دير الزور.",
+    "path": "article-covered-souk.html#section-khans",
+    "keywords": "خان خانات تجارة سوق"
+  },
+  {
+    "id": "completed",
+    "category": "ألفاظ وأساليب تُراجع في سياقها",
+    "term": "اكتمل",
+    "display": "اكتملَ البناء",
+    "definition": "بلغ البناء غاية عمله بحسب الشاهد المؤرّخ. ويُبحث افتتاحه بحسب خبره الخاصّ.",
+    "example": "يُذكر تاريخ إكمال الجسر المعلّق في المدخل التركي.",
+    "path": "source-tdv-zor.html",
+    "keywords": "اكتمل"
+  },
+  {
+    "id": "deir-name",
+    "category": "أسماء الأعلام والأسر والمواضع",
+    "term": "دير الزور",
+    "display": "دَيْرُ الزَّوْر",
+    "definition": "اسم يعين المدينة في هذا المدخل. يذكر لكلّ شاهد ما يدلّ عليه الاسم في سياقه.",
+    "example": "يظهر رسم Der في تفريغ يوميّة غيرترود بِلّ.",
+    "path": "place-deir.html",
+    "keywords": "ديرالزور Dayr az Zawr Deir ez-Zor Deyrizor"
+  }
+]

@@ -1,0 +1,115 @@
+[
+  {
+    "id": "deir",
+    "name": "دير الزور",
+    "aliases": [
+      "دير الزّور",
+      "ديرالزور",
+      "الدير",
+      "Deir ez-Zor",
+      "Deir Ezzor",
+      "Dayr az Zawr",
+      "Deyrizor",
+      "Der"
+    ],
+    "kind": "مدينة",
+    "description": "تدلّ البطاقة على مدينة دير الزور. ويرجع استعمال الاسم للّواء أو السنجق أو المحافظة إلى سياق الشاهد وزمنه.",
+    "sources": [
+      "bell-1909",
+      "arab-ency",
+      "un-city-profile"
+    ],
+    "articles": [
+      "euphrates-crossings",
+      "zor-name",
+      "city-expansion",
+      "covered-souk",
+      "karawan-studio"
+    ],
+    "questions": [
+      "identify-crossings",
+      "first-admin-name",
+      "old-city-boundaries",
+      "market-trades"
+    ],
+    "area": "city",
+    "lat": 35.33117867,
+    "lon": 40.12394168,
+    "reference": "https://gertrudebell.ncl.ac.uk/d/GB-2-11-3-4",
+    "precision": "علامة تقريبية بحسب فهرس جامعة نيوكاسل"
+  },
+  {
+    "id": "old-deir",
+    "name": "الدير العتيق",
+    "aliases": [
+      "الدير القديم"
+    ],
+    "kind": "حيّ تاريخي",
+    "description": "يَرِد الاسم في وصف النواة القديمة بالموسوعة العربية. يحتاج محيط الحيّ إلى مقابلة مخططات مؤرّخة.",
+    "sources": [
+      "arab-ency",
+      "hannoyer-city"
+    ],
+    "articles": [
+      "city-expansion"
+    ],
+    "questions": [
+      "old-city-boundaries"
+    ],
+    "area": "city",
+    "lat": null,
+    "lon": null,
+    "reference": null,
+    "precision": "موضع تاريخي لم يُضبط على خريطة"
+  },
+  {
+    "id": "covered-market",
+    "name": "السوق المقبّي",
+    "aliases": [
+      "السوق المقبي",
+      "السوق المسقوف"
+    ],
+    "kind": "سوق تاريخي",
+    "description": "يصف تقرير سانا ممرّات السوق المسقوفة وخاناته. يجري تحقيق موضع كلّ خان ومدخل على حدة.",
+    "sources": [
+      "sana-covered-souk"
+    ],
+    "articles": [
+      "covered-souk"
+    ],
+    "questions": [
+      "market-trades"
+    ],
+    "area": "city",
+    "lat": null,
+    "lon": null,
+    "reference": null,
+    "precision": "موضع تاريخي لم يُضبط على خريطة"
+  },
+  {
+    "id": "suspension-bridge",
+    "name": "الجسر المعلّق",
+    "aliases": [
+      "جسر الفرات",
+      "الجسر المعلق"
+    ],
+    "kind": "معبر",
+    "description": "تصف بطاقة صورة برورييه الجسر المعلّق. وتُبحث صلته بمواضع المعابر الواردة في يوميّة سنة ١٩٠٩.",
+    "sources": [
+      "berrurier-bridge",
+      "bell-1909",
+      "tdv-zor"
+    ],
+    "articles": [
+      "euphrates-crossings"
+    ],
+    "questions": [
+      "identify-crossings"
+    ],
+    "area": "city",
+    "lat": null,
+    "lon": null,
+    "reference": null,
+    "precision": "موضع تاريخي لم يُضبط على خريطة"
+  }
+]

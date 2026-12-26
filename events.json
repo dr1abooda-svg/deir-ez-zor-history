@@ -1,0 +1,89 @@
+[
+  {
+    "id": "zor-centre",
+    "date": "١٨٧٠ بحسب الموسوعة التركية",
+    "sort": 1870,
+    "period": "ottoman",
+    "topic": "الإدارة",
+    "axis": "islamic",
+    "title": "اتخاذ الدير مركزًا لسنجق الزور",
+    "description": "تصف المقالة الموسوعية تغيّر مرتبة المدينة في التقسيم الإداري.",
+    "places": [
+      "deir"
+    ],
+    "where": "سنجق الزور",
+    "source": "tdv-zor",
+    "article": "zor-name",
+    "precision": "year"
+  },
+  {
+    "id": "bell-crossing",
+    "date": "٤ آذار ١٩٠٩",
+    "sort": 1909.17,
+    "period": "ottoman",
+    "topic": "العمران والمعابر",
+    "axis": "geography",
+    "title": "بِلّ تصف معبرين عند الدير",
+    "description": "تورد اليوميّة جسرًا قيد الإنشاء وآخر على الفرع الثاني.",
+    "places": [
+      "deir"
+    ],
+    "where": "دير الزور",
+    "source": "bell-1909",
+    "article": "euphrates-crossings",
+    "precision": "day",
+    "iso": "1909-03-04"
+  },
+  {
+    "id": "bridge-photo",
+    "date": "نحو ١٩٣٥",
+    "sort": 1935,
+    "period": "modern",
+    "topic": "العمران والمعابر",
+    "axis": "geography",
+    "title": "تاريخ الصورة المنسوبة إلى برورييه",
+    "description": "الموعد تقدير في فهرس الصورة.",
+    "places": [
+      "suspension-bridge",
+      "deir"
+    ],
+    "where": "الفرات عند دير الزور",
+    "source": "berrurier-bridge",
+    "article": "euphrates-crossings",
+    "precision": "approx"
+  },
+  {
+    "id": "studio-acquisition",
+    "date": "٢٠٠٣ بحسب رواية غودو",
+    "sort": 2003,
+    "period": "modern",
+    "topic": "الذاكرة",
+    "axis": "heritage",
+    "title": "غودو يروي اقتناء صور استديو الكروان",
+    "description": "يسند الموقع زمان الاقتناء إلى رواية حائز المجموعة.",
+    "places": [
+      "deir"
+    ],
+    "where": "دير الزور",
+    "source": "karawan-exhibition",
+    "article": "karawan-studio",
+    "precision": "year"
+  },
+  {
+    "id": "city-survey",
+    "date": "نيسان ٢٠١٥",
+    "sort": 2015.27,
+    "period": "recent",
+    "topic": "العمران والمعابر",
+    "axis": "geography",
+    "title": "صدور مسح أحياء مدينة دير الزور",
+    "description": "يذكر نطاق الدراسة حدّ البلدية لسنة ٢٠٠٦.",
+    "places": [
+      "deir"
+    ],
+    "where": "أحياء المدينة الداخلة في التقرير",
+    "source": "un-city-profile",
+    "article": "city-expansion",
+    "precision": "month"
+  }
+]

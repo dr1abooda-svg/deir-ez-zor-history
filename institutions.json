@@ -1,0 +1,23 @@
+[
+  {
+    "id": "karawan-studio",
+    "title": "استديو الكروان",
+    "type": "استديو تصوير",
+    "summary": "يَرِد اسم الاستديو في عرض صورٍ ملوّنة يدويًّا ورواية انتقالها من العائلة إلى حائز المجموعة.",
+    "places": [
+      "deir"
+    ],
+    "articles": [
+      "karawan-studio"
+    ],
+    "people": [
+      "karawan"
+    ],
+    "events": [
+      "studio-acquisition"
+    ],
+    "docs": [
+      "karawan-exhibition"
+    ]
+  }
+]

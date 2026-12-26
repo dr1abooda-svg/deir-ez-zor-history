@@ -1,0 +1,72 @@
+[
+  {
+    "id": "gertrude-bell",
+    "type": "شخص",
+    "name": "غيرترود بِلّ",
+    "aliases": [
+      "Gertrude Bell",
+      "غيرترود بيل"
+    ],
+    "period": "ottoman",
+    "summary": "رحّالة زارت الدير في آذار ١٩٠٩، وتصف يوميّاتها معابر الفرات والبساتين عند المدينة.",
+    "refs": [
+      "bell-1909"
+    ],
+    "places": [
+      "deir"
+    ],
+    "articles": [
+      "euphrates-crossings",
+      "zor-name"
+    ],
+    "events": [
+      "bell-crossing"
+    ],
+    "links": []
+  },
+  {
+    "id": "pierre-antoine-berrurier",
+    "type": "شخص",
+    "name": "بيير أنطوان برورييه",
+    "aliases": [
+      "Pierre Antoine Berrurier"
+    ],
+    "period": "modern",
+    "summary": "تُنسب إليه في بطاقة ويكيميديا كومنز لقطة للجسر المعلّق بدير الزور، مؤرّخة بنحو ١٩٣٥.",
+    "refs": [
+      "berrurier-bridge"
+    ],
+    "places": [
+      "deir"
+    ],
+    "articles": [
+      "euphrates-crossings"
+    ],
+    "events": [
+      "bridge-photo"
+    ],
+    "links": []
+  },
+  {
+    "id": "karawan",
+    "type": "شخص",
+    "name": "كروان، مصوّر الاستديو",
+    "aliases": [
+      "Karawan",
+      "Studio el Karawan"
+    ],
+    "period": "modern",
+    "summary": "يصف معرض فوتوأورينتاليست مجموعة صور شخصية ملوّنة يدويًّا تحت اسم استديو الكروان.",
+    "refs": [
+      "karawan-exhibition"
+    ],
+    "places": [
+      "deir"
+    ],
+    "articles": [
+      "karawan-studio"
+    ],
+    "events": [],
+    "links": []
+  }
+]

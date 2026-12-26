@@ -1,0 +1,90 @@
+{
+  "visuals": [
+    {
+      "id": "bridge-plate",
+      "title": "الجسر المعلّق في صورة برورييه",
+      "date": "نحو ١٩٣٥",
+      "source": "berrurier-bridge",
+      "kind": "صورة فوتوغرافية",
+      "note": "تُحفظ النسبة والتأريخ التقريبي كما في بطاقة الملف.",
+      "article": "euphrates-crossings",
+      "period": "modern",
+      "place": "deir",
+      "image": {
+        "path": "assets/euphrates-bridge-1935.jpg",
+        "width": 720,
+        "height": 514,
+        "alt": "صورة بالأبيض والأسود للجسر المعلّق فوق الفرات عند دير الزور",
+        "credit": "بيير أنطوان برورييه. مجموعة كلايف هنت، ويكيميديا كومنز. نحو ١٩٣٥ بحسب بطاقة الملف.",
+        "creditUrl": "https://commons.wikimedia.org/wiki/File:PAB_Deir-ez-Zor_Vieux_pont_sur_l%27Euphrate.jpg",
+        "licenseUrl": "https://commons.wikimedia.org/wiki/File:PAB_Deir-ez-Zor_Vieux_pont_sur_l%27Euphrate.jpg#Licensing"
+      }
+    },
+    {
+      "id": "regional-map",
+      "title": "ورقة دير الزور من خرائط المشرق",
+      "date": "سلسلة بدأت سنة ١٩٤٢",
+      "source": "k421-deir",
+      "kind": "خريطة إقليمية",
+      "note": "تظهر بيانات الورقة ومقياسها في فهرس مكتبة جامعة تكساس.",
+      "article": "city-expansion",
+      "period": "modern",
+      "place": "deir"
+    },
+    {
+      "id": "city-survey-map",
+      "title": "خريطة أحياء دير الزور",
+      "date": "نيسان ٢٠١٥",
+      "source": "un-city-profile",
+      "kind": "خريطة أحياء",
+      "note": "يضبط التقرير نطاق الخريطة بحدود البلدية المعتمدة لسنة ٢٠٠٦.",
+      "article": "city-expansion",
+      "period": "recent",
+      "place": "deir"
+    },
+    {
+      "id": "karawan-gallery",
+      "title": "صور استديو الكروان",
+      "date": "تواريخ متفرّقة",
+      "source": "karawan-exhibition",
+      "kind": "صورة فوتوغرافية",
+      "note": "يعرض المصدر مجموعتين وبيان اقتنائهما. تُقرأ الصور لدى الجهة الناشرة.",
+      "article": "karawan-studio",
+      "period": "modern",
+      "place": "deir"
+    }
+  ],
+  "testimonies": [
+    {
+      "id": "karawan-collection-story",
+      "title": "رواية باتريك غودو عن اقتناء صور الاستديو",
+      "summary": "يُقرأ خبر انتقال الصور مع بيان علاقة الراوي بها. تُميّز زيارة ٢٠٠٣ من تواريخ اللقطات المعروضة.",
+      "published": "صفحة المعرض، بلا تاريخ ظاهر",
+      "recalled": "٢٠٠٣ بحسب صاحب الرواية",
+      "access": "يُقرأ النصّ عند الجهة الناشرة.",
+      "source": "karawan-exhibition",
+      "place": "deir",
+      "article": "karawan-studio"
+    }
+  ],
+  "pairs": [
+    {
+      "id": "two-bridge-witnesses",
+      "title": "معابر بِلّ وصورة الجسر المعلّق",
+      "type": "يوميّة وصورة",
+      "items": [
+        {
+          "source": "bell-1909",
+          "article": "euphrates-crossings",
+          "detail": "تُعيّن اليوميّة يوم المرور وتصف جسرين."
+        },
+        {
+          "source": "berrurier-bridge",
+          "article": "euphrates-crossings",
+          "detail": "تُنسب صورة الجسر إلى برورييه، ويُقدّر تاريخها بنحو ١٩٣٥."
+        }
+      ],
+      "conclusion": "يوصف كلّ معبر في حدود ما يدلّ عليه شاهده. يُطلب لتعيين الصلة رسمٌ مؤرّخ لموضعَي العبور."
+    }
+  ]
+}
