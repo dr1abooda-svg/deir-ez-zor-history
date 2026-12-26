@@ -468,5 +468,80 @@
     },
     "synthesis": "يُطلب إعلان أخير أو قرار إغلاق لتفسير الفرق بين الروايتين.",
     "followup": "deir-cultural-house-closing-file"
+  },
+  {
+    "id": "deir-market-construction-vaulting",
+    "title": "إنشاء الأسواق وإعادة بنائها وتقبّيتها",
+    "question": "ما الفعل الذي تؤرّخه كل رواية عن السوق؟",
+    "left": {
+      "source": "alkhabar-deir-serail-and-souk-2021",
+      "finding": "تورد الرواية ١٨٦٥ لبناء السوق في زمن خليل بك الأورفلي."
+    },
+    "right": {
+      "source": "cuinet-deir-bazaars-and-waqf",
+      "finding": "يربط كوينه ١٨٨٦ بإعادة بناء البزارات وتقبّيتها."
+    },
+    "synthesis": "يُبحث عن سجلّ يسمّي الممرّ والمرحلة التي يؤرّخها.",
+    "followup": "deir-covered-souk-works-chronology"
+  },
+  {
+    "id": "deir-house-stone-two-variants",
+    "title": "مادة الجدار في شاهدَي عمارة الدير",
+    "question": "كيف تُضبط صيغ اسم الحجر؟",
+    "left": {
+      "source": "thawra-deir-house-tony-shaheen",
+      "finding": "ترد صيغة «الهداد» في نشر الصحيفة الشبكيّ."
+    },
+    "right": {
+      "source": "khafaji-furat-house-types-2026",
+      "finding": "ترد صيغة «الهدار» في تصنيف دور دير الزور."
+    },
+    "synthesis": "يُطلب شاهد يعيّن المادة والرسم الأصلي للفظ في المطبوع.",
+    "followup": "deir-old-house-building-terms-source"
+  },
+  {
+    "id": "deir-two-ayyash-picture-exhibition-dates",
+    "title": "معرض صور عيّاش في روايتين",
+    "question": "كيف نحقّق سنة معرض صور البلاد العربيّة؟",
+    "left": {
+      "source": "arabency-ayyash-exhibition-dates",
+      "finding": "تورد ترجمة الموسوعة سنة ١٩٣٦."
+    },
+    "right": {
+      "source": "deir-khafaji-ayyash-culture-and-collection",
+      "finding": "تورد الرواية سنة ١٩٤٦ وتسمّي البيت الثقافيّ مقرًّا."
+    },
+    "synthesis": "تُقابل السنتان بما يظهر من دعوات الافتتاح والصحافة المعاصرة.",
+    "followup": "deir-ayyash-photo-exhibition-invitation"
+  },
+  {
+    "id": "deir-khan-cadastral-name-comparison",
+    "title": "اسم خان كنامة وخبر ملكيّة خان خلوف",
+    "question": "أين يلتقي الاسمان في سجلّ السوق؟",
+    "left": {
+      "source": "archdaily-deir-2026-kanama-khan",
+      "finding": "يوثّق العرض خانًا باسم كنامة ويصف حوشه."
+    },
+    "right": {
+      "source": "furat-deir-khans-ramadan-2022",
+      "finding": "ينسب الخبر انتقال ملكية خان خلوف إلى عائلة كنامة."
+    },
+    "synthesis": "تُقابل حدود كلّ خان ورقمه العقاريّ قبل إلحاق الاسم الثاني بالأوّل.",
+    "followup": "deir-kanama-khalouf-deed"
+  },
+  {
+    "id": "deir-archived-rashdiyah-bank-views",
+    "title": "ضفة الرشديّة في بطاقتي جلب الماء ومنظر الدير",
+    "question": "أين يلتقي منظر الضفة مع موضع جلب الماء؟",
+    "left": {
+      "source": "wca-rashdiyah-water-carriers",
+      "finding": "تعيّن البطاقة الرشديّة ومشهد جمع الماء وتذكر العشرينيّات."
+    },
+    "right": {
+      "source": "wca-rashdiyah-old-deir-west-bank",
+      "finding": "تصف صفحة أخرى الضفّة ومنظر الدير من الغرب."
+    },
+    "synthesis": "تُطلب بيانات المتحف لإثبات الاتجاه والمكان وتاريخ كلّ لقطة.",
+    "followup": "deir-rashdiyah-photo-caption"
   }
 ]

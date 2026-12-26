@@ -135,7 +135,37 @@
       "deir-muhsina-ayyash-charity-centres",
       "deir-ikha-charity-in-newspaper-1934",
       "deir-red-crescent-local-structure-2024",
-      "deir-cultural-club-founding-accounts"
+      "deir-cultural-club-founding-accounts",
+      "deir-old-house-courtyard-and-larder",
+      "deir-old-house-building-materials",
+      "deir-euphrates-sibat-housing-type",
+      "deir-hassoun-dialect-dictionary-2012",
+      "deir-kaf-qaf-city-countryside",
+      "deir-okra-thareed-and-household-stores",
+      "deir-clark-market-and-serail-postcards",
+      "deir-1921-glass-plate-catalogue",
+      "deir-market-perimeter-in-reports",
+      "deir-ukaz-cloth-market-two-projects",
+      "deir-textile-shops-and-rural-customers",
+      "deir-clay-tannur-craft",
+      "deir-abu-kamal-tannur-bread-2021",
+      "deir-household-muna-room-and-grain",
+      "deir-kleija-eid-and-kurban-workshop",
+      "deir-mashahmiyya-tannur-and-shops",
+      "deir-habiyya-and-eid-courtyards",
+      "deir-eastern-eid-clothing-trade-2024",
+      "deir-courtyard-houses-photogrammetry",
+      "deir-kanama-khan-courtyard-chronology",
+      "deir-rashdiyah-water-fetching-photographs",
+      "deir-firewood-port-1928-photo",
+      "deir-swiss-archive-desert-track-1935",
+      "deir-wood-market-architecture-and-crafts",
+      "deir-souk-miri-construction-chronology",
+      "deir-dialect-mayadin-and-abu-kamal-scope",
+      "deir-proverbs-table-and-place-names",
+      "deir-household-lexicon-cookware",
+      "deir-ayyash-photo-exhibition-chronology",
+      "deir-birecik-khan-and-market-name"
     ],
     "questions": [
       "identify-crossings",
@@ -175,7 +205,18 @@
       "deir-takaya-built-neighborhood-captions",
       "deir-cultural-house-closing-file",
       "deir-arab-women-association-registration",
-      "deir-cultural-club-organizational-file"
+      "deir-cultural-club-organizational-file",
+      "deir-old-house-building-terms-source",
+      "deir-sibat-village-witnesses",
+      "deir-kanama-khalouf-deed",
+      "deir-kurban-shop-licences",
+      "deir-covered-souk-works-chronology",
+      "deir-clark-bazaar-postcard-reverse",
+      "deir-rashdiyah-photo-caption",
+      "deir-swiss-1935-clark-photographer",
+      "deir-ayyash-photo-exhibition-invitation",
+      "deir-photo-glass-plates-lot-294",
+      "deir-birecik-khan-market-identity"
     ],
     "area": "city",
     "lat": 35.33117867,
@@ -210,13 +251,21 @@
       "deir-government-commercial-complex",
       "deir-main-street-heritage-survey",
       "old-deir-cooperative-relocation",
-      "deir-city-views-photo-series"
+      "deir-city-views-photo-series",
+      "deir-old-house-courtyard-and-larder",
+      "deir-old-house-building-materials",
+      "deir-market-perimeter-in-reports",
+      "deir-courtyard-houses-photogrammetry",
+      "deir-rashdiyah-water-fetching-photographs",
+      "deir-souk-miri-construction-chronology",
+      "deir-proverbs-table-and-place-names"
     ],
     "questions": [
       "old-city-boundaries",
       "old-deir-demolition-chronology",
       "old-deir-ceramics-registry",
-      "old-deir-housing-allocation"
+      "old-deir-housing-allocation",
+      "deir-old-house-building-terms-source"
     ],
     "area": "city",
     "lat": null,
@@ -241,12 +290,23 @@
       "cuinet-deir-markets-and-waqf",
       "covered-market-trade-names-crosscheck",
       "mazal-copperwork-family-and-shop",
-      "deir-straw-craft-and-blind-association"
+      "deir-straw-craft-and-blind-association",
+      "deir-clark-market-and-serail-postcards",
+      "deir-market-perimeter-in-reports",
+      "deir-ukaz-cloth-market-two-projects",
+      "deir-textile-shops-and-rural-customers",
+      "deir-kanama-khan-courtyard-chronology",
+      "deir-wood-market-architecture-and-crafts",
+      "deir-souk-miri-construction-chronology",
+      "deir-birecik-khan-and-market-name"
     ],
     "questions": [
       "market-trades",
       "mazal-workshop-old-record",
-      "deir-market-trades-shop-records"
+      "deir-market-trades-shop-records",
+      "deir-covered-souk-works-chronology",
+      "deir-clark-bazaar-postcard-reverse",
+      "deir-birecik-khan-market-identity"
     ],
     "area": "city",
     "lat": null,
@@ -303,10 +363,12 @@
       "busayrah-route",
       "river-irrigation",
       "deir-rural-electrification-1970s",
-      "deir-klash-family-and-neighborhood-workshops"
+      "deir-klash-family-and-neighborhood-workshops",
+      "deir-1921-glass-plate-catalogue"
     ],
     "questions": [
-      "bank-toponym"
+      "bank-toponym",
+      "deir-photo-glass-plates-lot-294"
     ],
     "area": "near"
   },
@@ -538,7 +600,9 @@
       "deir-rural-electrification-1970s",
       "deir-parliamentary-representation-1932",
       "mulla-huwaysh-court-and-teaching",
-      "ghazzi-deir-schools-and-teacher-counts"
+      "ghazzi-deir-schools-and-teacher-counts",
+      "deir-abu-kamal-tannur-bread-2021",
+      "deir-dialect-mayadin-and-abu-kamal-scope"
     ],
     "questions": [
       "deir-electricity-original-register"
@@ -622,11 +686,13 @@
       "deir-rail-escwa-1974",
       "ghazzi-deir-schools-and-teacher-counts",
       "deir-furat-university-law-2006",
-      "deir-furat-university-regional-colleges-2025"
+      "deir-furat-university-regional-colleges-2025",
+      "deir-euphrates-sibat-housing-type"
     ],
     "questions": [
       "raqqa-allegiance-order",
-      "deir-rail-1974-sections-and-opening"
+      "deir-rail-1974-sections-and-opening",
+      "deir-sibat-village-witnesses"
     ]
   },
   {
@@ -680,12 +746,15 @@
       "deir-armenian-president-memorial-visit-2010",
       "deir-syriac-orthodox-liturgy-2018",
       "deir-preparatory-school-in-government-works-1929",
-      "deir-school-operations-habitat-2015"
+      "deir-school-operations-habitat-2015",
+      "deir-kleija-eid-and-kurban-workshop",
+      "deir-rashdiyah-water-fetching-photographs"
     ],
     "questions": [
       "old-deir-landing-coordinate",
       "deir-secondary-1910-1929-file",
-      "deir-syriac-nd72-archive-id"
+      "deir-syriac-nd72-archive-id",
+      "deir-kurban-shop-licences"
     ],
     "area": "city",
     "lat": 35.33728,
@@ -712,7 +781,8 @@
       "qusoor-neighborhood-formation",
       "old-deir-cooperative-relocation",
       "deir-habitat-displacement-2015",
-      "deir-klash-family-and-neighborhood-workshops"
+      "deir-klash-family-and-neighborhood-workshops",
+      "deir-habiyya-and-eid-courtyards"
     ],
     "questions": [
       "qusoor-first-zoning",
@@ -944,7 +1014,8 @@
       "mashtal-park-memory-and-use",
       "deir-takaya-industry-sewer-2026",
       "deir-rawi-takiyya-teaching-and-foundation",
-      "deir-mingana-worship-postcards"
+      "deir-mingana-worship-postcards",
+      "deir-habiyya-and-eid-courtyards"
     ],
     "questions": [
       "deir-rawi-waqf-and-care-records",
@@ -1058,7 +1129,9 @@
       "labiba-dakhil-teaching-and-mayadin",
       "mulla-huwaysh-court-and-teaching",
       "ghazzi-deir-schools-and-teacher-counts",
-      "deir-three-eastern-schools-rehab-2025"
+      "deir-three-eastern-schools-rehab-2025",
+      "deir-okra-thareed-and-household-stores",
+      "deir-dialect-mayadin-and-abu-kamal-scope"
     ],
     "questions": [
       "deir-electricity-original-register",
@@ -1253,10 +1326,12 @@
     "articles": [
       "deir-hamidi-mosque-dated-witnesses",
       "deir-mingana-worship-postcards",
-      "deir-hamidi-annex-rehabilitation-2026"
+      "deir-hamidi-annex-rehabilitation-2026",
+      "deir-clark-market-and-serail-postcards"
     ],
     "questions": [
-      "deir-hamidi-building-dates"
+      "deir-hamidi-building-dates",
+      "deir-clark-bazaar-postcard-reverse"
     ]
   },
   {
@@ -1303,7 +1378,8 @@
     ],
     "articles": [
       "deir-rawi-takiyya-teaching-and-foundation",
-      "deir-mingana-worship-postcards"
+      "deir-mingana-worship-postcards",
+      "deir-habiyya-and-eid-courtyards"
     ],
     "questions": [
       "deir-rawi-waqf-and-care-records",
@@ -1403,6 +1479,127 @@
     "articles": [
       "deir-furat-university-law-2006",
       "deir-furat-university-regional-colleges-2025"
+    ],
+    "questions": []
+  },
+  {
+    "id": "kanama-khan-place",
+    "name": "خان كنامة",
+    "aliases": [
+      "Khan Ganama",
+      "خان الكنامة"
+    ],
+    "kind": "خان",
+    "description": "تتناول مبادرة مكتبة التراث الخان في أعمال توثيق الشارع العام وتعرض نموذجًا لحوشه.",
+    "precision": "تعيين وصفيّ ضمن نطاق الشارع العام. يحتاج سجلّ العقار إلى مراجعة لربطه بتسمية خان خلوف.",
+    "area": "city",
+    "lat": null,
+    "lon": null,
+    "reference": null,
+    "sources": [
+      "archdaily-deir-2026-kanama-khan",
+      "dzhl-kanama-rehabilitation-proposal"
+    ],
+    "articles": [
+      "deir-courtyard-houses-photogrammetry",
+      "deir-kanama-khan-courtyard-chronology"
+    ],
+    "questions": [
+      "deir-kanama-khalouf-deed"
+    ]
+  },
+  {
+    "id": "ukaz-souk-place",
+    "name": "سوق عكاظ",
+    "aliases": [
+      "سوق الأقمشة",
+      "سوق عكاظ للأقمشة"
+    ],
+    "kind": "سوق",
+    "description": "يسمّيه خبر الفرات سوق الأقمشة، وتضعه سانا في وصلة بين سوقَي العطّارين والتجّار.",
+    "precision": "صلة وصفية بين سوقين. تُطلب خريطة تاريخيّة لتعيين المداخل والعقارات.",
+    "area": "city",
+    "lat": null,
+    "lon": null,
+    "reference": null,
+    "sources": [
+      "furat-ukaz-cleanup-2022",
+      "sana-covered-souk"
+    ],
+    "articles": [
+      "deir-ukaz-cloth-market-two-projects",
+      "deir-textile-shops-and-rural-customers"
+    ],
+    "questions": []
+  },
+  {
+    "id": "khashaba-souk-place",
+    "name": "سوق الخشابة",
+    "aliases": [
+      "سوق الخشّابين",
+      "السوق الخشبيّ"
+    ],
+    "kind": "سوق",
+    "description": "يقترن السوق بتجارة الأدوات الخشبيّة ويُذكر ممرّه ضمن توثيق الشارع العام.",
+    "precision": "يُطلب مخطّط المباني الموثّقة من فريق مسح الشارع العام لتعيين حدود الممرّ.",
+    "area": "city",
+    "lat": null,
+    "lon": null,
+    "reference": null,
+    "sources": [
+      "alkhabar-deir-serail-and-souk-2021",
+      "archdaily-deir-heritage-2026-houses",
+      "sana-covered-souk"
+    ],
+    "articles": [
+      "deir-wood-market-architecture-and-crafts"
+    ],
+    "questions": []
+  },
+  {
+    "id": "rashdiyah-riverbank-place",
+    "name": "ضفة الرشديّة في الصور",
+    "aliases": [
+      "شاطئ الرشديّة",
+      "ضفاف الرشدية"
+    ],
+    "kind": "ضفّة",
+    "description": "يصف أرشيف مشاعات المياه صورة لجمع الماء عند الرشديّة وأخرى لمنظر الدير العتيق من الغرب.",
+    "precision": "تعيين بضفّة الحي كما في الأوصاف. يُطلب مشهد ذو معالم ثابتة لتحديد موضع العدسة.",
+    "area": "city",
+    "lat": null,
+    "lon": null,
+    "reference": null,
+    "sources": [
+      "wca-rashdiyah-water-carriers",
+      "wca-rashdiyah-old-deir-west-bank"
+    ],
+    "articles": [
+      "deir-rashdiyah-water-fetching-photographs"
+    ],
+    "questions": [
+      "deir-rashdiyah-photo-caption"
+    ]
+  },
+  {
+    "id": "gharanij-tannur-place",
+    "name": "الغرانيج",
+    "aliases": [
+      "الغَرَانِيج",
+      "Al-Gharanij"
+    ],
+    "kind": "بلدة",
+    "description": "يربط تقرير عن تنور الطين الغرانيج في ريف دير الزور الشرقيّ بشهادة حرفيّ عن تعلّم الصنعة.",
+    "precision": "تعيين على مستوى البلدة. لا تتطلّب شهادة الصنعة إحداثيات منزل أو ورشة.",
+    "area": "far",
+    "lat": null,
+    "lon": null,
+    "reference": null,
+    "sources": [
+      "ronahi-gharanij-clay-tannur"
+    ],
+    "articles": [
+      "deir-clay-tannur-craft"
     ],
     "questions": []
   }

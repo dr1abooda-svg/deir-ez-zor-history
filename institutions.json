@@ -383,7 +383,8 @@
     ],
     "articles": [
       "deir-cultural-house-1944",
-      "ayyash-voice-of-euphrates-chronology"
+      "ayyash-voice-of-euphrates-chronology",
+      "deir-ayyash-photo-exhibition-chronology"
     ],
     "people": [
       "abd-al-qadir-ayyash"
@@ -394,7 +395,8 @@
     "docs": [
       "arab-ency-abd-al-qadir-ayyash",
       "hurriya-ayyash-house-and-society",
-      "syrmh-ayyash-bio-2019"
+      "syrmh-ayyash-bio-2019",
+      "arabency-ayyash-exhibition-dates"
     ]
   },
   {
@@ -461,6 +463,71 @@
       "ifrc-sarc-2024-national-history",
       "ifrc-sarc-2024-deir-structure",
       "ssnp-muhsina-ayyash-social-centres"
+    ]
+  },
+  {
+    "id": "kanama-khan-institution",
+    "title": "خان كنامة",
+    "type": "خان تجاريّ",
+    "summary": "يتناول العرض المعماري زمن البناء وتسقيف الحوش وتسجيل المبنى. يربط القيد الخان بمسح الشارع العام.",
+    "places": [
+      "deir",
+      "kanama-khan-place"
+    ],
+    "articles": [
+      "deir-kanama-khan-courtyard-chronology",
+      "deir-courtyard-houses-photogrammetry"
+    ],
+    "people": [],
+    "events": [
+      "deir-kanama-khan-roof-1960-event"
+    ],
+    "docs": [
+      "archdaily-deir-2026-kanama-khan",
+      "dzhl-kanama-rehabilitation-proposal"
+    ]
+  },
+  {
+    "id": "ukaz-market-institution",
+    "title": "سوق عكاظ للأقمشة",
+    "type": "سوق تجاريّ",
+    "summary": "توضح الشواهد اسم سوق الأقمشة والوصلة بين العطّارين والتجار ومراحل التنظيف وخبر الترميم.",
+    "places": [
+      "ukaz-souk-place",
+      "covered-market"
+    ],
+    "articles": [
+      "deir-ukaz-cloth-market-two-projects",
+      "deir-textile-shops-and-rural-customers"
+    ],
+    "people": [],
+    "events": [
+      "deir-ukaz-cleaning-2022-event"
+    ],
+    "docs": [
+      "furat-ukaz-cleanup-2022",
+      "sana-covered-souk"
+    ]
+  },
+  {
+    "id": "wood-market-institution",
+    "title": "سوق الخشابة",
+    "type": "سوق حرفيّ",
+    "summary": "يُقرأ عمل الخشّابين في الأوصاف التجارية وتظهر عمارة الممرّ في توثيق الشارع العام.",
+    "places": [
+      "khashaba-souk-place",
+      "covered-market"
+    ],
+    "articles": [
+      "deir-wood-market-architecture-and-crafts",
+      "deir-market-perimeter-in-reports"
+    ],
+    "people": [],
+    "events": [],
+    "docs": [
+      "archdaily-deir-heritage-2026-houses",
+      "alkhabar-deir-serail-and-souk-2021",
+      "sana-covered-souk"
     ]
   }
 ]

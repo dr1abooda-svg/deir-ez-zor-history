@@ -328,5 +328,85 @@
     "path": "article-deir-umari-hazaa-and-waqf-shops.html#section-shops",
     "keywords": "العمري الهزاع الأوقاف ريع المحلات",
     "category": "ألفاظ المؤسّسات"
+  },
+  {
+    "id": "deir-house-sahwa-term",
+    "term": "السهوة",
+    "display": "السَّهْوَة",
+    "definition": "سقيفة للمؤونة في وصف البيت الديريّ الذي سجّله طوني شاهين.",
+    "example": "تربط الشهادة السهوة بدرج في داخل الدار.",
+    "path": "article-deir-old-house-courtyard-and-larder.html#section-larder",
+    "keywords": "البيت الجواني الحوش أوضة المؤونة السقيفة",
+    "category": "ألفاظ العمران والبيت"
+  },
+  {
+    "id": "deir-house-baqja-term",
+    "term": "البقجة",
+    "display": "البَقْجَة",
+    "definition": "موضع غرس داخل الحوش بحسب وصف البيت الديريّ في شهادة منشورة.",
+    "example": "يذكر وصف الحوش أشجارًا وعريشة ونباتات زينة.",
+    "path": "article-deir-old-house-courtyard-and-larder.html#section-courtyard",
+    "keywords": "البقجة ساحة الدار الحوش الغرس",
+    "category": "ألفاظ العمران والبيت"
+  },
+  {
+    "id": "deir-rural-sibat-term",
+    "term": "السيباط",
+    "display": "السِّيْبَاط",
+    "definition": "مأوى صيفيّ يرد ضمن أشكال السكن الريفيّ الفراتيّ في تصنيف محلّيّ.",
+    "example": "تصِف شهادة من ريف الطبقة السيباط بواجهة مفتوحة.",
+    "path": "article-deir-euphrates-sibat-housing-type.html#section-use",
+    "keywords": "السيباط سكن الريف الطين القش",
+    "category": "ألفاظ العمران والبيت"
+  },
+  {
+    "id": "deir-tannur-dawr-term",
+    "term": "الدور",
+    "display": "الدَّوْر",
+    "definition": "طبقة تُشكّل في جدار التنّور بحسب شهادة حرفيّ من الغرانيج.",
+    "example": "يُذكر الدور في وصف البناء المتدرّج لجدار التنّور.",
+    "path": "article-deir-clay-tannur-craft.html#section-construction",
+    "keywords": "التنور الغرانيج طبقة الطين",
+    "category": "ألفاظ الحرف والمهن"
+  },
+  {
+    "id": "deir-muna-ready-food-term",
+    "term": "حواضر البيت",
+    "display": "حَوَاضِر البَيْت",
+    "definition": "ما يتيسّر تقديمه من المؤونة والأطعمة الموجودة في البيت، بحسب الرواية عن أوضة المؤونة.",
+    "example": "يُربط اللفظ في الرواية بتقديم ما تيسّر للضيف.",
+    "path": "article-deir-household-muna-room-and-grain.html#section-provisions",
+    "keywords": "المونة الضيافة القمح الخزانة",
+    "category": "ألفاظ الطعام والضيافة"
+  },
+  {
+    "id": "deir-habiyya-term",
+    "term": "الحبيّة",
+    "display": "الحَبِيَّة",
+    "definition": "أكلة تُذكر في روايتين عن طعام ما بعد صلاة العيد في تكيتي الراوي والنقشبنديّ.",
+    "example": "تذكر إحدى الروايتين تقديم الحبيّة في ساحة التكيّة.",
+    "path": "article-deir-habiyya-and-eid-courtyards.html#section-naqshbandi",
+    "keywords": "العيد التكية الراوي النقشبندي",
+    "category": "ألفاظ الطعام والضيافة"
+  },
+  {
+    "id": "deir-qabq-term",
+    "term": "القَبْق",
+    "display": "القَبْق",
+    "definition": "غطاء القدر أو الطنجرة في وصف ألفاظ المحكيّة الديريّة.",
+    "example": "يسجّل مسعود الخلف اللفظ مع معناه في معجم الأواني.",
+    "path": "article-deir-household-lexicon-cookware.html#section-lids",
+    "keywords": "غطاء القدر الطنجرة ألفاظ الأواني",
+    "category": "ألفاظ العمران والبيت"
+  },
+  {
+    "id": "deir-souk-miri-term",
+    "term": "سوق الميري",
+    "display": "سُوق المِيرِي",
+    "definition": "اسم ورد للسوق الحكوميّ ضمن وصف شبكة الأسواق القديمة في الدير.",
+    "example": "تستعمل مقالة تاريخيّة اسم الميري في رواية تأسيس الأسواق.",
+    "path": "article-deir-souk-miri-construction-chronology.html#section-miri",
+    "keywords": "سوق حكومي السوق المقبي",
+    "category": "ألفاظ الحرف والمهن"
   }
 ]

@@ -173,6 +173,61 @@
       "note": "تُحيل البطاقة إلى فهرس المجموعة لدى مكتبة كادبري. تُطلب صورة البطاقات من الجهة الحافظة لتعيين تفاصيل المشهد.",
       "article": "deir-mingana-worship-postcards",
       "period": "modern"
+    },
+    {
+      "id": "deir-clark-market-postcard-memory",
+      "title": "بطاقة السوق في مجموعة بيتر كلارك",
+      "date": "القطعة بلا تاريخ محدّد في الفهرس",
+      "source": "oxford-clark-deir-postcards-items",
+      "place": "covered-market",
+      "kind": "صورة فوتوغرافية",
+      "note": "تُحال البطاقة إلى قيدها في فهرس أكسفورد. السوق في العنوان، ويظلّ الموضع الدقيق قيد التحقيق.",
+      "article": "deir-clark-market-and-serail-postcards",
+      "period": "modern"
+    },
+    {
+      "id": "deir-rashdiyah-water-photo-memory",
+      "title": "جمع الماء عند ضفة الرشديّة",
+      "date": "عشرينيّات القرن العشرين في خانة التاريخ",
+      "source": "wca-rashdiyah-water-carriers",
+      "place": "rashdiyah-riverbank-place",
+      "kind": "صورة فوتوغرافية",
+      "note": "تُعاين الصورة لدى أرشيف مشاعات المياه. تُردّ نسبة الإتاحة إلى متحف دير الزور الفوتوغرافيّ بحسب البطاقة.",
+      "article": "deir-rashdiyah-water-fetching-photographs",
+      "period": "modern"
+    },
+    {
+      "id": "deir-port-firewood-photo-memory",
+      "title": "نقل الحطب عند مرفأ الفرات",
+      "date": "١٩٢٨ في عنوان البطاقة وخانة التاريخ",
+      "source": "wca-deir-firewood-1928",
+      "place": "deir",
+      "kind": "صورة فوتوغرافية",
+      "note": "يُعرض السجلّ لدى الجهة المُتِيحة، وتُحفظ إشارة الوسم إلى ١٩٢٧ في الدراسة.",
+      "article": "deir-firewood-port-1928-photo",
+      "period": "modern"
+    },
+    {
+      "id": "deir-desert-track-1935-memory",
+      "title": "بطاقة منظر الطريق نحو دير الزور",
+      "date": "١٩٣٥ بحسب فهرس الحافظ",
+      "source": "picryl-sla-deir-landscape-045",
+      "place": "deir",
+      "kind": "صورة فوتوغرافية",
+      "note": "نسخة متاحة من بطاقة رقم A-5-05/045. تظهر قرينتان على نسبة الالتقاط في تحقيق الدراسة.",
+      "article": "deir-swiss-archive-desert-track-1935",
+      "period": "modern"
+    },
+    {
+      "id": "deir-courtyard-house-survey-memory",
+      "title": "مداخل دور الشارع العام في التوثيق المعماريّ",
+      "date": "نشر العرض في ٢٢ آذار ٢٠٢٦",
+      "source": "archdaily-deir-heritage-2026-houses",
+      "place": "old-deir",
+      "kind": "صورة فوتوغرافية",
+      "note": "تُعاين الصور لدى الناشر. تُستكمل أسماء الدور وتواريخها بما يظهر من شواهد ميدانيّة مؤرّخة.",
+      "article": "deir-courtyard-houses-photogrammetry",
+      "period": "recent"
     }
   ],
   "testimonies": [
@@ -362,6 +417,60 @@
         }
       ],
       "conclusion": "تمكّن الإحالتان من مقابلة تاريخ الموضع بأسماء من عرفوا التكيّة أو تعلّموا فيها."
+    },
+    {
+      "id": "deir-rashdiyah-water-and-bank",
+      "title": "جلب الماء ومنظر الضفة عند الرشديّة",
+      "type": "بطاقتا صورتين",
+      "items": [
+        {
+          "source": "wca-rashdiyah-water-carriers",
+          "article": "deir-rashdiyah-water-fetching-photographs",
+          "detail": "يصف الناشر عمل جمع الماء عند الضفة."
+        },
+        {
+          "source": "wca-rashdiyah-old-deir-west-bank",
+          "article": "deir-rashdiyah-water-fetching-photographs",
+          "detail": "تصف الصفحة منظر الدير العتيق من الغرب."
+        }
+      ],
+      "conclusion": "تُراجع معالم الضفّة وموضع العدسة في نسخة كلّ صورة."
+    },
+    {
+      "id": "deir-kanama-model-and-khan-name",
+      "title": "خان كنامة بين النموذج وخبر الخان القديم",
+      "type": "عرض معماريّ ورواية محلّيّة",
+      "items": [
+        {
+          "source": "archdaily-deir-2026-kanama-khan",
+          "article": "deir-kanama-khan-courtyard-chronology",
+          "detail": "يقدّم التقرير وصف الحوش ومرحلة تسقيفه."
+        },
+        {
+          "source": "furat-deir-khans-ramadan-2022",
+          "article": "deir-kanama-khan-courtyard-chronology",
+          "detail": "يروي التقرير انتقال ملكيّة خان خلوف إلى عائلة كنامة."
+        }
+      ],
+      "conclusion": "تُطلب مطابقة السجلّ والرسم قبل تأكيد صلة الاسمين."
+    },
+    {
+      "id": "deir-clark-cards-and-glass-plates",
+      "title": "البطاقة المفردة ودفعة الألواح الفوتوغرافيّة",
+      "type": "فهرسان لمجموعتين مصوّرتين",
+      "items": [
+        {
+          "source": "oxford-clark-deir-postcards-items",
+          "article": "deir-clark-market-and-serail-postcards",
+          "detail": "يُعيّن الفهرس رقم بطاقة السوق وعنوانها."
+        },
+        {
+          "source": "drouot-gros-2015-deir-glass-plates",
+          "article": "deir-1921-glass-plate-catalogue",
+          "detail": "يذكر فهرس آخر دير الزور في دفعة من ألواح سنة ١٩٢١."
+        }
+      ],
+      "conclusion": "يُحفظ مجال كلّ عنوان لتيسير طلب الصورة المفردة في موضعها."
     }
   ]
 }

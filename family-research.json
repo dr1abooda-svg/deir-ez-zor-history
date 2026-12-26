@@ -474,5 +474,75 @@
       },
       "profile": "ali-fattouri"
     }
+  ],
+  "family-kanama-khan": [
+    {
+      "id": "reported-khan-ownership",
+      "section": "history",
+      "text": "تذكر رواية الخانات انتقال ملكيّة خان خلوف العبد الحميد إلى عائلة كنامة.",
+      "refs": [
+        "furat-deir-khans-ramadan-2022"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "furat-deir-khans-ramadan-2022",
+            "type": "text",
+            "locator": "فقرة خان خلوف العبد الحميد"
+          }
+        ],
+        "gap": "يحتاج تاريخ انتقال الملكيّة وتعيين العقار إلى الصحيفة العقاريّة التي تحمل الاسم.",
+        "question": "deir-kanama-khalouf-deed"
+      }
+    },
+    {
+      "id": "two-khan-names",
+      "section": "places",
+      "text": "تسمّي المبادرة خان كنامة في الشارع العام، وتذكر رواية الخانات خبر ملكيّة خان خلوف. تحتاج مطابقة الاسمين إلى سند موضعيّ.",
+      "refs": [
+        "dzhl-kanama-rehabilitation-proposal",
+        "furat-deir-khans-ramadan-2022"
+      ],
+      "assessment": {
+        "grade": "unresolved",
+        "witnesses": [
+          {
+            "source": "dzhl-kanama-rehabilitation-proposal",
+            "type": "text",
+            "locator": "تسمية الخان في تعريف المشروع"
+          },
+          {
+            "source": "furat-deir-khans-ramadan-2022",
+            "type": "text",
+            "locator": "فقرة خان خلوف العبد الحميد"
+          }
+        ],
+        "gap": "تُطلب حدود العقارين وسجلٌّ يعيّن الاستعمال التاريخيّ لكلّ اسم.",
+        "question": "deir-kanama-khalouf-deed"
+      }
+    }
+  ],
+  "family-kurban-kleija": [
+    {
+      "id": "shop-name-and-trade",
+      "section": "history",
+      "text": "يرد اسم قربون لمحلّ كليجة في تقرير منشور في ٢٠١٦. وتنسب الرواية بدء العمل إلى سنة ١٩٧٠ وتسمّي موضعين متعاقبين في المدينة.",
+      "refs": [
+        "alkhabar-deir-kleija-2016"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "alkhabar-deir-kleija-2016",
+            "type": "text",
+            "locator": "فقرة محلّ قربون ومواضع العمل"
+          }
+        ],
+        "gap": "تُطلب رخصة أو وثيقة تجاريّة لتعيين الاسم الكامل وتواريخ العمل ومدى صلة الاسم بالأسرة.",
+        "question": "deir-kurban-shop-licences"
+      }
+    }
   ]
 }

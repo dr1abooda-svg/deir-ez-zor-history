@@ -270,5 +270,50 @@
         "place": "rawi-takiyya-place"
       }
     ]
+  },
+  {
+    "id": "family-kanama-khan",
+    "name": "كنامة",
+    "variants": [
+      "آل كنامة",
+      "عائلة كنامة"
+    ],
+    "articles": [
+      "deir-kanama-khan-courtyard-chronology"
+    ],
+    "see": [],
+    "evidence": [
+      {
+        "kind": "record",
+        "source": "furat-deir-khans-ramadan-2022",
+        "info": "يروي خبر الخانات انتقال ملكيّة خان خلوف العبد الحميد إلى عائلة كنامة.",
+        "place": "deir"
+      },
+      {
+        "kind": "note",
+        "source": "dzhl-kanama-rehabilitation-proposal",
+        "info": "تسمّي المبادرة خان كنامة في تعريف توثيق الشارع العامّ.",
+        "place": "kanama-khan-place"
+      }
+    ]
+  },
+  {
+    "id": "family-kurban-kleija",
+    "name": "قربون",
+    "variants": [
+      "محلّ قربون"
+    ],
+    "articles": [
+      "deir-kleija-eid-and-kurban-workshop"
+    ],
+    "see": [],
+    "evidence": [
+      {
+        "kind": "record",
+        "source": "alkhabar-deir-kleija-2016",
+        "info": "يذكر التقرير محلّ قربون لصنع الكليجة في دير الزور ويصف انتقاله لاحقًا.",
+        "place": "deir"
+      }
+    ]
   }
 ]

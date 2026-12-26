@@ -965,5 +965,151 @@
     "axis": "institutions",
     "topic": "تأهيل مباني الأوقاف",
     "iso": "2026-10-28"
+  },
+  {
+    "id": "deir-souk-revaulting-cuinet-1886",
+    "title": "إعادة بناء البزارات وتقبّيتها في وصف كوينه",
+    "date": "١٨٨٦",
+    "sort": 1886,
+    "precision": "year",
+    "source": "cuinet-deir-bazaars-and-waqf",
+    "article": "deir-souk-miri-construction-chronology",
+    "places": [
+      "deir",
+      "covered-market"
+    ],
+    "where": "أسواق دير الزور بحسب الوصف",
+    "description": "يربط كوينه التقبية بإعادة البناء. يبقى تحديد الممرّات مشروطًا بمخطط.",
+    "period": "ottoman",
+    "axis": "economy",
+    "topic": "أشغال السوق"
+  },
+  {
+    "id": "deir-1921-glass-series-event",
+    "title": "سنة مجموعة الألواح التي تذكر دير الزور وموضع Bessire",
+    "date": "١٩٢١ بحسب فهرس المجموعة",
+    "sort": 1921,
+    "precision": "year",
+    "source": "drouot-gros-2015-deir-glass-plates",
+    "article": "deir-1921-glass-plate-catalogue",
+    "places": [
+      "deir",
+      "busayrah"
+    ],
+    "where": "مسار بين حلب والفرات في وصف الجرد",
+    "description": "تخصّ السنة المجموعة كما فُهرست، وتحتاج تواريخ الألواح إلى بطاقاتها.",
+    "period": "modern",
+    "axis": "heritage",
+    "topic": "صورة الفرات"
+  },
+  {
+    "id": "deir-kanama-khan-roof-1960-event",
+    "title": "تسقيف حوش خان كنامة في الوصف المعماريّ",
+    "date": "١٩٦٠",
+    "sort": 1960,
+    "precision": "year",
+    "source": "archdaily-deir-2026-kanama-khan",
+    "article": "deir-kanama-khan-courtyard-chronology",
+    "places": [
+      "deir",
+      "kanama-khan-place"
+    ],
+    "where": "خان كنامة في الشارع العام",
+    "description": "يميّز الوصف سنة التسقيف من سنة قيام الخان.",
+    "period": "modern",
+    "axis": "geography",
+    "topic": "تحوّل عمارة الخان"
+  },
+  {
+    "id": "deir-desert-track-caption-1935-event",
+    "title": "بطاقة منظر الطريق نحو دير الزور",
+    "date": "١٩٣٥ بحسب الحافظ",
+    "sort": 1935,
+    "precision": "year",
+    "source": "nb-swiss-deir-landscape-1935",
+    "article": "deir-swiss-archive-desert-track-1935",
+    "places": [
+      "deir"
+    ],
+    "where": "الطريق إلى دير الزور في وصف البطاقة",
+    "description": "يثبت الفهرس رمز الصورة وسنة الرحلة، وتُراجع النسبة من كتابة البطاقة.",
+    "period": "modern",
+    "axis": "heritage",
+    "topic": "تصوير الطريق"
+  },
+  {
+    "id": "deir-kurban-kleija-documented-2016",
+    "title": "تقرير يصف انتقال محلّ قربون للكليجة",
+    "date": "٢ كانون الأول ٢٠١٦",
+    "sort": 2016.918,
+    "precision": "day",
+    "source": "alkhabar-deir-kleija-2016",
+    "article": "deir-kleija-eid-and-kurban-workshop",
+    "places": [
+      "deir",
+      "rashdiyah"
+    ],
+    "where": "دير الزور وجرمانا في التقرير",
+    "description": "يذكر الخبر موضعَي عمل في الدير قبل انتقال المحلّ إلى جرمانا.",
+    "period": "recent",
+    "axis": "economy",
+    "topic": "حِرف الغذاء",
+    "iso": "2016-12-02"
+  },
+  {
+    "id": "deir-eid-plays-june-2018",
+    "title": "ألعاب العيد في شارع الوادي والقصور في خبر مؤرّخ",
+    "date": "١٧ حزيران ٢٠١٨",
+    "sort": 2018.46,
+    "precision": "day",
+    "source": "enab-deir-eid-2018-print",
+    "article": "deir-habiyya-and-eid-courtyards",
+    "places": [
+      "deir",
+      "qusoor"
+    ],
+    "where": "شارع الوادي وحيّ القصور",
+    "description": "تعيّن التغطية مواضع ألعاب الأطفال في أيام العيد.",
+    "period": "recent",
+    "axis": "heritage",
+    "topic": "مواسم المدينة",
+    "iso": "2018-06-17"
+  },
+  {
+    "id": "deir-ukaz-cleaning-2022-event",
+    "title": "تنظيف سوق عكاظ في خبر الفرات",
+    "date": "٢٠٢٢",
+    "sort": 2022,
+    "precision": "year",
+    "source": "furat-ukaz-cleanup-2022",
+    "article": "deir-ukaz-cloth-market-two-projects",
+    "places": [
+      "deir",
+      "ukaz-souk-place"
+    ],
+    "where": "سوق عكاظ",
+    "description": "يؤرّخ الخبر مرحلة التنظيف وفرز الموادّ ضمن شبكة الأسواق.",
+    "period": "recent",
+    "axis": "economy",
+    "topic": "صيانة السوق"
+  },
+  {
+    "id": "deir-heritage-library-archdaily-2026",
+    "title": "نشر عرض معماريّ عن توثيق الشارع العامّ",
+    "date": "٢٢ آذار ٢٠٢٦",
+    "sort": 2026.222,
+    "precision": "day",
+    "source": "archdaily-deir-heritage-2026-houses",
+    "article": "deir-courtyard-houses-photogrammetry",
+    "places": [
+      "deir",
+      "old-deir"
+    ],
+    "where": "دور الشارع العام في دير الزور",
+    "description": "يسجّل التقرير عرض نماذج من أعمال المبادرة ومواضع التوثيق.",
+    "period": "recent",
+    "axis": "heritage",
+    "topic": "توثيق هندسة البيوت",
+    "iso": "2026-03-22"
   }
 ]
