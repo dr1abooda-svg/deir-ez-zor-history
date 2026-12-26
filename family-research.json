@@ -1004,5 +1004,126 @@
         "question": "deir-shallash-school-graduation-original"
       }
     }
+  ],
+  "family-yafi-deir": [
+    {
+      "id": "deir-photo-and-service",
+      "section": "history",
+      "text": "تضع بطاقة الصورة والترجمة الأسريّة فؤاد اليافي في استئناف دير الزور.",
+      "profile": "fouad-yafi-deir",
+      "refs": [
+        "syrmh-fouad-yafi-family-photo",
+        "yafi-family-fouad-judicial-biography"
+      ],
+      "assessment": {
+        "grade": "corroborated",
+        "witnesses": [
+          {
+            "source": "syrmh-fouad-yafi-family-photo",
+            "type": "catalogue",
+            "locator": "عنوان الصورة والتعليق"
+          },
+          {
+            "source": "yafi-family-fouad-judicial-biography",
+            "type": "text",
+            "locator": "فقرة الوظائف القضائيّة"
+          }
+        ],
+        "gap": "مدة الخدمة تحتاج إلى ضبط قرارَي التعيين والنقل.",
+        "question": "yafi-appointments-and-family-photo-original"
+      }
+    },
+    {
+      "id": "father-and-son",
+      "section": "branches",
+      "text": "تسمّي ترجمة محمّد نزهت القاضي محمّد فؤاد والدًا له، وتدرجه ترجمة فؤاد بين أبنائه.",
+      "profile": "nuzhat-yafi-deir",
+      "refs": [
+        "yafi-family-nuzhat-schooling",
+        "yafi-family-fouad-judicial-biography"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "yafi-family-nuzhat-schooling",
+            "type": "text",
+            "locator": "الفقرة الأولى من السيرة"
+          },
+          {
+            "source": "yafi-family-fouad-judicial-biography",
+            "type": "text",
+            "locator": "سطر الأولاد في الترجمة"
+          }
+        ],
+        "gap": "السيرتان من موقع العائلة نفسه، ويُطلب قيد التعليم أو وثيقة معاصرة مستقلة.",
+        "question": "yafi-appointments-and-family-photo-original"
+      }
+    },
+    {
+      "id": "fatima-bint-rushdi",
+      "section": "branches",
+      "text": "تسمّي ترجمة فؤاد زوجته فاطمة بنت رشدي اليافي.",
+      "profile": "fouad-yafi-deir",
+      "refs": [
+        "yafi-family-fouad-judicial-biography"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "yafi-family-fouad-judicial-biography",
+            "type": "text",
+            "locator": "سطر الزوجة قبل سرد الوظائف"
+          }
+        ],
+        "gap": "تعيينها في الصورة الجماعيّة ينتظر نسخة معنونة.",
+        "question": "yafi-appointments-and-family-photo-original"
+      }
+    }
+  ],
+  "family-jubayn-deir": [
+    {
+      "id": "dair-and-hasakeh",
+      "section": "places",
+      "text": "تضع الترجمة الشيخ حسين في كتابة المحكمة بدير الزور والقضاء الشرعيّ بالحسكة.",
+      "profile": "husayn-jubayn",
+      "refs": [
+        "syrmh-jubayn-judicial-biography"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "syrmh-jubayn-judicial-biography",
+            "type": "text",
+            "locator": "فقرة مذكّرات الراوي وفقرة الانتقال إلى الحسكة"
+          }
+        ],
+        "gap": "ينتظر القيد رقم التعيين المؤرّخ بكلّ محكمة.",
+        "question": "jubayn-court-and-marriage-register"
+      }
+    },
+    {
+      "id": "hadidi-marriage",
+      "section": "branches",
+      "text": "تذكر الترجمة مصاهرة حسين الجبين لأسرة موسى الحاج الحديدي بزواجه من حفيدة موسى.",
+      "profile": "husayn-jubayn",
+      "refs": [
+        "syrmh-jubayn-judicial-biography"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "syrmh-jubayn-judicial-biography",
+            "type": "text",
+            "locator": "فقرة المصاهرة بعد نقل المذكّرات"
+          }
+        ],
+        "gap": "اسم الزوجة وتسلسل صلتها بالجدّ يحتاجان إلى قيد يسمّيهما.",
+        "question": "jubayn-court-and-marriage-register"
+      }
+    }
   ]
 }

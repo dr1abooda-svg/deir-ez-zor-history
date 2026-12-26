@@ -854,5 +854,98 @@
       "webaram-capuchins-deir-station-city-view-1931",
       "khafaji-capuchin-church-deir"
     ]
+  },
+  {
+    "id": "deir-appeals-court",
+    "title": "محكمة استئناف دير الزور",
+    "type": "محكمة استئناف تاريخيّة",
+    "summary": "تظهر في قرار نفقات المحاكم سنة 1926، ويسمّيها جدول صادر شعبة ضمن صفّ الاستئناف.",
+    "places": [
+      "deir"
+    ],
+    "articles": [
+      "deir-court-centres-table-1931",
+      "deir-court-chief-clerk-expenses-1926",
+      "hasakeh-tell-sholeq-sharia-court-1924",
+      "fouad-yafi-deir-appeals-photo-and-service"
+    ],
+    "people": [
+      "fouad-yafi-deir"
+    ],
+    "events": [
+      "deir-appeals-expense-designation-1926"
+    ],
+    "docs": [
+      "sader-court-centres-table-1931",
+      "sader-deir-court-expenses-feb1926",
+      "syrmh-hasakeh-tell-sholeq-court-297"
+    ]
+  },
+  {
+    "id": "mayadin-peace-court",
+    "title": "محكمة صلح الميادين",
+    "type": "محكمة صلح تاريخيّة",
+    "summary": "أُحدثت في أيّار 1925، ثمّ تظهر في الجدول اللاحق ضمن المراكز ذات المحكمة الصلحيّة الواحدة.",
+    "places": [
+      "mayadin"
+    ],
+    "articles": [
+      "mayadin-boukamal-peace-courts-113",
+      "peace-and-sharia-acting-judges-euphrates-1931",
+      "deir-court-centres-table-1931"
+    ],
+    "people": [],
+    "events": [
+      "peace-courts-decree-113-1925"
+    ],
+    "docs": [
+      "sader-boukamal-mayadin-peace-113",
+      "sader-court-centres-table-1931"
+    ]
+  },
+  {
+    "id": "abu-kamal-peace-court",
+    "title": "محكمة صلح البوكمال",
+    "type": "محكمة صلح تاريخيّة",
+    "summary": "أُنشئت بموجب القرار 113 إلى جانب محكمة الميادين، وأسند إليها القرار ما يقع في اختصاصها من الدعاوى القائمة.",
+    "places": [
+      "abu-kamal"
+    ],
+    "articles": [
+      "mayadin-boukamal-peace-courts-113",
+      "peace-and-sharia-acting-judges-euphrates-1931",
+      "deir-court-centres-table-1931"
+    ],
+    "people": [],
+    "events": [
+      "peace-courts-decree-113-1925"
+    ],
+    "docs": [
+      "sader-boukamal-mayadin-peace-113",
+      "sader-court-centres-table-1931"
+    ]
+  },
+  {
+    "id": "hasakeh-tell-sholeq-sharia-court",
+    "title": "المحكمة الشرعيّة لقضاءَي الحسكة وتل شولق",
+    "type": "محكمة شرعيّة تاريخيّة",
+    "summary": "ثبّتها قرار 297 في حزيران 1924 بأثر يبدأ من تشرين الأول 1923 وحدّد ملاكها بثلاث وظائف.",
+    "places": [
+      "hasakeh-city",
+      "deir"
+    ],
+    "articles": [
+      "hasakeh-tell-sholeq-sharia-court-1924",
+      "peace-and-sharia-acting-judges-euphrates-1931",
+      "husayn-jubayn-sharia-clerk-and-judge"
+    ],
+    "people": [],
+    "events": [
+      "hasakeh-sharia-decree-297-1924"
+    ],
+    "docs": [
+      "syrmh-hasakeh-tell-sholeq-court-297",
+      "sader-court-centres-table-1931"
+    ]
   }
 ]

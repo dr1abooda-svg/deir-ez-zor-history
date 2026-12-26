@@ -270,7 +270,31 @@
       "deir-ramadan-shallash-graduation-dates",
       "deir-ramadan-shallash-birth-and-residence",
       "deir-city-school-rehabilitation-plan-september-2026",
-      "deir-busayrah-nursing-section-opening-2026"
+      "deir-busayrah-nursing-section-opening-2026",
+      "deir-town-hall-provisional-government-minutes-1920",
+      "deir-advisory-panel-names-in-minutes-1920",
+      "mayadin-boukamal-peace-courts-113",
+      "deir-court-centres-table-1931",
+      "peace-and-sharia-acting-judges-euphrates-1931",
+      "zor-six-provisional-qada-seats-1925",
+      "hasakeh-tell-sholeq-sharia-court-1924",
+      "deir-court-chief-clerk-expenses-1926",
+      "deir-nahiya-directors-decree-95-1925",
+      "tawfiq-mushawwih-court-clerk-transfer-1941",
+      "deir-civil-register-copying-staff-1944",
+      "deir-government-executive-list-recollections-1920",
+      "yasin-tabbal-committee-attribution-1928",
+      "fouad-yafi-deir-appeals-photo-and-service",
+      "nuzhat-yafi-schooling-during-deir-posting",
+      "yafi-family-photograph-kinship-reading",
+      "husayn-jubayn-sharia-clerk-and-judge",
+      "deir-omer-sevki-aloe-map-and-works-1873",
+      "hilal-zor-districts-and-local-group-labels",
+      "zor-judicial-deputy-khabur-report-attribution-1884",
+      "khabur-headwaters-and-busayrah-confluence-1884",
+      "khabur-33-villages-in-1884-memorandum",
+      "ismail-hakki-zor-memoranda-1884-1892",
+      "zor-water-and-administrative-plans-1892"
     ],
     "questions": [
       "identify-crossings",
@@ -384,7 +408,20 @@
       "zor-tribal-school-1894-mark-sheet-original",
       "deir-shallash-school-graduation-original",
       "deir-ramadan-shallash-birth-original",
-      "deir-september-city-school-plan-completion"
+      "deir-september-city-school-plan-completion",
+      "deir-1920-town-hall-minutes-date",
+      "deir-1920-advisory-panel-names-and-seals",
+      "deir-nahiya-decree-237-original",
+      "deir-court-clerks-nominal-1941",
+      "sulayman-alwais-civil-identity",
+      "deir-government-october-november-1920",
+      "tabbal-furat-issue-1839",
+      "yafi-appointments-and-family-photo-original",
+      "jubayn-court-and-marriage-register",
+      "deir-aloe-map-1873-original",
+      "hilal-zor-folio-and-names",
+      "zor-khabur-1884-original-signature",
+      "khabur-villages-omer-pasha-lists"
     ],
     "area": "city",
     "lat": 35.33117867,
@@ -426,14 +463,16 @@
       "deir-courtyard-houses-photogrammetry",
       "deir-rashdiyah-water-fetching-photographs",
       "deir-souk-miri-construction-chronology",
-      "deir-proverbs-table-and-place-names"
+      "deir-proverbs-table-and-place-names",
+      "deir-omer-sevki-aloe-map-and-works-1873"
     ],
     "questions": [
       "old-city-boundaries",
       "old-deir-demolition-chronology",
       "old-deir-ceramics-registry",
       "old-deir-housing-allocation",
-      "deir-old-house-building-terms-source"
+      "deir-old-house-building-terms-source",
+      "deir-aloe-map-1873-original"
     ],
     "area": "city",
     "lat": null,
@@ -539,12 +578,19 @@
       "bell-busayrah-building-survey",
       "bell-inflated-skins-euphrates",
       "qirqisiya-confluence-yaqut",
-      "deir-busayrah-nursing-section-opening-2026"
+      "deir-busayrah-nursing-section-opening-2026",
+      "hilal-zor-districts-and-local-group-labels",
+      "zor-judicial-deputy-khabur-report-attribution-1884",
+      "khabur-headwaters-and-busayrah-confluence-1884",
+      "khabur-33-villages-in-1884-memorandum",
+      "zor-water-and-administrative-plans-1892"
     ],
     "questions": [
       "bank-toponym",
       "deir-photo-glass-plates-lot-294",
-      "deir-busayrah-nursing-first-enrollment"
+      "deir-busayrah-nursing-first-enrollment",
+      "hilal-zor-folio-and-names",
+      "khabur-villages-omer-pasha-lists"
     ],
     "area": "near"
   },
@@ -756,10 +802,13 @@
       "deir-three-eastern-schools-rehab-2025",
       "deir-may-2026-flood-local-riverbanks",
       "deir-mahkan-ashara-emergency-care-2025",
-      "ashara-and-its-villages-primary-schools-1321"
+      "ashara-and-its-villages-primary-schools-1321",
+      "deir-nahiya-directors-decree-95-1925",
+      "hilal-zor-districts-and-local-group-labels"
     ],
     "questions": [
-      "ashara-village-school-opening-records"
+      "ashara-village-school-opening-records",
+      "hilal-zor-folio-and-names"
     ]
   },
   {
@@ -802,7 +851,14 @@
       "deir-jalal-sayyid-and-constituent-roll-1949",
       "deir-cuinet-school-table-1891",
       "zor-village-school-grouped-and-named-openings",
-      "deir-busayrah-nursing-section-opening-2026"
+      "deir-busayrah-nursing-section-opening-2026",
+      "mayadin-boukamal-peace-courts-113",
+      "deir-court-centres-table-1931",
+      "peace-and-sharia-acting-judges-euphrates-1931",
+      "zor-six-provisional-qada-seats-1925",
+      "deir-nahiya-directors-decree-95-1925",
+      "euphrates-finance-officers-transfer-390",
+      "hilal-zor-districts-and-local-group-labels"
     ],
     "questions": [
       "deir-electricity-original-register",
@@ -814,7 +870,8 @@
       "deir-saib-first-name-and-birth-record",
       "deir-jalal-constituent-election-original",
       "zor-village-schools-1314-named-list",
-      "deir-busayrah-nursing-first-enrollment"
+      "deir-busayrah-nursing-first-enrollment",
+      "first-peace-registers-1925"
     ]
   },
   {
@@ -910,14 +967,24 @@
       "deir-meskene-derzor-forced-deportation-1915",
       "deir-raqqa-flood-2026-people-and-households",
       "deir-raqqa-small-irrigation-pumps-2023",
-      "deir-herams-health-services-2018-and-2024"
+      "deir-herams-health-services-2018-and-2024",
+      "deir-court-centres-table-1931",
+      "peace-and-sharia-acting-judges-euphrates-1931",
+      "zor-six-provisional-qada-seats-1925",
+      "deir-nahiya-directors-decree-95-1925",
+      "tawfiq-mushawwih-court-clerk-transfer-1941",
+      "euphrates-finance-officers-transfer-390",
+      "hilal-zor-districts-and-local-group-labels",
+      "zor-water-and-administrative-plans-1892"
     ],
     "questions": [
       "raqqa-allegiance-order",
       "deir-rail-1974-sections-and-opening",
       "deir-sibat-village-witnesses",
       "deir-kaza-border-marker-1909",
-      "deir-flood-household-scope-2026"
+      "deir-flood-household-scope-2026",
+      "deir-nahiya-decree-237-original",
+      "deir-court-clerks-nominal-1941"
     ]
   },
   {
@@ -1369,7 +1436,14 @@
       "deir-eastern-khans-mayadin-boukamal",
       "deir-mayadin-boukamal-road-segments",
       "deir-sector-five-cultivated-area-2019-2021",
-      "deir-cuinet-school-table-1891"
+      "deir-cuinet-school-table-1891",
+      "mayadin-boukamal-peace-courts-113",
+      "deir-court-centres-table-1931",
+      "peace-and-sharia-acting-judges-euphrates-1931",
+      "zor-six-provisional-qada-seats-1925",
+      "deir-nahiya-directors-decree-95-1925",
+      "deir-civil-register-copying-staff-1944",
+      "euphrates-finance-officers-transfer-390"
     ],
     "questions": [
       "deir-electricity-original-register",
@@ -1377,7 +1451,8 @@
       "labiba-school-and-family-docs",
       "mulla-huwaysh-birth-record",
       "deir-eastern-khan-boundaries",
-      "deir-boukamal-road-segment-record"
+      "deir-boukamal-road-segment-record",
+      "first-peace-registers-1925"
     ],
     "area": "near",
     "lat": 35.0191,
@@ -1910,11 +1985,21 @@
       "deir-hasakeh-khabur-bridge-trade-1926",
       "deir-khabur-two-road-corridors-1980s",
       "deir-herams-health-services-2018-and-2024",
-      "deir-saib-family-name-and-documented-kin"
+      "deir-saib-family-name-and-documented-kin",
+      "deir-court-centres-table-1931",
+      "peace-and-sharia-acting-judges-euphrates-1931",
+      "zor-six-provisional-qada-seats-1925",
+      "hasakeh-tell-sholeq-sharia-court-1924",
+      "husayn-jubayn-sharia-clerk-and-judge",
+      "zor-judicial-deputy-khabur-report-attribution-1884",
+      "khabur-headwaters-and-busayrah-confluence-1884",
+      "zor-water-and-administrative-plans-1892"
     ],
     "questions": [
       "deir-hasakeh-1926-bridge-record",
-      "deir-saib-first-name-and-birth-record"
+      "deir-saib-first-name-and-birth-record",
+      "locate-karo-1925",
+      "jubayn-court-and-marriage-register"
     ]
   },
   {
@@ -2314,7 +2399,8 @@
       "sana-suwar-complex-and-pupil-numbers-october-2026"
     ],
     "articles": [
-      "deir-suwar-school-complex-october-2026"
+      "deir-suwar-school-complex-october-2026",
+      "deir-nahiya-directors-decree-95-1925"
     ],
     "questions": [
       "deir-suwar-class-roster-and-rehabilitation"

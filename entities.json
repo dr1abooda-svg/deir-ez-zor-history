@@ -922,5 +922,109 @@
     "links": [],
     "period": "ottoman",
     "type": "شخص"
+  },
+  {
+    "id": "fouad-yafi-deir",
+    "name": "محمّد فؤاد اليافي",
+    "aliases": [
+      "فؤاد اليافي",
+      "محمّد فؤاد بن محمّد سعيد اليافي"
+    ],
+    "summary": "قاضٍ في استئناف دير الزور في ترجمة الأسرة وبطاقة صورة محليّة.",
+    "relation": "يظهر ملف الأسرة حضوره في المدينة خلال مراحل عمله القضائيّ.",
+    "refs": [
+      "syrmh-fouad-yafi-family-photo",
+      "yafi-family-fouad-judicial-biography",
+      "yafi-family-nuzhat-schooling"
+    ],
+    "places": [
+      "deir"
+    ],
+    "articles": [
+      "fouad-yafi-deir-appeals-photo-and-service",
+      "nuzhat-yafi-schooling-during-deir-posting",
+      "yafi-family-photograph-kinship-reading"
+    ],
+    "events": [],
+    "roles": [
+      {
+        "label": "الاستئناف",
+        "detail": "قاضٍ في الاستئناف بدير الزور بحسب الترجمة وبطاقة الصورة.",
+        "source": "syrmh-fouad-yafi-family-photo"
+      }
+    ],
+    "links": [],
+    "period": "modern",
+    "type": "شخص"
+  },
+  {
+    "id": "nuzhat-yafi-deir",
+    "name": "محمّد نزهت اليافي",
+    "aliases": [
+      "نزهت اليافي",
+      "محمّد نزهت بن محمّد فؤاد اليافي"
+    ],
+    "summary": "ابن القاضي فؤاد اليافي، درس في دير الزور أثناء تنقّل والده بحسب ترجمته.",
+    "relation": "تُسند صلته بالدير إلى مرحلة التعليم المسمّاة في ترجمته.",
+    "refs": [
+      "yafi-family-nuzhat-schooling",
+      "yafi-family-fouad-judicial-biography"
+    ],
+    "places": [
+      "deir"
+    ],
+    "articles": [
+      "fouad-yafi-deir-appeals-photo-and-service",
+      "nuzhat-yafi-schooling-during-deir-posting",
+      "yafi-family-photograph-kinship-reading"
+    ],
+    "events": [],
+    "roles": [
+      {
+        "label": "الدراسة في الدير",
+        "detail": "تذكر ترجمته دير الزور من المدن التي درس فيها.",
+        "source": "yafi-family-nuzhat-schooling"
+      }
+    ],
+    "links": [],
+    "period": "modern",
+    "type": "شخص"
+  },
+  {
+    "id": "husayn-jubayn",
+    "name": "حسين الجبين",
+    "aliases": [
+      "حسين علي أغا الجبين",
+      "الشيخ حسين الجبين"
+    ],
+    "summary": "كاتب المحكمة الشرعيّة في الدير، وقاضٍ شرعيّ في الحسكة بحسب ترجمته المنشورة.",
+    "relation": "تورد سيرته التعلّم والعمل في الدير قبل القضاء في الحسكة.",
+    "refs": [
+      "syrmh-jubayn-judicial-biography",
+      "syrmh-hasakeh-tell-sholeq-court-297"
+    ],
+    "places": [
+      "deir",
+      "hasakeh-city"
+    ],
+    "articles": [
+      "husayn-jubayn-sharia-clerk-and-judge"
+    ],
+    "events": [],
+    "roles": [
+      {
+        "label": "الكتابة الشرعيّة",
+        "detail": "الكاتب الثاني ضمن ترتيب تنقله الترجمة عن مذكّرات أحمد الراوي.",
+        "source": "syrmh-jubayn-judicial-biography"
+      },
+      {
+        "label": "القضاء الشرعيّ",
+        "detail": "قاضٍ في الحسكة بحسب خبر الانتقال في الترجمة.",
+        "source": "syrmh-jubayn-judicial-biography"
+      }
+    ],
+    "links": [],
+    "period": "modern",
+    "type": "شخص"
   }
 ]

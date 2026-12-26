@@ -1749,5 +1749,184 @@
     "period": "ottoman",
     "axis": "institutions",
     "iso": "1894-08-14"
+  },
+  {
+    "id": "hasakeh-sharia-decree-297-1924",
+    "title": "تثبيت المحكمة الشرعيّة لقضاءَي الحسكة وتل شولق",
+    "date": "١٧ حزيران ١٩٢٤",
+    "sort": 1924.459,
+    "precision": "day",
+    "source": "syrmh-hasakeh-tell-sholeq-court-297",
+    "article": "hasakeh-tell-sholeq-sharia-court-1924",
+    "places": [
+      "hasakeh-city",
+      "deir"
+    ],
+    "where": "الحسكة وتل شولق",
+    "description": "صدر قرار إنشاء المحكمة وأعاد مفعوله إلى أول تشرين الأول ١٩٢٣.",
+    "topic": "القضاء الشرعيّ",
+    "period": "modern",
+    "axis": "institutions",
+    "iso": "1924-06-17"
+  },
+  {
+    "id": "peace-courts-decree-113-1925",
+    "title": "قرار تأسيس محكمتَي صلح الميادين والبوكمال",
+    "date": "١٣ أيّار ١٩٢٥",
+    "sort": 1925.3616,
+    "precision": "day",
+    "source": "sader-boukamal-mayadin-peace-113",
+    "article": "mayadin-boukamal-peace-courts-113",
+    "places": [
+      "deir",
+      "mayadin",
+      "abu-kamal"
+    ],
+    "where": "الميادين والبوكمال",
+    "description": "أُحدثت محكمة في كلّ قضاء، وحدّد القرار طريق نقل الدعاوى القائمة من الدير.",
+    "topic": "محاكم الصلح",
+    "period": "modern",
+    "axis": "institutions",
+    "iso": "1925-05-13"
+  },
+  {
+    "id": "zor-qada-decree-signed-1925",
+    "title": "توقيع قرار الأقضية الستّة للواء دير الزور",
+    "date": "٢١ تمّوز ١٩٢٥",
+    "sort": 1925.5507,
+    "precision": "day",
+    "source": "sader-zor-six-qadas-p83",
+    "article": "zor-six-provisional-qada-seats-1925",
+    "places": [
+      "deir",
+      "mayadin",
+      "abu-kamal",
+      "hasakeh-city",
+      "raqqa"
+    ],
+    "where": "لواء دير الزور",
+    "description": "حدد القرار ستة مراكز مؤقّتة للأقضية، وصدّق عليه المفوّض السامي بعد يومين.",
+    "topic": "التقسيمات الإداريّة",
+    "period": "modern",
+    "axis": "geography",
+    "iso": "1925-07-21"
+  },
+  {
+    "id": "zor-nahiya-directors-1925",
+    "title": "قرار تعيين مديري النواحي في لواء دير الزور",
+    "date": "٢٤ تشرين الأوّل ١٩٢٥",
+    "sort": 1925.811,
+    "precision": "day",
+    "source": "syrmh-zor-nahiya-appointments-95",
+    "article": "deir-nahiya-directors-decree-95-1925",
+    "places": [
+      "deir",
+      "al-suwar-town",
+      "mayadin",
+      "abu-kamal",
+      "raqqa",
+      "ashara-terqa"
+    ],
+    "where": "لواء دير الزور",
+    "description": "سرد قرار الداخليّة وظائف المديرين ومراكز النواحي بعد تنظيم الأقضية.",
+    "topic": "النواحي",
+    "period": "modern",
+    "axis": "institutions",
+    "iso": "1925-10-24"
+  },
+  {
+    "id": "deir-appeals-expense-designation-1926",
+    "title": "تكليف رأس كتّاب استئناف الدير بنفقات المحاكم",
+    "date": "٢٧ شباط ١٩٢٦",
+    "sort": 1926.1562,
+    "precision": "day",
+    "source": "sader-deir-court-expenses-feb1926",
+    "article": "deir-court-chief-clerk-expenses-1926",
+    "places": [
+      "deir"
+    ],
+    "where": "دير الزور",
+    "description": "أدرجه القرار الوزاريّ في المعتمدين على قبض السلفات اللازمة لنفقات المحاكم.",
+    "topic": "المحاسبة القضائيّة",
+    "period": "modern",
+    "axis": "institutions",
+    "iso": "1926-02-27"
+  },
+  {
+    "id": "deir-raqqa-clerk-transfer-1941",
+    "title": "قرار نقل توفيق المشوّح إلى كتابة صلح الدير",
+    "date": "٢١ كانون الأوّل ١٩٤١",
+    "sort": 1941.9699,
+    "precision": "day",
+    "source": "khafaji-mayadin-official-postings-1939-1946",
+    "article": "tawfiq-mushawwih-court-clerk-transfer-1941",
+    "places": [
+      "deir",
+      "raqqa"
+    ],
+    "where": "الرقة ودير الزور",
+    "description": "أسند النقل إلى القرار ١٣١، وتُحقّق بعده مباشرة الكاتب العمل.",
+    "topic": "كتّاب المحاكم",
+    "period": "modern",
+    "axis": "people",
+    "iso": "1941-12-21"
+  },
+  {
+    "id": "euphrates-finance-transfer-decision-1945",
+    "title": "نقل مأموري الواردات بين البوكمال والميادين والرقة",
+    "date": "٢٢ كانون الأوّل ١٩٤٥",
+    "sort": 1945.9726,
+    "precision": "day",
+    "source": "khafaji-mayadin-official-postings-1939-1946",
+    "article": "euphrates-finance-officers-transfer-390",
+    "places": [
+      "abu-kamal",
+      "mayadin",
+      "raqqa"
+    ],
+    "where": "ماليّة الفرات",
+    "description": "جمع القرار ثلاثة انتقالات بين مأموريّات الواردات في مدن الفرات.",
+    "topic": "مأموريّات الواردات",
+    "period": "modern",
+    "axis": "economy",
+    "iso": "1945-12-22"
+  },
+  {
+    "id": "zor-niyabet-khabur-memorandum-1884",
+    "title": "ورود لائحة نيابة الزور في الخابور وجبل عبد العزيز",
+    "date": "٢٠ آذار ١٨٨٤",
+    "sort": 1884.2158,
+    "precision": "day",
+    "source": "bostan-1884-zor-judicial-deputy-attribution",
+    "article": "zor-judicial-deputy-khabur-report-attribution-1884",
+    "places": [
+      "deir",
+      "busayrah",
+      "hasakeh-city"
+    ],
+    "where": "الخابور وجبل عبد العزيز",
+    "description": "يحمل نصّ اللائحة اسم النيابة وتاريخ ٢١ جمادى الأولى ١٣٠١هـ.",
+    "topic": "لوائح الزور",
+    "period": "ottoman",
+    "axis": "institutions",
+    "iso": "1884-03-20"
+  },
+  {
+    "id": "zor-ismail-hakki-memorandum-1892",
+    "title": "لائحة إسماعيل حقّي في إعمار الزور",
+    "date": "٢ آب ١٨٩٢",
+    "sort": 1892.5847,
+    "precision": "day",
+    "source": "bostan-1892-ismail-memorandum-archive",
+    "article": "ismail-hakki-zor-memoranda-1884-1892",
+    "places": [
+      "deir"
+    ],
+    "where": "سنجق الزور",
+    "description": "أرّخ بستان اللائحة في ٨ محرّم ١٣١٠هـ وأورد مرجع حفظها في أوراق يلدز.",
+    "topic": "لوائح الزور",
+    "period": "ottoman",
+    "axis": "institutions",
+    "iso": "1892-08-02"
   }
 ]

@@ -632,5 +632,69 @@
         "place": "deir"
       }
     ]
+  },
+  {
+    "id": "family-yafi-deir",
+    "name": "اليافي",
+    "variants": [
+      "آل اليافي",
+      "فؤاد اليافي",
+      "محمّد نزهت اليافي"
+    ],
+    "entryType": "family",
+    "articles": [
+      "fouad-yafi-deir-appeals-photo-and-service",
+      "nuzhat-yafi-schooling-during-deir-posting",
+      "yafi-family-photograph-kinship-reading"
+    ],
+    "see": [],
+    "evidence": [
+      {
+        "kind": "record",
+        "source": "syrmh-fouad-yafi-family-photo",
+        "info": "بطاقة صورة القاضي محمّد فؤاد وأسرته في الدير.",
+        "place": "deir"
+      },
+      {
+        "kind": "kin",
+        "source": "yafi-family-nuzhat-schooling",
+        "info": "محمّد نزهت ابن القاضي محمّد فؤاد، وتذكر ترجمته دراسته في الدير.",
+        "place": "deir"
+      },
+      {
+        "kind": "kin",
+        "source": "yafi-family-fouad-judicial-biography",
+        "info": "فاطمة بنت رشدي اليافي زوجة القاضي بحسب ترجمته المنشورة.",
+        "place": "deir"
+      }
+    ]
+  },
+  {
+    "id": "family-jubayn-deir",
+    "name": "الجبين",
+    "variants": [
+      "آل الجبين",
+      "حسين الجبين",
+      "حسين علي أغا الجبين"
+    ],
+    "entryType": "family",
+    "articles": [
+      "husayn-jubayn-sharia-clerk-and-judge"
+    ],
+    "see": [],
+    "evidence": [
+      {
+        "kind": "record",
+        "source": "syrmh-jubayn-judicial-biography",
+        "info": "تذكر ترجمة حسين الجبين نشأته في دير الزور وعمله فيها بالكتابة ثمّ القضاء في الحسكة.",
+        "place": "deir"
+      },
+      {
+        "kind": "kin",
+        "source": "syrmh-jubayn-judicial-biography",
+        "info": "تنسب ترجمة حسين الجبين إليه زواجًا من حفيدة موسى الحاج الحديدي.",
+        "place": "deir"
+      }
+    ]
   }
 ]
