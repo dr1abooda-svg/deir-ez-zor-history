@@ -822,6 +822,7 @@ page("articles.html", "الموسوعة", "مقالات أرشيف دير الز
     <label>الفترة<select id="search-period"><option value="">كل الفترات</option>${periods.map(period => `<option value="${period.id}">${html(period.name)}</option>`).join("")}</select></label>
     <label>المكان<select id="search-place"><option value="">جميع الأماكن</option>${places.map(place => `<option value="${place.id}">${html(place.name)}</option>`).join("")}</select></label>
     <label>الدفعة<select id="search-batch"><option value="">كل الدفعات</option>${program.filter(b=>articles.some(a=>a.batch===b.batch)).map(b=>`<option value="${b.batch}">${number(b.batch)}</option>`).join("")}</select></label>
+    <label>إصدار الدراسة<select id="search-edition"><option value="">كل الإصدارات</option>${releases.filter(r => r.count).map(r => `<option value="${r.edition}">${number(r.edition)}</option>`).join("")}</select></label>
     <label>درجة الثبوت<select id="search-grade"><option value="">كل الدرجات</option>${Object.entries(reportGrades).map(([id,label])=>`<option value="${id}">${label}</option>`).join("")}</select></label>
       <label>المحور<select id="search-axis"><option value="">كل المحاور</option>${axes.map(axis => `<option value="${axis.id}">${html(axis.title)}</option>`).join("")}</select></label>
     <label>المطابقة<select id="search-mode"><option value="">بالاسم وصِيَغه</option><option value="exact">العبارة الحرفية</option></select></label>
@@ -872,6 +873,18 @@ page("glossary.html", "معجم أرشيف دير الزور", "ألفاظ ال�
 
 page("program.html", "برنامج الدراسات", "ثلاثون دفعة لتوثيق دير الزور وأهلها وعمرانها.", `
   ${heading("برنامج الدراسات", "يُعدّ كلّ معرّف لدراسة واحدة. تُحسب دراسة التأسيس ضمن دفعتها، وتُفهرس البطاقات والوثائق على حدة.")}
+  <section class="reading" id="first-round"><h2>الجولة الموسوعيّة الأولى</h2>
+    <p>تبدأ الجولة بالعشر المنشورة في التأسيس، وتهدف إلى ٢٥٠ دراسة في عشرة محاور. يبيّن الجدول العدد المنشور حتى نهاية كلّ إصدار مع الهدف المقرّر له.</p>
+    <div class="table-wrap" tabindex="0" role="region" aria-label="تقدّم الجولة الموسوعيّة"><table>
+    <caption>الدراسات التراكميّة في الإصدارات ٦–١٥</caption><thead><tr><th scope="col">الإصدار</th><th scope="col">المستهدف</th><th scope="col">المنشور</th></tr></thead>
+    <tbody>${[10, 30, 55, 80, 110, 140, 170, 200, 225, 250].map((target, index) => {
+      const edition = 6 + index;
+      const current = releases.some(r => r.edition === edition);
+      const published = current ? number(articles.filter(a => a.edition <= edition).length) : "قيد البحث";
+      return `<tr><th scope="row">${current ? `<a href="releases.html#edition-${edition}">${number(edition)}</a>` : number(edition)}</th><td>${number(target)}</td><td>${published}</td></tr>`;
+    }).join("")}</tbody></table></div><p><a href="topics.html">تغطية المحاور العشرة</a></p>
+  </section>
+  <h2>برنامج التوسّع في ثلاثين دفعة</h2>
   <p>${number(articles.length)} دراسة من ${number(program.reduce((n,b) => n+b.target,0))} مستهدفة. <a href="topics.html">تقدّم المحاور العشرة</a></p>
   <div class="axis-grid">${program.map(batch => {
     const done = articles.filter(a => a.batch === batch.batch).length;
@@ -946,8 +959,9 @@ page("releases.html", "سجل الإصدارات", "تغييرات الموسو�
   ${heading("سجل الإصدارات", "بدأ العمل بخمس دراسات تأسيسية. تحسب الدراسة مرة واحدة عند اكتمالها، وتُفهرس بطاقات المصادر والأماكن على حدة.")}
   <article class="reading">${[...releases].reverse().map(r => `<section id="edition-${r.edition}">
     <h2>الإصدار ${number(r.edition)}</h2><p>${html(r.notes)}</p>
-    ${r.count ? `<p>الملفات المكتملة في الدفعة · ${number(r.count)}</p>` : `<p><a href="families.html">تصفح صفحات العائلات</a></p>`}
-    <ul>${articles.filter(a => a.edition === r.edition).map(a => `<li><a href="${articlePath(a.id)}">${html(a.title)}</a></li>`).join("")}</ul>
+    ${r.edition === 6 ? '<p><a href="program.html#first-round">تقدّم الجولة الموسوعيّة الأولى</a></p>' : ""}
+    ${r.count ? `<p>الدراسات الجديدة · ${number(r.count)}</p>
+    <ul>${articles.filter(a => a.edition === r.edition).map(a => `<li><a href="${articlePath(a.id)}">${html(a.title)}</a></li>`).join("")}</ul>` : ""}
     </section>`).join("")}</article>`);
 
 for (const article of articles) {
@@ -1086,6 +1100,7 @@ for (const record of searchRecords) {
   const study = articles.find(article => record.path === articlePath(article.id));
   if (study) {
     record.batch = study.batch;
+    record.edition = study.edition;
     record.grades = [...new Set(study.sections.map(section => section.grade))];
   } else if (record.path.startsWith("question-")) {
     record.grades = ["unresolved"];
