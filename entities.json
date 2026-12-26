@@ -294,9 +294,13 @@
       "abd-al-qadir-ayyash-law-and-city",
       "ayyash-voice-of-euphrates-chronology",
       "ayyash-home-museum-and-deir-museums",
-      "ayyash-ana-wa-al-furat-catalogue"
+      "ayyash-ana-wa-al-furat-catalogue",
+      "deir-cultural-house-1944",
+      "deir-antiquities-society-1958"
     ],
-    "events": [],
+    "events": [
+      "deir-cultural-house-formation-1944-event"
+    ],
     "roles": [
       {
         "label": "محامٍ وعضو مجلس بلدي",
@@ -527,7 +531,8 @@
     ],
     "articles": [
       "labiba-dakhil-teaching-and-mayadin",
-      "deir-dar-al-muallimat-1955-1957"
+      "deir-dar-al-muallimat-1955-1957",
+      "deir-arab-women-association-1959-1960"
     ],
     "events": [
       "labiba-deir-teachers-honor-1959",
@@ -672,6 +677,75 @@
     ],
     "links": [],
     "period": "recent",
+    "type": "شخص"
+  },
+  {
+    "id": "muhsina-ayyash",
+    "name": "محسنة عيّاش",
+    "aliases": [
+      "محسنة العيّاش"
+    ],
+    "summary": "مربّية عاملة في مؤسّسات الرعاية والعمل الأهليّ في دير الزور. يؤرّخ تقديم شهادتها حياتها بين ١٩٣٥ و٢٠٠٠.",
+    "relation": "ترد أدوارها في جمعية العاديّات ودار المسنّين وجمعية المرأة العربيّة في شهادتين منشورتين.",
+    "refs": [
+      "aztag-muhsina-ayyash",
+      "ssnp-muhsina-ayyash-social-centres"
+    ],
+    "places": [
+      "deir"
+    ],
+    "articles": [
+      "deir-muhsina-ayyash-charity-centres",
+      "deir-antiquities-society-1958",
+      "deir-arab-women-association-1959-1960"
+    ],
+    "events": [],
+    "roles": [
+      {
+        "label": "عمل جمعيّة العاديّات",
+        "detail": "تذكر بطاقة الشهادة نيابتها لرئيس الجمعيّة بدير الزور.",
+        "source": "aztag-muhsina-ayyash"
+      },
+      {
+        "label": "الرعاية والتعليم الأهليّ",
+        "detail": "تذكر المادّة التذكاريّة دار الحنان وحضانة جيل الهلال في وصف عملها.",
+        "source": "ssnp-muhsina-ayyash-social-centres"
+      }
+    ],
+    "links": [],
+    "period": "modern",
+    "type": "شخص"
+  },
+  {
+    "id": "ali-fattouri",
+    "name": "علي الفتوري",
+    "aliases": [
+      "أبو حسين",
+      "علي الفيّتوري"
+    ],
+    "summary": "مؤذّن في تكيّة أحمد الراوي في دير الزور. تصف ترجمتُه تلقي القراءة والتجويد بالسماع.",
+    "relation": "يرد اسمه في دراسة التكيّة وفي شهادة تاريخيّة عن القائمين على عملها.",
+    "refs": [
+      "khafaji-ali-fattouri-rawi",
+      "furat-rawi-takiyya-2026"
+    ],
+    "places": [
+      "deir",
+      "rawi-takiyya-place"
+    ],
+    "articles": [
+      "deir-rawi-takiyya-teaching-and-foundation"
+    ],
+    "events": [],
+    "roles": [
+      {
+        "label": "الأذان والتعلّم في التكيّة",
+        "detail": "تذكر الترجمة تعلّمه من عبد الوهاب الراوي وقيامه بوظيفة المؤذّن.",
+        "source": "khafaji-ali-fattouri-rawi"
+      }
+    ],
+    "links": [],
+    "period": "modern",
     "type": "شخص"
   }
 ]

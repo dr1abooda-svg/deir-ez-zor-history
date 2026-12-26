@@ -105,7 +105,37 @@
       "arfi-euphrates-club-lecture-1931",
       "etab-hreib-visual-art-and-euphrates",
       "ayyash-hajj-name-in-family-biographies",
-      "qamar-abboud-in-ayyash-family-sources"
+      "qamar-abboud-in-ayyash-family-sources",
+      "ghazzi-deir-schools-and-teacher-counts",
+      "deir-ottoman-girls-school-and-crafts-school",
+      "deir-capuchin-jesus-king-chronology",
+      "deir-rawi-takiyya-teaching-and-foundation",
+      "deir-syriac-catholic-permit-1891",
+      "deir-syriac-school-licensing-dossiers",
+      "deir-syriac-catholic-delegation-1887",
+      "deir-hamidi-mosque-dated-witnesses",
+      "deir-mingana-worship-postcards",
+      "deir-hamidi-annex-rehabilitation-2026",
+      "deir-umari-hazaa-and-waqf-shops",
+      "deir-central-garden-mosque-project-2026",
+      "deir-armenian-holy-martyrs-memorial",
+      "deir-armenian-president-memorial-visit-2010",
+      "deir-syriac-orthodox-liturgy-2018",
+      "deir-preparatory-school-in-government-works-1929",
+      "deir-furat-university-law-2006",
+      "deir-furat-university-regional-colleges-2025",
+      "deir-school-operations-habitat-2015",
+      "deir-hinaidi-school-rehab-2020",
+      "deir-tabni-school-rehab-2022",
+      "deir-three-eastern-schools-rehab-2025",
+      "deir-three-schools-maintenance-2026",
+      "deir-cultural-house-1944",
+      "deir-antiquities-society-1958",
+      "deir-arab-women-association-1959-1960",
+      "deir-muhsina-ayyash-charity-centres",
+      "deir-ikha-charity-in-newspaper-1934",
+      "deir-red-crescent-local-structure-2024",
+      "deir-cultural-club-founding-accounts"
     ],
     "questions": [
       "identify-crossings",
@@ -135,7 +165,17 @@
       "deir-market-trades-shop-records",
       "ayyash-sawt-periodical-issues",
       "deir-secondary-1910-1929-file",
-      "mulla-huwaysh-birth-record"
+      "mulla-huwaysh-birth-record",
+      "deir-syriac-nd72-archive-id",
+      "deir-hamidi-building-dates",
+      "deir-umari-waqf-register",
+      "deir-fattouri-family-records",
+      "deir-armenian-memorial-construction-file",
+      "deir-twenties-school-reopening-files",
+      "deir-takaya-built-neighborhood-captions",
+      "deir-cultural-house-closing-file",
+      "deir-arab-women-association-registration",
+      "deir-cultural-club-organizational-file"
     ],
     "area": "city",
     "lat": 35.33117867,
@@ -468,7 +508,8 @@
     "articles": [
       "terqa-tablets-and-layers",
       "cuinet-zor-district-table",
-      "deir-rural-electrification-1970s"
+      "deir-rural-electrification-1970s",
+      "deir-three-eastern-schools-rehab-2025"
     ],
     "questions": []
   },
@@ -496,7 +537,8 @@
       "deir-baghdad-rail-prospect",
       "deir-rural-electrification-1970s",
       "deir-parliamentary-representation-1932",
-      "mulla-huwaysh-court-and-teaching"
+      "mulla-huwaysh-court-and-teaching",
+      "ghazzi-deir-schools-and-teacher-counts"
     ],
     "questions": [
       "deir-electricity-original-register"
@@ -577,7 +619,10 @@
       "ibn-hawqal-raqqa-qirqisiya-route",
       "raqqa-between-zor-and-haleb",
       "syria-rail-latakia-qamishli-plan-1966",
-      "deir-rail-escwa-1974"
+      "deir-rail-escwa-1974",
+      "ghazzi-deir-schools-and-teacher-counts",
+      "deir-furat-university-law-2006",
+      "deir-furat-university-regional-colleges-2025"
     ],
     "questions": [
       "raqqa-allegiance-order",
@@ -625,11 +670,22 @@
     "articles": [
       "rashdiyah-upper-and-lower",
       "rashdiyah-river-landing-local-witness",
-      "deir-furat-school-building-chronology"
+      "deir-furat-school-building-chronology",
+      "deir-ottoman-girls-school-and-crafts-school",
+      "deir-capuchin-jesus-king-chronology",
+      "deir-syriac-catholic-permit-1891",
+      "deir-hamidi-mosque-dated-witnesses",
+      "deir-hamidi-annex-rehabilitation-2026",
+      "deir-armenian-holy-martyrs-memorial",
+      "deir-armenian-president-memorial-visit-2010",
+      "deir-syriac-orthodox-liturgy-2018",
+      "deir-preparatory-school-in-government-works-1929",
+      "deir-school-operations-habitat-2015"
     ],
     "questions": [
       "old-deir-landing-coordinate",
-      "deir-secondary-1910-1929-file"
+      "deir-secondary-1910-1929-file",
+      "deir-syriac-nd72-archive-id"
     ],
     "area": "city",
     "lat": 35.33728,
@@ -886,9 +942,14 @@
     "articles": [
       "takaya-street-urban-rehabilitation",
       "mashtal-park-memory-and-use",
-      "deir-takaya-industry-sewer-2026"
+      "deir-takaya-industry-sewer-2026",
+      "deir-rawi-takiyya-teaching-and-foundation",
+      "deir-mingana-worship-postcards"
     ],
-    "questions": [],
+    "questions": [
+      "deir-rawi-waqf-and-care-records",
+      "deir-takaya-built-neighborhood-captions"
+    ],
     "area": "city",
     "lat": null,
     "lon": null,
@@ -938,7 +999,8 @@
     "articles": [
       "deir-habitat-municipal-boundary-2006",
       "deir-habitat-2010-population-baseline",
-      "deir-habitat-displacement-2015"
+      "deir-habitat-displacement-2015",
+      "deir-school-operations-habitat-2015"
     ],
     "questions": [
       "deir-census-urban-series-boundaries"
@@ -994,7 +1056,9 @@
       "deir-parliamentary-representation-1932",
       "abd-al-samad-futaih-public-work",
       "labiba-dakhil-teaching-and-mayadin",
-      "mulla-huwaysh-court-and-teaching"
+      "mulla-huwaysh-court-and-teaching",
+      "ghazzi-deir-schools-and-teacher-counts",
+      "deir-three-eastern-schools-rehab-2025"
     ],
     "questions": [
       "deir-electricity-original-register",
@@ -1073,10 +1137,14 @@
       "un-deir-neighborhood-map1"
     ],
     "articles": [
-      "deir-klash-family-and-neighborhood-workshops"
+      "deir-klash-family-and-neighborhood-workshops",
+      "deir-rawi-takiyya-teaching-and-foundation",
+      "deir-mingana-worship-postcards"
     ],
     "questions": [
-      "almahmoud-shoemakers-workshop-record"
+      "almahmoud-shoemakers-workshop-record",
+      "deir-rawi-waqf-and-care-records",
+      "deir-takaya-built-neighborhood-captions"
     ],
     "area": "city",
     "lat": 35.33398,
@@ -1151,14 +1219,191 @@
     ],
     "articles": [
       "labiba-dakhil-teaching-and-mayadin",
-      "deir-furat-school-building-chronology"
+      "deir-furat-school-building-chronology",
+      "deir-preparatory-school-in-government-works-1929"
     ],
     "questions": [
-      "deir-secondary-1910-1929-file"
+      "deir-secondary-1910-1929-file",
+      "deir-twenties-school-reopening-files"
     ],
     "area": "city",
     "lat": null,
     "lon": null,
     "reference": null
+  },
+  {
+    "id": "hamidi-mosque-place",
+    "name": "جامع الحميدي",
+    "aliases": [
+      "الجامع الحميديّ",
+      "الجامع الحميدي الكبير"
+    ],
+    "kind": "جامع",
+    "description": "يتصل بالرشديّة والشارع العام في الشواهد. وتفرد أخبار التأهيل قيودًا للمحيط ولغرف التدريس الملحقة.",
+    "precision": "وصف موضع في الحي. تُقابل الخرائط القديمة بحدود الوقف الحديثة.",
+    "area": "city",
+    "lat": null,
+    "lon": null,
+    "reference": null,
+    "sources": [
+      "syrmh-syriac-catholic-deir-1891",
+      "bham-mingana-deir-worship-postcards",
+      "furat-hamidi-teaching-annex-2026"
+    ],
+    "articles": [
+      "deir-hamidi-mosque-dated-witnesses",
+      "deir-mingana-worship-postcards",
+      "deir-hamidi-annex-rehabilitation-2026"
+    ],
+    "questions": [
+      "deir-hamidi-building-dates"
+    ]
+  },
+  {
+    "id": "umari-hazaa-place",
+    "name": "جامع العمري في الهزّاع",
+    "aliases": [
+      "الجامع العمريّ",
+      "جامع الهزاع"
+    ],
+    "kind": "جامع",
+    "description": "يربط تقريرٌ منشور الجامع بالهزّاع ويصف متاجر في جواره ينسب دخلها إلى الوقف.",
+    "precision": "تعيين في الحي بحسب التقرير. تُطلب حدود العقار والسجلّ الوقفيّ.",
+    "area": "city",
+    "lat": null,
+    "lon": null,
+    "reference": null,
+    "sources": [
+      "sana-deir-umari-mosque-2026"
+    ],
+    "articles": [
+      "deir-umari-hazaa-and-waqf-shops"
+    ],
+    "questions": [
+      "deir-umari-waqf-register"
+    ]
+  },
+  {
+    "id": "rawi-takiyya-place",
+    "name": "تكيّة أحمد الراوي",
+    "aliases": [
+      "التكيّة الرفاعيّة",
+      "تكية السيد أحمد الراوي"
+    ],
+    "kind": "تكيّة",
+    "description": "تضع رواية تاريخيّة التكيّة في الشيخ ياسين. ويفهرس أرشيف منغنا بطاقة تجمع ضريح أحمد الراوي ومدفن الشيخ ياسين.",
+    "precision": "الحيّ معيّن في الرواية. حدود الموقع في وقت التقاط البطاقة تحتاج إلى مخطّط.",
+    "area": "city",
+    "lat": null,
+    "lon": null,
+    "reference": null,
+    "sources": [
+      "furat-rawi-takiyya-2026",
+      "bham-mingana-deir-worship-postcards"
+    ],
+    "articles": [
+      "deir-rawi-takiyya-teaching-and-foundation",
+      "deir-mingana-worship-postcards"
+    ],
+    "questions": [
+      "deir-rawi-waqf-and-care-records",
+      "deir-fattouri-family-records"
+    ]
+  },
+  {
+    "id": "armenian-holy-martyrs-place",
+    "name": "مقام الشهداء الأرمن",
+    "aliases": [
+      "كنيسة الشهداء الأرمن",
+      "مجمّع الشهداء الأرمن"
+    ],
+    "kind": "كنيسة ومقام",
+    "description": "يصف مجلس الكنائس العالمي في دير الزور مقامًا وكنيسة ومتحفًا ومرافق للزوّار. وتؤرّخ الرئاسة الأرمنيّة زيارة المدينة في آذار ٢٠١٠.",
+    "precision": "مدينة دير الزور. تُطلب وثيقة المبنى لتعيين حدود المجمّع التاريخيّ.",
+    "area": "city",
+    "lat": null,
+    "lon": null,
+    "reference": null,
+    "sources": [
+      "wcc-deir-holy-martyrs-2014",
+      "zaman-deir-armenian-memorial-history",
+      "armenia-president-deir-2010"
+    ],
+    "articles": [
+      "deir-armenian-holy-martyrs-memorial",
+      "deir-armenian-president-memorial-visit-2010"
+    ],
+    "questions": [
+      "deir-armenian-memorial-construction-file"
+    ]
+  },
+  {
+    "id": "deir-syriac-orthodox-mary-place",
+    "name": "كنيسة السيّدة العذراء للسريان الأرثوذكس",
+    "aliases": [
+      "كنيسة السريان الأرثوذكس",
+      "كنيسة السيّدة العذراء"
+    ],
+    "kind": "كنيسة",
+    "description": "يضع خبر شباط ٢٠١٨ الكنيسة في شارع سينما فؤاد ويؤرّخ إقامة قدّاس فيها.",
+    "precision": "موضع وصفيّ بالشارع كما في الخبر.",
+    "area": "city",
+    "lat": null,
+    "lon": null,
+    "reference": null,
+    "sources": [
+      "afp-deir-syriac-liturgy-2018",
+      "northpress-deir-churches-after-conflict"
+    ],
+    "articles": [
+      "deir-syriac-orthodox-liturgy-2018"
+    ],
+    "questions": []
+  },
+  {
+    "id": "tabni-school-place",
+    "name": "مدرسة التبني",
+    "aliases": [
+      "مدرسة التبنّي",
+      "Al-Tabni School"
+    ],
+    "kind": "مدرسة",
+    "description": "يوثّق تقرير اليونيسف أعمال تأهيل ثلاثة مبانٍ مدرسيّة في التبني حتى كانون الأول ٢٠٢٢.",
+    "precision": "مستوى البلدة بحسب تقرير التأهيل. يُطلب سجلّ المدرسة لتعيين عقارها.",
+    "area": "far",
+    "lat": null,
+    "lon": null,
+    "reference": null,
+    "sources": [
+      "unicef-tabni-school-rehab-2023"
+    ],
+    "articles": [
+      "deir-tabni-school-rehab-2022"
+    ],
+    "questions": []
+  },
+  {
+    "id": "furat-university-seat-place",
+    "name": "مقرّ جامعة الفرات في دير الزور",
+    "aliases": [
+      "جامعة الفرات",
+      "Al-Furat University"
+    ],
+    "kind": "جامعة",
+    "description": "يعيّن قانون الإحداث دير الزور مقرًّا للجامعة، وتشمل شبكتها كليات في محافظات أخرى.",
+    "precision": "تعيين قانونيّ على مستوى المدينة. تُفهرس مباني الكليات على حدة عند توافر سجلاتها.",
+    "area": "city",
+    "lat": null,
+    "lon": null,
+    "reference": null,
+    "sources": [
+      "deir-university-law-33-2006",
+      "sana-furat-university-council-2025"
+    ],
+    "articles": [
+      "deir-furat-university-law-2006",
+      "deir-furat-university-regional-colleges-2025"
+    ],
+    "questions": []
   }
 ]

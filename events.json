@@ -764,5 +764,206 @@
     "axis": "heritage",
     "topic": "طبعات كتب الفرات",
     "until": 1965
+  },
+  {
+    "id": "deir-syriac-permit-recorded-1891",
+    "title": "قيد مشروع للسريان الكاثوليك في الرشديّة",
+    "date": "٢١ محرّم ١٣٠٩هـ، ١٨٩١م",
+    "sort": 1891,
+    "precision": "year",
+    "source": "syrmh-syriac-catholic-deir-1891",
+    "article": "deir-syriac-catholic-permit-1891",
+    "places": [
+      "deir",
+      "rashdiyah"
+    ],
+    "where": "الرشديّة، قرب الحميدي بحسب الخلاصة",
+    "description": "يسمّي القيد المنقول الخوري يعقوب ومرافق المشروع ويظلّ أصل الوثيقة قيد الطلب.",
+    "period": "ottoman",
+    "axis": "institutions",
+    "topic": "تراخيص دور العبادة والتعليم"
+  },
+  {
+    "id": "deir-preparatory-works-1929",
+    "title": "مدرسة التجهيز في بيان الأشغال",
+    "date": "١٩٢٩",
+    "sort": 1929,
+    "precision": "year",
+    "source": "deir-works-1928-1931-excerpts",
+    "article": "deir-preparatory-school-in-government-works-1929",
+    "places": [
+      "deir",
+      "furat-secondary-place"
+    ],
+    "where": "مدينة دير الزور",
+    "description": "يورد مقتطف عن أعمال الحكومة مشروع مدرسة التجهيز في عداد أشغال السنة.",
+    "period": "modern",
+    "axis": "institutions",
+    "topic": "العمران المدرسيّ"
+  },
+  {
+    "id": "deir-ikha-press-1934",
+    "title": "ذكر الإخاء الخيريّة في خبر صحفيّ",
+    "date": "٢١ تشرين الأول ١٩٣٤",
+    "sort": 1934.804,
+    "precision": "day",
+    "source": "syrmh-deir-ikha-1934",
+    "article": "deir-ikha-charity-in-newspaper-1934",
+    "places": [
+      "deir"
+    ],
+    "where": "خبر عن دير الزور في صحيفة تصدر في القدس",
+    "description": "تعيّن البطاقة الناقلة العدد ١٤٤٩ من صحيفة الجامعة العربيّة.",
+    "period": "modern",
+    "axis": "institutions",
+    "topic": "الجمعيّات في الصحافة",
+    "iso": "1934-10-21"
+  },
+  {
+    "id": "deir-cultural-house-formation-1944-event",
+    "title": "قيام البيت الثقافيّ",
+    "date": "١٩٤٤",
+    "sort": 1944,
+    "precision": "year",
+    "source": "arab-ency-abd-al-qadir-ayyash",
+    "article": "deir-cultural-house-1944",
+    "places": [
+      "deir"
+    ],
+    "where": "مدينة دير الزور",
+    "description": "تؤرّخ ترجمة عبد القادر عيّاش إحداث البيت الثقافي في تلك السنة.",
+    "period": "modern",
+    "axis": "institutions",
+    "topic": "العمل الثقافيّ"
+  },
+  {
+    "id": "deir-armenian-memorial-inauguration-1991",
+    "title": "تدشين مقام الشهداء الأرمن بحسب الرواية المنشورة",
+    "date": "١٩٩١",
+    "sort": 1991,
+    "precision": "year",
+    "source": "zaman-deir-armenian-memorial-history",
+    "article": "deir-armenian-holy-martyrs-memorial",
+    "places": [
+      "deir",
+      "armenian-holy-martyrs-place"
+    ],
+    "where": "مجمّع الشهداء الأرمن",
+    "description": "تضع الرواية التدشين بعد سنة وضع حجر الأساس، ويبقى برنامج التدشين قيد الطلب.",
+    "period": "modern",
+    "axis": "institutions",
+    "topic": "عمارة المقام"
+  },
+  {
+    "id": "deir-furat-university-law-2006-event",
+    "title": "إحداث جامعة الفرات بالقانون ٣٣",
+    "date": "١ تموز ٢٠٠٦",
+    "sort": 2006.496,
+    "precision": "day",
+    "source": "deir-university-law-33-2006",
+    "article": "deir-furat-university-law-2006",
+    "places": [
+      "deir",
+      "furat-university-seat-place"
+    ],
+    "where": "مقرّ الجامعة في دير الزور",
+    "description": "يحدّد القانون المقرّ والكليات المؤسّسة وأحكام انتقال الملاك.",
+    "period": "modern",
+    "axis": "institutions",
+    "topic": "التعليم الجامعيّ",
+    "iso": "2006-07-01"
+  },
+  {
+    "id": "deir-armenian-presidential-address-2010",
+    "title": "خطاب رئيس أرمينيا في دير الزور",
+    "date": "٢٤ آذار ٢٠١٠",
+    "sort": 2010.225,
+    "precision": "day",
+    "source": "armenia-president-deir-2010",
+    "article": "deir-armenian-president-memorial-visit-2010",
+    "places": [
+      "deir",
+      "armenian-holy-martyrs-place"
+    ],
+    "where": "دير الزور",
+    "description": "تنشر الرئاسة الأرمنيّة الخطاب مؤرّخًا من محطة دير الزور.",
+    "period": "modern",
+    "axis": "institutions",
+    "topic": "الزيارات التذكاريّة",
+    "iso": "2010-03-24"
+  },
+  {
+    "id": "deir-syriac-orthodox-service-2018-event",
+    "title": "قدّاس كنيسة السيّدة العذراء للسريان الأرثوذكس",
+    "date": "٣ شباط ٢٠١٨",
+    "sort": 2018.091,
+    "precision": "day",
+    "source": "afp-deir-syriac-liturgy-2018",
+    "article": "deir-syriac-orthodox-liturgy-2018",
+    "places": [
+      "deir",
+      "deir-syriac-orthodox-mary-place"
+    ],
+    "where": "كنيسة السيّدة العذراء في شارع سينما فؤاد",
+    "description": "يوثّق الخبر صلاةً أُقيمت في الكنيسة في اليوم المعيّن.",
+    "period": "recent",
+    "axis": "institutions",
+    "topic": "العبادة وعودة الاستعمال",
+    "iso": "2018-02-03"
+  },
+  {
+    "id": "deir-tabni-school-completion-2022",
+    "title": "اكتمال تأهيل مدرسة التبني",
+    "date": "كانون الأول ٢٠٢٢",
+    "sort": 2022.95,
+    "precision": "month",
+    "source": "unicef-tabni-school-rehab-2023",
+    "article": "deir-tabni-school-rehab-2022",
+    "places": [
+      "tabni-school-place"
+    ],
+    "where": "التبني، محافظة دير الزور",
+    "description": "يؤرّخ تقرير اليونيسف اكتمال العمل في كانون الأول.",
+    "period": "recent",
+    "axis": "institutions",
+    "topic": "العمران المدرسيّ"
+  },
+  {
+    "id": "deir-eastern-schools-announcement-2025",
+    "title": "إعلان اكتمال أعمال ثلاث مدارس في الريف الشرقيّ",
+    "date": "١٩ آب ٢٠٢٥",
+    "sort": 2025.633,
+    "precision": "day",
+    "source": "alikhbariah-deir-three-schools-east-2025",
+    "article": "deir-three-eastern-schools-rehab-2025",
+    "places": [
+      "ashara-terqa",
+      "mayadin"
+    ],
+    "where": "صبيخان ومجمّعا العشارة والميادين",
+    "description": "تسمّي التغطية المدارس الثلاث وتورد صفوفها وسعتها المقدّرة.",
+    "period": "recent",
+    "axis": "institutions",
+    "topic": "العمران المدرسيّ",
+    "iso": "2025-08-19"
+  },
+  {
+    "id": "deir-hamidi-annex-work-2026-event",
+    "title": "خبر بدء تأهيل غرف التدريس في جامع الحميدي",
+    "date": "٢٨ تشرين الأول ٢٠٢٦",
+    "sort": 2026.822,
+    "precision": "day",
+    "source": "furat-hamidi-teaching-annex-2026",
+    "article": "deir-hamidi-annex-rehabilitation-2026",
+    "places": [
+      "deir",
+      "hamidi-mosque-place"
+    ],
+    "where": "غرف ملحقة بجامع الحميدي",
+    "description": "يصف الخبر بدء الأعمال وغرضها التعليميّ.",
+    "period": "recent",
+    "axis": "institutions",
+    "topic": "تأهيل مباني الأوقاف",
+    "iso": "2026-10-28"
   }
 ]

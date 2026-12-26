@@ -162,6 +162,17 @@
       "note": "تُقرأ بطاقة الصورة عند ناشرها مع سيرة المربّية ودلالة المسرح المدرسيّ في ذاكرة أجيال الدير.",
       "article": "labiba-dakhil-teaching-and-mayadin",
       "period": "modern"
+    },
+    {
+      "id": "deir-mingana-worship-image-index",
+      "title": "بطاقات منغنا لدور العبادة في الدير",
+      "date": "أوائل القرن العشرين، ترجيح المفهرس",
+      "source": "bham-mingana-deir-worship-postcards",
+      "place": "hamidi-mosque-place",
+      "kind": "صورة فوتوغرافية",
+      "note": "تُحيل البطاقة إلى فهرس المجموعة لدى مكتبة كادبري. تُطلب صورة البطاقات من الجهة الحافظة لتعيين تفاصيل المشهد.",
+      "article": "deir-mingana-worship-postcards",
+      "period": "modern"
     }
   ],
   "testimonies": [
@@ -315,6 +326,42 @@
         }
       ],
       "conclusion": "يفيد الجمع بين الصفحتين في تأريخ نشاط النادي ومتابعة نشره في مدينة أخرى."
+    },
+    {
+      "id": "deir-armenian-memorial-two-views",
+      "title": "مقام الشهداء بين رواية البناء ووصف المجمّع",
+      "type": "رواية منشورة ووصف مؤسّسيّ",
+      "items": [
+        {
+          "source": "zaman-deir-armenian-memorial-history",
+          "article": "deir-armenian-holy-martyrs-memorial",
+          "detail": "تميّز الرواية حجر الأساس من تدشين المجمّع."
+        },
+        {
+          "source": "wcc-deir-holy-martyrs-2014",
+          "article": "deir-armenian-holy-martyrs-memorial",
+          "detail": "تُسمّي الرسالة الكنيسة والمتحف ومرافق الزوار."
+        }
+      ],
+      "conclusion": "يؤرّخ كلّ شاهد جانبًا من تاريخ المكان. ويتطلّب تاريخ المعروضات جردًا مؤرّخًا."
+    },
+    {
+      "id": "deir-rawi-catalogue-and-teaching",
+      "title": "التكيّة بين بطاقة المكان ورواية التعلّم",
+      "type": "فهرس بطاقة بريديّة وترجمة محلّيّة",
+      "items": [
+        {
+          "source": "bham-mingana-deir-worship-postcards",
+          "article": "deir-mingana-worship-postcards",
+          "detail": "يضع الفهرس ضريح الراوي ومدفن الشيخ ياسين في وصف بطاقة."
+        },
+        {
+          "source": "khafaji-ali-fattouri-rawi",
+          "article": "deir-rawi-takiyya-teaching-and-foundation",
+          "detail": "تسمّي الترجمة معلّمًا ومتعلّمًا في التكيّة."
+        }
+      ],
+      "conclusion": "تمكّن الإحالتان من مقابلة تاريخ الموضع بأسماء من عرفوا التكيّة أو تعلّموا فيها."
     }
   ]
 }

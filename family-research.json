@@ -403,5 +403,76 @@
         "question": "labiba-school-and-family-docs"
       }
     }
+  ],
+  "family-rawi": [
+    {
+      "id": "ahmad-in-postcard-index",
+      "section": "history",
+      "text": "يُذكر اسم أحمد الراوي في وصف أرشيفي لبطاقة بريديّة تُظهر، بحسب الفهرس، ضريحًا له ومدفن الشيخ ياسين.",
+      "refs": [
+        "bham-mingana-deir-worship-postcards"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "bham-mingana-deir-worship-postcards",
+            "type": "catalogue",
+            "locator": "القيد DA66/2/4/7"
+          }
+        ],
+        "gap": "تُطلب صورة البطاقة لتعيين زمن استعمال الاسم وموضع الضريح.",
+        "question": "deir-rawi-waqf-and-care-records"
+      }
+    },
+    {
+      "id": "ahmad-and-abdel-wahab",
+      "section": "branches",
+      "text": "تعرّف رواية التكيّة عبد الوهاب بأنه نجل مؤسّسها أحمد الراوي، ثم تذكر تعاقبهما في رعايتها.",
+      "refs": [
+        "furat-rawi-takiyya-2026"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "furat-rawi-takiyya-2026",
+            "type": "text",
+            "locator": "فقرة تعاقب الرعاية"
+          }
+        ],
+        "gap": "تُطلب وثيقة عائليّة أو وقفيّة تسمّي طرفَي الصلة وتؤرّخها.",
+        "question": "deir-rawi-waqf-and-care-records"
+      }
+    }
+  ],
+  "family-fattouri": [
+    {
+      "id": "ali-at-rawi-takiyya",
+      "section": "history",
+      "text": "تُسمّي ترجمة علي الفتوري وتقرير التكيّة دوره في تكيّة الراوي بدير الزور، وتصفه الروايتان مؤذّنًا فيها.",
+      "refs": [
+        "khafaji-ali-fattouri-rawi",
+        "furat-rawi-takiyya-2026"
+      ],
+      "assessment": {
+        "grade": "corroborated",
+        "witnesses": [
+          {
+            "source": "khafaji-ali-fattouri-rawi",
+            "type": "text",
+            "locator": "قسم السيرة والعمل في التكيّة"
+          },
+          {
+            "source": "furat-rawi-takiyya-2026",
+            "type": "text",
+            "locator": "فقرة المؤذّن علي الفتوري"
+          }
+        ],
+        "gap": "يحتاج تاريخ الالتحاق إلى سجلّ إداريّ أو شهادة مؤرّخة.",
+        "question": "deir-fattouri-family-records"
+      },
+      "profile": "ali-fattouri"
+    }
   ]
 }

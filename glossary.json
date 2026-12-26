@@ -288,5 +288,45 @@
     "path": "article-deir-dar-al-muallimat-1955-1957.html#section-stages",
     "keywords": "تعليم البنات لبيبة الدخيل تدريب المعلمات",
     "category": "ألفاظ المهن والتعليم"
+  },
+  {
+    "id": "deir-rushdiyye-term",
+    "term": "الرشديّة",
+    "display": "الرُّشْدِيَّة",
+    "definition": "درجة من التعليم المدرسيّ العثمانيّ تظهر في وصف المكاتب والمعارف. وتحمل محلة في دير الزور الاسم أيضًا.",
+    "example": "تُقرأ التسمية في سياق المدرسة عندما تُذكر مع صفوفها، وفي سياق الحيّ حين تُذكر في وصف الموقع.",
+    "path": "article-deir-ottoman-girls-school-and-crafts-school.html#section-girls",
+    "keywords": "مكتب عثماني مدرسة الرشدية محلة تعليم",
+    "category": "ألفاظ المهن والتعليم"
+  },
+  {
+    "id": "deir-preparatory-school-term",
+    "term": "مدرسة التجهيز",
+    "display": "مَدْرَسَةُ التَّجْهِيز",
+    "definition": "اسم مدرسيّ يرد في بيان أعمال الحكومة في أواخر العشرينيات.",
+    "example": "أثبت مقتطف الأشغال مدرسة تجهيز في دير الزور لسنة ١٩٢٩.",
+    "path": "article-deir-preparatory-school-in-government-works-1929.html#section-year",
+    "keywords": "التجهيز ثانوية الفرات المكتب السلطاني",
+    "category": "ألفاظ المهن والتعليم"
+  },
+  {
+    "id": "deir-takiyya-term",
+    "term": "التكيّة",
+    "display": "التَّكِيَّة",
+    "definition": "مؤسسة دينيّة يُعرف استعمالها في دير الزور من شواهد كلّ موضع. تذكر الأخبار الصلاة والتلقين ومجالس الذكر عند الراوي.",
+    "example": "تجمع روايتا التكيّة بين وظائف التعبّد والتعلّم.",
+    "path": "article-deir-rawi-takiyya-teaching-and-foundation.html#section-lessons",
+    "keywords": "الشيخ ياسين الراوي الذكر التلقين",
+    "category": "ألفاظ المؤسّسات"
+  },
+  {
+    "id": "deir-waqf-shops-term",
+    "term": "محالّ الوقف",
+    "display": "مَحَالُّ الوَقْف",
+    "definition": "محالّ تجاريّة يُنسب ريعها لجهة وقفيّة أو لغرض معيّن، وتُعيّن تفاصيلها من القيد الوقفيّ.",
+    "example": "يذكر تقرير الجامع العمريّ محالًّا يصل دخلها بالجامع.",
+    "path": "article-deir-umari-hazaa-and-waqf-shops.html#section-shops",
+    "keywords": "العمري الهزاع الأوقاف ريع المحلات",
+    "category": "ألفاظ المؤسّسات"
   }
 ]

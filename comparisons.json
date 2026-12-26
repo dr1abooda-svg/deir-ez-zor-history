@@ -393,5 +393,80 @@
       "finding": "الطبع في دمشق سنة ١٩٣٤ ضمن مجلد لمحاضرتين."
     },
     "synthesis": "يحفظ كل تاريخ مع وظيفته في تعيين الدليل."
+  },
+  {
+    "id": "deir-syriac-two-license-contexts",
+    "title": "قيد الرشديّة وملفّات التراخيص في سنجق الزور",
+    "question": "أين يلتقي قيد ١٨٩١ مع ملفات ١٨٩٢–١٨٩٦؟",
+    "left": {
+      "source": "syrmh-syriac-catholic-deir-1891",
+      "finding": "تسمّي الخلاصة الرشديّة والخوري يعقوب والمرافق الثلاثة."
+    },
+    "right": {
+      "source": "yildiz-syriac-school-licenses-zor",
+      "finding": "تتناول الدراسة مذكّرتين يظهر الزور في نطاقهما."
+    },
+    "synthesis": "يُطلب المعرّف الأصليّ لقيد الرشديّة ونصّ كلّ مذكّرة لمطابقة الأسماء والتواريخ.",
+    "followup": "deir-syriac-nd72-archive-id"
+  },
+  {
+    "id": "deir-hamidi-1891-and-building-date",
+    "title": "الحميديّ في خلاصة الترخيص والملفّ العمرانيّ",
+    "question": "كيف تتصل تسمية الجوار بتاريخ البناء؟",
+    "left": {
+      "source": "syrmh-syriac-catholic-deir-1891",
+      "finding": "تسمّي الخلاصة الجامع في وصف جوار مشروع."
+    },
+    "right": {
+      "source": "harmoon-deir-rashdiyah",
+      "finding": "يَرِد تأريخ بناء الجامع في ملحق ملفّ المدينة."
+    },
+    "synthesis": "يتوقّف الترجيح على أصل القيد ووثيقة بناء تعيّن المرحلة التي يحمل تاريخها.",
+    "followup": "deir-hamidi-building-dates"
+  },
+  {
+    "id": "deir-preparatory-works-and-school-tradition",
+    "title": "بيان أشغال التجهيز ورواية المكتب السلطانيّ",
+    "question": "هل تصف الروايتان مرحلتين في تاريخ البناء المدرسيّ نفسه؟",
+    "left": {
+      "source": "deir-works-1928-1931-excerpts",
+      "finding": "يذكر المقتطف مدرسة التجهيز ضمن أشغال ١٩٢٩."
+    },
+    "right": {
+      "source": "khafaji-furat-secondary-2019",
+      "finding": "تظهر رواية المكتب السلطاني وتاريخٌ أقدم."
+    },
+    "synthesis": "تحفظ القراءتان الاسم والسنة والمرحلة المذكورة، وتطلبان الرسم الهندسيّ للمقابلة.",
+    "followup": "deir-twenties-school-reopening-files"
+  },
+  {
+    "id": "deir-women-1959-and-1960",
+    "title": "تاريخا قيام جمعيّة المرأة العربيّة",
+    "question": "هل تتصل كلّ سنة بمحضر أو طور إداريّ مستقلّ؟",
+    "left": {
+      "source": "kalam-rasas-labiba-2015",
+      "finding": "تضع الترجمة القيام في ١٩٥٩."
+    },
+    "right": {
+      "source": "khafaji-labiba-honor-1959",
+      "finding": "تورد الترجمة تأسيسًا في ١٩٦٠."
+    },
+    "synthesis": "يبقى الربط بين تاريخي المبادرة والإشهار معلقًا إلى ظهور وثيقة تسمّي الإجراء.",
+    "followup": "deir-arab-women-association-registration"
+  },
+  {
+    "id": "deir-cultural-house-closure-two-years",
+    "title": "روايتا إغلاق البيت الثقافيّ",
+    "question": "أيّ سنة يعضدها سجلّ البيت أو إعلانه؟",
+    "left": {
+      "source": "hurriya-ayyash-house-and-society",
+      "finding": "تضع المقالة الإغلاق في ١٩٤٨."
+    },
+    "right": {
+      "source": "syrmh-ayyash-bio-2019",
+      "finding": "تضع البطاقة الإغلاق في ١٩٤٩."
+    },
+    "synthesis": "يُطلب إعلان أخير أو قرار إغلاق لتفسير الفرق بين الروايتين.",
+    "followup": "deir-cultural-house-closing-file"
   }
 ]

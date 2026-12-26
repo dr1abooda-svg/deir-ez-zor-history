@@ -223,19 +223,244 @@
     "articles": [
       "deir-furat-school-building-chronology",
       "labiba-dakhil-teaching-and-mayadin",
-      "said-arfi-weaving-schools-and-academy"
+      "said-arfi-weaving-schools-and-academy",
+      "deir-preparatory-school-in-government-works-1929"
     ],
     "people": [
       "labiba-husni-dakhil",
       "muhammad-said-arfi"
     ],
     "events": [
-      "labiba-deir-teachers-honor-1959"
+      "labiba-deir-teachers-honor-1959",
+      "deir-preparatory-works-1929"
     ],
     "docs": [
       "comesyria-furat-secondary-identification",
       "khafaji-furat-secondary-2019",
-      "khafaji-labiba-honor-1959"
+      "khafaji-labiba-honor-1959",
+      "deir-works-1928-1931-excerpts",
+      "syria-government-works-1931-catalogue"
+    ]
+  },
+  {
+    "id": "hamidi-mosque-institution",
+    "title": "جامع الحميديّ وملحقاته",
+    "type": "جامع ووقف",
+    "summary": "تُقرأ تسمية الجامع في الجوار التاريخيّ، وتؤرّخ التقارير الحديثة عملًا في محيطه وآخر في ملحق التدريس.",
+    "places": [
+      "hamidi-mosque-place",
+      "rashdiyah"
+    ],
+    "articles": [
+      "deir-hamidi-mosque-dated-witnesses",
+      "deir-hamidi-annex-rehabilitation-2026",
+      "deir-mingana-worship-postcards"
+    ],
+    "people": [],
+    "events": [
+      "deir-hamidi-annex-work-2026-event"
+    ],
+    "docs": [
+      "bham-mingana-deir-worship-postcards",
+      "furat-hamidi-teaching-annex-2026"
+    ]
+  },
+  {
+    "id": "rawi-takiyya-institution",
+    "title": "تكيّة أحمد الراوي",
+    "type": "تكيّة",
+    "summary": "يعرض القيد رواية التشييد والرعاية، وتُفهرس الوظيفة التعليميّة بما ترويه ترجمة علي الفتوري.",
+    "places": [
+      "rawi-takiyya-place",
+      "sheikh-yasin"
+    ],
+    "articles": [
+      "deir-rawi-takiyya-teaching-and-foundation",
+      "deir-mingana-worship-postcards"
+    ],
+    "people": [
+      "ali-fattouri"
+    ],
+    "events": [],
+    "docs": [
+      "furat-rawi-takiyya-2026",
+      "khafaji-ali-fattouri-rawi",
+      "bham-mingana-deir-worship-postcards"
+    ]
+  },
+  {
+    "id": "armenian-memorial-institution",
+    "title": "مجمّع الشهداء الأرمن",
+    "type": "كنيسة ومتحف ومقام",
+    "summary": "يصف مجلس الكنائس العالمي وحدات المجمّع، وتُقابل شهادته برواية التدشين وبرنامج الزيارة الذي تصفه التغطية.",
+    "places": [
+      "armenian-holy-martyrs-place"
+    ],
+    "articles": [
+      "deir-armenian-holy-martyrs-memorial",
+      "deir-armenian-president-memorial-visit-2010"
+    ],
+    "people": [],
+    "events": [
+      "deir-armenian-memorial-inauguration-1991",
+      "deir-armenian-presidential-address-2010"
+    ],
+    "docs": [
+      "wcc-deir-holy-martyrs-2014",
+      "zaman-deir-armenian-memorial-history",
+      "armenia-president-deir-2010"
+    ]
+  },
+  {
+    "id": "syriac-orthodox-mary-institution",
+    "title": "كنيسة السيّدة العذراء للسريان الأرثوذكس",
+    "type": "كنيسة",
+    "summary": "تعيّن الأخبار الكنيسة والشارع وتؤرّخ مناسبة استئناف صلاة في شباط ٢٠١٨.",
+    "places": [
+      "deir-syriac-orthodox-mary-place"
+    ],
+    "articles": [
+      "deir-syriac-orthodox-liturgy-2018"
+    ],
+    "people": [],
+    "events": [
+      "deir-syriac-orthodox-service-2018-event"
+    ],
+    "docs": [
+      "afp-deir-syriac-liturgy-2018",
+      "northpress-deir-churches-after-conflict"
+    ]
+  },
+  {
+    "id": "furat-university-institution",
+    "title": "جامعة الفرات",
+    "type": "جامعة",
+    "summary": "أُحدثت بالقانون ٣٣ لسنة ٢٠٠٦، وتؤرّخ تقاريرها اللاحقة تنظيم أعمال الكليات وتوزّعها الجغرافي.",
+    "places": [
+      "furat-university-seat-place",
+      "raqqa"
+    ],
+    "articles": [
+      "deir-furat-university-law-2006",
+      "deir-furat-university-regional-colleges-2025"
+    ],
+    "people": [],
+    "events": [
+      "deir-furat-university-law-2006-event"
+    ],
+    "docs": [
+      "deir-university-law-33-2006",
+      "sana-furat-university-council-2025",
+      "uni-sy-furat-campus-distribution"
+    ]
+  },
+  {
+    "id": "tabni-school-institution",
+    "title": "مدرسة التبني",
+    "type": "مدرسة",
+    "summary": "تصف اليونيسف صفوف المدرسة ومراحل إعادة تأهيل مبانيها في النصف الثاني من ٢٠٢٢.",
+    "places": [
+      "tabni-school-place"
+    ],
+    "articles": [
+      "deir-tabni-school-rehab-2022"
+    ],
+    "people": [],
+    "events": [
+      "deir-tabni-school-completion-2022"
+    ],
+    "docs": [
+      "unicef-tabni-school-rehab-2023"
+    ]
+  },
+  {
+    "id": "deir-cultural-house-institution",
+    "title": "البيت الثقافيّ في دير الزور",
+    "type": "بيت ثقافيّ",
+    "summary": "تصل التراجم قيام البيت بعبد القادر عيّاش في ١٩٤٤، وتختلف في سنة إغلاقه.",
+    "places": [
+      "deir"
+    ],
+    "articles": [
+      "deir-cultural-house-1944",
+      "ayyash-voice-of-euphrates-chronology"
+    ],
+    "people": [
+      "abd-al-qadir-ayyash"
+    ],
+    "events": [
+      "deir-cultural-house-formation-1944-event"
+    ],
+    "docs": [
+      "arab-ency-abd-al-qadir-ayyash",
+      "hurriya-ayyash-house-and-society",
+      "syrmh-ayyash-bio-2019"
+    ]
+  },
+  {
+    "id": "deir-antiquities-society-institution",
+    "title": "جمعيّة العاديّات في دير الزور",
+    "type": "جمعيّة تراثيّة",
+    "summary": "تفهرس الجمعية بتاريخ ١٩٥٨، وتجمع بطاقتها أخبار عمل عبد القادر عيّاش ومحسنة عيّاش.",
+    "places": [
+      "deir"
+    ],
+    "articles": [
+      "deir-antiquities-society-1958",
+      "deir-muhsina-ayyash-charity-centres"
+    ],
+    "people": [
+      "abd-al-qadir-ayyash",
+      "muhsina-ayyash"
+    ],
+    "events": [],
+    "docs": [
+      "discover-syria-deir-antiquities-1958",
+      "hurriya-ayyash-house-and-society",
+      "aztag-muhsina-ayyash"
+    ]
+  },
+  {
+    "id": "deir-arab-women-institution",
+    "title": "جمعيّة المرأة العربيّة في دير الزور",
+    "type": "جمعيّة أهليّة",
+    "summary": "يظهر اسم الجمعيّة في ترجمة لبيبة الدخيل متصلًا بالتعليم الأهليّ ورعاية الطفولة، وترد لها سنتا تأسيس في الروايتين.",
+    "places": [
+      "deir"
+    ],
+    "articles": [
+      "deir-arab-women-association-1959-1960",
+      "deir-muhsina-ayyash-charity-centres"
+    ],
+    "people": [
+      "labiba-husni-dakhil",
+      "muhsina-ayyash"
+    ],
+    "events": [],
+    "docs": [
+      "kalam-rasas-labiba-2015",
+      "khafaji-labiba-honor-1959",
+      "ssnp-muhsina-ayyash-social-centres"
+    ]
+  },
+  {
+    "id": "deir-red-crescent-institution",
+    "title": "الهلال الأحمر العربي السوري في دير الزور",
+    "type": "جمعيّة إنسانيّة",
+    "summary": "يفرد تقرير ٢٠٢٤ للفرع صفًّا في وصف البنية التنظيميّة. ويجري البحث في الشواهد الأقدم لتأريخ عمله المحليّ.",
+    "places": [
+      "deir"
+    ],
+    "articles": [
+      "deir-red-crescent-local-structure-2024",
+      "deir-muhsina-ayyash-charity-centres"
+    ],
+    "people": [],
+    "events": [],
+    "docs": [
+      "ifrc-sarc-2024-national-history",
+      "ifrc-sarc-2024-deir-structure",
+      "ssnp-muhsina-ayyash-social-centres"
     ]
   }
 ]

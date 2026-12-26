@@ -213,5 +213,62 @@
         "place": "deir"
       }
     ]
+  },
+  {
+    "id": "family-rawi",
+    "name": "الراوي",
+    "variants": [
+      "آل الراوي",
+      "أحمد الراوي",
+      "عبد الوهاب الراوي"
+    ],
+    "articles": [
+      "deir-rawi-takiyya-teaching-and-foundation",
+      "deir-mingana-worship-postcards"
+    ],
+    "see": [],
+    "evidence": [
+      {
+        "kind": "record",
+        "source": "bham-mingana-deir-worship-postcards",
+        "info": "يذكر فهرس منغنا ضريح أحمد الراوي في وصف بطاقة تجمعه بمدفن الشيخ ياسين.",
+        "place": "rawi-takiyya-place"
+      },
+      {
+        "kind": "kin",
+        "source": "furat-rawi-takiyya-2026",
+        "info": "تسمّي الرواية عبد الوهاب نجل مؤسّس التكيّة أحمد الراوي.",
+        "place": "rawi-takiyya-place"
+      }
+    ]
+  },
+  {
+    "id": "family-fattouri",
+    "name": "الفتوري",
+    "variants": [
+      "علي الفتوري",
+      "أبو حسين"
+    ],
+    "lookupForms": [
+      "الفيتوري"
+    ],
+    "articles": [
+      "deir-rawi-takiyya-teaching-and-foundation"
+    ],
+    "see": [],
+    "evidence": [
+      {
+        "kind": "record",
+        "source": "khafaji-ali-fattouri-rawi",
+        "info": "تذكر الترجمة عمل علي الفتوري وتعلّمه في تكيّة الراوي.",
+        "place": "rawi-takiyya-place"
+      },
+      {
+        "kind": "record",
+        "source": "furat-rawi-takiyya-2026",
+        "info": "يذكر التقرير المؤذّن علي الفتوري، المعروف فيه بأبي حسين.",
+        "place": "rawi-takiyya-place"
+      }
+    ]
   }
 ]
