@@ -3535,5 +3535,30 @@
     "links": [],
     "period": "modern",
     "type": "شخص"
+  },
+  {
+    "id": "herve-reculeau",
+    "name": "هيرفيه رُكولو",
+    "aliases": [
+      "Hervé Reculeau"
+    ],
+    "summary": "باحث في نصوص ماري وإدارة الأراضي في الخابور الأدنى.",
+    "relation": "قابل نصوص السقي المحلّيّ بأدلة تأريخ آثار الدوّارين في دراسة منشورة سنة ٢٠١٠.",
+    "refs": [
+      "reculeau-lower-khabur-dawrin-irrigation-2010"
+    ],
+    "places": [
+      "tell-sheikh-hamad",
+      "lower-dawrin-canal-traces"
+    ],
+    "articles": [
+      "dawrin-lower-channel-neo-assyrian-and-earlier-dating",
+      "lower-khabur-qattunan-local-systems-and-euphrates-canal"
+    ],
+    "events": [],
+    "roles": [],
+    "links": [],
+    "period": "modern",
+    "type": "شخص"
   }
 ]

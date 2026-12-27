@@ -2204,5 +2204,125 @@
     },
     "synthesis": "يتدرّج الفهرس من رقعة القصر إلى رقم الجدار والأرضيّة.",
     "followup": "masaikh-wall-e33-painted-base-and-collapsed-fragments-next"
+  },
+  {
+    "id": "lower-dawrin-rec-and-ashara-survey",
+    "title": "تأريخ الدوّارين بين رُكولو ومسح العشارة",
+    "question": "المقطع المؤرّخ من مجرى الدوّارين",
+    "left": {
+      "source": "reculeau-lower-khabur-dawrin-irrigation-2010",
+      "finding": "يقابل الباحث فرضيّة تأريخ برونزيّ بأدلّة السكن وتتابع القناة."
+    },
+    "right": {
+      "source": "culture-fr-ashara-masaikh-parallel-canal",
+      "finding": "تصف البوّابة تتبّع قناة موازية للفرات وتؤرّخ بدايتها إلى مطلع الثامن قبل الميلاد."
+    },
+    "synthesis": "يرتبط التأريخ بالجزء المرسوم ومصدر الإثبات في كلّ دراسة.",
+    "followup": "dawrin-lower-channel-neo-assyrian-and-earlier-dating-next"
+  },
+  {
+    "id": "wardiyya-bell-and-lower-khabur-traces",
+    "title": "فتحات الورديّة وآثار خطوط الخابور",
+    "question": "فتحات الورديّة على خريطة ١٩٠٩",
+    "left": {
+      "source": "bell-wardiyya-standing-water-10march1909",
+      "finding": "تقيّد اليوميّة ترتيب عبور مواضع الورديّة والدوّارين سنة ١٩٠٩."
+    },
+    "right": {
+      "source": "ergenzinger-kuhne-khabur-map-119-canal-1991",
+      "finding": "تتتبّع خريطة المسح آثار القنوات من صور جوّيّة ومعاينات ميدانيّة."
+    },
+    "synthesis": "تحتاج المطابقة أسماء المواضع قبل الانتقال من المشاهدة إلى الخريطة.",
+    "followup": "bell-wardiyya-river-rise-and-dawwarin-march-1909-next"
+  },
+  {
+    "id": "water-law-31-and-instructions-1313",
+    "title": "إنشاء الجمعيّة وما يُسلّم إليها",
+    "question": "محضر تسلّم جمعيّة لمأخذ أو قناة",
+    "left": {
+      "source": "syria-water-legislation-law-31-2005-text",
+      "finding": "يعيّن القانون وثيقة النظام ووثيقة نقل المسؤوليّات."
+    },
+    "right": {
+      "source": "syria-water-law-executive-instructions-1313-2006",
+      "finding": "تفصّل التعليمات التشغيل والصيانة بين الأعمال التي يمكن نقل إدارتها."
+    },
+    "synthesis": "تُطلب الوثيقتان المحلّيّتان لتعيين المسؤوليّة في كلّ مقطع من الشبكة.",
+    "followup": "water-users-association-transfer-operation-and-ownership-2006-next"
+  },
+  {
+    "id": "khabur-service-scope-and-water-distribution-table",
+    "title": "رقعة القناة وجدول توزيع الماء",
+    "question": "جدول الدور ومقنّن الحقل",
+    "left": {
+      "source": "syria-water-legislation-law-31-2005-text",
+      "finding": "يصف النصّ مقنّن الحقل وجدول توزيع الشبكة."
+    },
+    "right": {
+      "source": "anha-khabur-channel-second-phase-oct2025",
+      "finding": "يُقدّر الخبر نطاق ريّ القناة على مستوى أراضٍ بين البصيرة والصور."
+    },
+    "synthesis": "يتعيّن مقدار الانتفاع من جدول العقار أو قيد المنفذ بعد تحديد حدّ الخدمة.",
+    "followup": "deir-irrigation-distribution-schedule-and-duty-2005-next"
+  },
+  {
+    "id": "deir-sector-six-drainage-and-carrier-canal",
+    "title": "مصارف القطاع السادس وقناة الريّ",
+    "question": "أطوال المصارف التي استُلمت في القطاع السادس",
+    "left": {
+      "source": "anha-sector-six-open-covered-drains-2019",
+      "finding": "إعلان ٢٠١٩ يذكر خطوط صرف مكشوفة ومغطّاة."
+    },
+    "right": {
+      "source": "sana-deir-sector-six-canal-maintenance-june2026",
+      "finding": "خبر ٢٠٢٦ يصف تعزيل قناة للريّ وصيانة مفاصلها."
+    },
+    "synthesis": "تُعزى الأطوال والوظائف إلى عناصرها المسمّاة في كل خبر.",
+    "followup": "deir-sector-six-2019-open-covered-drains-vs-irrigation-next"
+  },
+  {
+    "id": "subha-service-area-estimates-2019-and-2025",
+    "title": "الرقعة التي تخدمها قناة الصبحة في خبرين",
+    "question": "حدود المساحة التي أقام عليها خبر الصبحة تقديره",
+    "left": {
+      "source": "anha-subha-khabur-opening-2019",
+      "finding": "يذكر خبر افتتاح الصبحة ١٥٠ ألف دونم."
+    },
+    "right": {
+      "source": "anha-khabur-channel-second-phase-oct2025",
+      "finding": "تعرض إفادة ٢٠٢٥ نطاقًا يتجاوز ٩٠ ألف دونم."
+    },
+    "synthesis": "تُراجع المقاسم الداخلة في كل تقدير قبل استخدام الفرق لقياس الرقعة الزراعيّة.",
+    "followup": "subha-khabur-channel-service-estimates-2019-2025-next"
+  },
+  {
+    "id": "tabqa-early-pumping-and-metral-before-project",
+    "title": "المضخّات المبكّرة وتقدير المساحة قبل تنظيم الفرات",
+    "question": "مواقع المضخّات الأولى على المصاطب القريبة من الدير",
+    "left": {
+      "source": "persee-tabqa-pumping-since-1950-1974",
+      "finding": "يصف البحث مضخّات في رقع منخفضة بين الرقّة والبوكمال."
+    },
+    "right": {
+      "source": "metral-syrian-euphrates-public-irrigation-1987",
+      "finding": "تقيّد ميترال تقديرًا للريّ بالضخّ قبل المشروع داخل مجال واسع."
+    },
+    "synthesis": "يُحفظ الفصل بين الوصف المكانيّ والرقم الإقليميّ المقيس بوحدة الهكتار.",
+    "followup": "euphrates-raqqa-boukamal-pumps-before-tabqa-1974-record-next"
+  },
+  {
+    "id": "lower-euphrates-map-and-khabur-profile",
+    "title": "حدّ المصطبة وأثر القناة في الرسم والمقطع",
+    "question": "مواضع آثار القناة المرجّحة في مسح الفرات الأدنى",
+    "left": {
+      "source": "geyer-monchambert-lower-euphrates-neo-assyrian-map-2003",
+      "finding": "يميّز المفتاح أثر القناة من حافة المصطبة والمجرى القديم."
+    },
+    "right": {
+      "source": "ergenzinger-kuhne-khabur-marqada-banat-1991",
+      "finding": "يصف تقرير الخابور مقطعًا انكشف عند حافة تآكلت."
+    },
+    "synthesis": "تحتاج قراءة خطّ بعينه إلى مطابقته بمقطع من الموضع نفسه.",
+    "followup": "lower-euphrates-map-irrigated-terrace-and-canal-certainty-next"
   }
 ]

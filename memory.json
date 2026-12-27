@@ -818,6 +818,72 @@
       "article": "dura-gadde-brown-plan-humbert-and-reuse-159",
       "place": "dura-gadde-temple-place",
       "period": "ancient"
+    },
+    {
+      "id": "khabur-canal-traces-fig-119-map",
+      "title": "خريطة قنوات الخابور الأدنى، الشكل ١١٩",
+      "date": "نشر ١٩٩١",
+      "source": "ergenzinger-kuhne-khabur-map-119-canal-1991",
+      "kind": "صورة أو رسم في مصدره",
+      "note": "يُقرأ الرسم مع تاريخ الصور والمسح ومعاني خطوطه.",
+      "article": "lower-khabur-canal-traces-map-photo-and-ground-surveys",
+      "place": "lower-dawrin-canal-traces",
+      "period": "ancient"
+    },
+    {
+      "id": "khabur-banat-drill-profile-fig-127",
+      "title": "المقطع عند آثار قناة الخابور",
+      "date": "نشر ١٩٩١",
+      "source": "ergenzinger-kuhne-khabur-marqada-banat-1991",
+      "kind": "صورة أو رسم في مصدره",
+      "note": "الصور والرسوم موصولة بمواضع قياس أعاد الفريق تحديدها.",
+      "article": "khabur-banat-secondary-channel-lower-town-tell-sheikh-hamad",
+      "place": "lower-khabur-banat-canal-branch",
+      "period": "ancient"
+    },
+    {
+      "id": "sector-six-canal-desilting-gallery",
+      "title": "صور أعمال قناة القطاع السادس",
+      "date": "١١ حزيران ٢٠٢٦",
+      "source": "sana-deir-sector-six-canal-maintenance-june2026",
+      "kind": "صورة أو رسم في مصدره",
+      "note": "يضمّ خبر العمل صورًا ميدانيّة لخدمة القناة.",
+      "article": "deir-sector-six-canal-silt-and-joints-jun2026",
+      "place": "deir-agricultural-sector-six-place",
+      "period": "recent"
+    },
+    {
+      "id": "hawayij-dhiyab-concrete-lining-photos",
+      "title": "صور تأهيل قناة حوايج ذياب",
+      "date": "٣ تشرين الثاني ٢٠٢٦",
+      "source": "sana-hawayij-dhiyab-irrigation-rehabilitation-nov2026",
+      "kind": "صورة أو رسم في مصدره",
+      "note": "تُنسب الصور إلى ناشر الخبر. لا تحمل اللقطات خريطة كامل القطاع.",
+      "article": "hawayij-dhiyab-irrigation-lined-canal-and-intakes-2026",
+      "place": "hawayij-dhiyab-lined-canal-place",
+      "period": "recent"
+    },
+    {
+      "id": "neassyrian-lower-euphrates-map-of-sites",
+      "title": "مفتاح القنوات والمصاطب في خريطة الفرات الأدنى",
+      "date": "نشر ٢٠٠٣",
+      "source": "geyer-monchambert-lower-euphrates-neo-assyrian-map-2003",
+      "kind": "صورة أو رسم في مصدره",
+      "note": "يُفصل خطّ القناة عن خطّ المجرى القديم من مفتاح الرسم.",
+      "article": "lower-euphrates-map-irrigated-terrace-and-canal-certainty",
+      "place": "lower-dawrin-canal-traces",
+      "period": "ancient"
+    },
+    {
+      "id": "acu-eastern-deir-figure-20-irrigation-methods",
+      "title": "رسم طرائق الريّ في مسح ٢٠٢٢",
+      "date": "آب ٢٠٢٢",
+      "source": "acu-imu-eastern-deir-irrigation-methods-2022",
+      "kind": "صورة أو رسم في مصدره",
+      "note": "يُقرأ الشكل ٢٠ مع تعريف نطاق المسح والأرض التي دخلت في حسابه.",
+      "article": "deir-eastern-irrigation-land-vs-winter-cultivation-2022",
+      "place": "deir",
+      "period": "recent"
     }
   ],
   "testimonies": [
@@ -1215,6 +1281,18 @@
       "article": "deir-naqshbandi-takiyya-courtyard-and-mihrab-changes",
       "place": "deir-ahmad-naqshbandi-takiyya-place",
       "period": "modern"
+    },
+    {
+      "id": "bell-busayrah-waterwheel-trip-letter-1909",
+      "title": "ناعورة البصيرة في رسالة بِلّ",
+      "published": "الرسالة من آذار ١٩٠٩",
+      "recalled": "مشاهدات الطريق والمخيّم على الخابور",
+      "source": "bell-letter-march-1909",
+      "access": "تُقرأ صورة المخطوط وتفريغه في أرشيف الجامعة.",
+      "summary": "تميّز الرسالة مشهد ناعورة عند البصيرة من دواليب رافقت الطريق في مواضع متفرّقة.",
+      "article": "bell-busayrah-waterwheel-working-on-khabur-march1909",
+      "place": "busayrah",
+      "period": "ottoman"
     }
   ],
   "pairs": [
@@ -1775,6 +1853,24 @@
         }
       ],
       "conclusion": "تُراجع زاوية التصوير أولًا عند مطابقة مقاطع الجدران. وتبقى صور البوابة نوعًا مختلفًا عن لقطة الضفّة."
+    },
+    {
+      "id": "wardiyya-bell-diary-and-busayrah-letter",
+      "title": "السقي في اليوميّة وفي رسالة البصيرة",
+      "type": "شاهدان من رحلة واحدة",
+      "items": [
+        {
+          "source": "bell-wardiyya-standing-water-10march1909",
+          "article": "bell-wardiyya-river-rise-and-dawwarin-march-1909",
+          "detail": "تقيّد اليوميّة ماءً متجمّعًا في الورديّة."
+        },
+        {
+          "source": "bell-letter-march-1909",
+          "article": "bell-busayrah-waterwheel-working-on-khabur-march1909",
+          "detail": "ترصد الرسالة تشغيل ناعورة على الخابور."
+        }
+      ],
+      "conclusion": "يفهرس كلّ موضع بتاريخ مشاهدته ونوع رفع الماء الذي عيّنته بِلّ."
     }
   ]
 }

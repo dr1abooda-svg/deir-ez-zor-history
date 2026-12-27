@@ -560,7 +560,23 @@
       "deir-saray-photo-1930-and-souk-gate-recovered-fragments",
       "tell-es-sin-necropolis-sector-plan-and-mapped-tombs",
       "tell-es-sin-t163-stair-niche-and-museum-boxes",
-      "deir-virgin-mary-bells-and-unfinished-building-reuse-2026"
+      "deir-virgin-mary-bells-and-unfinished-building-reuse-2026",
+      "deir-water-rights-2005-register-acquired-right-and-parcel",
+      "deir-irrigation-distribution-schedule-and-duty-2005",
+      "water-users-association-transfer-operation-and-ownership-2006",
+      "deir-irrigation-licence-pump-volume-and-cadastral-parcel-2005",
+      "deir-sector-six-canal-silt-and-joints-jun2026",
+      "hawayij-dhiyab-irrigation-lined-canal-and-intakes-2026",
+      "kashkiya-gravity-channels-maintenance-before-winter-2025",
+      "euphrates-state-irrigation-metral-targets-and-prior-pumping-1987",
+      "bell-busayrah-waterwheel-working-on-khabur-march1909",
+      "deir-sector-six-2019-open-covered-drains-vs-irrigation",
+      "deir-eastern-agricultural-intakes-low-level-march2023",
+      "euphrates-raqqa-boukamal-pumps-before-tabqa-1974-record",
+      "deir-eastern-irrigation-land-vs-winter-cultivation-2022",
+      "deir-sector-three-c-flumes-crossings-aug-oct2026",
+      "deir-irrigated-land-flood-damage-register-and-committee-2026",
+      "lower-euphrates-map-irrigated-terrace-and-canal-certainty"
     ],
     "questions": [
       "identify-crossings",
@@ -855,7 +871,23 @@
       "deir-saray-photo-1930-and-souk-gate-recovered-fragments-next",
       "tell-es-sin-necropolis-sector-plan-and-mapped-tombs-next",
       "tell-es-sin-t163-stair-niche-and-museum-boxes-next",
-      "deir-virgin-mary-bells-and-unfinished-building-reuse-2026-next"
+      "deir-virgin-mary-bells-and-unfinished-building-reuse-2026-next",
+      "deir-water-rights-2005-register-acquired-right-and-parcel-next",
+      "deir-irrigation-distribution-schedule-and-duty-2005-next",
+      "water-users-association-transfer-operation-and-ownership-2006-next",
+      "deir-irrigation-licence-pump-volume-and-cadastral-parcel-2005-next",
+      "deir-sector-six-canal-silt-and-joints-jun2026-next",
+      "hawayij-dhiyab-irrigation-lined-canal-and-intakes-2026-next",
+      "kashkiya-gravity-channels-maintenance-before-winter-2025-next",
+      "euphrates-state-irrigation-metral-targets-and-prior-pumping-1987-next",
+      "bell-busayrah-waterwheel-working-on-khabur-march1909-next",
+      "deir-sector-six-2019-open-covered-drains-vs-irrigation-next",
+      "deir-eastern-agricultural-intakes-low-level-march2023-next",
+      "euphrates-raqqa-boukamal-pumps-before-tabqa-1974-record-next",
+      "deir-eastern-irrigation-land-vs-winter-cultivation-2022-next",
+      "deir-sector-three-c-flumes-crossings-aug-oct2026-next",
+      "deir-irrigated-land-flood-damage-register-and-committee-2026-next",
+      "lower-euphrates-map-irrigated-terrace-and-canal-certainty-next"
     ],
     "area": "city",
     "lat": 35.33117867,
@@ -1059,7 +1091,12 @@
       "furat-three-qadas-table-1932",
       "deir-hamidiyya-post-offices-damage-survey-jan-2026",
       "deir-reach-shelter-documents-six-subdistricts-2018",
-      "deir-busayrah-aram-son-of-santur-in-odian"
+      "deir-busayrah-aram-son-of-santur-in-odian",
+      "deir-khabur-channel-oct2025-irrigation-and-drinking",
+      "lower-khabur-canal-traces-map-photo-and-ground-surveys",
+      "bell-busayrah-waterwheel-working-on-khabur-march1909",
+      "subha-khabur-channel-service-estimates-2019-2025",
+      "lower-euphrates-map-irrigated-terrace-and-canal-certainty"
     ],
     "questions": [
       "bank-toponym",
@@ -1067,7 +1104,12 @@
       "deir-busayrah-nursing-first-enrollment",
       "hilal-zor-folio-and-names",
       "khabur-villages-omer-pasha-lists",
-      "deir-aram-son-of-santur-odian-name-variants"
+      "deir-aram-son-of-santur-odian-name-variants",
+      "deir-khabur-channel-oct2025-irrigation-and-drinking-next",
+      "lower-khabur-canal-traces-map-photo-and-ground-surveys-next",
+      "bell-busayrah-waterwheel-working-on-khabur-march1909-next",
+      "subha-khabur-channel-service-estimates-2019-2025-next",
+      "lower-euphrates-map-irrigated-terrace-and-canal-certainty-next"
     ],
     "area": "near"
   },
@@ -1217,7 +1259,8 @@
       "mari-conservation-sacred-enclosure-royal-official-sector",
       "mari-first-city-fill-platform-and-wall-foundations",
       "mari-palace-court-106-papahum-64-office-and-service",
-      "mari-ninizaza-ishtarat-shared-plan-and-1952-statues"
+      "mari-ninizaza-ishtarat-shared-plan-and-1952-statues",
+      "lower-khabur-qattunan-local-systems-and-euphrates-canal"
     ],
     "questions": [
       "mari-palace-painting-numbers",
@@ -1230,7 +1273,8 @@
       "mari-conservation-sacred-enclosure-royal-official-sector-next",
       "mari-first-city-fill-platform-and-wall-foundations-next",
       "mari-palace-court-106-papahum-64-office-and-service-next",
-      "mari-ninizaza-ishtarat-shared-plan-and-1952-statues-next"
+      "mari-ninizaza-ishtarat-shared-plan-and-1952-statues-next",
+      "lower-khabur-qattunan-local-systems-and-euphrates-canal-next"
     ],
     "reference": "https://whc.unesco.org/en/tentativelists/5702/"
   },
@@ -1261,13 +1305,21 @@
       "hamad-ancient-names",
       "hamad-red-house",
       "hamad-red-house-room-xx-babylonian-dates",
-      "hamad-red-house-cw-qx-post-destruction-floors"
+      "hamad-red-house-cw-qx-post-destruction-floors",
+      "dawrin-lower-channel-neo-assyrian-and-earlier-dating",
+      "lower-khabur-qattunan-local-systems-and-euphrates-canal",
+      "lower-khabur-canal-traces-map-photo-and-ground-surveys",
+      "khabur-banat-secondary-channel-lower-town-tell-sheikh-hamad"
     ],
     "questions": [
       "hamad-museum-registers",
       "hamad-mari-name",
       "hamad-red-house-room-xx-babylonian-dates-next",
-      "hamad-red-house-cw-qx-post-destruction-floors-next"
+      "hamad-red-house-cw-qx-post-destruction-floors-next",
+      "dawrin-lower-channel-neo-assyrian-and-earlier-dating-next",
+      "lower-khabur-qattunan-local-systems-and-euphrates-canal-next",
+      "lower-khabur-canal-traces-map-photo-and-ground-surveys-next",
+      "khabur-banat-secondary-channel-lower-town-tell-sheikh-hamad-next"
     ]
   },
   {
@@ -1348,7 +1400,10 @@
       "masaikh-assyrian-settlement-before-governor-palace",
       "masaikh-lower-town-subfloor-and-ceramic-storeroom",
       "masaikh-wall-e33-painted-base-and-collapsed-fragments",
-      "masaikh-e-f-roman-and-islamic-cemetery-overlap"
+      "masaikh-e-f-roman-and-islamic-cemetery-overlap",
+      "dawrin-lower-channel-neo-assyrian-and-earlier-dating",
+      "terqa-ah-purattim-zor-irrigated-valley-definitions",
+      "lower-euphrates-map-irrigated-terrace-and-canal-certainty"
     ],
     "questions": [
       "ashara-village-school-opening-records",
@@ -1360,7 +1415,10 @@
       "masaikh-assyrian-settlement-before-governor-palace-next",
       "masaikh-lower-town-subfloor-and-ceramic-storeroom-next",
       "masaikh-wall-e33-painted-base-and-collapsed-fragments-next",
-      "masaikh-e-f-roman-and-islamic-cemetery-overlap-next"
+      "masaikh-e-f-roman-and-islamic-cemetery-overlap-next",
+      "dawrin-lower-channel-neo-assyrian-and-earlier-dating-next",
+      "terqa-ah-purattim-zor-irrigated-valley-definitions-next",
+      "lower-euphrates-map-irrigated-terrace-and-canal-certainty-next"
     ]
   },
   {
@@ -1440,7 +1498,12 @@
       "deir-baedeker-route53-travel-stages-1906",
       "deir-2004-census-person-household-catalogue",
       "deir-1994-2004-district-totals-jica-annex",
-      "deir-abu-kamal-four-nahiyas-1994-2004"
+      "deir-abu-kamal-four-nahiyas-1994-2004",
+      "bell-wardiyya-river-rise-and-dawwarin-march-1909",
+      "deir-irrigation-licence-pump-volume-and-cadastral-parcel-2005",
+      "tawatiha-irrigation-buried-network-hours-dec2026",
+      "euphrates-raqqa-boukamal-pumps-before-tabqa-1974-record",
+      "lower-euphrates-map-irrigated-terrace-and-canal-certainty"
     ],
     "questions": [
       "deir-electricity-original-register",
@@ -1465,7 +1528,12 @@
       "deir-2021-immap-canton-boundary-lookup",
       "deir-2004-household-subdistrict-census-tables",
       "deir-baedeker-1906-stage-table-crosswalk",
-      "deir-2026-ddd-followup-intents"
+      "deir-2026-ddd-followup-intents",
+      "bell-wardiyya-river-rise-and-dawwarin-march-1909-next",
+      "deir-irrigation-licence-pump-volume-and-cadastral-parcel-2005-next",
+      "tawatiha-irrigation-buried-network-hours-dec2026-next",
+      "euphrates-raqqa-boukamal-pumps-before-tabqa-1974-record-next",
+      "lower-euphrates-map-irrigated-terrace-and-canal-certainty-next"
     ]
   },
   {
@@ -2194,7 +2262,8 @@
       "rahba-mayadin-1976-1978-three-excavation-sites",
       "rahba-mayadin-reused-bricks-in-nineteenth-century-houses",
       "mayadin-alalwa-poplar-roofs-and-courtyard-parcels",
-      "rahba-conservation-clearing-and-brick-dome-dates"
+      "rahba-conservation-clearing-and-brick-dome-dates",
+      "lower-euphrates-map-irrigated-terrace-and-canal-certainty"
     ],
     "questions": [
       "deir-electricity-original-register",
@@ -2223,7 +2292,8 @@
       "rahba-mayadin-1976-1978-three-excavation-sites-next",
       "rahba-mayadin-reused-bricks-in-nineteenth-century-houses-next",
       "mayadin-alalwa-poplar-roofs-and-courtyard-parcels-next",
-      "rahba-conservation-clearing-and-brick-dome-dates-next"
+      "rahba-conservation-clearing-and-brick-dome-dates-next",
+      "lower-euphrates-map-irrigated-terrace-and-canal-certainty-next"
     ],
     "area": "near",
     "lat": 35.0191,
@@ -2902,11 +2972,15 @@
       "deir-ash-sabkha-tabni-euphrates-road-1949",
       "deir-western-post-offices-and-counters-2026",
       "deir-raqqa-culvert-inspection-and-khneifis-2026",
-      "deir-kisreh-muhasan-tabni-sur-july2023-estimates"
+      "deir-kisreh-muhasan-tabni-sur-july2023-estimates",
+      "hawayij-dhiyab-irrigation-lined-canal-and-intakes-2026",
+      "deir-irrigated-land-flood-damage-register-and-committee-2026"
     ],
     "questions": [
       "deir-western-road-khan-inventory",
-      "deir-flood-water-station-operation-record-2026"
+      "deir-flood-water-station-operation-record-2026",
+      "hawayij-dhiyab-irrigation-lined-canal-and-intakes-2026-next",
+      "deir-irrigated-land-flood-damage-register-and-committee-2026-next"
     ]
   },
   {
@@ -3272,13 +3346,21 @@
       "suwar-khabur-gisclard-bridge-1928-and-1960-plan",
       "deir-khabur-bridges-fiveyear-plan-1960",
       "deir-kisreh-muhasan-tabni-sur-july2023-estimates",
-      "deir-reach-shelter-documents-six-subdistricts-2018"
+      "deir-reach-shelter-documents-six-subdistricts-2018",
+      "deir-khabur-channel-oct2025-irrigation-and-drinking",
+      "lower-khabur-canal-traces-map-photo-and-ground-surveys",
+      "khabur-banat-secondary-channel-lower-town-tell-sheikh-hamad",
+      "subha-khabur-channel-service-estimates-2019-2025"
     ],
     "questions": [
       "deir-suwar-class-roster-and-rehabilitation",
       "furat-932-official-text",
       "suwar-khabur-bridge-plan-to-construction",
-      "deir-2018-shelter-counting-unit"
+      "deir-2018-shelter-counting-unit",
+      "deir-khabur-channel-oct2025-irrigation-and-drinking-next",
+      "lower-khabur-canal-traces-map-photo-and-ground-surveys-next",
+      "khabur-banat-secondary-channel-lower-town-tell-sheikh-hamad-next",
+      "subha-khabur-channel-service-estimates-2019-2025-next"
     ]
   },
   {
@@ -3516,11 +3598,15 @@
       "anha-ali-shoemakers-tabqa-2024"
     ],
     "articles": [
-      "deir-tabqa-ali-shoemaking-three-generations"
+      "deir-tabqa-ali-shoemaking-three-generations",
+      "euphrates-state-irrigation-metral-targets-and-prior-pumping-1987",
+      "euphrates-raqqa-boukamal-pumps-before-tabqa-1974-record"
     ],
     "questions": [
       "ali-tabqa-shoemaking-shop-records",
-      "deir-khaled-ali-transport-name-distinction"
+      "deir-khaled-ali-transport-name-distinction",
+      "euphrates-state-irrigation-metral-targets-and-prior-pumping-1987-next",
+      "euphrates-raqqa-boukamal-pumps-before-tabqa-1974-record-next"
     ]
   },
   {
@@ -5835,13 +5921,15 @@
       "masaikh-assyrian-settlement-before-governor-palace",
       "masaikh-lower-town-subfloor-and-ceramic-storeroom",
       "masaikh-wall-e33-painted-base-and-collapsed-fragments",
-      "masaikh-e-f-roman-and-islamic-cemetery-overlap"
+      "masaikh-e-f-roman-and-islamic-cemetery-overlap",
+      "dawrin-lower-channel-neo-assyrian-and-earlier-dating"
     ],
     "questions": [
       "masaikh-assyrian-settlement-before-governor-palace-next",
       "masaikh-lower-town-subfloor-and-ceramic-storeroom-next",
       "masaikh-wall-e33-painted-base-and-collapsed-fragments-next",
-      "masaikh-e-f-roman-and-islamic-cemetery-overlap-next"
+      "masaikh-e-f-roman-and-islamic-cemetery-overlap-next",
+      "dawrin-lower-channel-neo-assyrian-and-earlier-dating-next"
     ]
   },
   {
@@ -6052,6 +6140,245 @@
     ],
     "questions": [
       "mari-ninizaza-ishtarat-shared-plan-and-1952-statues-next"
+    ]
+  },
+  {
+    "id": "lower-dawrin-canal-traces",
+    "name": "آثار المجرى السفليّ للدوّارين",
+    "aliases": [
+      "نهر الدوّارين",
+      "Dawrīn",
+      "الدوّارين"
+    ],
+    "kind": "أثر مجرى",
+    "description": "تُقرأ الآثار في مسوح الخابور والفرات. للامتداد وتاريخ الشقّ قراءات تُسند في الدراسات المرتبطة.",
+    "precision": "تعيين وصفيّ من الشواهد المسمّاة.",
+    "area": "far",
+    "lat": null,
+    "lon": null,
+    "reference": null,
+    "sources": [
+      "reculeau-lower-khabur-dawrin-irrigation-2010",
+      "culture-fr-ashara-masaikh-parallel-canal",
+      "bell-wardiyya-standing-water-10march1909",
+      "ergenzinger-kuhne-khabur-map-119-canal-1991",
+      "ergenzinger-kuhne-khabur-marqada-banat-1991",
+      "geyer-monchambert-lower-euphrates-neo-assyrian-map-2003"
+    ],
+    "articles": [
+      "dawrin-lower-channel-neo-assyrian-and-earlier-dating",
+      "bell-wardiyya-river-rise-and-dawwarin-march-1909",
+      "lower-khabur-canal-traces-map-photo-and-ground-surveys",
+      "lower-euphrates-map-irrigated-terrace-and-canal-certainty"
+    ],
+    "questions": [
+      "dawrin-lower-channel-neo-assyrian-and-earlier-dating-next",
+      "bell-wardiyya-river-rise-and-dawwarin-march-1909-next",
+      "lower-khabur-canal-traces-map-photo-and-ground-surveys-next",
+      "lower-euphrates-map-irrigated-terrace-and-canal-certainty-next"
+    ]
+  },
+  {
+    "id": "wardiyya-canal-bell-place",
+    "name": "مجرى الورديّة في يوميّة بِلّ",
+    "aliases": [
+      "الورديّة",
+      "Werdiyyeh"
+    ],
+    "kind": "مجرى في شاهد تاريخيّ",
+    "description": "تسجّل اليوميّة ثلاث فتحات للمجرى في مسير ١٠ آذار ١٩٠٩. المطابقة على الخريطة قيد التحقيق.",
+    "precision": "تعيين وصفيّ من الشواهد المسمّاة.",
+    "area": "far",
+    "lat": null,
+    "lon": null,
+    "reference": null,
+    "sources": [
+      "bell-wardiyya-standing-water-10march1909"
+    ],
+    "articles": [
+      "bell-wardiyya-river-rise-and-dawwarin-march-1909"
+    ],
+    "questions": [
+      "bell-wardiyya-river-rise-and-dawwarin-march-1909-next"
+    ]
+  },
+  {
+    "id": "lower-khabur-banat-canal-branch",
+    "name": "فرع القناة قرب بنات وتلّ الشيخ حمد",
+    "aliases": [
+      "بنات",
+      "Banāt"
+    ],
+    "kind": "فرع ريّ أثريّ",
+    "description": "تعيّن أشكال المسح موضع تفرّع قريب من بنات واتّجاه قناة قرب المدينة السفلى بتلّ الشيخ حمد.",
+    "precision": "تعيين وصفيّ من الشواهد المسمّاة.",
+    "area": "far",
+    "lat": null,
+    "lon": null,
+    "reference": null,
+    "sources": [
+      "ergenzinger-kuhne-khabur-marqada-banat-1991"
+    ],
+    "articles": [
+      "khabur-banat-secondary-channel-lower-town-tell-sheikh-hamad"
+    ],
+    "questions": [
+      "khabur-banat-secondary-channel-lower-town-tell-sheikh-hamad-next"
+    ]
+  },
+  {
+    "id": "deir-agricultural-sector-six-place",
+    "name": "مشروع ريّ القطاع السادس بدير الزور",
+    "aliases": [
+      "القطاع السادس",
+      "Sector 6"
+    ],
+    "kind": "مشروع ريّ",
+    "description": "تذكر التقارير قناة ريّ ومصارف مكشوفة ومغطّاة. وتحتاج حدود المقاسم المخدومة إلى مسقط المشروع.",
+    "precision": "تعيين وصفيّ من الشواهد المسمّاة.",
+    "area": "near",
+    "lat": null,
+    "lon": null,
+    "reference": null,
+    "sources": [
+      "sana-deir-sector-six-canal-maintenance-june2026",
+      "anha-sector-six-open-covered-drains-2019"
+    ],
+    "articles": [
+      "deir-sector-six-canal-silt-and-joints-jun2026",
+      "deir-sector-six-2019-open-covered-drains-vs-irrigation"
+    ],
+    "questions": [
+      "deir-sector-six-canal-silt-and-joints-jun2026-next",
+      "deir-sector-six-2019-open-covered-drains-vs-irrigation-next"
+    ]
+  },
+  {
+    "id": "tawatiha-irrigation-network-place",
+    "name": "شبكة ريّ الطواطحة",
+    "aliases": [
+      "الطواطحة",
+      "مشروع ١٣٢٠ هكتارًا"
+    ],
+    "kind": "شبكة ريّ",
+    "description": "يضع خبر الشبكة المطمورة المشروع في الطواطحة ويصف خدمة العبّاس والقطعة.",
+    "precision": "تعيين وصفيّ من الشواهد المسمّاة.",
+    "area": "far",
+    "lat": null,
+    "lon": null,
+    "reference": null,
+    "sources": [
+      "sana-deir-tawatiha-buried-irrigation-dec2026"
+    ],
+    "articles": [
+      "tawatiha-irrigation-buried-network-hours-dec2026"
+    ],
+    "questions": [
+      "tawatiha-irrigation-buried-network-hours-dec2026-next"
+    ]
+  },
+  {
+    "id": "hawayij-dhiyab-lined-canal-place",
+    "name": "قناة حوايج ذياب",
+    "aliases": [
+      "حوايج ذياب",
+      "قناة الجمعيّة الزراعيّة"
+    ],
+    "kind": "قناة ريّ",
+    "description": "يربط خبر ٢٠٢٦ القناة بالقرية في الريف الغربيّ. تتعلّق قياسات التبطين بمقطع الأشغال المنشور.",
+    "precision": "تعيين وصفيّ من الشواهد المسمّاة.",
+    "area": "near",
+    "lat": null,
+    "lon": null,
+    "reference": null,
+    "sources": [
+      "iqtisadiya-hawayij-dhiyab-irrigation-lining-nov2026",
+      "sana-hawayij-dhiyab-irrigation-rehabilitation-nov2026"
+    ],
+    "articles": [
+      "hawayij-dhiyab-irrigation-lined-canal-and-intakes-2026"
+    ],
+    "questions": [
+      "hawayij-dhiyab-irrigation-lined-canal-and-intakes-2026-next"
+    ]
+  },
+  {
+    "id": "hawy-kashkiya-irrigation-channels-place",
+    "name": "سواقي حاوي الكشكيّة",
+    "aliases": [
+      "حاوي الكشكيّة",
+      "سواقي الكشكيّة"
+    ],
+    "kind": "سواقي جمعيّات",
+    "description": "سمّاها خبر المبادرة التطوّعيّة في تشرين الأوّل ٢٠٢٥. ويحتاج كلّ فرع إلى اسم مستقلّ أو مخطّط.",
+    "precision": "تعيين وصفيّ من الشواهد المسمّاة.",
+    "area": "far",
+    "lat": null,
+    "lon": null,
+    "reference": null,
+    "sources": [
+      "syria-water-legislation-law-31-2005-text",
+      "syria-water-law-executive-instructions-1313-2006",
+      "anha-kashkiya-community-irrigation-cleaning-oct2025"
+    ],
+    "articles": [
+      "water-users-association-transfer-operation-and-ownership-2006",
+      "kashkiya-gravity-channels-maintenance-before-winter-2025"
+    ],
+    "questions": [
+      "water-users-association-transfer-operation-and-ownership-2006-next",
+      "kashkiya-gravity-channels-maintenance-before-winter-2025-next"
+    ]
+  },
+  {
+    "id": "subha-khabur-channel-network-place",
+    "name": "قناة الصبحة إلى الصور",
+    "aliases": [
+      "محطّة الصبحة",
+      "قناة ريّ الخابور"
+    ],
+    "kind": "قناة وشبكة توزيع",
+    "description": "تتصل الصورة العامّة للقناة بمحطّة الصبحة والبلدة التي يصل إليها الخطّ نحو الصور. وتعيّن الأخبار المحطّات ومساحة الخدمة في تواريخها.",
+    "precision": "تعيين وصفيّ من الشواهد المسمّاة.",
+    "area": "far",
+    "lat": null,
+    "lon": null,
+    "reference": null,
+    "sources": [
+      "anha-khabur-channel-second-phase-oct2025",
+      "anha-subha-khabur-opening-2019"
+    ],
+    "articles": [
+      "deir-khabur-channel-oct2025-irrigation-and-drinking",
+      "subha-khabur-channel-service-estimates-2019-2025"
+    ],
+    "questions": [
+      "deir-khabur-channel-oct2025-irrigation-and-drinking-next",
+      "subha-khabur-channel-service-estimates-2019-2025-next"
+    ]
+  },
+  {
+    "id": "deir-agricultural-sector-three-c-place",
+    "name": "الجزء C من القطاع الثالث للريّ",
+    "aliases": [
+      "القطاع الثالث",
+      "الجزء C"
+    ],
+    "kind": "قطاع أشغال ريّ",
+    "description": "الجزء الذي سمّاه خبر صيانة القنوات في آب ٢٠٢٦. وتحتاج مواضع كلّ عبّارة إلى مخطّط تسليم.",
+    "precision": "تعيين وصفيّ من الشواهد المسمّاة.",
+    "area": "near",
+    "lat": null,
+    "lon": null,
+    "reference": null,
+    "sources": [
+      "iqtisadiya-deir-sector-three-flumes-oct2026"
+    ],
+    "articles": [
+      "deir-sector-three-c-flumes-crossings-aug-oct2026"
+    ],
+    "questions": [
+      "deir-sector-three-c-flumes-crossings-aug-oct2026-next"
     ]
   }
 ]

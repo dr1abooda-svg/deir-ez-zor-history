@@ -1855,5 +1855,44 @@
       "abdullah-tell-al-kasra-frigidarium-mosaic-2011",
       "abdullah-tell-al-kasra-sector-x-bath-plan-2011"
     ]
+  },
+  {
+    "id": "hawayij-dhiyab-agricultural-association",
+    "title": "الجمعيّة الزراعيّة في حوايج ذياب",
+    "type": "جمعيّة زراعيّة",
+    "summary": "يُنسب إلى رئيسها وصف تنظيم نقاط توزيع الماء بعد تأهيل قناة القرية في ٢٠٢٦.",
+    "places": [
+      "hawayij-dhiyab-lined-canal-place"
+    ],
+    "articles": [
+      "hawayij-dhiyab-irrigation-lined-canal-and-intakes-2026"
+    ],
+    "people": [],
+    "events": [
+      "hawayij-dhiyab-canal-lining-completion-2026-11-03"
+    ],
+    "docs": [
+      "iqtisadiya-hawayij-dhiyab-irrigation-lining-nov2026",
+      "sana-hawayij-dhiyab-irrigation-rehabilitation-nov2026"
+    ]
+  },
+  {
+    "id": "tawatiha-1320-hectare-irrigation-project",
+    "title": "مشروع ريّ الطواطحة ١٣٢٠ هكتارًا",
+    "type": "مشروع ريّ",
+    "summary": "تربط الشبكة المطمورة الطواطحة والعبّاس والقطعة بمآخذ التوزيع في وصف كانون الأوّل ٢٠٢٦.",
+    "places": [
+      "tawatiha-irrigation-network-place"
+    ],
+    "articles": [
+      "tawatiha-irrigation-buried-network-hours-dec2026"
+    ],
+    "people": [],
+    "events": [
+      "tawatiha-irrigation-operation-report-2026-12-02"
+    ],
+    "docs": [
+      "sana-deir-tawatiha-buried-irrigation-dec2026"
+    ]
   }
 ]

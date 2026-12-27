@@ -4922,5 +4922,257 @@
     "topic": "مسقط نيني زازا وإشتارات وصورة التماثيل في ماري",
     "period": "modern",
     "axis": "archaeology"
+  },
+  {
+    "id": "wardiyya-bell-crossings-1909-03-10",
+    "title": "عبور بِلّ فتحات الورديّة ثمّ الدوّارين",
+    "date": "١٠ آذار ١٩٠٩",
+    "iso": "1909-03-10",
+    "sort": 1909.186301369863,
+    "precision": "day",
+    "source": "bell-wardiyya-standing-water-10march1909",
+    "article": "bell-wardiyya-river-rise-and-dawwarin-march-1909",
+    "places": [
+      "abu-kamal",
+      "lower-dawrin-canal-traces",
+      "wardiyya-canal-bell-place"
+    ],
+    "where": "قرب البوكمال",
+    "description": "قرأ دفتر الرحلة فتحات قناة قديمة ثم موضع عبور مجرى الدوّارين.",
+    "topic": "ماء الورديّة عند ارتفاع الفرات في يوميّة ١٠ آذار ١٩٠٩",
+    "period": "ottoman",
+    "axis": "geography"
+  },
+  {
+    "id": "busayrah-bell-waterwheel-march-1909",
+    "title": "مشاهدة العمل على ناعورة عند البصيرة",
+    "date": "آذار ١٩٠٩",
+    "iso": "1909-03",
+    "sort": 1909.1666666666667,
+    "precision": "month",
+    "source": "bell-letter-march-1909",
+    "article": "bell-busayrah-waterwheel-working-on-khabur-march1909",
+    "places": [
+      "busayrah",
+      "deir"
+    ],
+    "where": "البصيرة",
+    "description": "ترصد الرسالة دولاب ماء على الضفّة المقابلة لمخيّم الرحلة.",
+    "topic": "ناعورة تعمل عند الخابور في رسالة بِلّ من البصيرة",
+    "period": "ottoman",
+    "axis": "heritage"
+  },
+  {
+    "id": "syria-water-law-31-2005-issue",
+    "title": "صدور قانون التشريع المائيّ رقم ٣١",
+    "date": "١٦ تشرين الثاني ٢٠٠٥",
+    "iso": "2005-11-16",
+    "sort": 2005.8739726027397,
+    "precision": "day",
+    "source": "faolex-syria-water-law-31-2005-register",
+    "article": "deir-water-rights-2005-register-acquired-right-and-parcel",
+    "places": [
+      "deir"
+    ],
+    "where": "سورية",
+    "description": "يتضمّن النصّ بابًا لتثبيت الحقوق المائيّة على المياه العامّة.",
+    "topic": "جدول الحقوق المائيّة المكتسبة في قانون ٢٠٠٥",
+    "period": "modern",
+    "axis": "institutions"
+  },
+  {
+    "id": "syria-water-law-executive-rules-1313-2006",
+    "title": "اعتماد التعليمات التنفيذيّة للتشريع المائيّ",
+    "date": "٢٨ كانون الأوّل ٢٠٠٦",
+    "iso": "2006-12-28",
+    "sort": 2006.9890410958903,
+    "precision": "day",
+    "source": "syria-water-law-executive-instructions-1313-2006",
+    "article": "water-users-association-transfer-operation-and-ownership-2006",
+    "places": [
+      "deir",
+      "hawy-kashkiya-irrigation-channels-place"
+    ],
+    "where": "سورية",
+    "description": "تضمّ التعليمات أحكام ملفات الجمعيّات ووثائق نقل مسؤوليّاتها.",
+    "topic": "إدارة القناة ووثيقة نقل المسؤوليّات إلى جمعيّة مستخدمي المياه",
+    "period": "modern",
+    "axis": "institutions"
+  },
+  {
+    "id": "lower-khabur-canal-siting-survey-1983-to-1987",
+    "title": "مسح آثار القنوات في الخابور الأدنى",
+    "date": "١٩٨٣–١٩٨٧",
+    "iso": "1983",
+    "sort": 1983,
+    "precision": "range",
+    "source": "ergenzinger-kuhne-khabur-map-119-canal-1991",
+    "article": "lower-khabur-canal-traces-map-photo-and-ground-surveys",
+    "places": [
+      "busayrah",
+      "al-suwar-town",
+      "tell-sheikh-hamad",
+      "lower-dawrin-canal-traces"
+    ],
+    "where": "الخابور الأدنى",
+    "description": "جمع المسح معاينات ميدانيّة إلى صور جوّيّة من ١٩٦٠–١٩٦١.",
+    "topic": "آثار قنوات الخابور بين الصور الجوّيّة والمسح الميدانيّ",
+    "period": "modern",
+    "axis": "geography",
+    "until": 1987
+  },
+  {
+    "id": "subha-station-report-april-2019",
+    "title": "خبر إعادة افتتاح محطّة الصبحة",
+    "date": "نيسان ٢٠١٩",
+    "iso": "2019-04",
+    "sort": 2019.25,
+    "precision": "month",
+    "source": "anha-subha-khabur-opening-2019",
+    "article": "subha-khabur-channel-service-estimates-2019-2025",
+    "places": [
+      "busayrah",
+      "al-suwar-town",
+      "subha-khabur-channel-network-place"
+    ],
+    "where": "الصبحة",
+    "description": "يصف الخبر خطّ القناة الصندوقيّة نحو الصور.",
+    "topic": "مساحة خدمة الصبحة وقناة الخابور في خبرَي ٢٠١٩ و٢٠٢٥",
+    "period": "recent",
+    "axis": "geography"
+  },
+  {
+    "id": "deir-eastern-irrigation-intakes-2023-03-14",
+    "title": "رصد أثر انخفاض الفرات في عمل جمعيّات الريّ",
+    "date": "١٤ آذار ٢٠٢٣",
+    "iso": "2023-03-14",
+    "sort": 2023.1972602739727,
+    "precision": "day",
+    "source": "northpress-deir-low-flow-irrigation-mar2023",
+    "article": "deir-eastern-agricultural-intakes-low-level-march2023",
+    "places": [
+      "deir"
+    ],
+    "where": "ريف دير الزور الشرقيّ",
+    "description": "نقلت الوكالة إفادة لجنة الريّ عن التعزيل قرب وحدات الاستجرار.",
+    "topic": "المجاري القريبة من مآخذ الريّ عند انخفاض الفرات في آذار ٢٠٢٣",
+    "period": "recent",
+    "axis": "recent"
+  },
+  {
+    "id": "kashkiya-community-channel-cleaning-2025-10-06",
+    "title": "خبر تعزيل سواقي حاوي الكشكيّة",
+    "date": "٦ تشرين الأوّل ٢٠٢٥",
+    "iso": "2025-10-06",
+    "sort": 2025.7616438356165,
+    "precision": "day",
+    "source": "anha-kashkiya-community-irrigation-cleaning-oct2025",
+    "article": "kashkiya-gravity-channels-maintenance-before-winter-2025",
+    "places": [
+      "deir",
+      "hawy-kashkiya-irrigation-channels-place"
+    ],
+    "where": "حاوي الكشكيّة",
+    "description": "وصف أعمالًا تطوّعيّة للاستعداد للزراعة الشتويّة.",
+    "topic": "تعزيل سواقي حاوي الكشكيّة قبيل الموسم الشتويّ",
+    "period": "recent",
+    "axis": "heritage"
+  },
+  {
+    "id": "khabur-canal-second-maintenance-report-2025-10-13",
+    "title": "خبر المرحلة الثانية لصيانة قناة الخابور",
+    "date": "١٣ تشرين الأوّل ٢٠٢٥",
+    "iso": "2025-10-13",
+    "sort": 2025.7808219178082,
+    "precision": "day",
+    "source": "anha-khabur-channel-second-phase-oct2025",
+    "article": "deir-khabur-channel-oct2025-irrigation-and-drinking",
+    "places": [
+      "busayrah",
+      "al-suwar-town",
+      "subha-khabur-channel-network-place"
+    ],
+    "where": "البصيرة والصور",
+    "description": "يفصل الخبر الرقعة الزراعيّة عن جهات مياه الشرب التي تخدمها القناة.",
+    "topic": "مآخذ الريّ ومحطّات الشرب في وصف قناة الخابور سنة ٢٠٢٥",
+    "period": "recent",
+    "axis": "geography"
+  },
+  {
+    "id": "deir-sector-six-canal-announcement-2026-06-11",
+    "title": "خبر صيانة قناة ريّ القطاع السادس",
+    "date": "١١ حزيران ٢٠٢٦",
+    "iso": "2026-06-11",
+    "sort": 2026.441095890411,
+    "precision": "day",
+    "source": "sana-deir-sector-six-canal-maintenance-june2026",
+    "article": "deir-sector-six-canal-silt-and-joints-jun2026",
+    "places": [
+      "deir",
+      "deir-agricultural-sector-six-place"
+    ],
+    "where": "ريف دير الزور",
+    "description": "يصف البلاغ إزالة الطمي وصيانة مفاصل من القناة.",
+    "topic": "الطمي ومفاصل قناة القطاع السادس في صيانة حزيران ٢٠٢٦",
+    "period": "recent",
+    "axis": "recent"
+  },
+  {
+    "id": "deir-flood-compensation-committee-report-2026-06-23",
+    "title": "خبر لجنة التعويض عن أضرار الفرات الزراعيّة",
+    "date": "٢٣ حزيران ٢٠٢٦",
+    "iso": "2026-06-23",
+    "sort": 2026.4739726027397,
+    "precision": "day",
+    "source": "thawra-deir-flood-farm-damage-committee-jun2026",
+    "article": "deir-irrigated-land-flood-damage-register-and-committee-2026",
+    "places": [
+      "deir",
+      "tabni-town"
+    ],
+    "where": "دير الزور",
+    "description": "نقل الإعلان تشكيل اللجنة وأعاد ذكر حصيلة منشورة في ٢ حزيران.",
+    "topic": "الأراضي المغمورة ولجنة التعويض الزراعيّ في حزيران ٢٠٢٦",
+    "period": "recent",
+    "axis": "recent"
+  },
+  {
+    "id": "hawayij-dhiyab-canal-lining-completion-2026-11-03",
+    "title": "خبر إتمام تأهيل قناة حوايج ذياب",
+    "date": "٣ تشرين الثاني ٢٠٢٦",
+    "iso": "2026-11-03",
+    "sort": 2026.8383561643836,
+    "precision": "day",
+    "source": "sana-hawayij-dhiyab-irrigation-rehabilitation-nov2026",
+    "article": "hawayij-dhiyab-irrigation-lined-canal-and-intakes-2026",
+    "places": [
+      "tabni-town",
+      "deir",
+      "hawayij-dhiyab-lined-canal-place"
+    ],
+    "where": "حوايج ذياب",
+    "description": "يذكر الخبر تبطين المقطع وتركيب قساطل عند التوزيع.",
+    "topic": "تبطين قناة حوايج ذياب وتعيين نقاط توزيع الماء",
+    "period": "recent",
+    "axis": "recent"
+  },
+  {
+    "id": "tawatiha-irrigation-operation-report-2026-12-02",
+    "title": "وصف تشغيل شبكة ريّ الطواطحة",
+    "date": "٢ كانون الأوّل ٢٠٢٦",
+    "iso": "2026-12-02",
+    "sort": 2026.9178082191781,
+    "precision": "day",
+    "source": "sana-deir-tawatiha-buried-irrigation-dec2026",
+    "article": "tawatiha-irrigation-buried-network-hours-dec2026",
+    "places": [
+      "abu-kamal",
+      "tawatiha-irrigation-network-place"
+    ],
+    "where": "الطواطحة والعبّاس والقطعة",
+    "description": "يورد الخبر اسم القرى المخدومة وساعات الضخّ كما وصفها مدير المشروع.",
+    "topic": "مساحة شبكة الطواطحة وساعات ضخّها في كانون الأوّل ٢٠٢٦",
+    "period": "recent",
+    "axis": "economy"
   }
 ]

@@ -1357,5 +1357,89 @@
       "تدعيم"
     ],
     "category": "العمارة والسجلّ الأثريّ"
+  },
+  {
+    "id": "irrigation-water-duty",
+    "term": "المقنّن المائيّ",
+    "display": "المقنّن المائيّ",
+    "definition": "مقدار الماء المحدّد لمساحة مرويّة خلال دورة سقي وفق التعريف الوارد في نصّ سنة ٢٠٠٥.",
+    "example": "اقتران المقنّن بجدول توزيع ماء الشبكة في المادّة ٢٢.",
+    "path": "article-deir-irrigation-distribution-schedule-and-duty-2005.html",
+    "keywords": [
+      "دورة الريّ",
+      "هكتار",
+      "جدول توزيع"
+    ],
+    "category": "الماء والريّ"
+  },
+  {
+    "id": "record-of-acquired-water-right",
+    "term": "جدول الحقوق المائيّة المكتسبة",
+    "display": "جدول الحقوق المائيّة المكتسبة",
+    "definition": "قيد إداريّ يجمع الأسماء وطبيعة الحقوق المائيّة ومقاديرها في نطاق التثبيت.",
+    "example": "جدول المادّة التاسعة من قانون ٢٠٠٥.",
+    "path": "article-deir-water-rights-2005-register-acquired-right-and-parcel.html",
+    "keywords": [
+      "حقّ الماء",
+      "اسم المنتفع",
+      "صحيفة عقاريّة"
+    ],
+    "category": "الماء والريّ"
+  },
+  {
+    "id": "agricultural-open-covered-drain",
+    "term": "مَصرِف زراعيّ",
+    "display": "مَصرِف زراعيّ",
+    "definition": "خطّ يحمل ماءً زائدًا عن حاجة الأرض بعد السقي. وقد يكون مكشوفًا أو مغطّى.",
+    "example": "المصارف المذكورة في برنامج القطاع السادس سنة ٢٠١٩.",
+    "path": "article-deir-sector-six-2019-open-covered-drains-vs-irrigation.html",
+    "keywords": [
+      "الصرف الزراعي",
+      "ردم",
+      "الريّ"
+    ],
+    "category": "الماء والريّ"
+  },
+  {
+    "id": "desilting-an-irrigation-channel",
+    "term": "تعزيل القناة",
+    "display": "تعزيل القناة",
+    "definition": "إخراج طمي ورواسب من مجرى القناة لاستعادة حيّز يتدفّق فيه الماء.",
+    "example": "وصف ورشة القطاع السادس في حزيران ٢٠٢٦.",
+    "path": "article-deir-sector-six-canal-silt-and-joints-jun2026.html",
+    "keywords": [
+      "طمي",
+      "قناة الريّ",
+      "صيانة"
+    ],
+    "category": "الماء والريّ"
+  },
+  {
+    "id": "irrigation-intake-at-field-network",
+    "term": "مأخذ الريّ",
+    "display": "مأخذ الريّ",
+    "definition": "موضع يتسلّم منه فرع أو تجهيز حقليّ الماء من خطّ التوزيع.",
+    "example": "المآخذ وصناديق التجميع في مشروع الطواطحة.",
+    "path": "article-tawatiha-irrigation-buried-network-hours-dec2026.html",
+    "keywords": [
+      "توزيع الماء",
+      "أنابيب",
+      "حقل"
+    ],
+    "category": "الماء والريّ"
+  },
+  {
+    "id": "secondary-irrigation-channel-text",
+    "term": "قناة ثانويّة للريّ",
+    "display": "قناة ثانويّة للريّ",
+    "definition": "مجرى متفرّع عن القناة الرئيسة يتّجه إلى قسم من رقعة السقي.",
+    "example": "فرعٌ تتبّع المسح اتّجاهه إلى المدينة السفلى في تلّ الشيخ حمد.",
+    "path": "article-khabur-banat-secondary-channel-lower-town-tell-sheikh-hamad.html",
+    "keywords": [
+      "فرع",
+      "القناة الرئيسة",
+      "الخابور"
+    ],
+    "category": "الماء والريّ"
   }
 ]
