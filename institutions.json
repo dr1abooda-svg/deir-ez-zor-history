@@ -2078,5 +2078,87 @@
     "docs": [
       "syrmh-mousa-deir-factories-and-crafts-1993-p262"
     ]
+  },
+  {
+    "id": "abu-kamal-cereal-reception-centre",
+    "title": "مركز استلام الحبوب في البوكمال",
+    "type": "مركز حبوب",
+    "summary": "تُقرأ وظيفته للشحن المباشر في ٢٠٢٢ مع إعادة افتتاحه لاستلام القمح في ٢٠٢٦.",
+    "places": [
+      "abu-kamal-grain-receiving-centre-place",
+      "abu-kamal"
+    ],
+    "articles": [
+      "abu-kamal-wheat-direct-shipping-and-permanent-centres-2022",
+      "abu-kamal-wheat-centre-reopening-and-local-receiving-2026"
+    ],
+    "people": [],
+    "events": [
+      "abu-kamal-2022-direct-wheat-centre-report",
+      "abu-kamal-grain-centre-reopened-2026-06-22"
+    ],
+    "docs": [
+      "furat-abu-kamal-direct-wheat-transfer-centre-jun2022",
+      "syriatv-abu-kamal-grain-centre-reopening-jun2026"
+    ]
+  },
+  {
+    "id": "tawamiya-baraka-private-cotton-gin",
+    "title": "معمل البركة لحلج القطن",
+    "type": "محلج خاصّ",
+    "summary": "يسمّي تقرير ٢٠٢٤ موضع المعمل في التواميّة ويورد وصف تشغيله وأثر التوقّف على العاملين.",
+    "places": [
+      "tawamiya-baraka-gin-place"
+    ],
+    "articles": [
+      "tawamiya-baraka-gin-closure-and-two-product-markets-2024"
+    ],
+    "people": [],
+    "events": [
+      "tawamiya-private-gin-stoppage-report-2024-03-03"
+    ],
+    "docs": [
+      "enab-tawamiya-private-cotton-gin-and-labour-2024"
+    ]
+  },
+  {
+    "id": "abu-kamal-industrial-council-chamber-record",
+    "title": "المجلس الصناعيّ في البوكمال",
+    "type": "مجلس محلّيّ",
+    "summary": "ورد في حصيلة عمل ممثلي الغرفة في البوكمال لتنسيق مطالب القطاع الصناعيّ.",
+    "places": [
+      "abu-kamal"
+    ],
+    "articles": [
+      "abu-kamal-chamber-business-representation-and-shop-survey-2026"
+    ],
+    "people": [],
+    "events": [
+      "abu-kamal-chamber-business-activity-account-2026-12-01"
+    ],
+    "docs": [
+      "furat-deir-chamber-abu-kamal-business-representation-dec2026"
+    ]
+  },
+  {
+    "id": "deir-womens-business-council-bazaar-record",
+    "title": "مجلس سيدات الأعمال في دير الزور",
+    "type": "مجلس أعمال",
+    "summary": "تنسب إليه التغطية التنظيم المشترك لبازار تشرين الأول مع غرفة التجارة.",
+    "places": [
+      "deir"
+    ],
+    "articles": [
+      "deir-womens-bazaar-goods-and-food-processing-training-2026",
+      "deir-women-producer-market-and-october-bazaar-sequence-2026"
+    ],
+    "people": [],
+    "events": [
+      "deir-womens-heritage-bazaar-report-2026-10-13"
+    ],
+    "docs": [
+      "sana-deir-womens-bazaar-local-crafts-oct2026",
+      "alsouriya-deir-market-women-breadwinners-nov2026"
+    ]
   }
 ]

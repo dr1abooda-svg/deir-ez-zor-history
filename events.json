@@ -5834,5 +5834,395 @@
     "topic": "موعد السوق الأسبوعيّة وصلتها بمربّي القرى",
     "period": "recent",
     "axis": "economy"
+  },
+  {
+    "id": "terqa-ice-storage-ao20161-approx-date",
+    "iso": "",
+    "date": "نحو ١٧٨٠ ق.م.",
+    "title": "لوح زمري ليم عن إنشاء موضع لحفظ الثلج",
+    "where": "ترقا",
+    "description": "يرد اسم ترقا في قراءة النقش ويُحفظ موضع العثور غير معيّن.",
+    "precision": "year",
+    "sort": -1780,
+    "source": "louvre-terqa-icehouse-tablet-ao20161",
+    "article": "terqa-icehouse-foundation-and-tablet-provenance-ao20161",
+    "places": [
+      "ashara-terqa",
+      "mari-tell-hariri"
+    ],
+    "topic": "حفظ الثلج في ترقا وشاهد الإنشاء",
+    "period": "ancient",
+    "axis": "archaeology"
+  },
+  {
+    "id": "dura-vineyard-pdura25-180-02-17",
+    "iso": "0180-02-17",
+    "date": "١٧ شباط ١٨٠م",
+    "title": "قيد بيع نصف كرم في رقّ من دورا",
+    "where": "دورا أوروبوس",
+    "description": "تثبت الأسطر حصة في كرم بحدوده وتورد ثمناً للمعاملة بجميع عناصرها.",
+    "precision": "day",
+    "sort": 180.1288,
+    "source": "vanderspek-pdura25-vineyard-and-existing-boundaries-180",
+    "article": "pdura25-vineyard-conveyance-and-existing-rights-180",
+    "places": [
+      "dura-europos"
+    ],
+    "topic": "بيع الكرم وصيغ الحيازة في رقوق دورا",
+    "period": "ancient",
+    "axis": "archaeology"
+  },
+  {
+    "id": "dura-khabur-land-deed-227",
+    "iso": "0227",
+    "date": "٢٢٧م",
+    "title": "عقد بيع أرض على الخابور في وثائق دورا",
+    "where": "الخابور، رقّ من مجموعة دورا",
+    "description": "يذكر الشرح مقدار الثمن وصيغة نقل الحقّ في الأرض.",
+    "precision": "year",
+    "sort": 227.5,
+    "source": "vanderspek-pdura26-khabur-river-land-sale-227",
+    "article": "pdura26-khabur-river-land-sale-tenure-and-price-227",
+    "places": [
+      "dura-europos"
+    ],
+    "topic": "عقد أرض على الخابور وصيغة انتقال الملك",
+    "period": "ancient",
+    "axis": "archaeology"
+  },
+  {
+    "id": "usda-aleppo-wool-prospects-including-deir-1926",
+    "iso": "1926",
+    "date": "١٩٢٦",
+    "title": "تقدير نصيب دير الزور من صوف سوق حلب",
+    "where": "دير الزور وحلب",
+    "description": "يفصل الخبر بين تقدير الجزّ سنة ١٩٢٥ وتوقّعات الموسم التالي.",
+    "precision": "year",
+    "sort": 1926.4986301369863,
+    "source": "usda-syrian-wool-deir-aleppo-estimates-1926",
+    "article": "deir-wool-clip-bale-estimate-and-aleppo-market-1925-1926",
+    "places": [
+      "deir",
+      "aleppo-city"
+    ],
+    "topic": "الصوف في حسابات التوريد إلى حلب",
+    "period": "modern",
+    "axis": "economy"
+  },
+  {
+    "id": "usda-deir-cotton-expansion-estimate-1956",
+    "iso": "1956",
+    "date": "١٩٥٦",
+    "title": "وصف توسّع القطن في دير الزور والحسكة",
+    "where": "دير الزور ضمن موسم سورية",
+    "description": "تورد النشرة تقدير الموسم الوطنيّ وتصف توزّع الحقول والمحالج.",
+    "precision": "year",
+    "sort": 1956.5,
+    "source": "usda-deir-hasakeh-cotton-acreage-expansion-1956",
+    "article": "deir-hasakeh-cotton-expansion-and-ginning-geography-1956",
+    "places": [
+      "deir",
+      "aleppo-city"
+    ],
+    "topic": "التوسّع في الحقول وتوزّع أماكن الحلج",
+    "period": "modern",
+    "axis": "economy"
+  },
+  {
+    "id": "regional-cotton-centre-network-deir-2021-08-13",
+    "iso": "2021-08-13",
+    "date": "١٣ آب ٢٠٢١",
+    "title": "ذكر مركز دير الزور في شبكة استلام القطن الإقليميّة",
+    "where": "دير الزور والرقة والحسكة",
+    "description": "أوضح التقرير أن افتتاح الشبكة ضمّ أربع نقاط استلام.",
+    "precision": "day",
+    "sort": 2021.613698630137,
+    "source": "northpress-cotton-reception-network-deir-raqqa-hasaka-2021",
+    "article": "deir-cotton-reception-in-regional-four-centre-network-2021",
+    "places": [
+      "deir",
+      "raqqa"
+    ],
+    "topic": "توزع مراكز شراء القطن في الفرات والجزيرة",
+    "period": "recent",
+    "axis": "economy"
+  },
+  {
+    "id": "baghouz-first-date-festival-2021-09-05",
+    "iso": "2021-09-05",
+    "date": "٥ أيلول ٢٠٢١",
+    "title": "عرض أصناف التمور في مهرجان الباغوز الأوّل",
+    "where": "الباغوز",
+    "description": "سمّى أحد المزارعين أصنافاً ممّا عرض في المهرجان.",
+    "precision": "day",
+    "sort": 2021.676712328767,
+    "source": "northpress-baghouz-first-date-festival-variety-names-2021",
+    "article": "baghouz-first-palm-festival-date-variety-labels-2021",
+    "places": [
+      "deir",
+      "abu-kamal",
+      "baghouz-date-festival-place"
+    ],
+    "topic": "تسمية التمور ومعرض المنتجين في الباغوز",
+    "period": "recent",
+    "axis": "economy"
+  },
+  {
+    "id": "abu-kamal-2022-direct-wheat-centre-report",
+    "iso": "2022-06-22",
+    "date": "٢٢ حزيران ٢٠٢٢",
+    "title": "خبر استلام قمح البوكمال للشحن إلى المراكز الدائمة",
+    "where": "البوكمال",
+    "description": "سمّى الخبر الميادين ودير الزور وجهتين لشحن الحبوب بعد وزنها.",
+    "precision": "day",
+    "sort": 2022.4712328767123,
+    "source": "furat-abu-kamal-direct-wheat-transfer-centre-jun2022",
+    "article": "abu-kamal-wheat-direct-shipping-and-permanent-centres-2022",
+    "places": [
+      "abu-kamal",
+      "mayadin",
+      "deir",
+      "abu-kamal-grain-receiving-centre-place"
+    ],
+    "topic": "نقل القمح من مركز مباشر إلى مراكز الحفظ",
+    "period": "recent",
+    "axis": "economy"
+  },
+  {
+    "id": "al-jalaa-saalu-date-auctions-news-2023-10-31",
+    "iso": "2023-10-31",
+    "date": "٣١ تشرين الأول ٢٠٢٣",
+    "title": "خبر تصديق مزايدتي تمر الجلاء وسعلو",
+    "where": "الجلاء وسعلو",
+    "description": "فصّل التصريح مقدار الثمر الملقّح وغير الملقّح المقدّر لكلّ مركز.",
+    "precision": "day",
+    "sort": 2023.8301369863013,
+    "source": "alwatan-al-jalaa-and-saalu-date-auctions-2023",
+    "article": "al-jalaa-saalu-date-harvest-auctions-and-grade-classification-2023",
+    "places": [
+      "al-jalaa-nahiya",
+      "saalu-rural-deir-place",
+      "deir",
+      "al-jalaa-date-production-place"
+    ],
+    "topic": "عقدا بيع ثمار النخيل بالفصل بين أصنافها",
+    "period": "recent",
+    "axis": "economy"
+  },
+  {
+    "id": "shaafa-raqqa-olive-press-route-report-2023-12-24",
+    "iso": "2023-12-24",
+    "date": "٢٤ كانون الأول ٢٠٢٣",
+    "title": "نشر شهادات عن طريق زيتون الشعفة إلى معاصر الرقة",
+    "where": "الشعفة والرقة",
+    "description": "يصف الخبر تجميع الثمار ونقلها للعصر في الرقة.",
+    "precision": "day",
+    "sort": 2023.978082191781,
+    "source": "enab-shaafa-olives-raqqa-press-route-dec2023",
+    "article": "shaafa-olive-fruit-and-raqqa-press-supply-route-2023",
+    "places": [
+      "deir",
+      "abu-kamal",
+      "raqqa",
+      "shaafa-olive-orchards-place"
+    ],
+    "topic": "مسلك ثمار الزيتون من البستان إلى المعصرة",
+    "period": "recent",
+    "axis": "economy"
+  },
+  {
+    "id": "tawamiya-private-gin-stoppage-report-2024-03-03",
+    "iso": "2024-03-03",
+    "date": "٣ آذار ٢٠٢٤",
+    "title": "نشر خبر توقّف محلج البركة في التواميّة",
+    "where": "التواميّة",
+    "description": "فصل التقرير بين تاريخ الصورة من شباط ووقت نشر خبر تعطّل العمل.",
+    "precision": "day",
+    "sort": 2024.1693989071039,
+    "source": "enab-tawamiya-private-cotton-gin-and-labour-2024",
+    "article": "tawamiya-baraka-gin-closure-and-two-product-markets-2024",
+    "places": [
+      "deir",
+      "tawamiya-baraka-gin-place"
+    ],
+    "topic": "تصريف الألياف والبذار من محلج خاصّ",
+    "period": "recent",
+    "axis": "economy"
+  },
+  {
+    "id": "deir-temporary-cotton-centre-report-2024-10-07",
+    "iso": "2024-10-07",
+    "date": "٧ تشرين الأول ٢٠٢٤",
+    "title": "نشر خبر استقبال القطن في مركز مؤقّت داخل دير الزور",
+    "where": "دير الزور قرب مركز حبوب الفرات",
+    "description": "ميّز الخبر فرز القطن ووزنه في المدينة من شحنه للحلج.",
+    "precision": "day",
+    "sort": 2024.7650273224044,
+    "source": "shamnews-deir-temporary-urban-cotton-centre-opening-2024",
+    "article": "deir-temporary-urban-cotton-reception-and-grading-october-2024",
+    "places": [
+      "deir",
+      "aleppo-city",
+      "deir-temporary-cotton-reception-site-place"
+    ],
+    "topic": "افتتاح مركز مدينة دير الزور المؤقّت لفرز القطن",
+    "period": "recent",
+    "axis": "economy"
+  },
+  {
+    "id": "abukamal-alqaim-trade-reopening-2025-06-14",
+    "iso": "2025-06-14",
+    "date": "١٤ حزيران ٢٠٢٥",
+    "title": "استئناف العبور التجاري في البوكمال–القائم",
+    "where": "البوكمال والقائم",
+    "description": "يورد تقرير تمّوز موعد استئناف عمل المنفذ وأمثلةً لفئات السلع.",
+    "precision": "day",
+    "sort": 2025.4493150684932,
+    "source": "enab-abu-kamal-border-commodity-classes-reopening-2025",
+    "article": "abu-kamal-al-qaim-reopening-and-commodity-categories-2025",
+    "places": [
+      "deir",
+      "abu-kamal",
+      "abu-kamal-al-qaim-trade-crossing-place"
+    ],
+    "topic": "استئناف توريد السلع عبر منفذ البوكمال",
+    "period": "recent",
+    "axis": "economy"
+  },
+  {
+    "id": "baghouz-fourth-date-festival-2025-09-17",
+    "iso": "2025-09-17",
+    "date": "١٧ أيلول ٢٠٢٥",
+    "title": "إقامة الدورة الرابعة من مهرجان تمور الباغوز",
+    "where": "الباغوز",
+    "description": "يصف التقرير مشاركة أكثر من ثلاثين مزارعاً بحسب منظّم المهرجان.",
+    "precision": "day",
+    "sort": 2025.7095890410958,
+    "source": "northpress-baghouz-fourth-date-festival-growers-2025",
+    "article": "baghouz-fourth-date-festival-grower-stands-and-judging-2025",
+    "places": [
+      "deir",
+      "abu-kamal",
+      "baghouz-date-festival-place"
+    ],
+    "topic": "معرض التمور بين العرض والمنافسة والتسويق",
+    "period": "recent",
+    "axis": "economy"
+  },
+  {
+    "id": "deir-central-park-spring-shopping-fair-2026-05-17",
+    "iso": "2026-05-17",
+    "date": "١٧ أيار ٢٠٢٦",
+    "title": "افتتاح مهرجان الربيع للتسوّق في الحديقة المركزيّة",
+    "where": "دير الزور",
+    "description": "ذكرت التغطية الألبسة والموادّ الغذائيّة والمنظّفات بين السلع المعروضة.",
+    "precision": "day",
+    "sort": 2026.372602739726,
+    "source": "sana-deir-central-park-spring-market-opening-may2026",
+    "article": "deir-spring-retail-fair-central-park-may2026",
+    "places": [
+      "deir",
+      "deir-central-park-spring-fair-place"
+    ],
+    "topic": "فعاليّة تجاريّة مؤقّتة في الفضاء العام",
+    "period": "recent",
+    "axis": "economy"
+  },
+  {
+    "id": "abu-kamal-grain-centre-reopened-2026-06-22",
+    "iso": "2026-06-22",
+    "date": "٢٢ حزيران ٢٠٢٦",
+    "title": "إعلان إعادة افتتاح مركز حبوب البوكمال",
+    "where": "البوكمال",
+    "description": "حدّد الخبر عودة الاستلام بعد التأهيل لخدمة المزارعين في المدينة والقرى المجاورة.",
+    "precision": "day",
+    "sort": 2026.4712328767123,
+    "source": "syriatv-abu-kamal-grain-centre-reopening-jun2026",
+    "article": "abu-kamal-wheat-centre-reopening-and-local-receiving-2026",
+    "places": [
+      "abu-kamal",
+      "deir",
+      "abu-kamal-grain-receiving-centre-place"
+    ],
+    "topic": "بدء خدمة الاستلام في موسم القمح بعد التأهيل",
+    "period": "recent",
+    "axis": "economy"
+  },
+  {
+    "id": "deir-womens-heritage-bazaar-report-2026-10-13",
+    "iso": "2026-10-13",
+    "date": "١٣ تشرين الأول ٢٠٢٦",
+    "title": "نشر خبر بازار الحرف والمنتجات المنزليّة",
+    "where": "دير الزور",
+    "description": "نظّم البازار مجلس سيدات الأعمال بالتعاون مع الغرفة حسب التغطية.",
+    "precision": "day",
+    "sort": 2026.7808219178082,
+    "source": "sana-deir-womens-bazaar-local-crafts-oct2026",
+    "article": "deir-womens-bazaar-goods-and-food-processing-training-2026",
+    "places": [
+      "deir"
+    ],
+    "topic": "بازار نسائيّ يجمع العرض بالتسويق",
+    "period": "recent",
+    "axis": "economy"
+  },
+  {
+    "id": "deir-women-product-market-opening-2026-11-03",
+    "iso": "2026-11-03",
+    "date": "٣ تشرين الثاني ٢٠٢٦",
+    "title": "خبر افتتاح سوق للمنتجات التي تعرضها الأسر المعيلة",
+    "where": "دير الزور",
+    "description": "يتابع الخبر عرض منتجات المعيلات بعد بازار تشرين الأول دون كشف تشغيل مستمرّ.",
+    "precision": "day",
+    "sort": 2026.8383561643836,
+    "source": "alsouriya-deir-market-women-breadwinners-nov2026",
+    "article": "deir-women-producer-market-and-october-bazaar-sequence-2026",
+    "places": [
+      "deir",
+      "deir-women-producers-market-2026-place"
+    ],
+    "topic": "انتقال المنتج المنزليّ من فعاليّة إلى سوق",
+    "period": "recent",
+    "axis": "institutions"
+  },
+  {
+    "id": "shumaytiyya-cold-units-operation-account-2026-11-06",
+    "iso": "2026-11-06",
+    "date": "٦ تشرين الثاني ٢٠٢٦",
+    "title": "نشر تقرير وحدتي التخزين والتبريد في الشميطيّة",
+    "where": "الشميطيّة",
+    "description": "يعيّن التقرير الوحدتين والموادّ التي تحفظانها وسعة كلّ واحدة.",
+    "precision": "day",
+    "sort": 2026.8465753424657,
+    "source": "sana-shumaytiyya-two-cold-storage-units-nov2026",
+    "article": "shumaytiyya-cold-storage-capacity-and-produce-marketing-2026",
+    "places": [
+      "deir",
+      "shumaytiyya-village",
+      "shmaitieh-wholesale-market-place",
+      "shumaytiyya-cold-store-place"
+    ],
+    "topic": "التخزين قبل تسويق المحاصيل والألبان",
+    "period": "recent",
+    "axis": "economy"
+  },
+  {
+    "id": "abu-kamal-chamber-business-activity-account-2026-12-01",
+    "iso": "2026-12-01",
+    "date": "١ كانون الأول ٢٠٢٦",
+    "title": "خبر حصيلة عمل ممثّلي غرفة التجارة في البوكمال",
+    "where": "البوكمال",
+    "description": "يتناول الخبر حصر المحالّ وتأطير ممثّلي الصناعة وسيدات الأعمال.",
+    "precision": "day",
+    "sort": 2026.9150684931508,
+    "source": "furat-deir-chamber-abu-kamal-business-representation-dec2026",
+    "article": "abu-kamal-chamber-business-representation-and-shop-survey-2026",
+    "places": [
+      "deir",
+      "abu-kamal"
+    ],
+    "topic": "تمثيل تجّار البوكمال ومجالس أصحاب الأعمال",
+    "period": "recent",
+    "axis": "institutions"
   }
 ]

@@ -2624,5 +2624,155 @@
     },
     "synthesis": "تحفظ الشهادتان سيرتَي انتقال مهارة، وتُقابلان بسند دكّان أو طلب صنعة عند العثور عليه.",
     "followup": "qamishli-deiri-kallash-workshop-transfer-and-size-requests-2024-next"
+  },
+  {
+    "id": "pdura25-and-pdura26-transfer-wording",
+    "title": "حيازة الكرم وملكيّة أرض الخابور",
+    "question": "ما الذي يتغيّر في وصف مقدار الحقّ بين العقدين؟",
+    "left": {
+      "source": "vanderspek-pdura25-vineyard-and-existing-boundaries-180",
+      "finding": "تُحيل ورقة الكرم إلى حدود وحيازة سابقتين."
+    },
+    "right": {
+      "source": "vanderspek-pdura26-khabur-river-land-sale-227",
+      "finding": "ينقل الباحث من عقد الخابور صيغة أوسع في البيع والإدارة."
+    },
+    "synthesis": "تُختبر قابلية المقارنة عند تثبيت قراءة الصيغتين وموقع كلّ عقار وزمن المعاملة.",
+    "followup": "pdura25-vineyard-conveyance-and-existing-rights-180-next"
+  },
+  {
+    "id": "terqa-seal-evidence-and-icehouse-tablet",
+    "title": "أثر الختم وموضع ذكر المنشأة في ترقا",
+    "question": "أيّ صلة تثبتها بيانات التحف في كلّ ملفّ؟",
+    "left": {
+      "source": "podany-terqa-gimil-ninkarrak-sealed-distributions",
+      "finding": "يربط الختم لوح توزيع بملفّ جِمِل نِنكرّاك."
+    },
+    "right": {
+      "source": "louvre-terqa-icehouse-tablet-ao20161",
+      "finding": "يسمّي نقش اللوح ترقا موضعاً للمنشأة، وقيد اكتشاف القطعة غير معيّن."
+    },
+    "synthesis": "مكان الحديث عن السجلّ أو المنشأة يحتاج سنداً مستقلاً عن مكان حفظ اللوح.",
+    "followup": "terqa-distribution-list-gimil-ninkarrak-seal-link-next"
+  },
+  {
+    "id": "abu-kamal-grain-transfer-and-restart-2022-2026",
+    "title": "شحن قمح البوكمال في ٢٠٢٢ وإعادة تشغيل المركز في ٢٠٢٦",
+    "question": "أيّ جانب من الخدمة يتابعه كلّ خبر؟",
+    "left": {
+      "source": "furat-abu-kamal-direct-wheat-transfer-centre-jun2022",
+      "finding": "يتابع خبر ٢٠٢٢ استلام القمح محليّاً وشحنه إلى مركزين دائمين."
+    },
+    "right": {
+      "source": "syriatv-abu-kamal-grain-centre-reopening-jun2026",
+      "finding": "يؤرّخ خبر ٢٠٢٦ عودة المركز للاستقبال بعد التأهيل."
+    },
+    "synthesis": "يضبط سجلّ الحركة في كلّ موسم وجهة المخزون ومقدار ما نُقل.",
+    "followup": "abu-kamal-wheat-direct-shipping-and-permanent-centres-2022-next"
+  },
+  {
+    "id": "deir-cotton-regional-network-and-temporary-urban-centre",
+    "title": "مركز في شبكة ٢٠٢١ ومركز الفرز المؤقّت في ٢٠٢٤",
+    "question": "أين يحدّد الخبر موضع الفرز والوزن؟",
+    "left": {
+      "source": "northpress-cotton-reception-network-deir-raqqa-hasaka-2021",
+      "finding": "يذكر خبر ٢٠٢١ مركزاً في دير الزور من دون عنوان."
+    },
+    "right": {
+      "source": "shamnews-deir-temporary-urban-cotton-centre-opening-2024",
+      "finding": "يعيّن تقرير ٢٠٢٤ موضعاً مؤقّتاً داخل المدينة قرب مركز حبوب الفرات."
+    },
+    "synthesis": "تُقرأ التغطية الأولى على مستوى الشبكة، ويدخل موضع المدينة في القيد الذي سمّاه.",
+    "followup": "deir-cotton-reception-in-regional-four-centre-network-2021-next"
+  },
+  {
+    "id": "tawamiya-private-gin-and-city-receipt-centre",
+    "title": "محلج التواميّة ومركز استلام القطن المؤقّت في المدينة",
+    "question": "كيف يختلف التوريد عن الحلج عند المصدر؟",
+    "left": {
+      "source": "enab-tawamiya-private-cotton-gin-and-labour-2024",
+      "finding": "يفصل معمل البركة البذار عن القطن المحلوج ويبيعهما لجهات مختلفة."
+    },
+    "right": {
+      "source": "shamnews-deir-temporary-urban-cotton-centre-opening-2024",
+      "finding": "يصف الخبر وزن المحصول وفرزه داخل المدينة والحلج في محافظات أخرى."
+    },
+    "synthesis": "تُفهرس جهة الوزن والحلج والبيع منفصلةً عند تتبّع الحمولة.",
+    "followup": "tawamiya-baraka-gin-closure-and-two-product-markets-2024-next"
+  },
+  {
+    "id": "baghouz-date-fairs-varieties-and-growers",
+    "title": "أسماء التمور وعدد المزارعين بين دورتين من مهرجان الباغوز",
+    "question": "أيّ وحدة عدّ وصفها كلّ تقرير؟",
+    "left": {
+      "source": "northpress-baghouz-fourth-date-festival-growers-2025",
+      "finding": "أسند تقرير ٢٠٢٥ عدد المشاركين إلى تصريح المنظّم."
+    },
+    "right": {
+      "source": "northpress-baghouz-first-date-festival-variety-names-2021",
+      "finding": "حفظ تقرير ٢٠٢١ أسماء منتج وعدد أصناف من إفادة مزارع."
+    },
+    "synthesis": "يُقابل تنوّع الثمار بعدد العارضين من خلال قوائم الدورة نفسها.",
+    "followup": "baghouz-fourth-date-festival-grower-stands-and-judging-2025-next"
+  },
+  {
+    "id": "date-auctions-and-festival-exhibits",
+    "title": "مزايدات ثمار النخيل ومعرض تمور الباغوز",
+    "question": "ما الذي تثبته الأرقام عن انتقال الثمار؟",
+    "left": {
+      "source": "alwatan-al-jalaa-and-saalu-date-auctions-2023",
+      "finding": "يفصل خبر المزايدة تقديرات أوزان الثمار بحسب الفئة والمركز."
+    },
+    "right": {
+      "source": "northpress-baghouz-fourth-date-festival-growers-2025",
+      "finding": "يسند تقرير الباغوز العرض ومشاركة المزارعين إلى خبر يوم الفعاليّة."
+    },
+    "synthesis": "يُفرّق بين تقدير وزن المبيع في عقد وبين تنوّع العرض وتعدّد العارضين.",
+    "followup": "al-jalaa-saalu-date-harvest-auctions-and-grade-classification-2023-next"
+  },
+  {
+    "id": "shumaytiyya-storage-and-tabni-maize-dryer-capacity",
+    "title": "وحدتا التبريد في الشميطيّة ومجفّف الذرة في التبنّي",
+    "question": "كيف تُقرأ السعة الاسميّة في كلّ منشأة؟",
+    "left": {
+      "source": "sana-shumaytiyya-two-cold-storage-units-nov2026",
+      "finding": "يُعطى مقدار الوحدة المبردة بوزن البضاعة التي تستوعبها."
+    },
+    "right": {
+      "source": "alwatan-tabni-maize-drying-capacity-and-oversight-2023",
+      "finding": "يُعطى مقدار عمل المجفّف بوزن في الساعة."
+    },
+    "synthesis": "تتطلب مقارنة القدرة الفعليّة حفظ وقت التشغيل ومقدار الحمولة ووحدته.",
+    "followup": "shumaytiyya-cold-storage-capacity-and-produce-marketing-2026-next"
+  },
+  {
+    "id": "deir-womens-bazaar-and-women-producer-market",
+    "title": "بازار تشرين الأول وسوق المعيلات في تشرين الثاني",
+    "question": "أيّ مراحل العرض دُوّنت في كلّ تغطية؟",
+    "left": {
+      "source": "sana-deir-womens-bazaar-local-crafts-oct2026",
+      "finding": "تذكر سانا بازاراً للمنتجات الحرفيّة والغذائيّة."
+    },
+    "right": {
+      "source": "alsouriya-deir-market-women-breadwinners-nov2026",
+      "finding": "تثبت التغطية افتتاح سوق للمعيلات وتستعيد خبر البازار السابق."
+    },
+    "synthesis": "يُطلب كشف العارضات ومدة البيع قبل تحديد استمراريّة العمل بين الموقِعَين.",
+    "followup": "deir-womens-bazaar-goods-and-food-processing-training-2026-next"
+  },
+  {
+    "id": "abu-kamal-trade-actual-reopening-and-demand-records",
+    "title": "استئناف تجارة البوكمال ومطالب الغرفة",
+    "question": "كيف يقرأ الأرشيف الخبر والاقتراح المؤسّسيّ معًا؟",
+    "left": {
+      "source": "enab-abu-kamal-border-commodity-classes-reopening-2025",
+      "finding": "يؤرّخ التقرير العودة إلى العبور التجاريّ في حزيران ٢٠٢٥."
+    },
+    "right": {
+      "source": "furat-deir-chamber-abu-kamal-business-representation-dec2026",
+      "finding": "تسجّل الغرفة مطالب تطوير محليّة في كانون الأول ٢٠٢٦."
+    },
+    "synthesis": "يُبحث أثر المطالب في سجلات تنفيذ مستقلّة عن ضبط تاريخ افتتاح المعبر.",
+    "followup": "abu-kamal-al-qaim-reopening-and-commodity-categories-2025-next"
   }
 ]

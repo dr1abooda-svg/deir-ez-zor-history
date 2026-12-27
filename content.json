@@ -1,5 +1,5 @@
 {
-  "version": "34.0.0",
+  "version": "35.0.0",
   "periods": [
     {
       "id": "ancient",
@@ -9724,6 +9724,292 @@
       "url": "https://documents1.worldbank.org/curated/en/498841468914367949/pdf/multi0page.pdf#page=18",
       "note": "يؤرّخ التوقيع وعدم نفاذ الاتفاق وإلغاءه، ويعرض ما جرى في التهيئة لموقع المعمل في دير الزور.",
       "workTitle": "Project Performance Audit Report: Syrian Arab Republic – Oilseed Processing Project (Loan 1631-SYR)"
+    },
+    {
+      "id": "vanderspek-pdura25-vineyard-and-existing-boundaries-180",
+      "title": "بيع كرم وحدود حيازته في P.Dura 25",
+      "by": "روبِرتوس يوهانس فان دِر سبيك",
+      "year": "2014",
+      "type": "دراسة أكاديميّة تقرأ نصّ عقد يونانيّ",
+      "locator": "ص 218، P.Dura 25، الأسطر 28–29؛ نشر Welles وآخرين ص 126–133",
+      "url": "https://www.academia.edu/6704523/Factor_Markets_in_Hellenistic_and_Parthian_Babylonia_331_BCE_224_CE_#:~:text=vineyard",
+      "note": "يعيّن العقد وتاريخه ويُناقش صيغة حدود الكرم وحقوق الحيازة التي وردت فيه.",
+      "workTitle": "Factor Markets in Hellenistic and Parthian Babylonia (331 BCE–224 CE)"
+    },
+    {
+      "id": "papyri-info-dura25-greek-text-vineyard-half-share",
+      "title": "نصّ بيع نصف كرم في الرقّ P.Dura 25",
+      "by": "Papyri.info، النصّ اليونانيّ من طبعة رقوق دورا",
+      "year": "١٨٠ ميلاديّة؛ الطبعة التاريخيّة ١٩٥٩",
+      "type": "نصّ وثيقة أثريّة مفهرس",
+      "locator": "P.Dura 25، Trismegistos 17222، الأسطر ٢٠–٣٢",
+      "url": "https://papyri.info/ddbdp/p.dura%3B%3B25",
+      "note": "يثبت النصّ نصف حصة الكرم، وصلتها بقسمة سابقة، والثمن المجمّع للمعاملة بفضّة صور.",
+      "workTitle": "P.Dura 25"
+    },
+    {
+      "id": "louvre-terqa-icehouse-tablet-ao20161",
+      "title": "لوح زمري ليم عن منشأة حفظ الثلج في ترقا",
+      "by": "متحف اللوفر، قسم آثار الشرق القديم",
+      "year": "نحو 1780 ق.م.، بحسب بطاقة المتحف",
+      "type": "لوح طينيّ مسماريّ مفهرس",
+      "locator": "AO 20161؛ وصف الكتابة وموضع العثور وقيد الاقتناء",
+      "url": "https://collections.louvre.fr/ark:/53355/cl010144876",
+      "note": "يصف الفهرس لوحاً طينيّاً ينسب إنشاء منشأة لحفظ الثلج إلى ترقا، ويترك موضع العثور على اللوح غير معيّن.",
+      "workTitle": "Tablette de Zimri-Lim, roi de Mari"
+    },
+    {
+      "id": "podany-terqa-gimil-ninkarrak-sealed-distributions",
+      "title": "ختم جِمِل نِنكرّاك على قائمة توزيع من ترقا",
+      "by": "أماندا هـ. بوداني، Aeon",
+      "year": "قراءة حديثة لألواح أواخر القرن الثامن عشر ق.م.",
+      "type": "شهادة باحثة عن معاينة لوح وأختامه",
+      "locator": "فقرات المعاينة في اللوفر، والقائمة ذات الاثني عشر اسماً، والألواح المحفورة في ترقا",
+      "url": "https://aeon.co/essays/in-the-3700-year-footsteps-of-a-king-a-barber-and-a-slave",
+      "note": "تشرح كيف وصل أثر ختم رقيم توزيع بأختام أخرى محفوظة في ألواح من حفريات ترقا.",
+      "workTitle": "In the 3,700-year footsteps of a king, a barber and a slave"
+    },
+    {
+      "id": "furat-abu-kamal-direct-wheat-transfer-centre-jun2022",
+      "title": "مركز الاستلام والشحن المباشر للقمح في البوكمال",
+      "by": "صحيفة الفرات، عن مدير فرع المؤسسة السورية للحبوب",
+      "year": "22 حزيران 2022",
+      "type": "تقرير محلّي يتضمّن تصريح الجهة المشغّلة",
+      "locator": "المتن عن القبان والمخبر ومراكز تخزين القمح الدائمة",
+      "url": "https://furat.alwehda.gov.sy/?p=83588",
+      "note": "يميّز مركز الشحن المباشر في البوكمال من مراكز الاستلام الدائمة، ويسمّي الميادين ودير الزور وجهتين لشحن القمح.",
+      "workTitle": "إعادة افتتاح مركز استلام القمح في مدينة البوكمال تخفف الأعباء عن الفلاحين"
+    },
+    {
+      "id": "northpress-cotton-reception-network-deir-raqqa-hasaka-2021",
+      "title": "دير الزور ضمن شبكة مراكز استقبال القطن سنة 2021",
+      "by": "وكالة نورث برس",
+      "year": "تشرين الأول 2021",
+      "type": "تقرير ميدانيّ وإفادات إداريّة",
+      "locator": "فقرة فتح مراكز الاستلام في 13 آب وإجمالي الاستلام المشترك",
+      "url": "https://npasyria.com/82046/",
+      "note": "يسمي مركزاً في دير الزور وثلاثة مراكز في الرقة والحسكة في تشغيل شبكة شراء القطن الإقليميّة.",
+      "workTitle": "في اليوم العالمي للقطن.. ما حال مزارعيه السوريين؟"
+    },
+    {
+      "id": "enab-tawamiya-private-cotton-gin-and-labour-2024",
+      "title": "توقّف محلج البركة الخاصّ في التواميّة والعمل المرتبط به",
+      "by": "عبادة الشيخ، عنب بلدي",
+      "year": "3 آذار 2024، والصورة في 5 شباط",
+      "type": "تقرير وصور ميدانيّة في عدد مؤرّخ",
+      "locator": "العدد 628، ص 5؛ فقرتا تصريف الألياف والبذار والعمل",
+      "url": "https://cdn.enabbaladi.net/arabic/wp-content/uploads/2024/03/Enab_Baladi-2Issue_628_-03_03_2024-1.pdf#page=5",
+      "note": "يسمّي محلج البركة في التواميّة ويصف توقفه ومنافذ بيع القطن والبذار قبل التوقّف.",
+      "workTitle": "دير الزور.. 110 عمال يفقدون فرصتهم بتوقف محلج خاص"
+    },
+    {
+      "id": "northpress-baghouz-fourth-date-festival-growers-2025",
+      "title": "مشاركة مزارعي التمر في مهرجان الباغوز الرابع",
+      "by": "وكالة نورث برس",
+      "year": "17 أيلول 2025",
+      "type": "خبر ميدانيّ وشهادات منظّمين ومزارعين",
+      "locator": "الفقرات عن المنظّمين وعدد العارضين ونتيجة المسابقة",
+      "url": "https://npasyria.com/222406/",
+      "note": "يثبت خبر المهرجان أن عرض التمر في الباغوز جمع مزارعين من المنطقة واشتمل على منافسة للمنتجات.",
+      "workTitle": "انطلاق فعاليات مهرجان التمور الرابع بريف دير الزور"
+    },
+    {
+      "id": "enab-abu-kamal-border-commodity-classes-reopening-2025",
+      "title": "فئات السلع في خبر استئناف التبادل عند البوكمال–القائم",
+      "by": "عنب بلدي",
+      "year": "تمّوز 2025؛ الافتتاح المذكور 14 حزيران 2025",
+      "type": "تقرير عن استئناف تجارة بريّة",
+      "locator": "العدد 700، صفحة PDF التاسعة؛ تصريح هيئة المنافذ وسلع التبادل",
+      "url": "https://cdn.enabbaladi.net/arabic/wp-content/uploads/2025/07/Enab_Baladi_700-20_07_2025.pdf.pdf#page=9",
+      "note": "يسند استئناف عبور السلع إلى افتتاح حزيران 2025، ويورد أمثلة لفئات البضائع في تصريح الهيئة.",
+      "workTitle": "معبر البوكمال يعيد رسم خارطة التبادل التجاري"
+    },
+    {
+      "id": "alsouriya-deir-market-women-breadwinners-nov2026",
+      "title": "سوق للمعيلات وتسويق السلع المنزليّة في دير الزور",
+      "by": "السوريّة نت، عن مديريّة الشؤون الاجتماعيّة والعمل",
+      "year": "3 تشرين الثاني 2026",
+      "type": "خبر محلّي عن افتتاح سوق",
+      "locator": "المتن عن الجهات المشاركة وفئات المنتجات وذكر البازار في الشهر السابق",
+      "url": "https://alsouriya.tv/deir-ez-zor-opens-womens-market-for-empowerment/",
+      "note": "يميّز افتتاح سوق لعرض منتجات الأسر المعيلة من إقامة بازار «تراثنا وحضارتنا» في الشهر السابق.",
+      "workTitle": "دير الزور تفتتح سوقاً لتمكين المعيلات وتسويق منتجاتهن"
+    },
+    {
+      "id": "usda-syrian-wool-deir-aleppo-estimates-1926",
+      "title": "تقدير صوف دير الزور وسوق حلب في نشرة 1926",
+      "by": "وزارة الزراعة في الولايات المتحدة، Foreign Crops and Markets",
+      "year": "1926؛ تقديرات موسمي 1925 و1926",
+      "type": "نشرة تجارة زراعيّة تاريخيّة مصوّرة",
+      "locator": "المجلّد 12، العدد 26، ص 878؛ Prospects for 1926 Syrian Wool Clip",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/95/Foreign_crops_and_markets_%28IA_foreigncropsmark1226unit%29.pdf#page=10",
+      "note": "تقدّر النشرة رصيد دير الزور من تجميعة الصوف وتقارن محصول 1925 بما يُتوقّع وصوله إلى حلب سنة 1926.",
+      "workTitle": "Prospects for 1926 Syrian Wool Clip"
+    },
+    {
+      "id": "usda-deir-hasakeh-cotton-acreage-expansion-1956",
+      "title": "التوسّع في زراعة قطن دير الزور والحسكة في نشرة 1956",
+      "by": "وزارة الزراعة في الولايات المتحدة، Foreign Crops and Markets",
+      "year": "1956؛ توقّعات موسم 1956–1957",
+      "type": "نشرة إحصائيّة زراعيّة مصوّرة",
+      "locator": "المجلّد 73، العدد 24، ص 20، الجدول والفقرات بعده",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Foreign_crops_and_markets_%28IA_foreigncropsmark7324unit%29.pdf#page=22",
+      "note": "تقابل نشرة القطن توسّع الزراعة في دير الزور والحسكة بتوزيع المحالج ووحدة تقدير الإنتاج الوطنيّ.",
+      "workTitle": "Expansion in Syria’s Cotton Production"
+    },
+    {
+      "id": "northpress-baghouz-first-date-festival-variety-names-2021",
+      "title": "عرض أصناف تمور الباغوز في مهرجان النخيل سنة 2021",
+      "by": "وكالة نورث برس",
+      "year": "5 أيلول 2021",
+      "type": "تغطية مهرجان وشهادة مزارع",
+      "locator": "فقرة أصناف التمر وإفادة منظّم المهرجان",
+      "url": "https://npasyria.com/78676/",
+      "note": "يسمّي التقرير أصنافاً معروضة في دورة النخيل الأولى ويصف مشاركة أهالي البلدة في تنظيمها.",
+      "workTitle": "مهرجان للنخيل في الباغوز بريف دير الزور الشرقي"
+    },
+    {
+      "id": "syriatv-abu-kamal-grain-centre-reopening-jun2026",
+      "title": "إعادة افتتاح مركز حبوب البوكمال لتسويق القمح سنة 2026",
+      "by": "تلفزيون سوريا، عن إدارة منطقة البوكمال",
+      "year": "22 حزيران 2026",
+      "type": "خبر عن افتتاح منشأة قائمة بعد التأهيل",
+      "locator": "المقدّمة والفقرة عن خدمة المدينة والقرى المحيطة",
+      "url": "https://www.syria.tv/%D8%A5%D8%B9%D8%A7%D8%AF%D8%A9-%D8%A7%D9%81%D8%AA%D8%AA%D8%A7%D8%AD-%D9%85%D8%B1%D9%83%D8%B2-%D8%A7%D9%84%D8%A8%D9%88%D9%83%D9%85%D8%A7%D9%84-%D9%84%D9%84%D8%AD%D8%A8%D9%88%D8%A8-%D9%84%D8%AA%D8%B3%D9%87%D9%8A%D9%84-%D8%AA%D8%B3%D9%88%D9%8A%D9%82-%D8%A7%D9%84%D9%82%D9%85%D8%AD-%D9%81%D9%8A-%D8%AF%D9%8A%D8%B1-%D8%A7%D9%84%D8%B2%D9%88%D8%B1",
+      "note": "يضبط تاريخ عودة العمل في مركز البوكمال لموسم 2026، وتصف إدارة المنطقة أثره على مسافة التوريد.",
+      "workTitle": "إعادة افتتاح مركز البوكمال للحبوب لتسهيل تسويق القمح في دير الزور"
+    },
+    {
+      "id": "alwatan-al-jalaa-and-saalu-date-auctions-2023",
+      "title": "مزايدتا ثمار النخيل في الجلاء وسعلو",
+      "by": "صحيفة الوطن السوريّة، عن المكتب التنفيذي ومديريّة الزراعة",
+      "year": "31 تشرين الأول 2023",
+      "type": "خبر عن تصديق عقدَين وقراءة مدير الزراعة",
+      "locator": "المقدّمة وفقرة عقدَي بيع ثمار النخيل والعلف",
+      "url": "https://alwatan.sy/%D8%B2%D8%B1%D8%A7%D8%B9%D8%A9-%D8%AF%D9%8A%D8%B1-%D8%A7%D9%84%D8%B2%D9%88%D8%B1-%D8%AA%D8%A8%D9%8A%D8%B9-26-%D8%B7%D9%86-%D8%AA%D9%85%D9%88%D8%B1-%D8%A8%D9%8093-%D9%85%D9%84%D9%8A%D9%88%D9%86%D8%A7/",
+      "note": "يميّز النصّ عقدَي استثمار الثمار، ويفصّل تقديرات التمر الملقّح والثمار العلفيّة في المركزين.",
+      "workTitle": "زراعة دير الزور تبيع 26 طن تمور بـ93 مليوناً … مدير الزراعة: إنتاجنا من الذرة الصفراء 21 ألف طن وأجرة تجفيف الكيلو 200 ليرة"
+    },
+    {
+      "id": "alwatan-tabni-maize-drying-capacity-and-oversight-2023",
+      "title": "وحدة تجفيف الذرة الصفراء في ناحية التبنّي",
+      "by": "صحيفة الوطن السوريّة، عن مديريّة الزراعة",
+      "year": "31 تشرين الأول 2023",
+      "type": "خبر عن التجهيز واتخاذ قرار للموسم",
+      "locator": "فقرة الذرة الصفراء، سعة المجفّف وتاريخ تركيب الوحدة",
+      "url": "https://alwatan.sy/%D8%B2%D8%B1%D8%A7%D8%B9%D8%A9-%D8%AF%D9%8A%D8%B1-%D8%A7%D9%84%D8%B2%D9%88%D8%B1-%D8%AA%D8%A8%D9%8A%D8%B9-26-%D8%B7%D9%86-%D8%AA%D9%85%D9%88%D8%B1-%D8%A8%D9%8093-%D9%85%D9%84%D9%8A%D9%88%D9%86%D8%A7/#:~:text=%D9%88%D8%B9%D9%86%20%D8%A5%D9%86%D8%AA%D8%A7%D8%AC%20%D9%85%D8%AD%D8%A7%D9%81%D8%B8%D8%A9%20%D8%AF%D9%8A%D8%B1%20%D8%A7%D9%84%D8%B2%D9%88%D8%B1",
+      "note": "يحفظ المساحة المنفّذة والخطّة وتقدير إنتاج الموسم وسعة الوحدة بالطن في الساعة.",
+      "workTitle": "زراعة دير الزور تبيع 26 طن تمور بـ93 مليوناً … مدير الزراعة: إنتاجنا من الذرة الصفراء 21 ألف طن وأجرة تجفيف الكيلو 200 ليرة"
+    },
+    {
+      "id": "shamnews-deir-temporary-urban-cotton-centre-opening-2024",
+      "title": "مركز استلام القطن المؤقّت داخل مدينة دير الزور",
+      "by": "شام نيوز، عن إفادات الشركة العامة للصناعات النسيجيّة واتحاد الفلّاحين",
+      "year": "7 تشرين الأول 2024",
+      "type": "خبر محلّي مؤرّخ",
+      "locator": "متن الخبر عن افتتاح المركز المؤقّت والفرز والوزن ووجهة الحلج",
+      "url": "https://sham-news.info/?p=9630",
+      "note": "يفصل خبر افتتاح موقع مؤقت في المدينة بين وزن المحصول وفرزه وبين معالجة القطن في المحافظات الأخرى.",
+      "workTitle": "بدء تسويق محصول القطن ضمن مدينة دير الزور بعد انقطاع 12 عاماً"
+    },
+    {
+      "id": "furat-deir-chamber-abu-kamal-business-representation-dec2026",
+      "title": "حصيلة تمثيل الغرفة التجاريّة في البوكمال",
+      "by": "صحيفة الفرات، عن تقرير غرفة تجارة وصناعة دير الزور",
+      "year": "1 كانون الأول 2026",
+      "type": "خبر عن تقرير مؤسّسيّ",
+      "locator": "الفقرات عن حصر المحال وتأسيس المجلس الصناعيّ ومجلس سيدات الأعمال",
+      "url": "https://furat.alwehda.gov.sy/?p=210626",
+      "note": "يُميّز متابعة التجّار والمنشآت وتأسيس هيئات محليّة عن مشروعات طُرحت ضمن مطالب الغرفة.",
+      "workTitle": "غرفة تجارة وصناعة دير الزور تستعرض حصيلة عملها في البوكمال وتؤكد مواصلة دعم النشاط الاقتصادي"
+    },
+    {
+      "id": "marro-michel-khabur-salt-tabatum-and-mari-dispatches",
+      "title": "طباق الملح ومواضع جمعه في وثائق ماري والخابور",
+      "by": "كاترين مارّو وسيسيل ميشيل",
+      "year": "2013، تاريخ نشر الفصل",
+      "type": "دراسة أثريّة ونصّية",
+      "locator": "ص 365 المطبوعة، فقرة Géographie du sel والحواشي 27–33",
+      "url": "https://files.core.ac.uk/download/pdf/52811914.pdf#page=68",
+      "note": "تقرأ رسائل ماري عن جمع الملح على الخابور وتوريده، وتنبه إلى مواضع متشابهة الأسماء.",
+      "workTitle": "Le sel dans les sociétés anciennes du Proche-Orient et du Caucase"
+    },
+    {
+      "id": "enab-shaafa-olives-raqqa-press-route-dec2023",
+      "title": "زيتون الشعفة وانتقال الثمار إلى معاصر الرقة",
+      "by": "عبادة الشيخ، عنب بلدي",
+      "year": "24 كانون الأول 2023",
+      "type": "تقرير ميدانيّ عن مزارعين وتاجر",
+      "locator": "فقرات المقابلات في الشعفة وقلّة المعاصر ووجهة نقل الثمار",
+      "url": "https://www.enabbaladi.net/679846/%D8%B1%D9%8A%D9%81-%D8%AF%D9%8A%D8%B1-%D8%A7%D9%84%D8%B2%D9%88%D8%B1-%D9%86%D8%AF%D8%B1%D8%A9-%D8%A7%D9%84%D9%85%D8%B9%D8%A7%D8%B5%D8%B1-%D9%88%D8%AA%D9%83%D8%A7%D9%84%D9%8A%D9%81-%D8%A7%D9%84%D9%86/",
+      "note": "يصف طرق تصريف ثمار الزيتون من ريف البوكمال وعصرها في الرقة، ويورد خبراً عن معصرة محلّيّة محدودة الطاقة.",
+      "workTitle": "ريف دير الزور.. ندرة المعاصر وتكاليف النقل ترفعان أسعار زيت الزيتون"
+    },
+    {
+      "id": "attalus-dura-property-transfer-pdura15-195bce",
+      "title": "حدود عقار وثمنه في وثيقة دورا P.Dura 15",
+      "by": "Attalus، ترجمة ووصف للنصّ المنشور عند فرانز كومون",
+      "year": "195 قبل الميلاد، تاريخ القراءة المنشورة",
+      "type": "وثيقة برديات ورقوق، ترجمة منشورة",
+      "locator": "النص 30، الأسطر 1–7؛ إحالة إلى Fouilles de Doura-Europos ص 286–296",
+      "url": "https://attalus.org/docs/other/inscr_30.html",
+      "note": "تثبت القراءة رقماً للثمن وآخر للجزاء، وتورد حدود العقار وبعض مراحل التحويل مع الإشارة إلى مواضع النقص.",
+      "workTitle": "Contract for Sale of Property at Dura-Europos"
+    },
+    {
+      "id": "vanderspek-pdura26-khabur-river-land-sale-227",
+      "title": "بيع أرض على الخابور في رقّ دورا P.Dura 26",
+      "by": "روبِرتوس يوهانس فان دِر سبيك",
+      "year": "2014",
+      "type": "دراسة أكاديميّة بإحالة إلى نشر الوثيقة",
+      "locator": "ص 218–219، P.Dura 26، نشر Welles وآخرين ص 134–141",
+      "url": "https://www.academia.edu/6704523/Factor_Markets_in_Hellenistic_and_Parthian_Babylonia_331_BCE_224_CE_",
+      "note": "ينسب الكاتب إلى الوثيقة رقماً للثمن ومساحة تقريبية، ويستخلص صيغة انتقال الملكيّة وفق ترجمته.",
+      "workTitle": "Factor Markets in Hellenistic and Parthian Babylonia (331 BCE–224 CE)"
+    },
+    {
+      "id": "sana-shumaytiyya-two-cold-storage-units-nov2026",
+      "title": "وحدتا التبريد والتخزين في الشميطيّة",
+      "by": "الوكالة العربيّة السوريّة للأنباء",
+      "year": "6 تشرين الثاني 2026، تاريخ النشر",
+      "type": "تقرير ميدانيّ وإفادة جمعيّة زراعيّة",
+      "locator": "فقرتا السعة والاستعمال، وشهادات مزارعين في المتن",
+      "url": "https://sana.sy/governorates/dayer-al-zoor/2627227/",
+      "note": "يُعيّن خبر القريّة عدد الوحدات وسعة كلّ منها وأنواع المنتجات، ويميّز تخزينها من تصريفها في السوق.",
+      "workTitle": "وحدتا التخزين والتبريد في الشميطية بريف دير الزور تدعمان المزارعين وتحفظان محاصيلهم"
+    },
+    {
+      "id": "sana-deir-womens-bazaar-local-crafts-oct2026",
+      "title": "بازار تراثنا وحضارتنا للمنتجات النسائيّة في مدينة دير الزور",
+      "by": "الوكالة العربيّة السوريّة للأنباء",
+      "year": "13 تشرين الأول 2026",
+      "type": "تقرير عن معرض تجاريّ وشهادات عارضات",
+      "locator": "المقدّمة، إفادة رئيسة المجلس، وشهادة مشاركة بوحدة التصنيع الغذائيّ",
+      "url": "https://sana.sy/en/economic/2350428/",
+      "note": "يعيّن جهتي تنظيم البازار وأقسام المعروضات، ويسجّل صلة تدريب مجموعة من النساء بالعرض التجاريّ.",
+      "workTitle": "Deir Ezzor women turn traditional skills into small business opportunities"
+    },
+    {
+      "id": "sana-deir-central-park-spring-market-opening-may2026",
+      "title": "مهرجان الربيع للتسوّق في الحديقة المركزيّة بدير الزور",
+      "by": "الوكالة العربيّة السوريّة للأنباء",
+      "year": "17 أيار 2026",
+      "type": "خبر عن افتتاح فعاليّة تجاريّة",
+      "locator": "خبر الافتتاح وإفادة أمين سرّ غرفة التجارة",
+      "url": "https://sana.sy/locals/2478047/",
+      "note": "يسمّي الحديقة المركزيّة موضع العرض ويحدّد أنواع سلع شاركت في الفعاليّة.",
+      "workTitle": "انطلاق مهرجان الربيع للتسوق في مدينة دير الزور"
+    },
+    {
+      "id": "ronahi-deir-ghabra-small-soap-workshop-2025",
+      "title": "ورشة رزوق الغبرة للصابون في ريف دير الزور الشرقي",
+      "by": "فضائيّة روناهي",
+      "year": "6 نيسان 2025",
+      "type": "مقابلة حرفيّة مؤرّخة",
+      "locator": "الفقرات عن بدء التجربة سنة 2012 والمشترين من خارج المنطقة",
+      "url": "https://ronahi.tv/ar/archives/278822",
+      "note": "يصف الخبر كيف تحوّلت صناعة الصابون من تجربة شخصيّة إلى ورشة صغيرة لها مشترون خارج ريفها.",
+      "workTitle": "صناعة الصابون من هواية إلى مصدرٍ للدخل"
     }
   ],
   "questions": [
@@ -18506,6 +18792,468 @@
         "deir-historic-oilseed-project-place"
       ],
       "period": "modern",
+      "status": "مفتوح"
+    },
+    {
+      "id": "pdura25-vineyard-conveyance-and-existing-rights-180-next",
+      "title": "نصف الكرم وحدود الحقوق السابقة",
+      "summary": "تقرأ الدراسة قيد بيع كرم بعد دخول دورا في الحكم الرومانيّ، وتناقش ما تدلّ عليه إحالة العقد إلى حدود العقار وحقوق حيازته السابقة.",
+      "next": "مقابلة صيغة الحيازة في السطرين ٢٨–٢٩ بصيغ بيع مشابهة، وفصل الثمن المجمّع عن قيمة حصة الكرم.",
+      "refs": [
+        "vanderspek-pdura25-vineyard-and-existing-boundaries-180",
+        "papyri-info-dura25-greek-text-vineyard-half-share"
+      ],
+      "works": [
+        "pdura25-vineyard-conveyance-and-existing-rights-180"
+      ],
+      "places": [
+        "dura-europos"
+      ],
+      "period": "ancient",
+      "status": "مفتوح"
+    },
+    {
+      "id": "terqa-icehouse-foundation-and-tablet-provenance-ao20161-next",
+      "title": "موضع منشأة الثلج داخل ترقا",
+      "summary": "يميّز قيد اللوح AO 20161 بين ترقا، المدينة الواردة في النصّ، وبين موضع العثور على القطعة نفسها الذي لم تعيّنه بطاقة المتحف.",
+      "next": "مقابلة وصف إنشاء المنشأة بتقارير الحفر عن مباني التخزين، مع حفظ سياق اقتناء اللوح منفصلاً.",
+      "refs": [
+        "louvre-terqa-icehouse-tablet-ao20161"
+      ],
+      "works": [
+        "terqa-icehouse-foundation-and-tablet-provenance-ao20161"
+      ],
+      "places": [
+        "ashara-terqa",
+        "mari-tell-hariri"
+      ],
+      "period": "ancient",
+      "status": "مفتوح"
+    },
+    {
+      "id": "terqa-distribution-list-gimil-ninkarrak-seal-link-next",
+      "title": "الألواح التي تكرّر عليها ختم جِمِل نِنكرّاك",
+      "summary": "تشرح الباحثة كيف أعاد أثر الختم وصل قائمة توزيع خلت من اسم صاحب الختم بملفّ وثائقيّ من ترقا يسمّيه في ألواح أخرى.",
+      "next": "تعيين أرقام الطبعات الأوضح ومقارنتها بموضع الختم على قائمة التوزيع في اللوفر وقراءة الأسماء الواردة فيها.",
+      "refs": [
+        "podany-terqa-gimil-ninkarrak-sealed-distributions"
+      ],
+      "works": [
+        "terqa-distribution-list-gimil-ninkarrak-seal-link"
+      ],
+      "places": [
+        "ashara-terqa"
+      ],
+      "period": "ancient",
+      "status": "مفتوح"
+    },
+    {
+      "id": "abu-kamal-wheat-direct-shipping-and-permanent-centres-2022-next",
+      "title": "مقدار الشحن من البوكمال بعد وزن القمح",
+      "summary": "يوثّق الخبر كيف فُصل وزن القمح وفحصه بالقرب من القرى عن شحنه إلى المركزين الدائمين في الميادين ودير الزور.",
+      "next": "ربط قيد الاستلام المباشر في البوكمال بوصولات التسلّم في الفرات والميادين، ومراجعة أسماء القرى في أوّل كشف.",
+      "refs": [
+        "furat-abu-kamal-direct-wheat-transfer-centre-jun2022"
+      ],
+      "works": [
+        "abu-kamal-wheat-direct-shipping-and-permanent-centres-2022"
+      ],
+      "places": [
+        "abu-kamal",
+        "mayadin",
+        "deir",
+        "abu-kamal-grain-receiving-centre-place"
+      ],
+      "period": "recent",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-cotton-reception-in-regional-four-centre-network-2021-next",
+      "title": "وزن القطن في مركز دير الزور سنة ٢٠٢١",
+      "summary": "يضع الخبر مركز دير الزور في شبكة شملت شنينة وكبش في الرقة ومركز المحلجة في الحسكة، ويُعيّن مجال رقم التوريد المشترك.",
+      "next": "العثور على عنوان المركز وكشف توريده، ثمّ فصله من مجموع المراكز الأربعة المعلن في الخبر.",
+      "refs": [
+        "northpress-cotton-reception-network-deir-raqqa-hasaka-2021"
+      ],
+      "works": [
+        "deir-cotton-reception-in-regional-four-centre-network-2021"
+      ],
+      "places": [
+        "deir",
+        "raqqa"
+      ],
+      "period": "recent",
+      "status": "مفتوح"
+    },
+    {
+      "id": "tawamiya-baraka-gin-closure-and-two-product-markets-2024-next",
+      "title": "آخر ورديّة عاملة في محلج البركة",
+      "summary": "يفرّق التقرير بين مخرجي الحلج اللذين كانا يُسوّقان لجهات مختلفة، ويعرّف حجم العمل في المحلج قبل توقفه بحسب الشهادات.",
+      "next": "مقابلة تاريخ الصورة وكشوف حضور العمال في التواميّة بوصولات تصريف البذار والألياف من آخر موسم.",
+      "refs": [
+        "enab-tawamiya-private-cotton-gin-and-labour-2024"
+      ],
+      "works": [
+        "tawamiya-baraka-gin-closure-and-two-product-markets-2024"
+      ],
+      "places": [
+        "deir",
+        "tawamiya-baraka-gin-place"
+      ],
+      "period": "recent",
+      "status": "مفتوح"
+    },
+    {
+      "id": "baghouz-fourth-date-festival-grower-stands-and-judging-2025-next",
+      "title": "قائمة المزارعين والأصناف في المهرجان الرابع",
+      "summary": "يحفظ خبر المعرض عدد المزارعين المشاركين كما وصفه المنظّم، ويفصل عرض الأصناف والمسابقة من بيع التمر في حركة السوق المعتادة.",
+      "next": "استعادة سجلّ المشاركين ومحضر التحكيم لتثبيت أسماء الأصناف المعروضة ومراتبها ومصدر كلّ عيّنة.",
+      "refs": [
+        "northpress-baghouz-fourth-date-festival-growers-2025"
+      ],
+      "works": [
+        "baghouz-fourth-date-festival-grower-stands-and-judging-2025"
+      ],
+      "places": [
+        "deir",
+        "abu-kamal",
+        "baghouz-date-festival-place"
+      ],
+      "period": "recent",
+      "status": "مفتوح"
+    },
+    {
+      "id": "abu-kamal-al-qaim-reopening-and-commodity-categories-2025-next",
+      "title": "أوزان البضائع التي عبرت بعد افتتاح حزيران",
+      "summary": "يُميّز تقرير ما بعد الافتتاح بين استئناف استقبال البضائع، وفئاتها الواردة في تصريح الجهة المشرفة، والمشروعات المطروحة لتوسيع التجارة.",
+      "next": "مراجعة كشف سلعة ووزن واتجاه الشحن في مراكز البوكمال والقائم ومقارنة الأعداد في أشهر متتابعة.",
+      "refs": [
+        "enab-abu-kamal-border-commodity-classes-reopening-2025"
+      ],
+      "works": [
+        "abu-kamal-al-qaim-reopening-and-commodity-categories-2025"
+      ],
+      "places": [
+        "deir",
+        "abu-kamal",
+        "abu-kamal-al-qaim-trade-crossing-place"
+      ],
+      "period": "recent",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-women-producer-market-and-october-bazaar-sequence-2026-next",
+      "title": "علاقة سوق المعيلات ببازار تشرين الأول",
+      "summary": "يفصل خبر تشرين الثاني بين فعاليّة عرض سابقة وافتتاح سوق لمشروعات الأسر المعيلة، ويعيّن الجهات التي شاركت في إنشاء نقطة التسويق الجديدة.",
+      "next": "مقابلة كشوف تخصيص أماكن العرض وقوائم المشاركات في الفعاليّتين، وتعيين فترة عمل السوق.",
+      "refs": [
+        "alsouriya-deir-market-women-breadwinners-nov2026",
+        "sana-deir-womens-bazaar-local-crafts-oct2026"
+      ],
+      "works": [
+        "deir-women-producer-market-and-october-bazaar-sequence-2026"
+      ],
+      "places": [
+        "deir",
+        "deir-women-producers-market-2026-place"
+      ],
+      "period": "recent",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-wool-clip-bale-estimate-and-aleppo-market-1925-1926-next",
+      "title": "رصيد صوف الدير الذي وصل إلى سوق حلب",
+      "summary": "تضع نشرة 1926 حصة دير الزور إلى جوار حلب والأناضول والموصل وتعرض رقم الشحن الخارجيّ على مستوى المجموع، وتحدد وزن البالة المستعملة.",
+      "next": "مقابلة تقدير البالات بجدول توجيه الشحن من مراكز الفرز في حلب، وتحديد نصيب دير الزور من الصادرات.",
+      "refs": [
+        "usda-syrian-wool-deir-aleppo-estimates-1926"
+      ],
+      "works": [
+        "deir-wool-clip-bale-estimate-and-aleppo-market-1925-1926"
+      ],
+      "places": [
+        "deir",
+        "aleppo-city"
+      ],
+      "period": "modern",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-hasakeh-cotton-expansion-and-ginning-geography-1956-next",
+      "title": "سجلّ محالج ١٩٥٦ ووزن قطن الدير",
+      "summary": "تصف النشرة توسّع زراعة القطن في المحافظتين وتفصل نطاقه عن توزيع المحالج، وتسند عدد البالات إلى حاصل سورية المقدّر.",
+      "next": "البحث عن أسماء المحالج ومناطق الحقول التي ورد منها القطن، وإظهار مقام كلّ إحصاء مقارنة بجدول النشرة.",
+      "refs": [
+        "usda-deir-hasakeh-cotton-acreage-expansion-1956"
+      ],
+      "works": [
+        "deir-hasakeh-cotton-expansion-and-ginning-geography-1956"
+      ],
+      "places": [
+        "deir",
+        "aleppo-city"
+      ],
+      "period": "modern",
+      "status": "مفتوح"
+    },
+    {
+      "id": "baghouz-first-palm-festival-date-variety-labels-2021-next",
+      "title": "بطاقات أصناف تمور الباغوز في معرض ٢٠٢١",
+      "summary": "تسجّل التغطية أسماء تمور وصفها مزارع مشارك، وتعيّن المعرض بوصفه شاهداً يمكن تتبّع أصناف التمر فيه عبر الدورات.",
+      "next": "فحص صور المعروضات وقائمة المشاركين لإسناد كلّ اسم إلى موضع زراعة أو بطاقة صنف إن توافرت.",
+      "refs": [
+        "northpress-baghouz-first-date-festival-variety-names-2021",
+        "northpress-baghouz-fourth-date-festival-growers-2025"
+      ],
+      "works": [
+        "baghouz-first-palm-festival-date-variety-labels-2021"
+      ],
+      "places": [
+        "deir",
+        "abu-kamal",
+        "baghouz-date-festival-place"
+      ],
+      "period": "recent",
+      "status": "مفتوح"
+    },
+    {
+      "id": "abu-kamal-wheat-centre-reopening-and-local-receiving-2026-next",
+      "title": "مسار القمح بعد استقبال البوكمال في ٢٠٢٦",
+      "summary": "يؤرّخ التقرير تشغيل المركز المُعاد تأهيله، ويبيّن نطاق الخدمة المعلن لأهالي البوكمال والقرى المجاورة في سياق مراحل الموسم.",
+      "next": "مقابلة أخبار إعادة الافتتاح بقيد أول شحنة بعد التأهيل، وتعيين الوجهة وقرى توريد الموسم.",
+      "refs": [
+        "syriatv-abu-kamal-grain-centre-reopening-jun2026",
+        "furat-abu-kamal-direct-wheat-transfer-centre-jun2022"
+      ],
+      "works": [
+        "abu-kamal-wheat-centre-reopening-and-local-receiving-2026"
+      ],
+      "places": [
+        "abu-kamal",
+        "deir",
+        "abu-kamal-grain-receiving-centre-place"
+      ],
+      "period": "recent",
+      "status": "مفتوح"
+    },
+    {
+      "id": "al-jalaa-saalu-date-harvest-auctions-and-grade-classification-2023-next",
+      "title": "مطابقة وزن التمر في المزايدة وسجلّ التسليم",
+      "summary": "يقرأ الخبر تصديق عقدَي بيع التمور، ويُظهر كيف توزعت تقديرات الثمار بين تمر ملقّح وثمر غير ملقّح خُصّص للعلف.",
+      "next": "استعادة كشف التسليم موزعاً على الثمر الملقّح والعلفيّ ومقارنة تقدير كلّ مركز بالوزن عند القبض.",
+      "refs": [
+        "alwatan-al-jalaa-and-saalu-date-auctions-2023"
+      ],
+      "works": [
+        "al-jalaa-saalu-date-harvest-auctions-and-grade-classification-2023"
+      ],
+      "places": [
+        "al-jalaa-nahiya",
+        "saalu-rural-deir-place",
+        "deir",
+        "al-jalaa-date-production-place"
+      ],
+      "period": "recent",
+      "status": "مفتوح"
+    },
+    {
+      "id": "tabni-yellow-maize-drying-capacity-before-market-2023-next",
+      "title": "دفتر تشغيل مجفّف الذرة في التبنّي",
+      "summary": "يبيّن تقرير 2023 استعداد ناحية التبنّي لتجفيف محصول الذرة، ويُميّز سعة الجهاز في الساعة من إنتاج المحافظة المتوقع خلال الموسم.",
+      "next": "مراجعة رقم الدفعة ووزن الدخول والخروج وعدد الساعات المشغّلة للمجفّف خلال موسم واحد.",
+      "refs": [
+        "alwatan-tabni-maize-drying-capacity-and-oversight-2023"
+      ],
+      "works": [
+        "tabni-yellow-maize-drying-capacity-before-market-2023"
+      ],
+      "places": [
+        "tabni-town",
+        "deir",
+        "tabni-maize-drying-unit-place"
+      ],
+      "period": "recent",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-temporary-urban-cotton-reception-and-grading-october-2024-next",
+      "title": "ما الذي عاد إلى المدينة في مركز القطن ٢٠٢٤؟",
+      "summary": "يربط خبر الافتتاح بين استعادة فرز القطن في المدينة وبين استمرار شحنه إلى حماة وحلب، ويَضبط ما المقصود بمدّة التوقف المذكورة.",
+      "next": "مقابلة خبر الافتتاح بدفتر الفرز المؤقّت وبكشوف الاستلام السابقة ووجهة كلّ دفعة حُوّلت إلى الحلج.",
+      "refs": [
+        "shamnews-deir-temporary-urban-cotton-centre-opening-2024"
+      ],
+      "works": [
+        "deir-temporary-urban-cotton-reception-and-grading-october-2024"
+      ],
+      "places": [
+        "deir",
+        "aleppo-city",
+        "deir-temporary-cotton-reception-site-place"
+      ],
+      "period": "recent",
+      "status": "مفتوح"
+    },
+    {
+      "id": "abu-kamal-chamber-business-representation-and-shop-survey-2026-next",
+      "title": "قائمة المنشآت التي تابعها ممثلو الغرفة في البوكمال",
+      "summary": "يفصل تقرير الغرفة بين حصر المحالّ والتمثيل المحليّ وبين مطالب تجهيز مرافق يُراد لها أن تخدم التجارة والصناعة.",
+      "next": "فصل المحالّ المسجّلة من نشاط المجلسين، وربط المشروعات المقترحة بمحضر اعتماد أو تخصيص إن ظهر.",
+      "refs": [
+        "furat-deir-chamber-abu-kamal-business-representation-dec2026"
+      ],
+      "works": [
+        "abu-kamal-chamber-business-representation-and-shop-survey-2026"
+      ],
+      "places": [
+        "deir",
+        "abu-kamal"
+      ],
+      "period": "recent",
+      "status": "مفتوح"
+    },
+    {
+      "id": "mari-khabur-salt-tabatum-hatta-and-transport-records-next",
+      "title": "تمييز طاباتوم الخابور من المواضع المتشابهة",
+      "summary": "يُقابل البحث رسالة عن جمع الملح قرب طاباتوم في الخابور بوثائق نقل قوالب الملح إلى ماري، ويُبقي أسماء المواضع المتشابهة منفصلة.",
+      "next": "مقابلة رسالة حمّوتار برسائل حطّا وأسماء المجاري المذكورة، وتحديد ما يمكن نسبته لكل موضع بذاته.",
+      "refs": [
+        "marro-michel-khabur-salt-tabatum-and-mari-dispatches"
+      ],
+      "works": [
+        "mari-khabur-salt-tabatum-hatta-and-transport-records"
+      ],
+      "places": [
+        "mari-tell-hariri",
+        "tell-sheikh-hamad"
+      ],
+      "period": "ancient",
+      "status": "مفتوح"
+    },
+    {
+      "id": "shaafa-olive-fruit-and-raqqa-press-supply-route-2023-next",
+      "title": "سند عصر زيتون الشعفة في الرقة",
+      "summary": "يروي المزارعون والتاجر خيارات بيع الزيتون أو نقله للعصر، ويُثبت التقرير وصف وجود معصرة محدودة الطاقة في ريف المحافظة في ذلك الوقت.",
+      "next": "مقابلة شهادات المنتجين بدفاتر وزن الثمار وعقود نقلها لتعيين المعصرة والكمية ووجهة الزيت.",
+      "refs": [
+        "enab-shaafa-olives-raqqa-press-route-dec2023"
+      ],
+      "works": [
+        "shaafa-olive-fruit-and-raqqa-press-supply-route-2023"
+      ],
+      "places": [
+        "deir",
+        "abu-kamal",
+        "raqqa",
+        "shaafa-olive-orchards-place"
+      ],
+      "period": "recent",
+      "status": "مفتوح"
+    },
+    {
+      "id": "dura-pdura15-property-boundaries-money-and-transfer-fee-next",
+      "title": "وصف البيع وما بقي من قيود الاسترداد",
+      "summary": "تجمع الوثيقة بين وصف الموجودات والحدود وبين مقدار من الفضة ورسوم مرتبطة بالتحويل، مع ثغرات في صيغ البيع والاسترداد.",
+      "next": "مقابلة الرقّ P.Dura 15 بطبعة كومون، وتعيين ما بقي من أسماء الأطراف وصيغة الرسم والجزاء.",
+      "refs": [
+        "attalus-dura-property-transfer-pdura15-195bce"
+      ],
+      "works": [
+        "dura-pdura15-property-boundaries-money-and-transfer-fee"
+      ],
+      "places": [
+        "dura-europos"
+      ],
+      "period": "ancient",
+      "status": "مفتوح"
+    },
+    {
+      "id": "pdura26-khabur-river-land-sale-tenure-and-price-227-next",
+      "title": "موضع عقار الخابور في ورقة البيع ٢٦",
+      "summary": "يسمّي العقد طرفَي بيع أرض على الخابور ويعيّن ثمناً صريحاً، ما يتيح قراءة الفرق بين موضع العثور على الرقّ وموضع الأرض التي تناولها العقد.",
+      "next": "مقابلة تعريف العقار في الرقّ باسم الخابور في طبعة ١٩٥٩، ثم فصل صيغة نقل الملك عن موقع العثور.",
+      "refs": [
+        "vanderspek-pdura26-khabur-river-land-sale-227"
+      ],
+      "works": [
+        "pdura26-khabur-river-land-sale-tenure-and-price-227"
+      ],
+      "places": [
+        "dura-europos"
+      ],
+      "period": "ancient",
+      "status": "مفتوح"
+    },
+    {
+      "id": "shumaytiyya-cold-storage-capacity-and-produce-marketing-2026-next",
+      "title": "زمن مكوث البضاعة في برّادي الشميطيّة",
+      "summary": "يبيّن الخبر وظيفة التبريد في تأخير بيع الخضر والألبان حتى يتاح تسويقها، ويحدّد طاقة كلّ وحدة ومَن كانت موجّهة لخدمته.",
+      "next": "مقابلة أوزان الدخول والخروج من الوحدتين بوجهة الخضر والألبان في كشوف بيع مؤرّخة.",
+      "refs": [
+        "sana-shumaytiyya-two-cold-storage-units-nov2026"
+      ],
+      "works": [
+        "shumaytiyya-cold-storage-capacity-and-produce-marketing-2026"
+      ],
+      "places": [
+        "deir",
+        "shumaytiyya-village",
+        "shmaitieh-wholesale-market-place",
+        "shumaytiyya-cold-store-place"
+      ],
+      "period": "recent",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-womens-bazaar-goods-and-food-processing-training-2026-next",
+      "title": "أسماء العارضات وما بيع بعد البازار",
+      "summary": "يسجّل تقرير البازار انتقال مهارات غذائيّة وحِرف منزليّة إلى نقطة عرض محليّة، ويُميّز المنظِّمات من العارضات والمشاركات في التدريب.",
+      "next": "مقابلة بيان التسجيل وقائمة المعروضات بقيد مبيعات البازار والأسواق التي استقبلت السلع لاحقاً.",
+      "refs": [
+        "sana-deir-womens-bazaar-local-crafts-oct2026"
+      ],
+      "works": [
+        "deir-womens-bazaar-goods-and-food-processing-training-2026"
+      ],
+      "places": [
+        "deir"
+      ],
+      "period": "recent",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-spring-retail-fair-central-park-may2026-next",
+      "title": "من شارك في مهرجان الحديقة المركزيّة؟",
+      "summary": "يربط خبر الافتتاح بين اختيار الحديقة المركزيّة ومشاركة تجّار عرضوا أغذية وألبسة ومنظّفات خلال فعاليّة للبيع بالتجزئة.",
+      "next": "استعادة كشف أسماء العارضين ومدة الافتتاح وتعيين مصدر السلع وأيام عرضها في الحديقة.",
+      "refs": [
+        "sana-deir-central-park-spring-market-opening-may2026"
+      ],
+      "works": [
+        "deir-spring-retail-fair-central-park-may2026"
+      ],
+      "places": [
+        "deir",
+        "deir-central-park-spring-fair-place"
+      ],
+      "period": "recent",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-ghabra-soap-workshop-2012-to-outside-buyers-2025-next",
+      "title": "من ورشة الصابون إلى أسماء أسواق البيع",
+      "summary": "تروي المقابلة تأسيس تجربة منزليّة سنة 2012 ثم انتقالها إلى ورشة صغيرة وتوسّع مجال المشترين بحسب صاحبها.",
+      "next": "البحث عن قيد موضع الورشة والعلامة التجاريّة وسجلّ طلبيّات يعيّن وجهات المشترين خارج الريف.",
+      "refs": [
+        "ronahi-deir-ghabra-small-soap-workshop-2025"
+      ],
+      "works": [
+        "deir-ghabra-soap-workshop-2012-to-outside-buyers-2025"
+      ],
+      "places": [
+        "deir"
+      ],
+      "period": "recent",
       "status": "مفتوح"
     }
   ],
@@ -56405,6 +57153,1258 @@
         "deir-historic-oilseed-project-place"
       ],
       "question": "deir-oilseed-project-site-title-and-loan-cancellation-1981-next"
+    },
+    {
+      "id": "pdura25-vineyard-conveyance-and-existing-rights-180",
+      "title": "حدود كرم ومقدار الحقّ المباع في وثيقة دورا لسنة 180",
+      "summary": "تقرأ الدراسة قيد بيع كرم بعد دخول دورا في الحكم الرومانيّ، وتناقش ما تدلّ عليه إحالة العقد إلى حدود العقار وحقوق حيازته السابقة.",
+      "scope": "دورا أوروبوس، 17 شباط 180 ميلاديّة، P.Dura 25",
+      "related": [
+        "pdura26-khabur-river-land-sale-tenure-and-price-227",
+        "dura-pdura15-property-boundaries-money-and-transfer-fee"
+      ],
+      "sections": [
+        {
+          "id": "deed",
+          "title": "الكرم في قيد سنة 180",
+          "text": "يؤرّخ فان در سبيك الرقّ إلى 17 شباط سنة 180. ويعين النصّ اليونانيّ حصةً مقدارها نصف الكرم لعب فيها اقتسام سابق دوراً، ويحفظ اسم المشتري هيليودوروس ابن ليسياس. وتضمّنت المعاملة أيضاً نقل شخص مستعبَد. يبيّن مجموع المعاملة، وهو خمسمئة دراخما من فضّة صور، أن الوثيقة تحتاج إلى شاهد آخر لعزل ثمن حصة الكرم وحدها.",
+          "grade": "corroborated",
+          "refs": [
+            "vanderspek-pdura25-vineyard-and-existing-boundaries-180",
+            "papyri-info-dura25-greek-text-vineyard-half-share"
+          ]
+        },
+        {
+          "id": "formula",
+          "title": "الإحالة إلى الحدود وحقوق الحيازة",
+          "text": "في قراءة السطرين 28–29 نُقل الكرم بمقتضى حدوده وحقوق حيازته السابقة. يرى الباحث أن الصيغة قد تشير إلى انتقال حقّ موروث في أرض خُصّصت في زمن سابق، ويربط هذا الاحتمال بطريقة تسمية الوحدة الزراعيّة ومفردات العقد.",
+          "grade": "single",
+          "refs": [
+            "vanderspek-pdura25-vineyard-and-existing-boundaries-180",
+            "papyri-info-dura25-greek-text-vineyard-half-share"
+          ]
+        },
+        {
+          "id": "test",
+          "title": "مقابلة صيغة العقد بعقد الخابور",
+          "text": "يورد الشرح عقد الخابور سنة 227 مثالاً على صيغة حقّ مُعلنة بعبارات أوسع في البيع والإدارة. والمقابلة تضبط وجه الاختلاف في الألفاظ، ويحتاج تفسير ما كان يجري بيعُه في كلّ صيغة إلى الرجوع إلى النص الكامل والحفاظ على فروق الموضع والزمن.",
+          "grade": "unresolved",
+          "refs": [
+            "vanderspek-pdura25-vineyard-and-existing-boundaries-180",
+            "vanderspek-pdura26-khabur-river-land-sale-227"
+          ]
+        }
+      ],
+      "axis": "archaeology",
+      "period": "ancient",
+      "topic": "بيع الكرم وصيغ الحيازة في رقوق دورا",
+      "focus": "مقدار الحقّ المنتقل واستمرار صيغ العقود",
+      "batch": 15,
+      "edition": 35,
+      "places": [
+        "dura-europos"
+      ],
+      "question": "pdura25-vineyard-conveyance-and-existing-rights-180-next"
+    },
+    {
+      "id": "terqa-icehouse-foundation-and-tablet-provenance-ao20161",
+      "title": "منشأة حفظ الثلج في ترقا وقيد اللوح في اللوفر",
+      "summary": "يميّز قيد اللوح AO 20161 بين ترقا، المدينة الواردة في النصّ، وبين موضع العثور على القطعة نفسها الذي لم تعيّنه بطاقة المتحف.",
+      "scope": "ترقا وعهد زمري ليم، نحو 1780 قبل الميلاد في قراءة بطاقة المتحف",
+      "related": [
+        "terqa-ah-purattim-zor-irrigated-valley-definitions"
+      ],
+      "sections": [
+        {
+          "id": "record",
+          "title": "لوح إنشاء في عهد ملك ماري",
+          "text": "يعرض متحف اللوفر الرقيم AO 20161 بوصفه لوحاً لزمري ليم من الطين، يحمل كتابة مسماريّة بالبابليّة القديمة. وتقرأ البطاقة موضوعه على أنه إنشاء منشأة لحفظ الثلج في مدينة ترقا، وتضع تأريخ القطعة قرب 1780 قبل الميلاد.",
+          "grade": "original",
+          "refs": [
+            "louvre-terqa-icehouse-tablet-ao20161"
+          ]
+        },
+        {
+          "id": "place",
+          "title": "مدينتان في سياق القطعة",
+          "text": "ترد ماري في نسبة اللوح إلى زمري ليم ملكها، بينما ترقا هي مدينة المنشأة بحسب قراءة النصّ. يبيّن حقل الاكتشاف أن موضع العثور غير معروف، ويثبت قيد الاقتناء دخول اللوح مجموعة المتحف عن طريق الشراء.",
+          "grade": "original",
+          "refs": [
+            "louvre-terqa-icehouse-tablet-ao20161"
+          ]
+        },
+        {
+          "id": "storage",
+          "title": "أيّ وظيفة يثبتها اسم المنشأة؟",
+          "text": "يحفظ اللوح خبراً عن إنشاء موضع للتبريد أو حفظ الثلج بحسب القيد. يتطلّب تحديد سعته وموقعه داخل المدينة وربطه بنشاط توزيع الغذاء شاهداً معمارياً أو إدارياً يتجاوز وصف التأسيس.",
+          "grade": "unresolved",
+          "refs": [
+            "louvre-terqa-icehouse-tablet-ao20161"
+          ]
+        }
+      ],
+      "axis": "archaeology",
+      "period": "ancient",
+      "topic": "حفظ الثلج في ترقا وشاهد الإنشاء",
+      "focus": "فصل موضع المنشأة من موضع اكتشاف القطعة",
+      "batch": 15,
+      "edition": 35,
+      "places": [
+        "ashara-terqa",
+        "mari-tell-hariri"
+      ],
+      "question": "terqa-icehouse-foundation-and-tablet-provenance-ao20161-next"
+    },
+    {
+      "id": "terqa-distribution-list-gimil-ninkarrak-seal-link",
+      "title": "ختم جِمِل نِنكرّاك على رقيم توزيع من ترقا",
+      "summary": "تشرح الباحثة كيف أعاد أثر الختم وصل قائمة توزيع خلت من اسم صاحب الختم بملفّ وثائقيّ من ترقا يسمّيه في ألواح أخرى.",
+      "scope": "ترقا وأرشيف اللوفر، ألواح من أواخر القرن الثامن عشر قبل الميلاد",
+      "related": [
+        "terqa-icehouse-foundation-and-tablet-provenance-ao20161"
+      ],
+      "sections": [
+        {
+          "id": "list",
+          "title": "الأسماء وأثر الختم على الرقيم",
+          "text": "تصف بوداني لوحاً صغيراً يضمّ أسماء اثني عشر شخصاً وقيد السلع التي وُزّعت عليهم. لا يظهر اسم جِمِل نِنكرّاك في سطور القائمة بحسب قراءتها، إلا أنها تعرّفت إلى أثر ختمه الذي لُفّ على الطين.",
+          "grade": "single",
+          "refs": [
+            "podany-terqa-gimil-ninkarrak-sealed-distributions"
+          ]
+        },
+        {
+          "id": "comparison",
+          "title": "أختام أوضح من الحفريات",
+          "text": "تقابل القراءة أثر الختم بطبعتين أوضح ظهرتا في حفريات ترقا اللاحقة. ساعدت المقارنة على تفسير وجود هذا الرقيم بين ألواح انتقلت إلى اللوفر وعلى ربط قائمة توزيع بملفّ تذكره ألواح أخرى.",
+          "grade": "single",
+          "refs": [
+            "podany-terqa-gimil-ninkarrak-sealed-distributions"
+          ]
+        },
+        {
+          "id": "authority",
+          "title": "ما الذي يعيّنه ختم التوزيع؟",
+          "text": "ترجّح بوداني أن صاحب الختم حضر إعداد القائمة أو أشرف عليها. وتحتاج معرفة صفته الدقيقة، ومقدار ما سمح بتوزيعه أو صلته بالمستفيدين، إلى مقارنة نصوص أخرى تسميه مع مواضع الختم وأسماء السلع.",
+          "grade": "unresolved",
+          "refs": [
+            "podany-terqa-gimil-ninkarrak-sealed-distributions"
+          ]
+        }
+      ],
+      "axis": "archaeology",
+      "period": "ancient",
+      "topic": "ختم إدارة التوزيع وربط الألواح في ترقا",
+      "focus": "الفصل بين الاسم المكتوب وأثر إجازة التوزيع",
+      "batch": 15,
+      "edition": 35,
+      "places": [
+        "ashara-terqa"
+      ],
+      "question": "terqa-distribution-list-gimil-ninkarrak-seal-link-next"
+    },
+    {
+      "id": "abu-kamal-wheat-direct-shipping-and-permanent-centres-2022",
+      "title": "استلام القمح في البوكمال وشحنه إلى المراكز الدائمة سنة 2022",
+      "summary": "يوثّق الخبر كيف فُصل وزن القمح وفحصه بالقرب من القرى عن شحنه إلى المركزين الدائمين في الميادين ودير الزور.",
+      "scope": "البوكمال والميادين ودير الزور، موسم القمح 2022",
+      "related": [
+        "deir-wheat-silo-capacity-and-receiving-centres-april-2026"
+      ],
+      "sections": [
+        {
+          "id": "tasks",
+          "title": "القبان والمخبر عند نقطة التسليم",
+          "text": "عرّف الخبر مركز البوكمال بصفته نقطة استلام وشحن مباشر. وذكر مدير فرع الحبوب تجهيز القبان وغرفة العيّنات والمخبر مع الفريق الفنّي. تتحدد بذلك الخطوات التي يستطيع المزارع إتمامها محليّاً قبل انتقال حمولة القمح.",
+          "grade": "single",
+          "refs": [
+            "furat-abu-kamal-direct-wheat-transfer-centre-jun2022"
+          ]
+        },
+        {
+          "id": "destinations",
+          "title": "مركزان دائمان وثلاث نقاط شحن",
+          "text": "بيّن المصدر أن المؤسسة تتولى نقل القمح إلى المراكز الدائمة في الميادين ودير الزور. وسمّى البوكمال والتبنّي وحطلة نقاطاً للاستلام والشحن المباشر في الموسم نفسه؛ لكلّ فئة وظيفة مختلفة في السجلّ.",
+          "grade": "single",
+          "refs": [
+            "furat-abu-kamal-direct-wheat-transfer-centre-jun2022"
+          ]
+        },
+        {
+          "id": "records",
+          "title": "وثيقة الوزن ووثيقة دخول المخزن",
+          "text": "يُقابل سجل التسليم في البوكمال بسند دخول الحمولة إلى الميادين أو الفرات لقياس ما نُقل وأين خُزّن. وتساعد مطابقة رقم الدفعة والوزن في منع احتساب الحمولة مرتين عند جمع كشوف المحافظة.",
+          "grade": "unresolved",
+          "refs": [
+            "furat-abu-kamal-direct-wheat-transfer-centre-jun2022"
+          ]
+        }
+      ],
+      "axis": "economy",
+      "period": "recent",
+      "topic": "نقل القمح من مركز مباشر إلى مراكز الحفظ",
+      "focus": "نوع المركز والجهة التي تنظّم الشحن",
+      "batch": 15,
+      "edition": 35,
+      "places": [
+        "abu-kamal",
+        "mayadin",
+        "deir",
+        "abu-kamal-grain-receiving-centre-place"
+      ],
+      "question": "abu-kamal-wheat-direct-shipping-and-permanent-centres-2022-next"
+    },
+    {
+      "id": "deir-cotton-reception-in-regional-four-centre-network-2021",
+      "title": "مركز دير الزور ضمن أربع نقاط لشراء القطن سنة 2021",
+      "summary": "يضع الخبر مركز دير الزور في شبكة شملت شنينة وكبش في الرقة ومركز المحلجة في الحسكة، ويُعيّن مجال رقم التوريد المشترك.",
+      "scope": "دير الزور والرقة والحسكة؛ فتح المراكز في آب وتغطية تشرين الأول 2021",
+      "related": [
+        "deir-temporary-urban-cotton-reception-and-grading-october-2024"
+      ],
+      "sections": [
+        {
+          "id": "launch",
+          "title": "أربع نقاط في رواية افتتاح واحدة",
+          "text": "قالت التغطية إن شركة تطوير المجتمع الزراعي افتتحت أربعة مراكز استقبال في 13 آب، منها واحد في دير الزور، واثنان في الرقة، وواحد في الحسكة. يثبت ذلك نطاق الشبكة كما سمّاها المصدر في ذلك الموسم.",
+          "grade": "single",
+          "refs": [
+            "northpress-cotton-reception-network-deir-raqqa-hasaka-2021"
+          ]
+        },
+        {
+          "id": "total",
+          "title": "قراءة الرقم المجمّع",
+          "text": "تورد الوكالة عن الجهة المشرفة مجموعاً يتجاوز 6500 طن استلمتها المراكز التابعة لها حتى وقت التقييم المنقول. الرقم لشبكة الاستلام الموصوفة، وحصّة مركز الدير منها تحتاج إلى كشف يعيّن كل نقطة بوزنها.",
+          "grade": "single",
+          "refs": [
+            "northpress-cotton-reception-network-deir-raqqa-hasaka-2021"
+          ]
+        },
+        {
+          "id": "map",
+          "title": "صلة المركز بالحقول المحلية",
+          "text": "يُطلب من سجلّ موسم 2021 اسم الموقع الدقيق في دير الزور ومجال القرى التي سلّم مزارعوها المحصول إليه. ييسّر ذلك مقارنة شمول الشبكة الإقليمية بنطاق مركز استلام افتُتح لاحقاً داخل المدينة.",
+          "grade": "unresolved",
+          "refs": [
+            "northpress-cotton-reception-network-deir-raqqa-hasaka-2021"
+          ]
+        }
+      ],
+      "axis": "economy",
+      "period": "recent",
+      "topic": "توزع مراكز شراء القطن في الفرات والجزيرة",
+      "focus": "حدود عدّ شبكة الاستلام ونطاق كميّة القطن",
+      "batch": 15,
+      "edition": 35,
+      "places": [
+        "deir",
+        "raqqa"
+      ],
+      "question": "deir-cotton-reception-in-regional-four-centre-network-2021-next"
+    },
+    {
+      "id": "tawamiya-baraka-gin-closure-and-two-product-markets-2024",
+      "title": "محلج البركة في التواميّة وسوقا الألياف والبذار",
+      "summary": "يفرّق التقرير بين مخرجي الحلج اللذين كانا يُسوّقان لجهات مختلفة، ويعرّف حجم العمل في المحلج قبل توقفه بحسب الشهادات.",
+      "scope": "التواميّة في ريف دير الزور الشماليّ، شباط وآذار 2024",
+      "related": [
+        "deir-cotton-receipts-and-central-region-ginning-2020",
+        "deir-oilseed-mill-project-and-cottonseed-products-1978"
+      ],
+      "sections": [
+        {
+          "id": "work",
+          "title": "محلج محدّد وتاريخان في الخبر",
+          "text": "تسمّي التغطية معمل البركة في التواميّة، وتصف صورته أثناء العمل في الخامس من شباط. وفي الثالث من آذار نشر التقرير خبر التوقف وقدّر عدد المتأثرين بنحو 110 عمّال. زمان الصورة ووقت نشر خبر التعطّل قيدان مختلفان.",
+          "grade": "single",
+          "refs": [
+            "enab-tawamiya-private-cotton-gin-and-labour-2024"
+          ]
+        },
+        {
+          "id": "outputs",
+          "title": "سوقان لناتجين من المحلج",
+          "text": "وصف صاحب المحلج شراء القطن الخام من المزارعين، ثم فصل البذار عن الألياف. وأشار إلى بيع البذار للصيدليات الزراعيّة ولمعامل الزيت، بينما تُصرّف الألياف في سوق أخرى. يتيح هذا التفصيل فهرسة المبيعات بحسب نوع المشتري والمنتج.",
+          "grade": "single",
+          "refs": [
+            "enab-tawamiya-private-cotton-gin-and-labour-2024"
+          ]
+        },
+        {
+          "id": "shift",
+          "title": "الورديّات وتراجع التصريف",
+          "text": "يروي عامل أن العمل توزّع على ورديّتين، ويربط صاحب المحلج توقّف العمل بصعوبة تصريف الناتج. وتُقابل الشهادتان بدفتر الأجور والتسليم إن ظهر، لتحديد الفترة المتأثرة وما كان معروضاً من قطن وبذار في آخر موسم.",
+          "grade": "unresolved",
+          "refs": [
+            "enab-tawamiya-private-cotton-gin-and-labour-2024"
+          ]
+        }
+      ],
+      "axis": "economy",
+      "period": "recent",
+      "topic": "تصريف الألياف والبذار من محلج خاصّ",
+      "focus": "أثر غياب مشترين على تشغيل الورديّات",
+      "batch": 15,
+      "edition": 35,
+      "places": [
+        "deir",
+        "tawamiya-baraka-gin-place"
+      ],
+      "question": "tawamiya-baraka-gin-closure-and-two-product-markets-2024-next"
+    },
+    {
+      "id": "baghouz-fourth-date-festival-grower-stands-and-judging-2025",
+      "title": "مهرجان التمور الرابع في الباغوز، مَن عرض المحصول وكيف قُيّم؟",
+      "summary": "يحفظ خبر المعرض عدد المزارعين المشاركين كما وصفه المنظّم، ويفصل عرض الأصناف والمسابقة من بيع التمر في حركة السوق المعتادة.",
+      "scope": "الباغوز في ريف دير الزور الشرقيّ، 17 أيلول 2025",
+      "related": [
+        "al-jalaa-saalu-date-harvest-auctions-and-grade-classification-2023"
+      ],
+      "sections": [
+        {
+          "id": "event",
+          "title": "فريق محلّي ولجنة من أبناء المنطقة",
+          "text": "تنسب التغطية تنظيم الدورة الرابعة إلى فريق بكرا أحلى ولجنة من السكّان. ويذكر أحد أعضائها مشاركة أكثر من ثلاثين مزارعاً. يعرّف الرقم مشاركة العارضين بصفتهم مزارعين، وتبقى كمية التمر التي جلبوها قيداً آخر.",
+          "grade": "single",
+          "refs": [
+            "northpress-baghouz-fourth-date-festival-growers-2025"
+          ]
+        },
+        {
+          "id": "contest",
+          "title": "المنافسة جزء من العرض",
+          "text": "قال أحد المشاركين إنه نال المركز الثاني على مستوى البلدة، وهو وصف يثبت ورود تقييم تنافسي في مقابلة المهرجان. ويتطلّب فهرسة الأصناف الفائزة الحصول على لائحة المراتب وأسماء الأصناف ومعايير التحكيم.",
+          "grade": "single",
+          "refs": [
+            "northpress-baghouz-fourth-date-festival-growers-2025"
+          ]
+        },
+        {
+          "id": "market",
+          "title": "المعرض بوصفه نقطة لقاء تجاريّة",
+          "text": "قرن المنظمون الفعالية بتعريف الزوار بالتمور ومنتجيها. ويمكن قياس أثر هذه الفرصة بمقارنة جهات الشراء التي تواصلت مع المزارعين أثناء المهرجان بقوائم المبيعات السابقة واللاحقة له.",
+          "grade": "unresolved",
+          "refs": [
+            "northpress-baghouz-fourth-date-festival-growers-2025"
+          ]
+        }
+      ],
+      "axis": "economy",
+      "period": "recent",
+      "topic": "معرض التمور بين العرض والمنافسة والتسويق",
+      "focus": "عدد المشاركين ومقارنة نتائجهم بقائمة المنتجات",
+      "batch": 15,
+      "edition": 35,
+      "places": [
+        "deir",
+        "abu-kamal",
+        "baghouz-date-festival-place"
+      ],
+      "question": "baghouz-fourth-date-festival-grower-stands-and-judging-2025-next"
+    },
+    {
+      "id": "abu-kamal-al-qaim-reopening-and-commodity-categories-2025",
+      "title": "استئناف التبادل عند البوكمال–القائم في حزيران 2025",
+      "summary": "يُميّز تقرير ما بعد الافتتاح بين استئناف استقبال البضائع، وفئاتها الواردة في تصريح الجهة المشرفة، والمشروعات المطروحة لتوسيع التجارة.",
+      "scope": "البوكمال والقائم، حزيران وتمّوز 2025",
+      "related": [
+        "abu-kamal-chamber-business-representation-and-shop-survey-2026",
+        "deir-customs-office-and-aleppo-beirut-attachment-1921"
+      ],
+      "sections": [
+        {
+          "id": "opening",
+          "title": "تاريخ الاستئناف في تقرير تمّوز",
+          "text": "يؤرّخ التقرير إعادة فتح المعبر المقابل للقائم في الرابع عشر من حزيران 2025. ويحفظ طلبات تطوير التبادل بعد هذا التاريخ في مرحلة تالية عند مقارنة عمل المعبر بتقاريره السابقة.",
+          "grade": "single",
+          "refs": [
+            "enab-abu-kamal-border-commodity-classes-reopening-2025"
+          ]
+        },
+        {
+          "id": "goods",
+          "title": "السلع بحسب بيان الجهة المشرفة",
+          "text": "قال المتحدث باسم الهيئة إن التبادل شمل سلعاً وافقت عليها الإجراءات المتبعة، وأورد ضمنها منتجات زراعيّة موسميّة مرتبطة بحاجة السوق. يثبت التصريح فئة من السلع، بينما يثبت البيان الجمركي دخول حمولة بعينها وكميّتها.",
+          "grade": "single",
+          "refs": [
+            "enab-abu-kamal-border-commodity-classes-reopening-2025"
+          ]
+        },
+        {
+          "id": "volume",
+          "title": "سجلّ الشحنة أساساً لحساب الأثر",
+          "text": "يتناول التقرير توقّعات لتوسّع التبادل. تُختبر هذه التوقعات بإحصاء بيان السلعة واتجاهها ووزنها في سجلّ البوكمال والقائم لمدة متقاربة بعد الافتتاح، ومقابلته بفترة مرجعيّة معلومة.",
+          "grade": "unresolved",
+          "refs": [
+            "enab-abu-kamal-border-commodity-classes-reopening-2025"
+          ]
+        }
+      ],
+      "axis": "economy",
+      "period": "recent",
+      "topic": "استئناف توريد السلع عبر منفذ البوكمال",
+      "focus": "السلع في التصريح ونطاق التبادل الموثّق",
+      "batch": 15,
+      "edition": 35,
+      "places": [
+        "deir",
+        "abu-kamal",
+        "abu-kamal-al-qaim-trade-crossing-place"
+      ],
+      "question": "abu-kamal-al-qaim-reopening-and-commodity-categories-2025-next"
+    },
+    {
+      "id": "deir-women-producer-market-and-october-bazaar-sequence-2026",
+      "title": "سوق منتجات المعيلات في دير الزور بعد بازار تشرين الأول",
+      "summary": "يفصل خبر تشرين الثاني بين فعاليّة عرض سابقة وافتتاح سوق لمشروعات الأسر المعيلة، ويعيّن الجهات التي شاركت في إنشاء نقطة التسويق الجديدة.",
+      "scope": "مدينة دير الزور، 3 تشرين الثاني 2026",
+      "related": [
+        "deir-womens-bazaar-goods-and-food-processing-training-2026"
+      ],
+      "sections": [
+        {
+          "id": "launch",
+          "title": "افتتاح سوق في تشرين الثاني",
+          "text": "ينسب الخبر افتتاح سوق للمعيلات إلى مديرية الشؤون الاجتماعيّة والعمل في المحافظة بالتعاون مع جمعيّات محلّية. ويصف الغرض بتوفير موضعٍ لعرض منتجات الأسر للمتسوّقين، مع حفظ أسماء الهيئات وصفة كلّ مَن ذكروا في خبر الافتتاح.",
+          "grade": "single",
+          "refs": [
+            "alsouriya-deir-market-women-breadwinners-nov2026"
+          ]
+        },
+        {
+          "id": "continuity",
+          "title": "بازار تشرين الأول في سجلّ مستقلّ",
+          "text": "يستعيد خبر السوق الفعالية التي شارك في تنظيمها مجلس سيدات الأعمال مع الغرفة في تشرين الأول. تُقرأ تواريخ الفعاليّتين في سياق انتقال فرص العرض من بازار موسميّ إلى موضع سوق، ويُطلب كشف العارضات لمتابعة صلتهما.",
+          "grade": "single",
+          "refs": [
+            "alsouriya-deir-market-women-breadwinners-nov2026",
+            "sana-deir-womens-bazaar-local-crafts-oct2026"
+          ]
+        },
+        {
+          "id": "trade",
+          "title": "كيفية تعيين استمرار النشاط",
+          "text": "تعيّن التغطية الغرض من عرض المنتجات اليدويّة والأغذية والأعمال المنزليّة. ويمكن لاحقاً مقابلة موعد السوق وفئاتها بمحاضر التخصيص واستلام الأكشاك أو سجلّ الطلبات لتحديد ما اتصل من العرض بالبيع المستمرّ.",
+          "grade": "unresolved",
+          "refs": [
+            "alsouriya-deir-market-women-breadwinners-nov2026"
+          ]
+        }
+      ],
+      "axis": "institutions",
+      "period": "recent",
+      "topic": "انتقال المنتج المنزليّ من فعاليّة إلى سوق",
+      "focus": "الموعد وصفة الجهة والمنتجات الموجّهة للبيع",
+      "batch": 15,
+      "edition": 35,
+      "places": [
+        "deir",
+        "deir-women-producers-market-2026-place"
+      ],
+      "question": "deir-women-producer-market-and-october-bazaar-sequence-2026-next"
+    },
+    {
+      "id": "deir-wool-clip-bale-estimate-and-aleppo-market-1925-1926",
+      "title": "صوف دير الزور في تقدير بالات الصوف الواصلة إلى سوق حلب",
+      "summary": "تضع نشرة 1926 حصة دير الزور إلى جوار حلب والأناضول والموصل وتعرض رقم الشحن الخارجيّ على مستوى المجموع، وتحدد وزن البالة المستعملة.",
+      "scope": "دير الزور وحلب والأناضول والموصل ضمن موسم صوف 1925 وآفاق 1926",
+      "related": [
+        "deir-musil-wool-butter-and-river-grain-1912",
+        "damascus-palmyra-deir-caravan-itinerary-1920-handbook"
+      ],
+      "sections": [
+        {
+          "id": "split",
+          "title": "حصّة الدير في تقدير الموسم",
+          "text": "تقدّر النشرة مجموع صوف موسم 1925 بنحو 26,500 بالة، وتضع منها 6500 بالة في دائرة دير الزور، و12 ألفاً لحلب، وثمانية آلاف مجتمعة للأناضول والموصل. تعيّن وزن البالة بمئتين وخمسين رطلاً في هذه المقارنة.",
+          "grade": "original",
+          "refs": [
+            "usda-syrian-wool-deir-aleppo-estimates-1926"
+          ]
+        },
+        {
+          "id": "destination",
+          "title": "من سوق حلب إلى خارجها",
+          "text": "يعطي الخبر رقماً إجمالياً للصوف الذي شُحن إلى الولايات المتحدة من حاصل التجميعة التي تناولها. لا يُنسب المقدار كلّه إلى صوف الدير، وتُطلب كشوف الفرز والمصدر في حلب لتعيين حصّة إنتاج الدير ضمن الشحن الخارجيّ.",
+          "grade": "single",
+          "refs": [
+            "usda-syrian-wool-deir-aleppo-estimates-1926"
+          ]
+        },
+        {
+          "id": "forecast",
+          "title": "تقدير الوصول في السنة التالية",
+          "text": "توقّعت النشرة وصول نحو ثلاثين ألف بالة إلى سوق حلب في 1926، مع احتمال أن يؤخّر بعض المنتجين العرض. يُحفظ الرقم في حقل التوقّع إلى جانب سنة وصول السلع وكميّات التداول المثبتة إن وُجدت.",
+          "grade": "original",
+          "refs": [
+            "usda-syrian-wool-deir-aleppo-estimates-1926"
+          ]
+        }
+      ],
+      "axis": "economy",
+      "period": "modern",
+      "topic": "الصوف في حسابات التوريد إلى حلب",
+      "focus": "تعيين مجال رقم الشحن ووزن البالة",
+      "batch": 15,
+      "edition": 35,
+      "places": [
+        "deir",
+        "aleppo-city"
+      ],
+      "question": "deir-wool-clip-bale-estimate-and-aleppo-market-1925-1926-next"
+    },
+    {
+      "id": "deir-hasakeh-cotton-expansion-and-ginning-geography-1956",
+      "title": "توسّع قطن دير الزور والحسكة في إحصاء موسم 1956–1957",
+      "summary": "تصف النشرة توسّع زراعة القطن في المحافظتين وتفصل نطاقه عن توزيع المحالج، وتسند عدد البالات إلى حاصل سورية المقدّر.",
+      "scope": "محافظتا دير الزور والحسكة، مع حلب ومجموع سورية في موسم 1956–1957",
+      "related": [
+        "deir-cotton-ginning-capacity-and-aleppo-raw-cotton-route-1978"
+      ],
+      "sections": [
+        {
+          "id": "acreage",
+          "title": "وصف دير الزور والحسكة",
+          "text": "تضع النشرة دير الزور والحسكة ضمن المحافظات التي شهدت توسّعاً سريعاً في مساحة القطن خلال السنوات السابقة. وتربط إمكانية الزراعة المروية بماء الفرات والخابور. يأتي هذا الوصف في سياق شرح توزيع محصول سورية، من دون فصل وزن كل محافظة في الجدول.",
+          "grade": "original",
+          "refs": [
+            "usda-deir-hasakeh-cotton-acreage-expansion-1956"
+          ]
+        },
+        {
+          "id": "bales",
+          "title": "البالة الوطنيّة في إحصاء القطن",
+          "text": "تورد النشرة توقعاً وطنياً بنحو نصف مليون بالة وزن الواحدة خمسمئة رطل إجمالاً. يحفظ الرقم بصفته إنتاجاً متوقّعاً لكل سورية، مع تعريف وزنه قبل مقارنته بكشوف استلام الأقطان المحبوبة في مركز محليّ.",
+          "grade": "original",
+          "refs": [
+            "usda-deir-hasakeh-cotton-acreage-expansion-1956"
+          ]
+        },
+        {
+          "id": "gins",
+          "title": "أين طالبت النشرة بالتمييز بين الزراعة والمعالجة؟",
+          "text": "تذكر النشرة أن معظم المحالج الأربع والثمانين كانت قرب حلب، رغم توزع الحقول في أنحاء سورية. ويُطلب كشف المحالج وطاقاتها في تلك السنة إذا أُريد تحويل هذا الوصف إلى خريطة كميات خارجة من دير الزور.",
+          "grade": "single",
+          "refs": [
+            "usda-deir-hasakeh-cotton-acreage-expansion-1956"
+          ]
+        }
+      ],
+      "axis": "economy",
+      "period": "modern",
+      "topic": "التوسّع في الحقول وتوزّع أماكن الحلج",
+      "focus": "سعة المقارنة بين تقرير وطنيّ ووصف محلّيّ",
+      "batch": 15,
+      "edition": 35,
+      "places": [
+        "deir",
+        "aleppo-city"
+      ],
+      "question": "deir-hasakeh-cotton-expansion-and-ginning-geography-1956-next"
+    },
+    {
+      "id": "baghouz-first-palm-festival-date-variety-labels-2021",
+      "title": "تسميات أصناف التمور المعروضة في مهرجان الباغوز سنة 2021",
+      "summary": "تسجّل التغطية أسماء تمور وصفها مزارع مشارك، وتعيّن المعرض بوصفه شاهداً يمكن تتبّع أصناف التمر فيه عبر الدورات.",
+      "scope": "الباغوز في ريف دير الزور الشرقيّ، 5 أيلول 2021",
+      "related": [
+        "baghouz-fourth-date-festival-grower-stands-and-judging-2025"
+      ],
+      "sections": [
+        {
+          "id": "names",
+          "title": "أسماء كانت على طاولات العرض",
+          "text": "أوردت التغطية أسماء منها زاهدي وخستا ولولو وأصابع العريس وبقلاوة، كما ذكرها مشارك في المهرجان. تُثبت هذه الأسماء بوصفها تسميات متداولة في العرض المحلّيّ، وتُراجع مع وصف الثمرة من سجلّ زراعيّ عند توثيق الصنف.",
+          "grade": "single",
+          "refs": [
+            "northpress-baghouz-first-date-festival-variety-names-2021"
+          ]
+        },
+        {
+          "id": "breadth",
+          "title": "عدد الأصناف وعدد المشاركين",
+          "text": "ذكر المزارع عرض أكثر من خمسين صنفاً. هذا وصف لتنوع المعروض في سنة 2021، بينما يخصّ رقم أكثر من ثلاثين مزارعاً المتداول في خبر دورة 2025 عدد المشاركين في سنة مختلفة.",
+          "grade": "single",
+          "refs": [
+            "northpress-baghouz-first-date-festival-variety-names-2021",
+            "northpress-baghouz-fourth-date-festival-growers-2025"
+          ]
+        },
+        {
+          "id": "catalogue",
+          "title": "توثيق الاسم بجوار العيّنة",
+          "text": "تفيد لائحة المهرجان المصوّرة، حين تتوافر، في وصل أسماء التمور بعينات من القرى والبساتين. يمكن بعدها مقارنة ثبات الاسم أو تبدّله بين الدورات مع حفظ سياق استعمال كلّ تسمية.",
+          "grade": "unresolved",
+          "refs": [
+            "northpress-baghouz-first-date-festival-variety-names-2021"
+          ]
+        }
+      ],
+      "axis": "economy",
+      "period": "recent",
+      "topic": "تسمية التمور ومعرض المنتجين في الباغوز",
+      "focus": "أصناف العرض ومصدر التسمية ومقدار المشاركة",
+      "batch": 15,
+      "edition": 35,
+      "places": [
+        "deir",
+        "abu-kamal",
+        "baghouz-date-festival-place"
+      ],
+      "question": "baghouz-first-palm-festival-date-variety-labels-2021-next"
+    },
+    {
+      "id": "abu-kamal-wheat-centre-reopening-and-local-receiving-2026",
+      "title": "عودة مركز حبوب البوكمال لاستقبال قمح موسم 2026",
+      "summary": "يؤرّخ التقرير تشغيل المركز المُعاد تأهيله، ويبيّن نطاق الخدمة المعلن لأهالي البوكمال والقرى المجاورة في سياق مراحل الموسم.",
+      "scope": "البوكمال وريفها الشرقيّ، 22 حزيران 2026",
+      "related": [
+        "abu-kamal-wheat-direct-shipping-and-permanent-centres-2022",
+        "deir-wheat-silo-capacity-and-receiving-centres-april-2026"
+      ],
+      "sections": [
+        {
+          "id": "return",
+          "title": "خبر إعادة فتح المركز بعد التأهيل",
+          "text": "يؤرّخ تلفزيون سوريا إعادة افتتاح مركز حبوب البوكمال في 22 حزيران 2026 بعد استكمال أعمال التأهيل. يُربط خبر الفتح بموعد استقبال المحصول في تلك السنة عند مقارنة مراكز الشحن العاملة في مواسم سابقة.",
+          "grade": "single",
+          "refs": [
+            "syriatv-abu-kamal-grain-centre-reopening-jun2026"
+          ]
+        },
+        {
+          "id": "catchment",
+          "title": "القرى التي قصدها افتتاح المركز",
+          "text": "بحسب إدارة المنطقة، تخدم المنشأة مزارعي البوكمال والقرى المجاورة وتخفّف حاجة المزارع إلى نقل القمح لمركز أبعد. ويُستفاد من شهادة القرى المستفيدة في تقويم مدى التسهيل في موسم العمل الفعليّ.",
+          "grade": "single",
+          "refs": [
+            "syriatv-abu-kamal-grain-centre-reopening-jun2026"
+          ]
+        },
+        {
+          "id": "moves",
+          "title": "المقابلة مع سجلّ الشحن السابق",
+          "text": "يفصّل خبر 2022 نقل القمح من نقطة البوكمال إلى مركزين دائمين، فيما يتناول خبر 2026 عودة الاستقبال. ويُطلب كشف خروج الموسم الأحدث لتحديد وجهة تخزين القمح بعد استلامه، وعدد الرحلات التي وفّرها المركز على المزارعين.",
+          "grade": "unresolved",
+          "refs": [
+            "syriatv-abu-kamal-grain-centre-reopening-jun2026",
+            "furat-abu-kamal-direct-wheat-transfer-centre-jun2022"
+          ]
+        }
+      ],
+      "axis": "economy",
+      "period": "recent",
+      "topic": "بدء خدمة الاستلام في موسم القمح بعد التأهيل",
+      "focus": "موعد إعادة الفتح ومجال الاستقبال في الريف",
+      "batch": 15,
+      "edition": 35,
+      "places": [
+        "abu-kamal",
+        "deir",
+        "abu-kamal-grain-receiving-centre-place"
+      ],
+      "question": "abu-kamal-wheat-centre-reopening-and-local-receiving-2026-next"
+    },
+    {
+      "id": "al-jalaa-saalu-date-harvest-auctions-and-grade-classification-2023",
+      "title": "ثمار نخيل الجلاء وسعلو في مزايدتَي سنة 2023",
+      "summary": "يقرأ الخبر تصديق عقدَي بيع التمور، ويُظهر كيف توزعت تقديرات الثمار بين تمر ملقّح وثمر غير ملقّح خُصّص للعلف.",
+      "scope": "مركزا نخيل الجلاء وسعلو، تشرين الأول 2023",
+      "related": [
+        "deir-ghabra-soap-workshop-2012-to-outside-buyers-2025",
+        "deir-truffle-stalls-and-price-grading-spring-2024"
+      ],
+      "sections": [
+        {
+          "id": "contracts",
+          "title": "المركزان وعقود الموسم",
+          "text": "نقلت الصحيفة تصديق المكتب التنفيذي على عقدين نتجا عن مزايدتين علنيتين لثمار النخيل. يتعلق أحدهما بمركز الجلاء والآخر بسعلو، ما يتيح مقارنة سلع متقاربة في النوع ضمن عقدين لكلّ منهما مجال ونتيجة.",
+          "grade": "single",
+          "refs": [
+            "alwatan-al-jalaa-and-saalu-date-auctions-2023"
+          ]
+        },
+        {
+          "id": "grade",
+          "title": "تمر ملقّح وثمر مخصّص للعلف",
+          "text": "قدّر مدير الزراعة إنتاج سعلو بنحو 1.8 طن من الثمر الملقّح و3.5 أطنان من غير الملقّح. وقدّر في الجلاء 12 طنّاً من الملقّح و8.5 أطنان من الفئة الأخرى، التي أورد لها الاستعمال العلفيّ.",
+          "grade": "single",
+          "refs": [
+            "alwatan-al-jalaa-and-saalu-date-auctions-2023"
+          ]
+        },
+        {
+          "id": "weights",
+          "title": "التقدير قبل التسلّم",
+          "text": "أرقام الثمار التي وردت تقديرات قبل اكتمال التوريد. ويحتاج تحويلها إلى جرد بيع إلى سند وزنة يربط كلّ فئة بقيمة العقد وبالكمية التي استلمها المشتري فعلاً من كلّ مركز.",
+          "grade": "unresolved",
+          "refs": [
+            "alwatan-al-jalaa-and-saalu-date-auctions-2023"
+          ]
+        }
+      ],
+      "axis": "economy",
+      "period": "recent",
+      "topic": "عقدا بيع ثمار النخيل بالفصل بين أصنافها",
+      "focus": "المزايدة ونوع الثمرة ووزنها المتوقع",
+      "batch": 15,
+      "edition": 35,
+      "places": [
+        "al-jalaa-nahiya",
+        "saalu-rural-deir-place",
+        "deir",
+        "al-jalaa-date-production-place"
+      ],
+      "question": "al-jalaa-saalu-date-harvest-auctions-and-grade-classification-2023-next"
+    },
+    {
+      "id": "tabni-yellow-maize-drying-capacity-before-market-2023",
+      "title": "تجفيف الذرة الصفراء في التبنّي قبل دخولها سلسلة التسويق",
+      "summary": "يبيّن تقرير 2023 استعداد ناحية التبنّي لتجفيف محصول الذرة، ويُميّز سعة الجهاز في الساعة من إنتاج المحافظة المتوقع خلال الموسم.",
+      "scope": "التبنّي ومحافظة دير الزور، خريف 2023",
+      "related": [
+        "deir-wheat-silo-capacity-and-receiving-centres-april-2026",
+        "tabni-wednesday-livestock-market-opening-december-2026"
+      ],
+      "sections": [
+        {
+          "id": "areas",
+          "title": "المساحة المُنفّذة والمساحة المذكورة في الخطّة",
+          "text": "تورد الصحيفة سبعة آلاف هكتار في خطّة زراعة الذرة، وثلاثة آلاف هكتار مساحة منفّذة. قدّر مدير الزراعة إنتاج المحافظة بواحد وعشرين ألف طن انطلاقاً من متوسّط سبعة أطنان للهكتار المنفّذ.",
+          "grade": "single",
+          "refs": [
+            "alwatan-tabni-maize-drying-capacity-and-oversight-2023"
+          ]
+        },
+        {
+          "id": "dryer",
+          "title": "طنّ المجفّف في الساعة",
+          "text": "تذكر التغطية تركيب مجفّف التبنّي لاستخدامه عند بدء جني المحصول، وتقدّر قدرته بسبعة أطنان في الساعة. يصلح هذا المؤشّر لمقارنة التجهيزات، وتُستخرج من كشف التشغيل أوزان الدفعات وفترات العمل الفعليّة.",
+          "grade": "single",
+          "refs": [
+            "alwatan-tabni-maize-drying-capacity-and-oversight-2023"
+          ]
+        },
+        {
+          "id": "handling",
+          "title": "اللجنة والعمل الموسميّ",
+          "text": "ورد أن لجنة محلّيّة ستتابع إشراف الزراعة والأعلاف والجمعيّات الفلّاحيّة على استعمال الوحدة. ويمكن تحديد ما خدمته الوحدة من القرى بالرجوع إلى بطاقات وزن الذرة عند دخولها وتاريخ خروجها للتسويق.",
+          "grade": "unresolved",
+          "refs": [
+            "alwatan-tabni-maize-drying-capacity-and-oversight-2023"
+          ]
+        }
+      ],
+      "axis": "economy",
+      "period": "recent",
+      "topic": "تهيئة الذرة للتسويق ومقامات تقدير الحجم",
+      "focus": "القدرة الساعيّة ومساحة الإنتاج والتسليم",
+      "batch": 15,
+      "edition": 35,
+      "places": [
+        "tabni-town",
+        "deir",
+        "tabni-maize-drying-unit-place"
+      ],
+      "question": "tabni-yellow-maize-drying-capacity-before-market-2023-next"
+    },
+    {
+      "id": "deir-temporary-urban-cotton-reception-and-grading-october-2024",
+      "title": "مركز استلام القطن المؤقّت داخل مدينة دير الزور في خريف 2024",
+      "summary": "يربط خبر الافتتاح بين استعادة فرز القطن في المدينة وبين استمرار شحنه إلى حماة وحلب، ويَضبط ما المقصود بمدّة التوقف المذكورة.",
+      "scope": "دير الزور قرب مركز حبوب الفرات، وحلب وحماة، تشرين الأول 2024",
+      "related": [
+        "deir-cotton-invoice-workflow-and-hama-aleppo-shipments-2023",
+        "deir-cotton-receipts-and-central-region-ginning-2020"
+      ],
+      "sections": [
+        {
+          "id": "location",
+          "title": "تعيين المركز داخل المدينة",
+          "text": "يحدّد الخبر مركزاً مؤقّتاً قرب مركز حبوب الفرات، ويذكر أن الفرز والوزن وتقدير قيمة المحصول تتمّ فيه. موضع الاستلام داخل المدينة قيد محدّد يمكن توثيقه بمحضر افتتاح وتجهيز مؤرّخ.",
+          "grade": "single",
+          "refs": [
+            "shamnews-deir-temporary-urban-cotton-centre-opening-2024"
+          ]
+        },
+        {
+          "id": "earlier",
+          "title": "نطاق مدّة التوقّف في التغطية",
+          "text": "يَرِد وصف اثني عشر عاماً في عنوان الخبر الخاصّ بالتسويق داخل المدينة، ويذكر المتن أن التسويق سبق أن تمّ في حقول المزارعين. وهذا فرق في نطاق الخدمة، يفيد في مقابلة الخبر مع تقارير توريد على مستوى محافظة دير الزور في 2020 و2023.",
+          "grade": "single",
+          "refs": [
+            "shamnews-deir-temporary-urban-cotton-centre-opening-2024"
+          ]
+        },
+        {
+          "id": "destination",
+          "title": "استمرار الحلج في محالج أخرى",
+          "text": "يُذكر في التقرير توجيه القطن المفرز إلى محالج حلب وحماة. يبقى تاريخ شحن كل دفعة وموضع استلامها النهائي سؤالاً يمكن ضبطه بكشوف الوزن وسندات الشحن في أول شهر عمل للمركز.",
+          "grade": "unresolved",
+          "refs": [
+            "shamnews-deir-temporary-urban-cotton-centre-opening-2024"
+          ]
+        }
+      ],
+      "axis": "economy",
+      "period": "recent",
+      "topic": "افتتاح مركز مدينة دير الزور المؤقّت لفرز القطن",
+      "focus": "الوزن والفرز والحلج بوصفها مراحل منفصلة",
+      "batch": 15,
+      "edition": 35,
+      "places": [
+        "deir",
+        "aleppo-city",
+        "deir-temporary-cotton-reception-site-place"
+      ],
+      "question": "deir-temporary-urban-cotton-reception-and-grading-october-2024-next"
+    },
+    {
+      "id": "abu-kamal-chamber-business-representation-and-shop-survey-2026",
+      "title": "حصر المحالّ وتمثيل أصحاب الأعمال في البوكمال سنة 2026",
+      "summary": "يفصل تقرير الغرفة بين حصر المحالّ والتمثيل المحليّ وبين مطالب تجهيز مرافق يُراد لها أن تخدم التجارة والصناعة.",
+      "scope": "البوكمال وغرفة تجارة وصناعة دير الزور، كانون الأول 2026",
+      "related": [
+        "deir-chamber-elected-and-appointed-board-seats-1996",
+        "deir-chamber-territorial-remit-euphrates-jazira-decree-3187"
+      ],
+      "sections": [
+        {
+          "id": "survey",
+          "title": "منشآت يُراد حصرها ومطالب يُراد نقلها",
+          "text": "يذكر تقرير الغرفة، وفق الفرات، أن ممثليها في البوكمال عملوا على حصر المحالّ والمنشآت التجاريّة والصناعيّة وإعداد دراسات واستبيانات. ويمكن وصل هذه المرحلة بقائمة تسجيل حين تُتاح وحدة العدّ والفترة التي أُجري خلالها الحصر.",
+          "grade": "single",
+          "refs": [
+            "furat-deir-chamber-abu-kamal-business-representation-dec2026"
+          ]
+        },
+        {
+          "id": "councils",
+          "title": "مجلسان بغايتين معلنتين",
+          "text": "يسمّي التقرير المجلس الصناعيّ في البوكمال ومجلس سيدات الأعمال في عرض الهيئات التي قالت الغرفة إنها أسستها. ذُكر للأول تنسيق متطلّبات القطاع، وللثاني بحث التحدّيات التي تواجه صاحبات المشروعات.",
+          "grade": "single",
+          "refs": [
+            "furat-deir-chamber-abu-kamal-business-representation-dec2026"
+          ]
+        },
+        {
+          "id": "projects",
+          "title": "مطالب تطوير تحتاج إلى ملفّ تنفيذ",
+          "text": "يرد الميناء الجافّ والمنطقة الصناعيّة ضمن مطالب ومشروعات تناولتها الغرفة. تُحفظ مرتبة الطلب في قراءة الحصيلة، ويحتاج إسناد موقع أو بدء عمل إلى قرار مؤرّخ يسمّي المشروع وأصحاب الاختصاص ومسار العمل.",
+          "grade": "unresolved",
+          "refs": [
+            "furat-deir-chamber-abu-kamal-business-representation-dec2026"
+          ]
+        }
+      ],
+      "axis": "institutions",
+      "period": "recent",
+      "topic": "تمثيل تجّار البوكمال ومجالس أصحاب الأعمال",
+      "focus": "حصر المحالّ ومراتب المشروعات التجاريّة",
+      "batch": 15,
+      "edition": 35,
+      "places": [
+        "deir",
+        "abu-kamal"
+      ],
+      "question": "abu-kamal-chamber-business-representation-and-shop-survey-2026-next"
+    },
+    {
+      "id": "mari-khabur-salt-tabatum-hatta-and-transport-records",
+      "title": "ملح الخابور في رسائل ماري بين موضع الجمع ووجهة الحمل",
+      "summary": "يُقابل البحث رسالة عن جمع الملح قرب طاباتوم في الخابور بوثائق نقل قوالب الملح إلى ماري، ويُبقي أسماء المواضع المتشابهة منفصلة.",
+      "scope": "ماري والخابور ودائرة موارد الملح في عهد أرشيف ماري",
+      "related": [
+        "lower-khabur-qattunan-local-systems-and-euphrates-canal",
+        "terqa-icehouse-foundation-and-tablet-provenance-ao20161"
+      ],
+      "sections": [
+        {
+          "id": "khabur",
+          "title": "طاباتوم وحاجز جمع الملح",
+          "text": "تنقل الدراسة عن رسالة لحمّوتار، شيخ موضع يسمّى طاباتوم، إشارة إلى جمع ملح نهريّ عند حاجز على الخابور أعلى من قطّونان. يُحفظ التعيين في حدود قراءة الدراسة، وتحتاج مطابقته بتلّ حديث إلى دليل خاصّ.",
+          "grade": "single",
+          "refs": [
+            "marro-michel-khabur-salt-tabatum-and-mari-dispatches"
+          ]
+        },
+        {
+          "id": "dispatch",
+          "title": "قالَب ملح ينتقل إلى القصر",
+          "text": "تذكر الدراسة خطاباً إلى الملكة شيبتو عن قوالب الملح التي أُحضرت من حطّا إلى القصر. يدلّ الخبر على ارتباط موضع جمع بجهة تسلّم، ويختلف عن رسالة الخابور في الأسماء والواقعة التي قيّدها الكاتب.",
+          "grade": "single",
+          "refs": [
+            "marro-michel-khabur-salt-tabatum-and-mari-dispatches"
+          ]
+        },
+        {
+          "id": "names",
+          "title": "الحذر من جمع مواضع تحمل اسماً متشابهاً",
+          "text": "تورد الحاشية أمثلة لمواضع أخرى باسم قريب من طاباتوم أو طابتوم، من مثلث الخابور إلى منطقة جنوب ماري. يتعيّن الفصل بمجرى النهر والبلدات التي يسميها كلّ نصّ وتاريخ المراسلة.",
+          "grade": "unresolved",
+          "refs": [
+            "marro-michel-khabur-salt-tabatum-and-mari-dispatches"
+          ]
+        }
+      ],
+      "axis": "economy",
+      "period": "ancient",
+      "topic": "تحصيل الملح ونقله في أخبار ماري والخابور",
+      "focus": "تعيين موضع الملح في سجلّ الجمع أو النقل",
+      "batch": 15,
+      "edition": 35,
+      "places": [
+        "mari-tell-hariri",
+        "tell-sheikh-hamad"
+      ],
+      "question": "mari-khabur-salt-tabatum-hatta-and-transport-records-next"
+    },
+    {
+      "id": "shaafa-olive-fruit-and-raqqa-press-supply-route-2023",
+      "title": "من بساتين الشعفة إلى معاصر الرقة في موسم الزيتون 2023",
+      "summary": "يروي المزارعون والتاجر خيارات بيع الزيتون أو نقله للعصر، ويُثبت التقرير وصف وجود معصرة محدودة الطاقة في ريف المحافظة في ذلك الوقت.",
+      "scope": "الشعفة في ريف البوكمال والرقة، كانون الأول 2023",
+      "related": [
+        "tabni-yellow-maize-drying-capacity-before-market-2023",
+        "deir-ghabra-soap-workshop-2012-to-outside-buyers-2025"
+      ],
+      "sections": [
+        {
+          "id": "route",
+          "title": "من يجمّع الثمار وأين تُعصر؟",
+          "text": "زار التقرير بساتين في الشعفة، وروى عن مزارعين نقل محصولهم إلى الرقة. كما نقل عن تاجر جمع محاصيل من أهالي المنطقة لنقلها إلى المعاصر هناك. يُفصل بيع الثمر للتاجر عن تسليمه إليه لنقله ومعالجته إذا أمكن تعيين الاتفاق.",
+          "grade": "single",
+          "refs": [
+            "enab-shaafa-olives-raqqa-press-route-dec2023"
+          ]
+        },
+        {
+          "id": "access",
+          "title": "وجود معصرة ومسألة قدرتها",
+          "text": "ذكر مزارع معصرة واحدة افتُتحت مؤخراً في ريف المحافظة وقدّر أن طاقتها لا تكفي لاستقبال كميّات كبيرة في وقت واحد. تحتفظ الدراسة بهذه الرواية المؤرّخة وتطلب اسم المعصرة وقيود تشغيلها قبل مقارنة خبرها بإعلانات افتتاح لاحقة.",
+          "grade": "single",
+          "refs": [
+            "enab-shaafa-olives-raqqa-press-route-dec2023"
+          ]
+        },
+        {
+          "id": "records",
+          "title": "تفريق وزن الزيتون من مقدار الزيت",
+          "text": "يحتاج تتبّع المنفعة من نقل الثمار إلى إيصال يثبت وزن الزيتون قبل العصر وحصيلة الزيت بعده واسم المعصرة. بهذه القيود يمكن مقارنة ما حُمّل إلى الرقة بما بقي للعصر المحلّيّ في موسم واحد.",
+          "grade": "unresolved",
+          "refs": [
+            "enab-shaafa-olives-raqqa-press-route-dec2023"
+          ]
+        }
+      ],
+      "axis": "economy",
+      "period": "recent",
+      "topic": "مسلك ثمار الزيتون من البستان إلى المعصرة",
+      "focus": "تقييد موضع المعالجة ونطاق الطاقة المحليّة",
+      "batch": 15,
+      "edition": 35,
+      "places": [
+        "deir",
+        "abu-kamal",
+        "raqqa",
+        "shaafa-olive-orchards-place"
+      ],
+      "question": "shaafa-olive-fruit-and-raqqa-press-supply-route-2023-next"
+    },
+    {
+      "id": "dura-pdura15-property-boundaries-money-and-transfer-fee",
+      "title": "أرض وثمر وفضّة في وثيقة بيع من دورا مؤرّخة بنحو 195 ق.م.",
+      "summary": "تجمع الوثيقة بين وصف الموجودات والحدود وبين مقدار من الفضة ورسوم مرتبطة بالتحويل، مع ثغرات في صيغ البيع والاسترداد.",
+      "scope": "دورا أوروبوس في العصر الهلنستيّ، ورقّة P.Dura 15",
+      "related": [
+        "dura-fifth-silver-hoard-coin-groups-and-cloth-container"
+      ],
+      "sections": [
+        {
+          "id": "plot",
+          "title": "ما تركته الوثيقة من وصف العقار",
+          "text": "تذكر القراءة أشجار ثمر وملحق بناء ضمن أملاك في تقسيم معروف باسم أريبّاس من أرض منسوبة إلى كونون. وتقيد الوصف بحدود مع أملاك مجاورة، فيما تبقى مساحة الأرض وشكل حدودها من البيانات التي لا تعيّنها الأسطر الظاهرة.",
+          "grade": "single",
+          "refs": [
+            "attalus-dura-property-transfer-pdura15-195bce"
+          ]
+        },
+        {
+          "id": "valuation",
+          "title": "مقداران متساويان لوظيفتين مختلفتين",
+          "text": "تورد الترجمة مئة وعشرين دراخما فضّيّة للمقدار المثبت في التصرف، وتورد مقداراً مساوياً بصفة جزاء محتمل. يحفظ الفصل بين الوصفين معنى المبلغ عند مقارنته ببيعٍ آخر أو بقيد تحصيل لاحق.",
+          "grade": "single",
+          "refs": [
+            "attalus-dura-property-transfer-pdura15-195bce"
+          ]
+        },
+        {
+          "id": "transfer",
+          "title": "رسم التحويل وأثر الفراغات في المتن",
+          "text": "تبقى في الوثيقة إشارات إلى رسم نقل الحق وأجر من يتولّى البيع في المزاد، وتذكر القراءة حقّ الاسترداد بصيغة منقوصة. وتحتاج صفة المتصرف ومرجع الاسترداد إلى مقابلة صورة الرقّ ونشر كومون قبل فهم العقد بكامله.",
+          "grade": "unresolved",
+          "refs": [
+            "attalus-dura-property-transfer-pdura15-195bce"
+          ]
+        }
+      ],
+      "axis": "archaeology",
+      "period": "ancient",
+      "topic": "السجلّ العقاريّ والثمن في وثيقة دورا الهلنستيّة",
+      "focus": "أموال البيع وعوارض النقل داخل وثيقة ناقصة",
+      "batch": 15,
+      "edition": 35,
+      "places": [
+        "dura-europos"
+      ],
+      "question": "dura-pdura15-property-boundaries-money-and-transfer-fee-next"
+    },
+    {
+      "id": "pdura26-khabur-river-land-sale-tenure-and-price-227",
+      "title": "أرض الخابور في عقد بيع محفوظ ضمن رقوق دورا سنة 227",
+      "summary": "يسمّي العقد طرفَي بيع أرض على الخابور ويعيّن ثمناً صريحاً، ما يتيح قراءة الفرق بين موضع العثور على الرقّ وموضع الأرض التي تناولها العقد.",
+      "scope": "نهر الخابور ورقوق دورا أوروبوس، 227 ميلاديّة",
+      "related": [
+        "dura-pdura15-property-boundaries-money-and-transfer-fee",
+        "lower-khabur-suwar-and-fiden-canal-extension-hypothesis"
+      ],
+      "sections": [
+        {
+          "id": "party",
+          "title": "الطرفان والمبلغ",
+          "text": "يذكر فان در سبيك بيع أرض على الخابور من أوتارنايوس إلى يوليوس ديميتريوس، ويصف المشتري بأنه جنديّ رومانيّ سابق. يورد الشرح ثمناً مقداره 175 ديناراً في معاملة مؤرّخة سنة 227.",
+          "grade": "single",
+          "refs": [
+            "vanderspek-pdura26-khabur-river-land-sale-227"
+          ]
+        },
+        {
+          "id": "place",
+          "title": "موضع التصرّف وموضع الوثيقة",
+          "text": "يضع النصّ الأرض على الخابور ويورد لها قراءة تقريبية للمساحة، بينما يرد الرقّ ضمن نشر لقى دورا. يمكن فهرسة موضع الأرض بمرجعها النهريّ من دون إسقاط موضع العثور على الرقّ على الحقل.",
+          "grade": "single",
+          "refs": [
+            "vanderspek-pdura26-khabur-river-land-sale-227"
+          ]
+        },
+        {
+          "id": "ownership",
+          "title": "حريّة التصرّف في تفسير الصيغة",
+          "text": "يقرأ الباحث الصيغة التي تسمح للمشتري بإدارة الأرض وبيعها بوصفها دالّة على انتقال كامل الملك، ويقابلها بصيغ معاصرة احتملت انتقال حقّ مختلف. يُختبر هذا التفسير مع النصّ المنشور ومع الوثائق التي تشترك مع العقد في العصر والمنطقة.",
+          "grade": "single",
+          "refs": [
+            "vanderspek-pdura26-khabur-river-land-sale-227"
+          ]
+        }
+      ],
+      "axis": "archaeology",
+      "period": "ancient",
+      "topic": "عقد أرض على الخابور وصيغة انتقال الملك",
+      "focus": "مجال الإسناد الجغرافيّ وحالة الحقّ المنتقل",
+      "batch": 15,
+      "edition": 35,
+      "places": [
+        "dura-europos"
+      ],
+      "question": "pdura26-khabur-river-land-sale-tenure-and-price-227-next"
+    },
+    {
+      "id": "shumaytiyya-cold-storage-capacity-and-produce-marketing-2026",
+      "title": "التبريد قبل البيع في الشميطيّة، سعة الوحدتين ومجال خدمتهما",
+      "summary": "يبيّن الخبر وظيفة التبريد في تأخير بيع الخضر والألبان حتى يتاح تسويقها، ويحدّد طاقة كلّ وحدة ومَن كانت موجّهة لخدمته.",
+      "scope": "الشميطيّة في ريف دير الزور الغربيّ، تشرين الثاني 2026",
+      "related": [
+        "shmaitieh-and-deir-wholesale-markets-different-rehabilitation-stages"
+      ],
+      "sections": [
+        {
+          "id": "capacity",
+          "title": "خمس وعشرون طنّاً لكلّ وحدة",
+          "text": "تذكر التغطية وحدتين للتخزين والتبريد في الشميطيّة، بسعة تبلغ خمساً وعشرين طنّاً لكلّ واحدة. ويورد الخبر المحاصيل الزراعيّة ومنتجات الألبان في نطاق الخدمة. يُثبت مقدار السعة في قيد مستقلّ عن أوزان البضائع المخزّنة.",
+          "grade": "single",
+          "refs": [
+            "sana-shumaytiyya-two-cold-storage-units-nov2026"
+          ]
+        },
+        {
+          "id": "marketing",
+          "title": "فسحة بين وصول المحصول وبيعه",
+          "text": "أوضح مزارعون أن التبريد يتيح تأخير بيع المنتجات السريعة التلف إلى حين التوصل إلى مشترٍ. وصفوا هذه الفسحة في سياق حرارة الصيف وضيق المدّة المتاحة لعرض المحصول عند غياب مخزن قريب.",
+          "grade": "single",
+          "refs": [
+            "sana-shumaytiyya-two-cold-storage-units-nov2026"
+          ]
+        },
+        {
+          "id": "records",
+          "title": "أثر الخدمة في الذهاب إلى سوق الجملة",
+          "text": "تتبيّن حركة البضاعة بمقابلة وقت دخولها إلى البرّاد بوقت خروجها ووجهتها. وتصلح قيود الوحدتين لمقارنة عمل سوق الشميطيّة الجملة بمواسم كان فيها البيع أقرب إلى تاريخ القطاف.",
+          "grade": "unresolved",
+          "refs": [
+            "sana-shumaytiyya-two-cold-storage-units-nov2026"
+          ]
+        }
+      ],
+      "axis": "economy",
+      "period": "recent",
+      "topic": "التخزين قبل تسويق المحاصيل والألبان",
+      "focus": "تمييز سعة الوحدة عن حركة البضاعة",
+      "batch": 15,
+      "edition": 35,
+      "places": [
+        "deir",
+        "shumaytiyya-village",
+        "shmaitieh-wholesale-market-place",
+        "shumaytiyya-cold-store-place"
+      ],
+      "question": "shumaytiyya-cold-storage-capacity-and-produce-marketing-2026-next"
+    },
+    {
+      "id": "deir-womens-bazaar-goods-and-food-processing-training-2026",
+      "title": "من التدريب إلى عرض الحِرف والطعام في بازار دير الزور",
+      "summary": "يسجّل تقرير البازار انتقال مهارات غذائيّة وحِرف منزليّة إلى نقطة عرض محليّة، ويُميّز المنظِّمات من العارضات والمشاركات في التدريب.",
+      "scope": "مدينة دير الزور، تقرير 13 تشرين الأول 2026",
+      "related": [
+        "deir-event-decoration-handmade-materials-and-graduation-demand-2025"
+      ],
+      "sections": [
+        {
+          "id": "display",
+          "title": "الجهتان المنظّمتان وأنواع العرض",
+          "text": "ينسب التقرير تنظيم البازار إلى مجلس سيدات الأعمال بالتعاون مع غرفة تجارة وصناعة دير الزور. ويصف عرض أشغال يدويّة وطعام منزليّ ومنتجات للتجميل وأعمال فنّية. يفصل الفهرس فئات البضاعة بحسب ما عُرض في التغطية.",
+          "grade": "single",
+          "refs": [
+            "sana-deir-womens-bazaar-local-crafts-oct2026"
+          ]
+        },
+        {
+          "id": "learning",
+          "title": "مشاركة مرتبطة بوحدة التصنيع الغذائيّ",
+          "text": "قالت مشاركة إن النساء تلقّين نحو سنة من التدريب على الأشغال اليدويّة وإعداد الأطعمة، وذكرت تأسيس مجموعة للعمل وعرض منتجاتها في المحافظة. تحفظ شهادتها صلة التدريب بعرض السلع وتُسند تقدير حجم المجموعة إليها.",
+          "grade": "single",
+          "refs": [
+            "sana-deir-womens-bazaar-local-crafts-oct2026"
+          ]
+        },
+        {
+          "id": "reach",
+          "title": "مدى الوصول إلى مشترين",
+          "text": "يوم البازار يقدّم شاهداً على عرض السلع للمتسوّقين. ويحتاج تقييم التصريف والاستمرار إلى سجلّ أسماء أو وحدات المنتجات والأسواق التي استقبلتها بعد انتهاء الفعاليّة.",
+          "grade": "unresolved",
+          "refs": [
+            "sana-deir-womens-bazaar-local-crafts-oct2026"
+          ]
+        }
+      ],
+      "axis": "economy",
+      "period": "recent",
+      "topic": "بازار نسائيّ يجمع العرض بالتسويق",
+      "focus": "تمييز عدد أعضاء المبادرة من عدد المعروضات أو المبيعات",
+      "batch": 15,
+      "edition": 35,
+      "places": [
+        "deir"
+      ],
+      "question": "deir-womens-bazaar-goods-and-food-processing-training-2026-next"
+    },
+    {
+      "id": "deir-spring-retail-fair-central-park-may2026",
+      "title": "الحديقة المركزيّة موضعاً للبيع في مهرجان ربيع دير الزور",
+      "summary": "يربط خبر الافتتاح بين اختيار الحديقة المركزيّة ومشاركة تجّار عرضوا أغذية وألبسة ومنظّفات خلال فعاليّة للبيع بالتجزئة.",
+      "scope": "الحديقة المركزيّة بمدينة دير الزور، 17 أيار 2026",
+      "related": [
+        "deir-kokh-market-opening-and-street-trading-2026"
+      ],
+      "sections": [
+        {
+          "id": "place",
+          "title": "الحديقة في قيد الافتتاح",
+          "text": "تذكر سانا افتتاح مهرجان الربيع في الحديقة المركزيّة في 17 أيار. يُسند الخبر صفة الفعاليّة الموسميّة إلى موضع معلوم في المدينة، ويصل بذلك مساحة عامة بالنشاط التجاريّ الذي استضافته.",
+          "grade": "single",
+          "refs": [
+            "sana-deir-central-park-spring-market-opening-may2026"
+          ]
+        },
+        {
+          "id": "stock",
+          "title": "سلع العرض في خبر تجّار المدينة",
+          "text": "وصف أمين سرّ الغرفة عروضاً تشمل ألبسة ومنظّفات ومواد غذائيّة. تسجّل القائمة اتّساع أصناف التجزئة في الفعاليّة. ويُطلب عند استكمال الفهرس كشف العارضين والبضائع لتعيين موطن التصنيع أو الشراء.",
+          "grade": "single",
+          "refs": [
+            "sana-deir-central-park-spring-market-opening-may2026"
+          ]
+        },
+        {
+          "id": "duration",
+          "title": "كيف تُقاس دورة التداول المؤقتة؟",
+          "text": "تمثّل فترة عمل المعرض وعدد المشاركين ونطاق العروض وقائع مستقلة عن تاريخ الافتتاح. وتتيح جداول الأيام وبيانات الصالات تحديد ما إذا كانت مشاركة بعض المتاجر مقصورة على افتتاح المهرجان أو امتدّت حتى إقفاله.",
+          "grade": "unresolved",
+          "refs": [
+            "sana-deir-central-park-spring-market-opening-may2026"
+          ]
+        }
+      ],
+      "axis": "economy",
+      "period": "recent",
+      "topic": "فعاليّة تجاريّة مؤقّتة في الفضاء العام",
+      "focus": "موضع العرض ونوع السلعة وصفة المشاركة",
+      "batch": 15,
+      "edition": 35,
+      "places": [
+        "deir",
+        "deir-central-park-spring-fair-place"
+      ],
+      "question": "deir-spring-retail-fair-central-park-may2026-next"
+    },
+    {
+      "id": "deir-ghabra-soap-workshop-2012-to-outside-buyers-2025",
+      "title": "ورشة الصابون العطريّ في ريف الدير وزبائنها في الخارج",
+      "summary": "تروي المقابلة تأسيس تجربة منزليّة سنة 2012 ثم انتقالها إلى ورشة صغيرة وتوسّع مجال المشترين بحسب صاحبها.",
+      "scope": "ريف دير الزور الشرقيّ، تجربة من 2012 ووصف منشور في 2025",
+      "related": [
+        "deir-event-decoration-handmade-materials-and-graduation-demand-2025",
+        "jadid-baggara-family-carpentry-and-tabqa-workshop-knowledge-2026"
+      ],
+      "sections": [
+        {
+          "id": "workshop",
+          "title": "بدء التجربة وترتيب الورشة",
+          "text": "يؤرّخ صاحب الورشة تجربة صناعة الصابون بسنة 2012 ويتحدث عن تطويرها وإعداد منشأة صغيرة. يتيح تسلسل الشهادة البحث عن شاهدين مختلفين، أحدهما لبدء الإنتاج التجريبيّ والآخر لانتظام عمل الورشة.",
+          "grade": "single",
+          "refs": [
+            "ronahi-deir-ghabra-small-soap-workshop-2025"
+          ]
+        },
+        {
+          "id": "materials",
+          "title": "اختيار الزيوت وتنوّع المنتجات",
+          "text": "يذكر الحرفيّ زيوتاً نباتيّة متنوّعة في وصف صناعته. وتوثّق قائمة المواد المقترحة تنوّع المكوّنات في روايته، بينما تتعيّن مصادر توريدها والوصفات التجاريّة لكل صنف من دفاتر الشراء وتسمية المنتجات.",
+          "grade": "single",
+          "refs": [
+            "ronahi-deir-ghabra-small-soap-workshop-2025"
+          ]
+        },
+        {
+          "id": "sales",
+          "title": "البيع إلى مشترين خارج المنطقة",
+          "text": "ينقل التقرير وجود زبائن من خارج مقاطعة دير الزور وبيع بعض منتجات الورشة إليهم. ويقتصر الإسناد الجغرافيّ على هذا الوصف العام إلى أن تُعيّن قوائم الطلبيّات وتواريخ الشحن الجهات المستقبلة.",
+          "grade": "unresolved",
+          "refs": [
+            "ronahi-deir-ghabra-small-soap-workshop-2025"
+          ]
+        }
+      ],
+      "axis": "economy",
+      "period": "recent",
+      "topic": "تحوّل الصابون المنزليّ إلى صناعة صغيرة",
+      "focus": "حرفة الصابون ومراتب نموّ الطلب",
+      "batch": 15,
+      "edition": 35,
+      "places": [
+        "deir"
+      ],
+      "question": "deir-ghabra-soap-workshop-2012-to-outside-buyers-2025-next"
     }
   ],
   "releases": [
@@ -56577,6 +58577,11 @@
       "edition": 34,
       "count": 25,
       "notes": "خمس وعشرون دراسة تفتتح دفعة «الحرف ومسالك السلع». توثّق لقى النسيج والخزف والنقود من دورا، وتقرأ سجلات الجمارك وغرفة التجارة، وتتبع القطن والقمح والكمأة بين الورشة والمحلج والسوق."
+    },
+    {
+      "edition": 35,
+      "count": 25,
+      "notes": "خمس وعشرون دراسة تُكمل دفعة «الحرف ومسالك السلع». توثّق رقوق بيع الأراضي وألواح ترقا، وتتتبّع الصوف والقطن والزيتون والقمح والتمور بين مواضع الجمع والمعالجة والبيع. ويصدر معها تقرير تغطية ٧٥٠ دراسة."
     }
   ]
 }

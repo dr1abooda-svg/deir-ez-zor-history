@@ -1576,5 +1576,75 @@
       "أواني دورا"
     ],
     "category": "الحرف ومسالك السلع"
+  },
+  {
+    "id": "cotton-seed-cotton-grading",
+    "term": "فرز القطن المحبوب",
+    "display": "فرز القطن المحبوب",
+    "definition": "تقدير درجة القطن قبل إرساله للحلج، في وصف خبر مركز الاستلام المؤقّت.",
+    "example": "شمل عمل المركز فرز القطن ووزنه وتقدير قيمته.",
+    "path": "article-deir-temporary-urban-cotton-reception-and-grading-october-2024.html",
+    "keywords": [
+      "حلج",
+      "فرز",
+      "قطن"
+    ],
+    "category": "الحرف ومسالك السلع"
+  },
+  {
+    "id": "direct-wheat-shipping-centre",
+    "term": "مركز الشحن المباشر",
+    "display": "مركز الشحن المباشر",
+    "definition": "موقع يتسلّم الحبوب من المنتجين ثم ينقلها إلى مركز دائم بحسب وصف موسم ٢٠٢٢.",
+    "example": "يتصل مركز البوكمال بمركزي الميادين والفرات للحبوب.",
+    "path": "article-abu-kamal-wheat-direct-shipping-and-permanent-centres-2022.html",
+    "keywords": [
+      "قمح",
+      "البوكمال",
+      "قبان"
+    ],
+    "category": "الحرف ومسالك السلع"
+  },
+  {
+    "id": "shais-date-grade",
+    "term": "الشيس",
+    "display": "الشيس",
+    "definition": "ثمار نخيل غير ملقّحة، يذكر خبر الجلاء وسعلو توجيهها للعلف.",
+    "example": "فُصل تقدير الشيس عن التمر الملقّح في عقدَي سنة ٢٠٢٣.",
+    "path": "article-al-jalaa-saalu-date-harvest-auctions-and-grade-classification-2023.html",
+    "keywords": [
+      "نخيل",
+      "علف",
+      "الجلاء"
+    ],
+    "category": "الحرف ومسالك السلع"
+  },
+  {
+    "id": "date-festival-baghouz-asabi",
+    "term": "أصابع العريس",
+    "display": "أصابع العريس",
+    "definition": "اسم من أسماء التمر المتداولة في خبر معرض الباغوز سنة ٢٠٢١.",
+    "example": "ذكره المزارع بين أنواع ما عُرض في الدورة الأولى.",
+    "path": "article-baghouz-first-palm-festival-date-variety-labels-2021.html",
+    "keywords": [
+      "الباغوز",
+      "تمور",
+      "أصناف"
+    ],
+    "category": "الحرف ومسالك السلع"
+  },
+  {
+    "id": "tawamiya-lint-seed-distinction",
+    "term": "القطن المحلوج",
+    "display": "القطن المحلوج",
+    "definition": "الألياف المفصولة عن البذار وفق وصف العمل في محلج التواميّة.",
+    "example": "تحفظ التغطية سوق الألياف وسوق البذار في مسارين.",
+    "path": "article-tawamiya-baraka-gin-closure-and-two-product-markets-2024.html",
+    "keywords": [
+      "ألياف",
+      "محلج",
+      "التواميّة"
+    ],
+    "category": "الحرف ومسالك السلع"
   }
 ]

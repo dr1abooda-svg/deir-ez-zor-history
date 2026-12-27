@@ -983,6 +983,61 @@
       "article": "deir-event-decoration-handmade-materials-and-graduation-demand-2025",
       "place": "deir",
       "period": "recent"
+    },
+    {
+      "id": "terqa-icehouse-ao20161-louvre-plate",
+      "title": "لوح تأسيس منشأة حفظ الثلج AO 20161",
+      "date": "نحو ١٧٨٠ ق.م.",
+      "source": "louvre-terqa-icehouse-tablet-ao20161",
+      "kind": "صورة أو رسم في مصدره",
+      "note": "يُقرأ شكل القطعة في بطاقة المتحف مع الحقول التي تحدّد النقش والقياس.",
+      "article": "terqa-icehouse-foundation-and-tablet-provenance-ao20161",
+      "place": "ashara-terqa",
+      "period": "ancient"
+    },
+    {
+      "id": "tawamiya-baraka-gin-february-2024-photo",
+      "title": "لقطة العمّال في محلج البركة",
+      "date": "٥ شباط ٢٠٢٤",
+      "source": "enab-tawamiya-private-cotton-gin-and-labour-2024",
+      "kind": "صورة أو رسم في مصدره",
+      "note": "تحفظ الصورة تاريخها قبل وصول خبر توقّف المحلج في آذار.",
+      "article": "tawamiya-baraka-gin-closure-and-two-product-markets-2024",
+      "place": "tawamiya-baraka-gin-place",
+      "period": "recent"
+    },
+    {
+      "id": "baghouz-fourth-date-festival-press-photo",
+      "title": "عرض التمر في المهرجان الرابع بالباغوز",
+      "date": "١٧ أيلول ٢٠٢٥",
+      "source": "northpress-baghouz-fourth-date-festival-growers-2025",
+      "kind": "صورة أو رسم في مصدره",
+      "note": "يُقرأ مشهد العرض مع مقابلات المزارعين، في المصدر نفسه.",
+      "article": "baghouz-fourth-date-festival-grower-stands-and-judging-2025",
+      "place": "baghouz-date-festival-place",
+      "period": "recent"
+    },
+    {
+      "id": "baghouz-first-palm-festival-photo",
+      "title": "صور معرض النخيل الأوّل في الباغوز",
+      "date": "٥ أيلول ٢٠٢١",
+      "source": "northpress-baghouz-first-date-festival-variety-names-2021",
+      "kind": "صورة أو رسم في مصدره",
+      "note": "تُراجع تسميات المعروضات في فقرة كلام أحد المزارعين.",
+      "article": "baghouz-first-palm-festival-date-variety-labels-2021",
+      "place": "baghouz-date-festival-place",
+      "period": "recent"
+    },
+    {
+      "id": "shumaytiyya-storage-units-november-2026-photo",
+      "title": "صور وحدتي تبريد الشميطيّة في تقرير سانا",
+      "date": "٦ تشرين الثاني ٢٠٢٦",
+      "source": "sana-shumaytiyya-two-cold-storage-units-nov2026",
+      "kind": "صورة أو رسم في مصدره",
+      "note": "تأتي السعة من متن الخبر إلى جانب الصور التوضيحيّة.",
+      "article": "shumaytiyya-cold-storage-capacity-and-produce-marketing-2026",
+      "place": "shumaytiyya-cold-store-place",
+      "period": "recent"
     }
   ],
   "testimonies": [
@@ -1463,6 +1518,42 @@
       "summary": "يميّز الراوي تعلّم الأثاث في الأسرة من أثر العمل والسفر.",
       "article": "jadid-baggara-family-carpentry-and-tabqa-workshop-knowledge-2026",
       "place": "jadid-baggara-carpentry-place",
+      "period": "recent"
+    },
+    {
+      "id": "tawamiya-private-gin-worker-account",
+      "title": "شهادة عن ورديّات محلج البركة",
+      "published": "٣ آذار ٢٠٢٤",
+      "recalled": "مرحلة عمل وصفها صاحب الشهادة",
+      "source": "enab-tawamiya-private-cotton-gin-and-labour-2024",
+      "access": "تُقرأ المقابلة كاملة في موضعها لدى الناشر.",
+      "summary": "يروي عاملٌ تنظيم العمل في ورديّات، وتصف التغطية أثر توقّف المحلج.",
+      "article": "tawamiya-baraka-gin-closure-and-two-product-markets-2024",
+      "place": "tawamiya-baraka-gin-place",
+      "period": "recent"
+    },
+    {
+      "id": "shaafa-raqqa-press-producer-and-trader-account",
+      "title": "شهادة عن نقل الزيتون من الشعفة إلى الرقة",
+      "published": "٢٤ كانون الأول ٢٠٢٣",
+      "recalled": "مرحلة عمل وصفها صاحب الشهادة",
+      "source": "enab-shaafa-olives-raqqa-press-route-dec2023",
+      "access": "تُقرأ المقابلة كاملة في موضعها لدى الناشر.",
+      "summary": "تقابل التغطية إفادة المزارع وإفادة التاجر في مسار حمولة الزيتون.",
+      "article": "shaafa-olive-fruit-and-raqqa-press-supply-route-2023",
+      "place": "shaafa-olive-orchards-place",
+      "period": "recent"
+    },
+    {
+      "id": "deir-ghabra-soap-workshop-testimony",
+      "title": "رواية بدء ورشة الصابون وتطوّر طلبيّاتها",
+      "published": "٦ نيسان ٢٠٢٥",
+      "recalled": "مرحلة عمل وصفها صاحب الشهادة",
+      "source": "ronahi-deir-ghabra-small-soap-workshop-2025",
+      "access": "تُقرأ المقابلة كاملة في موضعها لدى الناشر.",
+      "summary": "يصف الحرفيّ انتقال عمله من تجربته الأولى إلى ورشة لها مشترون خارج القرية والمنطقة.",
+      "article": "deir-ghabra-soap-workshop-2012-to-outside-buyers-2025",
+      "place": "deir",
       "period": "recent"
     }
   ],
@@ -2096,6 +2187,24 @@
         }
       ],
       "conclusion": "يُقابل وصول الحمولة بسجلّ الوزن، ويتتبّع قيد السداد إن توافر."
+    },
+    {
+      "id": "baghouz-exhibition-dates-2021-2025",
+      "title": "عرض التمر في دورتين من معرض الباغوز",
+      "type": "خبر وصورة من دورتين",
+      "items": [
+        {
+          "source": "northpress-baghouz-first-date-festival-variety-names-2021",
+          "article": "baghouz-first-palm-festival-date-variety-labels-2021",
+          "detail": "يُحفظ في خبر ٢٠٢١ وصف تنوّع أصناف التمر."
+        },
+        {
+          "source": "northpress-baghouz-fourth-date-festival-growers-2025",
+          "article": "baghouz-fourth-date-festival-grower-stands-and-judging-2025",
+          "detail": "يُحفظ في خبر ٢٠٢٥ عدد المشاركين في الدورة الرابعة."
+        }
+      ],
+      "conclusion": "يحفظ الفهرس السنة ووحدة العدّ في كلّ خبر لمقارنة العرض من دون جمع مقادير مختلفة."
     }
   ]
 }

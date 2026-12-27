@@ -22,6 +22,8 @@ const memory = JSON.parse(readFileSync(resolve(root, "memory.json"), "utf8"));
 const glossary = JSON.parse(readFileSync(resolve(root, "glossary.json"), "utf8"));
 const program = JSON.parse(readFileSync(resolve(root, "program.json"), "utf8"));
 const coverage500 = JSON.parse(readFileSync(resolve(root, "coverage-500.json"), "utf8"));
+const coverage750File = resolve(root, "coverage-750.json");
+const coverage750 = existsSync(coverage750File) ? JSON.parse(readFileSync(coverage750File, "utf8")) : null;
 const siteUrl = "https://dr1abooda-svg.github.io/deir-ez-zor-history/";
 const siteName = "أرشيف دير الزور";
 const draftLink = (path, anchor = "") => `<a class="draft-link" href="contribute.html?material=${encodeURIComponent(path + anchor)}">أعدّ مسوّدة تصحيح</a>`;
@@ -979,6 +981,43 @@ page("coverage-500.html", "مراجعة تغطية أول ٥٠٠ دراسة", "�
     </ul>
   </section>`);
 
+if (coverage750) {
+  const columns = ["وجه المقابلة", "عند ٥٠٠ دراسة", "عند ٧٥٠ دراسة"];
+  const geographyLabels = {city: "المدينة وحدها", beyondCity: "الوادي وجواره وصلاته خارج المدينة", both: "المدينة ومواضع خارجها معًا", unassigned: "بلا إحالة إلى موضع مفهرس"};
+  const evidenceLabels = {oneReference: "بطاقة واحدة", sharedReference: "بطاقات تعود إلى مرجع واحد بحسب القرائن المفهرسة", differentGroups: "إحالات إلى مجموعتين مختلفتين أو أكثر"};
+  const sourceLabels = {total: "بطاقات المصادر", cited: "البطاقات المستشهد بها في فقرات الدراسات", works: "مجموعات الإحالات بعد التقريب بحسب العمل والأصل"};
+  page("coverage-750.html", "مراجعة التغطية عند ٧٥٠ دراسة", "مقابلة تغطية المحاور والعصور والأحياء واستقلال الإحالات بين ٥٠٠ و٧٥٠ دراسة.", `
+    ${heading("مراجعة التغطية عند ٧٥٠ دراسة", "حصيلة النصف الأول من برنامج الـ١٬٥٠٠ دراسة ومقارنتها بتقرير ٥٠٠ دراسة.")}
+    <p><a href="program.html">برنامج الدراسات</a> · <a href="releases.html#edition-${coverage750.edition}">الإصدار الخامس والثلاثون</a> · <a href="coverage-500.html">تقرير ٥٠٠ دراسة</a></p>
+    <section class="reading" id="coverage-axes"><h2>المحاور والفترات</h2>
+      <p>تُحسب كلّ دراسة تحت محور وفترة رئيسَين. يبيّن عمود الحصّة النهائيّة مقدار العمل المقرّر للمحور حتى نهاية البرنامج.</p>
+      ${coverageTable("الدراسات بحسب المحور الرئيس", [...columns, "حصّة المحور حتى ١٬٥٠٠"], coverage750.axes.map(item => [
+        `<a href="topics.html#${html(item.id)}">${html(item.title)}</a>`, item.earlier, item.current, item.target
+      ]))}
+      ${coverageTable("الدراسات بحسب الفترة الرئيسة", columns, coverageRows(coverage750.periods, item => html(item.title)))}
+    </section>
+    <section class="reading" id="coverage-neighbourhoods"><h2>المدينة والوادي</h2>
+      <p>تستند الأعداد إلى روابط الدراسات والمواضع في الاتجاهين. تجمع فئة خارج المدينة مواضع الوادي وريفه ومحطّات المقارنة الأبعد. ويتكرّر احتساب الدراسة في جدول الأحياء وحده إذا أحالت إلى أكثر من حيّ.</p>
+      ${coverageTable("مجال المواضع المرتبطة بالدراسات", columns, coverageRows(coverage750.geography, item => html(geographyLabels[item.id])))}
+      ${coverageTable("روابط الأحياء والضواحي التي تناولها تقرير ٥٠٠ دراسة", columns, coverageRows(coverage750.neighbourhoods, item => `<a href="${placePath(item.id)}">${html(item.title)}</a>`))}
+    </section>
+    <section class="reading" id="coverage-evidence"><h2>درجة السند واستقلال الإحالات</h2>
+      <p>تقيس درجة الثبوت ما حملته الفقرة من دليل في سجلّ المراجعة. وتُجمع الإحالات التي تشترك في أصل مصرح به، أو عنوان صفحة واحد، أو اسم العمل والجهة المسمّاة. اختلاف المجموعة قرينة فهرسيّة تُراجع عند التحقّق من استقلال الرواية أو البيانات.</p>
+      ${coverageTable("فقرات الدراسات بحسب درجة الثبوت", columns, coverageRows(coverage750.grades, item => html(reportGrades[item.id])))}
+      ${coverageTable("فقرات الدراسات بحسب مجموعات الإحالات", columns, coverageRows(coverage750.support, item => html(evidenceLabels[item.id])))}
+      ${coverageTable("المصادر والإحالات إلى الأعمال", columns, coverageRows(coverage750.sources, item => html(sourceLabels[item.id])))}
+    </section>
+    <section class="reading" id="coverage-priorities"><h2>أولويّات التحرير التالية</h2>
+      <ul>
+        <li>تعطى الأسبقيّة للوثائق الإسلاميّة والعثمانيّة التي تعيّن سوقًا أو ملكًا أو مهنة أو مرفقًا بلديًّا في المدينة وبلدات الوادي.</li>
+        <li>تُقابل روايات التاريخ الحديث بمحاضر البلديّة والموازنات وطبعات الصحف؛ وتُثبت للخبر سنة القيد وموضع الخدمة حين يتاح الأصل.</li>
+        <li>تُقدّم مواضع المدينة التي لها روابط قليلة، وتُلحق قرى الوادي بخطوط المعابر والأسواق التي ترد فيها بأسمائها ووظائفها.</li>
+        <li>تُتتبّع أصول الأخبار ذات الإحالة الواحدة، ويُعاد تقويم درجة الفقرة بعد مقابلة روايتين مستقلّتين أو معاينة الأصل.</li>
+      </ul>
+      <p><a href="program.html#batch-16">المطبوعات والمكتبات</a> · <a href="program.html#batch-17">البلديّة ونشأة المرافق</a></p>
+    </section>`);
+}
+
 page("program.html", "برنامج الدراسات", "ثلاثون دفعة لتوثيق دير الزور وأهلها وعمرانها.", `
   ${heading("برنامج الدراسات", "يُعدّ كلّ معرّف لدراسة واحدة. تُحسب دراسة التأسيس ضمن دفعتها، وتُفهرس البطاقات والوثائق على حدة.")}
   <section class="reading" id="first-round"><h2>الجولة الموسوعيّة الأولى</h2>
@@ -995,6 +1034,7 @@ page("program.html", "برنامج الدراسات", "ثلاثون دفعة ل�
   <h2>برنامج التوسّع في ثلاثين دفعة</h2>
   <p>${number(articles.length)} دراسة من ${number(program.reduce((n,b) => n+b.target,0))} مستهدفة. <a href="topics.html">تقدّم المحاور العشرة</a></p>
   <p><a href="coverage-500.html">مراجعة تغطية أول ٥٠٠ دراسة</a></p>
+  ${coverage750 ? '<p><a href="coverage-750.html">مراجعة التغطية عند ٧٥٠ دراسة</a></p>' : ""}
   <p>تضمّ الدفعات الخمس الأولى دراسات الجولة الموسوعيّة في مجموعات من خمسين بحسب ترتيب النشر. وتبيّن عناوين الدفعات أولويّات التحقيق على امتداد البرنامج.</p>
   <div class="axis-grid">${program.map(batch => {
     const done = articles.filter(a => a.batch === batch.batch).length;
