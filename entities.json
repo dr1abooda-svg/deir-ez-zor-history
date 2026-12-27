@@ -3560,5 +3560,51 @@
     "links": [],
     "period": "modern",
     "type": "شخص"
+  },
+  {
+    "id": "ariel-m-bagg",
+    "name": "أريِل م. باغ",
+    "aliases": [
+      "Ariel M. Bagg"
+    ],
+    "summary": "باحث تناول شبكات الريّ في الشرق الأدنى القديم.",
+    "relation": "راجع تسمية نهر سعيد ومقترح اتصاله بالقناة الواردة في نصوص ماري.",
+    "refs": [
+      "bagg-nahr-said-right-bank-survey-and-mari-2012"
+    ],
+    "places": [
+      "nahr-said-right-bank-place"
+    ],
+    "articles": [
+      "nahr-said-right-bank-traces-and-mari-canal-identification"
+    ],
+    "events": [],
+    "roles": [],
+    "links": [],
+    "period": "ancient",
+    "type": "شخص"
+  },
+  {
+    "id": "francoise-metral",
+    "name": "فرانسواز ميترال",
+    "aliases": [
+      "Françoise Métral"
+    ],
+    "summary": "باحثة درست إدارة قطاعات الريّ في الفرات السوريّ.",
+    "relation": "أوردت بيانات عن الأرض المزروعة وملكيّة المضخّات والجرّارات في دير الزور سنة ١٩٧٠.",
+    "refs": [
+      "metral-deir-1970-pump-ownership-hannoyer-1987"
+    ],
+    "places": [
+      "deir"
+    ],
+    "articles": [
+      "deir-1970-pumps-tractors-and-cultivated-land-distribution"
+    ],
+    "events": [],
+    "roles": [],
+    "links": [],
+    "period": "modern",
+    "type": "شخص"
   }
 ]

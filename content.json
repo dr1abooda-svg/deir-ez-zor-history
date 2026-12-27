@@ -1,5 +1,5 @@
 {
-  "version": "32.0.0",
+  "version": "33.0.0",
   "periods": [
     {
       "id": "ancient",
@@ -9152,6 +9152,303 @@
       "url": "https://www.academia.edu/34349488/Bernard_Geyer_Jean_Yves_Monchambert_Lhistoire_de_loccupation_du_sol_Basse_vall%C3%A9e_de_lEuphrate_syrien_",
       "note": "يميّز مفتاح الخريطة أثر القناة المؤكّد والمرجّح وتاريخ الأثر، ويعرّف منحدر المصطبة وحدّ الأراضي غير المرويّة.",
       "workTitle": "L’histoire de l’occupation du sol"
+    },
+    {
+      "id": "undp-deir-rural-villages-places-plan-2025",
+      "title": "مراط ومظلوم في قائمة مواضع برنامج الأرياف",
+      "by": "صندوق الأمم المتحدة الاستئماني المتعدّد الشركاء",
+      "year": "2025، تاريخ إتاحة الملف",
+      "type": "ملحق خطة عمل مشترك",
+      "locator": "صفحة PDF الرابعة عشرة، قائمة مواضع دير الزور",
+      "url": "https://mptf.undp.org/sites/default/files/documents/2025-05/all_annexes_0.pdf#page=14",
+      "note": "يؤيّد رسم اسمي مراط ومظلوم في قائمة واحدة، ويفيد في مطابقة الأسماء قبل تحديد المسافة والاتجاه.",
+      "workTitle": "Urban–Rural Livelihoods Sustainability Work Plan"
+    },
+    {
+      "id": "syrianmasah-seven-villages-sector-six-inauguration-2010",
+      "title": "سبع قرى في نطاق مشروع ريّ القطاع السادس عند تدشينه",
+      "by": "الماسة السوريّة",
+      "year": "3 أيلول 2010",
+      "type": "خبر مؤرّخ",
+      "locator": "الفقرات عن تدشين الريّ والقرى والمساحة",
+      "url": "https://www.syrianmasah.net/Topic/3535",
+      "note": "يحفظ مساحة المشروع ونطاقه في سبع قرى على الضفّة اليسرى من الفرات وفق إعلان التدشين.",
+      "workTitle": "عطري يدشن مشاريع اقتصادية وخدمية في دير الزور"
+    },
+    {
+      "id": "spa-sector-six-inauguration-sept2010",
+      "title": "تدشين مشروع ريّ القطاع السادس في حوض الفرات الأدنى",
+      "by": "وكالة الأنباء السعوديّة",
+      "year": "3 أيلول 2010",
+      "type": "خبر وكالة مؤرّخ",
+      "locator": "متن الإعلان ومساحة المشروع الإجماليّة",
+      "url": "https://www.spa.gov.sa/814807",
+      "note": "يؤرّخ إعلان افتتاح مشروع القطاع السادس ويورد مساحته الإجمالية تحت إشراف مؤسسة استصلاح الأراضي.",
+      "workTitle": "اقتصادي / سوريا / تدشين مشروع ري في حوض الفرات الأدنى"
+    },
+    {
+      "id": "kuhne-khabur-canal-head-candidate-and-waterwheel-2018",
+      "title": "فرضيات رأس قناة الخابور وتمييز منشأة الناعورة",
+      "by": "هارتموت كونه",
+      "year": "2018",
+      "type": "فصل في أعمال أكاديميّة",
+      "locator": "ص 176–177، الأشكال 28–29 وزيارة 2009",
+      "url": "https://www.academia.edu/41276175/Politics_and_Water_Management_at_the_Lower_Habur_Syria_in_the_Middle_Assyrian_Period_and_beyond_a_new_Appraisal",
+      "note": "يستعيد مشاهدات ميدانية التقطت عند انحسار المياه، ويعيد وزن موضع منشأ القناة الإقليميّة.",
+      "workTitle": "Politics and Water Management at the Lower Habur (Syria) in the Middle Assyrian Period and beyond – a New Appraisal"
+    },
+    {
+      "id": "furat-agricultural-associations-electric-meter-debate-dec2026",
+      "title": "عداد الكهرباء والخدمة المزدوجة في جمعيّات الريّ",
+      "by": "صحيفة الفرات",
+      "year": "18 كانون الأول 2026",
+      "type": "مادة صحفيّة محليّة",
+      "locator": "الفقرات عن شرط إعادة التغذية واقتراح الاستثناء",
+      "url": "https://furat.alwehda.gov.sy/?p=213334",
+      "note": "تطرح الصحيفة أثر شرط العدّادات على جمعيّات تخدم الريّ والشرب وفق ما أوردته، وتدعو إلى دراسة آلية للخدمة.",
+      "workTitle": "الجمعيات الزراعية في دير الزور تحتاج إلى استثناء.. فمن ينقذ الفلاحين والأهالي؟"
+    },
+    {
+      "id": "aoad-april7-salinity-field-soil-and-water-monitoring-2006",
+      "title": "كشف عينات التربة ومصادر المياه في مزرعة السابع من نيسان",
+      "by": "المنظّمة العربيّة للتنمية الزراعيّة",
+      "year": "2006",
+      "type": "وقائع دورة تدريبيّة منشورة",
+      "locator": "ص 122–123، التحاليل الكيميائيّة والفيزيائيّة",
+      "url": "https://aoadkhub.org/AOADDL/Linked_Studies/%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D8%AA%D8%AF%D8%B1%D9%8A%D8%A8%D9%8A%D8%A9%20%D9%84%D8%AA%D8%AF%D8%B1%D9%8A%D8%A8%20%D9%85%D8%AF%D8%B1%D8%A8%D9%8A%D9%86%20%D9%81%D9%89%20%D9%85%D8%AC%D8%A7%D9%84%20%D8%A7%D9%84%D8%AA%D9%88%D8%B9%D9%8A%D8%A9%20%D8%A7%D9%84%D9%85%D8%A7%D8%A6%D9%8A%D8%A9%20%D9%84%D8%AF%D9%88%D9%84%20%D8%A7%D9%82%D9%84%D9%8A%D9%85%20%D8%A7%D9%84%D9%85%D8%B4%D8%B1%D9%82%20%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%89%20%D8%AF%D9%85%D8%B4%D9%82%20-%20%D8%B3%D9%88%D8%B1%D9%8A%D8%A7%2030%20-%2011%20%20%20-%20%20%209%20-%2012%20%202006.Pdf#page=175",
+      "note": "يحصر مصادر عينات الماء ويعرض صفات التربة التي تابعتها تجربة دير الزور.",
+      "workTitle": "الدورة التدريبية لتدريب مدربين في مجال التوعية المائية لدول إقليم المشرق العربي"
+    },
+    {
+      "id": "bagg-mari-lifted-water-and-canal-fields-2012",
+      "title": "حقول الرفع وحقول القنوات في قراءة نصوص ماري",
+      "by": "أريِل م. باغ",
+      "year": "2012",
+      "type": "فصل أكاديمي، نسخة قراءة",
+      "locator": "الفصل 14، القسم 3، فقرة تسميات الحقول",
+      "url": "https://www.academia.edu/12472645/Irrigation_in_D_T_Potts_ed_A_Companion_to_the_Archaeology_of_the_Ancient_Near_East_Malden_Oxford_2012_261_278#:~:text=fields%20irrigated%20by%20means%20of%20water%20lifting",
+      "note": "يميّز بين تسميتين للأراضي الزراعيّة بحسب طريقة وصول الماء إليها.",
+      "workTitle": "Irrigation"
+    },
+    {
+      "id": "ronahi-busayrah-khabur-irrigation-branch-2024",
+      "title": "تأهيل مشروع ري البصيرة المتفرّع من قناة الخابور",
+      "by": "صحيفة روناهي",
+      "year": "25 أيلول 2024",
+      "type": "عدد صحفي مؤرّخ",
+      "locator": "العدد 1285، صفحة PDF الرابعة، عنوان مشروع قناة ري الخابور",
+      "url": "https://ronahi.net/wp-content/uploads/2024/09/RONAHI-1285-1930.pdf#page=4",
+      "note": "يسمّي مشروع ري البصيرة فرعاً لقناة الخابور ويُسند أعمال التأهيل إلى لجنة الزراعة والري بالتعاون مع المجلس التنفيذي.",
+      "workTitle": "مشروع قناة ري الخابور في دير الزور.. تعزيز للموارد المائية والأمن الغذائي"
+    },
+    {
+      "id": "fao-marrat-water-user-and-deir-vegetable-markets-2020",
+      "title": "شهادة مستخدم مياه عن الخضر وأسواقها في قرية مراط",
+      "by": "منظّمة الأغذية والزراعة للأمم المتحدة",
+      "year": "30 آذار 2020",
+      "type": "خبر مشروع يتضمّن شهادة مزارع",
+      "locator": "العنوان الفرعيّ عن Marrat وشهادة عضو مجموعة المستخدمين",
+      "url": "https://www.fao.org/emergencies/resources-repository/news/detail/Once-dry-farm-lands-in-the-Syrian-Arab-Republic-are-productive-again-thanks-to-FAO-s-rehabilitation-of-irrigation-facilities/en",
+      "note": "يورد شهادة عن عودة زراعة الخضر وتوريدها للأسواق المحيطة ودير الزور، ضمن برنامج شمل ست قرى.",
+      "workTitle": "Once dry farm lands in the Syrian Arab Republic are productive again thanks to FAO’s rehabilitation of irrigation facilities"
+    },
+    {
+      "id": "ibrd-youssef-pasha-mayadin-silt-record-1956",
+      "title": "عينات الطمي في الميادين ضمن تقرير يوسف باشا",
+      "by": "البنك الدولي للإنشاء والتعمير",
+      "year": "نيسان 1956",
+      "type": "تقرير فنّي محفوظ",
+      "locator": "صفحة PDF الحادية عشرة، فقرة الطمي",
+      "url": "https://documents1.worldbank.org/curated/en/931111468120842062/pdf/multi0page.pdf#page=11",
+      "note": "يراجع قياسات 1931 في الميادين وقياسات لاحقة استناداً إلى جدول جمعه تقرير غِب.",
+      "workTitle": "Preliminary Report on the Youssef Pasha Dam for Production of Electric Power and for Irrigation of the Euphrates Valley"
+    },
+    {
+      "id": "ibrd-youssef-pasha-deir-electric-irrigation-proposal-1956",
+      "title": "مقترح تغذية وحدات الري من دير الزور",
+      "by": "البنك الدولي للإنشاء والتعمير",
+      "year": "نيسان 1956",
+      "type": "تقرير جدوى محفوظ",
+      "locator": "صفحة PDF الثامنة والعشرون، فقرة نقل الكهرباء وتوزيعها",
+      "url": "https://documents1.worldbank.org/curated/en/931111468120842062/pdf/multi0page.pdf#page=28",
+      "note": "يعرض علاقة محطة تحويل مقترحة في دير الزور بوحدة ضخّ الصالحية وبلدة البوكمال.",
+      "workTitle": "Preliminary Report on the Youssef Pasha Dam for Production of Electric Power and for Irrigation of the Euphrates Valley"
+    },
+    {
+      "id": "bagg-nahr-said-right-bank-survey-and-mari-2012",
+      "title": "نهر سعيد على الضفة اليمنى وفرضية الربط بنصوص ماري",
+      "by": "أريِل م. باغ",
+      "year": "2012",
+      "type": "فصل أكاديمي، نسخة قراءة",
+      "locator": "الفصل 14، القسم 3، فقرة القنوات الرئيسة",
+      "url": "https://www.academia.edu/12472645/Irrigation_in_D_T_Potts_ed_A_Companion_to_the_Archaeology_of_the_Ancient_Near_East_Malden_Oxford_2012_261_278#:~:text=A%20second%20irrigation%20canal",
+      "note": "يلخّص تتبّع بقايا مجرى جنوب دير الزور وفروعه، ويراجع تحديداً مقترحاً لقناة في نصوص ماري.",
+      "workTitle": "Irrigation"
+    },
+    {
+      "id": "escwa-bgr-khabur-souar-flow-table-2013",
+      "title": "متوسّط جريان الخابور عند الصُّوَر في جدول الإسكوا",
+      "by": "الإسكوا والمعهد الاتحادي الألماني لعلوم الأرض والموارد الطبيعيّة",
+      "year": "2013",
+      "type": "جرد هيدرولوجيّ منشور",
+      "locator": "الفصل 2، الجدول 4، الحاشية ب، ص 91 المطبوعة",
+      "url": "https://waterinventory.org/sites/waterinventory.org/files/chapters/Chapter-02-Shared-Tribiutaries-of-the-Euphrates-River-web_0.pdf",
+      "note": "تعيّن الحاشية محطّة الصُّوَر وراء وصف «قرب مصبّ الفرات» وتورد فترة احتساب المتوسط.",
+      "workTitle": "Inventory of Shared Water Resources in Western Asia – Shared Tributaries of the Euphrates River: Khabour"
+    },
+    {
+      "id": "furat-saalu-natural-resources-lab-opening-may2021",
+      "title": "افتتاح مخبر الموارد الطبيعيّة في محطّة بحوث سعلو",
+      "by": "صحيفة الفرات",
+      "year": "30 أيار 2021",
+      "type": "خبر محلّي وتصريح مسؤول المخابر",
+      "locator": "المقدّمة وفقرة الاختصاصات الأربع",
+      "url": "https://furat.alwehda.gov.sy/?p=67299",
+      "note": "يثبّت افتتاح المخبر واختصاصاته بتحليل التربة والماء والنبات والسماد.",
+      "workTitle": "افتتاح مخبر الموارد الطبيعية في محطة بحوث سعلو بدير الزور"
+    },
+    {
+      "id": "damascusdc-third-sector-drains-progress-november-2026",
+      "title": "تقدّم تعزيل المصارف المكشوفة في القطاع الثالث",
+      "by": "داماسكوس دِس",
+      "year": "29 تشرين الثاني 2026",
+      "type": "تغطية محلّية مؤرّخة",
+      "locator": "المقدّمة، المنجز والخطة ووظيفة المصارف",
+      "url": "https://damascusdc.net/articles/20261129-deir-ezzor-agricultural-drains-cleaning",
+      "note": "يورد خمسين كيلومتراً منجزة ضمن خطة تستهدف مئة وخمسين كيلومتراً من أعمال تعزيل المصارف الزراعيّة.",
+      "workTitle": "دير الزور: إنجاز تعزيل 50 كيلومتراً من المصارف الزراعية ضمن خطة تستهدف 150 كيلومتراً"
+    },
+    {
+      "id": "alkhabar-third-and-fifth-sector-irrigation-start-dec2020",
+      "title": "بدء التشغيل الفعلي للري في القطاعين الثالث والخامس",
+      "by": "حلا المشهور، تلفزيون الخبر",
+      "year": "27 كانون الأول 2020",
+      "type": "خبر محلّي يتضمّن إفادة مدير حوض الفرات الأدنى",
+      "locator": "المتن عن المساحات التصميميّة والصافية، والفقرة عن التنسيق مع الجمعيّات",
+      "url": "https://alkhabar-sy.com/archives/104273",
+      "note": "ينقل عن مدير الحوض بدء التشغيل والسقاية ويبيّن الفرق بين المساحة التصميميّة والصافية في القطاع الخامس.",
+      "workTitle": "بدء التشغيل الفعلي لمحطتي ري ريف دير الزور الشرقي"
+    },
+    {
+      "id": "ibrd-youssef-pasha-report-deir-hit-gauges-1956",
+      "title": "مقياس الفرات في دير الزور وقراءات هيت في تقرير يوسف باشا",
+      "by": "البنك الدوليّ للإنشاء والتعمير؛ جان دو فارغ ونيل باس",
+      "year": "تحليل ١٩٥٣؛ صياغة منقّحة في نيسان ١٩٥٦",
+      "type": "تقرير تقنيّ تاريخيّ",
+      "locator": "Report No. T.O. 112، الملحق I، صفحتا الملفّ ١٥ و١٦ وجدول الصفحة ١٧",
+      "url": "https://documents1.worldbank.org/curated/en/931111468120842062/pdf/multi0page.pdf#page=15",
+      "note": "يميّز التقرير القياس عند محطة الدير من تحويل المنسوب إلى تصريف، ويفرد جدولًا حسابيًّا لخزان افتراضيّ.",
+      "workTitle": "Preliminary Report on the Youssef Pasha Dam for Production of Electric Power and for Irrigation of the Euphrates Valley"
+    },
+    {
+      "id": "sana-saalu-drainage-wells-september-2026",
+      "title": "إعادة تشغيل آبار البزل وتعزيل المصارف في أعمال سعلو",
+      "by": "الوكالة العربيّة السوريّة للأنباء",
+      "year": "7 أيلول 2026",
+      "type": "تصريح إداري وشهادات مزارعين",
+      "locator": "المقدّمة وإفادة معاون مديريّة الموارد المائيّة وتصريحات المزارعين",
+      "url": "https://sana.sy/governorates/2575062/",
+      "note": "يفصل خبر المديرية بين إعادة تشغيل آبار البزل في سعلو وتعزيل شبكة المصارف المكشوفة.",
+      "workTitle": "إعادة تشغيل آبار وتعزيل شبكات المصارف للحد من الملوحة بريف دير الزور"
+    },
+    {
+      "id": "furat-wasaa-irrigation-association-handover-oct2026",
+      "title": "تسلّم الجمعيّة الفلّاحيّة أعمال تأهيل ريّ الوسعة",
+      "by": "صحيفة الفرات",
+      "year": "19 تشرين الأول 2026",
+      "type": "خبر محلّي مؤرّخ",
+      "locator": "الفقرات عن التسلّم وتجهيزات الطاقة والساقية",
+      "url": "https://furat.alwehda.gov.sy/?p=203117",
+      "note": "يسمّي الجمعية التي تسلّمت الأعمال النهائية ويصف تجهيز الطاقة الشمسية والساقية في القرية.",
+      "workTitle": "128 لوح طاقة شمسية وساقية بطول 1200 متر.. تأهيل منظومة الري في قرية الوسعة بدير الزور"
+    },
+    {
+      "id": "gopaderd-mazlum-canal-box-and-cleared-watercourse",
+      "title": "القناة الصندوقيّة ومسار الساقية في قرية مظلوم",
+      "by": "دائرة العلاقات المسكونيّة والتنمية في بطريركيّة أنطاكية للروم الأرثوذكس",
+      "year": "غير مؤرّخ في نصّ الصفحة",
+      "type": "بيان الجهة المنفّذة",
+      "locator": "فقرة طول المقطع المنشأ والمسار المجهّز وتقدير الاستفادة",
+      "url": "https://gopaderd.org/ar/%D8%A7%D9%84%D9%82%D9%86%D8%A7%D8%A9-%D8%A7%D9%84%D9%85%D8%A7%D8%A6%D9%8A%D8%A9-%D9%81%D9%8A-%D9%82%D8%B1%D9%8A%D8%A9-%D9%85%D8%B8%D9%84%D9%88%D9%85-%D8%AA%D8%B9%D8%B2%D9%8A%D8%B2-%D9%88%D8%A7/",
+      "note": "يميّز طول المقطع الخرسانيّ المنشأ وطول المسار الذي شملته أعمال التهيئة.",
+      "workTitle": "القناة المائية في قرية مظلوم… تعزيز واستدامة للإنتاج الزراعي"
+    },
+    {
+      "id": "furat-subaykhan-badriyah-ahwash-power-preparation-dec2026",
+      "title": "تغذية جمعيّتي بدريّة وأحوش بالكهرباء في صبيخان",
+      "by": "صحيفة الفرات",
+      "year": "17 كانون الأول 2026",
+      "type": "خبر محلّي مؤرّخ",
+      "locator": "المتن عن الأعمال الجارية والتهيئة للضخّ",
+      "url": "https://furat.alwehda.gov.sy/?p=213172",
+      "note": "يسمّي الجمعيّتين ويميّز العمل الجاري على التغذية من ضخّ المياه في الموسم.",
+      "workTitle": "خطوات لتأمين مياه الري للأراضي الزراعية عبر تغذية جمعيتي بدرية وأحوش بالكهرباء في مدينة صبيخان"
+    },
+    {
+      "id": "metral-deir-1970-pump-ownership-hannoyer-1987",
+      "title": "ملكيّة المضخّات والأرض المزروعة في دير الزور سنة 1970",
+      "by": "فرانسواز ميترال، بالإحالة إلى جان هانواييه",
+      "year": "1987",
+      "type": "دراسة أكاديميّة، نقل عن جدول سابق",
+      "locator": "ص 112، الحاشية 7، الإحالة إلى Hannoyer 1982b ص 412",
+      "url": "https://www.persee.fr/doc/mom_0766-0510_1987_sem_14_1_2086?pageId=T1_112",
+      "note": "يقارن توزيع المضخّات والجرّارات بحصة مجموعة من المستثمِرين الزراعيين وبالأرض التي زرعوها.",
+      "workTitle": "Périmètres irrigués d’État sur l’Euphrate syrien : modes de gestion et politique agricole"
+    },
+    {
+      "id": "ergenzinger-kuhne-lower-khabur-suwar-extension-1991",
+      "title": "امتداد مجرى الخابور جنوب تل الشيخ حمد ومواضع الاستيطان",
+      "by": "بيتر ي. إرغنتسينغر وهارتموت كونه",
+      "year": "1991",
+      "type": "تقرير مسح أثري",
+      "locator": "ص 186، الفقرات عن امتداد القناة وإمكان تأريخ آثارها",
+      "url": "https://schechhamad.de/dokumente/040-10_Ergenzinger-Kuehne_1991_BATSH%201_Kanal.pdf#page=29",
+      "note": "يصل التقرير بين الامتداد على الخابور الأدنى وتوزيع مواقع العصر الآشوري الحديث، ويقيّد تأريخ الشكل المرئي للقناة.",
+      "workTitle": "Ein regionales Bewässerungssystem am Ḫābūr"
+    },
+    {
+      "id": "aoad-april7-farm-saline-water-trial-2006",
+      "title": "مصادر مياه تجربة مزرعة السابع من نيسان",
+      "by": "المنظّمة العربيّة للتنمية الزراعيّة",
+      "year": "2006",
+      "type": "وقائع دورة تدريبيّة منشورة",
+      "locator": "ص 121–122، اختيار الموقع وتتابع مصادر الماء",
+      "url": "https://aoadkhub.org/AOADDL/Linked_Studies/%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D8%AA%D8%AF%D8%B1%D9%8A%D8%A8%D9%8A%D8%A9%20%D9%84%D8%AA%D8%AF%D8%B1%D9%8A%D8%A8%20%D9%85%D8%AF%D8%B1%D8%A8%D9%8A%D9%86%20%D9%81%D9%89%20%D9%85%D8%AC%D8%A7%D9%84%20%D8%A7%D9%84%D8%AA%D9%88%D8%B9%D9%8A%D8%A9%20%D8%A7%D9%84%D9%85%D8%A7%D8%A6%D9%8A%D8%A9%20%D9%84%D8%AF%D9%88%D9%84%20%D8%A7%D9%82%D9%84%D9%8A%D9%85%20%D8%A7%D9%84%D9%85%D8%B4%D8%B1%D9%82%20%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%89%20%D8%AF%D9%85%D8%B4%D9%82%20-%20%D8%B3%D9%88%D8%B1%D9%8A%D8%A7%2030%20-%2011%20%20%20-%20%20%209%20-%2012%20%202006.Pdf#page=174",
+      "note": "تعرض اختيار موقع متملّح شرق دير الزور وتعاقب مياه الصرف ومياه البئر المخلوطة ثم البئر وحدها.",
+      "workTitle": "الدورة التدريبية لتدريب مدربين في مجال التوعية المائية لدول إقليم المشرق العربي"
+    },
+    {
+      "id": "undp-mptf-deir-seven-pumping-sets-water-user-groups-plan-2025",
+      "title": "سبع مجموعات ضخّ ومجموعات مستخدمي المياه في خطة أمميّة مشتركة",
+      "by": "صندوق الأمم المتحدة الاستئماني المتعدّد الشركاء",
+      "year": "2025، تاريخ إتاحة الملف",
+      "type": "ملحق خطة عمل مشترك",
+      "locator": "صفحة PDF الخامسة عشرة، البند 5 وتعريف خط الأساس والأهداف",
+      "url": "https://mptf.undp.org/sites/default/files/documents/2025-05/all_annexes_0.pdf#page=15",
+      "note": "يفصل بين تأهيل سبع مجموعات ضخّ في ريف دير الزور والعمل المقترح لتنظيم مستخدميها وتدريبهم.",
+      "workTitle": "Urban–Rural Livelihoods Sustainability Work Plan"
+    },
+    {
+      "id": "abrahamyan-tell-samen-water-agreement-1925",
+      "title": "اتّفاق الانتفاع بماء تلّ السمن في دراسة أبراهاميان",
+      "by": "فيكتوريا أبراهاميان؛ Contemporary Levant",
+      "year": "٢٠٢٤، تاريخ نشر الدراسة",
+      "type": "دراسة تاريخيّة تنقل إحالة أرشيفيّة",
+      "locator": "مبحث تلّ السمن، رسالة كارن يبّه إلى ألبير توما، أرشيف عصبة الأمم C1430، ١٤ أيلول ١٩٢٥",
+      "url": "https://www.tandfonline.com/doi/full/10.1080/20581831.2024.2327918",
+      "note": "يدرس المقال قريةً على البليخ، وينقل اتّفاقًا لاقتسام نفقات العمل المائيّ في مقابل الانتفاع، ويشير إلى مسح دير الزور من سنة ١٩٢٥ للمقابلة.",
+      "workTitle": "Extra-ordinary cooperation between ordinary Ottomans: creation of the first Armenian refugee settlements in the Syrian Jazira, 1918–1926"
+    },
+    {
+      "id": "northpress-raqqa-khatuniya-water-turn-2023",
+      "title": "دور سقي أرض القطن في شهادة من الخاتونيّة غربيّ الرقّة",
+      "by": "نورث برس؛ تقرير ميدانيّ وشهادة مزارع",
+      "year": "٦ آب ٢٠٢٣",
+      "type": "تقرير معاصر مؤرّخ",
+      "locator": "فقرة شهادة أحمد العلي عن تقلّص ماء السقي وانتظار الدور",
+      "url": "https://npasyria.com/161864/",
+      "note": "تسمّي الشهادة القرية والموسم، وتصف توزيع الماء بين القرى والأراضي بالدور في زمن نقصه.",
+      "workTitle": "عوامل عدّة تؤثّر على المحصول: مزارعو القطن في الرقّة يتوقّعون الخسارة"
     }
   ],
   "questions": [
@@ -17007,6 +17304,470 @@
         "lower-dawrin-canal-traces"
       ],
       "period": "ancient",
+      "status": "مفتوح"
+    },
+    {
+      "id": "lower-euphrates-sector-six-inauguration-and-project-area-2010-next",
+      "title": "من مساحة التدشين إلى مساحة السقاية",
+      "summary": "يضبط خبران تاريخ تدشين القطاع السادس ووحدة احتساب مساحته، ويقدّمان أساساً لمقارنة نطاق التصميم بالأعمال اللاحقة.",
+      "next": "مقابلة محضر تدشين القطاع السادس بقوائم القرى السبع ودفتر أوّل موسم تشغيل، وتعيين مقام المساحة في كل قيد.",
+      "refs": [
+        "spa-sector-six-inauguration-sept2010",
+        "syrianmasah-seven-villages-sector-six-inauguration-2010"
+      ],
+      "works": [
+        "lower-euphrates-sector-six-inauguration-and-project-area-2010"
+      ],
+      "places": [
+        "deir",
+        "deir-agricultural-sector-six-place"
+      ],
+      "period": "recent",
+      "status": "مفتوح"
+    },
+    {
+      "id": "lower-khabur-kuehne-waterwheel-weir-and-canal-head-reappraisal-next",
+      "title": "أيّ أثر يصلح لتعيين رأس القناة؟",
+      "summary": "يميّز كونه بين منشأة مائية فسّرها بخدمة ناعورة وأثر مرصود بالصور قد يتعلّق برأس قناة الخابور المتجهة جنوباً نحو تلّ الشيخ حمد.",
+      "next": "مقابلة صور الأشكال 27–29 مع نتائج المسح اللاحق، وتعيين موضع اتصال القناتين وأثر المنشأة البديلة.",
+      "refs": [
+        "kuhne-khabur-canal-head-candidate-and-waterwheel-2018"
+      ],
+      "works": [
+        "lower-khabur-kuehne-waterwheel-weir-and-canal-head-reappraisal"
+      ],
+      "places": [
+        "tell-sheikh-hamad"
+      ],
+      "period": "ancient",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-electricity-meter-debate-and-irrigation-association-service-dec2026-next",
+      "title": "سريان شرط العدّاد على جمعيّات الريّ",
+      "summary": "يوثّق التقرير نقاشاً حول شرط إعادة التغذية، ويبيّن الحاجة إلى معرفة الجمعيّات التي جمعت بين خدمتيّ الريّ والشرب ونطاق كل خدمة.",
+      "next": "استعادة نصّ التبليغ إلى الجمعيّات ومحاضر طلب الاستثناء، ثمّ مقارنة أسماء الجمعيّات وموعد عودة التغذية.",
+      "refs": [
+        "furat-agricultural-associations-electric-meter-debate-dec2026"
+      ],
+      "works": [
+        "deir-electricity-meter-debate-and-irrigation-association-service-dec2026"
+      ],
+      "places": [
+        "deir"
+      ],
+      "period": "recent",
+      "status": "مفتوح"
+    },
+    {
+      "id": "april-seven-salinity-monitoring-by-soil-depth-and-source-next",
+      "title": "العينة ومسار الماء داخل موقع الاختبار",
+      "summary": "يبيّن بروتوكول التجربة كيف فُصل قياس ملوحة التربة باختلاف العمق عن تحليل أنواع الماء، وكيف تساعد هذه الحقول في إعادة قراءة النتائج.",
+      "next": "العثور على كشوف العينات المثبتة بالعمق والتاريخ، وربط كل نتيجة بحقل ومصدر ماء في مزرعة السابع من نيسان.",
+      "refs": [
+        "aoad-april7-salinity-field-soil-and-water-monitoring-2006"
+      ],
+      "works": [
+        "april-seven-salinity-monitoring-by-soil-depth-and-source"
+      ],
+      "places": [
+        "deir",
+        "mayadin",
+        "april-seven-farm-trial-place"
+      ],
+      "period": "modern",
+      "status": "مفتوح"
+    },
+    {
+      "id": "mari-daluwatum-masqitum-field-irrigation-categories-next",
+      "title": "وصف الريّ في قيود الحقول",
+      "summary": "يبيّن اسم الحقل في بعض نصوص ماري كيف يصل إليه الماء، وهو تفصيل يساعد على قراءة الوثائق الزراعيّة إلى جانب آثار القنوات.",
+      "next": "جمع أمثلة مؤرّخة لألفاظ حقول الرفع وحقول القنوات، ومقارنة ورودها بألفاظ الحيازة أو الإجارة في كلّ لوح.",
+      "refs": [
+        "bagg-mari-lifted-water-and-canal-fields-2012"
+      ],
+      "works": [
+        "mari-daluwatum-masqitum-field-irrigation-categories"
+      ],
+      "places": [
+        "mari-tell-hariri",
+        "deir",
+        "abu-kamal"
+      ],
+      "period": "ancient",
+      "status": "مفتوح"
+    },
+    {
+      "id": "busayrah-irrigation-project-branch-of-khabur-canal-september-2024-next",
+      "title": "حدود الأرض التي خدمها فرع البصيرة",
+      "summary": "يُعيّن خبر مؤرّخ جهة أعمال التأهيل وفرع التوزيع الذي يخدم البصيرة، ويساعد على فصل سجلّ الفرع المحلي عن القناة الرئيسة.",
+      "next": "مقابلة محضر تأهيل 2024 بخريطة الفرع الرئيس وتسجيل بداية أول دور سقي ومجال القرى المخدومة.",
+      "refs": [
+        "ronahi-busayrah-khabur-irrigation-branch-2024"
+      ],
+      "works": [
+        "busayrah-irrigation-project-branch-of-khabur-canal-september-2024"
+      ],
+      "places": [
+        "busayrah",
+        "deir",
+        "busayrah-irrigation-branch-place"
+      ],
+      "period": "recent",
+      "status": "مفتوح"
+    },
+    {
+      "id": "marrat-water-users-and-vegetable-supply-to-deir-2020-next",
+      "title": "تثبيت اسم مراط وموضع الأسواق",
+      "summary": "تُقرأ شهادة عضو مجموعة مستخدمي المياه عن عودة الخضر إلى الأسواق مع الأرقام الكليّة لبرنامج شمل ست قرى على الفرات.",
+      "next": "مقابلة موضع Marrat في ملحق البرنامج الأممي مع قائمة القرى الست لدى الفاو، ثم فحص وجهة توريد الخضر في كشوف المزارعين.",
+      "refs": [
+        "fao-marrat-water-user-and-deir-vegetable-markets-2020",
+        "undp-deir-rural-villages-places-plan-2025"
+      ],
+      "works": [
+        "marrat-water-users-and-vegetable-supply-to-deir-2020"
+      ],
+      "places": [
+        "deir",
+        "marrat-euphrates-village-reported-place"
+      ],
+      "period": "recent",
+      "status": "مفتوح"
+    },
+    {
+      "id": "mayadin-1931-silt-samples-and-the-1956-report-next",
+      "title": "أصل عيّنات طمي الميادين",
+      "summary": "يربط تقرير يوسف باشا بين عيّنات أُخذت في الميادين وقياسات من مواسم ومواقع أخرى، ويعرض حدود انتظام الرصد وتفسير نتائجه.",
+      "next": "تعقّب سجلّ غِب وتحديد تاريخ العيّنة وعمق أخذها وطريقة القياس قبل مقارنة الأرقام بين 1931 و1933.",
+      "refs": [
+        "ibrd-youssef-pasha-mayadin-silt-record-1956"
+      ],
+      "works": [
+        "mayadin-1931-silt-samples-and-the-1956-report"
+      ],
+      "places": [
+        "mayadin",
+        "deir"
+      ],
+      "period": "modern",
+      "status": "مفتوح"
+    },
+    {
+      "id": "youssef-pasha-deir-salihiya-and-abu-kamal-electric-irrigation-proposal-1956-next",
+      "title": "مآل مقترح تغذية الصالحية والبوكمال",
+      "summary": "يُظهر مخطط الجدوى كيف ارتبط التوسّع في ضخّ ماء الري بتوزيع الكهرباء على امتداد الوادي، وكيف تنوّعت الجهات المقصودة بالتغذية.",
+      "next": "مقابلة الرسم التمهيدي بكشوف أعمال أقدم منشآت كهرباء الري في المنطقة، وتعيين اسم المشروع في كلّ كشف.",
+      "refs": [
+        "ibrd-youssef-pasha-deir-electric-irrigation-proposal-1956"
+      ],
+      "works": [
+        "youssef-pasha-deir-salihiya-and-abu-kamal-electric-irrigation-proposal-1956"
+      ],
+      "places": [
+        "deir",
+        "abu-kamal",
+        "raqqa"
+      ],
+      "period": "modern",
+      "status": "مفتوح"
+    },
+    {
+      "id": "nahr-said-right-bank-traces-and-mari-canal-identification-next",
+      "title": "أيّ مقطع من نهر سعيد أمكن تأريخه؟",
+      "summary": "يجمع البحث بين بقايا قناة على الضفة اليمنى وثلاثة فروع تخرج منها، ويزن اقتراح ربطها بقناة تحمل اسم يَخْدُن ليم في نصوص ماري.",
+      "next": "تعيين أجزاء المسح جنوب دير الزور، ومطابقتها بتسميات الشواهد المسماريّة، وطلب التأريخ الأثريّ لأحد الفروع.",
+      "refs": [
+        "bagg-nahr-said-right-bank-survey-and-mari-2012"
+      ],
+      "works": [
+        "nahr-said-right-bank-traces-and-mari-canal-identification"
+      ],
+      "places": [
+        "deir",
+        "ashara-terqa",
+        "mari-tell-hariri",
+        "nahr-said-right-bank-place"
+      ],
+      "period": "ancient",
+      "status": "مفتوح"
+    },
+    {
+      "id": "khabur-souar-gauge-and-euphrates-confluence-average-1943-1961-next",
+      "title": "موضع مقياس الصُّوَر وسلسلة تسجيله",
+      "summary": "تكشف حاشية جدول الإسكوا اسم محطة الرصد، وتضبط الفرق بين متوسّط محطة الصُّوَر ومقادير المحطّات الأعلى على الخابور.",
+      "next": "مقابلة الحاشية مع تقرير أكساد الأصلي وبيان سلسلة القياسات والمقاطع المعتمدة عند المحطة.",
+      "refs": [
+        "escwa-bgr-khabur-souar-flow-table-2013"
+      ],
+      "works": [
+        "khabur-souar-gauge-and-euphrates-confluence-average-1943-1961"
+      ],
+      "places": [
+        "al-suwar-town",
+        "busayrah",
+        "deir"
+      ],
+      "period": "modern",
+      "status": "مفتوح"
+    },
+    {
+      "id": "saalu-natural-resources-laboratory-soil-and-water-opening-2021-next",
+      "title": "سجلّ تحاليل مخبر سعلو",
+      "summary": "يضبط خبر الافتتاح موقع المرجع المخبريّ واختصاصه، ويوفّر مدخلاً للبحث عن قياسات تسبق أعمال الصرف اللاحقة في سعلو.",
+      "next": "استعادة تقارير العينات المنشورة باسم محطة سعلو وتحديد السنة والمكان ونوع العينة قبل ربط أي قياس بمشروع البزل.",
+      "refs": [
+        "furat-saalu-natural-resources-lab-opening-may2021"
+      ],
+      "works": [
+        "saalu-natural-resources-laboratory-soil-and-water-opening-2021"
+      ],
+      "places": [
+        "deir",
+        "saalu-rural-deir-place"
+      ],
+      "period": "recent",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-sector-three-drains-progress-and-planned-length-nov2026-next",
+      "title": "امتداد مقاطع التعزيل في القطاع الثالث",
+      "summary": "يفصل القيد بين طول وصل إليه تعزيل المصارف المكشوفة وطول الخطة، ويعيّن ما ينبغي قياسه لتقدير أثر الأعمال في الحقول.",
+      "next": "مقابلة طول مقطع العبد بطول الأعمال في سعلو والبوليل، وتحديد المقاطع التي دخلت حساب الخمسين كيلومتراً.",
+      "refs": [
+        "damascusdc-third-sector-drains-progress-november-2026"
+      ],
+      "works": [
+        "deir-sector-three-drains-progress-and-planned-length-nov2026"
+      ],
+      "places": [
+        "deir",
+        "saalu-rural-deir-place"
+      ],
+      "period": "recent",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-sectors-three-five-irrigation-restart-and-area-definitions-2020-next",
+      "title": "مساحة الأرض التي تلقت أول رية بعد التشغيل",
+      "summary": "يضبط خبر التشغيل أوصاف مساحات القطاعين ويُسند بدء سقاية الأراضي إلى التنسيق مع اتحاد الفلّاحين والجمعيّات الزراعيّة.",
+      "next": "مقابلة مساحة التصميم والصافي بأوّل كشف للسقاية الفعليّة للقطاعين، مع تعيين القرى في كلّ كشف.",
+      "refs": [
+        "alkhabar-third-and-fifth-sector-irrigation-start-dec2020"
+      ],
+      "works": [
+        "deir-sectors-three-five-irrigation-restart-and-area-definitions-2020"
+      ],
+      "places": [
+        "deir",
+        "muhasan-town",
+        "jafra-ocha",
+        "saalu-rural-deir-place",
+        "subaykhan-town-irrigation-place"
+      ],
+      "period": "recent",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-euphrates-height-readings-hit-and-reservoir-scenario-1956-next",
+      "title": "مقياس دير الزور ومنحنى تحويل قراءاته",
+      "summary": "تُظهر أوراق دراسة سدّ يوسف باشا فرقًا بين منسوب قرأه الراصد وبين حساب التدفّق بعد المعايرة أو بعد افتراض خزان.",
+      "next": "البحث عن ورقة المعايرة الأصلية وتاريخ تطبيقها، ومقارنة القياسات المستعملة عند دير الزور وهيت في الفترات المتزامنة.",
+      "refs": [
+        "ibrd-youssef-pasha-report-deir-hit-gauges-1956"
+      ],
+      "works": [
+        "deir-euphrates-height-readings-hit-and-reservoir-scenario-1956"
+      ],
+      "places": [
+        "deir"
+      ],
+      "period": "modern",
+      "status": "مفتوح"
+    },
+    {
+      "id": "saalu-drainage-wells-and-open-drain-maintenance-september-2026-next",
+      "title": "قياسات الملوحة قبل تشغيل آبار البزل وبعده",
+      "summary": "تبيّن أعمال سعلو وظيفة آبار البزل في خفض الماء الزائد، وتسمح بتمييز سجلّ المصارف عن سجلّ مياه السقاية.",
+      "next": "تحديد مواقع العينات في سعلو ومضاهاة تاريخ تشغيل كل بئر بدورة قياس التربة والماء الأرضي الواردة في سجلّ المراقبة.",
+      "refs": [
+        "sana-saalu-drainage-wells-september-2026"
+      ],
+      "works": [
+        "saalu-drainage-wells-and-open-drain-maintenance-september-2026"
+      ],
+      "places": [
+        "deir",
+        "saalu-rural-deir-place"
+      ],
+      "period": "recent",
+      "status": "مفتوح"
+    },
+    {
+      "id": "wasaa-irrigation-canal-and-association-handover-october-2026-next",
+      "title": "دور السقي بعد تسلّم منظومة الوسعة",
+      "summary": "يسجّل خبر الوسعة الجهة التي تسلّمت العمل، ويجمع بين وثيقة عن وصول الطاقة للتشغيل وبيان عن الساقية التي تنقل المياه.",
+      "next": "مقابلة محضر التسلّم بجدول سقي أوّل موسم، وتعيين مجالات الساقية التي عادت إليها الخدمة.",
+      "refs": [
+        "furat-wasaa-irrigation-association-handover-oct2026"
+      ],
+      "works": [
+        "wasaa-irrigation-canal-and-association-handover-october-2026"
+      ],
+      "places": [
+        "deir",
+        "wasaa-irrigation-village-place"
+      ],
+      "period": "recent",
+      "status": "مفتوح"
+    },
+    {
+      "id": "mazlum-box-canal-and-existing-watercourse-restoration-next",
+      "title": "موضع القناة الصندوقيّة في مسار مظلوم",
+      "summary": "يشرح بيان المشروع الفرق بين قناة خرسانيّة منشأة ومسار قائم أعيد تجهيزه، ويحفظ مساحة الخدمة وعدد الأسر بصفتهما تقديرين.",
+      "next": "طلب مخطّط التنفيذ المؤرّخ لتعيين بدايات مقطع البناء ونهايته ضمن مسار الساقية، ثم مقابلة مساحة الخدمة المعلنة بكشف السقاية.",
+      "refs": [
+        "gopaderd-mazlum-canal-box-and-cleared-watercourse"
+      ],
+      "works": [
+        "mazlum-box-canal-and-existing-watercourse-restoration"
+      ],
+      "places": [
+        "deir",
+        "mazlum-irrigation-village-place"
+      ],
+      "period": "recent",
+      "status": "مفتوح"
+    },
+    {
+      "id": "subaykhan-badriyah-ahwash-irrigation-power-december-2026-next",
+      "title": "تاريخ أوّل ريّ عند بدريّة وأحوش",
+      "summary": "يعيّن الخبر جمعيّتين في صبيخان وأعمال تغذيتهما بالكهرباء، ويضبط مرحلة التهيئة التي سبقت ضخّ مياه الري بحسب التقرير.",
+      "next": "العثور على سجلّ التشغيل الأول لكلّ جمعيّة، وتعيين موعد أول دور سقي والحقول التي شملها.",
+      "refs": [
+        "furat-subaykhan-badriyah-ahwash-power-preparation-dec2026"
+      ],
+      "works": [
+        "subaykhan-badriyah-ahwash-irrigation-power-december-2026"
+      ],
+      "places": [
+        "deir",
+        "subaykhan-town-irrigation-place"
+      ],
+      "period": "recent",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-1970-pumps-tractors-and-cultivated-land-distribution-next",
+      "title": "المقام الأصليّ لنسب مضخّات دير الزور",
+      "summary": "توضح حاشية فرانسواز ميترال كيف توزّعت المضخات والجرارات قياساً إلى مساحة الزراعة لدى مجموعة من المستثمِرين في محافظة دير الزور.",
+      "next": "استعادة صفحة هانواييه 412 ومراجعة تعريف المستثمِر ووحدة عدّ المضخات، ثمّ اختبار أثر الإيجار على الوصول إلى الماء.",
+      "refs": [
+        "metral-deir-1970-pump-ownership-hannoyer-1987"
+      ],
+      "works": [
+        "deir-1970-pumps-tractors-and-cultivated-land-distribution"
+      ],
+      "places": [
+        "deir"
+      ],
+      "period": "modern",
+      "status": "مفتوح"
+    },
+    {
+      "id": "lower-khabur-suwar-and-fiden-canal-extension-hypothesis-next",
+      "title": "تأريخ مقطع القناة قرب الصُّوَر والفدين",
+      "summary": "يربط تقرير المسح بين أثر مجرى جنوب تل الشيخ حمد وتوزيع مواضع الاستيطان، ويفصل بين تأريخ فكرة الامتداد وعمر الشكل الباقي منه.",
+      "next": "مقابلة مواضع الحاجز والمجرى في الخرائط بمقاطع مؤرّخة وموادّ استيطان من العصر الآشوريّ الحديث.",
+      "refs": [
+        "ergenzinger-kuhne-lower-khabur-suwar-extension-1991"
+      ],
+      "works": [
+        "lower-khabur-suwar-and-fiden-canal-extension-hypothesis"
+      ],
+      "places": [
+        "tell-sheikh-hamad",
+        "al-suwar-town"
+      ],
+      "period": "ancient",
+      "status": "مفتوح"
+    },
+    {
+      "id": "april-seven-farm-drainage-and-groundwater-irrigation-trial-1977-1999-next",
+      "title": "السجلّ اليوميّ لتبديل مصادر الريّ التجريبيّ",
+      "summary": "يوثّق بحث عن موقع متملّح شرق دير الزور انتقال حقول التجربة من مياه الصرف الزراعي إلى مياه بئر خُلِطت أولاً بمياه الفرات.",
+      "next": "مطابقة تاريخ مزج ماء البئر بالفرات مع سجلات الناقليّة في الحقول، وتعيين بداية الاعتماد المباشر على البئر.",
+      "refs": [
+        "aoad-april7-farm-saline-water-trial-2006"
+      ],
+      "works": [
+        "april-seven-farm-drainage-and-groundwater-irrigation-trial-1977-1999"
+      ],
+      "places": [
+        "deir",
+        "mayadin",
+        "april-seven-farm-trial-place"
+      ],
+      "period": "modern",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-seven-rehabilitated-pumps-and-targets-for-water-user-groups-next",
+      "title": "تعيين مجموعات مستخدمي تجهيزات الضخّ السبعة",
+      "summary": "يميّز ملحق برنامج أمميّ بين تأهيل سبع مجموعات ضخ في المرحلة الأولى وتدريب الجمعيات أو تأسيس مجموعات للمستخدمين في الخطة التالية.",
+      "next": "مقابلة خطّ أساس البرنامج وسجلّ مواقع التأهيل بمحاضر مجموعات المستخدمين التي أُنشئت أو بدأت تدوّن أدوار السقاية.",
+      "refs": [
+        "undp-mptf-deir-seven-pumping-sets-water-user-groups-plan-2025"
+      ],
+      "works": [
+        "deir-seven-rehabilitated-pumps-and-targets-for-water-user-groups"
+      ],
+      "places": [
+        "deir",
+        "muhasan-town",
+        "tabni-town"
+      ],
+      "period": "recent",
+      "status": "مفتوح"
+    },
+    {
+      "id": "tell-samen-water-use-clause-and-deir-irrigation-survey-1925-next",
+      "title": "نطاق الانتفاع في الاتفاق وحدود مسح الدير",
+      "summary": "تضع الدراسة اتّفاقًا محليًّا على استعمال ماء البليخ إلى جانب مسح كان يقدّر التوسّع بالريّ في دير الزور. يعرّف الشاهدان نوعين من الوثائق اللازمة لتأريخ الانتفاع.",
+      "next": "مقابلة أصل خطاب 14 أيلول 1925 بتقرير وخرائط مسح الري في دير الزور، وتقييد المواضع والجهات المذكورة في كلّ وثيقة.",
+      "refs": [
+        "abrahamyan-tell-samen-water-agreement-1925",
+        "abrahamyan-deir-agricultural-survey-1925-1926"
+      ],
+      "works": [
+        "tell-samen-water-use-clause-and-deir-irrigation-survey-1925"
+      ],
+      "places": [
+        "deir",
+        "raqqa",
+        "tell-samen-balikh-waterworks-place"
+      ],
+      "period": "modern",
+      "status": "مفتوح"
+    },
+    {
+      "id": "raqqa-khatuniya-cotton-water-turn-and-deir-east-intake-2023-next",
+      "title": "المناوبة في الحقل وقدرة مأخذ القناة",
+      "summary": "تقابل الدراسة شهادة مزارع عن انتظار دور السقي غرب الرقّة بتقرير يصف توقّف بعض مآخذ الريّ شرقيّ دير الزور في العام نفسه.",
+      "next": "البحث عن جداول السقي المحلّيّة في الخاتونيّة، ومقابلة موعد الدور بتقويم العمل وتوقّف الاستجرار في عيّنة من مآخذ شرق دير الزور.",
+      "refs": [
+        "northpress-raqqa-khatuniya-water-turn-2023",
+        "northpress-deir-low-flow-irrigation-mar2023"
+      ],
+      "works": [
+        "raqqa-khatuniya-cotton-water-turn-and-deir-east-intake-2023"
+      ],
+      "places": [
+        "deir",
+        "raqqa",
+        "khatuniya-raqqa-cotton-fields-place"
+      ],
+      "period": "recent",
       "status": "مفتوح"
     }
   ],
@@ -52385,6 +53146,1273 @@
         "lower-dawrin-canal-traces"
       ],
       "question": "lower-euphrates-map-irrigated-terrace-and-canal-certainty-next"
+    },
+    {
+      "id": "lower-euphrates-sector-six-inauguration-and-project-area-2010",
+      "title": "القطاع السادس عند تدشينه سنة 2010 ومساحة المشروع",
+      "summary": "يضبط خبران تاريخ تدشين القطاع السادس ووحدة احتساب مساحته، ويقدّمان أساساً لمقارنة نطاق التصميم بالأعمال اللاحقة.",
+      "scope": "القطاع السادس في حوض الفرات الأدنى، 3 أيلول 2010",
+      "related": [
+        "deir-sector-six-2019-open-covered-drains-vs-irrigation",
+        "deir-sector-six-canal-silt-and-joints-jun2026"
+      ],
+      "sections": [
+        {
+          "id": "opening",
+          "title": "تاريخ في دورة إنشاء المشروع",
+          "text": "يؤرّخ خبر وكالة الأنباء السعوديّة تدشين مشروع ريّ القطاع السادس في الثالث من أيلول 2010، ويسند الإشراف إلى المؤسّسة العامّة لاستصلاح الأراضي. يؤخذ التاريخ لتوثيق الإعلان الرسمي عن التدشين، ويظل بدء تنفيذ الأعمال وتاريخ أوّل سقاية قيدين منفصلين.",
+          "grade": "single",
+          "refs": [
+            "spa-sector-six-inauguration-sept2010",
+            "syrianmasah-seven-villages-sector-six-inauguration-2010"
+          ]
+        },
+        {
+          "id": "area",
+          "title": "الهكتارات في بيان المشروع",
+          "text": "تذكر الوكالة نحو 11603 هكتارات بوصفها المساحة الإجمالية للمشروع. وتورد تغطية الماسة الرقم نفسه وتضيف أن المشروع يمتد في سبع قرى على الضفة اليسرى. يبقى عدد القرى وصفاً لمجال المشروع عند التدشين ويحتاج مقدار الأرض التي سُقيت سنوياً إلى سجل الموسم.",
+          "grade": "corroborated",
+          "refs": [
+            "spa-sector-six-inauguration-sept2010",
+            "syrianmasah-seven-villages-sector-six-inauguration-2010"
+          ]
+        },
+        {
+          "id": "service",
+          "title": "مقارنة بيانات افتتاح وصيانة",
+          "text": "تختلف وظيفة خبر التدشين عن وظيفة كشف إصلاح قناة أو مصرف بعد سنوات. يُختبر استمرار حدود المشروع بمقارنة أسماء القرى ومقاطع الخدمة، ثم تُحسب مساحات الموسم الفعلي من قيد السقاية أو من سجلّ تعبئة المصارف عند بحث الصرف.",
+          "grade": "unresolved",
+          "refs": [
+            "spa-sector-six-inauguration-sept2010"
+          ]
+        }
+      ],
+      "axis": "institutions",
+      "period": "recent",
+      "topic": "تاريخ تدشين المشروع ونطاق مساحته",
+      "focus": "تاريخ تدشين المشروع ونطاق مساحته",
+      "batch": 14,
+      "edition": 33,
+      "places": [
+        "deir",
+        "deir-agricultural-sector-six-place"
+      ],
+      "question": "lower-euphrates-sector-six-inauguration-and-project-area-2010-next"
+    },
+    {
+      "id": "lower-khabur-kuehne-waterwheel-weir-and-canal-head-reappraisal",
+      "title": "أين بدأ مجرى الخابور الإقليميّ؟ قراءة مراجعة كونه",
+      "summary": "يميّز كونه بين منشأة مائية فسّرها بخدمة ناعورة وأثر مرصود بالصور قد يتعلّق برأس قناة الخابور المتجهة جنوباً نحو تلّ الشيخ حمد.",
+      "scope": "نطاق سبعة سكور ورَدّ شقرا في الخابور ومجرى القناة الإقليميّة باتجاه تلّ الشيخ حمد، مراجعة 2018",
+      "related": [
+        "lower-khabur-suwar-and-fiden-canal-extension-hypothesis",
+        "khabur-banat-secondary-channel-lower-town-tell-sheikh-hamad"
+      ],
+      "sections": [
+        {
+          "id": "visits",
+          "title": "ما أظهره انحسار ماء الخابور",
+          "text": "يروي كونه أن منشآت عند كَرمة ورَدّ شقرا ظهرت حين جفّ المجرى سنة 2009، بعد زيارات سابقة لم تُثبت رأس القناة. تتيح المقارنة بين الزيارات حفظ تاريخ مشاهدة الأثر مستقلاً عن تاريخ بنائه أو تشغيله.",
+          "grade": "single",
+          "refs": [
+            "kuhne-khabur-canal-head-candidate-and-waterwheel-2018"
+          ]
+        },
+        {
+          "id": "wheel",
+          "title": "استعمال اقترحه شكل الحوض",
+          "text": "فسّر كونه الأثر عند رَدّ شقرا بوصفه تدبيراً لتوجيه الماء نحو حوض مرتبط بتشغيل ناعورة. اعتمد على شكل الحوض وموضعه بالنسبة للمجرى، وجعل تحديده قرينة إضافية في مراجعة موضع دخول الماء إلى نظام القناة.",
+          "grade": "single",
+          "refs": [
+            "kuhne-khabur-canal-head-candidate-and-waterwheel-2018"
+          ]
+        },
+        {
+          "id": "alternative",
+          "title": "ما بقي من فرضيّة رأس القناة",
+          "text": "يلاحظ المؤلف آثاراً خفيفة يمكن أن تواصل خطّ القناتين نحو منشأة أعلى النهر، ويشير إلى عدم مسح هذه المنشأة ميدانياً. ربطها برأس القناة فرضيّة ما دام التأريخ والاتصال المادي للمجرى بحاجة إلى توثيق.",
+          "grade": "unresolved",
+          "refs": [
+            "kuhne-khabur-canal-head-candidate-and-waterwheel-2018"
+          ]
+        }
+      ],
+      "axis": "archaeology",
+      "period": "ancient",
+      "topic": "مقابلة الصور الجويّة بمشاهدة منشأة مائيّة",
+      "focus": "مقابلة الصور الجويّة بمشاهدة منشأة مائيّة",
+      "batch": 14,
+      "edition": 33,
+      "places": [
+        "tell-sheikh-hamad"
+      ],
+      "question": "lower-khabur-kuehne-waterwheel-weir-and-canal-head-reappraisal-next"
+    },
+    {
+      "id": "deir-electricity-meter-debate-and-irrigation-association-service-dec2026",
+      "title": "العدّاد الكهربائيّ وخدمتا الريّ والشرب في نقاش جمعيّات دير الزور",
+      "summary": "يوثّق التقرير نقاشاً حول شرط إعادة التغذية، ويبيّن الحاجة إلى معرفة الجمعيّات التي جمعت بين خدمتيّ الريّ والشرب ونطاق كل خدمة.",
+      "scope": "ريف محافظة دير الزور، 18 كانون الأول 2026",
+      "related": [
+        "subaykhan-badriyah-ahwash-irrigation-power-december-2026",
+        "water-users-association-transfer-operation-and-ownership-2006"
+      ],
+      "sections": [
+        {
+          "id": "terms",
+          "title": "شرط العدّاد في الخبر",
+          "text": "تقول الصحيفة إن إعادة التغذية لبعض الجمعيّات ارتبطت بتركيب عدّادات لقياس استهلاك الكهرباء. المادة المنشورة تسجّل صيغة الشرط كما عرفها الناشر، ويتطلّب تعيين مجالها وتاريخ سريانها قرار الجهة المزوّدة أو تبليغاً موجّهاً لجمعيّة محدّدة.",
+          "grade": "single",
+          "refs": [
+            "furat-agricultural-associations-electric-meter-debate-dec2026"
+          ]
+        },
+        {
+          "id": "dual",
+          "title": "تمييز خدمتين في النقاش",
+          "text": "تصف المادة جمعيّات لها دور في ضخّ ماء الريّ وتغذية بعض الأهالي بماء الشرب. يمثل قول الصحيفة أساساً لجمع أسماء المنشآت التي تتداخل فيها الخدمتان، مع تحديد المنتفعين ومسار الماء في سجلّ مستقلّ لكل خدمة.",
+          "grade": "single",
+          "refs": [
+            "furat-agricultural-associations-electric-meter-debate-dec2026"
+          ]
+        },
+        {
+          "id": "exception",
+          "title": "رتبة اقتراح الاستثناء",
+          "text": "يظهر الاستثناء في المادة بصفة طلب للدراسة. تتغيّر رتبته في الفهرس عند العثور على قرار معلن يحدّد متى أُقرّ، ولأي جمعيات، وكيف عُدّل شرط إعادة التغذية في التطبيق.",
+          "grade": "unresolved",
+          "refs": [
+            "furat-agricultural-associations-electric-meter-debate-dec2026"
+          ]
+        }
+      ],
+      "axis": "institutions",
+      "period": "recent",
+      "topic": "شرط خدمة منشور وحدود الإسناد إلى الجمعيّات",
+      "focus": "شرط خدمة منشور وحدود الإسناد إلى الجمعيّات",
+      "batch": 14,
+      "edition": 33,
+      "places": [
+        "deir"
+      ],
+      "question": "deir-electricity-meter-debate-and-irrigation-association-service-dec2026-next"
+    },
+    {
+      "id": "april-seven-salinity-monitoring-by-soil-depth-and-source",
+      "title": "عمق عيّنة التربة ومصدر الماء في سجلّ مزرعة السابع من نيسان",
+      "summary": "يبيّن بروتوكول التجربة كيف فُصل قياس ملوحة التربة باختلاف العمق عن تحليل أنواع الماء، وكيف تساعد هذه الحقول في إعادة قراءة النتائج.",
+      "scope": "مزرعة السابع من نيسان شرق دير الزور، دراسة منشورة سنة 2006",
+      "related": [
+        "april-seven-farm-drainage-and-groundwater-irrigation-trial-1977-1999",
+        "saalu-drainage-wells-and-open-drain-maintenance-september-2026"
+      ],
+      "sections": [
+        {
+          "id": "soil",
+          "title": "قياس دوريّ في طبقات التربة",
+          "text": "يذكر سجلّ التجربة جمع عينات من حقول مختلفة مرّة كل سنة على الأقل، وقياس خواص منها الناقليّة الكهربائيّة والحموضة في أعماق مختلفة. لذلك يحمل كلّ قياس عند فهرسته هوية الحقل وموعد العيّنة وعمقها.",
+          "grade": "original",
+          "refs": [
+            "aoad-april7-salinity-field-soil-and-water-monitoring-2006"
+          ]
+        },
+        {
+          "id": "water",
+          "title": "أربع جهات لأخذ عينات الماء",
+          "text": "تذكر الورقة ماء بئر الريّ وماء القنوات الجاهزة وماء النهر وماء المطر مصادر للعينات. يتيح الفصل بينها متابعة تغيّر صفة الماء أثناء انتقاله في منظومة الريّ، على أن تلتزم المقارنة بتاريخ أخذ العيّنة وموقعها.",
+          "grade": "original",
+          "refs": [
+            "aoad-april7-salinity-field-soil-and-water-monitoring-2006"
+          ]
+        },
+        {
+          "id": "records",
+          "title": "مقارنة مستوى القياس قبل تعميمه",
+          "text": "تورد الورقة إجراء بعض التحاليل النظائريّة لمناقشة مصدر الأملاح وتجدد المياه الجوفيّة. بناء سجلّ قابل للمقارنة يتطلّب نتائج التحاليل بأرقامها وتواريخها، مع بيان إن كانت العيّنة تمثّل حقل التجربة أو موضعاً مجاوراً.",
+          "grade": "single",
+          "refs": [
+            "aoad-april7-salinity-field-soil-and-water-monitoring-2006"
+          ]
+        }
+      ],
+      "axis": "geography",
+      "period": "modern",
+      "topic": "أخذ عينات التربة والمياه وتفسير الناقليّة",
+      "focus": "أخذ عينات التربة والمياه وتفسير الناقليّة",
+      "batch": 14,
+      "edition": 33,
+      "places": [
+        "deir",
+        "mayadin",
+        "april-seven-farm-trial-place"
+      ],
+      "question": "april-seven-salinity-monitoring-by-soil-depth-and-source-next"
+    },
+    {
+      "id": "mari-daluwatum-masqitum-field-irrigation-categories",
+      "title": "تصنيف حقول الري في نصوص ماري بين الرفع والقنوات",
+      "summary": "يبيّن اسم الحقل في بعض نصوص ماري كيف يصل إليه الماء، وهو تفصيل يساعد على قراءة الوثائق الزراعيّة إلى جانب آثار القنوات.",
+      "scope": "وادي الفرات الأوسط والخـابور في زمن أرشيف ماري",
+      "related": [
+        "terqa-ah-purattim-zor-irrigated-valley-definitions",
+        "lower-khabur-qattunan-local-systems-and-euphrates-canal"
+      ],
+      "sections": [
+        {
+          "id": "lift",
+          "title": "تسمية الحقل المسقيّ بالرفع",
+          "text": "يشرح باغ كلمة daluwatum بالحقول التي يصلها الماء بالرفع. ترد التسمية في عرضه عن سقاية مساحات قريبة من مجاري الماء. نوع أداة الرفع يحتاج إلى قرينة إضافية إذا أُريد تعيينه في نصّ محدّد أو في إحدى القرى.",
+          "grade": "single",
+          "refs": [
+            "bagg-mari-lifted-water-and-canal-fields-2012"
+          ]
+        },
+        {
+          "id": "canal",
+          "title": "تسمية الحقل المنتفع بالقناة",
+          "text": "يفسّر الفصل mašqitum بالحقول التي تُروى بماء القناة، في سياق الوصول إلى مساحات أبعد من النهر. تتيح هذه القراءة فهرسة تصنيف الحقل في الوثيقة وربطه بالمواضع التي تُسمّي لها نصوص أخرى مجرى أو فرعاً.",
+          "grade": "single",
+          "refs": [
+            "bagg-mari-lifted-water-and-canal-fields-2012"
+          ]
+        },
+        {
+          "id": "right",
+          "title": "متى تدلّ الوثيقة على حقّ الانتفاع؟",
+          "text": "تعيّن التسميتان وصفاً للري. إثبات حق قابل للنقل أو التزام بالصيانة يحتاج إلى نص يسمّي الأطراف ونوع التصرّف أو الواجب والموضع الذي يتعلّق به. حفظ الحقول منفصلة في الفهرس يتيح البحث في هذه المسائل حين تُستكمل قراءة الألواح.",
+          "grade": "unresolved",
+          "refs": [
+            "bagg-mari-lifted-water-and-canal-fields-2012"
+          ]
+        }
+      ],
+      "axis": "archaeology",
+      "period": "ancient",
+      "topic": "مصطلحات الحقول ووسائل تسقيتها",
+      "focus": "مصطلحات الحقول ووسائل تسقيتها",
+      "batch": 14,
+      "edition": 33,
+      "places": [
+        "mari-tell-hariri",
+        "deir",
+        "abu-kamal"
+      ],
+      "question": "mari-daluwatum-masqitum-field-irrigation-categories-next"
+    },
+    {
+      "id": "busayrah-irrigation-project-branch-of-khabur-canal-september-2024",
+      "title": "مشروع ري البصيرة وفرع قناة الخابور في أيلول 2024",
+      "summary": "يُعيّن خبر مؤرّخ جهة أعمال التأهيل وفرع التوزيع الذي يخدم البصيرة، ويساعد على فصل سجلّ الفرع المحلي عن القناة الرئيسة.",
+      "scope": "البصيرة والخـابور الأدنى، 25 أيلول 2024",
+      "related": [
+        "subha-khabur-channel-service-estimates-2019-2025",
+        "bell-busayrah-waterwheel-working-on-khabur-march1909"
+      ],
+      "sections": [
+        {
+          "id": "branch",
+          "title": "البصيرة بوصفها مشروعاً فرعيّاً",
+          "text": "عرّفت الصحيفة مشروع ريّ البصيرة بأنه متفرّع من قناة ري الخابور. يثبت هذا الوصف صلة الفرع بالقناة في سجلّ التأهيل المنشور، ويفيد في ربط تقارير البصيرة بالمجرى الرئيس مع حفظ اسم كل مشروع ونطاقه.",
+          "grade": "single",
+          "refs": [
+            "ronahi-busayrah-khabur-irrigation-branch-2024"
+          ]
+        },
+        {
+          "id": "office",
+          "title": "الجهتان في سجلّ التأهيل",
+          "text": "ينسب الخبر أعمال الإصلاح والتأهيل إلى لجنة الزراعة والري، بالتعاون مع المجلس التنفيذي في المنطقة بحسب تسميات الصحيفة. تُحفظ كل جهة بالدور الذي ورد في نصّ الإعلان، ريثما تظهر محاضر الأعمال ببياناتها الإدارية والشخص المكلّف بالتسلّم.",
+          "grade": "single",
+          "refs": [
+            "ronahi-busayrah-khabur-irrigation-branch-2024"
+          ]
+        },
+        {
+          "id": "area",
+          "title": "مساحة الخدمة المتحقّقة",
+          "text": "يحدّد الخبر سقاية الأراضي والمحاصيل غايةً للأعمال. يمكن التحقّق من أثر التأهيل على مساحة البصيرة بمقارنة محضر التسليم وسجلّ السقاية في دورة قبل الإصلاح وأخرى بعده، ضمن الحدود الزراعيّة نفسها.",
+          "grade": "unresolved",
+          "refs": [
+            "ronahi-busayrah-khabur-irrigation-branch-2024"
+          ]
+        }
+      ],
+      "axis": "economy",
+      "period": "recent",
+      "topic": "الفرع المحلّي وعلاقته بالقناة الرئيسة",
+      "focus": "الفرع المحلّي وعلاقته بالقناة الرئيسة",
+      "batch": 14,
+      "edition": 33,
+      "places": [
+        "busayrah",
+        "deir",
+        "busayrah-irrigation-branch-place"
+      ],
+      "question": "busayrah-irrigation-project-branch-of-khabur-canal-september-2024-next"
+    },
+    {
+      "id": "marrat-water-users-and-vegetable-supply-to-deir-2020",
+      "title": "مراط وأسواق الخضر في دير الزور بعد تأهيل الريّ سنة 2020",
+      "summary": "تُقرأ شهادة عضو مجموعة مستخدمي المياه عن عودة الخضر إلى الأسواق مع الأرقام الكليّة لبرنامج شمل ست قرى على الفرات.",
+      "scope": "قرية ورد اسمها Marrat في خبر الفاو وأسواق مدينة دير الزور، آذار 2020",
+      "related": [
+        "deir-seven-rehabilitated-pumps-and-targets-for-water-user-groups",
+        "mazlum-box-canal-and-existing-watercourse-restoration"
+      ],
+      "sections": [
+        {
+          "id": "crops",
+          "title": "من الحقل إلى سوق المدينة",
+          "text": "يورد خبر الفاو عن أحد مزارعي القرية عودة إنتاج محاصيل منها الجزر والخس، وينقل عن عضو مجموعة مستخدمي المياه بيع الخضر والمحاصيل في الأسواق المجاورة وفي مدينة دير الزور. الشهادتان تصفان انتقال أثر السقاية من نشاط الحقل إلى التوريد.",
+          "grade": "single",
+          "refs": [
+            "fao-marrat-water-user-and-deir-vegetable-markets-2020"
+          ]
+        },
+        {
+          "id": "scales",
+          "title": "القرية ونطاق البرنامج",
+          "text": "يفصل الخبر بين تقدير عضو المجموعة استفادة أكثر من ثلاثمئة مزارع محلي من فرص البيع، وبين نطاق برنامج أوسع شمل ست قرى وخمسة عشر موقع ضخّ وأكثر من ستة آلاف هكتار بحسب بيان الفاو. لكل عدد وحدته وجهة إسناده ومجاله.",
+          "grade": "single",
+          "refs": [
+            "fao-marrat-water-user-and-deir-vegetable-markets-2020"
+          ]
+        },
+        {
+          "id": "name",
+          "title": "تثبيت موضع القرية قبل رسمه",
+          "text": "تسرد الخطة الأمميّة مراط بصيغة Mrat ضمن مواضع محافظة دير الزور، بينما يصف خبر الفاو قرية Marrat بمسافة واتجاه يحتاجان إلى مقابلة مع قائمة القرى الستّ في المشروع وخريطة أسماء موثوقة. بقي موضع القرية في الدليل وصفياً إلى حين حسم هذا التعارض الجغرافي.",
+          "grade": "unresolved",
+          "refs": [
+            "fao-marrat-water-user-and-deir-vegetable-markets-2020",
+            "undp-deir-rural-villages-places-plan-2025"
+          ]
+        }
+      ],
+      "axis": "economy",
+      "period": "recent",
+      "topic": "شهادة مستخدم المياه وحركة المنتج إلى السوق",
+      "focus": "شهادة مستخدم المياه وحركة المنتج إلى السوق",
+      "batch": 14,
+      "edition": 33,
+      "places": [
+        "deir",
+        "marrat-euphrates-village-reported-place"
+      ],
+      "question": "marrat-water-users-and-vegetable-supply-to-deir-2020-next"
+    },
+    {
+      "id": "mayadin-1931-silt-samples-and-the-1956-report",
+      "title": "عينات الطمي في الميادين سنة 1931 وحدود المقارنة",
+      "summary": "يربط تقرير يوسف باشا بين عيّنات أُخذت في الميادين وقياسات من مواسم ومواقع أخرى، ويعرض حدود انتظام الرصد وتفسير نتائجه.",
+      "scope": "الميادين ومواقع أخرى على الفرات، رصد 1931–1948 كما قرأه تقرير 1956",
+      "related": [
+        "deir-euphrates-height-readings-hit-and-reservoir-scenario-1956",
+        "deir-sector-six-canal-silt-and-joints-jun2026"
+      ],
+      "sections": [
+        {
+          "id": "samples",
+          "title": "المواضع والسنوات",
+          "text": "يسند التقرير قياسات 1931 إلى الميادين. ويذكر أربعة مواضع لقياسات 1933 منها يوسف باشا، ثم قياسات أجراها مهندسو غِب في 1947–1948. يترتّب على هذا التوزيع أن قيم السنوات تُقرأ أولاً ضمن مجموعة الرصد ويُعزى كل صف إلى موضعه حين يُعرف.",
+          "grade": "single",
+          "refs": [
+            "ibrd-youssef-pasha-mayadin-silt-record-1956"
+          ]
+        },
+        {
+          "id": "units",
+          "title": "قراءة التركيز",
+          "text": "ينقل التقرير مقادير تقريبية بالحجم بلغت واحداً إلى اثنين في الألف في أواخر الصيف والخريف، وثلاثة إلى أربعة في الألف في الشتاء والربيع، ووصلت إلى نحو ثمانية ونصف في الألف زمن فيضان أيار. المجموعة تلخّص الملاحظات الموسمية في تقرير غِب، وتحتاج قراءة الميادين منفردة إلى كشف أصل العينات.",
+          "grade": "single",
+          "refs": [
+            "ibrd-youssef-pasha-mayadin-silt-record-1956"
+          ]
+        },
+        {
+          "id": "method",
+          "title": "الفصل بين العيّنة والحمل السنوي",
+          "text": "جرت القياسات دون برنامج منتظم، ويقول التقرير إن طريقة أخذها غير مسجّلة في المواد التي استند إليها. تُفهرس كميات حمل الطمي السنوية المحسوبة بصفتها تقديرات، ويُحتفظ بموضع العينة ووقتها ووحدة تركيزها لمقارنة أي قياسات لاحقة.",
+          "grade": "unresolved",
+          "refs": [
+            "ibrd-youssef-pasha-mayadin-silt-record-1956"
+          ]
+        }
+      ],
+      "axis": "geography",
+      "period": "modern",
+      "topic": "سجلّ الطمي وحدود المقارنة الزمنيّة",
+      "focus": "سجلّ الطمي وحدود المقارنة الزمنيّة",
+      "batch": 14,
+      "edition": 33,
+      "places": [
+        "mayadin",
+        "deir"
+      ],
+      "question": "mayadin-1931-silt-samples-and-the-1956-report-next"
+    },
+    {
+      "id": "youssef-pasha-deir-salihiya-and-abu-kamal-electric-irrigation-proposal-1956",
+      "title": "دير الزور والصالحية والبوكمال في مقترح توزيع الكهرباء سنة 1956",
+      "summary": "يُظهر مخطط الجدوى كيف ارتبط التوسّع في ضخّ ماء الري بتوزيع الكهرباء على امتداد الوادي، وكيف تنوّعت الجهات المقصودة بالتغذية.",
+      "scope": "دير الزور، الصالحية والبوكمال ضمن دراسة جدوى سنة 1956",
+      "related": [
+        "euphrates-raqqa-boukamal-pumps-before-tabqa-1974-record",
+        "subaykhan-badriyah-ahwash-irrigation-power-december-2026"
+      ],
+      "sections": [
+        {
+          "id": "nodes",
+          "title": "موقع دير الزور في التصوّر",
+          "text": "سمّى التقرير الرقة ودير الزور موقعين لمحطتي تحويل مقترحتين ضمن شبكة مشروع يوسف باشا. تظهر دير الزور في وصف شبكة التوزيع للجزء الشرقي من الوادي، وهو موضع تخطيطي يمكن تتبّعه في مراسلات المشروع ودراسات الري التالية.",
+          "grade": "original",
+          "refs": [
+            "ibrd-youssef-pasha-deir-electric-irrigation-proposal-1956"
+          ]
+        },
+        {
+          "id": "purposes",
+          "title": "تسمية وحدات الخدمة",
+          "text": "ترد وحدة الضخ في الصالحية وبلدة البوكمال بصفتين مختلفتين في وصف امتداد التوزيع من دير الزور. يساعد حفظ الصفتين في تمييز توقعات استهلاك الطاقة المرتبطة بإرواء الأرض من خدمة البلدة نفسها في جداول المشروع.",
+          "grade": "single",
+          "refs": [
+            "ibrd-youssef-pasha-deir-electric-irrigation-proposal-1956"
+          ]
+        },
+        {
+          "id": "phase",
+          "title": "مرحلة المشروع في السجل",
+          "text": "تُثبت وثيقة الجدوى إدراج المواقع ضمن البديل المدروس في 1956. ويحتاج وصل تلك التسمية بتشغيل منشأة بعينها إلى وثيقة قبول أعمال أو سجل تشغيل يجمع اسم المشروع والموقع والتاريخ.",
+          "grade": "unresolved",
+          "refs": [
+            "ibrd-youssef-pasha-deir-electric-irrigation-proposal-1956"
+          ]
+        }
+      ],
+      "axis": "economy",
+      "period": "modern",
+      "topic": "التخطيط المشترك للطاقة والري",
+      "focus": "التخطيط المشترك للطاقة والري",
+      "batch": 14,
+      "edition": 33,
+      "places": [
+        "deir",
+        "abu-kamal",
+        "raqqa"
+      ],
+      "question": "youssef-pasha-deir-salihiya-and-abu-kamal-electric-irrigation-proposal-1956-next"
+    },
+    {
+      "id": "nahr-said-right-bank-traces-and-mari-canal-identification",
+      "title": "مجرى نهر سعيد جنوب دير الزور بين المسح ونصوص ماري",
+      "summary": "يجمع البحث بين بقايا قناة على الضفة اليمنى وثلاثة فروع تخرج منها، ويزن اقتراح ربطها بقناة تحمل اسم يَخْدُن ليم في نصوص ماري.",
+      "scope": "الضفة اليمنى جنوب دير الزور حتى نطاق ترقا، الألف الثاني قبل الميلاد والعصر الإسلامي",
+      "related": [
+        "dawrin-lower-channel-neo-assyrian-and-earlier-dating",
+        "terqa-ah-purattim-zor-irrigated-valley-definitions"
+      ],
+      "sections": [
+        {
+          "id": "traces",
+          "title": "حدود الأثر المتتبَّع",
+          "text": "يلخّص باغ تتبّع أثر قناة على الضفة اليمنى للفرات جنوب دير الزور لنحو ثلاثين كيلومتراً، ورصد ثلاثة فروع تتشعّب منها. الضفة اليمنى هنا تخص موقع القناة من الفرات، أما جهة الفروع فتُحدّد بالنسبة إلى القناة الأصلية.",
+          "grade": "single",
+          "refs": [
+            "bagg-nahr-said-right-bank-survey-and-mari-2012"
+          ]
+        },
+        {
+          "id": "names",
+          "title": "الاسم في سياقين زمنيين",
+          "text": "يورد الفصل نهر سعيد اسماً للقناة في العهد الإسلامي ويقترح صلتها بقناة إيشِم يَخْدُن ليم في نصوص ماري بين دور يَخْدُن ليم وترقا. يبقى تحديد دور يَخْدُن ليم في محيط دير الزور جزءاً من الفرضيّة، ويضع باغ ترقا في تل العشارة.",
+          "grade": "single",
+          "refs": [
+            "bagg-nahr-said-right-bank-survey-and-mari-2012"
+          ]
+        },
+        {
+          "id": "chronology",
+          "title": "اختبار استمراريّة المجرى",
+          "text": "الاسم المسجّل في العصر الإسلامي والأثر المتتبَّع والشاهد المسماري ثلاثة أنواع من الدليل. تتطلّب مطابقتها تأريخ أجزاء محدّدة من القناة وفروعها ومقارنة امتدادها بالطريق الذي تفترضه قراءة النصوص.",
+          "grade": "unresolved",
+          "refs": [
+            "bagg-nahr-said-right-bank-survey-and-mari-2012"
+          ]
+        }
+      ],
+      "axis": "archaeology",
+      "period": "ancient",
+      "topic": "مطابقة اسم قناة مكتوبة بأثر ميداني",
+      "focus": "مطابقة اسم قناة مكتوبة بأثر ميداني",
+      "batch": 14,
+      "edition": 33,
+      "places": [
+        "deir",
+        "ashara-terqa",
+        "mari-tell-hariri",
+        "nahr-said-right-bank-place"
+      ],
+      "question": "nahr-said-right-bank-traces-and-mari-canal-identification-next"
+    },
+    {
+      "id": "khabur-souar-gauge-and-euphrates-confluence-average-1943-1961",
+      "title": "محطّة الصُّوَر وراء متوسّط جريان الخابور قرب مصبّه",
+      "summary": "تكشف حاشية جدول الإسكوا اسم محطة الرصد، وتضبط الفرق بين متوسّط محطة الصُّوَر ومقادير المحطّات الأعلى على الخابور.",
+      "scope": "الصُّوَر وحوض الخابور، قياسات مجمّعة للفترة 1943–1961 في جرد 2013",
+      "related": [
+        "deir-euphrates-height-readings-hit-and-reservoir-scenario-1956",
+        "busayrah-irrigation-project-branch-of-khabur-canal-september-2024"
+      ],
+      "sections": [
+        {
+          "id": "station",
+          "title": "اسم المحطة في حاشية الجدول",
+          "text": "يظهر الصف في الجدول بعنوان يفيد القرب من ملتقى الخابور والفرات، بينما تنسب الحاشية بيانات المتوسط إلى محطّة الصُّوَر كما أحال إليها الجرد عن أكساد وبرنامج الأمم المتحدة للبيئة. تحفظ بطاقة الرصد الوصف العام واسم المحطة في حقلين.",
+          "grade": "original",
+          "refs": [
+            "escwa-bgr-khabur-souar-flow-table-2013"
+          ]
+        },
+        {
+          "id": "average",
+          "title": "المتوسّط ووحدة الجريان",
+          "text": "يسجّل الصف 50.7 متراً مكعباً في الثانية، أو نحو 1600 مليون متر مكعّب سنوياً، عن الفترة 1943–1961. هذه قيمة متوسط مرتبطة بفترة وموقع، يمكن مقارنتها بنتيجة تستعمل المجال نفسه من السنوات أو بعد بيان اختلاف الفترتين.",
+          "grade": "original",
+          "refs": [
+            "escwa-bgr-khabur-souar-flow-table-2013"
+          ]
+        },
+        {
+          "id": "comparison",
+          "title": "مقارنة المحطات على فترات متقاربة",
+          "text": "أورد الجدول صفوفاً لرأس العين وتلّ تمر والحسكة لفترات تبدأ سنة 1961. اعتماد صفّ الصُّوَر في مقارنة الإمداد الزراعي يحتاج إلى سلسلة متزامنة للمواضع المراد مقارنتها، ثم إلى مقادير السحب الفعلي للري في موسم السقاية.",
+          "grade": "unresolved",
+          "refs": [
+            "escwa-bgr-khabur-souar-flow-table-2013"
+          ]
+        }
+      ],
+      "axis": "geography",
+      "period": "modern",
+      "topic": "موضع المحطّة وفترة الحساب قبل مقارنة التصريف",
+      "focus": "موضع المحطّة وفترة الحساب قبل مقارنة التصريف",
+      "batch": 14,
+      "edition": 33,
+      "places": [
+        "al-suwar-town",
+        "busayrah",
+        "deir"
+      ],
+      "question": "khabur-souar-gauge-and-euphrates-confluence-average-1943-1961-next"
+    },
+    {
+      "id": "saalu-natural-resources-laboratory-soil-and-water-opening-2021",
+      "title": "مخبر سعلو لتحليل التربة والماء في أيار 2021",
+      "summary": "يضبط خبر الافتتاح موقع المرجع المخبريّ واختصاصه، ويوفّر مدخلاً للبحث عن قياسات تسبق أعمال الصرف اللاحقة في سعلو.",
+      "scope": "محطّة بحوث سعلو بمحافظة دير الزور، أيار 2021",
+      "related": [
+        "saalu-drainage-wells-and-open-drain-maintenance-september-2026",
+        "april-seven-salinity-monitoring-by-soil-depth-and-source"
+      ],
+      "sections": [
+        {
+          "id": "opening",
+          "title": "مؤسّسة التحليل وموقعها",
+          "text": "نقلت صحيفة الفرات عن رئيس دائرة المخابر في دير الزور إعلان افتتاح مخبر الموارد الطبيعيّة في محطّة بحوث سعلو. يربط الخبر العمل بالهيئة العامّة للبحوث العلميّة الزراعيّة ويحدد المحطّة التي يمكن الرجوع إلى سجلاتها المنشورة.",
+          "grade": "single",
+          "refs": [
+            "furat-saalu-natural-resources-lab-opening-may2021"
+          ]
+        },
+        {
+          "id": "scope",
+          "title": "مصفوفات العيّنات في وصف الاختصاص",
+          "text": "يشمل اختصاص المخبر في الخبر تحليل التربة والماء والنبات والسماد. يساعد هذا الفصل على تتبّع سجلات ملوحة التربة من جانب، وتحاليل مصدر مياه السقاية أو الصرف من جانب آخر في المدة نفسها.",
+          "grade": "single",
+          "refs": [
+            "furat-saalu-natural-resources-lab-opening-may2021"
+          ]
+        },
+        {
+          "id": "series",
+          "title": "ما يلزم لوصل المخبر بأعمال البزل",
+          "text": "يشير وجود المخبر إلى جهة بحث محتملة عن العينات في سعلو. إثبات صلة قياس معيّن بمشروع البزل يتطلب تاريخ العيّنة، وموضع أخذها، والجهة الطالبة، وطريقة القياس، سواء حفظت النتيجة في المحطة أو في تقرير المديرية.",
+          "grade": "unresolved",
+          "refs": [
+            "furat-saalu-natural-resources-lab-opening-may2021"
+          ]
+        }
+      ],
+      "axis": "institutions",
+      "period": "recent",
+      "topic": "مؤسّسة قياس خصائص التربة وماء السقاية",
+      "focus": "مؤسّسة قياس خصائص التربة وماء السقاية",
+      "batch": 14,
+      "edition": 33,
+      "places": [
+        "deir",
+        "saalu-rural-deir-place"
+      ],
+      "question": "saalu-natural-resources-laboratory-soil-and-water-opening-2021-next"
+    },
+    {
+      "id": "deir-sector-three-drains-progress-and-planned-length-nov2026",
+      "title": "المنجز والمستهدف من تعزيل مصارف القطاع الثالث في تشرين الثاني 2026",
+      "summary": "يفصل القيد بين طول وصل إليه تعزيل المصارف المكشوفة وطول الخطة، ويعيّن ما ينبغي قياسه لتقدير أثر الأعمال في الحقول.",
+      "scope": "القطاع الثالث للريّ والصرف في محافظة دير الزور، 29 تشرين الثاني 2026",
+      "related": [
+        "saalu-drainage-wells-and-open-drain-maintenance-september-2026",
+        "deir-sector-six-2019-open-covered-drains-vs-irrigation"
+      ],
+      "sections": [
+        {
+          "id": "progress",
+          "title": "المنجز وطول الخطة",
+          "text": "تورد التغطية إنجاز تعزيل خمسين كيلومتراً من المصارف المكشوفة ضمن خطة تستهدف مئة وخمسين كيلومتراً. وتنسب لمدير المشروع تفصيل المنجز إلى خمسة وثلاثين كيلومتراً في العبد وخمسة عشر كيلومتراً موزّعة بين سعلو والبوليل. يحفظ الفهرس الطول المشترك للأخيرتين من دون قسمة تقديريّة.",
+          "grade": "single",
+          "refs": [
+            "damascusdc-third-sector-drains-progress-november-2026"
+          ]
+        },
+        {
+          "id": "effect",
+          "title": "وظيفة المصرف في الحقل المستصلح",
+          "text": "تربط التغطية الأعمال بخفض منسوب الماء في الأرض والحد من تجمّع الأملاح. مؤشّر طول المصارف يقيس امتداد العمل، بينما يحتاج تقييم النتيجة إلى قياس الماء الأرضي وملوحة التربة في الحقول التي تخدمها تلك المصارف.",
+          "grade": "single",
+          "refs": [
+            "damascusdc-third-sector-drains-progress-november-2026"
+          ]
+        },
+        {
+          "id": "identity",
+          "title": "منع ازدواج حساب الأطوال",
+          "text": "تحتاج مطابقة هذا التقدّم ببيانات الأعمال في سعلو أو في مقاطع القطاع الثالث إلى أسماء المصارف وحدود الأجزاء التي شملها التعزيل. يمكن عندها تمييز الأعمال الجديدة من أعمال دورة صيانة سابقة أو من أجزاء تدخل في الخبرين.",
+          "grade": "unresolved",
+          "refs": [
+            "damascusdc-third-sector-drains-progress-november-2026"
+          ]
+        }
+      ],
+      "axis": "geography",
+      "period": "recent",
+      "topic": "طول المنجز ونطاق الخطة في سجلّ الصرف",
+      "focus": "طول المنجز ونطاق الخطة في سجلّ الصرف",
+      "batch": 14,
+      "edition": 33,
+      "places": [
+        "deir",
+        "saalu-rural-deir-place"
+      ],
+      "question": "deir-sector-three-drains-progress-and-planned-length-nov2026-next"
+    },
+    {
+      "id": "deir-sectors-three-five-irrigation-restart-and-area-definitions-2020",
+      "title": "بدء تشغيل ريّ القطاعين الثالث والخامس في كانون الأول 2020",
+      "summary": "يضبط خبر التشغيل أوصاف مساحات القطاعين ويُسند بدء سقاية الأراضي إلى التنسيق مع اتحاد الفلّاحين والجمعيّات الزراعيّة.",
+      "scope": "القطاعان الثالث والخامس في ريف دير الزور الشرقي، كانون الأول 2020",
+      "related": [
+        "deir-sector-five-cultivated-area-2019-2021",
+        "deir-sector-three-c-flumes-crossings-aug-oct2026"
+      ],
+      "sections": [
+        {
+          "id": "start",
+          "title": "بدء سقاية القرى بعد التشغيل التجريبيّ",
+          "text": "ينقل الخبر عن مدير الحوض بدء التشغيل الفعليّ بالتنسيق مع اتحاد الفلّاحين والجمعيات الزراعيّة، وبدء سقاية المزارعين أراضيهم ضمن القطاعين. يسجّل هذا الخبر تاريخ الإعلان عن البدء، ويساعد على قراءة أخبار التجريب والإصلاح في سياقها.",
+          "grade": "single",
+          "refs": [
+            "alkhabar-third-and-fifth-sector-irrigation-start-dec2020"
+          ]
+        },
+        {
+          "id": "fifth",
+          "title": "مساحتان للقطاع الخامس",
+          "text": "تذكر الإفادة في القطاع الخامس تصميماً لنحو خمسة آلاف هكتار ومساحة صافية تبلغ 3565 هكتاراً بحسب وصف المسؤول. تقارن هاتان القيمتان بمساحات الزراعة السنوية عبر تعريف كلّ من التصميم، والصافي، والأرض المزروعة في الموسم.",
+          "grade": "single",
+          "refs": [
+            "alkhabar-third-and-fifth-sector-irrigation-start-dec2020"
+          ]
+        },
+        {
+          "id": "third",
+          "title": "مجال خدمة القطاع الثالث",
+          "text": "يرد للقطاع الثالث نحو خمسة عشر ألف هكتار بوصفها مساحة تصميميّة. يسرد المصدر موحسن وسعلو والجفرة في قائمة مواضع خدمة أوسع، وتحتاج المساحة التي بلغها ماء أول دورة إلى كشف المآخذ والحقول المرتبطة بكل قرية.",
+          "grade": "single",
+          "refs": [
+            "alkhabar-third-and-fifth-sector-irrigation-start-dec2020"
+          ]
+        }
+      ],
+      "axis": "economy",
+      "period": "recent",
+      "topic": "مرحلة التشغيل ومقامات مساحة الخدمة",
+      "focus": "مرحلة التشغيل ومقامات مساحة الخدمة",
+      "batch": 14,
+      "edition": 33,
+      "places": [
+        "deir",
+        "muhasan-town",
+        "jafra-ocha",
+        "saalu-rural-deir-place",
+        "subaykhan-town-irrigation-place"
+      ],
+      "question": "deir-sectors-three-five-irrigation-restart-and-area-definitions-2020-next"
+    },
+    {
+      "id": "deir-euphrates-height-readings-hit-and-reservoir-scenario-1956",
+      "title": "قراءات مقياس الفرات في الدير ومقابلتها بهيت في تقرير ١٩٥٦",
+      "summary": "تُظهر أوراق دراسة سدّ يوسف باشا فرقًا بين منسوب قرأه الراصد وبين حساب التدفّق بعد المعايرة أو بعد افتراض خزان.",
+      "scope": "محطّة رصد الفرات في دير الزور ومقابلتها بمحطّة هيت كما نُشرت في تقرير مشروع يوسف باشا.",
+      "related": [
+        "euphrates-raqqa-boukamal-pumps-before-tabqa-1974-record",
+        "deir-eastern-agricultural-intakes-low-level-march2023"
+      ],
+      "sections": [
+        {
+          "id": "gauge",
+          "title": "قراءة المنسوب عند دير الزور",
+          "text": "يذكر ملحق المشروع قراءات منتظمة للمنسوب في الدير وجرابلس. ويصف سجلّ الدير بأنه الأوفر فائدةً في المقارنة التي أجراها التقرير، لكنه ينبّه إلى تغيّر قاع النهر وضرورة إعادة ضبط عامل التحويل بين المنسوب والتدفّق.",
+          "grade": "original",
+          "refs": [
+            "ibrd-youssef-pasha-report-deir-hit-gauges-1956"
+          ]
+        },
+        {
+          "id": "hit",
+          "title": "مقابلة هيت على الفرات",
+          "text": "يصف الفريق ارتباط القراءات التي استعملها لدير الزور وهيت رغم اتّساع المسافة بينهما. ويربط وصفه بهذه المقابلة مساهمة الخابور وفواقد الماء في المسافة، ويُبقي الأرقام والتقديرات في حدود البيانات التي فحصها.",
+          "grade": "original",
+          "refs": [
+            "ibrd-youssef-pasha-report-deir-hit-gauges-1956"
+          ]
+        },
+        {
+          "id": "scenario",
+          "title": "جدول تحت فرضيّة سعة خزان",
+          "text": "يعرض الملحق صفحةً تفصل أدنى متوسّط شهريّ في كلّ سنة من تصريف محسوب في فرضيّة خزان بسعة ملياري متر مكعّب. وتُحفظ تسمية كلّ عمود عند نقل قيمة إلى الفهرس، فلا تُقرأ نتائج السيناريو على أنها قياس ميدانيّ للمنسوب.",
+          "grade": "original",
+          "refs": [
+            "ibrd-youssef-pasha-report-deir-hit-gauges-1956"
+          ]
+        }
+      ],
+      "axis": "geography",
+      "period": "modern",
+      "topic": "قراءات منسوب الفرات وتحويرها في نموذج تاريخيّ",
+      "focus": "معايرة المقياس، المقارنة بين محطّتين، سيناريو الخزان",
+      "batch": 14,
+      "edition": 33,
+      "places": [
+        "deir"
+      ],
+      "question": "deir-euphrates-height-readings-hit-and-reservoir-scenario-1956-next"
+    },
+    {
+      "id": "saalu-drainage-wells-and-open-drain-maintenance-september-2026",
+      "title": "آبار بزل سعلو وتعزيل المصارف في أيلول 2026",
+      "summary": "تبيّن أعمال سعلو وظيفة آبار البزل في خفض الماء الزائد، وتسمح بتمييز سجلّ المصارف عن سجلّ مياه السقاية.",
+      "scope": "قرية سعلو وخطة الصرف في محافظة دير الزور، 7 أيلول 2026",
+      "related": [
+        "deir-sector-six-2019-open-covered-drains-vs-irrigation",
+        "april-seven-farm-drainage-and-groundwater-irrigation-trial-1977-1999"
+      ],
+      "sections": [
+        {
+          "id": "reported",
+          "title": "إعادة تشغيل آبار ومصارف مكشوفة",
+          "text": "أورد خبر المديريّة عودة ثلاث آبار في قرية سعلو إلى العمل، وذكر أيضاً تعزيل وتأهيل عشرة كيلومترات من المصارف المكشوفة ضمن الأعمال. الموضع محدّد للآبار الثلاث، ويحتاج إسناد كامل طول المصارف إلى سعلو وحدها بياناً بموقع المقاطع.",
+          "grade": "single",
+          "refs": [
+            "sana-saalu-drainage-wells-september-2026"
+          ]
+        },
+        {
+          "id": "service",
+          "title": "وجهة الماء بعد خروجه من الحقل",
+          "text": "وصف أحد المزارعين دفع الماء الزائد نحو المصارف في سياق الحديث عن خفض الملوحة. يدوَّن دور البئر في هذا السجل ضمن خدمات البزل لأن عملها يتعلّق بخروج الماء الزائد من الأراضي، مع فصل مؤشّر الأداء عن كمّية الماء التي تصل للسقاية.",
+          "grade": "single",
+          "refs": [
+            "sana-saalu-drainage-wells-september-2026"
+          ]
+        },
+        {
+          "id": "evidence",
+          "title": "قياس الأثر الزراعيّ",
+          "text": "يمثّل تاريخ إعادة التشغيل بداية مناسبة للمقارنة حين تتوافر قياسات متتابعة لمستوى الماء الأرضي وملوحة التربة. يبيّن محضر الأعمال عودة التجهيز، ويبيّن سجلّ العينات إن تحسّنت ظروف الأرض وفي أيّ مساحة.",
+          "grade": "unresolved",
+          "refs": [
+            "sana-saalu-drainage-wells-september-2026"
+          ]
+        }
+      ],
+      "axis": "geography",
+      "period": "recent",
+      "topic": "البزل وقراءة أثره في ملوحة التربة",
+      "focus": "البزل وقراءة أثره في ملوحة التربة",
+      "batch": 14,
+      "edition": 33,
+      "places": [
+        "deir",
+        "saalu-rural-deir-place"
+      ],
+      "question": "saalu-drainage-wells-and-open-drain-maintenance-september-2026-next"
+    },
+    {
+      "id": "wasaa-irrigation-canal-and-association-handover-october-2026",
+      "title": "تسلّم منظومة ريّ الوسعة في تشرين الأول 2026",
+      "summary": "يسجّل خبر الوسعة الجهة التي تسلّمت العمل، ويجمع بين وثيقة عن وصول الطاقة للتشغيل وبيان عن الساقية التي تنقل المياه.",
+      "scope": "قرية الوسعة في ريف دير الزور الغربي، تشرين الأول 2026",
+      "related": [
+        "water-users-association-transfer-operation-and-ownership-2006",
+        "hawayij-dhiyab-irrigation-lined-canal-and-intakes-2026"
+      ],
+      "sections": [
+        {
+          "id": "handover",
+          "title": "الجمعيّة المستلِمة",
+          "text": "يذكر الخبر تسلّم الجمعيّة الفلّاحيّة في الوسعة الأعمال النهائية للمشروع، بحضور ممثلين عن مديريّة الزراعة ومنظّمة أوكسفام وأهالٍ ومزارعين. ينصبّ التسلّم المنشور على العمل المنفذ، ويُستكمل وصف صلاحيات الجمعية بمحضر يبيّن حدود التشغيل والصيانة.",
+          "grade": "single",
+          "refs": [
+            "furat-wasaa-irrigation-association-handover-oct2026"
+          ]
+        },
+        {
+          "id": "parts",
+          "title": "الطاقة ونقل الماء",
+          "text": "يورد عنوان التغطية ساقية بطول 1200 متر، بينما يصف المتن تركيب 128 لوحاً شمسياً وإمكان تشغيل المنظومة بمصادر طاقة أخرى. تُحفظ الألواح عدداً وطول الساقية بالمتر، وتُربَط الوحدتان بالمشروع عبر محضر التسلّم.",
+          "grade": "single",
+          "refs": [
+            "furat-wasaa-irrigation-association-handover-oct2026"
+          ]
+        },
+        {
+          "id": "distribution",
+          "title": "الأثر على حصص الحقول",
+          "text": "لإثبات أثر العمل في دور السقي تُطلب قوائم الأراضي التي خدمتها الساقية وعدد الساعات المخصصة لها خلال موسم كامل. يتيح ذلك مقارنة اتساع التغطية باستمرارية سقاية كل قطاع من الحقول.",
+          "grade": "unresolved",
+          "refs": [
+            "furat-wasaa-irrigation-association-handover-oct2026"
+          ]
+        }
+      ],
+      "axis": "institutions",
+      "period": "recent",
+      "topic": "تسلّم جمعيّة الريّ تجهيزات الطاقة والساقية",
+      "focus": "تسلّم جمعيّة الريّ تجهيزات الطاقة والساقية",
+      "batch": 14,
+      "edition": 33,
+      "places": [
+        "deir",
+        "wasaa-irrigation-village-place"
+      ],
+      "question": "wasaa-irrigation-canal-and-association-handover-october-2026-next"
+    },
+    {
+      "id": "mazlum-box-canal-and-existing-watercourse-restoration",
+      "title": "المقطع الصندوقيّ ومسار الساقية في قرية مظلوم",
+      "summary": "يشرح بيان المشروع الفرق بين قناة خرسانيّة منشأة ومسار قائم أعيد تجهيزه، ويحفظ مساحة الخدمة وعدد الأسر بصفتهما تقديرين.",
+      "scope": "قرية مظلوم في محافظة دير الزور، بيان مشروع غير مؤرّخ في متن الصفحة",
+      "related": [
+        "hawayij-dhiyab-irrigation-lined-canal-and-intakes-2026",
+        "wasaa-irrigation-canal-and-association-handover-october-2026"
+      ],
+      "sections": [
+        {
+          "id": "construction",
+          "title": "طول البناء وطول مسار الأشغال",
+          "text": "يذكر البيان إنشاء قناة صندوقيّة خرسانيّة بطول 450 متراً وتهيئة وتنظيف مسار ساقية يبلغ تسعة كيلومترات. يسجّل الأرشيف الرقمين في حقلين لأن الأول يقيس عملاً إنشائيّاً محدّداً، والثاني يصف نطاق التهيئة على المجرى.",
+          "grade": "original",
+          "refs": [
+            "gopaderd-mazlum-canal-box-and-cleared-watercourse"
+          ]
+        },
+        {
+          "id": "benefit",
+          "title": "مساحة يمكن أن تبلغها المياه",
+          "text": "تقدّر الجهة المنفذة أن المشروع سيخدم أكثر من 3800 دونم ويعود بالفائدة على نحو 680 أسرة. تدل صياغة البيان على مجال الخدمة المتوقع؛ وتحتاج مساحة الأرض التي رُويت في موسم معيّن إلى سجلات مزارعين أو كشوف توزيع.",
+          "grade": "original",
+          "refs": [
+            "gopaderd-mazlum-canal-box-and-cleared-watercourse"
+          ]
+        },
+        {
+          "id": "location",
+          "title": "قيد المسار في أرشيف القرية",
+          "text": "يمكن توثيق علاقة المقطع الصندوقيّ بالمجرى القائم عند العثور على رسم التسليم الذي يذكر حدود العمل. وتبقى بطاقة المشروع مفهرسة باسم القرية إلى حين العثور على تاريخ التسلّم ونسخة من كشف المسار.",
+          "grade": "unresolved",
+          "refs": [
+            "gopaderd-mazlum-canal-box-and-cleared-watercourse"
+          ]
+        }
+      ],
+      "axis": "economy",
+      "period": "recent",
+      "topic": "المقطع المنشأ وطول المسار المهيّأ",
+      "focus": "المقطع المنشأ وطول المسار المهيّأ",
+      "batch": 14,
+      "edition": 33,
+      "places": [
+        "deir",
+        "mazlum-irrigation-village-place"
+      ],
+      "question": "mazlum-box-canal-and-existing-watercourse-restoration-next"
+    },
+    {
+      "id": "subaykhan-badriyah-ahwash-irrigation-power-december-2026",
+      "title": "بدريّة وأحوش في سجلّ تجهيز ريّ صبيخان",
+      "summary": "يعيّن الخبر جمعيّتين في صبيخان وأعمال تغذيتهما بالكهرباء، ويضبط مرحلة التهيئة التي سبقت ضخّ مياه الري بحسب التقرير.",
+      "scope": "صبيخان في ريف دير الزور الشرقي، 17 كانون الأول 2026",
+      "related": [
+        "wasaa-irrigation-canal-and-association-handover-october-2026",
+        "youssef-pasha-deir-salihiya-and-abu-kamal-electric-irrigation-proposal-1956"
+      ],
+      "sections": [
+        {
+          "id": "associations",
+          "title": "اسمان في خبر واحد",
+          "text": "ترد بدريّة وأحوش جمعيّتين زراعيّتين في مدينة صبيخان. يُثبت النص الاسمين في سياق تجهيز التغذية الكهربائيّة، ويظلّ تعيين أراضي كل جمعية وسجلّ المنتفعين بها مرتبطاً بكشوف منفصلة.",
+          "grade": "single",
+          "refs": [
+            "furat-subaykhan-badriyah-ahwash-power-preparation-dec2026"
+          ]
+        },
+        {
+          "id": "stage",
+          "title": "التغذية تمهيداً للضخّ",
+          "text": "في 17 كانون الأول كانت الأعمال مستمرّة وفق الصحيفة. تحدّد كلمة التمهيد مرتبة الخبر في خطّ التنفيذ، وتتيح لاحقاً وضع تاريخ إتمام التغذية وبدء سقي الحقول في قيدين لكل جمعيّة.",
+          "grade": "single",
+          "refs": [
+            "furat-subaykhan-badriyah-ahwash-power-preparation-dec2026"
+          ]
+        },
+        {
+          "id": "season",
+          "title": "تواريخ الخدمة الفعليّة",
+          "text": "يربط التقرير أعمال التغذية باحتياجات الموسم الزراعي. يُستكمل القيد بأول يوم ضخّ وأول دور سقي في كل شبكة، مع بيان إن كانت السقاية شملت جميع الأراضي المحدّدة أو جزءاً منها.",
+          "grade": "unresolved",
+          "refs": [
+            "furat-subaykhan-badriyah-ahwash-power-preparation-dec2026"
+          ]
+        }
+      ],
+      "axis": "institutions",
+      "period": "recent",
+      "topic": "جاهزيّة الكهرباء وبدء الضخّ الموسميّ",
+      "focus": "جاهزيّة الكهرباء وبدء الضخّ الموسميّ",
+      "batch": 14,
+      "edition": 33,
+      "places": [
+        "deir",
+        "subaykhan-town-irrigation-place"
+      ],
+      "question": "subaykhan-badriyah-ahwash-irrigation-power-december-2026-next"
+    },
+    {
+      "id": "deir-1970-pumps-tractors-and-cultivated-land-distribution",
+      "title": "ملكيّة مضخّات الري والأرض المزروعة في محافظة دير الزور سنة 1970",
+      "summary": "توضح حاشية فرانسواز ميترال كيف توزّعت المضخات والجرارات قياساً إلى مساحة الزراعة لدى مجموعة من المستثمِرين في محافظة دير الزور.",
+      "scope": "محافظة دير الزور سنة 1970، وفق دراسة نُشرت سنة 1987",
+      "related": [
+        "euphrates-state-irrigation-metral-targets-and-prior-pumping-1987",
+        "deir-seven-rehabilitated-pumps-and-targets-for-water-user-groups"
+      ],
+      "sections": [
+        {
+          "id": "share",
+          "title": "أربعة مقامات في حاشية واحدة",
+          "text": "بحسب ميترال، كانت فئة تمثّل 12.5 في المئة من المستثمِرين الزراعيين تزرع 16.5 في المئة من الأراضي وتملك 75.7 في المئة من المضخات و84.4 في المئة من الجرارات. مجال الأرقام محافظة دير الزور في سنة 1970، ولكل نسبة مقامها ضمن إجمالي الفئة المعدودة.",
+          "grade": "single",
+          "refs": [
+            "metral-deir-1970-pump-ownership-hannoyer-1987"
+          ]
+        },
+        {
+          "id": "machines",
+          "title": "ما تبيّنه حصة المعدّات",
+          "text": "يعطي اقتران عدد الحائزين بالأرض المزروعة وملكيّة الآلات صورة عن تفاوت ملكيّة وسائل الإنتاج. وتتطلب قراءة من كان يرفع الماء للحقول معرفة الإيجار والخدمة المشتركة وعدد ساعات الضخ، وهي بيانات تختلف عن ملكيّة المعدّة.",
+          "grade": "single",
+          "refs": [
+            "metral-deir-1970-pump-ownership-hannoyer-1987"
+          ]
+        },
+        {
+          "id": "citation",
+          "title": "الرجوع إلى كشف هانواييه",
+          "text": "تشير الحاشية إلى صفحة 412 في أحد أعمال جان هانواييه سنة 1982. يُطلب من الكشف الذي أحالت إليه تعريف المستثمِر الزراعي وقاعدة عدّ المضخات وكيف جُمعت الأرقام؛ وبذلك يمكن اختبار المقارنة مع تعداد مختلف السنوات.",
+          "grade": "unresolved",
+          "refs": [
+            "metral-deir-1970-pump-ownership-hannoyer-1987"
+          ]
+        }
+      ],
+      "axis": "economy",
+      "period": "modern",
+      "topic": "توزيع ملكيّة الآلة الزراعيّة",
+      "focus": "توزيع ملكيّة الآلة الزراعيّة",
+      "batch": 14,
+      "edition": 33,
+      "places": [
+        "deir"
+      ],
+      "question": "deir-1970-pumps-tractors-and-cultivated-land-distribution-next"
+    },
+    {
+      "id": "lower-khabur-suwar-and-fiden-canal-extension-hypothesis",
+      "title": "الصُّوَر وتل الفدين في فرضية امتداد قناة الخابور الآشورية",
+      "summary": "يربط تقرير المسح بين أثر مجرى جنوب تل الشيخ حمد وتوزيع مواضع الاستيطان، ويفصل بين تأريخ فكرة الامتداد وعمر الشكل الباقي منه.",
+      "scope": "الخابور الأدنى من تل الشيخ حمد إلى نطاق الصُّوَر والفدين، القرنان الثامن والسابع قبل الميلاد",
+      "related": [
+        "khabur-banat-secondary-channel-lower-town-tell-sheikh-hamad",
+        "lower-khabur-kuehne-waterwheel-weir-and-canal-head-reappraisal"
+      ],
+      "sections": [
+        {
+          "id": "southern",
+          "title": "أثر مجرى جنوب تل الشيخ حمد",
+          "text": "يقترح الباحثان أن نظاماً إقليمياً أقدم انتهى عند تل الشيخ حمد، حيث جعلت عتبة من التكتلات الرملية مرور القناة أصعب. أُخذت آثار القناة عبر هذا الحاجز في بناء فرضيّة امتداد الري جنوباً في العصر الآشوري الحديث.",
+          "grade": "single",
+          "refs": [
+            "ergenzinger-kuhne-lower-khabur-suwar-extension-1991"
+          ]
+        },
+        {
+          "id": "settlements",
+          "title": "مواقع المقارنة وحدود إسنادها",
+          "text": "يذكر المؤلفان تل الصُّوَر مع أوسالا، وتل الفدين مع سورو، وتل أبو حائط مع سنغاريت في وصف البنية الاستيطانية التي يقترحان صلتها بامتداد القناة. تحفظ هذه الأسماء بوصفها مطابقات مستخدمة في الدراسة، وتدخل خريطة التجمّعات في الاستدلال على دور القناة الإقليمي.",
+          "grade": "single",
+          "refs": [
+            "ergenzinger-kuhne-lower-khabur-suwar-extension-1991"
+          ]
+        },
+        {
+          "id": "preservation",
+          "title": "شكل القناة الباقي",
+          "text": "يرجّح المسح القرن السابع قبل الميلاد لبداية بناء القنوات ضمن النظام الإقليمي المتأخر، ويسأل في الوقت نفسه إن كان الشكل المرئي نتيجة صيانة لاحقة أو تجديد أوسع. لذلك يُحفظ العمر المقترح لمرحلة البناء منفصلاً عن تأريخ كل بقايا المجرى.",
+          "grade": "unresolved",
+          "refs": [
+            "ergenzinger-kuhne-lower-khabur-suwar-extension-1991"
+          ]
+        }
+      ],
+      "axis": "archaeology",
+      "period": "ancient",
+      "topic": "الجغرافيا الاستيطانيّة وتأريخ القناة",
+      "focus": "الجغرافيا الاستيطانيّة وتأريخ القناة",
+      "batch": 14,
+      "edition": 33,
+      "places": [
+        "tell-sheikh-hamad",
+        "al-suwar-town"
+      ],
+      "question": "lower-khabur-suwar-and-fiden-canal-extension-hypothesis-next"
+    },
+    {
+      "id": "april-seven-farm-drainage-and-groundwater-irrigation-trial-1977-1999",
+      "title": "مياه الصرف والبئر في تجربة مزرعة السابع من نيسان",
+      "summary": "يوثّق بحث عن موقع متملّح شرق دير الزور انتقال حقول التجربة من مياه الصرف الزراعي إلى مياه بئر خُلِطت أولاً بمياه الفرات.",
+      "scope": "مزرعة السابع من نيسان في القطاع الثالث، 1977 وما بعد 1999، منشور سنة 2006",
+      "related": [
+        "april-seven-salinity-monitoring-by-soil-depth-and-source",
+        "saalu-drainage-wells-and-open-drain-maintenance-september-2026"
+      ],
+      "sections": [
+        {
+          "id": "baseline",
+          "title": "موقع التجربة وحالته عند الاختيار",
+          "text": "اختير موقع بمساحة خمسة عشر هكتاراً ضمن مزرعة السابع من نيسان في القطاع الثالث شرق دير الزور، على طريق الميادين. تربط الورقة اختياره بخروجه من الاستثمار الزراعي بسبب التملّح وتورد قياسات لحالة التربة والماء الأرضي عند بدء المشروع سنة 1977.",
+          "grade": "original",
+          "refs": [
+            "aoad-april7-farm-saline-water-trial-2006"
+          ]
+        },
+        {
+          "id": "sequence",
+          "title": "تبدّل مصدر الماء عبر المراحل",
+          "text": "استُخدمت مياه الصرف الزراعي في السنتين الأوليين، ثم استُخدم ماء بئر خُلِط في البداية بماء الفرات. تذكر الورقة أن الري من البئر مباشرة بدأ سنة 1999. هذا تسلسل لتدبير الماء في حقول تجربة بعينها، يقابله في سجلّها تغيّر في قياس الناقليّة الكهربائيّة.",
+          "grade": "original",
+          "refs": [
+            "aoad-april7-farm-saline-water-trial-2006"
+          ]
+        },
+        {
+          "id": "observations",
+          "title": "كيف تُقرأ نتائج الحقول",
+          "text": "تذكر الورقة أخذ عينات تربة دورياً ومن أعماق مختلفة. تقرأ نتيجة كل محصول مع مصدر الماء وتاريخ العينة وعمق التربة، لأن تغيّر أحد هذه الحقول يؤثّر في المقارنة بين مراحل المشروع وفي إمكان مقارنته بحقول أخرى.",
+          "grade": "single",
+          "refs": [
+            "aoad-april7-farm-saline-water-trial-2006"
+          ]
+        }
+      ],
+      "axis": "economy",
+      "period": "modern",
+      "topic": "مصدر ماء الري في حقول اختبار الملوحة",
+      "focus": "مصدر ماء الري في حقول اختبار الملوحة",
+      "batch": 14,
+      "edition": 33,
+      "places": [
+        "deir",
+        "mayadin",
+        "april-seven-farm-trial-place"
+      ],
+      "question": "april-seven-farm-drainage-and-groundwater-irrigation-trial-1977-1999-next"
+    },
+    {
+      "id": "deir-seven-rehabilitated-pumps-and-targets-for-water-user-groups",
+      "title": "سبع مجموعات ضخّ وتأهيل جمعيّات مستخدمي المياه في ريف دير الزور",
+      "summary": "يميّز ملحق برنامج أمميّ بين تأهيل سبع مجموعات ضخ في المرحلة الأولى وتدريب الجمعيات أو تأسيس مجموعات للمستخدمين في الخطة التالية.",
+      "scope": "مركز دير الزور، موحسن، خشام والتبني في خطة منشورة سنة 2025",
+      "related": [
+        "water-users-association-transfer-operation-and-ownership-2006",
+        "marrat-water-users-and-vegetable-supply-to-deir-2020"
+      ],
+      "sections": [
+        {
+          "id": "baseline",
+          "title": "ما عُدّ منجزاً في المرحلة الأولى",
+          "text": "يضع الملحق سبع مجموعات ضخّ في ريف دير الزور ضمن أعمال المرحلة الأولى، ويذكر في بند المواضع مركز المحافظة وموحسن وخشام والتبني. تُقرأ المواضع على مستوى الخطة ولا يوزَّع العدد بينها إلا إذا ورد تفصيل يخص كل موضع.",
+          "grade": "original",
+          "refs": [
+            "undp-mptf-deir-seven-pumping-sets-water-user-groups-plan-2025"
+          ]
+        },
+        {
+          "id": "curriculum",
+          "title": "كيف وصفت الخطة مهمة المجموعات",
+          "text": "تتجاوز موضوعات الخطة حساب احتياجات المحاصيل وعدالة التوزيع إلى حفظ السجلات وتسوية المنازعات ومسؤوليات مجلس الإدارة. هذا التفصيل يبيّن الأعمال المؤسسية التي أراد البرنامج إضافتها إلى صيانة التجهيزات وإدارتها.",
+          "grade": "original",
+          "refs": [
+            "undp-mptf-deir-seven-pumping-sets-water-user-groups-plan-2025"
+          ]
+        },
+        {
+          "id": "membership",
+          "title": "وثائق تثبت بدء العمل",
+          "text": "إنشاء مجموعات للمستخدمين عند تجهيزات الضخ السبعة يرد في باب الأهداف. تثبت البداية الفعلية لكل مجموعة بمحضر تأسيس أو سجل توزيع يبيّن الموضع والأعضاء والمهام المنفذة، ويمكن عندئذ مقارنتها بتغطية صيانة التجهيزات.",
+          "grade": "unresolved",
+          "refs": [
+            "undp-mptf-deir-seven-pumping-sets-water-user-groups-plan-2025"
+          ]
+        }
+      ],
+      "axis": "institutions",
+      "period": "recent",
+      "topic": "تشغيل منشآت الريّ ومؤسسات المزارعين",
+      "focus": "تشغيل منشآت الريّ ومؤسسات المزارعين",
+      "batch": 14,
+      "edition": 33,
+      "places": [
+        "deir",
+        "muhasan-town",
+        "tabni-town"
+      ],
+      "question": "deir-seven-rehabilitated-pumps-and-targets-for-water-user-groups-next"
+    },
+    {
+      "id": "tell-samen-water-use-clause-and-deir-irrigation-survey-1925",
+      "title": "اتّفاق ماء تلّ السمن في مقابل مسح الريّ بدير الزور سنة ١٩٢٥",
+      "summary": "تضع الدراسة اتّفاقًا محليًّا على استعمال ماء البليخ إلى جانب مسح كان يقدّر التوسّع بالريّ في دير الزور. يعرّف الشاهدان نوعين من الوثائق اللازمة لتأريخ الانتفاع.",
+      "scope": "تلّ السمن على البليخ بوصفه حالة مقارنة بمسح دير الزور، ومراسلة سنة ١٩٢٥ المشار إليها في البحث.",
+      "related": [
+        "deir-population-and-farmers-irrigation-survey-1925",
+        "deir-water-rights-2005-register-acquired-right-and-parcel"
+      ],
+      "sections": [
+        {
+          "id": "use",
+          "title": "النفقات وحقّ استعمال الماء",
+          "text": "تنقل أبراهاميان اتّفاقًا يربط تحمّل كارن يبّه نصف نفقات العمل المائيّ بحقّ استعمال الماء في تلّ السمن. وتضع للخبر إحالة إلى رسالة من يبّه إلى ألبير توما مؤرّخة في ١٤ أيلول ١٩٢٥.",
+          "grade": "single",
+          "refs": [
+            "abrahamyan-tell-samen-water-agreement-1925"
+          ]
+        },
+        {
+          "id": "survey",
+          "title": "غاية مسح الريّ في دير الزور",
+          "text": "تحيل الدراسة في موضع آخر إلى مسح دير الزور لسنة ١٩٢٥، يقدّر أراضي يمكن توسيع زراعتها إذا أُنشئت قنوات، وعدد المزارعين اللازم لتشغيلها. وتحيل الأطروحة إلى تقرير الانتداب الذي تلا المسح في ١٩٢٦.",
+          "grade": "single",
+          "refs": [
+            "abrahamyan-tell-samen-water-agreement-1925",
+            "abrahamyan-deir-agricultural-survey-1925-1926"
+          ]
+        },
+        {
+          "id": "register",
+          "title": "الموضع الذي يُنسب إليه الحقّ",
+          "text": "تتعلّق إحالة الانتفاع الفرديّ هنا بتلّ السمن على البليخ. ويخصّ مسح الإقليم دير الزور. وتحتاج مقابلة حقّ مماثل في الدير إلى عقد محلّيّ يسمّي القطعة ومصدر الماء وأطراف الاتّفاق.",
+          "grade": "unresolved",
+          "refs": [
+            "abrahamyan-tell-samen-water-agreement-1925",
+            "abrahamyan-deir-agricultural-survey-1925-1926"
+          ]
+        }
+      ],
+      "axis": "economy",
+      "period": "modern",
+      "topic": "اتّفاق استعمال الماء ومسح خطة الريّ",
+      "focus": "وثيقة انتفاع، مكان الاتفاق، نطاق المسح",
+      "batch": 14,
+      "edition": 33,
+      "places": [
+        "deir",
+        "raqqa",
+        "tell-samen-balikh-waterworks-place"
+      ],
+      "question": "tell-samen-water-use-clause-and-deir-irrigation-survey-1925-next"
+    },
+    {
+      "id": "raqqa-khatuniya-cotton-water-turn-and-deir-east-intake-2023",
+      "title": "موعد دور السقي في الخاتونيّة ومآخذ دير الزور في موسم ٢٠٢٣",
+      "summary": "تقابل الدراسة شهادة مزارع عن انتظار دور السقي غرب الرقّة بتقرير يصف توقّف بعض مآخذ الريّ شرقيّ دير الزور في العام نفسه.",
+      "scope": "الخاتونيّة غربيّ الرقّة، مع مقارنة عمل المآخذ في ريف دير الزور الشرقيّ.",
+      "related": [
+        "deir-eastern-agricultural-intakes-low-level-march2023",
+        "deir-irrigation-distribution-schedule-and-duty-2005"
+      ],
+      "sections": [
+        {
+          "id": "turn",
+          "title": "الدور في شهادة مزارع من الخاتونيّة",
+          "text": "يسمّي تقرير ٦ آب قرية الخاتونيّة ويورد انتظار أحد مزارعي القطن موعد السقي. ويصف المزارع توزيع الماء بالدور على القرى والأراضي في نطاقه. تُسجّل الشهادة مع اسم القرية والموسم.",
+          "grade": "single",
+          "refs": [
+            "northpress-raqqa-khatuniya-water-turn-2023"
+          ]
+        },
+        {
+          "id": "stations",
+          "title": "التعطّل عند مأخذ الماء في دير الزور",
+          "text": "في تقرير آذار من العام نفسه، تذكر لجنة الريّ شرق دير الزور تعزيل مجارٍ قرب مآخذ الضخّ بعد انخفاض المنسوب. يخصّ البيان تشغيل وحدات الاستجرار، فيما خصّت شهادة الخاتونيّة توقيت وصول الماء إلى الحقل.",
+          "grade": "corroborated",
+          "refs": [
+            "northpress-raqqa-khatuniya-water-turn-2023",
+            "northpress-deir-low-flow-irrigation-mar2023"
+          ]
+        },
+        {
+          "id": "schedule",
+          "title": "سجلّ توقيت وصول الماء",
+          "text": "تحدّد المقابلة الوثيقة التي تُطلب لكلّ موضع. ففي الخاتونيّة يلزم جدول دور الحقول، وفي دير الزور يُطلب سجلّ تشغيل المآخذ وجدول ما يتفرّع عنها قبل المقارنة بين حصص القرى.",
+          "grade": "unresolved",
+          "refs": [
+            "northpress-raqqa-khatuniya-water-turn-2023",
+            "northpress-deir-low-flow-irrigation-mar2023"
+          ]
+        }
+      ],
+      "axis": "economy",
+      "period": "recent",
+      "topic": "دور السقي وعمل المآخذ في ٢٠٢٣",
+      "focus": "مناوبة سقي، موسم القطن، توقّف الاستجرار",
+      "batch": 14,
+      "edition": 33,
+      "places": [
+        "deir",
+        "raqqa",
+        "khatuniya-raqqa-cotton-fields-place"
+      ],
+      "question": "raqqa-khatuniya-cotton-water-turn-and-deir-east-intake-2023-next"
     }
   ],
   "releases": [
@@ -52547,6 +54575,11 @@
       "edition": 32,
       "count": 25,
       "notes": "خمس وعشرون دراسة تفتتح دفعة «السواقي وحقوق الماء». تقابل خرائط الدوّارين والخابور بقيود الريّ في نصوص ماري ومشاهدات بِلّ، وتقرأ تثبيت الحقوق وجداول التوزيع في تشريع ٢٠٠٥، وتوثّق أعمال القنوات والمصارف ومساحات الخدمة في ريف دير الزور."
+    },
+    {
+      "edition": 33,
+      "count": 25,
+      "notes": "خمس وعشرون دراسة تُكمل دفعة «السواقي وحقوق الماء». توثّق أسماء الحقول والقنوات في الفرات والخابور، وتقرأ سجلات الطمي والتصريف ومساحات الريّ، وتتابع أعمال البزل ومناوبات السقي وتسليم المشاريع في ريف دير الزور."
     }
   ]
 }

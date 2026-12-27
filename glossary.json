@@ -1441,5 +1441,61 @@
       "الخابور"
     ],
     "category": "الماء والريّ"
+  },
+  {
+    "id": "mari-daluwatum",
+    "term": "حقول الرفع",
+    "display": "حقول الرفع",
+    "definition": "تسمية لحقول تُروى بعد رفع الماء إليها في تفسير فصل باغ.",
+    "example": "يقيد الفهرس لفظ daluwatum عند ورود التسمية في نصوص ماري.",
+    "path": "article-mari-daluwatum-masqitum-field-irrigation-categories.html",
+    "keywords": [
+      "daluwatum",
+      "ماري",
+      "رفع الماء"
+    ],
+    "category": "الماء والريّ"
+  },
+  {
+    "id": "mari-masqitum",
+    "term": "حقول ماء القناة",
+    "display": "حقول ماء القناة",
+    "definition": "تسمية لحقول تسقى من القناة في تفسير فصل باغ.",
+    "example": "يقيد الفهرس لفظ mašqitum ويسجّل اسم القناة حين يعيّنه النص.",
+    "path": "article-mari-daluwatum-masqitum-field-irrigation-categories.html",
+    "keywords": [
+      "mašqitum",
+      "قناة",
+      "ماري"
+    ],
+    "category": "الماء والريّ"
+  },
+  {
+    "id": "agricultural-vertical-drainage",
+    "term": "بئر البزل",
+    "display": "بئر البزل",
+    "definition": "بئر لإخراج الماء الزائد من الأرض، نحو منظومة الصرف وفق وصف مورد سعلو.",
+    "example": "عادت ثلاث آبار إلى العمل في تقرير سعلو خلال أيلول ٢٠٢٦.",
+    "path": "article-saalu-drainage-wells-and-open-drain-maintenance-september-2026.html",
+    "keywords": [
+      "الصرف",
+      "الماء الأرضي",
+      "سعلو"
+    ],
+    "category": "الماء والريّ"
+  },
+  {
+    "id": "soil-sample-electrical-conductivity",
+    "term": "الناقليّة الكهربائيّة في عيّنة التربة",
+    "display": "الناقليّة الكهربائيّة في عيّنة التربة",
+    "definition": "قياس يرد ضمن تحاليل خصائص عيّنات التربة ويسند إلى عمقها وتاريخها وطريقة تجهيزها.",
+    "example": "تقارن تجربة السابع من نيسان عينات من أعماق مختلفة.",
+    "path": "article-april-seven-salinity-monitoring-by-soil-depth-and-source.html",
+    "keywords": [
+      "الملوحة",
+      "الناقلية",
+      "العينات"
+    ],
+    "category": "الماء والريّ"
   }
 ]

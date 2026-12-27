@@ -884,6 +884,50 @@
       "article": "deir-eastern-irrigation-land-vs-winter-cultivation-2022",
       "place": "deir",
       "period": "recent"
+    },
+    {
+      "id": "youssef-pasha-deir-reservoir-scenario-table",
+      "title": "جدول سيناريو تنظيم جريان الفرات عند دير الزور",
+      "date": "نيسان ١٩٥٦",
+      "source": "ibrd-youssef-pasha-report-deir-hit-gauges-1956",
+      "kind": "صورة أو رسم في مصدره",
+      "note": "يُقرأ الجدول مع فرضية السعة ووصف تحويل مناسيب المحطّة.",
+      "article": "deir-euphrates-height-readings-hit-and-reservoir-scenario-1956",
+      "place": "deir",
+      "period": "modern"
+    },
+    {
+      "id": "kuhne-rad-shaqra-weir-photo",
+      "title": "صورة أثر المنشأة عند رَدّ شقرا",
+      "date": "نشر ٢٠١٨",
+      "source": "kuhne-khabur-canal-head-candidate-and-waterwheel-2018",
+      "kind": "صورة أو رسم في مصدره",
+      "note": "تُقرأ الصورة داخل الشكل ٢٨ وتعليق المؤلّف عن وظيفة الناعورة.",
+      "article": "lower-khabur-kuehne-waterwheel-weir-and-canal-head-reappraisal",
+      "place": "tell-sheikh-hamad",
+      "period": "ancient"
+    },
+    {
+      "id": "fao-marrat-feature-photo",
+      "title": "الصورة المرافقة لتقرير الفاو عن السقاية",
+      "date": "٣٠ آذار ٢٠٢٠",
+      "source": "fao-marrat-water-user-and-deir-vegetable-markets-2020",
+      "kind": "صورة أو رسم في مصدره",
+      "note": "تعرض الصفحة الصورة في خبر عن برنامج شمل ست قرى؛ يراجع تعريف اللقطة لدى ناشرها.",
+      "article": "marrat-water-users-and-vegetable-supply-to-deir-2020",
+      "place": "marrat-euphrates-village-reported-place",
+      "period": "recent"
+    },
+    {
+      "id": "alkhabar-deir-two-sector-field-images",
+      "title": "صور تقرير التشغيل في القطاعين الثالث والخامس",
+      "date": "٢٧ كانون الأول ٢٠٢٠",
+      "source": "alkhabar-third-and-fifth-sector-irrigation-start-dec2020",
+      "kind": "صورة أو رسم في مصدره",
+      "note": "تُقرأ الصور في سياق تقرير بدء التشغيل وعناوين القطاعات.",
+      "article": "deir-sectors-three-five-irrigation-restart-and-area-definitions-2020",
+      "place": "deir",
+      "period": "recent"
     }
   ],
   "testimonies": [
@@ -1293,6 +1337,42 @@
       "article": "bell-busayrah-waterwheel-working-on-khabur-march1909",
       "place": "busayrah",
       "period": "ottoman"
+    },
+    {
+      "id": "marrat-water-users-and-vegetable-supply-to-deir-2020-testimony",
+      "title": "شهادة عن الجزر والخس وتوريد الخضر بعد عودة السقاية",
+      "published": "٣٠ آذار ٢٠٢٠",
+      "recalled": "موسم السقاية وسياق العمل في الحقول",
+      "source": "fao-marrat-water-user-and-deir-vegetable-markets-2020",
+      "access": "تُقرأ الشهادة في سياق التغطية لدى ناشرها.",
+      "summary": "ينقل تقرير الفاو رواية مزارع وتقدير عضو في مجموعة مستخدمي المياه.",
+      "article": "marrat-water-users-and-vegetable-supply-to-deir-2020",
+      "place": "marrat-euphrates-village-reported-place",
+      "period": "recent"
+    },
+    {
+      "id": "saalu-drainage-wells-and-open-drain-maintenance-september-2026-testimony",
+      "title": "رواية مزارع عن تصريف الماء الزائد في سعلو",
+      "published": "٧ أيلول ٢٠٢٦",
+      "recalled": "موسم السقاية وسياق العمل في الحقول",
+      "source": "sana-saalu-drainage-wells-september-2026",
+      "access": "تُقرأ الشهادة في سياق التغطية لدى ناشرها.",
+      "summary": "يُحفظ وصف البزل في سياق شهادة عن الأرض بعد عودة الآبار.",
+      "article": "saalu-drainage-wells-and-open-drain-maintenance-september-2026",
+      "place": "saalu-rural-deir-place",
+      "period": "recent"
+    },
+    {
+      "id": "raqqa-khatuniya-cotton-water-turn-and-deir-east-intake-2023-testimony",
+      "title": "شهادة مزارع عن دور سقي القطن في الخاتونيّة",
+      "published": "٦ آب ٢٠٢٣",
+      "recalled": "موسم السقاية وسياق العمل في الحقول",
+      "source": "northpress-raqqa-khatuniya-water-turn-2023",
+      "access": "تُقرأ الشهادة في سياق التغطية لدى ناشرها.",
+      "summary": "تورد الوكالة وصفاً محلّياً للمناوبة بين الحقول في صيف ٢٠٢٣.",
+      "article": "raqqa-khatuniya-cotton-water-turn-and-deir-east-intake-2023",
+      "place": "khatuniya-raqqa-cotton-fields-place",
+      "period": "recent"
     }
   ],
   "pairs": [
@@ -1871,6 +1951,42 @@
         }
       ],
       "conclusion": "يفهرس كلّ موضع بتاريخ مشاهدته ونوع رفع الماء الذي عيّنته بِلّ."
+    },
+    {
+      "id": "saalu-lab-and-drainage-records",
+      "title": "سعلو بين قياس التربة وأعمال البزل",
+      "type": "وثيقتان محلّيتان",
+      "items": [
+        {
+          "source": "sana-saalu-drainage-wells-september-2026",
+          "article": "saalu-drainage-wells-and-open-drain-maintenance-september-2026",
+          "detail": "يفيد الخبر بإعادة تشغيل آبار البزل."
+        },
+        {
+          "source": "furat-saalu-natural-resources-lab-opening-may2021",
+          "article": "saalu-natural-resources-laboratory-soil-and-water-opening-2021",
+          "detail": "يعيّن الخبر جهة مختصّة بتحليل التربة والماء."
+        }
+      ],
+      "conclusion": "تثبت كلّ وثيقة عملها وموضعها وتاريخه بالقدر المنشور في مصدرها."
+    },
+    {
+      "id": "wasaa-handover-and-mazlum-canal",
+      "title": "تسلّم الساقية في الوسعة وحدود العمل في مظلوم",
+      "type": "وثيقتان محلّيتان",
+      "items": [
+        {
+          "source": "furat-wasaa-irrigation-association-handover-oct2026",
+          "article": "wasaa-irrigation-canal-and-association-handover-october-2026",
+          "detail": "يقيّد خبر الوسعة تسلّم المشروع."
+        },
+        {
+          "source": "gopaderd-mazlum-canal-box-and-cleared-watercourse",
+          "article": "mazlum-box-canal-and-existing-watercourse-restoration",
+          "detail": "يفصل بيان مظلوم بين طول البناء وطول المسار المهيّأ."
+        }
+      ],
+      "conclusion": "تثبت كلّ وثيقة عملها وموضعها وتاريخه بالقدر المنشور في مصدرها."
     }
   ]
 }

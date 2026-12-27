@@ -2324,5 +2324,140 @@
     },
     "synthesis": "تحتاج قراءة خطّ بعينه إلى مطابقته بمقطع من الموضع نفسه.",
     "followup": "lower-euphrates-map-irrigated-terrace-and-canal-certainty-next"
+  },
+  {
+    "id": "mayadin-sediment-vs-deir-discharge-series",
+    "title": "الطمي في الميادين والتصريف عند دير الزور",
+    "question": "كيف تختلف حقول سجلّ الطمي عن سجلّ التصريف؟",
+    "left": {
+      "source": "ibrd-youssef-pasha-mayadin-silt-record-1956",
+      "finding": "تعرّف الفقرة مواضع عيّنات الطمي وتقرّ بغياب انتظامها."
+    },
+    "right": {
+      "source": "ibrd-youssef-pasha-report-deir-hit-gauges-1956",
+      "finding": "تتعلّق قراءات منسوب دير الزور بتحويلها إلى تصريف ومقارنتها بهيت."
+    },
+    "synthesis": "يُربط زمن أخذ العيّنة بقراءات النهر بعد توحيد الموقع والوقت والوحدة.",
+    "followup": "mayadin-1931-silt-samples-and-the-1956-report-next"
+  },
+  {
+    "id": "mari-irrigation-name-and-field-categories",
+    "title": "اسم المجرى وطريقة سقي الحقل في قراءة ماري",
+    "question": "ما الذي يعيّنه الاسم في كلّ نص؟",
+    "left": {
+      "source": "bagg-nahr-said-right-bank-survey-and-mari-2012",
+      "finding": "يراجع باغ احتمال مطابقة اسم قناة قديمة بمجرى متتبّع."
+    },
+    "right": {
+      "source": "bagg-mari-lifted-water-and-canal-fields-2012",
+      "finding": "تعيّن التسميتان في فصل باغ طريقة وصول الماء للحقول."
+    },
+    "synthesis": "يجمع الفهرس بين سجلّ اسم القناة وسجلّ تصنيف الأراضي عند وجود نص يربطهما.",
+    "followup": "nahr-said-right-bank-traces-and-mari-canal-identification-next"
+  },
+  {
+    "id": "lower-khabur-southern-and-northern-evidence",
+    "title": "امتداد القناة جنوباً ومأخذها المحتمل شمالاً",
+    "question": "ما الذي يؤرّخ المجرى أو يعيّن نقطة دخوله؟",
+    "left": {
+      "source": "ergenzinger-kuhne-lower-khabur-suwar-extension-1991",
+      "finding": "يُستدلّ على الامتداد بآثار المجرى وتوزيع الاستيطان."
+    },
+    "right": {
+      "source": "kuhne-khabur-canal-head-candidate-and-waterwheel-2018",
+      "finding": "يميّز كونه وظيفة ناعورة من فرضية منشأة أعلى النهر."
+    },
+    "synthesis": "كل قسم من المجرى يحتاج إلى شاهد اتّصال وتأريخ يخصّه.",
+    "followup": "lower-khabur-suwar-and-fiden-canal-extension-hypothesis-next"
+  },
+  {
+    "id": "saalu-wells-and-third-sector-drains-counts",
+    "title": "آبار سعلو وطول المصارف في القطاع الثالث",
+    "question": "كيف يُقرأ عدد الآبار وطول المصارف؟",
+    "left": {
+      "source": "sana-saalu-drainage-wells-september-2026",
+      "finding": "تذكر المديريّة عودة ثلاث آبار بزل في سعلو."
+    },
+    "right": {
+      "source": "damascusdc-third-sector-drains-progress-november-2026",
+      "finding": "يميّز التقرير اللاحق طول مصارف مخدومة في العبد وسعلو والبوليل."
+    },
+    "synthesis": "تُحفظ أطوال العمل وأعداد الآبار في وحداتها، وتحدد المقاطع المشتركة بسجلّ صيانة.",
+    "followup": "saalu-drainage-wells-and-open-drain-maintenance-september-2026-next"
+  },
+  {
+    "id": "wasaa-handover-and-subaykhan-preparation",
+    "title": "تسلّم الوسعة وتجهيز جمعيّتي صبيخان",
+    "question": "أي مرحلة يسجّل الخبر لكل جمعيّة؟",
+    "left": {
+      "source": "furat-wasaa-irrigation-association-handover-oct2026",
+      "finding": "تفيد صحيفة الفرات بتسلّم الجمعية أعمال الريّ في الوسعة."
+    },
+    "right": {
+      "source": "furat-subaykhan-badriyah-ahwash-power-preparation-dec2026",
+      "finding": "تصف الصحيفة أعمال التغذية في صبيخان بالتهيئة للضخّ."
+    },
+    "synthesis": "تُربط مواعيد التسليم والتهيئة بدورة السقاية اللاحقة لكل شبكة.",
+    "followup": "wasaa-irrigation-canal-and-association-handover-october-2026-next"
+  },
+  {
+    "id": "sector-six-inauguration-and-third-fifth-operating-areas",
+    "title": "مساحة التدشين ومساحات تشغيل قطاعات الري",
+    "question": "ما نوع المساحة المذكورة في كلّ تصريح؟",
+    "left": {
+      "source": "spa-sector-six-inauguration-sept2010",
+      "finding": "تتناول الوكالة مساحة القطاع السادس الإجماليّة في يوم تدشينه."
+    },
+    "right": {
+      "source": "alkhabar-third-and-fifth-sector-irrigation-start-dec2020",
+      "finding": "يميّز تصريح القطاع الخامس التصميم من المساحة الصافية ويعطي مساحة تصميمية للثالث."
+    },
+    "synthesis": "يُحفظ تعريف المساحة وسنة القياس والقطاع لضمان مقارنة قابلة للتحقيق.",
+    "followup": "lower-euphrates-sector-six-inauguration-and-project-area-2010-next"
+  },
+  {
+    "id": "irrigation-source-switch-and-lab-sampling",
+    "title": "تبدّل ماء الريّ ومنهج أخذ العيّنات في السابع من نيسان",
+    "question": "كيف تُسند القياسات إلى مصادر مياه التجربة؟",
+    "left": {
+      "source": "aoad-april7-farm-saline-water-trial-2006",
+      "finding": "تحدّد الورقة مراحل استعمال مياه الصرف والبئر والفرات."
+    },
+    "right": {
+      "source": "aoad-april7-salinity-field-soil-and-water-monitoring-2006",
+      "finding": "تورد الورقة أنواع عينات الماء وأعماق عينات التربة."
+    },
+    "synthesis": "تُقارن النتائج بعد ربط الحقل وتاريخ القياس بمرحلة استعمال مصدر الماء.",
+    "followup": "april-seven-farm-drainage-and-groundwater-irrigation-trial-1977-1999-next"
+  },
+  {
+    "id": "souar-gauge-and-busayrah-local-branch",
+    "title": "مقياس الصُّوَر وفرع سقاية البصيرة",
+    "question": "ما الذي يقيسه رصد الجريان وما الذي يعينه خبر فرع الريّ؟",
+    "left": {
+      "source": "escwa-bgr-khabur-souar-flow-table-2013",
+      "finding": "يعرض الجدول متوسّط جريان محطّة الصُّوَر في فترة تاريخيّة محدّدة."
+    },
+    "right": {
+      "source": "ronahi-busayrah-khabur-irrigation-branch-2024",
+      "finding": "تعيّن التغطية فرعاً مُؤهّلاً من قناة ريّ الخابور في البصيرة."
+    },
+    "synthesis": "يحتاج تحويل جريان النهر إلى كميات موزّعة محلياً إلى سجلات تشغيل الفرع.",
+    "followup": "khabur-souar-gauge-and-euphrates-confluence-average-1943-1961-next"
+  },
+  {
+    "id": "deir-pump-ownership-and-new-water-user-groups",
+    "title": "ملكيّة المضخّات ومجموعات مستخدمي المياه",
+    "question": "كيف يتغيّر مجال الرقم بين الإحصاء والخطّة؟",
+    "left": {
+      "source": "metral-deir-1970-pump-ownership-hannoyer-1987",
+      "finding": "حاشية ١٩٧٠ ترصد نسب ملكيّة تجهيزات زراعيّة."
+    },
+    "right": {
+      "source": "undp-mptf-deir-seven-pumping-sets-water-user-groups-plan-2025",
+      "finding": "الملحق يصف تأهيل سبعة تجهيزات ضخّ ويقترح تنظيم مستخدميها."
+    },
+    "synthesis": "تفصل المقارنة بين ملكيّة المعدّة وعدد المنتفعين ودور الإدارة المشتركة.",
+    "followup": "deir-1970-pumps-tractors-and-cultivated-land-distribution-next"
   }
 ]

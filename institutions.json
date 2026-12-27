@@ -1894,5 +1894,100 @@
     "docs": [
       "sana-deir-tawatiha-buried-irrigation-dec2026"
     ]
+  },
+  {
+    "id": "wasaa-farmers-association-irrigation",
+    "title": "الجمعيّة الفلّاحيّة في الوسعة",
+    "type": "جمعيّة فلاحيّة",
+    "summary": "تسلّمت الأعمال النهائية لمنظومة ريّ القرية بحسب خبر تشرين الأول ٢٠٢٦.",
+    "places": [
+      "wasaa-irrigation-village-place"
+    ],
+    "articles": [
+      "wasaa-irrigation-canal-and-association-handover-october-2026"
+    ],
+    "people": [],
+    "events": [
+      "wasaa-farmers-association-handover-news-2026-10-19"
+    ],
+    "docs": [
+      "furat-wasaa-irrigation-association-handover-oct2026"
+    ]
+  },
+  {
+    "id": "saalu-natural-resources-lab",
+    "title": "مخبر الموارد الطبيعيّة في محطّة بحوث سعلو",
+    "type": "مخبر زراعيّ",
+    "summary": "تورد صفحة افتتاحه اختصاصه بتحليل عينات التربة والماء والنبات والسماد.",
+    "places": [
+      "saalu-rural-deir-place"
+    ],
+    "articles": [
+      "saalu-natural-resources-laboratory-soil-and-water-opening-2021"
+    ],
+    "people": [],
+    "events": [
+      "saalu-lab-opening-news-2021-05-30"
+    ],
+    "docs": [
+      "furat-saalu-natural-resources-lab-opening-may2021"
+    ]
+  },
+  {
+    "id": "badriyah-irrigation-association-subaykhan",
+    "title": "جمعيّة بدريّة الزراعيّة",
+    "type": "جمعيّة زراعيّة",
+    "summary": "ذُكرت في خبر تجهيز التغذية الكهربائيّة في صبيخان لدعم تشغيل الريّ.",
+    "places": [
+      "subaykhan-town-irrigation-place"
+    ],
+    "articles": [
+      "subaykhan-badriyah-ahwash-irrigation-power-december-2026"
+    ],
+    "people": [],
+    "events": [
+      "subaykhan-association-power-works-news-2026-12-17"
+    ],
+    "docs": [
+      "furat-subaykhan-badriyah-ahwash-power-preparation-dec2026"
+    ]
+  },
+  {
+    "id": "ahwash-irrigation-association-subaykhan",
+    "title": "جمعيّة أحوش الزراعيّة",
+    "type": "جمعيّة زراعيّة",
+    "summary": "ذُكرت إلى جانب بدريّة في خبر صبيخان عن تجهيز التغذية الكهربائيّة.",
+    "places": [
+      "subaykhan-town-irrigation-place"
+    ],
+    "articles": [
+      "subaykhan-badriyah-ahwash-irrigation-power-december-2026"
+    ],
+    "people": [],
+    "events": [
+      "subaykhan-association-power-works-news-2026-12-17"
+    ],
+    "docs": [
+      "furat-subaykhan-badriyah-ahwash-power-preparation-dec2026"
+    ]
+  },
+  {
+    "id": "marrat-water-users-association",
+    "title": "جمعيّة مستخدمي المياه في مراط",
+    "type": "جمعيّة مستخدمي مياه",
+    "summary": "ينقل خبر الفاو عن عضو فيها وصفاً لعودة السقاية وتوريد الخضر.",
+    "places": [
+      "marrat-euphrates-village-reported-place"
+    ],
+    "articles": [
+      "marrat-water-users-and-vegetable-supply-to-deir-2020"
+    ],
+    "people": [],
+    "events": [
+      "marrat-fao-market-account-2020-03-30"
+    ],
+    "docs": [
+      "fao-marrat-water-user-and-deir-vegetable-markets-2020"
+    ]
   }
 ]

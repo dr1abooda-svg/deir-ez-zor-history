@@ -5174,5 +5174,313 @@
     "topic": "مساحة شبكة الطواطحة وساعات ضخّها في كانون الأوّل ٢٠٢٦",
     "period": "recent",
     "axis": "economy"
+  },
+  {
+    "id": "tell-samen-use-clause-letter-1925-09-14",
+    "title": "خطاب عن استعمال ماء منشأة تلّ السمن",
+    "date": "١٤ أيلول ١٩٢٥",
+    "iso": "1925-09-14",
+    "sort": 1925.7013698630137,
+    "precision": "day",
+    "source": "abrahamyan-tell-samen-water-agreement-1925",
+    "article": "tell-samen-water-use-clause-and-deir-irrigation-survey-1925",
+    "places": [
+      "deir",
+      "raqqa",
+      "tell-samen-balikh-waterworks-place"
+    ],
+    "where": "تلّ السمن على البليخ",
+    "description": "تؤرّخ الدراسة خطاب كارين يبّه الذي ورد فيه الاتفاق.",
+    "topic": "اتّفاق استعمال الماء ومسح خطة الريّ",
+    "period": "modern",
+    "axis": "economy"
+  },
+  {
+    "id": "mayadin-silt-sampling-1931",
+    "title": "قياسات الطمي في الميادين",
+    "date": "١٩٣١",
+    "iso": "1931",
+    "sort": 1931.5,
+    "precision": "year",
+    "source": "ibrd-youssef-pasha-mayadin-silt-record-1956",
+    "article": "mayadin-1931-silt-samples-and-the-1956-report",
+    "places": [
+      "mayadin",
+      "deir"
+    ],
+    "where": "الميادين",
+    "description": "عاد تقرير يوسف باشا المنشور سنة ١٩٥٦ إلى سجلّ قياسات الطمي في الميادين.",
+    "topic": "قياسات الطمي في الميادين",
+    "period": "modern",
+    "axis": "geography"
+  },
+  {
+    "id": "youssef-pasha-deir-dated-hydrological-report-1956-04",
+    "title": "تقرير يوسف باشا ومراجعة قياسات دير الزور",
+    "date": "نيسان ١٩٥٦",
+    "iso": "1956-04",
+    "sort": 1956.2486338797814,
+    "precision": "month",
+    "source": "ibrd-youssef-pasha-report-deir-hit-gauges-1956",
+    "article": "deir-euphrates-height-readings-hit-and-reservoir-scenario-1956",
+    "places": [
+      "deir"
+    ],
+    "where": "دير الزور على الفرات",
+    "description": "يراجع التقرير تحويل قراءات المقياس إلى قيم للتصريف في سياق الجدوى.",
+    "topic": "قراءات منسوب الفرات وتحويرها في نموذج تاريخيّ",
+    "period": "modern",
+    "axis": "geography"
+  },
+  {
+    "id": "deir-pump-ownership-statistics-1970",
+    "title": "سنة مرجع نسب ملكيّة المضخّات",
+    "date": "١٩٧٠",
+    "iso": "1970",
+    "sort": 1970.5,
+    "precision": "year",
+    "source": "metral-deir-1970-pump-ownership-hannoyer-1987",
+    "article": "deir-1970-pumps-tractors-and-cultivated-land-distribution",
+    "places": [
+      "deir"
+    ],
+    "where": "محافظة دير الزور",
+    "description": "تنقل ميترال نسباً عن ملكيّة المضخّات وزراعة الأرض بإحالتها إلى هانواييه.",
+    "topic": "سنة مرجع نسب ملكيّة المضخّات",
+    "period": "modern",
+    "axis": "economy"
+  },
+  {
+    "id": "april-seven-farm-trial-baseline-1977",
+    "title": "بداية قياسات تجربة السابع من نيسان",
+    "date": "١٩٧٧",
+    "iso": "1977",
+    "sort": 1977.5,
+    "precision": "year",
+    "source": "aoad-april7-farm-saline-water-trial-2006",
+    "article": "april-seven-farm-drainage-and-groundwater-irrigation-trial-1977-1999",
+    "places": [
+      "deir",
+      "mayadin",
+      "april-seven-farm-trial-place"
+    ],
+    "where": "مزرعة السابع من نيسان",
+    "description": "يورد تقرير التجربة قياسات بداية العمل في التربة والماء الأرضيّ.",
+    "topic": "بداية قياسات تجربة السابع من نيسان",
+    "period": "modern",
+    "axis": "economy"
+  },
+  {
+    "id": "deir-sector-six-inauguration-2010-09-03",
+    "title": "تدشين مشروع ريّ القطاع السادس",
+    "date": "٣ أيلول ٢٠١٠",
+    "iso": "2010-09-03",
+    "sort": 2010.6712328767123,
+    "precision": "day",
+    "source": "spa-sector-six-inauguration-sept2010",
+    "article": "lower-euphrates-sector-six-inauguration-and-project-area-2010",
+    "places": [
+      "deir",
+      "deir-agricultural-sector-six-place"
+    ],
+    "where": "حوض الفرات الأدنى",
+    "description": "أورد خبر التدشين مساحة إجماليّة تناهز ١١٦٠٣ هكتارات للمشروع.",
+    "topic": "تدشين مشروع ريّ القطاع السادس",
+    "period": "recent",
+    "axis": "institutions"
+  },
+  {
+    "id": "marrat-fao-market-account-2020-03-30",
+    "title": "نشر شهادة عن عودة خضر مراط إلى الأسواق",
+    "date": "٣٠ آذار ٢٠٢٠",
+    "iso": "2020-03-30",
+    "sort": 2020.2431693989072,
+    "precision": "day",
+    "source": "fao-marrat-water-user-and-deir-vegetable-markets-2020",
+    "article": "marrat-water-users-and-vegetable-supply-to-deir-2020",
+    "places": [
+      "deir",
+      "marrat-euphrates-village-reported-place"
+    ],
+    "where": "مراط وأسواق دير الزور",
+    "description": "تتضمّن تغطية الفاو شهادة عن البيع بعد عودة السقاية.",
+    "topic": "نشر شهادة عن عودة خضر مراط إلى الأسواق",
+    "period": "recent",
+    "axis": "economy"
+  },
+  {
+    "id": "deir-third-and-fifth-operation-news-2020-12-27",
+    "title": "إعلان بدء تشغيل ريّ القطاعين الثالث والخامس",
+    "date": "٢٧ كانون الأول ٢٠٢٠",
+    "iso": "2020-12-27",
+    "sort": 2020.9863387978141,
+    "precision": "day",
+    "source": "alkhabar-third-and-fifth-sector-irrigation-start-dec2020",
+    "article": "deir-sectors-three-five-irrigation-restart-and-area-definitions-2020",
+    "places": [
+      "deir",
+      "muhasan-town",
+      "jafra-ocha",
+      "saalu-rural-deir-place",
+      "subaykhan-town-irrigation-place"
+    ],
+    "where": "ريف دير الزور الشرقي",
+    "description": "أعلن مدير الحوض بدء السقاية والتنسيق مع الجمعيّات.",
+    "topic": "إعلان بدء تشغيل ريّ القطاعين الثالث والخامس",
+    "period": "recent",
+    "axis": "economy"
+  },
+  {
+    "id": "saalu-lab-opening-news-2021-05-30",
+    "title": "نشر افتتاح مخبر الموارد الطبيعيّة في سعلو",
+    "date": "٣٠ أيار ٢٠٢١",
+    "iso": "2021-05-30",
+    "sort": 2021.4082191780822,
+    "precision": "day",
+    "source": "furat-saalu-natural-resources-lab-opening-may2021",
+    "article": "saalu-natural-resources-laboratory-soil-and-water-opening-2021",
+    "places": [
+      "deir",
+      "saalu-rural-deir-place"
+    ],
+    "where": "محطّة بحوث سعلو",
+    "description": "ذكر الخبر اختصاص المخبر بتحليل عينات التربة والمياه والنبات والسماد.",
+    "topic": "نشر افتتاح مخبر الموارد الطبيعيّة في سعلو",
+    "period": "recent",
+    "axis": "institutions"
+  },
+  {
+    "id": "khatuniya-water-turn-account-2023-08-06",
+    "title": "شهادة عن دور سقي القطن في الخاتونيّة",
+    "date": "٦ آب ٢٠٢٣",
+    "iso": "2023-08-06",
+    "sort": 2023.5945205479452,
+    "precision": "day",
+    "source": "northpress-raqqa-khatuniya-water-turn-2023",
+    "article": "raqqa-khatuniya-cotton-water-turn-and-deir-east-intake-2023",
+    "places": [
+      "deir",
+      "raqqa",
+      "khatuniya-raqqa-cotton-fields-place"
+    ],
+    "where": "الخاتونيّة في الرقة",
+    "description": "وصف الخبر انتظار مناوبات سقي في قرى وحقول يدخل القطن في زراعتها.",
+    "topic": "دور السقي وعمل المآخذ في ٢٠٢٣",
+    "period": "recent",
+    "axis": "economy"
+  },
+  {
+    "id": "busayrah-branch-rehabilitation-news-2024-09-25",
+    "title": "نشر تقرير تأهيل فرع ريّ البصيرة",
+    "date": "٢٥ أيلول ٢٠٢٤",
+    "iso": "2024-09-25",
+    "sort": 2024.7322404371585,
+    "precision": "day",
+    "source": "ronahi-busayrah-khabur-irrigation-branch-2024",
+    "article": "busayrah-irrigation-project-branch-of-khabur-canal-september-2024",
+    "places": [
+      "busayrah",
+      "deir",
+      "busayrah-irrigation-branch-place"
+    ],
+    "where": "البصيرة",
+    "description": "بيّن الخبر أن مشروع ريّ البصيرة فرع من قناة الخابور.",
+    "topic": "نشر تقرير تأهيل فرع ريّ البصيرة",
+    "period": "recent",
+    "axis": "economy"
+  },
+  {
+    "id": "saalu-drainage-wells-restart-news-2026-09-07",
+    "title": "نشر إعادة تشغيل ثلاث آبار بزل في سعلو",
+    "date": "٧ أيلول ٢٠٢٦",
+    "iso": "2026-09-07",
+    "sort": 2026.682191780822,
+    "precision": "day",
+    "source": "sana-saalu-drainage-wells-september-2026",
+    "article": "saalu-drainage-wells-and-open-drain-maintenance-september-2026",
+    "places": [
+      "deir",
+      "saalu-rural-deir-place"
+    ],
+    "where": "سعلو",
+    "description": "ذكرت المديريّة عودة الآبار وتعزيل مصارف مكشوفة ضمن برنامج أعمالها.",
+    "topic": "نشر إعادة تشغيل ثلاث آبار بزل في سعلو",
+    "period": "recent",
+    "axis": "geography"
+  },
+  {
+    "id": "wasaa-farmers-association-handover-news-2026-10-19",
+    "title": "خبر تسلّم أعمال تأهيل الريّ في الوسعة",
+    "date": "١٩ تشرين الأول ٢٠٢٦",
+    "iso": "2026-10-19",
+    "sort": 2026.7972602739726,
+    "precision": "day",
+    "source": "furat-wasaa-irrigation-association-handover-oct2026",
+    "article": "wasaa-irrigation-canal-and-association-handover-october-2026",
+    "places": [
+      "deir",
+      "wasaa-irrigation-village-place"
+    ],
+    "where": "الوسعة",
+    "description": "سمّى الخبر الجمعيّة الفلّاحيّة طرفاً في تسلّم الأعمال النهائيّة.",
+    "topic": "خبر تسلّم أعمال تأهيل الريّ في الوسعة",
+    "period": "recent",
+    "axis": "institutions"
+  },
+  {
+    "id": "third-sector-open-drains-progress-news-2026-11-29",
+    "title": "إعلان إنجاز تعزيل خمسين كيلومتراً من مصارف القطاع الثالث",
+    "date": "٢٩ تشرين الثاني ٢٠٢٦",
+    "iso": "2026-11-29",
+    "sort": 2026.9095890410958,
+    "precision": "day",
+    "source": "damascusdc-third-sector-drains-progress-november-2026",
+    "article": "deir-sector-three-drains-progress-and-planned-length-nov2026",
+    "places": [
+      "deir",
+      "saalu-rural-deir-place"
+    ],
+    "where": "العبد وسعلو والبوليل",
+    "description": "يضمّ المنجز مقطعين منفّذين ضمن خطة أطول.",
+    "topic": "إعلان إنجاز تعزيل خمسين كيلومتراً من مصارف القطاع الثالث",
+    "period": "recent",
+    "axis": "geography"
+  },
+  {
+    "id": "subaykhan-association-power-works-news-2026-12-17",
+    "title": "خبر تجهيز التغذية الكهربائيّة لجمعيّتي صبيخان",
+    "date": "١٧ كانون الأول ٢٠٢٦",
+    "iso": "2026-12-17",
+    "sort": 2026.958904109589,
+    "precision": "day",
+    "source": "furat-subaykhan-badriyah-ahwash-power-preparation-dec2026",
+    "article": "subaykhan-badriyah-ahwash-irrigation-power-december-2026",
+    "places": [
+      "deir",
+      "subaykhan-town-irrigation-place"
+    ],
+    "where": "صبيخان",
+    "description": "سجّل الخبر استمرار تجهيز الكهرباء لجمعيّتي بدريّة وأحوش.",
+    "topic": "خبر تجهيز التغذية الكهربائيّة لجمعيّتي صبيخان",
+    "period": "recent",
+    "axis": "institutions"
+  },
+  {
+    "id": "deir-irrigation-association-meters-report-2026-12-18",
+    "title": "نشر نقاش عدّادات كهرباء جمعيّات الريّ",
+    "date": "١٨ كانون الأول ٢٠٢٦",
+    "iso": "2026-12-18",
+    "sort": 2026.9616438356165,
+    "precision": "day",
+    "source": "furat-agricultural-associations-electric-meter-debate-dec2026",
+    "article": "deir-electricity-meter-debate-and-irrigation-association-service-dec2026",
+    "places": [
+      "deir"
+    ],
+    "where": "ريف دير الزور",
+    "description": "حفظت الصحيفة صيغة الشرط واقتراح دراسة الاستثناء.",
+    "topic": "نشر نقاش عدّادات كهرباء جمعيّات الريّ",
+    "period": "recent",
+    "axis": "institutions"
   }
 ]
