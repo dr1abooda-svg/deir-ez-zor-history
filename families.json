@@ -190,7 +190,8 @@
     ],
     "articles": [
       "labiba-dakhil-teaching-and-mayadin",
-      "deir-dar-al-muallimat-1955-1957"
+      "deir-dar-al-muallimat-1955-1957",
+      "deir-labiba-dakhil-abdulqadir-farhan-two-kin-records"
     ],
     "see": [],
     "evidence": [
@@ -224,7 +225,9 @@
     ],
     "articles": [
       "deir-rawi-takiyya-teaching-and-foundation",
-      "deir-mingana-worship-postcards"
+      "deir-mingana-worship-postcards",
+      "deir-abd-alwahhab-rawi-ahmad-father-1942",
+      "deir-ahmad-abdulghafur-rawi-family-poetry-record"
     ],
     "see": [],
     "evidence": [
@@ -441,7 +444,8 @@
       "deir-furati-name-in-print-and-biography",
       "deir-furati-printed-poetry-1931-1959",
       "deir-furati-gulistan-1961-1962",
-      "deir-furati-awqaf-library-service-1949"
+      "deir-furati-awqaf-library-service-1949",
+      "deir-furati-marriage-date-and-wife-reference"
     ],
     "see": [],
     "evidence": [
@@ -1438,7 +1442,9 @@
       "آل أبو هف"
     ],
     "articles": [
-      "deir-abu-salih-farhan-abuhaf-kin-names"
+      "deir-abu-salih-farhan-abuhaf-kin-names",
+      "deir-labiba-dakhil-abdulqadir-farhan-two-kin-records",
+      "deir-abd-alkarim-farhan-parliament-name-1961"
     ],
     "see": [
       "family-fayyad-rashdiyah-house-names"
@@ -1730,7 +1736,11 @@
     ],
     "articles": [
       "deir-artin-kitabjian-and-father-krikor",
-      "deir-kitabdjian-matosian-1925-marriage-licence"
+      "deir-kitabdjian-matosian-1925-marriage-licence",
+      "deir-kitabjian-two-artins-aleppo-postdeportation-photo",
+      "deir-kitabjian-benlian-arousiag-mother-family-portrait",
+      "deir-krikor-karkur-kitabjioghlu-property-name",
+      "deir-kitabjian-matosian-wedding-photo-21-september-1925"
     ],
     "see": [
       "family-matosian-beatrice-licence"
@@ -1760,7 +1770,8 @@
       "بياتريس كتابجيان"
     ],
     "articles": [
-      "deir-kitabdjian-matosian-1925-marriage-licence"
+      "deir-kitabdjian-matosian-1925-marriage-licence",
+      "deir-kitabjian-matosian-wedding-photo-21-september-1925"
     ],
     "see": [
       "family-kitabjian-artin-and-krikor"
@@ -2097,6 +2108,390 @@
         "source": "sawaf-index-name-tawfiq",
         "info": "يضع ترتيب الأسماء سنة التعيين بدير الزور في 1935.",
         "place": "deir"
+      }
+    ]
+  },
+  {
+    "id": "family-mashouh-mayadin-umar-line",
+    "name": "مشوّح في ترجمة محمود",
+    "entryType": "family",
+    "variants": [
+      "محمود بن عمر مشوّح",
+      "محمّد شريف المشوّح"
+    ],
+    "articles": [
+      "deir-mayadin-mahmud-mashouh-umar-and-ana-grandfather"
+    ],
+    "see": [],
+    "evidence": [
+      {
+        "kind": "kin",
+        "source": "midad-mahmud-umar-mashouh-father",
+        "info": "تسمّي الترجمة عمر والدًا لمحمود، وتصف تعلّمه عليه في الميادين.",
+        "place": "mayadin"
+      }
+    ]
+  },
+  {
+    "id": "family-poet-rawi-abdulghafur",
+    "name": "الراوي في قيد أحمد بن عبد الغفور",
+    "entryType": "family",
+    "variants": [
+      "أحمد بن عبدالغفور الراوي",
+      "أحمد الراوي الشاعر"
+    ],
+    "articles": [
+      "deir-ahmad-abdulghafur-rawi-family-poetry-record"
+    ],
+    "see": [
+      "family-rawi"
+    ],
+    "evidence": [
+      {
+        "kind": "kin",
+        "source": "babetin-ahmad-abdulghafur-rawi-family",
+        "info": "يعيّن المعجم والد الشاعر ويذكر عمل أحد أبنائه في إعداد ترجمته.",
+        "place": "mayadin"
+      }
+    ]
+  },
+  {
+    "id": "family-mulla-huwaysh-muhammad-mahmud",
+    "name": "ملّا حويش في أسماء عبد القادر وآبائه",
+    "entryType": "family",
+    "variants": [
+      "حويش",
+      "الملا حويش",
+      "عبد القادر بن محمّد حويش"
+    ],
+    "articles": [
+      "deir-mulla-huwaysh-muhammad-mahmud-name-and-kunya"
+    ],
+    "see": [],
+    "evidence": [
+      {
+        "kind": "kin",
+        "source": "fadl-abbas-mulla-huwaysh-studies",
+        "info": "تورد الترجمة محمّدًا ومحمودًا في بيان الأب والجدّ، وتنقل روايةً عن ابنه عبد المعين.",
+        "place": "deir"
+      }
+    ]
+  },
+  {
+    "id": "family-banki-ubaida-learning-name",
+    "name": "البنكي في رواية عبيدة عن تعلّم الخطّ",
+    "entryType": "recordedName",
+    "variants": [
+      "عبيدة البنكي",
+      "عبيدة البنكي الخطّاط"
+    ],
+    "articles": [
+      "deir-ubaida-banki-primary-learning-father-books"
+    ],
+    "see": [],
+    "evidence": [
+      {
+        "kind": "kin",
+        "source": "eqtsad-ubaida-banki-deir-teacher-father",
+        "info": "يذكر عبيدة دور والده في المدرسة وتعلّمه من مكتبة البيت.",
+        "place": "deir"
+      }
+    ]
+  },
+  {
+    "id": "family-alasmar-khallouf-and-atwan",
+    "name": "الأسمر في رواية خلوف وعطوان",
+    "entryType": "family",
+    "variants": [
+      "خلوف الأسمر",
+      "أسمر العيسى",
+      "عطوان بن أسمر"
+    ],
+    "articles": [
+      "deir-khallouf-alasmar-name-and-apothecary-testimony"
+    ],
+    "see": [],
+    "evidence": [
+      {
+        "kind": "kin",
+        "source": "eqtsad-khallouf-alasmar-story-store",
+        "info": "تذكر الشهادة اسم الأب وتنسب اختيار اسم خلوف إلى فقد أخيه عطوان.",
+        "place": "sitt-illa-rub-street"
+      }
+    ]
+  },
+  {
+    "id": "family-abbasi-abu-tawfiq",
+    "name": "العبّاسيّ في قيد أبي توفيق",
+    "entryType": "family",
+    "variants": [
+      "أبو توفيق",
+      "توفيق محيي الدين العبّاسي",
+      "محيى العباسي"
+    ],
+    "articles": [
+      "deir-abu-tawfiq-abbasi-name-occupational-inheritance"
+    ],
+    "see": [],
+    "evidence": [
+      {
+        "kind": "kin",
+        "source": "khafaji-muhyi-abbasi-abu-tawfiq-kin",
+        "info": "يقرن الخبر محيي الدين بكنية أبي توفيق ويصف انتقال عمله إلى ابنه.",
+        "place": "deir"
+      }
+    ]
+  },
+  {
+    "id": "family-benlian-arousiag-kitabjian",
+    "name": "بنليان في قيد أروسياغ",
+    "entryType": "family",
+    "variants": [
+      "أروسياغ كتابجيان",
+      "Arousiag Benlian",
+      "Benlyan"
+    ],
+    "articles": [
+      "deir-kitabjian-benlian-arousiag-mother-family-portrait",
+      "deir-krikor-karkur-kitabjioghlu-property-name",
+      "deir-kitabjian-two-artins-aleppo-postdeportation-photo"
+    ],
+    "see": [
+      "family-kitabjian-artin-and-krikor"
+    ],
+    "evidence": [
+      {
+        "kind": "kin",
+        "source": "houshamadyan-kitabjian-family-1909-and-1925",
+        "info": "تَظهر في ألبوم الأسرة أروسياغ المولودة بنليان وزوجها كريكور وأبناؤهما.",
+        "place": "kayseri-kitabjian-origin"
+      }
+    ]
+  },
+  {
+    "id": "family-djebedjian-dikran-anitsa",
+    "name": "دجيبدجيان وديرمندجيان في قيد ديكران",
+    "entryType": "family",
+    "variants": [
+      "Djebedjian",
+      "Deyirmendjian",
+      "آراكسي دجيبدجيان",
+      "أنيتسا ديرمندجيان"
+    ],
+    "articles": [
+      "deir-djebedjian-names-transmitted-after-deir"
+    ],
+    "see": [],
+    "evidence": [
+      {
+        "kind": "kin",
+        "source": "houshamadyan-deyirmendjian-djebedjian-naming-record",
+        "info": "تنصّ رواية الأسرة على الزواج وتذكر تسمية طفلين باسمَي عمّتهما وعمّهما.",
+        "place": "aleppo-city"
+      }
+    ]
+  },
+  {
+    "id": "family-kyurdjian-mary-and-beatrice",
+    "name": "كيورديجيان في خبر ماري وبياتريس",
+    "entryType": "family",
+    "variants": [
+      "Kyurdjian",
+      "Kurdjian",
+      "ماري كيورديجيان",
+      "بياتريس أرسلانيان"
+    ],
+    "articles": [
+      "deir-mary-kyurdjian-and-beatrice-arslanian-portraits"
+    ],
+    "see": [],
+    "evidence": [
+      {
+        "kind": "kin",
+        "source": "houshamadyan-abadjian-arslanian-kyurdjian-portraits",
+        "info": "تربط شروح الألبوم صورة زواج بياتريس بخبر أختها ماري وابنتيها في الدير.",
+        "place": "deir"
+      }
+    ]
+  },
+  {
+    "id": "family-masoumian-rosa-kaboulian",
+    "name": "ماسوميان وقبوليان في قيد روزا",
+    "entryType": "family",
+    "variants": [
+      "روزا قبوليان",
+      "Rosa Masoumian",
+      "Kaboulian",
+      "ألماس"
+    ],
+    "articles": [
+      "deir-rosa-masoumian-almas-engraved-belt"
+    ],
+    "see": [],
+    "evidence": [
+      {
+        "kind": "kin",
+        "source": "houshamadyan-rosa-masoumian-kaboulian-belt",
+        "info": "يقرن شرح صورة الزواج روزا بكيغام، ويذكر انتقال حزام ألماس إليها.",
+        "place": "arapgir-kaboulian-wedding"
+      }
+    ]
+  },
+  {
+    "id": "family-hujaylan-wadha-ibrahim",
+    "name": "الحجيلان في رواية وضحى وإبراهيم",
+    "entryType": "family",
+    "variants": [
+      "وضحى الحجيلان",
+      "إبراهيم الحجيلان",
+      "جميل بن إبراهيم الحجيلان",
+      "آمنة جدّة جميل"
+    ],
+    "articles": [
+      "deir-wadha-hujaylan-horse-stable-recovery",
+      "deir-jamil-hujaylan-family-memory-and-birth-record"
+    ],
+    "see": [],
+    "evidence": [
+      {
+        "kind": "kin",
+        "source": "arabicmagazine-jamil-hujaylan-deir-family",
+        "info": "تسمّي الرواية الوالدين وتذكر الجدّة آمنة ودور وضحى في استرداد إسطبل الأسرة.",
+        "place": "deir"
+      }
+    ]
+  },
+  {
+    "id": "family-rahbi-ways-jafar-abd-aljabbar",
+    "name": "الرحبيّ في تراجم الميادين",
+    "entryType": "family",
+    "variants": [
+      "ويس الرحبيّ",
+      "جعفر الصادق الرحبيّ",
+      "عبد الجبّار الرحبيّ"
+    ],
+    "articles": [
+      "deir-rahbi-three-generations-mayadin-teaching"
+    ],
+    "see": [],
+    "evidence": [
+      {
+        "kind": "kin",
+        "source": "odabasham-abd-aljabbar-rahbi-father-teaching",
+        "info": "تسمّي ترجمة عبد الجبّار أباه جعفر الصادق، وتذكر تلقّيه العلوم على يده.",
+        "place": "mayadin"
+      }
+    ]
+  },
+  {
+    "id": "family-shami-muhammad-nafi-abdalkarim",
+    "name": "شامي في قيد محمّد نافع وعبد الكريم",
+    "entryType": "family",
+    "variants": [
+      "محمّد نافع بن عبد الكريم شامي",
+      "محمد نافع الشامي",
+      "عبد الكريم شامي"
+    ],
+    "articles": [
+      "deir-muhammad-nafi-abdalkarim-shami-father-lessons"
+    ],
+    "see": [],
+    "evidence": [
+      {
+        "kind": "kin",
+        "source": "syrmh-muhammad-nafi-shami-father-and-deir",
+        "info": "تسمّي الترجمة عبد الكريم والدًا لمحمّد نافع وتربط قدومهما إلى الدير بعمل الأب.",
+        "place": "deir"
+      }
+    ]
+  },
+  {
+    "id": "family-hatla-garabed-abdullah",
+    "name": "عبدالله وكارابيد في وثيقة حطلة",
+    "entryType": "recordedName",
+    "variants": [
+      "Abdullah",
+      "Garabed",
+      "كارابيد",
+      "عبدالله في حطلة"
+    ],
+    "articles": [
+      "deir-hatla-abdullah-garabed-kunz-may1985"
+    ],
+    "see": [],
+    "evidence": [
+      {
+        "kind": "kin",
+        "source": "houshamadyan-kunz-hatla-portraits-and-families-1985",
+        "info": "يجمع شرح الصورة بين عبدالله وكارابيد ويصلهما بشخص تاريخيّ سكن حطلة.",
+        "place": "hatla-ocha"
+      }
+    ]
+  },
+  {
+    "id": "family-papazian-srpouhi-hatla",
+    "name": "بابازيان في صور سربوهي",
+    "entryType": "recordedName",
+    "variants": [
+      "سربوهي بابازيان",
+      "Srpouhi Papazian",
+      "فابريكاتوريان"
+    ],
+    "articles": [
+      "deir-hatla-srpouhi-papazian-family-photo-hypothesis"
+    ],
+    "see": [],
+    "evidence": [
+      {
+        "kind": "kin",
+        "source": "houshamadyan-kunz-hatla-portraits-and-families-1985",
+        "info": "تعرّف مجموعة كونتس صاحبة الصورة وتعرض قرينةً على مصاهرة محتملة.",
+        "place": "hatla-ocha"
+      }
+    ]
+  },
+  {
+    "id": "family-madigian-mansoura-as08",
+    "name": "ماديجيان في قيد منصورة",
+    "entryType": "family",
+    "variants": [
+      "Mansoura Yaussouf Madigian",
+      "Mansoura Mardigian",
+      "منصورة يوسف",
+      "أمسيح ميخائيل تازي"
+    ],
+    "articles": [
+      "deir-mansoura-madigian-and-amsih-aleppo-as08"
+    ],
+    "see": [],
+    "evidence": [
+      {
+        "kind": "kin",
+        "source": "agmc-mansoura-madigian-aleppo-as08",
+        "info": "تضبط قراءة القيد موضع ذكر الأطفال وتربط اسم الابن بشرح صورة لدى المعهد.",
+        "place": "aleppo-city"
+      }
+    ]
+  },
+  {
+    "id": "family-aram-santur-oglu-busayrah",
+    "name": "آرام بن سانتور في رواية البصيرة",
+    "entryType": "recordedName",
+    "variants": [
+      "Santur Oğlu Aram",
+      "سانتور أوغلو آرام",
+      "آرام ابن سانتور"
+    ],
+    "articles": [
+      "deir-busayrah-aram-son-of-santur-in-odian"
+    ],
+    "see": [],
+    "evidence": [
+      {
+        "kind": "kin",
+        "source": "hofmann-ijags-2019-santur-oglu-aram-busayrah",
+        "info": "تشرح دراسة هوفمان البنوّة في صيغة الاسم الذي تنقله عن أوديان.",
+        "place": "busayrah"
       }
     ]
   }

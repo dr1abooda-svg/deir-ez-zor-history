@@ -569,10 +569,10 @@
     {
       "id": "kinship-loucia-aleppo-intake-image",
       "title": "صورة قيد لوسيا في حلب",
-      "date": "٢١ كانون الثاني ١٩٣١",
+      "date": "متابعة الرعاية في ٢١ كانون الثاني ١٩٣١",
       "source": "agmi-loucia-meguerditchian-aleppo-intake-1931",
       "kind": "وثيقة مصوّرة",
-      "note": "تُقرأ لدى المتحف، وفيها اسم الأب ووصف صلة الأمّ بدير الزور.",
+      "note": "تُقرأ لدى المتحف صورة القيد الذي يذكر والد لوسيا وانفصالها عن أمّها في الدير، ويؤرّخ متابعة الرعاية بحلب.",
       "article": "deir-loucia-kevork-intake-record-maternal-link",
       "place": "aleppo-city",
       "period": "modern"
@@ -586,6 +586,50 @@
       "note": "تظهر في النسخة المرقمنة صيغة اسم عايدة ورمز الحفظ الجامعي.",
       "article": "deir-aida-azawi-medical-thesis-catalogue",
       "place": "deir",
+      "period": "modern"
+    },
+    {
+      "id": "edition29-aleppo-wedding-kitabjian-photo",
+      "title": "صورة زواج آرتين وبياتريس في حلب",
+      "date": "٢١ أيلول ١٩٢٥ في التعليق",
+      "source": "houshamadyan-kitabjian-family-1909-and-1925",
+      "kind": "صورة فوتوغرافية",
+      "note": "تسمّي المجموعة المصوّر آغوب وتضع الصورة بعد تاريخ الرخصة بخمسة أيّام.",
+      "article": "deir-kitabjian-matosian-wedding-photo-21-september-1925",
+      "place": "aleppo-city",
+      "period": "modern"
+    },
+    {
+      "id": "edition29-karkur-deed-photographs",
+      "title": "سند دار كريكور كتابجيان في قيصريّة",
+      "date": "العهد العثمانيّ في قيد الأسرة",
+      "source": "houshamadyan-kitabjian-family-1909-and-1925",
+      "kind": "وثيقة مصوّرة",
+      "note": "تُقرأ صورة السند لدى المجموعة وتُقابل تهجئة صورة الاسم بروايته في الدير.",
+      "article": "deir-krikor-karkur-kitabjioghlu-property-name",
+      "place": "kayseri-kitabjian-origin",
+      "period": "ottoman"
+    },
+    {
+      "id": "edition29-rosa-almas-belt",
+      "title": "صور حزام ألماس وزواج روزا",
+      "date": "صورة زواج نحو ١٩١٠",
+      "source": "houshamadyan-rosa-masoumian-kaboulian-belt",
+      "kind": "وثيقة مصوّرة",
+      "note": "تعرض المجموعة نقش الاسم وتورد خبر انتقال الحزام إلى روزا.",
+      "article": "deir-rosa-masoumian-almas-engraved-belt",
+      "place": "arapgir-kaboulian-wedding",
+      "period": "ottoman"
+    },
+    {
+      "id": "edition29-hatla-kunz-portraits",
+      "title": "صور عبدالله من حطلة",
+      "date": "أيّار ١٩٨٥",
+      "source": "houshamadyan-kunz-hatla-portraits-and-families-1985",
+      "kind": "صورة فوتوغرافية",
+      "note": "تقرن شروح المجموعة عبدالله باسمه الأوّل كارابيد.",
+      "article": "deir-hatla-abdullah-garabed-kunz-may1985",
+      "place": "hatla-ocha",
       "period": "modern"
     }
   ],
@@ -947,6 +991,30 @@
       "summary": "تذكر الرواية أسماءً متعدّدة للأمّ والابنة، وتصل وصول الخبر بالدير.",
       "article": "deir-lousin-mariam-and-yebraksee-keghanous",
       "place": "kasab-nabain-memory-site",
+      "period": "modern"
+    },
+    {
+      "id": "edition29-hujaylan-wadha-stable",
+      "title": "وضحى واسترداد إسطبل الدير",
+      "published": "قراءة في المذكّرات المنشورة سنة ٢٠٢٥",
+      "recalled": "منتصف القرن العشرين",
+      "source": "aljazirah-alhomaid-wadha-hujaylan-stable",
+      "access": "يُقرأ النصّ عند الجهة الناشرة.",
+      "summary": "تنسب الرواية إلى وضحى مساعي استرداد الإسطبل الذي كان لزوجها إبراهيم.",
+      "article": "deir-wadha-hujaylan-horse-stable-recovery",
+      "place": "deir",
+      "period": "modern"
+    },
+    {
+      "id": "edition29-asmar-shop-testimony",
+      "title": "رواية تسمية خلوف الأسمر",
+      "published": "خبر اقتصاد سنة ٢٠١٩",
+      "recalled": "ذاكرة المهنة في القرن العشرين",
+      "source": "eqtsad-khallouf-alasmar-story-store",
+      "access": "يُقرأ النصّ عند الجهة الناشرة.",
+      "summary": "تورد شهادة من الأسرة اسم الأب وخبر اختيار اسم خلوف وعمله في متجر العطارة.",
+      "article": "deir-khallouf-alasmar-name-and-apothecary-testimony",
+      "place": "sitt-illa-rub-street",
       "period": "modern"
     }
   ],
@@ -1400,6 +1468,60 @@
         }
       ],
       "conclusion": "تتيح قراءة الموضعين تسمية طرفي المصاهرة وبيان الخؤولة في الرواية نفسها."
+    },
+    {
+      "id": "edition29-pair-araksi-names",
+      "title": "آراكسي في الترجمة وفي صور الأسرة",
+      "type": "ترجمة وصور",
+      "items": [
+        {
+          "source": "houshamadyan-deyirmendjian-djebedjian-naming-record",
+          "article": "deir-djebedjian-names-transmitted-after-deir",
+          "detail": "يسمّي الألبوم الإخوة والأبناء ويؤرّخ بطاقة بريديّة."
+        },
+        {
+          "source": "agmi-araxia-jebejian-deir-profile",
+          "article": "deir-djebedjian-names-transmitted-after-deir",
+          "detail": "يذكر المتحف تهجير آراكسيا وأهلها إلى الدير."
+        }
+      ],
+      "conclusion": "يخدم الرسمان استرجاع اسم المرأة في مجموعتين، ويحمل الألبوم وحده تفسير إعادة التسمية."
+    },
+    {
+      "id": "edition29-pair-wedding-days",
+      "title": "صورتان وثائقيّتان عن زواج ١٩٢٥",
+      "type": "رخصة وصورة",
+      "items": [
+        {
+          "source": "houshamadyan-kitabdjian-matosian-marriage-licence",
+          "article": "deir-kitabjian-matosian-wedding-photo-21-september-1925",
+          "detail": "إصدار الرخصة في ١٦ أيلول."
+        },
+        {
+          "source": "houshamadyan-kitabjian-family-1909-and-1925",
+          "article": "deir-kitabjian-matosian-wedding-photo-21-september-1925",
+          "detail": "تاريخ الصورة في ٢١ أيلول بحسب الشرح."
+        }
+      ],
+      "conclusion": "تُعرض وثيقتا المناسبة بتاريخهما وتُطلب صفحة تسجيل المراسم."
+    },
+    {
+      "id": "edition29-pair-hujaylan-stable",
+      "title": "الإسطبل بين عرض المسوّدة والمذكّرات المنشورة",
+      "type": "قراءتان في السيرة",
+      "items": [
+        {
+          "source": "arabicmagazine-jamil-hujaylan-deir-family",
+          "article": "deir-wadha-hujaylan-horse-stable-recovery",
+          "detail": "تُذكر مبادرة وضحى في المفاوضة لاسترداده."
+        },
+        {
+          "source": "aljazirah-alhomaid-wadha-hujaylan-stable",
+          "article": "deir-wadha-hujaylan-horse-stable-recovery",
+          "detail": "يشرح الناقل صلتها بالإسطبل وسداد الدين."
+        }
+      ],
+      "conclusion": "تَجمع القراءتان اسمَ وضحى والعقار، ويعين سجلّ الملكيّة صيغة الاسترداد وتاريخه."
     }
   ]
 }

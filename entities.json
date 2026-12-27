@@ -2585,7 +2585,7 @@
       "Loucia",
       "لوسيا مكرديجيان"
     ],
-    "summary": "يسمّيها قيد حلب المؤرّخ سنة ١٩٣١ ويذكر فيه والدها.",
+    "summary": "يسمّيها سجلّ حلب ويذكر والدها، ويقيّد استمرار رعايتها في ٢١ كانون الثاني ١٩٣١.",
     "relation": "يدوّن السجلّ خبر انفصالها عن أمّها بدير الزور، ويظلّ اسم الأمّ موضوع متابعة.",
     "refs": [
       "agmi-loucia-meguerditchian-aleppo-intake-1931",
@@ -2856,6 +2856,536 @@
     "roles": [],
     "links": [],
     "period": "modern",
+    "type": "شخص"
+  },
+  {
+    "id": "mahmud-umar-mashouh",
+    "name": "محمود بن عمر مشوّح",
+    "aliases": [
+      "محمود مشوح",
+      "محمود عمر المشوّح"
+    ],
+    "summary": "تربط ترجمته تعلّمه بالميادين بوالده عمر وتذكر تولّيه الإفتاء.",
+    "relation": "تذكر رواية أخرى قدوم جدّه محمّد شريف من عانة.",
+    "refs": [
+      "midad-mahmud-umar-mashouh-father",
+      "tagepedia-mahmud-mashouh-family-ana-mayadin"
+    ],
+    "places": [
+      "deir",
+      "mayadin"
+    ],
+    "articles": [
+      "deir-mayadin-mahmud-mashouh-umar-and-ana-grandfather"
+    ],
+    "events": [
+      "mahmud-mashouh-mufti-1945"
+    ],
+    "roles": [],
+    "links": [],
+    "period": "modern",
+    "type": "شخص"
+  },
+  {
+    "id": "abd-alwahhab-rawi",
+    "name": "عبد الوهاب الراوي",
+    "aliases": [
+      "الشيخ عبد الوهاب الراوي"
+    ],
+    "summary": "يتّصل في ترجمته بتاريخ تكيّة الراوي وتجديدها سنة ١٩٥٢.",
+    "relation": "تسمّي الترجمة أحمد الراوي الكبير والدًا له.",
+    "refs": [
+      "baz-abd-alwahhab-rawi-father-takiyya",
+      "khafaji-ali-fattouri-rawi"
+    ],
+    "places": [
+      "deir",
+      "rawi-takiyya-place"
+    ],
+    "articles": [
+      "deir-abd-alwahhab-rawi-ahmad-father-1942"
+    ],
+    "events": [
+      "rawi-abd-alwahhab-renewal-1952"
+    ],
+    "roles": [],
+    "links": [],
+    "period": "modern",
+    "type": "شخص"
+  },
+  {
+    "id": "ahmad-abdulghafur-rawi-poet",
+    "name": "أحمد بن عبد الغفور الراوي",
+    "aliases": [
+      "أحمد الراوي",
+      "أحمد عبدالغفور الراوي"
+    ],
+    "summary": "شاعر من الميادين تذكر ترجمته تعلّمه على والده وعمله في الإذاعة.",
+    "relation": "توجد إشارتان إلى جهد ابنَيه في كتابة اللمحة وقراءة رثاء له.",
+    "refs": [
+      "babetin-ahmad-abdulghafur-rawi-family",
+      "furat-ahmad-alrawi-literary-meeting"
+    ],
+    "places": [
+      "deir",
+      "mayadin"
+    ],
+    "articles": [
+      "deir-ahmad-abdulghafur-rawi-family-poetry-record"
+    ],
+    "events": [],
+    "roles": [],
+    "links": [],
+    "period": "modern",
+    "type": "شخص"
+  },
+  {
+    "id": "abd-alqadir-huwaysh-name",
+    "name": "عبد القادر بن محمّد ملّا حويش",
+    "aliases": [
+      "عبد القادر ملا حويش",
+      "عبد القادر ملّا حويش العاني"
+    ],
+    "summary": "قاضٍ ومفسّر تتبّع فضل عبّاس رسم اسمه وروايةً نقلها عن ابنه.",
+    "relation": "تعنى الدّراسة بتسمية الأب والجدّ وذكر اللقب في قيد دير الزور.",
+    "refs": [
+      "fadl-abbas-mulla-huwaysh-studies",
+      "abbas-huwaysh-sharia-register-citation-1924"
+    ],
+    "places": [
+      "deir"
+    ],
+    "articles": [
+      "deir-mulla-huwaysh-muhammad-mahmud-name-and-kunya",
+      "mulla-huwaysh-court-and-teaching"
+    ],
+    "events": [],
+    "roles": [],
+    "links": [],
+    "period": "modern",
+    "type": "شخص"
+  },
+  {
+    "id": "ubaida-banki-calligraphy",
+    "name": "عبيدة البنكي",
+    "aliases": [
+      "عبيدة البنكي الخطّاط"
+    ],
+    "summary": "يروي الخطّاط أثر والده ومدرسة الريف ومكتبة البيت في تعلّم الخطّ.",
+    "relation": "تذكر المقابلة أحمد العاني بصفة معلّم قدّم إليه توجيهات.",
+    "refs": [
+      "eqtsad-ubaida-banki-deir-teacher-father"
+    ],
+    "places": [
+      "deir"
+    ],
+    "articles": [
+      "deir-ubaida-banki-primary-learning-father-books"
+    ],
+    "events": [],
+    "roles": [],
+    "links": [],
+    "period": "recent",
+    "type": "شخص"
+  },
+  {
+    "id": "khallouf-elasmar-attar",
+    "name": "خلوف الأسمر",
+    "aliases": [
+      "خلوف أسمر العيسى",
+      "خلوف العطّار"
+    ],
+    "summary": "تاجر عطارة ديريّ نسبت رواية من الأسرة دكّانه إلى شارع ستّة إلّا ربع.",
+    "relation": "تذكر الشهادة أسمر العيسى أباه وعطوان أخاه في خبر التسمية.",
+    "refs": [
+      "eqtsad-khallouf-alasmar-story-store"
+    ],
+    "places": [
+      "deir",
+      "sitt-illa-rub-street"
+    ],
+    "articles": [
+      "deir-khallouf-alasmar-name-and-apothecary-testimony"
+    ],
+    "events": [],
+    "roles": [],
+    "links": [],
+    "period": "modern",
+    "type": "شخص"
+  },
+  {
+    "id": "muhyi-alabbasi-abu-tawfiq",
+    "name": "محيي الدين العبّاسيّ",
+    "aliases": [
+      "أبو توفيق",
+      "محيى العباسي"
+    ],
+    "summary": "يقرن الخفاجي الكنية باسم محيي الدين في رواية ممارسته المهنة بالدير.",
+    "relation": "يظهر توفيق في الترجمة بوصفه ابنه ومن تلقّى العمل عنه.",
+    "refs": [
+      "khafaji-muhyi-abbasi-abu-tawfiq-kin"
+    ],
+    "places": [
+      "deir"
+    ],
+    "articles": [
+      "deir-abu-tawfiq-abbasi-name-occupational-inheritance"
+    ],
+    "events": [],
+    "roles": [],
+    "links": [],
+    "period": "modern",
+    "type": "شخص"
+  },
+  {
+    "id": "arousiag-benlian-kitabjian",
+    "name": "أروسياغ بنليان",
+    "aliases": [
+      "أروسياغ كتابجيان",
+      "Arousiag Benlyan"
+    ],
+    "summary": "تظهر في الألبوم باسمها قبل الزواج وبعده مع أفراد أسرتها.",
+    "relation": "تربط شروح المجموعة أروسياغ بكريكور وبآرتين وهرانوش وآرام.",
+    "refs": [
+      "houshamadyan-kitabjian-family-1909-and-1925",
+      "houshamadyan-kayseri-silversmiths-kitabjian-kin"
+    ],
+    "places": [
+      "deir",
+      "kayseri-kitabjian-origin",
+      "aleppo-city"
+    ],
+    "articles": [
+      "deir-kitabjian-benlian-arousiag-mother-family-portrait",
+      "deir-kitabjian-two-artins-aleppo-postdeportation-photo"
+    ],
+    "events": [],
+    "roles": [],
+    "links": [],
+    "period": "ottoman",
+    "type": "شخص"
+  },
+  {
+    "id": "krikor-kitabjian-name-deed",
+    "name": "كريكور كتابجيان",
+    "aliases": [
+      "Karkur Kitabjioghlu",
+      "Krikor Kitabjian"
+    ],
+    "summary": "صائغ تظهر له صيغة اسم خاصة في قيد دار قيصريّة.",
+    "relation": "يسمّيه آرتين أبًا له في رواية عملهما في دير الزور.",
+    "refs": [
+      "houshamadyan-kitabjian-family-1909-and-1925",
+      "houshamadyan-kayseri-silversmiths-kitabjian-kin",
+      "houshamadyan-kitabjian-ucla-interview-deir-pages"
+    ],
+    "places": [
+      "deir",
+      "kayseri-kitabjian-origin"
+    ],
+    "articles": [
+      "deir-krikor-karkur-kitabjioghlu-property-name",
+      "deir-kitabjian-benlian-arousiag-mother-family-portrait",
+      "deir-kitabjian-two-artins-aleppo-postdeportation-photo",
+      "deir-artin-kitabjian-and-father-krikor"
+    ],
+    "events": [],
+    "roles": [],
+    "links": [],
+    "period": "modern",
+    "type": "شخص"
+  },
+  {
+    "id": "araksi-djebedjian-history",
+    "name": "آراكسي دجيبدجيان",
+    "aliases": [
+      "Araxia Jebejian",
+      "Araksi Djebedjian",
+      "آراكسيا جيبيجيان"
+    ],
+    "summary": "معلّمة من عينتاب يرد اسمها في بطاقة بريديّة أرسلت سنة ١٩١٩.",
+    "relation": "تربط الرواية وفاتها بالدير وإحياء اسمها بتسمية ابنة أخيها في حلب.",
+    "refs": [
+      "houshamadyan-deyirmendjian-djebedjian-naming-record",
+      "agmi-araxia-jebejian-deir-profile"
+    ],
+    "places": [
+      "deir",
+      "ayntab-kinship-photos",
+      "aleppo-city"
+    ],
+    "articles": [
+      "deir-djebedjian-names-transmitted-after-deir"
+    ],
+    "events": [
+      "araksi-photo-postcard-mailed-1919"
+    ],
+    "roles": [],
+    "links": [],
+    "period": "ottoman",
+    "type": "شخص"
+  },
+  {
+    "id": "mary-kyurdjian-family-record",
+    "name": "ماري كيورديجيان",
+    "aliases": [
+      "Mary Kyurdjian"
+    ],
+    "summary": "تعرفها المجموعة أختًا لبياتريس في صور أسريّة من عينتاب.",
+    "relation": "تورد الرواية خبرها في دير الزور مع ابنتيها.",
+    "refs": [
+      "houshamadyan-abadjian-arslanian-kyurdjian-portraits"
+    ],
+    "places": [
+      "deir",
+      "ayntab-kinship-photos"
+    ],
+    "articles": [
+      "deir-mary-kyurdjian-and-beatrice-arslanian-portraits"
+    ],
+    "events": [],
+    "roles": [],
+    "links": [],
+    "period": "ottoman",
+    "type": "شخص"
+  },
+  {
+    "id": "rosa-masoumian-kaboulian",
+    "name": "روزا ماسوميان",
+    "aliases": [
+      "Rosa Masoumian",
+      "روزا قبوليان"
+    ],
+    "summary": "تُعرّف صورة عربكير روزا زوجةً لكيغام قبوليان.",
+    "relation": "تنسب الرواية إليها حفظ حزام ألماس بعد انتقاله عبر المصاهرة.",
+    "refs": [
+      "houshamadyan-rosa-masoumian-kaboulian-belt"
+    ],
+    "places": [
+      "deir",
+      "arapgir-kaboulian-wedding"
+    ],
+    "articles": [
+      "deir-rosa-masoumian-almas-engraved-belt"
+    ],
+    "events": [
+      "masoumian-kaboulian-wedding-c1910"
+    ],
+    "roles": [],
+    "links": [],
+    "period": "ottoman",
+    "type": "شخص"
+  },
+  {
+    "id": "wadha-hujaylan-deir",
+    "name": "وضحى الحجيلان",
+    "aliases": [
+      "والدة جميل الحجيلان"
+    ],
+    "summary": "يربط عرض السيرة وضحى بإدارة شؤون الأسرة واسترداد الإسطبل في الدير.",
+    "relation": "تسمّيها الرواية زوجة إبراهيم وأم جميل.",
+    "refs": [
+      "arabicmagazine-jamil-hujaylan-deir-family",
+      "aljazirah-alhomaid-wadha-hujaylan-stable"
+    ],
+    "places": [
+      "deir"
+    ],
+    "articles": [
+      "deir-wadha-hujaylan-horse-stable-recovery",
+      "deir-jamil-hujaylan-family-memory-and-birth-record"
+    ],
+    "events": [],
+    "roles": [],
+    "links": [],
+    "period": "modern",
+    "type": "شخص"
+  },
+  {
+    "id": "abd-aljabbar-rahbi-poet",
+    "name": "عبد الجبّار الرحبيّ",
+    "aliases": [
+      "عبد الجبار الرحبي"
+    ],
+    "summary": "شاعر من الميادين تصف ترجمته تعلّمه على أبيه وعلى شيوخ من الدير ودمشق.",
+    "relation": "تسمّي الترجمة جعفر الصادق أبًا ومعلّمًا.",
+    "refs": [
+      "odabasham-abd-aljabbar-rahbi-father-teaching",
+      "bnabar-jafar-sadiq-ways-rahbi-account"
+    ],
+    "places": [
+      "deir",
+      "mayadin",
+      "damascus-city"
+    ],
+    "articles": [
+      "deir-rahbi-three-generations-mayadin-teaching"
+    ],
+    "events": [],
+    "roles": [],
+    "links": [],
+    "period": "modern",
+    "type": "شخص"
+  },
+  {
+    "id": "abd-alkarim-farhan-fayyad",
+    "name": "عبد الكريم الفرحان الفيّاض",
+    "aliases": [
+      "عبد الكريم فرحان الفياض"
+    ],
+    "summary": "يُفهرس باسمه في جدول المجلس لعام ١٩٦١ تحت دير الزور.",
+    "relation": "تبحث الدراسة عن سند مستقلّ للصلة بالاسم المذكور في أبناء فرحان.",
+    "refs": [
+      "syrmh-parliament-1961-abd-alkarim-farhan",
+      "syrmh-deir-farhan-abuhaf-kunya-family"
+    ],
+    "places": [
+      "deir"
+    ],
+    "articles": [
+      "deir-abd-alkarim-farhan-parliament-name-1961"
+    ],
+    "events": [
+      "fayyad-abd-alkarim-parliament-1961"
+    ],
+    "roles": [],
+    "links": [],
+    "period": "modern",
+    "type": "شخص"
+  },
+  {
+    "id": "muhammad-nafi-shami-deir",
+    "name": "محمّد نافع بن عبد الكريم شامي",
+    "aliases": [
+      "محمّد نافع شامي",
+      "محمد نافع الشامي"
+    ],
+    "summary": "تورد الترجمة إقامته في دير الزور مع أبيه واستكماله الدراسة الإعداديّة فيها.",
+    "relation": "تُسند الترجمة العلميّة موادّ دراسيّة تلقّاها على أبيه عبد الكريم.",
+    "refs": [
+      "syrmh-muhammad-nafi-shami-father-and-deir",
+      "islamsyria-muhammad-nafi-shami-learning-with-father"
+    ],
+    "places": [
+      "deir"
+    ],
+    "articles": [
+      "deir-muhammad-nafi-abdalkarim-shami-father-lessons"
+    ],
+    "events": [
+      "shami-return-1925"
+    ],
+    "roles": [],
+    "links": [],
+    "period": "modern",
+    "type": "شخص"
+  },
+  {
+    "id": "abdullah-garabed-hatla",
+    "name": "عبدالله المعروف بكارابيد",
+    "aliases": [
+      "Garabed",
+      "كارابيد",
+      "عبدالله في حطلة"
+    ],
+    "summary": "يظهر في صور كونتس من حطلة قرب دير الزور سنة ١٩٨٥.",
+    "relation": "تَجمع الرواية النقديّة للصور بين اسمه الأوّل واسمه المتداول وقت تصويره.",
+    "refs": [
+      "houshamadyan-kunz-hatla-portraits-and-families-1985"
+    ],
+    "places": [
+      "deir",
+      "hatla-ocha"
+    ],
+    "articles": [
+      "deir-hatla-abdullah-garabed-kunz-may1985"
+    ],
+    "events": [
+      "hatla-kunz-abdullah-1985-05-05"
+    ],
+    "roles": [],
+    "links": [],
+    "period": "modern",
+    "type": "شخص"
+  },
+  {
+    "id": "srpouhi-papazian-hatla",
+    "name": "سربوهي بابازيان",
+    "aliases": [
+      "Srpouhi Papazian"
+    ],
+    "summary": "تظهر في صور حطلة التي التقطها كونتس، ويذكر الشرح منشأها في رودوستو.",
+    "relation": "يرجّح وصف إحدى الصور مصاهرةً تحتاج إلى تعيين الطرفين.",
+    "refs": [
+      "houshamadyan-kunz-hatla-portraits-and-families-1985"
+    ],
+    "places": [
+      "deir",
+      "hatla-ocha",
+      "rodosto-papazian"
+    ],
+    "articles": [
+      "deir-hatla-srpouhi-papazian-family-photo-hypothesis"
+    ],
+    "events": [],
+    "roles": [],
+    "links": [],
+    "period": "modern",
+    "type": "شخص"
+  },
+  {
+    "id": "mansoura-madigian-aleppo",
+    "name": "منصورة يوسُف ماديجيان",
+    "aliases": [
+      "Mansoura Yaussouf Madigian",
+      "Mansoura Mardigian"
+    ],
+    "summary": "تربط إفادة حلب بين ماردين والدير، وتذكر انتقالها مع طفلَيها.",
+    "relation": "تُحفظ صفة خروجها من الرعاية سنة ١٩٢٤ وتُدرس الأسماء في شرح الصور.",
+    "refs": [
+      "agmc-mansoura-madigian-aleppo-as08",
+      "agmi-loucia-meguerditchian-aleppo-intake-1931"
+    ],
+    "places": [
+      "deir",
+      "aleppo-city",
+      "mardin-city"
+    ],
+    "articles": [
+      "deir-mansoura-madigian-and-amsih-aleppo-as08"
+    ],
+    "events": [
+      "mansoura-madigian-leaves-care-1924"
+    ],
+    "roles": [],
+    "links": [],
+    "period": "modern",
+    "type": "شخص"
+  },
+  {
+    "id": "aram-santur-busayrah",
+    "name": "آرام بن سانتور",
+    "aliases": [
+      "Santur Oğlu Aram",
+      "سانتور أوغلو آرام"
+    ],
+    "summary": "اسم يَرِد في دراسة تستشهد بلقاء أوديان في البصيرة.",
+    "relation": "تشرح الدراسة دلالة البنوّة في الاسم وتضع أصل آرام في حاجين.",
+    "refs": [
+      "hofmann-ijags-2019-santur-oglu-aram-busayrah",
+      "gomidas-odian-deir-exile-return-edition-2009"
+    ],
+    "places": [
+      "deir",
+      "busayrah"
+    ],
+    "articles": [
+      "deir-busayrah-aram-son-of-santur-in-odian"
+    ],
+    "events": [],
+    "roles": [],
+    "links": [],
+    "period": "ottoman",
     "type": "شخص"
   }
 ]

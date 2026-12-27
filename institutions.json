@@ -1700,5 +1700,59 @@
     "docs": [
       "greifswald-catalogue-aida-azawi-thesis-1971"
     ]
+  },
+  {
+    "id": "agmi-aleppo-rescue-home-records",
+    "title": "بيت الاستقبال في حلب",
+    "type": "مؤسّسة إغاثة تاريخيّة",
+    "summary": "توثّق السجلّات المنشورة في معرض المعهد مراحل الاستقبال وملاحظات الرعاية والخروج، وترد فيها أسماء أشخاص ارتبطت رواياتهم بدير الزور.",
+    "places": [
+      "aleppo-city",
+      "deir"
+    ],
+    "articles": [
+      "deir-mansoura-madigian-and-amsih-aleppo-as08",
+      "deir-loucia-kevork-intake-record-maternal-link",
+      "deir-chouchan-kharpout-aleppo-intake-june1927"
+    ],
+    "people": [
+      "mansoura-madigian-aleppo",
+      "loucia-kevork-meguerditchian"
+    ],
+    "events": [
+      "mansoura-madigian-leaves-care-1924",
+      "loucia-aleppo-intake-1931"
+    ],
+    "docs": [
+      "agmi-loucia-meguerditchian-aleppo-intake-1931",
+      "agmc-mansoura-madigian-aleppo-as08",
+      "agmc-loucia-intake-research-2026"
+    ]
+  },
+  {
+    "id": "agmc-aleppo-rescue-records",
+    "title": "متحف الإبادة الأرمنيّة في كندا",
+    "type": "مؤسّسة بحثيّة ومتحف",
+    "summary": "ينشر المتحف قراءاتٍ فهرسيّة لسجلّ حلب، ويعرض مسار منصورة ولوسيا والمواضع المتصلة بدير الزور.",
+    "places": [
+      "aleppo-city",
+      "deir",
+      "mardin-city"
+    ],
+    "articles": [
+      "deir-mansoura-madigian-and-amsih-aleppo-as08",
+      "deir-loucia-kevork-intake-record-maternal-link"
+    ],
+    "people": [
+      "mansoura-madigian-aleppo",
+      "loucia-kevork-meguerditchian"
+    ],
+    "events": [
+      "mansoura-madigian-leaves-care-1924"
+    ],
+    "docs": [
+      "agmc-mansoura-madigian-aleppo-as08",
+      "agmc-loucia-intake-research-2026"
+    ]
   }
 ]

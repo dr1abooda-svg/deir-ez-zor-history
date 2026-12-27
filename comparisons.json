@@ -1645,9 +1645,9 @@
     },
     "right": {
       "source": "agmc-loucia-intake-research-2026",
-      "finding": "يعرض قيد AS-09 في قراءة بحثيّة للسجلّ."
+      "finding": "تضبط قراءة AS-09 معنى ٢١ كانون الثاني ١٩٣١ بوصفه تاريخ متابعة الرعاية."
     },
-    "synthesis": "يتتبّع المقال موضع العلاقة في السجلّ ويُبقي البحث عن اسم الأمّ مفتوحًا.",
+    "synthesis": "يحفظ التحقيق متن خبر الأمّ وملاحظة المتابعة في موضعَيهما من السجلّ، ويطلب معرفة تاريخ الدخول واسم الأمّ.",
     "followup": "deir-loucia-intake-maternal-name-file"
   },
   {
@@ -1754,5 +1754,140 @@
     },
     "synthesis": "يظلّ تأريخ السيرة والمرثيّة محتاجًا إلى أصل مؤرّخ.",
     "followup": "deir-khirmah-ritha-first-attestation"
+  },
+  {
+    "id": "mansoura-as08-original-and-kinship-reading",
+    "title": "منصورة في صورة القيد وبطاقة AS-08",
+    "question": "ما الذي يثبته القيد عن زمن الرعاية واسم الابن؟",
+    "left": {
+      "source": "agmi-loucia-meguerditchian-aleppo-intake-1931",
+      "finding": "تعرض الصفحة القيد الأول لمنصورة وشرح صورةٍ ينسب إليها أمسيح."
+    },
+    "right": {
+      "source": "agmc-mansoura-madigian-aleppo-as08",
+      "finding": "تضبط البطاقة يوم انتهاء الرعاية وتراجع صيغة اللقب."
+    },
+    "synthesis": "يُحفظ موضع قول القرابة وموضع تأريخ الخروج. اسم الابنة موضوع متابعة.",
+    "followup": "deir-mansoura-as08-family-file"
+  },
+  {
+    "id": "kitabjian-license-vs-wedding-image-1925",
+    "title": "رخصة ١٦ أيلول وصورة ٢١ أيلول",
+    "question": "أيّ تاريخ يضعه كل شاهد؟",
+    "left": {
+      "source": "houshamadyan-kitabdjian-matosian-marriage-licence",
+      "finding": "الرخصة مؤرّخة في حلب بالسادس عشر من أيلول ١٩٢٥."
+    },
+    "right": {
+      "source": "houshamadyan-kitabjian-family-1909-and-1925",
+      "finding": "يؤرّخ شرح صورة الزواج بالحادي والعشرين من أيلول."
+    },
+    "synthesis": "تستقلّ دلالة تاريخ إصدار الرخصة عن تاريخ الصورة الموصوفة، ويُطلب يوم المراسم من دفترها.",
+    "followup": "deir-matosian-wedding-portrait-and-rite-date"
+  },
+  {
+    "id": "araksi-photo-and-museum-name",
+    "title": "آراكسي في بطاقة الأسرة وترجمة المتحف",
+    "question": "أين يرد اسم آراكسي وكيف رُبط بالدير؟",
+    "left": {
+      "source": "houshamadyan-deyirmendjian-djebedjian-naming-record",
+      "finding": "تجمع المجموعة بطاقة آراكسي وأسماء قرابتها وسنة الإرسال."
+    },
+    "right": {
+      "source": "agmi-araxia-jebejian-deir-profile",
+      "finding": "تسمّي الترجمة المؤسّسيّة آراكسيا وتذكر التهجير مع الأسرة إلى دير الزور."
+    },
+    "synthesis": "يتّسع البحث بالرسمين، وتُحفظ تسمية الجيل اللاحق بوصفها رواية عائليّة.",
+    "followup": "deir-djebedjian-araksi-yervant-two-generation-records"
+  },
+  {
+    "id": "kitabjian-deed-spelling-and-silver-craft",
+    "title": "سند كريكور ورواية صياغة الأسرة",
+    "question": "ما صيغة اسم الأب في سند الدار، وأين ترد مهنته؟",
+    "left": {
+      "source": "houshamadyan-kitabjian-family-1909-and-1925",
+      "finding": "يقرأ شرح الصورة اسم صاحب الدار Karkur Kitabjioghlu."
+    },
+    "right": {
+      "source": "houshamadyan-kitabjian-ucla-interview-deir-pages",
+      "finding": "تسمّي المقابلة الأب كريكور وتصف عمله مع آرتين في الدير."
+    },
+    "synthesis": "يُقرأ السند في موضع العقار وتُقرأ الحرفة في شهادة الابن، ويُسترجع الاسمان معًا.",
+    "followup": "deir-karkur-kitabjioghlu-deed-full-reading"
+  },
+  {
+    "id": "wadha-stable-in-memoir-readings",
+    "title": "إسطبل الحجيلان في قراءتين للمذكّرات",
+    "question": "كيف تصف القراءتان دور وضحى في استرداد العقار؟",
+    "left": {
+      "source": "arabicmagazine-jamil-hujaylan-deir-family",
+      "finding": "يذكر عرض المسوّدة تواصل وضحى مع المشترين."
+    },
+    "right": {
+      "source": "aljazirah-alhomaid-wadha-hujaylan-stable",
+      "finding": "يعرض نصّ المراجعة سداد الدين واسترداد الإسطبل."
+    },
+    "synthesis": "القراءتان تنقلان من أصل سرديّ واحد، ويُطلب قيد ملكيّة لضبط التاريخ والموضع.",
+    "followup": "deir-wadha-hujaylan-ownership-deed-location"
+  },
+  {
+    "id": "furati-marriage-1919-1921-readings",
+    "title": "سنة الزواج في ترجمتَي الفراتي",
+    "question": "أين يرد اختلاف السنتين في الترجمتين؟",
+    "left": {
+      "source": "souriatna-155-furati-family-and-marriage",
+      "finding": "تؤرّخ المادة الخبر بأواخر ١٩١٩، مع وصف لاسم أمّ الزوجة."
+    },
+    "right": {
+      "source": "bahrain-culture-sdc12-furati-1921-marriage",
+      "finding": "يضع عرض المسيرة المناسبة في سنة ١٩٢١."
+    },
+    "synthesis": "يُطلب سجلّ يسمّي الزوجة ويؤرّخ العقد.",
+    "followup": "deir-furati-1919-1921-marriage-record"
+  },
+  {
+    "id": "labiba-husband-and-farhan-son-list",
+    "title": "اسم عبد القادر في ترجمة لبيبة وقائمة فرحان",
+    "question": "ما الذي يجتمع بين صيغة اسم الزوج وقائمة أبناء الأبوهف؟",
+    "left": {
+      "source": "kalam-rasas-labiba-2015",
+      "finding": "يسمّي الملفّ عبد القادر فرحان الفيّاض مهندسًا وزوجًا للبيبة."
+    },
+    "right": {
+      "source": "syrmh-deir-farhan-abuhaf-kunya-family",
+      "finding": "تذكر الترجمة عبد القادر ضمن أولاد فرحان."
+    },
+    "synthesis": "يفيد الجمع في طلب قيد زواج يسمّي الزوج وأباه ويعيّن مهنته.",
+    "followup": "deir-labiba-abdulqadir-farhan-marriage-and-parent"
+  },
+  {
+    "id": "ahmad-rawi-son-written-and-memorial",
+    "title": "أبناء أحمد الراوي في فهرس وندوة",
+    "question": "أين يرد إسهام كلّ ابن في حفظ سيرة والده؟",
+    "left": {
+      "source": "babetin-ahmad-abdulghafur-rawi-family",
+      "finding": "يُذكر مخطوط ماجد في مرجع معجميّ."
+    },
+    "right": {
+      "source": "furat-ahmad-alrawi-literary-meeting",
+      "finding": "يسمّي الخبر مصطفى في قراءة قصيدة رثاء."
+    },
+    "synthesis": "تدلّ الإحالتان على مسارين مختلفين في حفظ السيرة، وتبقى معاينة المخطوط قيد البحث.",
+    "followup": "deir-ahmad-alrawi-majed-manuscript"
+  },
+  {
+    "id": "shami-father-posting-and-instruction",
+    "title": "عمل عبد الكريم شامي ودروسه لابنه",
+    "question": "كيف تحدّد الترجمتان وظيفة الأب ودوره المعلّم؟",
+    "left": {
+      "source": "syrmh-muhammad-nafi-shami-father-and-deir",
+      "finding": "تربط القدوم إلى دير الزور بانتقال عمل الأب."
+    },
+    "right": {
+      "source": "islamsyria-muhammad-nafi-shami-learning-with-father",
+      "finding": "تضع دروس المعاملات والفرائض بين ما قرأه الابن على أبيه."
+    },
+    "synthesis": "تُقرأ المهنة من خبر النقل وتُقرأ مادّة التعلّم في الترجمة العلميّة.",
+    "followup": "deir-shami-deir-work-posting-and-lessons"
   }
 ]

@@ -4100,7 +4100,7 @@
   },
   {
     "id": "loucia-aleppo-intake-1931",
-    "title": "تدوين قيد لوسيا في سجلّ حلب",
+    "title": "متابعة رعاية لوسيا في سجلّ حلب",
     "date": "٢١ كانون الثاني ١٩٣١",
     "iso": "1931-01-21",
     "sort": 1931.054794520548,
@@ -4112,7 +4112,7 @@
       "deir"
     ],
     "where": "حلب ودير الزور",
-    "description": "تتضمّن الوثيقة اسم الأب وخبر انفصال لوسيا عن أمّها في دير الزور.",
+    "description": "تصف الملاحظة المؤرّخة في هذا اليوم استمرار رعاية لوسيا. يرد خبر انفصالها عن أمّها في الدير في متن الإفادة.",
     "topic": "قيود الإغاثة",
     "period": "modern",
     "axis": "migration"
@@ -4262,5 +4262,209 @@
     "topic": "النشر",
     "period": "modern",
     "axis": "heritage"
+  },
+  {
+    "id": "mansoura-madigian-leaves-care-1924",
+    "title": "خروج منصورة من الرعاية في حلب",
+    "date": "٢ حزيران ١٩٢٤",
+    "iso": "1924-06-02",
+    "sort": 1924.4180327868853,
+    "precision": "day",
+    "source": "agmc-mansoura-madigian-aleppo-as08",
+    "article": "deir-mansoura-madigian-and-amsih-aleppo-as08",
+    "places": [
+      "aleppo-city",
+      "deir"
+    ],
+    "where": "حلب",
+    "description": "يعيّن تفريغ القيد يوم خروج منصورة إلى ذويها. تذكر الإفادة صلة سابقة بدير الزور.",
+    "topic": "قيود الإغاثة",
+    "period": "modern",
+    "axis": "migration"
+  },
+  {
+    "id": "araksi-photo-postcard-mailed-1919",
+    "title": "إرسال بطاقة تحمل صورة آراكسي",
+    "date": "١٩١٩",
+    "iso": "1919",
+    "sort": 1919,
+    "precision": "year",
+    "source": "houshamadyan-deyirmendjian-djebedjian-naming-record",
+    "article": "deir-djebedjian-names-transmitted-after-deir",
+    "places": [
+      "ayntab-kinship-photos",
+      "deir"
+    ],
+    "where": "عينتاب في بطاقة المجموعة",
+    "description": "تؤرّخ المجموعة إرسال البطاقة إلى نرسيس آغا ديرمندجيان، بعد الخبر الوارد عن آراكسي في دير الزور.",
+    "topic": "صور الأسر",
+    "period": "modern",
+    "axis": "heritage"
+  },
+  {
+    "id": "kitabjian-wedding-photo-1925",
+    "title": "تاريخ صورة زواج آرتين وبياتريس",
+    "date": "٢١ أيلول ١٩٢٥",
+    "iso": "1925-09-21",
+    "sort": 1925.7205479452055,
+    "precision": "day",
+    "source": "houshamadyan-kitabjian-family-1909-and-1925",
+    "article": "deir-kitabjian-matosian-wedding-photo-21-september-1925",
+    "places": [
+      "aleppo-city"
+    ],
+    "where": "حلب",
+    "description": "يضع تعليق هوسهاماديان الصورة بعد خمسة أيّام من تاريخ الرخصة.",
+    "topic": "صور الزواج",
+    "period": "modern",
+    "axis": "heritage"
+  },
+  {
+    "id": "kitabjian-two-artins-group-aleppo-c1920",
+    "title": "صورة فرعَي كتابجيان في حلب",
+    "date": "نحو ١٩١٩–١٩٢٠",
+    "iso": "1919",
+    "sort": 1919,
+    "precision": "range",
+    "source": "houshamadyan-kitabjian-family-1909-and-1925",
+    "article": "deir-kitabjian-two-artins-aleppo-postdeportation-photo",
+    "places": [
+      "aleppo-city",
+      "deir"
+    ],
+    "where": "حلب",
+    "description": "يظهر في ترتيب الصورة رجلان يحملان اسم آرتين بحسب شرح الألبوم.",
+    "topic": "صور الأسر",
+    "period": "modern",
+    "axis": "heritage",
+    "until": 1920
+  },
+  {
+    "id": "kyurdjian-arslanian-wedding-image-1912",
+    "title": "صورة زواج بياتريس كيورديجيان وأرمن أرسلانيان",
+    "date": "١٩١٢",
+    "iso": "1912",
+    "sort": 1912,
+    "precision": "year",
+    "source": "houshamadyan-abadjian-arslanian-kyurdjian-portraits",
+    "article": "deir-mary-kyurdjian-and-beatrice-arslanian-portraits",
+    "places": [
+      "ayntab-kinship-photos"
+    ],
+    "where": "عينتاب",
+    "description": "تسمّي مجموعة أبادجيان طرفي الصورة وتؤرخها بهذه السنة.",
+    "topic": "صور الزواج",
+    "period": "ottoman",
+    "axis": "people"
+  },
+  {
+    "id": "masoumian-kaboulian-wedding-c1910",
+    "title": "صورة زواج روزا وكيغام",
+    "date": "نحو ١٩١٠",
+    "iso": "1910",
+    "sort": 1910,
+    "precision": "approx",
+    "source": "houshamadyan-rosa-masoumian-kaboulian-belt",
+    "article": "deir-rosa-masoumian-almas-engraved-belt",
+    "places": [
+      "arapgir-kaboulian-wedding"
+    ],
+    "where": "عربكير",
+    "description": "تنسب المجموعة الصورة إلى هذه السنة تقريبًا، وتعيّن فيها الزوجين.",
+    "topic": "صور الزواج",
+    "period": "ottoman",
+    "axis": "people"
+  },
+  {
+    "id": "hatla-kunz-abdullah-1985-05-05",
+    "title": "لقاء فولفغانغ كونتس بعبدالله في حطلة",
+    "date": "٥ أيّار ١٩٨٥",
+    "iso": "1985-05-05",
+    "sort": 1985.3397260273973,
+    "precision": "day",
+    "source": "houshamadyan-kunz-hatla-portraits-and-families-1985",
+    "article": "deir-hatla-abdullah-garabed-kunz-may1985",
+    "places": [
+      "hatla-ocha",
+      "deir"
+    ],
+    "where": "حطلة",
+    "description": "تحدّد رواية الرحلة التاريخ، وتقرن شروح الصور عبدالله باسم كارابيد.",
+    "topic": "صور الأسر",
+    "period": "modern",
+    "axis": "people"
+  },
+  {
+    "id": "rawi-abd-alwahhab-renewal-1952",
+    "title": "تجديد تكيّة الراوي على يد عبد الوهاب وفق ترجمته",
+    "date": "١٩٥٢",
+    "iso": "1952",
+    "sort": 1952,
+    "precision": "year",
+    "source": "baz-abd-alwahhab-rawi-father-takiyya",
+    "article": "deir-abd-alwahhab-rawi-ahmad-father-1942",
+    "places": [
+      "rawi-takiyya-place",
+      "deir"
+    ],
+    "where": "تكيّة الراوي",
+    "description": "تعزو الترجمة تجديد التكيّة إلى عبد الوهاب، ابن المؤسّس أحمد.",
+    "topic": "المؤسّسات الدينيّة",
+    "period": "modern",
+    "axis": "institutions"
+  },
+  {
+    "id": "shami-return-1925",
+    "title": "عودة محمّد نافع شامي وأبيه من الدير",
+    "date": "١٩٢٥",
+    "iso": "1925",
+    "sort": 1925,
+    "precision": "year",
+    "source": "syrmh-muhammad-nafi-shami-father-and-deir",
+    "article": "deir-muhammad-nafi-abdalkarim-shami-father-lessons",
+    "places": [
+      "deir"
+    ],
+    "where": "دير الزور وإدلب",
+    "description": "تؤرّخ الترجمة العودة وتسبقها إقامة مرتبطة بعمل الوالد.",
+    "topic": "مسارات الأسر",
+    "period": "modern",
+    "axis": "people"
+  },
+  {
+    "id": "fayyad-abd-alkarim-parliament-1961",
+    "title": "قيد عبد الكريم الفرحان الفيّاض في جدول المجلس",
+    "date": "١٩٦١",
+    "iso": "1961",
+    "sort": 1961,
+    "precision": "year",
+    "source": "syrmh-parliament-1961-abd-alkarim-farhan",
+    "article": "deir-abd-alkarim-farhan-parliament-name-1961",
+    "places": [
+      "deir"
+    ],
+    "where": "دير الزور",
+    "description": "يظهر الاسم في الصفّ ٨٨ ضمن قيد ممثّلي دير الزور في جدول المجلس.",
+    "topic": "المؤسّسات التمثيليّة",
+    "period": "modern",
+    "axis": "institutions"
+  },
+  {
+    "id": "mahmud-mashouh-mufti-1945",
+    "title": "تولّي محمود مشوّح الإفتاء وفق ترجمته",
+    "date": "١٩٤٥",
+    "iso": "1945",
+    "sort": 1945,
+    "precision": "year",
+    "source": "midad-mahmud-umar-mashouh-father",
+    "article": "deir-mayadin-mahmud-mashouh-umar-and-ana-grandfather",
+    "places": [
+      "mayadin"
+    ],
+    "where": "الميادين",
+    "description": "تربط الترجمة وفاة عمر بتولّي ابنه محمود المنصب في هذه السنة.",
+    "topic": "الإفتاء",
+    "period": "modern",
+    "axis": "institutions"
   }
 ]

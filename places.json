@@ -526,7 +526,32 @@
       "deir-saleha-mahyiddin-and-saleem-family-education",
       "deir-fatima-saleem-bakr-family-three-generations",
       "deir-hadbaa-sabbagh-sister-name-form",
-      "deir-tawfiq-sawaf-two-family-indexes-1935"
+      "deir-tawfiq-sawaf-two-family-indexes-1935",
+      "deir-mayadin-mahmud-mashouh-umar-and-ana-grandfather",
+      "deir-abd-alwahhab-rawi-ahmad-father-1942",
+      "deir-ahmad-abdulghafur-rawi-family-poetry-record",
+      "deir-mulla-huwaysh-muhammad-mahmud-name-and-kunya",
+      "deir-ubaida-banki-primary-learning-father-books",
+      "deir-khallouf-alasmar-name-and-apothecary-testimony",
+      "deir-abu-tawfiq-abbasi-name-occupational-inheritance",
+      "deir-kitabjian-two-artins-aleppo-postdeportation-photo",
+      "deir-kitabjian-benlian-arousiag-mother-family-portrait",
+      "deir-djebedjian-names-transmitted-after-deir",
+      "deir-mary-kyurdjian-and-beatrice-arslanian-portraits",
+      "deir-rosa-masoumian-almas-engraved-belt",
+      "deir-wadha-hujaylan-horse-stable-recovery",
+      "deir-jamil-hujaylan-family-memory-and-birth-record",
+      "deir-rahbi-three-generations-mayadin-teaching",
+      "deir-furati-marriage-date-and-wife-reference",
+      "deir-labiba-dakhil-abdulqadir-farhan-two-kin-records",
+      "deir-abd-alkarim-farhan-parliament-name-1961",
+      "deir-muhammad-nafi-abdalkarim-shami-father-lessons",
+      "deir-hatla-abdullah-garabed-kunz-may1985",
+      "deir-hatla-srpouhi-papazian-family-photo-hypothesis",
+      "deir-mansoura-madigian-and-amsih-aleppo-as08",
+      "deir-busayrah-aram-son-of-santur-in-odian",
+      "deir-krikor-karkur-kitabjioghlu-property-name",
+      "deir-kitabjian-matosian-wedding-photo-21-september-1925"
     ],
     "questions": [
       "identify-crossings",
@@ -792,7 +817,27 @@
       "deir-saleha-bakr-teaching-and-family-acts",
       "deir-fatima-bakr-and-khaled-rashid-family-record",
       "deir-hadbaa-sabbagh-hedbeh-name-proof",
-      "deir-tawfiq-sawaf-deir-education-appointment-1935"
+      "deir-tawfiq-sawaf-deir-education-appointment-1935",
+      "deir-rawi-decree-1942-son-of-ahmad",
+      "deir-ahmad-alrawi-majed-manuscript",
+      "deir-huwaysh-title-genealogy-and-court-register",
+      "deir-ubaida-banki-rural-school-register",
+      "deir-khallouf-alasmar-name-shop-record",
+      "deir-abbasi-muhyi-abu-tawfiq-dated-register",
+      "deir-benlian-arousiag-kitabjian-house-photo-date",
+      "deir-djebedjian-araksi-yervant-two-generation-records",
+      "deir-kyurdjian-mary-daughters-identification",
+      "deir-rosa-masoumian-belt-provenance",
+      "deir-wadha-hujaylan-ownership-deed-location",
+      "deir-jamil-hujaylan-birth-and-id-record",
+      "deir-furati-1919-1921-marriage-record",
+      "deir-labiba-abdulqadir-farhan-marriage-and-parent",
+      "deir-farhan-abdalkarim-seat-official-register",
+      "deir-shami-deir-work-posting-and-lessons",
+      "deir-hatla-garabed-abdullah-recorded-names",
+      "deir-mansoura-as08-family-file",
+      "deir-aram-son-of-santur-odian-name-variants",
+      "deir-karkur-kitabjioghlu-deed-full-reading"
     ],
     "area": "city",
     "lat": 35.33117867,
@@ -903,7 +948,8 @@
       "deir-birecik-khan-and-market-name",
       "deir-covered-market-hamza-bridal-fabrics",
       "deir-maysat-street-municipal-works-2022",
-      "deir-arif-aliwi-abu-ahmad-and-umm-arif"
+      "deir-arif-aliwi-abu-ahmad-and-umm-arif",
+      "deir-khallouf-alasmar-name-and-apothecary-testimony"
     ],
     "questions": [
       "market-trades",
@@ -992,14 +1038,16 @@
       "zor-water-and-administrative-plans-1892",
       "furat-three-qadas-table-1932",
       "deir-hamidiyya-post-offices-damage-survey-jan-2026",
-      "deir-reach-shelter-documents-six-subdistricts-2018"
+      "deir-reach-shelter-documents-six-subdistricts-2018",
+      "deir-busayrah-aram-son-of-santur-in-odian"
     ],
     "questions": [
       "bank-toponym",
       "deir-photo-glass-plates-lot-294",
       "deir-busayrah-nursing-first-enrollment",
       "hilal-zor-folio-and-names",
-      "khabur-villages-omer-pasha-lists"
+      "khabur-villages-omer-pasha-lists",
+      "deir-aram-son-of-santur-odian-name-variants"
     ],
     "area": "near"
   },
@@ -2038,7 +2086,11 @@
       "deir-baedeker-route53-travel-stages-1906",
       "deir-bell-wali-ibn-nijris-interview-march1909",
       "deir-2004-census-person-household-catalogue",
-      "deir-1994-2004-district-totals-jica-annex"
+      "deir-1994-2004-district-totals-jica-annex",
+      "deir-mayadin-mahmud-mashouh-umar-and-ana-grandfather",
+      "deir-ahmad-abdulghafur-rawi-family-poetry-record",
+      "deir-rahbi-three-generations-mayadin-teaching",
+      "deir-labiba-dakhil-abdulqadir-farhan-two-kin-records"
     ],
     "questions": [
       "deir-electricity-original-register",
@@ -2059,7 +2111,11 @@
       "deir-2021-immap-canton-boundary-lookup",
       "deir-baedeker-1906-stage-table-crosswalk",
       "deir-wali-ibn-nijris-land-and-name-record",
-      "deir-2026-ddd-followup-intents"
+      "deir-2026-ddd-followup-intents",
+      "deir-mashouh-ana-mayadin-kin-doc",
+      "deir-ahmad-alrawi-majed-manuscript",
+      "deir-rahbi-father-and-son-ijaza-line",
+      "deir-labiba-abdulqadir-farhan-marriage-and-parent"
     ],
     "area": "near",
     "lat": 35.0191,
@@ -2334,12 +2390,14 @@
       "deir-habiyya-and-eid-courtyards",
       "deir-hussein-azawi-azhari-teaching-label",
       "deir-abu-salih-farhan-abuhaf-kin-names",
-      "deir-khirmah-sulaiman-alhamad-qasouda-name"
+      "deir-khirmah-sulaiman-alhamad-qasouda-name",
+      "deir-abd-alwahhab-rawi-ahmad-father-1942"
     ],
     "questions": [
       "deir-rawi-waqf-and-care-records",
       "deir-fattouri-family-records",
-      "deir-azhari-teaching-ijaza"
+      "deir-azhari-teaching-ijaza",
+      "deir-rawi-decree-1942-son-of-ahmad"
     ]
   },
   {
@@ -2691,12 +2749,14 @@
       "deir-boukamal-mardin-families-and-st-john",
       "deir-mardin-rural-migration-in-2023-report",
       "deir-silversmith-founders-local-accounts",
-      "deir-mkrtich-karapetian-mardin-and-sewing"
+      "deir-mkrtich-karapetian-mardin-and-sewing",
+      "deir-mansoura-madigian-and-amsih-aleppo-as08"
     ],
     "questions": [
       "deir-abu-kamal-church-mardin-documents",
       "deir-goldmakers-hizqil-boutros-priority",
-      "deir-karapetian-mardin-camp-names"
+      "deir-karapetian-mardin-camp-names",
+      "deir-mansoura-as08-family-file"
     ]
   },
   {
@@ -3373,7 +3433,9 @@
       "deir-musil-wool-butter-and-river-grain-1912",
       "deir-siham-rashad-aghi-two-generation-profile",
       "deir-haydar-arfi-father-and-editions",
-      "deir-tawfiq-sawaf-two-family-indexes-1935"
+      "deir-tawfiq-sawaf-two-family-indexes-1935",
+      "deir-jamil-hujaylan-family-memory-and-birth-record",
+      "deir-rahbi-three-generations-mayadin-teaching"
     ],
     "questions": [
       "mazen-aani-damascus-nisba-witness",
@@ -3383,7 +3445,8 @@
       "deir-musil-euphrates-freight-registers",
       "deir-siham-aghi-medical-and-parent-records",
       "deir-haydar-arfi-edition-title-pages",
-      "deir-tawfiq-sawaf-deir-education-appointment-1935"
+      "deir-tawfiq-sawaf-deir-education-appointment-1935",
+      "deir-jamil-hujaylan-birth-and-id-record"
     ]
   },
   {
@@ -3506,7 +3569,13 @@
       "deir-kitabdjian-matosian-1925-marriage-licence",
       "deir-loucia-kevork-intake-record-maternal-link",
       "deir-thabet-modleji-name-variants",
-      "deir-aida-azawi-medical-thesis-catalogue"
+      "deir-aida-azawi-medical-thesis-catalogue",
+      "deir-kitabjian-two-artins-aleppo-postdeportation-photo",
+      "deir-kitabjian-benlian-arousiag-mother-family-portrait",
+      "deir-djebedjian-names-transmitted-after-deir",
+      "deir-labiba-dakhil-abdulqadir-farhan-two-kin-records",
+      "deir-mansoura-madigian-and-amsih-aleppo-as08",
+      "deir-kitabjian-matosian-wedding-photo-21-september-1925"
     ],
     "questions": [
       "sawwas-aleppo-deir-arrival-registers",
@@ -3521,7 +3590,11 @@
       "deir-kitabjian-marriage-licence-and-entry",
       "deir-loucia-intake-maternal-name-file",
       "deir-modleji-legal-register-and-author-form",
-      "deir-aida-azawi-greifswald-title-page"
+      "deir-aida-azawi-greifswald-title-page",
+      "deir-kitabjian-two-artins-photograph-reverse",
+      "deir-djebedjian-araksi-yervant-two-generation-records",
+      "deir-mansoura-as08-family-file",
+      "deir-matosian-wedding-portrait-and-rite-date"
     ]
   },
   {
@@ -4454,9 +4527,14 @@
       "ocha-deir-city-reference-atlas-2017"
     ],
     "articles": [
-      "deir-ocha-2017-husainia-city-village"
+      "deir-ocha-2017-husainia-city-village",
+      "deir-hatla-abdullah-garabed-kunz-may1985",
+      "deir-hatla-srpouhi-papazian-family-photo-hypothesis"
     ],
-    "questions": []
+    "questions": [
+      "deir-hatla-garabed-abdullah-recorded-names",
+      "deir-hatla-srpouhi-papazian-relative-of-fabrikatorian"
+    ]
   },
   {
     "id": "boughailia-ocha",
@@ -4641,10 +4719,12 @@
       "deir-hassan-taha-street-urban-link",
       "deir-maysat-street-municipal-works-2022",
       "deir-mazar-alley-water-and-paving-2009-2010",
-      "deir-hassan-taha-arch-outside-old-core"
+      "deir-hassan-taha-arch-outside-old-core",
+      "deir-khallouf-alasmar-name-and-apothecary-testimony"
     ],
     "questions": [
-      "deir-sitt-illa-rub-width-and-maysat-name"
+      "deir-sitt-illa-rub-width-and-maysat-name",
+      "deir-khallouf-alasmar-name-shop-record"
     ]
   },
   {
@@ -5180,11 +5260,16 @@
     ],
     "articles": [
       "deir-artin-kitabjian-and-father-krikor",
-      "deir-anna-doudou-ashekian-aghadjanian-marriage"
+      "deir-anna-doudou-ashekian-aghadjanian-marriage",
+      "deir-kitabjian-two-artins-aleppo-postdeportation-photo",
+      "deir-kitabjian-benlian-arousiag-mother-family-portrait",
+      "deir-krikor-karkur-kitabjioghlu-property-name"
     ],
     "questions": [
       "deir-aghadjanian-ashekian-marriage-original",
-      "deir-kitabjian-goldsmith-dates-deir"
+      "deir-kitabjian-goldsmith-dates-deir",
+      "deir-benlian-arousiag-kitabjian-house-photo-date",
+      "deir-karkur-kitabjioghlu-deed-full-reading"
     ]
   },
   {
@@ -5212,6 +5297,83 @@
     "questions": [
       "deir-lousin-yebraksee-two-names-primary",
       "deir-meguerditchian-kasab-cousins-clinics-records"
+    ]
+  },
+  {
+    "id": "ayntab-kinship-photos",
+    "name": "عينتاب في صور الأسر",
+    "aliases": [
+      "عينتاب",
+      "عنتاب",
+      "Ayntab",
+      "Gaziantep"
+    ],
+    "kind": "مدينة في مسار الأسر المرَقمن",
+    "description": "موضع صور أسرة كيورديجيان ودراسة آراكسي، في مجموعتين تتصل روايتاهما بدير الزور.",
+    "precision": "تعيين وصفيّ من المصدر المسمّى.",
+    "area": "far",
+    "lat": null,
+    "lon": null,
+    "reference": null,
+    "sources": [
+      "houshamadyan-abadjian-arslanian-kyurdjian-portraits",
+      "houshamadyan-deyirmendjian-djebedjian-naming-record"
+    ],
+    "articles": [
+      "deir-mary-kyurdjian-and-beatrice-arslanian-portraits",
+      "deir-djebedjian-names-transmitted-after-deir"
+    ],
+    "questions": [
+      "deir-kyurdjian-mary-daughters-identification"
+    ]
+  },
+  {
+    "id": "arapgir-kaboulian-wedding",
+    "name": "عربكير في بطاقة زواج روزا وكيغام",
+    "aliases": [
+      "عربكير",
+      "Arapgir"
+    ],
+    "kind": "مدينة في ألبوم أسريّ",
+    "description": "تجعل المجموعة عربكير موضع التقاط صورة زواج روزا ماسوميان وكيغام قبوليان نحو سنة ١٩١٠.",
+    "precision": "تعيين وصفيّ من المصدر المسمّى.",
+    "area": "far",
+    "lat": null,
+    "lon": null,
+    "reference": null,
+    "sources": [
+      "houshamadyan-rosa-masoumian-kaboulian-belt"
+    ],
+    "articles": [
+      "deir-rosa-masoumian-almas-engraved-belt"
+    ],
+    "questions": [
+      "deir-rosa-masoumian-belt-provenance"
+    ]
+  },
+  {
+    "id": "rodosto-papazian",
+    "name": "رودوستو في رواية سربوهي بابازيان",
+    "aliases": [
+      "رودوستو",
+      "Tekirdağ",
+      "تِكيرداغ"
+    ],
+    "kind": "مدينة في رواية المنفى",
+    "description": "تربط مجموعة كونتس بين منشأ سربوهي في رودوستو ولقاء المصوّر بها في حطلة.",
+    "precision": "تعيين وصفيّ من المصدر المسمّى.",
+    "area": "far",
+    "lat": null,
+    "lon": null,
+    "reference": null,
+    "sources": [
+      "houshamadyan-kunz-hatla-portraits-and-families-1985"
+    ],
+    "articles": [
+      "deir-hatla-srpouhi-papazian-family-photo-hypothesis"
+    ],
+    "questions": [
+      "deir-hatla-srpouhi-papazian-relative-of-fabrikatorian"
     ]
   }
 ]

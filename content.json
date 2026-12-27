@@ -1,5 +1,5 @@
 {
-  "version": "28.0.2",
+  "version": "29.0.0",
   "periods": [
     {
       "id": "ancient",
@@ -7887,13 +7887,13 @@
     },
     {
       "id": "agmi-loucia-meguerditchian-aleppo-intake-1931",
-      "title": "إفادة لوسيا في سجلّ بيت الاستقبال بحلب",
+      "title": "صورا قيدَي منصورة ولوسيا من سجلّ استقبال حلب",
       "by": "معهد ومتحف الإبادة الأرمنيّة، معرض سجلات الاستقبال",
-      "year": "كانون الثاني 1931 للقيد المنشور",
+      "year": "١٩٢٤ لخروج منصورة، و١٩٣١ لمتابعة لوسيا",
       "type": "صورة سجلّ وتفريغ منشور",
-      "locator": "صورة القيد 2 والملاحظة رقم 2 من صفحة بيت الاستقبال",
+      "locator": "الصورتان الأولى والثانية وحاشيتاهما في صفحة بيت الاستقبال",
       "url": "https://genocide-museum.am/eng/RESCUE_HOME.php",
-      "note": "يوثّق الإفادة عن انفصال الطفلة عن والدتها في دير الزور ويعرض تسلسل المتابعة في حلب."
+      "note": "تعرض الصفحة قيد منصورة وقيد لوسيا مع تفريغ الشاهدَين. تاريخ ٢ حزيران ١٩٢٤ لخروج منصورة من الرعاية، و٢١ كانون الثاني ١٩٣١ لمتابعة رعاية لوسيا."
     },
     {
       "id": "agmc-loucia-intake-research-2026",
@@ -7903,7 +7903,7 @@
       "type": "قراءة فهرسيّة لسجلّ تاريخيّ",
       "locator": "The Unaccounted Armenians، AS-09، خانتا النتيجة والأسئلة المفتوحة",
       "url": "https://armeniangenocidemuseum.ca/the-unaccounted-armenians/research/loucia-kevork-meguerditchian/",
-      "note": "تعيّن البطاقة القيد وتاريخ تلقي الرعاية وتُبقي مصير الأمّ قيد البحث."
+      "note": "تعيّن القراءة القيد AS-09 وتثبت استمرار رعاية لوسيا في ٢١ كانون الثاني ١٩٣١، وتبقي تاريخ الدخول ومصير الأمّ قيد التحقيق."
     },
     {
       "id": "aztag-lousin-yebraksee-deir-reunion-narrative",
@@ -7984,6 +7984,277 @@
       "locator": "ص 12، مدخل توفيق الصوّاف وسنة الانتقال إلى دير الزور",
       "url": "https://www.sawafonline.net/Reports/PeopleDir-By-Name.pdf#page=12",
       "note": "يروي تعيين سنة 1935 بصيغة مدرس، ويورد سنة ميلاديّة مع مقابل هجريّ يحتاج مراجعة."
+    },
+    {
+      "id": "midad-mahmud-umar-mashouh-father",
+      "title": "محمود بن عمر مشوّح وتلقّيه عن والده",
+      "by": "موقع مداد، ترجمة محمود بن عمر مشوّح",
+      "year": "ترجمة منشورة لمتوفّى سنة ٢٠٠٠",
+      "type": "ترجمة علميّة",
+      "locator": "مطلع الترجمة وفقرة تلقّي العلوم ووفاة الأب سنة ١٩٤٥",
+      "url": "https://midad.com/article/203795",
+      "note": "تسمّي الترجمة عمر والدًا لمحمود وتذكر التعلّم عليه ودور الإفتاء في الميادين."
+    },
+    {
+      "id": "tagepedia-mahmud-mashouh-family-ana-mayadin",
+      "title": "أسماء أبي محمود مشوّح وجدّه في رواية من الميادين",
+      "by": "تاجيبيديا، مدخل محمود مشوح",
+      "year": "صفحة موسوعيّة عن القرن العشرين",
+      "type": "ترجمة موسوعيّة",
+      "locator": "التعريف بمحمود بن عمر بن محمّد شريف، وفقرة الانتقال من عانة",
+      "url": "https://www.tagepedia.org/Entry.aspx?id=79236&lang=ar&title=%D9%85%D8%AD%D9%85%D9%88%D8%AF_%D9%85%D8%B4%D9%88%D8%AD",
+      "note": "تسمّي الرواية محمّد شريف جدًّا لمحمود، وتنسب إليه القدوم من عانة إلى الميادين."
+    },
+    {
+      "id": "baz-abd-alwahhab-rawi-father-takiyya",
+      "title": "عبد الوهاب الراوي وأبوه أحمد في تاريخ التكيّة",
+      "by": "مروان مجيد الشيخ عيسى، باز",
+      "year": "٢٠٢٣",
+      "type": "ترجمة محليّة",
+      "locator": "الفقرات التي تسمّي أحمد والده وتذكر مرسوم ١٩٤٢ وتجديد التكيّة",
+      "url": "https://baznews.net/de/41603-2/",
+      "note": "يصل الخبر بين أحمد مؤسّس التكيّة وعبد الوهاب ابنه، ويؤرّخ نشاط المؤسّسة في الجيل التالي."
+    },
+    {
+      "id": "babetin-ahmad-abdulghafur-rawi-family",
+      "title": "أحمد بن عبد الغفور الراوي في معجم البابطين",
+      "by": "معجم البابطين لشعراء العربيّة في القرنين التاسع عشر والعشرين",
+      "year": "مدخل معجميّ رقميّ",
+      "type": "ترجمة معجميّة ومراجعها",
+      "locator": "صدر مدخل رقم ٣٩٧ وحقل مراجع الترجمة",
+      "url": "https://www.almoajam.org/lists/inner/397",
+      "note": "يسمّي المعجم عبد الغفور والدًا لأحمد، ويذكر ماجدًا نجلَه وصاحب لمحة مخطوطة عنه."
+    },
+    {
+      "id": "furat-ahmad-alrawi-literary-meeting",
+      "title": "أحمد الراوي وابنه مصطفى في خبر ملتقى الأدب الفراتيّ",
+      "by": "صحيفة الفرات، مؤسّسة الوحدة",
+      "year": "٢٠٢٢",
+      "type": "خبر ثقافيّ عن ندوة",
+      "locator": "فقرة قراءة قصيدة مصطفى وتقديمه في الملتقى",
+      "url": "https://furat.alwehda.gov.sy/?p=78936",
+      "note": "يسمّي مصطفى أحمد الراوي ابنَ الشاعر في سياق قراءة رثاء له."
+    },
+    {
+      "id": "eqtsad-ubaida-banki-deir-teacher-father",
+      "title": "عبيدة البنكي وموضع تعليم الخطّ في روايته عن أبيه",
+      "by": "موقع اقتصاد، مقابلة مع الخطّاط عبيدة البنكي",
+      "year": "كانون الأوّل ٢٠٢٠",
+      "type": "مقابلة صحفيّة عن مسيرة مهنيّة",
+      "locator": "الفقرتان عن الأب مدير المدرسة ومكتبة البيت وتوجيهات أحمد العاني",
+      "url": "https://www.eqtsad.net/news/article/32310/",
+      "note": "يربط المتحدّث تعلّمه بتشجيع والده المعلّم والمدير، ويذكر أحمد العاني بالاسم في سياق توجيهه إلى الخطّ."
+    },
+    {
+      "id": "eqtsad-khallouf-alasmar-story-store",
+      "title": "خلوف الأسمر وحكاية اسمه في رواية دكّان العطارة",
+      "by": "موقع اقتصاد، شهادة قريب صاحب الدكّان",
+      "year": "٢٠١٩",
+      "type": "خبر صحفيّ يتضمّن شهادة من الأسرة",
+      "locator": "فقرة شهادة جهاد الأسمر عن العمّ وأبيه وأخيه عطوان",
+      "url": "https://www.eqtsad.net/news/article/24813",
+      "note": "تورد الشهادة اسم الأب أسمر العيسى، وتربط اختيار اسم خلوف بذكر شقيقه عطوان."
+    },
+    {
+      "id": "khafaji-muhyi-abbasi-abu-tawfiq-kin",
+      "title": "أبو توفيق العبّاسيّ واسم محيي الدين في رواية المهنة",
+      "by": "غسّان الشيخ الخفاجي، حضارة وتراث دير الزور",
+      "year": "٤ نيسان ٢٠٢٠",
+      "type": "مقال تراثيّ وشواهد من الذاكرة المحليّة",
+      "locator": "فقرة «أبو توفيق» وموضع تسمية الوالد محيي الدين",
+      "url": "https://www.deirez-zor.com/2020/04/04/%D8%A7%D9%84%D9%85%D8%B7%D9%87%D8%B1-%D9%86%D9%88%D9%81%D9%8A%D9%82-%D8%B9%D8%A8%D8%A7%D8%B3%D9%8A-%D8%AF%D9%8A%D8%B1%D8%A7%D9%84%D8%B2%D9%88%D8%B1/",
+      "note": "يذكر الخبر محيي الدين العبّاسيّ بكنية أبي توفيق، ويفسر تداولها عبر سياق عمل الأب والابن."
+    },
+    {
+      "id": "houshamadyan-kayseri-silversmiths-kitabjian-kin",
+      "title": "أسرة كتابجيان في مسح الصاغة في قيصريّة",
+      "by": "هوسهاماديان، قسم الاقتصاد والحرف في سنجق قيصريّة",
+      "year": "٢٠٢٦، مادة مراجعة لحرفة الصياغة وأرشيف الأسرة",
+      "type": "مسح تاريخي مبني على نصوص وصور أسر",
+      "locator": "ترجمة الصائغ كريكور كتابجيان وخبر طفليه هرانوش وآرام",
+      "url": "https://www.houshamadyan.org/mapottomanempire/vilayetankara/sandjak-of-kayseri/economy/trade-silversmiths.html",
+      "note": "يذكر مسار الأسرة باتجاه دير الزور واجتماعها عند الباب، ويعيّن طفلين من فرع كريكور مع موضعَي خبر وفاتهما."
+    },
+    {
+      "id": "houshamadyan-deyirmendjian-djebedjian-naming-record",
+      "title": "مجموعة ديرمندجيان ودجيبدجيان، صور الأسرة وبطاقة آراكسي",
+      "by": "هوسهاماديان، مجموعة ديرمندجيان ودجيبدجيان في لبنان",
+      "year": "نشر المجموعة ٢٠٢٣؛ البطاقة ١٩١٩",
+      "type": "صور أسريّة وبطاقة بريديّة مع قراءة",
+      "locator": "فقرة زواج ديكران وأنيتسا، وبطاقة آراكسي المرسلة سنة ١٩١٩",
+      "url": "https://www.houshamadyan.org/oda/middle-east/deyirmendjian/djebedjian-family-collection-lb.html",
+      "note": "تتضمّن المجموعة صورة آراكسي وتسمّي أفراد أسرتها وتصف إعادة تسمية طفلين باسمَي عمّتهما وعمّهما."
+    },
+    {
+      "id": "agmi-araxia-jebejian-deir-profile",
+      "title": "ترجمة آراكسيا جيبيجيان في معرض الذاكرة",
+      "by": "متحف ومعهد الإبادة الأرمنيّة",
+      "year": "صفحة عرض إلكترونيّة؛ الترجمة تؤرّخ مسيرتها بين ١٨٨٠ و١٩١٦",
+      "type": "ترجمة مؤسّسيّة وصورة",
+      "locator": "البطاقة المعنونة Araxia Jebejian",
+      "url": "https://genocide-museum.am/eng/remember_armenian_genocide1.php",
+      "note": "تذكر تعليم آراكسيا وعملها في عينتاب ومرعش، ودراستها في بريطانيا وقدومها إلى دير الزور مع أسرتها."
+    },
+    {
+      "id": "houshamadyan-abadjian-arslanian-kyurdjian-portraits",
+      "title": "صور أسرتَي كيورديجيان وأرسلانيان في مجموعة أبادجيان",
+      "by": "هوسهاماديان، مجموعة أبادجيان وأرسلانيان في بلجيكا",
+      "year": "صور من نحو ١٩٠٠ و١٩١٢، وموادّ لاحقة",
+      "type": "ألبوم عائلي وشروح للصور",
+      "locator": "صورة زواج بياتريس وأرمن، وصورة الأولاد في عينتاب، وفقرة صور ما بعد العهد العثماني",
+      "url": "https://www.houshamadyan.org/oda/europe/abadjianarslanian-collection-be.html",
+      "note": "تفصّل المجموعة زواج بياتريس وصلتها بأختها ماري، التي يربطها السرد بدير الزور مع ابنتيها."
+    },
+    {
+      "id": "houshamadyan-rosa-masoumian-kaboulian-belt",
+      "title": "حزام ألماس وصورة زواج روزا ماسوميان في مجموعة قبوليان",
+      "by": "هوسهاماديان، مجموعة كارولان نجاريان ضمن مجموعات الولايات المتحدة",
+      "year": "نحو ١٩١٠ لصورة الزواج؛ نقش الحزام يحمل الرقم 98",
+      "type": "أثر ماديّ وصور أسريّة مع وصف",
+      "locator": "تعليق الحزام الفضّي وصورة زواج روزا وكيغام في عربكير",
+      "url": "https://www.houshamadyan.org/oda/americas/miscellaneous-usa.html",
+      "note": "تقرأ المجموعة نقش اسم ألماس، وتشرح انتقال الحزام إلى كنّتها روزا، وتصف طريق روزا إلى بادية دير الزور."
+    },
+    {
+      "id": "fatouh-almarifa-646-ayyash-family-autobiography-excerpt",
+      "title": "نقل عيسى فتّوح عن أسرة عبد القادر عيّاش",
+      "by": "عيسى فتّوح، مجلّة المعرفة، العدد ٦٤٦",
+      "year": "تموز ٢٠١٧",
+      "type": "صورة مقال مطبوع ينقل عن سيرة ذاتيّة",
+      "locator": "ص ١٥٤ المطبوعة، الصفحة السادسة من ملفّ القراءة؛ المقطع الذي يبدأ بعرض مقدّمة «أنا والفرات»",
+      "url": "https://archive.org/download/AbedAlqaderAyyash/AbedAlqader%20Ayyash.pdf#page=6",
+      "note": "ينسب فتّوح إلى مقدّمة كتاب عيّاش ذكر عيّاش الحاج حسين وقمرة بنت عبّود الحسن والدَين للمؤلّف. يُطلب أصل الصفحة المنقول عنها.",
+      "workTitle": "عبد القادر عيّاش الباحث والمؤرّخ ١٩١١–١٩٧٤"
+    },
+    {
+      "id": "arabicmagazine-jamil-hujaylan-deir-family",
+      "title": "طفولة جميل الحجيلان وأسرته في دير الزور",
+      "by": "المجلّة العربيّة، باب أعلام",
+      "year": "مقال يعرض مسوّدة المذكّرات قبل نشرها",
+      "type": "قراءة في مسوّدة سيرة",
+      "locator": "قسم «في دير الزور»، فقرات المولد والأب إبراهيم والأمّ وضحى والجدّة آمنة",
+      "url": "https://www.arabicmagazine.net/arabic/notice_.aspx?Id=38",
+      "note": "يسمّي الأب والأمّ والجدّة، ويروي اختلاف مكان الولادة وموضع القيد وخبر الإسطبل."
+    },
+    {
+      "id": "aljazirah-alhomaid-wadha-hujaylan-stable",
+      "title": "وضحى الحجيلان والإسطبل في قراءة المذكرات المنشورة",
+      "by": "عبد الواحد الحميد، الجزيرة السعوديّة",
+      "year": "٧ شباط ٢٠٢٥",
+      "type": "قراءة منشورة في سيرة ذاتيّة",
+      "locator": "فقرتا وضحى الحجيلان والجدّة آمنة بعد الحديث عن تربية جميل",
+      "url": "https://www.al-jazirah.com/2025/20250207/ar1.htm",
+      "note": "يعرض من المذكّرات دور وضحى في استرداد الإسطبل وذكر آمنة في رواية الطفولة."
+    },
+    {
+      "id": "tantawi-memoirs-vol4-jamil-deir-teacher",
+      "title": "جميل الحجيلان في ذكريات علي الطنطاوي عن تعليم دير الزور",
+      "by": "علي الطنطاوي، ذكريات، الجزء الرابع، نسخة رقميّة",
+      "year": "النشر الورقيّ للجزء الرابع؛ النسخة الرقميّة مستنسخة",
+      "type": "مذكّرات مطبوعة",
+      "locator": "الصفحة ٢٠١ من الملفّ، خبر لقاء جميل الحجيلان بعد التعليم في الدير",
+      "url": "https://s2.ketabonline.com/uploads/2020/04/112240407787886365.pdf#page=201",
+      "note": "يذكر الطنطاوي لقاءَ الحجيلان وقول الأخير إنه كان أستاذه، ويبيّن موقفه من ذاكرته عن المدّة."
+    },
+    {
+      "id": "odabasham-abd-aljabbar-rahbi-father-teaching",
+      "title": "عبد الجبّار الرحبيّ وتعلّمه على والده جعفر",
+      "by": "إياد عيسى، رابطة أدباء الشام",
+      "year": "نشر إلكترونيّ ٢٠١٩",
+      "type": "ترجمة أدبيّة",
+      "locator": "صدر الترجمة وفقرة الدراسة في الميادين وعلى يد والده",
+      "url": "https://www.odabasham.net/%D8%AA%D8%B1%D8%A7%D8%AC%D9%85/106831-%D8%B9%D8%A8%D8%AF-%D8%A7%D9%84%D8%AC%D8%A8%D8%A7%D8%B1-%D8%A7%D9%84%D8%B1%D8%AD%D8%A8%D9%8A",
+      "note": "تسمّي جعفر الصادق الرحبي والدًا وشيخًا لعبد الجبّار، وتصف مسار تلقّيه ومؤلّفاته."
+    },
+    {
+      "id": "bnabar-jafar-sadiq-ways-rahbi-account",
+      "title": "جعفر الصادق بن ويس الرحبيّ في رواية محليّة",
+      "by": "نصّ معاد النشر في منتدى قبيلة عنزة",
+      "year": "إعادة نشر ٢٠١١؛ السيرة عن أواخر العهد العثمانيّ",
+      "type": "نسخة متداولة من ترجمة محليّة",
+      "locator": "صدر الترجمة، اسم الأب، ومقاطع طلب العلم",
+      "url": "https://bnabar.com/vb/showthread.php?t=4653",
+      "note": "تسمّي ويس والدًا لجعفر وتربط مسيرته بالميادين ودمشق. تظلّ أصول القيد والتواريخ مطلوبة."
+    },
+    {
+      "id": "souriatna-155-furati-family-and-marriage",
+      "title": "خبر زواج محمّد الفراتي وحرفة أبيه في سوريّتنا",
+      "by": "سوريّتنا، العدد ١٥٥",
+      "year": "أيلول ٢٠١٤",
+      "type": "صفحة صحيفة مصوّرة",
+      "locator": "ص ١٦، الترجمة «محمد الفراتي 1890–1978»، فقرتا الأب والزواج",
+      "url": "https://souriatna.wordpress.com/wp-content/uploads/2014/09/souriatna-155.pdf#page=16",
+      "note": "يصف صناعة الأب ويؤرّخ خبر الزواج بأواخر ١٩١٩. تمرّ الإحالة إلى عائشة العبد الله بصيغة «ابنة عائشة» في هذا الموضع."
+    },
+    {
+      "id": "bahrain-culture-sdc12-furati-1921-marriage",
+      "title": "تأريخ زواج الفراتي في مادة من مجلة ثقافيّة عن الفراتي",
+      "by": "نسخة «Full Mag 12» المرقمنة، ترجمة محمد الفراتي",
+      "year": "نشر النسخة الرقميّة نحو ٢٠٢١",
+      "type": "نسخة مرقمنة لمادة ثقافيّة",
+      "locator": "فقرة عودة الفراتي من مصر ثم عمله في دير الزور؛ يرد الزواج فيها بمقابل ١٩٢١",
+      "url": "https://fliphtml5.com/aesli/unst/Full_Mag_12/",
+      "note": "يورد العرض سنة ١٩٢١ للزواج في سياق عودته إلى المدينة، ويتيح المقابلة مع خبر آخر يؤرّخ المناسبة بسنة ١٩١٩."
+    },
+    {
+      "id": "syrmh-parliament-1961-abd-alkarim-farhan",
+      "title": "عبد الكريم الفرحان الفيّاض في جدول المجلس التأسيسيّ والنيابيّ",
+      "by": "التاريخ السوري المعاصر",
+      "year": "نشر الجدول ٢٠١٩، لانتخابات ١٩٦١",
+      "type": "جدول عضويّة منقول",
+      "locator": "صفّ ٨٨ تحت اسم عبد الكريم الفرحان الفياض في عمود دير الزور",
+      "url": "https://syrmh.com/2019/07/13/%D8%A7%D9%84%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D8%AA%D8%A3%D8%B3%D9%8A%D8%B3%D9%8A-%D9%88%D8%A7%D9%84%D9%86%D9%8A%D8%A7%D8%A8%D9%8A-%D9%81%D9%8A-%D8%B3%D9%88%D8%B1%D9%8A%D8%A9-1961/",
+      "note": "يورد اسم العضو بصيغته الكاملة ويعزوه إلى موقع الدير في جدول المجلس."
+    },
+    {
+      "id": "syrmh-muhammad-nafi-shami-father-and-deir",
+      "title": "محمّد نافع بن عبد الكريم شامي ورحلته إلى دير الزور",
+      "by": "عبد الحميد مشلح، التاريخ السوري المعاصر",
+      "year": "٢٢ تمّوز ٢٠٢٤",
+      "type": "ترجمة تعليميّة",
+      "locator": "صدر الترجمة، وتعيين الأب في المعرّة، وفقرة القدوم إلى الدير والعودة إلى إدلب",
+      "url": "https://syrmh.com/2024/07/22/%D9%85%D8%AD%D9%85%D8%AF-%D9%86%D8%A7%D9%81%D8%B9-%D8%B4%D8%A7%D9%85%D9%8A/",
+      "note": "تورد اسم الأب ومهنته السابقة في المعرّة، وتؤرّخ رجوع الوالد والابن إلى إدلب سنة ١٩٢٥."
+    },
+    {
+      "id": "islamsyria-muhammad-nafi-shami-learning-with-father",
+      "title": "محمّد نافع شامي ودروسه في دير الزور على والده",
+      "by": "رابطة العلماء السوريّين",
+      "year": "سلسلة ترجمة منشورة على الموقع",
+      "type": "ترجمة علميّة",
+      "locator": "الجزء الثاني، فقرة ما تلقّاه في الدير ومدرّسو الفقه والنحو",
+      "url": "https://islamsyria.com/biographies/%D8%A7%D9%84%D8%B4%D9%8A%D8%AE-%D9%85%D8%AD%D9%85%D8%AF-%D9%86%D8%A7%D9%81%D8%B9-%D8%B4%D8%A7%D9%85%D9%8A-%D8%B1%D8%AD%D9%85%D9%87-%D8%A7%D9%84%D9%84%D9%87-2",
+      "note": "تسمّي عبد الكريم شامي والدًا ومعلّمًا، وتذكر كتاب القدوريّ وشرح الرحبيّة بين الموادّ التي درسها عليه."
+    },
+    {
+      "id": "houshamadyan-kunz-hatla-portraits-and-families-1985",
+      "title": "صور فولفغانغ كونتس في حطلة وقراءة الأسماء فيها",
+      "by": "هوسهاماديان، مجموعة فولفغانغ كونتس، قسم سورية",
+      "year": "صور أيّار ١٩٨٥؛ نشر المجموعة في ١٧ تمّوز ٢٠٢٥",
+      "type": "صور ميدانيّة وشروح من رحلة موثّقة",
+      "locator": "متن زيارة ٥ أيّار وقسم صور دير الزور، ولا سيّما شرح صور عبدالله وسربوهي",
+      "url": "https://www.houshamadyan.org/oda/wolfgang-kunz-collection/syria.html",
+      "note": "تجمع الصفحة بين سرد زيارة حطلة وشروح صورٍ تسمّي عبدالله المعروف باسم كارابيد، وتعرض قرينة على صلة محتملة بأسرة سربوهي بابازيان."
+    },
+    {
+      "id": "agmc-mansoura-madigian-aleppo-as08",
+      "title": "منصورة يوسُف ماديجيان وأفراد بيتها في بطاقة AS-08",
+      "by": "متحف الإبادة الأرمنيّة في كندا، مشروع The Unaccounted Armenians",
+      "year": "١١ كانون الأوّل ٢٠٢٦؛ قيد تاريخي يذكر الخروج من الرعاية في ٢ حزيران ١٩٢٤",
+      "type": "قراءة فهرسيّة لسجلّ استقبال حلب",
+      "locator": "بطاقة AS-08 وملخّص النقل عن الصورة الأولى وحاشيتها في معرض AGMI",
+      "url": "https://armeniangenocidemuseum.ca/the-unaccounted-armenians/research/mansoura-yaussouf-madigian/",
+      "note": "تضبط نهاية الرعاية وتقرأ وصلات الأمّ والابن ورسم اللقب المختلف بين القيد وشرح الصورة."
+    },
+    {
+      "id": "hofmann-ijags-2019-santur-oglu-aram-busayrah",
+      "title": "آرام بن سانتور في دراسة تقارن شهادات التهجير",
+      "by": "تيسّا هوفمان، International Journal of Armenian Genocide Studies، المجلّد ٤، العدد ١",
+      "year": "٢٠١٩",
+      "type": "مقال بحثيّ يستشهد بمذكّرات يرفانت أوديان",
+      "locator": "الصفحة ٣٠ من ملفّ العدد، فقرة El Bousera وصيغة Santur Oğlu Aram",
+      "url": "https://genocide-museum.am/eng/pdf/IJAGS-Vol.-4-N.-1-2019-FINAL.pdf#page=30",
+      "note": "تفسّر صيغة oğlu بالبنوّة وتضع ذكر آرام في البصيرة، مع إحالة إلى رواية أوديان."
     }
   ],
   "questions": [
@@ -8572,12 +8843,13 @@
     {
       "id": "qamar-fadel-family-link",
       "title": "ما القيد الذي يثبّت رسم اسم قمر العبود وصلتها بالحاج فاضل؟",
-      "summary": "ترد قمر أو قمرة في ترجمتين لأحد أبنائها، وتسمّي واحدةٌ الحاج فاضل أخًا لها.",
+      "summary": "ترد قمر أو قمرة في ترجمتين لأحد أبنائها، وتسمّي واحدةٌ الحاج فاضل أخًا لها. عُثر على نقل عيسى فتّوح من مقدّمة «أنا والفرات» في الصفحة ١٥٤ من مجلّة المعرفة. يورد «قمرة بنت عبّود الحسن»؛ تُطلب صفحة الكتاب الأصليّة، وتظلّ صلة قمرة بالحاج فاضل بحاجة إلى شاهد مستقلّ.",
       "next": "تُطلب صفحة تتناول الأسرة في كتاب «أنا والفرات» أو وثيقة من زمن أصحاب الأسماء، وتُقابل صيغ الاسم.",
       "refs": [
         "oocities-ayyash-biographical-copy",
         "alfahras-ayyash-parents",
-        "khafaji-fadel-1918-1936"
+        "khafaji-fadel-1918-1936",
+        "fatouh-almarifa-646-ayyash-family-autobiography-excerpt"
       ],
       "places": [
         "deir"
@@ -13749,14 +14021,15 @@
     {
       "id": "deir-kitabjian-marriage-licence-and-entry",
       "title": "كيف يُقابل تاريخ الرخصة بقيد إجراء الزواج؟",
-      "summary": "تحمل بطاقة الوثيقة المصوّرة تاريخ 16 أيلول 1925، وتعيّن الزوجين.",
+      "summary": "تحمل بطاقة الوثيقة المصوّرة تاريخ 16 أيلول 1925، وتعيّن الزوجين. يؤرّخ تعليق صورة الزواج لدى هوسهاماديان التصوير في ٢١ أيلول ١٩٢٥، أي بعد خمسة أيام من إصدار الرخصة. يظلّ يوم المراسم نفسه محتاجًا إلى دفتر الزواج.",
       "next": "العثور على قيد الإكليل في سجلّ مطرانيّة حلب وربطه برقم الرخصة وتاريخها.",
       "refs": [
         "houshamadyan-kitabdjian-matosian-marriage-licence",
         "houshamadyan-kitabjian-family-1909-and-1925"
       ],
       "works": [
-        "deir-kitabdjian-matosian-1925-marriage-licence"
+        "deir-kitabdjian-matosian-1925-marriage-licence",
+        "deir-kitabjian-matosian-wedding-photo-21-september-1925"
       ],
       "places": [
         "deir",
@@ -13769,7 +14042,7 @@
       "id": "deir-loucia-intake-maternal-name-file",
       "title": "هل ورد اسم والدة لوسيا في بقيّة سجلّ الاستقبال؟",
       "summary": "يتعيّن موضع انفصالهما في الدير، دون اسم الأمّ أو وثيقة تَلحق بها.",
-      "next": "طلب ملفّ حالة لوسيا وملاحظات المتابعة أو مراسلات تحفظ اسم قريبة مسمّاة.",
+      "next": "طلب قيد الدخول وملفّ لوسيا وملاحظات المتابعة أو مراسلات تسمّي الأمّ. يثبت ٢١ كانون الثاني ١٩٣١ استمرار الرعاية في هذه المرحلة.",
       "refs": [
         "agmi-loucia-meguerditchian-aleppo-intake-1931",
         "agmc-loucia-intake-research-2026"
@@ -13967,6 +14240,464 @@
         "damascus-city"
       ],
       "period": "modern",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-mashouh-ana-mayadin-kin-doc",
+      "title": "أين يرد محمّد شريف المشوّح في قيد من عانة أو الميادين؟",
+      "summary": "تنسب الترجمة قدوم محمّد شريف إلى الميادين، ويُسمّى عمر أبًا لمحمود في ترجمة أخرى.",
+      "next": "مقابلة سجلّ من عانة أو قيد وقف من الميادين بمرسوم إفتاء عمر أو محمود.",
+      "refs": [
+        "midad-mahmud-umar-mashouh-father",
+        "tagepedia-mahmud-mashouh-family-ana-mayadin"
+      ],
+      "works": [
+        "deir-mayadin-mahmud-mashouh-umar-and-ana-grandfather"
+      ],
+      "places": [
+        "mayadin"
+      ],
+      "period": "recent",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-rawi-decree-1942-son-of-ahmad",
+      "title": "أين يُقرأ مرسوم عبد الوهاب الراوي لسنة ١٩٤٢؟",
+      "summary": "تسمّي ترجمة الابن والده أحمد وتربط تولّيه بالمرسوم.",
+      "next": "التماس عدد الجريدة الرسميّة أو سجلّ تكيّة الراوي الذي يشير إلى رقم المرسوم.",
+      "refs": [
+        "baz-abd-alwahhab-rawi-father-takiyya"
+      ],
+      "works": [
+        "deir-abd-alwahhab-rawi-ahmad-father-1942"
+      ],
+      "places": [
+        "deir",
+        "rawi-takiyya-place"
+      ],
+      "period": "recent",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-ahmad-alrawi-majed-manuscript",
+      "title": "هل توجد نسخة من لمحة ماجد عن والده أحمد الراوي؟",
+      "summary": "يرد المخطوط في مراجع مدخل الشاعر، ويذكر خبر الملتقى رثاءً قرأه ابنه مصطفى.",
+      "next": "الرجوع إلى محرّري المعجم أو أرشيف الندوة لمعاينة غلاف اللمحة وأوّلها.",
+      "refs": [
+        "babetin-ahmad-abdulghafur-rawi-family",
+        "furat-ahmad-alrawi-literary-meeting"
+      ],
+      "works": [
+        "deir-ahmad-abdulghafur-rawi-family-poetry-record"
+      ],
+      "places": [
+        "deir",
+        "mayadin"
+      ],
+      "period": "recent",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-huwaysh-title-genealogy-and-court-register",
+      "title": "أين ترد صيغة اسم ملّا حويش في أصل التفسير وسجلّ الدير؟",
+      "summary": "تذكر حاشية فضل عبّاس اسم الأب والجدّ، وتحيل حاشية أخرى إلى قيد قضائي.",
+      "next": "معاينة خاتمة التفسير وقيد السجلّ ١ في المحكمة الشرعيّة، ومقابلة صيغ الاسم.",
+      "refs": [
+        "fadl-abbas-mulla-huwaysh-studies",
+        "abbas-huwaysh-sharia-register-citation-1924"
+      ],
+      "works": [
+        "deir-mulla-huwaysh-muhammad-mahmud-name-and-kunya"
+      ],
+      "places": [
+        "deir"
+      ],
+      "period": "recent",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-ubaida-banki-rural-school-register",
+      "title": "أيّ سجلّ يضبط مدرسة والد عبيدة البنكي؟",
+      "summary": "تعزو المقابلة إليه إدارةَ مدرسة في الريف وتشجيع ابنه على الخطّ.",
+      "next": "الرجوع إلى أدلّة التعليم الريفيّ في تاريخ دراسة عبيدة، وطلب اسم المدرسة في شهادة موازية.",
+      "refs": [
+        "eqtsad-ubaida-banki-deir-teacher-father"
+      ],
+      "works": [
+        "deir-ubaida-banki-primary-learning-father-books"
+      ],
+      "places": [
+        "deir"
+      ],
+      "period": "recent",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-khallouf-alasmar-name-shop-record",
+      "title": "أيّ قيد يجمع اسم خلوف الأسمر ونسبة الدكّان إليه؟",
+      "summary": "يربط شاهد من الأسرة اسم خلوف بأبيه وأخيه عطوان، ويتتبّع عمله في العطارة.",
+      "next": "البحث في سجلّ التجّار بموضع الدكّان، ثمّ مقابلة اسم عطوان في قيد أسريّ مؤرّخ.",
+      "refs": [
+        "eqtsad-khallouf-alasmar-story-store"
+      ],
+      "works": [
+        "deir-khallouf-alasmar-name-and-apothecary-testimony"
+      ],
+      "places": [
+        "deir",
+        "sitt-illa-rub-street"
+      ],
+      "period": "recent",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-abbasi-muhyi-abu-tawfiq-dated-register",
+      "title": "أين يظهر اسم محيي الدين العبّاسيّ مع كنيته في قيد مؤرّخ؟",
+      "summary": "يذكر خبر ديريّ الكنية وصلة توفيق بمحيي الدين في عمل الأسرة.",
+      "next": "الرجوع إلى أدلّة المهن أو أوراق الأسرة المؤرّخة من أواخر العهد العثمانيّ.",
+      "refs": [
+        "khafaji-muhyi-abbasi-abu-tawfiq-kin"
+      ],
+      "works": [
+        "deir-abu-tawfiq-abbasi-name-occupational-inheritance"
+      ],
+      "places": [
+        "deir"
+      ],
+      "period": "recent",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-kitabjian-two-artins-photograph-reverse",
+      "title": "هل يحمل ظهر صورة حلب اسمَي آرتين كاملين؟",
+      "summary": "يورد شرح الناشر حرفين مختلفين لاسمَي الأب، ويذكر جدول الأسرة زوجة كلّ رجل.",
+      "next": "البحث عن ظهر الصورة أو دليل المصوّر ومقابلته بجدول الأسرة.",
+      "refs": [
+        "houshamadyan-kitabjian-family-1909-and-1925",
+        "houshamadyan-kitabdjian-matosian-marriage-licence"
+      ],
+      "works": [
+        "deir-kitabjian-two-artins-aleppo-postdeportation-photo"
+      ],
+      "places": [
+        "aleppo-city"
+      ],
+      "period": "recent",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-benlian-arousiag-kitabjian-house-photo-date",
+      "title": "كيف يُضبط تاريخ صورة أروسياغ وأولادها؟",
+      "summary": "يؤرّخ الناشر الصورة بسنة ١٩٠٩ ويذكر كتابةً على ظهرها بسنة ١٩٠٧.",
+      "next": "طلب نسخة كاملة من الظهر وقيد ولادة هايك المذكور لتعيين الفترة.",
+      "refs": [
+        "houshamadyan-kitabjian-family-1909-and-1925",
+        "houshamadyan-kayseri-silversmiths-kitabjian-kin"
+      ],
+      "works": [
+        "deir-kitabjian-benlian-arousiag-mother-family-portrait"
+      ],
+      "places": [
+        "kayseri-kitabjian-origin",
+        "deir"
+      ],
+      "period": "recent",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-djebedjian-araksi-yervant-two-generation-records",
+      "title": "هل تحفظ سجلات حلب اسمَي طفلي ديكران وأنيتسا؟",
+      "summary": "تربط رواية الأسرة اسميهما بعمّتهما وعمّهما اللذين تسمّيهما في خبر الدير.",
+      "next": "مراجعة سجلّ ولادة أو تعميد لفصل الاسمين في الجيلين وتحديد تواريخ القيد.",
+      "refs": [
+        "houshamadyan-deyirmendjian-djebedjian-naming-record",
+        "agmi-araxia-jebejian-deir-profile"
+      ],
+      "works": [
+        "deir-djebedjian-names-transmitted-after-deir"
+      ],
+      "places": [
+        "deir",
+        "aleppo-city"
+      ],
+      "period": "recent",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-kyurdjian-mary-daughters-identification",
+      "title": "هل يسمّي قيد من عينتاب أو مراسلة معاصرة ابنتَي ماري؟",
+      "summary": "تذكر مجموعة الأسرة أخت بياتريس في خبر دير الزور وتترك اسمي ابنتيها.",
+      "next": "تتبّع أوراق فرع ماري ومقابلة الهويّات المثبتة في الألبوم.",
+      "refs": [
+        "houshamadyan-abadjian-arslanian-kyurdjian-portraits"
+      ],
+      "works": [
+        "deir-mary-kyurdjian-and-beatrice-arslanian-portraits"
+      ],
+      "places": [
+        "deir",
+        "ayntab-kinship-photos"
+      ],
+      "period": "recent",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-rosa-masoumian-belt-provenance",
+      "title": "هل توجد صورة أو وثيقة تؤرّخ انتقال الحزام من ألماس إلى روزا؟",
+      "summary": "ينسب شرح الحزام انتقاله من الأمّ إلى كنّتها ويعرض نقشًا يحمل اسم ألماس.",
+      "next": "طلب صورة مقرّبة مؤرّخة للنقش وقيد تاريخيّ يعيّن مرحلة انتقال المتاع.",
+      "refs": [
+        "houshamadyan-rosa-masoumian-kaboulian-belt"
+      ],
+      "works": [
+        "deir-rosa-masoumian-almas-engraved-belt"
+      ],
+      "places": [
+        "deir",
+        "arapgir-kaboulian-wedding"
+      ],
+      "period": "recent",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-wadha-hujaylan-ownership-deed-location",
+      "title": "أين يقع إسطبل الحجيلان في قيد الملكيّة؟",
+      "summary": "يعرض مصدران استرداد وضحى الإسطبل بعد البيع في رواية الابن.",
+      "next": "مقابلة قيد العقار أو عقد البيع بقائمة العقارات والخرائط المؤرّخة لمدينة الدير.",
+      "refs": [
+        "arabicmagazine-jamil-hujaylan-deir-family",
+        "aljazirah-alhomaid-wadha-hujaylan-stable"
+      ],
+      "works": [
+        "deir-wadha-hujaylan-horse-stable-recovery"
+      ],
+      "places": [
+        "deir"
+      ],
+      "period": "recent",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-jamil-hujaylan-birth-and-id-record",
+      "title": "ما الوثيقة المؤرّخة التي تسمّي موضع مولد جميل الحجيلان؟",
+      "summary": "يختلف موضع الولادة المذكور في رواية الأسرة عن بريدة في خبر وثيقة التعريف.",
+      "next": "البحث في المذكّرات المنشورة وطلب وصف أصل القيد أو فهرسته وتاريخ تحريره.",
+      "refs": [
+        "arabicmagazine-jamil-hujaylan-deir-family",
+        "tantawi-memoirs-vol4-jamil-deir-teacher"
+      ],
+      "works": [
+        "deir-jamil-hujaylan-family-memory-and-birth-record"
+      ],
+      "places": [
+        "deir",
+        "damascus-city"
+      ],
+      "period": "recent",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-rahbi-father-and-son-ijaza-line",
+      "title": "ما أقدم شاهد يوثّق تلقّي عبد الجبّار الرحبيّ عن والده؟",
+      "summary": "تذكر ترجمته جعفر الصادق في صدر الشيوخ الذين تلقّى عنهم.",
+      "next": "مقابلة الترجمة بإجازة، أو سجلّ مدرسة، أو سيرة منشورة تستند إلى أصل مؤرّخ.",
+      "refs": [
+        "odabasham-abd-aljabbar-rahbi-father-teaching",
+        "bnabar-jafar-sadiq-ways-rahbi-account"
+      ],
+      "works": [
+        "deir-rahbi-three-generations-mayadin-teaching"
+      ],
+      "places": [
+        "mayadin"
+      ],
+      "period": "recent",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-furati-1919-1921-marriage-record",
+      "title": "أيّ سجلّ يضبط اسم زوجة الفراتي ويوم العقد؟",
+      "summary": "يختلف تأريخ الزواج بين الروايتين، وتظهر عائشة العبد الله في صيغة إحالة إلى أمّ الزوجة.",
+      "next": "مقابلة كناش الأسرة أو سجلّ العقود في المدّة ١٩١٩–١٩٢١، وحفظ رسم كلّ اسم كما ورد.",
+      "refs": [
+        "souriatna-155-furati-family-and-marriage",
+        "bahrain-culture-sdc12-furati-1921-marriage"
+      ],
+      "works": [
+        "deir-furati-marriage-date-and-wife-reference"
+      ],
+      "places": [
+        "deir"
+      ],
+      "period": "recent",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-labiba-abdulqadir-farhan-marriage-and-parent",
+      "title": "ما القيد الذي يجمع اسم عبد القادر المهندس مع اسم والده؟",
+      "summary": "تسمّي وثيقتا ترجمة لبيبة زوجها عبد القادر فرحان الفيّاض، وترد تسمية عبد القادر في قائمة أبناء فرحان الأبوهف.",
+      "next": "طلب قيد زواج أو دليل مهندسين فيه الاسم المطوّل والصفة المهنيّة.",
+      "refs": [
+        "kalam-rasas-labiba-2015",
+        "khafaji-labiba-honor-1959",
+        "syrmh-deir-farhan-abuhaf-kunya-family"
+      ],
+      "works": [
+        "deir-labiba-dakhil-abdulqadir-farhan-two-kin-records"
+      ],
+      "places": [
+        "deir",
+        "mayadin"
+      ],
+      "period": "recent",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-farhan-abdalkarim-seat-official-register",
+      "title": "أين ترد نتيجة انتخاب عبد الكريم الفيّاض في القيد الرسميّ؟",
+      "summary": "يسمّيه جدول المجلس المنشور في صفّ دير الزور لسنة ١٩٦١.",
+      "next": "طلب عدد الجريدة الرسمية أو وثيقة إعلان النتائج ومقابلتها بقيد اسم العضو.",
+      "refs": [
+        "syrmh-parliament-1961-abd-alkarim-farhan",
+        "syrmh-deir-farhan-abuhaf-kunya-family"
+      ],
+      "works": [
+        "deir-abd-alkarim-farhan-parliament-name-1961"
+      ],
+      "places": [
+        "deir"
+      ],
+      "period": "recent",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-shami-deir-work-posting-and-lessons",
+      "title": "ما قرار نقل عبد الكريم شامي إلى الدير؟",
+      "summary": "تربط ترجمة الابن قدومهما بتغيّر عمل الأب، وتذكر دروسًا قرأها عليه.",
+      "next": "طلب سجلّ تعيين المحكمة في العهد الفيصليّ، ثمّ قيد مدرسة الابن الإعداديّة أو شهادة دروسه.",
+      "refs": [
+        "syrmh-muhammad-nafi-shami-father-and-deir",
+        "islamsyria-muhammad-nafi-shami-learning-with-father"
+      ],
+      "works": [
+        "deir-muhammad-nafi-abdalkarim-shami-father-lessons"
+      ],
+      "places": [
+        "deir"
+      ],
+      "period": "recent",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-hatla-garabed-abdullah-recorded-names",
+      "title": "هل يجمع شاهد مؤرّخ اسمَي كارابيد وعبدالله في حطلة؟",
+      "summary": "يقرن تعليق الصورة والرحلة الاسمين بالشخص نفسه، في سياق تاريخ التهجير.",
+      "next": "مراجعة دفتر المصوّر أو قيد أسرة تاريخيّ يذكر الاسمين معًا.",
+      "refs": [
+        "houshamadyan-kunz-hatla-portraits-and-families-1985"
+      ],
+      "works": [
+        "deir-hatla-abdullah-garabed-kunz-may1985"
+      ],
+      "places": [
+        "hatla-ocha",
+        "deir"
+      ],
+      "period": "recent",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-hatla-srpouhi-papazian-relative-of-fabrikatorian",
+      "title": "هل يوجد شاهد يسمّي قريب سربوهي في المصاهرة المقترحة؟",
+      "summary": "تحفظ صورتها في حطلة أثرًا من صور آل فابريكاتوريان، ويرجّح الشرح قرابةً عبر الزواج.",
+      "next": "طلب نسخة أصلية مؤرّخة من تعليق الصورة أو عقد زواج يعيّن الطرفين.",
+      "refs": [
+        "houshamadyan-kunz-hatla-portraits-and-families-1985"
+      ],
+      "works": [
+        "deir-hatla-srpouhi-papazian-family-photo-hypothesis"
+      ],
+      "places": [
+        "hatla-ocha",
+        "rodosto-papazian"
+      ],
+      "period": "recent",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-mansoura-as08-family-file",
+      "title": "أيّ قيد يوثّق أسماء طفلَي منصورة ومسارهما؟",
+      "summary": "تسمّي بطاقة عرض صورة أمسيح ابنًا لها، ويذكر القيد ابنةً من دون اسمها.",
+      "next": "الرجوع إلى ملفّ الحالة والدفاتر المجاورة للبحث عن قيد أسريّ يسمّي الابنة ويتتبّع الاسمَين.",
+      "refs": [
+        "agmc-mansoura-madigian-aleppo-as08",
+        "agmi-loucia-meguerditchian-aleppo-intake-1931"
+      ],
+      "works": [
+        "deir-mansoura-madigian-and-amsih-aleppo-as08"
+      ],
+      "places": [
+        "deir",
+        "aleppo-city",
+        "mardin-city"
+      ],
+      "period": "recent",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-aram-son-of-santur-odian-name-variants",
+      "title": "كيف ورد اسم آرام بن سانتور في النصّ الأرمنيّ وفي الترجمة؟",
+      "summary": "تبين دراسة هوفمان دلالة البنوّة وتضبط موضع اللقاء في البصيرة.",
+      "next": "مقابلة الرسم في طبعتَي المذكّرات وطلب شاهد مستقلّ يسمّي الأب والابن.",
+      "refs": [
+        "hofmann-ijags-2019-santur-oglu-aram-busayrah",
+        "gomidas-odian-deir-exile-return-edition-2009"
+      ],
+      "works": [
+        "deir-busayrah-aram-son-of-santur-in-odian"
+      ],
+      "places": [
+        "deir",
+        "busayrah"
+      ],
+      "period": "recent",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-karkur-kitabjioghlu-deed-full-reading",
+      "title": "ما رسم اسم صاحب الدار في السند المقروء كاملًا؟",
+      "summary": "يقرأ التعليق صيغة Karkur Kitabjioghlu ويعرّفها باسم كريكور كتابجيان.",
+      "next": "مراجعة وجهَي السند للتأريخ والاسم وطلب قيد مهنيّ من زمن الإقامة بالدير.",
+      "refs": [
+        "houshamadyan-kitabjian-family-1909-and-1925",
+        "houshamadyan-kayseri-silversmiths-kitabjian-kin"
+      ],
+      "works": [
+        "deir-krikor-karkur-kitabjioghlu-property-name"
+      ],
+      "places": [
+        "deir",
+        "kayseri-kitabjian-origin"
+      ],
+      "period": "recent",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-matosian-wedding-portrait-and-rite-date",
+      "title": "ما التاريخ الذي تحمله صفحة قيد مراسم آرتين وبياتريس؟",
+      "summary": "تسبق رخصة ١٦ أيلول ١٩٢٥ صورة الزواج التي نُسبت إلى ٢١ أيلول بخمسة أيّام.",
+      "next": "مراجعة دفتر الزواج الكنسيّ لتمييز يوم المراسم من التاريخين.",
+      "refs": [
+        "houshamadyan-kitabdjian-matosian-marriage-licence",
+        "houshamadyan-kitabjian-family-1909-and-1925"
+      ],
+      "works": [
+        "deir-kitabjian-matosian-wedding-photo-21-september-1925"
+      ],
+      "places": [
+        "aleppo-city"
+      ],
+      "period": "recent",
       "status": "مفتوح"
     }
   ],
@@ -43538,7 +44269,8 @@
       "scope": "مقابلة صيغتي اسم الزوج مع اسم الزوجة وتاريخ الوثيقة وموضع صدورها.",
       "related": [
         "deir-artin-kitabjian-and-father-krikor",
-        "deir-johar-aslanian-helen-names-and-aleppo"
+        "deir-johar-aslanian-helen-names-and-aleppo",
+        "deir-kitabjian-matosian-wedding-photo-21-september-1925"
       ],
       "sections": [
         {
@@ -43587,18 +44319,19 @@
     {
       "id": "deir-loucia-kevork-intake-record-maternal-link",
       "title": "لوسيا واسم أبيها وانفصالها عن أمّها في سجلّ حلب",
-      "summary": "تذكر إفادة لوسيا كيفورك ميكرديتشيان انفصالها عن والدتها في الدير، وتحفظها بطاقة استقبال بحلب من كانون الثاني 1931.",
+      "summary": "تذكر إفادة لوسيا كيفورك ميكرديتشيان انفصالها عن والدتها في الدير. ويثبت السجلّ أنّها ظلّت تتلقّى الرعاية في حلب يوم ٢١ كانون الثاني ١٩٣١.",
       "scope": "تعيين الاسم المقروء والقرابة المذكورة في سجلّ استقبال تاريخيّ مع ضبط مستوى تفاصيله.",
       "related": [
         "deir-chouchan-kharpout-aleppo-intake-june1927",
-        "deir-johar-aslanian-helen-names-and-aleppo"
+        "deir-johar-aslanian-helen-names-and-aleppo",
+        "deir-mansoura-madigian-and-amsih-aleppo-as08"
       ],
       "sections": [
         {
           "id": "card",
           "title": "السجلّ واسمه الكامل",
           "text": "ينشر معهد ومتحف الإبادة الأرمنيّة صورة القيد والتفريغ تحت اسم لوسيا كيفورك ميكرديتشيان. وتفسّر صيغة الاسم في الفهرس طلب القيد في سجلّ بيت الاستقبال، بينما تضع القراءة الكنديّة متابعة الرعاية في 21 كانون الثاني 1931.",
-          "grade": "corroborated",
+          "grade": "original",
           "refs": [
             "agmi-loucia-meguerditchian-aleppo-intake-1931",
             "agmc-loucia-intake-research-2026"
@@ -44105,6 +44838,1370 @@
         "damascus-city"
       ],
       "question": "deir-tawfiq-sawaf-deir-education-appointment-1935"
+    },
+    {
+      "id": "deir-mayadin-mahmud-mashouh-umar-and-ana-grandfather",
+      "title": "محمود بن عمر مشوّح وجدّه محمّد شريف في رواية الميادين",
+      "summary": "تجمع القراءة بين الاسم الثلاثيّ في ترجمة وبين رواية تعليم محمود على والده عمر، وتتابع مصدر خبر انتقال الجدّ من عانة.",
+      "scope": "إسناد حلقتَي قرابة وربطهما بخبر مهنة وانتقال بين عانة والميادين.",
+      "related": [
+        "deir-rahbi-three-generations-mayadin-teaching",
+        "deir-muhammad-nafi-abdalkarim-shami-father-lessons"
+      ],
+      "sections": [
+        {
+          "id": "father",
+          "title": "عمر وتعليم ابنه في الميادين",
+          "text": "تبدأ مادة مداد بتعيين محمود بن عمر مشوّح وتذكّر بتلقّيه العلوم الدينيّة واللغويّة على أبيه الذي تولّى الإفتاء. وتربط الرواية وفاة عمر سنة ١٩٤٥ بتولّي محمود منصب الإفتاء.",
+          "grade": "single",
+          "refs": [
+            "midad-mahmud-umar-mashouh-father"
+          ]
+        },
+        {
+          "id": "grandfather",
+          "title": "محمّد شريف في صيغة النسب",
+          "text": "تضيف المادة الموسوعيّة اسم محمّد شريف جدًّا لمحمود. وتروي مجيئه من عانة إلى الميادين في منتصف القرن التاسع عشر، مع خبر بناء مسجد عُرف لاحقًا باسم أبي بكر الصدّيق.",
+          "grade": "single",
+          "refs": [
+            "tagepedia-mahmud-mashouh-family-ana-mayadin"
+          ]
+        },
+        {
+          "id": "deed",
+          "title": "مطلوب سجلّ التعيين وسند الوقف",
+          "text": "يفيد سجلّ قديم من الميادين في تعيين سنة قدوم محمّد شريف وربط اسمه بقيد المسجد. ويفيد قرار تكليف بالإفتاء في ضبط الدور وتاريخه لدى الأب والابن.",
+          "grade": "unresolved",
+          "refs": [
+            "tagepedia-mahmud-mashouh-family-ana-mayadin",
+            "midad-mahmud-umar-mashouh-father"
+          ]
+        }
+      ],
+      "also": [
+        "institutions",
+        "migration"
+      ],
+      "axis": "people",
+      "period": "modern",
+      "topic": "بيت المشوّح في التراجم",
+      "focus": "محمود وعمر ومحمّد شريف مشوّح",
+      "batch": 12,
+      "edition": 29,
+      "places": [
+        "deir",
+        "mayadin"
+      ],
+      "question": "deir-mashouh-ana-mayadin-kin-doc"
+    },
+    {
+      "id": "deir-abd-alwahhab-rawi-ahmad-father-1942",
+      "title": "عبد الوهاب الراوي وأحمد مؤسّس التكيّة في ترجمة واحدة",
+      "summary": "تسمّي الترجمة أحمد الراوي الكبير أبًا لعبد الوهاب، وتؤرّخ خدمة الابن وتجديد التكيّة في القرن العشرين.",
+      "scope": "قراءة علاقة الأبوة وإسناد الدور المؤسّسي إلى صاحب الاسم في كلّ جيل.",
+      "related": [
+        "deir-rahbi-three-generations-mayadin-teaching",
+        "deir-muhammad-nafi-abdalkarim-shami-father-lessons"
+      ],
+      "sections": [
+        {
+          "id": "father",
+          "title": "المؤسّس في صدر الترجمة",
+          "text": "يسمّي مروان مجيد الشيخ عيسى أحمد الراوي الكبير والدًا لعبد الوهاب. وينسب إليه تأسيس التكيّة في دير الزور والفراغ من عمارتها في ثمانينيّات القرن التاسع عشر.",
+          "grade": "single",
+          "refs": [
+            "baz-abd-alwahhab-rawi-father-takiyya"
+          ]
+        },
+        {
+          "id": "son",
+          "title": "الأدوار المسمّاة لعبد الوهاب",
+          "text": "يسمّي الخبر عبد الوهاب في نقابة السادة الأشراف ويؤرّخ التكليف بسنة ١٩٤٢، ويربط به تجديد التكيّة سنة ١٩٥٢. يتيح ترتيب السنتين طلب أصل المرسوم ثمّ وثيقة التجديد.",
+          "grade": "single",
+          "refs": [
+            "baz-abd-alwahhab-rawi-father-takiyya"
+          ]
+        },
+        {
+          "id": "archive",
+          "title": "المرسوم وسجلّ التكيّة",
+          "text": "يمكن لنسخة من مرسوم النقابة أو قيد التكيّة أن توثّق الصيغة الكاملة لاسم عبد الوهاب. ويُطلب قيد يؤرّخ تأسيس المبنى لفصل عمارة الجيل الأوّل عن أعمال الجيل التالي.",
+          "grade": "unresolved",
+          "refs": [
+            "baz-abd-alwahhab-rawi-father-takiyya",
+            "khafaji-ali-fattouri-rawi"
+          ]
+        }
+      ],
+      "also": [
+        "institutions"
+      ],
+      "axis": "people",
+      "period": "modern",
+      "topic": "الأدوار العائليّة في التكيّة",
+      "focus": "أحمد وعبد الوهاب الراوي",
+      "batch": 12,
+      "edition": 29,
+      "places": [
+        "deir",
+        "rawi-takiyya-place"
+      ],
+      "question": "deir-rawi-decree-1942-son-of-ahmad"
+    },
+    {
+      "id": "deir-ahmad-abdulghafur-rawi-family-poetry-record",
+      "title": "أحمد بن عبد الغفور الراوي وأثر الأسرة في فهرس شعره",
+      "summary": "يسمّي معجم البابطين أبًا تلقّى عنه الشاعر العلم وابنًا دوّن لمحةً عنه، وتضيف صحيفة الفرات شهادة عن قراءة ابنه مصطفى لرثائه.",
+      "scope": "عزل اسم الشاعر عن الأسماء المتشابهة وقراءة تداول السيرة والشعر في أسرته.",
+      "related": [
+        "deir-abd-alwahhab-rawi-ahmad-father-1942",
+        "deir-haydar-arfi-father-and-editions"
+      ],
+      "sections": [
+        {
+          "id": "full-name",
+          "title": "الأب في صدر مدخل المعجم",
+          "text": "يعرّف معجم البابطين الشاعر بصيغة أحمد بن عبد الغفور الراوي، ويضع مولده في الميادين ووفاته في دير الزور. ويذكر تعلّمه في بداياته على والده.",
+          "grade": "single",
+          "refs": [
+            "babetin-ahmad-abdulghafur-rawi-family"
+          ]
+        },
+        {
+          "id": "manuscript",
+          "title": "ماجد في قائمة المراجع",
+          "text": "تورد قائمة مراجع المدخل لمحةً مخطوطة عن حياة أحمد الراوي، كتبت بقلم ماجد الراوي الذي تصفه بأنه نجل الشاعر. يصف المعجم بهذا موضعًا يمكن مراجعة نسخة المؤلّف منه.",
+          "grade": "single",
+          "refs": [
+            "babetin-ahmad-abdulghafur-rawi-family"
+          ]
+        },
+        {
+          "id": "memorial",
+          "title": "مصطفى في خبر الملتقى",
+          "text": "تذكر صحيفة الفرات قراءة مصطفى أحمد الراوي رثاءً لوالده في الملتقى. وتتيح المقابلة بين خبر الندوة ومرجع المعجم تعيين وجوه مستقلّة من حفظ الأسرة لسيرته وأعماله.",
+          "grade": "corroborated",
+          "refs": [
+            "babetin-ahmad-abdulghafur-rawi-family",
+            "furat-ahmad-alrawi-literary-meeting"
+          ]
+        }
+      ],
+      "also": [
+        "heritage"
+      ],
+      "axis": "people",
+      "period": "modern",
+      "topic": "فهرسة المؤلّف ونقل الأثر",
+      "focus": "أحمد بن عبد الغفور الراوي",
+      "batch": 12,
+      "edition": 29,
+      "places": [
+        "deir",
+        "mayadin"
+      ],
+      "question": "deir-ahmad-alrawi-majed-manuscript"
+    },
+    {
+      "id": "deir-mulla-huwaysh-muhammad-mahmud-name-and-kunya",
+      "title": "محمّد ومحمود في نسبة عبد القادر ملّا حويش",
+      "summary": "ينقل فضل عبّاس اسم الأب محمّد والجدّ محمود من بيان النسب، ويذكر إفادة الابن عبد المعين عن صاحب حوش التعليم.",
+      "scope": "قراءة صيغ الأبوة والجدودة في ترجمة قاضٍ عمل بدير الزور، وفصلها عن أصل اللقب المرويّ.",
+      "related": [
+        "mulla-huwaysh-court-and-teaching",
+        "mulla-huwaysh-sharia-register-inheritance-entry-1924"
+      ],
+      "sections": [
+        {
+          "id": "name",
+          "title": "الأب والجدّ في بيان الاسم",
+          "text": "ينقل فضل عبّاس من بيان النسب صيغة عبد القادر بن محمّد حويش، مع محمود في موقع الجدّ. وتحيل ترجمة الباحث إلى البيان المثبت في نهاية التفسير، الذي يتيح مراجعة رسم الاسم في أصل النشر.",
+          "grade": "single",
+          "refs": [
+            "fadl-abbas-mulla-huwaysh-studies"
+          ]
+        },
+        {
+          "id": "oral",
+          "title": "صاحب الحوش في شهادة عبد المعين",
+          "text": "يذكر المتن التعليم في حوش البيت عند شرح اللقب. وفي حاشية المقطع يقول المؤلّف إن عبد المعين، ابن عبد القادر، سمّى معلّم الحوش محمودًا جدَّه. تقيّد الحاشية وجه التعيين عن الابن.",
+          "grade": "single",
+          "refs": [
+            "fadl-abbas-mulla-huwaysh-studies"
+          ]
+        },
+        {
+          "id": "record",
+          "title": "صيغة القاضي في سجلّ الدير",
+          "text": "يظهر لقب ملّا حويش مقرونًا بعمله في حاشية قسمة تركة سنة ١٣٤٢هـ. تساعد مقابلة أصل القيد ببيان النسب على تتبّع استعمال اللقب في القضاء وتاريخ نشر الرسم المطوّل للاسم.",
+          "grade": "unresolved",
+          "refs": [
+            "fadl-abbas-mulla-huwaysh-studies",
+            "abbas-huwaysh-sharia-register-citation-1924"
+          ]
+        }
+      ],
+      "also": [
+        "institutions"
+      ],
+      "axis": "people",
+      "period": "modern",
+      "topic": "الأب والجدّ وصيغة اللقب",
+      "focus": "محمّد حويش ومحمود وعبد المعين",
+      "batch": 12,
+      "edition": 29,
+      "places": [
+        "deir"
+      ],
+      "question": "deir-huwaysh-title-genealogy-and-court-register"
+    },
+    {
+      "id": "deir-ubaida-banki-primary-learning-father-books",
+      "title": "عبيدة البنكي ومكتبة والده في رواية تعلّم الخطّ",
+      "summary": "يربط الخطّاط في مقابلة منشورة بداياته بمكتبة أبيه وعمله في مدرسة بريف الدير، ويسمّي أحد معلّميه.",
+      "scope": "قراءة ما يقوله الخطّاط عن الأب والمعلّم وتأثيرهما في بداية المهنة.",
+      "related": [
+        "deir-haydar-arfi-father-and-editions",
+        "deir-layla-najm-al-din-modlej-and-father"
+      ],
+      "sections": [
+        {
+          "id": "books",
+          "title": "مكتبة الأب في الشهادة",
+          "text": "يروي عبيدة البنكي أنّ والده كان مديرًا لمدرسة في ريف دير الزور، وأن مكتبة البيت كانت تتيح له مشاهدة عناوين مكتوبة بأقلام خطّاطين يعرف أسماءهم. وينسب تشجيعه على المحاكاة إلى والده.",
+          "grade": "single",
+          "refs": [
+            "eqtsad-ubaida-banki-deir-teacher-father"
+          ]
+        },
+        {
+          "id": "teacher",
+          "title": "اسم المعلّم في المرحلة الابتدائيّة",
+          "text": "يسمّي البنكي في موضع آخر من المقابلة أحمد العاني أستاذًا وجّه إليه ملاحظات لتحسين الخطّ في المرحلة الابتدائيّة. تحفظ البطاقة صفة المعلّم وطريقة ذكره.",
+          "grade": "single",
+          "refs": [
+            "eqtsad-ubaida-banki-deir-teacher-father"
+          ]
+        },
+        {
+          "id": "title",
+          "title": "ما يثبت من الأسماء في الاسترجاع",
+          "text": "تضع المقابلة اسم صاحب الشهادة في عنوانها واسم المعلّم في المتن، وتشير إلى الأب بصلته ووظيفته. يفيد دليل مدارس الريف في تعيين المدرسة وصيغة عمل الوالد في تاريخ معلوم.",
+          "grade": "unresolved",
+          "refs": [
+            "eqtsad-ubaida-banki-deir-teacher-father"
+          ]
+        }
+      ],
+      "also": [
+        "heritage",
+        "institutions"
+      ],
+      "axis": "people",
+      "period": "recent",
+      "topic": "التعليم الأسريّ والمهنة",
+      "focus": "عبيدة البنكي ورواية الأب المعلّم",
+      "batch": 12,
+      "edition": 29,
+      "places": [
+        "deir"
+      ],
+      "question": "deir-ubaida-banki-rural-school-register"
+    },
+    {
+      "id": "deir-khallouf-alasmar-name-and-apothecary-testimony",
+      "title": "خلوف الأسمر واسم عطوان في رواية دكّان العطارة",
+      "summary": "يسمّي شاهد من الأسرة أسمر العيسى والدًا لخلوف، وينسب اختيار اسم خلوف إلى خبر فقد شقيقه عطوان.",
+      "scope": "قراءة تسمية فرد في شهادة الأسرة وربطها باسم صاحب دكّان عطارة ديريّ.",
+      "related": [
+        "deir-arif-aliwi-abu-ahmad-and-umm-arif",
+        "deir-abu-salih-farhan-abuhaf-kin-names"
+      ],
+      "sections": [
+        {
+          "id": "shop",
+          "title": "اسم صاحب الدكّان في الصحافة",
+          "text": "تعرّف المادة الصحفيّة دكّان العطارة في شارع ستّة إلّا ربع بدير الزور باسم خلوف الأسمر. وتورد شهادة محامٍ من الأسرة يسمّيه عمًّا له، ويذكر تولّيه عمل العطارة بعد وفاة أبيه سنة ١٩٣٥.",
+          "grade": "single",
+          "refs": [
+            "eqtsad-khallouf-alasmar-story-store"
+          ]
+        },
+        {
+          "id": "name",
+          "title": "الرواية عن اختيار اسم خلوف",
+          "text": "يسمّي الراوي أسمر العيسى أبا خلوف ويذكر أخاه عطوان في سياق فقده خلال السفر برلك. ويعزو اختيار اسم خلوف إلى معنى التعويض الذي قصد إليه الأب بحسب الشهادة.",
+          "grade": "single",
+          "refs": [
+            "eqtsad-khallouf-alasmar-story-store"
+          ]
+        },
+        {
+          "id": "trace",
+          "title": "قيد المهنة وقيد الأسرة",
+          "text": "يساعد سجلّ المحالّ على تأريخ الدكّان وتثبيت صيغة اسم صاحبه، ويُطلب قيد أسريّ لشهادة صلة عطوان وخلوف في بيت أسمر العيسى.",
+          "grade": "unresolved",
+          "refs": [
+            "eqtsad-khallouf-alasmar-story-store"
+          ]
+        }
+      ],
+      "also": [
+        "economy"
+      ],
+      "axis": "people",
+      "period": "modern",
+      "topic": "الاسم في شهادة المهنة",
+      "focus": "خلوف الأسمر وعطوان",
+      "batch": 12,
+      "edition": 29,
+      "places": [
+        "deir",
+        "covered-market",
+        "sitt-illa-rub-street"
+      ],
+      "question": "deir-khallouf-alasmar-name-shop-record"
+    },
+    {
+      "id": "deir-abu-tawfiq-abbasi-name-occupational-inheritance",
+      "title": "أبو توفيق العبّاسيّ بين الكنية واسم محيي الدين",
+      "summary": "يقرن مصدر تراثيّ كنية أبي توفيق باسم محيي الدين العبّاسيّ، ويذكر انتقال عمله إلى ابنه توفيق.",
+      "scope": "تعيين الكنية من موضعين داخل الرواية نفسها وتثبيت علاقة الأب والابن في سجلّ المهن.",
+      "related": [
+        "deir-abu-salih-farhan-abuhaf-kin-names",
+        "deir-artin-kitabjian-and-father-krikor"
+      ],
+      "sections": [
+        {
+          "id": "kunya",
+          "title": "الكنية في سياق الزيارة",
+          "text": "تعرّف رواية غسّان الخفاجي أبا توفيق بمحيي العبّاسيّ في سياق وصف زيارة لبيت في دير الزور. وتستعمل الرواية الاسم المطوّل محيي الدين العبّاسيّ عند الحديث عن مهنته وانتقالها في الأسرة.",
+          "grade": "single",
+          "refs": [
+            "khafaji-muhyi-abbasi-abu-tawfiq-kin"
+          ]
+        },
+        {
+          "id": "father",
+          "title": "توفيق بصفته ابنًا وخَلَفًا مهنيًّا",
+          "text": "يصرّح الخبر بأن توفيق العبّاسيّ تعلّم العمل من والده محيي الدين، ويُرجع بدايته التقريبيّة إلى أواخر العصر العثمانيّ. ويُحفظ تأريخ الرواية في مقابل ما قد يكشفه سجلّ المهن.",
+          "grade": "single",
+          "refs": [
+            "khafaji-muhyi-abbasi-abu-tawfiq-kin"
+          ]
+        },
+        {
+          "id": "registry",
+          "title": "مطلوب التعيين في قيد مؤرّخ",
+          "text": "يُطلب قيد مهنيّ يسمّي أبا توفيق أو وثيقة تربط محيي الدين بابنه توفيق في تاريخ معلوم. ويمكن مقارنة ما يتاح ببطاقات الترخيص أو مذكّرات أهل الحيّ.",
+          "grade": "unresolved",
+          "refs": [
+            "khafaji-muhyi-abbasi-abu-tawfiq-kin"
+          ]
+        }
+      ],
+      "also": [
+        "heritage"
+      ],
+      "axis": "people",
+      "period": "modern",
+      "topic": "الكنية والعمل المتوارث",
+      "focus": "محيي الدين وتوفيق العبّاسي",
+      "batch": 12,
+      "edition": 29,
+      "places": [
+        "deir"
+      ],
+      "question": "deir-abbasi-muhyi-abu-tawfiq-dated-register"
+    },
+    {
+      "id": "deir-kitabjian-two-artins-aleppo-postdeportation-photo",
+      "title": "آرتينان من آل كتابجيان في صورة حلب بعد دير الزور",
+      "summary": "يسمّي وصف صورة الأسرة في حلب رجلين باسم آرتين أو هاروتون، ويُميّز بينهما بحرف اسم الأب وبصلة كلّ منهما.",
+      "scope": "تحقيق هوية رجلين متشابهَي الاسم في صورة واحدة ومقارنتها بوثيقة زواج لأحدهما.",
+      "related": [
+        "deir-artin-kitabjian-and-father-krikor",
+        "deir-kitabdjian-matosian-1925-marriage-licence"
+      ],
+      "sections": [
+        {
+          "id": "photo",
+          "title": "اسمان متجاوران في وصف الصورة",
+          "text": "تؤرّخ مجموعة آل كتابجيان الصورة الجماعيّة في حلب بنحو ١٩١٩–١٩٢٠. ويورد ترتيب الواقفين في الشرح رجلين باسمَي Artin (Harutune) K. وArtin (Harutune) G. في صورتين اسميّتين داخل لقطة واحدة.",
+          "grade": "single",
+          "refs": [
+            "houshamadyan-kitabjian-family-1909-and-1925"
+          ]
+        },
+        {
+          "id": "fathers",
+          "title": "كريكور وكارابيد في ترتيب الأسرة",
+          "text": "يعرّف الجدول العائليّ آرتين المتزوّج بياتريس بأنّه ابن كريكور، ويسمّي هاروتون المتزوّج ناركيز ضمن أبناء كارابيد. وتقع رخصة آرتين وبياتريس بين الوثائق المنشورة في مجموعتَين للأسرة.",
+          "grade": "single",
+          "refs": [
+            "houshamadyan-kitabjian-family-1909-and-1925",
+            "houshamadyan-kitabdjian-matosian-marriage-licence"
+          ]
+        },
+        {
+          "id": "date",
+          "title": "الربط بالدير وتاريخ الصورة",
+          "text": "تربط البطاقة المجموعةَ المصوّرة في حلب بالنجاة من التهجير في اتجاه دير الزور. ويحتاج تأريخ يوم التصوير وتعيين مسار كلّ فرد إلى تعليق معاصر أو قيد موازٍ.",
+          "grade": "unresolved",
+          "refs": [
+            "houshamadyan-kitabjian-family-1909-and-1925"
+          ]
+        }
+      ],
+      "also": [
+        "migration"
+      ],
+      "axis": "people",
+      "period": "modern",
+      "topic": "تشابه الأسماء في الصور",
+      "focus": "آرتين ك. وآرتين ج. كتابجيان",
+      "batch": 12,
+      "edition": 29,
+      "places": [
+        "deir",
+        "aleppo-city",
+        "kayseri-kitabjian-origin"
+      ],
+      "question": "deir-kitabjian-two-artins-photograph-reverse"
+    },
+    {
+      "id": "deir-kitabjian-benlian-arousiag-mother-family-portrait",
+      "title": "أروسياغ بنليان وأبناؤها في صور كتابجيان ومسار الدير",
+      "summary": "تسمّي صور الأسرة أروسياغ بنليان زوجة كريكور وأمًّا لأفراد من الجيل الذي ارتبط مساره بدير الزور.",
+      "scope": "قراءة اسم الأمّ وقيد أبنائها وتأريخ صورة الأسرة في مجموعة المصوّرات.",
+      "related": [
+        "deir-artin-kitabjian-and-father-krikor",
+        "deir-kitabjian-two-artins-aleppo-postdeportation-photo"
+      ],
+      "sections": [
+        {
+          "id": "mother",
+          "title": "أروسياغ في مجموعة قيصريّة",
+          "text": "يضع شرح المجموعة أروسياغ في صورة العائلة واقفةً مع كريكور وهرانوش، ويسمّيها أروسياغ كتابجيان المولودة بنليان. ويُقرن الجدول العائليّ هذا الرسم بزواجها من كريكور وبأبنائهما.",
+          "grade": "single",
+          "refs": [
+            "houshamadyan-kitabjian-family-1909-and-1925"
+          ]
+        },
+        {
+          "id": "children",
+          "title": "مسار الأسرة في التهجير",
+          "text": "يُسمّي جدول المجموعة هرانوش وآرام في عداد أولاد أروسياغ وكريكور، ويربط خبر وفاتهما بموضعين منفصلين في البادية السوريّة. ويعرض مقال الصاغة هذه الأسماء في سياق تحرّك أفراد الأسرة باتجاه دير الزور.",
+          "grade": "single",
+          "refs": [
+            "houshamadyan-kitabjian-family-1909-and-1925",
+            "houshamadyan-kayseri-silversmiths-kitabjian-kin"
+          ]
+        },
+        {
+          "id": "photo-date",
+          "title": "رقمان لتأريخ صورة الأسرة",
+          "text": "يبيّن الناشر أنّ ١٩٠٧ كُتبت على ظهر الصورة، ويقترح ١٩٠٩ لأنّ هايك الذي يظهر فيها وُلد على قراءته سنة ١٩٠٨. يُقرأ تعليل الناشر مع التاريخ المكتوب حتى تتاح وثيقة تقرّر زمن الالتقاط.",
+          "grade": "single",
+          "refs": [
+            "houshamadyan-kitabjian-family-1909-and-1925"
+          ]
+        }
+      ],
+      "also": [
+        "migration"
+      ],
+      "axis": "people",
+      "period": "ottoman",
+      "topic": "اسم الأمّ في الصورة",
+      "focus": "أروسياغ بنليان كتابجيان",
+      "batch": 12,
+      "edition": 29,
+      "places": [
+        "deir",
+        "kayseri-kitabjian-origin",
+        "aleppo-city"
+      ],
+      "question": "deir-benlian-arousiag-kitabjian-house-photo-date"
+    },
+    {
+      "id": "deir-djebedjian-names-transmitted-after-deir",
+      "title": "آراكسي ويرفانت في جيلين من أسرة دجيبدجيان",
+      "summary": "تنسب مجموعة الأسرة إلى ديكران وأنيتسا تسمية طفلين في حلب باسمَي عمّتهما وعمّهما اللذين تذكر الرواية وفاتهما في دير الزور.",
+      "scope": "تتبّع انتقال الاسمين بين جيلين وفحص بطاقة آراكسي المؤرّخة سنة ١٩١٩.",
+      "related": [
+        "deir-johar-aslanian-helen-names-and-aleppo",
+        "deir-anna-doudou-ashekian-aghadjanian-marriage"
+      ],
+      "sections": [
+        {
+          "id": "siblings",
+          "title": "أسماء أبناء كِفورك آغا",
+          "text": "تسمّي المجموعة ديكران دجيبدجيان، وتذكر كِفورك آغا أباه وآراكسي ويرفانت أختَه وأخاه ضمن خبر التهجير إلى الدير في ١٩١٥. وتؤكّد ترجمة المتحف انتقال آراكسيا مع عائلتها إلى دير الزور وتورد صيغة لاتينيّة أخرى لاسمها.",
+          "grade": "corroborated",
+          "refs": [
+            "houshamadyan-deyirmendjian-djebedjian-naming-record",
+            "agmi-araxia-jebejian-deir-profile"
+          ]
+        },
+        {
+          "id": "namesake",
+          "title": "الاسمان في حلب",
+          "text": "يسمّي شرح المجموعة أنيتسا ديرمندجيان زوجة ديكران في حلب. وتذكر الرواية أن الابنة الأولى والابن الأول حملا اسمَي آراكسي ويرفانت إحياءً لذكرى أخت ديكران وأخيه. تُسبَق نسبة أنيتسا إلى نرسيس آغا في المصدر بعبارة ترجيح.",
+          "grade": "single",
+          "refs": [
+            "houshamadyan-deyirmendjian-djebedjian-naming-record"
+          ]
+        },
+        {
+          "id": "postcard",
+          "title": "الاسم في بطاقة سنة ١٩١٩",
+          "text": "تصف المجموعة بطاقة تحمل صورة آراكسي وتؤرّخ إرسالها سنة ١٩١٩ إلى نرسيس آغا ديرمندجيان. تعيّن الصورة امرأة الجيل الأوّل في هذه الإحالة. ويظلّ تعيين صيغة اسمَي الطفلين وتاريخَيهما رهين دفتر ولادة أو تعميد في حلب.",
+          "grade": "unresolved",
+          "refs": [
+            "houshamadyan-deyirmendjian-djebedjian-naming-record",
+            "agmi-araxia-jebejian-deir-profile"
+          ]
+        }
+      ],
+      "also": [
+        "migration"
+      ],
+      "axis": "people",
+      "period": "modern",
+      "topic": "الاسم الموروث",
+      "focus": "آراكسي ويرفانت في جيلين",
+      "batch": 12,
+      "edition": 29,
+      "places": [
+        "deir",
+        "aleppo-city",
+        "ayntab-kinship-photos"
+      ],
+      "question": "deir-djebedjian-araksi-yervant-two-generation-records"
+    },
+    {
+      "id": "deir-mary-kyurdjian-and-beatrice-arslanian-portraits",
+      "title": "ماري وبياتريس كيورديجيان في ألبوم أرسلانيان",
+      "summary": "يُفرّق ألبوم الأسرة بين صورة زواج بياتريس وذكر أختها ماري وابنتيها في دير الزور.",
+      "scope": "قراءة الأسماء وصلات الأختين ومكان كلّ خبر في صور الأسرة.",
+      "related": [
+        "deir-kitabdjian-matosian-1925-marriage-licence",
+        "deir-lousin-mariam-and-yebraksee-keghanous"
+      ],
+      "sections": [
+        {
+          "id": "portrait",
+          "title": "زواج بياتريس في شرح الصورة",
+          "text": "يسمّي شرح صورة من عينتاب بياتريس كيورديجيان وأرمن أرسلانيان، ويؤرّخ صورة زواجهما بسنة ١٩١٢. ويضع شرح صورة أخرى خانوم، المولودة خاتشادوريان، أمًّا لبياتريس، وهاروتيون زوجًا لخانوم ووالدًا لبياتريس.",
+          "grade": "single",
+          "refs": [
+            "houshamadyan-abadjian-arslanian-kyurdjian-portraits"
+          ]
+        },
+        {
+          "id": "mary",
+          "title": "خبر ماري وابنتيها",
+          "text": "يعرّف شرح صورة الأولاد في عينتاب حول سنة ١٩٠٠ فتاة باسم ماري. ويسمّي قسم الصور اللاحقة ماري أختًا لبياتريس، ويذكر مقتلها وابنتيها في دير الزور في سياق التهجير. يَرِد خبر الابنتين من دون اسميهما في هذا الموضع.",
+          "grade": "single",
+          "refs": [
+            "houshamadyan-abadjian-arslanian-kyurdjian-portraits"
+          ]
+        },
+        {
+          "id": "identity",
+          "title": "المطلوب لتعيين الابنتين",
+          "text": "يجمع الألبوم صورًا تسمي قرابة أصحابها وأخبارًا لاحقة لمسار الأسرة. يساعد دفتر أسرة أو رسالة مؤرّخة تحمل أسماء ماري وابنتيها على توثيق صيغ الأسماء وموضع الإقامة في الدير.",
+          "grade": "unresolved",
+          "refs": [
+            "houshamadyan-abadjian-arslanian-kyurdjian-portraits"
+          ]
+        }
+      ],
+      "also": [
+        "migration"
+      ],
+      "axis": "people",
+      "period": "ottoman",
+      "topic": "صلة الأختين",
+      "focus": "ماري وبياتريس كيورديجيان",
+      "batch": 12,
+      "edition": 29,
+      "places": [
+        "deir",
+        "ayntab-kinship-photos"
+      ],
+      "question": "deir-kyurdjian-mary-daughters-identification"
+    },
+    {
+      "id": "deir-rosa-masoumian-almas-engraved-belt",
+      "title": "روزا ماسوميان وحزام ألماس في مجموعة قبوليان",
+      "summary": "تربط صورة زواج ونقش على حزام فضّي بين روزا وألماس، ويضع وصف الأسرة روزا في مسار التهجير إلى بادية دير الزور.",
+      "scope": "قراءة أثر منقول في الأسرة يكشف مصاهرة بين جيلين.",
+      "related": [
+        "deir-artin-kitabjian-and-father-krikor",
+        "deir-kitabdjian-matosian-1925-marriage-licence"
+      ],
+      "sections": [
+        {
+          "id": "wedding",
+          "title": "روزا وكيغام في صورة عربكير",
+          "text": "تعرّف المجموعة صورةً التُقطت في عربكير نحو سنة ١٩١٠ بوصفها صورة زواج روزا ماسوميان وكيغام قبوليان. وتسمّي الرواية ألماس والدة كيغام، وتذكر وفاة أبيه في سنّ مبكّرة في سياق شرح القرابة.",
+          "grade": "single",
+          "refs": [
+            "houshamadyan-rosa-masoumian-kaboulian-belt"
+          ]
+        },
+        {
+          "id": "belt",
+          "title": "اسم ألماس على الحزام",
+          "text": "تُظهر صور الحزام نقشًا يقرأه شرح المجموعة باسم ألماس، ويورد الشرح الرقم 98 وعلامتَي الصانع. وتروي المجموعة انتقاله بعد وفاة ألماس إلى كنّتها روزا. وتطرح سنة ١٨٩٨ احتمالًا لتأريخ الصنع.",
+          "grade": "single",
+          "refs": [
+            "houshamadyan-rosa-masoumian-kaboulian-belt"
+          ]
+        },
+        {
+          "id": "deir",
+          "title": "موضع الدير في مسار روزا",
+          "text": "تذكر المجموعة أنّ روزا وصلت في التهجير إلى بادية دير الزور ونجت، وأن الحزام استقرّ معها في الولايات المتحدة. وتتيح الوثيقة العائليّة البحث عن شاهد مستقلّ يضبط مرحلة الإقامة في الدير ومكانها.",
+          "grade": "unresolved",
+          "refs": [
+            "houshamadyan-rosa-masoumian-kaboulian-belt"
+          ]
+        }
+      ],
+      "also": [
+        "migration",
+        "people"
+      ],
+      "axis": "heritage",
+      "period": "ottoman",
+      "topic": "آثار الأسرة والمصاهرة",
+      "focus": "روزا ماسوميان وألماس",
+      "batch": 12,
+      "edition": 29,
+      "places": [
+        "deir",
+        "arapgir-kaboulian-wedding"
+      ],
+      "question": "deir-rosa-masoumian-belt-provenance"
+    },
+    {
+      "id": "deir-wadha-hujaylan-horse-stable-recovery",
+      "title": "وضحى الحجيلان وملكيّة إسطبل الأسرة في الدير",
+      "summary": "تسمّي قراءتان في مذكّرات جميل الحجيلان أمّه وضحى وتصفان استردادها إسطبل الأسرة بعد بيعه.",
+      "scope": "تعريف وضحى بصلة الأمومة والزوجيّة ودراسة انتقال عقار في الرواية العائليّة.",
+      "related": [
+        "fayyad-house-rashdiyah-caption-and-ownership",
+        "deir-saleha-mahyiddin-and-saleem-family-education"
+      ],
+      "sections": [
+        {
+          "id": "mother",
+          "title": "وضحى في بيت إبراهيم الحجيلان",
+          "text": "تذكر رواية الطفولة أنّ وضحى والدة جميل وزوجة إبراهيم الحجيلان، وتصف دورها في إدارة شؤون البيت خلال أسفار إبراهيم التجاريّة. وتورد رواية الأسرة اسم آمنة في موضع الجدّة التي شاركت في رعاية جميل.",
+          "grade": "single",
+          "refs": [
+            "arabicmagazine-jamil-hujaylan-deir-family",
+            "aljazirah-alhomaid-wadha-hujaylan-stable"
+          ]
+        },
+        {
+          "id": "stable",
+          "title": "استرداد الإسطبل في رواية الابن",
+          "text": "يروي عرض المجلّة العربيّة أنّ وضحى تواصلت مع مُلّاك الإسطبل الجدد لإعادته إلى الأسرة. وتضع قراءة الجزيرة سداد الدين واسترداد الإسطبل في سياق تبدّل تجارة الأب بعد ١٩٤٨، مع الإحالة إلى المذكّرات المنشورة.",
+          "grade": "single",
+          "refs": [
+            "arabicmagazine-jamil-hujaylan-deir-family",
+            "aljazirah-alhomaid-wadha-hujaylan-stable"
+          ]
+        },
+        {
+          "id": "deed",
+          "title": "أسماء تظهر في قيد الملكيّة",
+          "text": "يحتاج ضبط اسم صاحب الحقّ المسجّل وتاريخ البيع والاسترداد إلى قيد عقاريّ أو عقد مؤرّخ. تتيح الترجمتان البحث باسم إبراهيم ووضحى، مع سؤال عن موضع الإسطبل في المدينة.",
+          "grade": "unresolved",
+          "refs": [
+            "arabicmagazine-jamil-hujaylan-deir-family",
+            "aljazirah-alhomaid-wadha-hujaylan-stable"
+          ]
+        }
+      ],
+      "also": [
+        "economy"
+      ],
+      "axis": "people",
+      "period": "modern",
+      "topic": "الأسرة والملكيّة",
+      "focus": "وضحى الحجيلان والإسطبل",
+      "batch": 12,
+      "edition": 29,
+      "places": [
+        "deir"
+      ],
+      "question": "deir-wadha-hujaylan-ownership-deed-location"
+    },
+    {
+      "id": "deir-jamil-hujaylan-family-memory-and-birth-record",
+      "title": "جميل بن إبراهيم الحجيلان بين رواية المولد وقيد الأسرة",
+      "summary": "تنقل قراءة في سيرة جميل الحجيلان ولادته في دير الزور وتصف قيدًا باسم بريدة، وتسمّي والدَيه.",
+      "scope": "دراسة صيغ الانتساب ومواضع المولد والقيد والنشأة في رواية شخصيّة وشهادة معلّم.",
+      "related": [
+        "deir-wadha-hujaylan-horse-stable-recovery",
+        "deir-haydar-arfi-father-and-editions"
+      ],
+      "sections": [
+        {
+          "id": "birth",
+          "title": "المولد كما تتذكّره الأسرة",
+          "text": "تسمّي الرواية إبراهيم الحجيلان والدًا لجميل ووضحى أمًّا له، وتنقل عنهما خبر ولادته في دير الزور. وتضع حديث وضحى عن سنة الثلج في موضع الذاكرة الشفويّة لتأريخ المناسبة.",
+          "grade": "single",
+          "refs": [
+            "arabicmagazine-jamil-hujaylan-deir-family"
+          ]
+        },
+        {
+          "id": "entry",
+          "title": "ذكر بريدة في وثيقة التعريف",
+          "text": "تذكر المجلّة العربيّة أنّ إبراهيم دوّن بريدة في وثيقة تعريف استُخرجت من القنصليّة السعوديّة بدمشق. يشرح النقل موضع القيد كما رواه جميل، ويتيح الرجوع إلى وصف الوثائق في مطبوع المذكّرات.",
+          "grade": "single",
+          "refs": [
+            "arabicmagazine-jamil-hujaylan-deir-family"
+          ]
+        },
+        {
+          "id": "school",
+          "title": "النشأة المدرسيّة وشهادة الطنطاوي",
+          "text": "يصف عرض المذكّرات دراسة جميل في الدير. ويذكر الطنطاوي أنّ الحجيلان قال له إنه تتلمذ عليه، في سياق حديث الطنطاوي عن قصر مدّته في مدرسة الدير. تتساند الإحالتان في وصف النشأة وعلاقة التلميذ بالمعلّم.",
+          "grade": "corroborated",
+          "refs": [
+            "arabicmagazine-jamil-hujaylan-deir-family",
+            "tantawi-memoirs-vol4-jamil-deir-teacher"
+          ]
+        }
+      ],
+      "also": [
+        "institutions",
+        "migration"
+      ],
+      "axis": "people",
+      "period": "modern",
+      "topic": "الاسم ومكان القيد",
+      "focus": "جميل بن إبراهيم الحجيلان",
+      "batch": 12,
+      "edition": 29,
+      "places": [
+        "deir",
+        "damascus-city"
+      ],
+      "question": "deir-jamil-hujaylan-birth-and-id-record"
+    },
+    {
+      "id": "deir-rahbi-three-generations-mayadin-teaching",
+      "title": "ويس وجعفر وعبد الجبّار الرحبيّ في روايات التعليم بالميادين",
+      "summary": "تسمّي ترجمتان محليّتان أبًا وابنًا في أسرة الرحبي وتذكر إحداهما دَرس عبد الجبّار على أبيه جعفر.",
+      "scope": "إسناد صلتَي أبوة في ثلاثة أجيال مع بيان مصدر كلّ اسم.",
+      "related": [
+        "deir-muhammad-nafi-abdalkarim-shami-father-lessons",
+        "deir-abd-aljabbar-almufti-father-ijaza-1961"
+      ],
+      "sections": [
+        {
+          "id": "ways",
+          "title": "ويس في اسم جعفر الصادق",
+          "text": "تسمّي الرواية المحليّة المنشورة جعفر الصادق ويس الرحبيّ وتصرّح بأن ويسًا والده. وتضع مولد جعفر في الميادين وتربط تعليمه برحلته إلى دمشق.",
+          "grade": "single",
+          "refs": [
+            "bnabar-jafar-sadiq-ways-rahbi-account"
+          ]
+        },
+        {
+          "id": "jafar",
+          "title": "جعفر في ترجمة عبد الجبّار",
+          "text": "تسمّي ترجمة عبد الجبّار جعفر الصادق والده، وتذكر أنّه قرأ عليه جملةً من العلوم إلى جانب شيوخ آخرين. تربط الترجمة عمل عبد الجبّار الأدبيّ وتعليمه بالميادين.",
+          "grade": "single",
+          "refs": [
+            "odabasham-abd-aljabbar-rahbi-father-teaching"
+          ]
+        },
+        {
+          "id": "records",
+          "title": "الشواهد المطلوبة للأجيال الثلاثة",
+          "text": "يُطلب قيد مدرسيّ أو إجازة تسمّي جعفر ووالده، وشاهد عن تلقّي عبد الجبّار عن أبيه؛ إذ تحمل كلّ ترجمة حلقةً بعينها من سلسلة الأسرة.",
+          "grade": "unresolved",
+          "refs": [
+            "bnabar-jafar-sadiq-ways-rahbi-account",
+            "odabasham-abd-aljabbar-rahbi-father-teaching"
+          ]
+        }
+      ],
+      "also": [
+        "institutions"
+      ],
+      "axis": "people",
+      "period": "modern",
+      "topic": "التعليم في الأسرة",
+      "focus": "ويس وجعفر وعبد الجبّار الرحبيّ",
+      "batch": 12,
+      "edition": 29,
+      "places": [
+        "deir",
+        "mayadin",
+        "damascus-city"
+      ],
+      "question": "deir-rahbi-father-and-son-ijaza-line"
+    },
+    {
+      "id": "deir-furati-marriage-date-and-wife-reference",
+      "title": "زواج محمّد الفراتي في ترجمتين واختلاف تأريخه",
+      "summary": "يضع نصّ «سوريّتنا» خبر الزواج في أواخر ١٩١٩ ويؤرّخه شرح ثقافي بسنة ١٩٢١، وترد إحالة إلى أمّ الزوجة في أحدهما.",
+      "scope": "تحقيق تاريخ الزواج وصيغة الإحالة إلى أسرة الزوجة من ترجمتين.",
+      "related": [
+        "deir-furati-name-in-print-and-biography",
+        "deir-rabia-ahmad-alizzi-marriage-and-biyara"
+      ],
+      "sections": [
+        {
+          "id": "souriatna",
+          "title": "ذكر الأمّ في خبر سنة ١٩١٩",
+          "text": "تؤرّخ ترجمة «سوريّتنا» الزواج بأواخر سنة ١٩١٩، وتورد عائشة العبد الله في صيغة الإحالة إلى أمّ الزوجة. تسجّل الفهرسة صيغة القرابة التي يدلّ عليها التركيب في موضعه.",
+          "grade": "single",
+          "refs": [
+            "souriatna-155-furati-family-and-marriage"
+          ]
+        },
+        {
+          "id": "dating",
+          "title": "سنة ١٩٢١ في رواية أخرى",
+          "text": "تضع المادة الثقافيّة في النسخة المرقمنة خبر الزواج في ١٩٢١ ضمن مسار عودة الفراتي إلى مدينته. يجتمع الموضع العامّ في الروايتين، ويختلف تاريخ المناسبة.",
+          "grade": "conflicting",
+          "refs": [
+            "souriatna-155-furati-family-and-marriage",
+            "bahrain-culture-sdc12-furati-1921-marriage"
+          ]
+        },
+        {
+          "id": "marriage-act",
+          "title": "صيغة الاسم في قيد مستقلّ",
+          "text": "يُطلب قيد مؤرّخ يذكر اسم الزوجة ويضبط متى تمّ الزواج. ويمكن البحث في صحافة العصر أو أوراق العائلة بمقابلة صيغ اسم الفراتي في المطبوعات.",
+          "grade": "unresolved",
+          "refs": [
+            "souriatna-155-furati-family-and-marriage",
+            "bahrain-culture-sdc12-furati-1921-marriage",
+            "babetin-muhammad-furati-author-entry"
+          ]
+        }
+      ],
+      "also": [
+        "heritage"
+      ],
+      "axis": "people",
+      "period": "modern",
+      "topic": "تأريخ قيد المصاهرة",
+      "focus": "الفراتي وخبر الزواج",
+      "batch": 12,
+      "edition": 29,
+      "places": [
+        "deir"
+      ],
+      "question": "deir-furati-1919-1921-marriage-record"
+    },
+    {
+      "id": "deir-labiba-dakhil-abdulqadir-farhan-two-kin-records",
+      "title": "لبيبة الدخيل وعبد القادر الفيّاض بين قيد الزواج ونسب الزوج",
+      "summary": "تجمع الدراسة بين شهادتَي زواج لبيبة من المهندس عبد القادر فرحان الفيّاض وبين ذكر عبد القادر في أولاد فرحان الأبوهف.",
+      "scope": "تعيين قرينة مشتركة بين مدخلي الدخيل والأبوهف وتحديد ما يحتاجه الربط من وثيقة.",
+      "related": [
+        "labiba-dakhil-teaching-and-mayadin",
+        "deir-abu-salih-farhan-abuhaf-kin-names"
+      ],
+      "sections": [
+        {
+          "id": "marriage",
+          "title": "اسم الزوج في ترجمتَي لبيبة",
+          "text": "يسمّي ملفّ «كلام رصاص» عبد القادر فرحان الفيّاض زوجًا للبيبة الدخيل بعد عودتها من حلب في خبر سنة ١٩٣٧. ويوافقه خبر تكريمها في اسم الزوج ومهنته الهندسيّة.",
+          "grade": "corroborated",
+          "refs": [
+            "kalam-rasas-labiba-2015",
+            "khafaji-labiba-honor-1959"
+          ]
+        },
+        {
+          "id": "parent",
+          "title": "عبد القادر في قائمة أبناء فرحان",
+          "text": "تضع ترجمة فرحان الفيّاض الكنج، المُلقّب بالأبوهف، اسم عبد القادر بين أبنائه. ويجتمع في خبر لبيبة اسم عبد القادر مع فرحان والفيّاض، وهي قرينة للرجوع بين مدخلَي الأسرتين.",
+          "grade": "single",
+          "refs": [
+            "syrmh-deir-farhan-abuhaf-kunya-family",
+            "khafaji-labiba-honor-1959"
+          ]
+        },
+        {
+          "id": "act",
+          "title": "ما يحتاجه تعيين طرفَي المصاهرة",
+          "text": "يُطلب قيد زواج أو سجلّ مهني يسمّي المهندس باسم أبيه وجدّه؛ يفيد ذلك في ضبط إحالة فرحان في اسم الزوج وفي تأريخ العقد وموضعه.",
+          "grade": "unresolved",
+          "refs": [
+            "syrmh-deir-farhan-abuhaf-kunya-family",
+            "kalam-rasas-labiba-2015",
+            "khafaji-labiba-honor-1959"
+          ]
+        }
+      ],
+      "also": [
+        "institutions"
+      ],
+      "axis": "people",
+      "period": "modern",
+      "topic": "المصاهرة بين بطاقتين أسريّتين",
+      "focus": "لبيبة وعبد القادر فرحان الفيّاض",
+      "batch": 12,
+      "edition": 29,
+      "places": [
+        "deir",
+        "mayadin",
+        "aleppo-city"
+      ],
+      "question": "deir-labiba-abdulqadir-farhan-marriage-and-parent"
+    },
+    {
+      "id": "deir-abd-alkarim-farhan-parliament-name-1961",
+      "title": "عبد الكريم الفرحان الفيّاض في قيد مجلس سنة ١٩٦١",
+      "summary": "يقابل قيد العضويّة الذي يسمّي عبد الكريم الفرحان الفيّاض الاسم الوارد في قائمة أولاد فرحان الأبوهف.",
+      "scope": "مقابلة وظيفة عامّة وصيغة اسم عائليّ في موردين مختلفين.",
+      "related": [
+        "deir-abu-salih-farhan-abuhaf-kin-names",
+        "deir-labiba-dakhil-abdulqadir-farhan-two-kin-records"
+      ],
+      "sections": [
+        {
+          "id": "seat",
+          "title": "قيد الرقم ٨٨",
+          "text": "يورد جدول المجلس التأسيسيّ والنيابيّ لسنة ١٩٦١ اسم عبد الكريم الفرحان الفيّاض في الصفحة المنشورة، ويربطه بدير الزور. يحتفظ الفهرس باسم العضو كما ورد في الجدول.",
+          "grade": "single",
+          "refs": [
+            "syrmh-parliament-1961-abd-alkarim-farhan"
+          ]
+        },
+        {
+          "id": "family",
+          "title": "عبد الكريم في خبر أبناء أبي صالح",
+          "text": "تعدّ ترجمة فرحان الأبوهف عبد الكريم بين أولاده. تتقاطع هذه الإحالة مع صيغة الفرحان الفيّاض في قيد العضو، ويُطلب قيد يجمع الاسم ووجه النسبة في تاريخ معلوم.",
+          "grade": "single",
+          "refs": [
+            "syrmh-deir-farhan-abuhaf-kunya-family",
+            "syrmh-parliament-1961-abd-alkarim-farhan"
+          ]
+        },
+        {
+          "id": "verification",
+          "title": "وثيقة انتخاب أو ترجمة رسميّة",
+          "text": "يمكن لقرار أو كشف انتخاب مؤرّخ أن يبيّن الصفة النيابيّة وصيغة القيد، وتفيد وثيقة مستقلّة تسمّي الأب في التحقّق من الإحالة العائليّة.",
+          "grade": "unresolved",
+          "refs": [
+            "syrmh-parliament-1961-abd-alkarim-farhan",
+            "syrmh-deir-farhan-abuhaf-kunya-family"
+          ]
+        }
+      ],
+      "also": [
+        "institutions"
+      ],
+      "axis": "people",
+      "period": "modern",
+      "topic": "سجلّ الوظيفة وصلة الأب",
+      "focus": "عبد الكريم الفرحان الفيّاض",
+      "batch": 12,
+      "edition": 29,
+      "places": [
+        "deir"
+      ],
+      "question": "deir-farhan-abdalkarim-seat-official-register"
+    },
+    {
+      "id": "deir-muhammad-nafi-abdalkarim-shami-father-lessons",
+      "title": "محمّد نافع شامي ووالده عبد الكريم في دير الزور",
+      "summary": "تربط ترجمتان قدوم محمّد نافع إلى الدير بعمل والده، وتورد إحداهما موادّ التعليم التي أخذها عنه في المدينة.",
+      "scope": "قراءة صلة الأب والابن ومسار الوظيفة ودروس البيت وتوثيق المتن التعليميّ.",
+      "related": [
+        "deir-abd-aljabbar-almufti-father-ijaza-1961",
+        "deir-haydar-arfi-father-and-editions"
+      ],
+      "sections": [
+        {
+          "id": "arrival",
+          "title": "قدوم الابن مع والده",
+          "text": "تعرّف الترجمة محمّد نافع باسم والده عبد الكريم شامي، وتذكر عمل عبد الكريم في معرّة النعمان قبل انتقالهما إلى دير الزور في العهد الفيصليّ. ويؤرّخ صاحبها رجوعهما إلى إدلب بعام ١٩٢٥.",
+          "grade": "single",
+          "refs": [
+            "syrmh-muhammad-nafi-shami-father-and-deir"
+          ]
+        },
+        {
+          "id": "lessons",
+          "title": "ما قرأه محمّد نافع في الدير",
+          "text": "تذكر ترجمة رابطة العلماء أن الابن درس على أبيه المعاملات في كتاب القدوريّ وشرح الرحبيّة، وتسمّي شيوخًا آخرين أخذ عنهم في المدينة. وتقرن الدراستَين صلة الأبوة ومرحلة التربية في الدير.",
+          "grade": "single",
+          "refs": [
+            "islamsyria-muhammad-nafi-shami-learning-with-father",
+            "syrmh-muhammad-nafi-shami-father-and-deir"
+          ]
+        },
+        {
+          "id": "records",
+          "title": "تعيين صفة الأب وتاريخ الانتقال",
+          "text": "تُطلب إفادة من سجلّ وظائف المحكمة تسمّي عبد الكريم وتؤرّخ مباشرته. يساعد ذلك في تفصيل مسار الأب والابن، إلى جانب سجلّ المرحلة الإعداديّة أو سند يصف تعليم الابن في المدينة.",
+          "grade": "unresolved",
+          "refs": [
+            "syrmh-muhammad-nafi-shami-father-and-deir",
+            "islamsyria-muhammad-nafi-shami-learning-with-father"
+          ]
+        }
+      ],
+      "also": [
+        "institutions"
+      ],
+      "axis": "people",
+      "period": "modern",
+      "topic": "الأب المعلّم وسجلّ الوظيفة",
+      "focus": "محمّد نافع وعبد الكريم شامي",
+      "batch": 12,
+      "edition": 29,
+      "places": [
+        "deir"
+      ],
+      "question": "deir-shami-deir-work-posting-and-lessons"
+    },
+    {
+      "id": "deir-hatla-abdullah-garabed-kunz-may1985",
+      "title": "عبدالله وكارابيد في صور حطلة سنة ١٩٨٥",
+      "summary": "تجمع صور زيارة حطلة وسرد الرحلة اسم عبدالله وكارابيد لشخص من زيتون عاش قرب دير الزور.",
+      "scope": "قراءة صيغ الاسم لشخص تاريخيّ في الشهادة الميدانيّة وشروح صورها.",
+      "related": [
+        "deir-johar-aslanian-helen-names-and-aleppo",
+        "deir-loucia-kevork-intake-record-maternal-link"
+      ],
+      "sections": [
+        {
+          "id": "visit",
+          "title": "زيارة المصوّر والاسم الذي دوّنه",
+          "text": "يضع سرد الرحلة لقاء فولفغانغ كونتس بعبدالله في ٥ أيّار ١٩٨٥ بعد عودته إلى منطقة دير الزور. ويسجّل كارابيد اسمًا أسبق، وتربط شروح الصور الشخص بزيتون وبإقامته في حطلة.",
+          "grade": "single",
+          "refs": [
+            "houshamadyan-kunz-hatla-portraits-and-families-1985"
+          ]
+        },
+        {
+          "id": "family",
+          "title": "موضع الأسرة في سجلّ الرحلة",
+          "text": "تقدّم الشروح صورَ عبدالله في حطلة بوصفها جزءًا من زيارة أسرته. ويذكر السرد زواجين ضمن مسيرته، وتبقى صيغ أسماء الزوجتين وتواريخ العقدين بحاجة إلى وثائق أخرى.",
+          "grade": "single",
+          "refs": [
+            "houshamadyan-kunz-hatla-portraits-and-families-1985"
+          ]
+        },
+        {
+          "id": "evidence",
+          "title": "تمييز زمن الصورة من زمن تغيّر الاسم",
+          "text": "تؤرّخ الرحلة لقاء المصوّر، ويخبر متنها عن استعمال الاسم عبدالله في مرحلة سابقة. ويمكن مقابلة شرح الصورة بمقابلة مؤرّخة أو قيد يسجّل اسم كارابيد قبل مرحلة حطلة.",
+          "grade": "unresolved",
+          "refs": [
+            "houshamadyan-kunz-hatla-portraits-and-families-1985"
+          ]
+        }
+      ],
+      "also": [
+        "migration"
+      ],
+      "axis": "people",
+      "period": "modern",
+      "topic": "الاسم في الصورة والشهادة",
+      "focus": "عبدالله وكارابيد في حطلة",
+      "batch": 12,
+      "edition": 29,
+      "places": [
+        "deir",
+        "hatla-ocha"
+      ],
+      "question": "deir-hatla-garabed-abdullah-recorded-names"
+    },
+    {
+      "id": "deir-hatla-srpouhi-papazian-family-photo-hypothesis",
+      "title": "سربوهي بابازيان وصورة الإخوة في حطلة",
+      "summary": "توثّق مجموعة كونتس وجود صورة لأسرة فابريكاتوريان لدى سربوهي، ويعرض شرحها احتمال صلة بالمصاهرة.",
+      "scope": "تمييز ما يظهر في الصورة من تفسير الصلة العائليّة الذي يقدّمه الشرح.",
+      "related": [
+        "deir-hatla-abdullah-garabed-kunz-may1985",
+        "deir-mary-kyurdjian-and-beatrice-arslanian-portraits"
+      ],
+      "sections": [
+        {
+          "id": "portrait",
+          "title": "صورة سربوهي ومكان التقاطها",
+          "text": "تعرّف المجموعة صاحبة الصورة باسم سربوهي بابازيان، وتربط منشأها برودوستو، تِكيرداغ حاليًا. وتضع صورةً لها أمام بيتها في حطلة ضمن صور رحلة سورية سنة ١٩٨٥.",
+          "grade": "single",
+          "refs": [
+            "houshamadyan-kunz-hatla-portraits-and-families-1985"
+          ]
+        },
+        {
+          "id": "possession",
+          "title": "الصورة التي تحملها",
+          "text": "تعرض إحدى الصور سربوهي وهي تحمل صورة يعرّف ناشرها أصحابها بالإخوة الخمسة فابريكاتوريان من معمورة العزيز. وتذكر الشروح أن هذه الصورة كانت معلّقة في بيتها في حطلة.",
+          "grade": "single",
+          "refs": [
+            "houshamadyan-kunz-hatla-portraits-and-families-1985"
+          ]
+        },
+        {
+          "id": "marriage",
+          "title": "صلة مرجّحة في تعليق الصور",
+          "text": "يربط الشرح إحدى أخوات الإخوة بزواج في رودوستو، ويرجّح أنّ الرجل كان من أعمام سربوهي أو أخوالها وفق لفظ القرابة العامّ المستعمل في الترجمة. تُطلب تسمية الطرفين في سجلّ زواج أو تعليق أسري مؤرّخ لتحديد صلة القرابة.",
+          "grade": "unresolved",
+          "refs": [
+            "houshamadyan-kunz-hatla-portraits-and-families-1985"
+          ]
+        }
+      ],
+      "also": [
+        "migration"
+      ],
+      "axis": "people",
+      "period": "modern",
+      "topic": "الصورة وقرائن المصاهرة",
+      "focus": "سربوهي بابازيان في حطلة",
+      "batch": 12,
+      "edition": 29,
+      "places": [
+        "deir",
+        "hatla-ocha",
+        "rodosto-papazian"
+      ],
+      "question": "deir-hatla-srpouhi-papazian-relative-of-fabrikatorian"
+    },
+    {
+      "id": "deir-mansoura-madigian-and-amsih-aleppo-as08",
+      "title": "منصورة ماديجيان وأمسيح في قيد حلب ومسار دير الزور",
+      "summary": "تجمع الدراسة بين صورة سجلّ تذكر أبناء منصورة، وشرح صورة ينسب إليها ابنًا اسمه أمسيح، وقراءة حديثة تراجع اختلاف الرسم.",
+      "scope": "قراءة الأمومة والمصاهرة في قيد استقبال تاريخيّ مع ضبط زمن الملاحظات وحدودها.",
+      "related": [
+        "deir-loucia-kevork-intake-record-maternal-link",
+        "deir-johar-aslanian-helen-names-and-aleppo"
+      ],
+      "sections": [
+        {
+          "id": "mother",
+          "title": "الأمّ في الصورة الأولى",
+          "text": "يعرض معهد ومتحف الإبادة الأرمنيّة قيد منصورة يوسُف ماديجيان في الصورة الأولى من صفحة بيت الاستقبال. وفي تعليق على صورة مجاورة يرد أمسيح ميخائيل تازي بوصفه ابن منصورة، ويظهر رسم مختلف للقبها في التعليق.",
+          "grade": "original",
+          "refs": [
+            "agmi-loucia-meguerditchian-aleppo-intake-1931",
+            "agmc-mansoura-madigian-aleppo-as08"
+          ]
+        },
+        {
+          "id": "deir",
+          "title": "ذكر الزواج في مسار الدير",
+          "text": "يروي القيد قدوم منصورة من جهة ماردين مع ابن وابنة بعد وفاة زوجها. ويذكر رواية زواج في دير الزور في ظروف التهجير ووجود الطفلين معها، قبل متابعة مسير الإقامة. وضع البحث الكندي مسألة ظروف الموافقة ضمن حدود الرواية المنقولة.",
+          "grade": "single",
+          "refs": [
+            "agmi-loucia-meguerditchian-aleppo-intake-1931",
+            "agmc-mansoura-madigian-aleppo-as08"
+          ]
+        },
+        {
+          "id": "date",
+          "title": "تاريخ نهاية الرعاية واسم الابنة",
+          "text": "يحدّد التفريغ ٢ حزيران ١٩٢٤ تاريخ خروج منصورة من الرعاية إلى ذويها. ويورد القيد خبر الابنة من دون تسمية في الموضع المقروء. يحتاج ربط اسم أمسيح بالابن المذكور في المتن وتعيين الابنة إلى ملفات استقبال أخرى.",
+          "grade": "unresolved",
+          "refs": [
+            "agmi-loucia-meguerditchian-aleppo-intake-1931",
+            "agmc-mansoura-madigian-aleppo-as08"
+          ]
+        }
+      ],
+      "also": [
+        "people"
+      ],
+      "axis": "migration",
+      "period": "modern",
+      "topic": "الأمّ والابن في وثائق الاستقبال",
+      "focus": "منصورة يوسُف ماديجيان وأمسيح",
+      "batch": 12,
+      "edition": 29,
+      "places": [
+        "deir",
+        "aleppo-city",
+        "mardin-city"
+      ],
+      "question": "deir-mansoura-as08-family-file"
+    },
+    {
+      "id": "deir-busayrah-aram-son-of-santur-in-odian",
+      "title": "آرام بن سانتور في رواية أوديان عن البصيرة",
+      "summary": "تنقل دراسة مقارنة اسم آرام بصيغة سانتور أوغلو وتشرح البنوّة، وتتيح فهرسة الاسم في موضعه من شهادة أوديان.",
+      "scope": "تعيين اسم أب داخل صيغة عثمانيّة وموضع صاحبها في رواية عن البصيرة.",
+      "related": [
+        "deir-lousin-mariam-and-yebraksee-keghanous",
+        "deir-artin-kitabjian-and-father-krikor"
+      ],
+      "sections": [
+        {
+          "id": "name",
+          "title": "تعيين الأب بصيغة أوغلو",
+          "text": "تنقل تيسّا هوفمان عن أوديان اسم Santur Oğlu Aram، وتُفسّر ترتيب الاسم بمعنى آرام بن سانتور. يجمع مدخل الأرشيف الصيغة المنقولة وتعريبها المشروح للبحث في طبعات المذكّرات.",
+          "grade": "single",
+          "refs": [
+            "hofmann-ijags-2019-santur-oglu-aram-busayrah"
+          ]
+        },
+        {
+          "id": "place",
+          "title": "البصيرة في موضع اللقاء",
+          "text": "تذكر الدراسة أن أوديان التقى بآرام في موضع منفاه الذي تكتبه El Bousera، وتربط أصل آرام بحاجين في كيليكيا. تُفهرس صلة المكان من الرواية دون تعيين مقرّ سكن مفصّل.",
+          "grade": "single",
+          "refs": [
+            "hofmann-ijags-2019-santur-oglu-aram-busayrah",
+            "gomidas-odian-deir-exile-return-edition-2009"
+          ]
+        },
+        {
+          "id": "two-forms",
+          "title": "البحث في الطبعتين",
+          "text": "تُطلب مقابلة موضع الاسم في طبعة أرمنيّة منشورة وطبعة إنكليزيّة مع فهرسها، ثمّ شاهد مستقلّ يسمّي آرام وأباه. يتيح ذلك متابعة الرسم قبل إدراجه تحت لقب أسريّ.",
+          "grade": "unresolved",
+          "refs": [
+            "hofmann-ijags-2019-santur-oglu-aram-busayrah",
+            "gomidas-odian-deir-exile-return-edition-2009"
+          ]
+        }
+      ],
+      "also": [
+        "migration"
+      ],
+      "axis": "people",
+      "period": "ottoman",
+      "topic": "البنوّة في صيغة الاسم",
+      "focus": "آرام بن سانتور عند أوديان",
+      "batch": 12,
+      "edition": 29,
+      "places": [
+        "deir",
+        "busayrah"
+      ],
+      "question": "deir-aram-son-of-santur-odian-name-variants"
+    },
+    {
+      "id": "deir-krikor-karkur-kitabjioghlu-property-name",
+      "title": "كريكور كتابجيان ورسم اسمه في سند دار قيصريّة",
+      "summary": "تعرض مجموعة الأسرة سند الدار الذي تقرأ فيه اسم كريكور بصيغة Karkur Kitabjioghlu، وتقابله مع صيغة الاسم في رواية الحرفة بالدير.",
+      "scope": "مقابلة رسم الاسم في سند ملكيّة وفي شهادة عن الأب والابن الصائغين.",
+      "related": [
+        "deir-artin-kitabjian-and-father-krikor",
+        "deir-kitabjian-benlian-arousiag-mother-family-portrait"
+      ],
+      "sections": [
+        {
+          "id": "deed",
+          "title": "رسم الاسم في تعليق سند الدار",
+          "text": "تُظهر المجموعة صفحتين تصفهما بسند دار كريكور كتابجيان في قيصريّة. وتقرأ صيغة الاسم فيه على هيئة Karkur Kitabjioghlu. تحفظ البطاقة قراءة الناشر كما وردت بجانب صورتي السند.",
+          "grade": "original",
+          "refs": [
+            "houshamadyan-kitabjian-family-1909-and-1925"
+          ]
+        },
+        {
+          "id": "goldsmith",
+          "title": "صورة المهنة ومسار الأسرة",
+          "text": "تسمّي روايتا الأسرة والصاغة كريكور والد آرتين. وترد في ترجمة آرتين شهادة العمل مع أبيه بدير الزور. يربط جمع الصيغ بين البحث عن الدار في موطن سابق والبحث عن اسم الأب في سجلّ المهن بالدير.",
+          "grade": "single",
+          "refs": [
+            "houshamadyan-kitabjian-family-1909-and-1925",
+            "houshamadyan-kayseri-silversmiths-kitabjian-kin",
+            "houshamadyan-kitabjian-ucla-interview-deir-pages"
+          ]
+        },
+        {
+          "id": "scope",
+          "title": "حدود ملكيّة العقار في الدليل",
+          "text": "يخصّ السند دارًا في قيصريّة. ويساعد الحصول على قراءة كاملة لأصل السند وعلى سجلّ مهنة مؤرّخ في إيضاح رسم الاسم وتوقيت انتقال الأسرة إلى مجال الدير.",
+          "grade": "unresolved",
+          "refs": [
+            "houshamadyan-kitabjian-family-1909-and-1925",
+            "houshamadyan-kayseri-silversmiths-kitabjian-kin"
+          ]
+        }
+      ],
+      "also": [
+        "economy"
+      ],
+      "axis": "people",
+      "period": "ottoman",
+      "topic": "الاسم في سند الملكيّة",
+      "focus": "كريكور كتابجيان في سند الدار",
+      "batch": 12,
+      "edition": 29,
+      "places": [
+        "deir",
+        "kayseri-kitabjian-origin"
+      ],
+      "question": "deir-karkur-kitabjioghlu-deed-full-reading"
+    },
+    {
+      "id": "deir-kitabjian-matosian-wedding-photo-21-september-1925",
+      "title": "صورة زواج آرتين وبياتريس بعد تاريخ الرخصة",
+      "summary": "تضع مجموعة كتابجيان صورة الزواج في ٢١ أيلول ١٩٢٥ وتنسبها إلى المصوّر آغوب، بينما تحمل رخصة حلب تاريخ ١٦ أيلول.",
+      "scope": "مقابلة صورة زواج مع وثيقة إصدار الرخصة وتعيين دلالة التاريخين.",
+      "related": [
+        "deir-kitabdjian-matosian-1925-marriage-licence",
+        "deir-kitabjian-two-artins-aleppo-postdeportation-photo"
+      ],
+      "sections": [
+        {
+          "id": "portrait",
+          "title": "تعليق صورة الزواج",
+          "text": "تصف مجموعة كتابجيان صورةً في حلب بأنّها صورة زواج بياتريس ماتوسيان وآرتين كتابجيان، وتؤرّخها في ٢١ أيلول ١٩٢٥ وتنسبها إلى المصوّر آغوب.",
+          "grade": "single",
+          "refs": [
+            "houshamadyan-kitabjian-family-1909-and-1925"
+          ]
+        },
+        {
+          "id": "license",
+          "title": "الفاصل بين التاريخين",
+          "text": "تسبق الرخصة الصادرة عن مطرانيّة حلب في ١٦ أيلول تاريخ الصورة بخمسة أيّام. يظهر اسم الزوجين في الوثيقة والشرح، ويتيح اجتماعهما في مجموعة الأسرة قراءة تسلسل الإذن والتصوير.",
+          "grade": "original",
+          "refs": [
+            "houshamadyan-kitabdjian-matosian-marriage-licence",
+            "houshamadyan-kitabjian-family-1909-and-1925"
+          ]
+        },
+        {
+          "id": "rite",
+          "title": "قيد المراسم",
+          "text": "تشير الصورة إلى مناسبة الزواج وفق شرحها، وتساعد على حصر البحث في أيام أيلول، فيما يظلّ دفتر المراسم أصلًا مطلوبًا لتوثيق يوم إتمام الزواج.",
+          "grade": "unresolved",
+          "refs": [
+            "houshamadyan-kitabdjian-matosian-marriage-licence",
+            "houshamadyan-kitabjian-family-1909-and-1925"
+          ]
+        }
+      ],
+      "also": [
+        "heritage"
+      ],
+      "axis": "people",
+      "period": "modern",
+      "topic": "تاريخ الصورة وتاريخ الرخصة",
+      "focus": "صورة زواج كتابجيان وماتوسيان",
+      "batch": 12,
+      "edition": 29,
+      "places": [
+        "deir",
+        "aleppo-city"
+      ],
+      "question": "deir-matosian-wedding-portrait-and-rite-date"
     }
   ],
   "releases": [
@@ -44247,6 +46344,11 @@
       "edition": 28,
       "count": 25,
       "notes": "خمس وعشرون دراسة تفتتح دفعة «الكنى والمصاهرات»، وتقرأ صلات القرابة في التراجم والوثائق وسجلّات المهن. يفهرس الإصدار رخصة زواج مؤرّخة في حلب وقيد استقبال يسمّي طفلةً انفصلت عن أمّها في دير الزور، ويتتبّع أسماء معلّمات وطبيبات وصيغ أسماء المؤلّفين. يحمل دليل الأسر الشاهد وتقدير دلالته وسؤال المتابعة حيث يلزم."
+    },
+    {
+      "edition": 29,
+      "count": 25,
+      "notes": "خمس وعشرون دراسة تُتمّ دفعة «الكنى والمصاهرات». يوثّق الإصدار انتقال الأسماء بين أجيال الأسرة، ويقابل سند دار وصورًا ورخصة زواج، ويقرأ رواية وضحى الحجيلان عن إسطبل دير الزور وشواهد تعلّم الأبناء من آبائهم. ويضبط دلالة تاريخَي الرعاية في قيدَي منصورة ولوسيا."
     }
   ]
 }
