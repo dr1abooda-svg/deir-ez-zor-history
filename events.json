@@ -6742,5 +6742,133 @@
     "topic": "البلديّة ونشأة المرافق",
     "period": "recent",
     "axis": "institutions"
+  },
+  {
+    "id": "cantineau-mayadin-field-notebook-1935",
+    "iso": "1935",
+    "date": "١٩٣٥",
+    "title": "ملاحظات كانتينو الميدانيّة عن الميادين",
+    "where": "الميادين",
+    "description": "يؤرّخ لانتان مادّة دفتر كانتينو إلى ١٩٣٥ ويثبت نسبتها في القيود المنقولة.",
+    "precision": "year",
+    "sort": 1935,
+    "source": "lentin-mayadin-lexical-notes-and-cantineau-fieldnotes-2013",
+    "article": "mayadin-lexical-collection-cantineau-1935-and-late1970s",
+    "places": [
+      "mayadin"
+    ],
+    "topic": "اللفظ الديري في الشهادات",
+    "period": "modern",
+    "axis": "heritage"
+  },
+  {
+    "id": "behnstedt-syrian-atlas-map-volume-1997",
+    "iso": "1997",
+    "date": "١٩٩٧",
+    "title": "صدور مجلّد خرائط أطلس اللهجات السوريّة",
+    "where": "فيسبادن",
+    "description": "تحدّد صفحة العنوان مجلّد الخرائط لبيتر بِينشتِدت، الذي يحيل إليه لانتان بأرقام مواضع من الفرات.",
+    "precision": "year",
+    "sort": 1997,
+    "source": "behnstedt-syrian-linguistic-atlas-map-volume-1997",
+    "article": "deir-abu-kamal-and-mid-euphrates-four-linguistic-survey-points",
+    "places": [
+      "deir",
+      "abu-kamal",
+      "zabari-euphrates-linguistic-survey-point"
+    ],
+    "topic": "اللفظ الديري في الشهادات",
+    "period": "modern",
+    "axis": "geography"
+  },
+  {
+    "id": "lentin-mayadin-lexicon-chapter-published-2013",
+    "iso": "2013",
+    "date": "٢٠١٣",
+    "title": "نشر فصل مفردات الميادين ضمن كتاب جماعيّ",
+    "where": "الميادين",
+    "description": "يجمع الفصل بين قيود دفتر ١٩٣٥ وملاحظات ميدانيّة من أواخر السبعينيّات.",
+    "precision": "year",
+    "sort": 2013,
+    "source": "lentin-mayadin-lexical-notes-and-cantineau-fieldnotes-2013",
+    "article": "mayadin-lexical-collection-cantineau-1935-and-late1970s",
+    "places": [
+      "mayadin"
+    ],
+    "topic": "اللفظ الديري في الشهادات",
+    "period": "recent",
+    "axis": "heritage"
+  },
+  {
+    "id": "university-vienna-deir-dialect-thesis-2019",
+    "iso": "2019",
+    "date": "٢٠١٩",
+    "title": "تأريخ رسالة فيينا عن لهجة دير الزور",
+    "where": "فيينا",
+    "description": "تسجّل بطاقة الجامعة الرسالة لسنة ٢٠١٩، وتصف عيّنة جُمعت في فيينا.",
+    "precision": "year",
+    "sort": 2019,
+    "source": "univie-ercegovcevic-deir-dialect-vienna-corpus-2019",
+    "article": "deir-dialect-vienna-speech-sample-collection-2016-2019",
+    "places": [
+      "deir"
+    ],
+    "topic": "اللفظ الديري في الشهادات",
+    "period": "recent",
+    "axis": "heritage"
+  },
+  {
+    "id": "essex-negative-polarity-deir-thesis-deposited-2022",
+    "iso": "2022-09-09",
+    "date": "٩ أيلول ٢٠٢٢",
+    "title": "إيداع رسالة القطبيّة السلبيّة في لهجة الدير",
+    "where": "مستودع جامعة إسيكس",
+    "description": "يؤرّخ المستودع إتاحة بطاقة هذا العمل عن صيغ نحويّة في كلام دير الزور.",
+    "precision": "day",
+    "sort": 2022.6876712328767,
+    "source": "essex-alftayeh-deir-negative-polarity-2022",
+    "article": "deir-negative-polarity-forms-in-alftayeh-2022",
+    "places": [
+      "deir"
+    ],
+    "topic": "اللفظ الديري في الشهادات",
+    "period": "recent",
+    "axis": "heritage"
+  },
+  {
+    "id": "essex-conditional-deir-thesis-deposited-2025",
+    "iso": "2025-08-20",
+    "date": "٢٠ آب ٢٠٢٥",
+    "title": "إيداع نسخة رقميّة من رسالة الشرط في لهجة الدير",
+    "where": "مستودع جامعة إسيكس",
+    "description": "يؤرّخ السجلّ الإيداع الرقميّ، وتؤرّخ صفحة الرسالة العمل نفسه إلى ٢٠١١.",
+    "precision": "day",
+    "sort": 2025.6328767123289,
+    "source": "essex-al-hilal-deir-conditional-thesis-2011",
+    "article": "deir-conditional-sentences-alhilal-thesis-and-digital-deposit",
+    "places": [
+      "deir"
+    ],
+    "topic": "اللفظ الديري في الشهادات",
+    "period": "recent",
+    "axis": "heritage"
+  },
+  {
+    "id": "radawi-qal-deir-study-published-2025",
+    "iso": "2025-09-05",
+    "date": "٥ أيلول ٢٠٢٥",
+    "title": "النشر الإلكترونيّ لدراسة وظائف «قال» في كلام الدير",
+    "where": "موقع الدورية",
+    "description": "تؤرّخ بطاقة الناشر مقال رضّاوي عن وظائف «قال» في الحديث الديريّ.",
+    "precision": "day",
+    "sort": 2025.676712328767,
+    "source": "benjamins-radawi-qal-grammatical-functions-deir-2025",
+    "article": "deir-qal-in-speaking-and-stance-functions-radawi-2025",
+    "places": [
+      "deir"
+    ],
+    "topic": "اللفظ الديري في الشهادات",
+    "period": "recent",
+    "axis": "heritage"
   }
 ]

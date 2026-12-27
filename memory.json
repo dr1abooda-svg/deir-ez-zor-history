@@ -1126,6 +1126,28 @@
       "article": "deir-old-city-waqf-parcels-decrees-1946-and-1971",
       "place": "old-deir",
       "period": "modern"
+    },
+    {
+      "id": "behnstedt-atlas-map-volume-title-leaf",
+      "title": "عنوان مجلّد خرائط الأطلس السوريّ",
+      "date": "١٩٩٧",
+      "source": "behnstedt-syrian-linguistic-atlas-map-volume-1997",
+      "kind": "صفحة عنوان متاحة من الناشر",
+      "note": "تعيّن الصفحة مؤلّف الأطلس وتاريخ مجلّد الخرائط الذي استُعملت منه أرقام نقاط الفرات.",
+      "article": "deir-abu-kamal-and-mid-euphrates-four-linguistic-survey-points",
+      "place": "deir",
+      "period": "modern"
+    },
+    {
+      "id": "horaib-word-formation-printed-issue-29",
+      "title": "صفحة بنية الكلمة في مقالة حريب",
+      "date": "العدد ٢٩",
+      "source": "syrbook-horaib-deir-colloquial-contractions-issue29",
+      "kind": "صفحة دوريّة في أصلها المصوّر",
+      "note": "تُراجع صياغة أمثلة النحت في صفحة المقالة المتاحة من الهيئة السوريّة العامّة للكتاب.",
+      "article": "deir-horaib-hassaa-and-ishkon-word-formation-notes",
+      "place": "deir",
+      "period": "recent"
     }
   ],
   "testimonies": [

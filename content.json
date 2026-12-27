@@ -1,5 +1,5 @@
 {
-  "version": "39.0.0",
+  "version": "40.0.0",
   "periods": [
     {
       "id": "ancient",
@@ -11869,6 +11869,344 @@
       "url": "https://furat.alwehda.gov.sy/?p=210099",
       "note": "يذكر الخبر اجتماعًا بشأن الأفران وقرار إغلاق فرن البلديّة مؤقّتًا لإجراء الصيانة.",
       "workTitle": "مجلس مدينة الميادين يناقش واقع الأفران وخطّة تطوير العمل"
+    },
+    {
+      "id": "lentin-mayadin-briq-brij-water-and-coffee-vessels",
+      "title": "المقابلة بين تسميات إبريق الماء والقهوة في ألفاظ الميادين",
+      "by": "جيروم لانتان، فصل منشور لدى Brill",
+      "year": 2013,
+      "type": "فصل معجميّ، نسخة المؤلّف",
+      "locator": "الموادّ في قسم الباء، قيدا brīq وbrīǧ المرفق بعلامة JC",
+      "url": "https://www.academia.edu/30361165/Lexical_notes_on_the_dialect_of_Mayadin_eastern_Syria_in_the_late_1970s_with_Jean_Cantineaus_fieldnotes_of_1935",
+      "note": "يفرّق النصّ في قيدين بين دلالة إناء الماء، ودلالة مدوّنة في أوراق كانتينو لوعاء القهوة.",
+      "workTitle": "Lexical Notes on the Dialect of Mayadin",
+      "original": "lentin-mayadin-lexical-notes-and-cantineau-fieldnotes-2013",
+      "relation": "قراءة موضعيّة من الفصل نفسه بحسب موضع الشاهد الذي تعيّنه البطاقة"
+    },
+    {
+      "id": "lentin-mayadin-irrigation-channel-and-well-lexical-entries",
+      "title": "مجرى السقي والبئر في مفردات الميادين عند لانتان",
+      "by": "جيروم لانتان، فصل منشور لدى Brill",
+      "year": 2013,
+      "type": "فصل معجميّ، نسخة المؤلّف",
+      "locator": "قيد sāǧe في السين وقيد nabʿiyye في النون",
+      "url": "https://www.academia.edu/30361165/Lexical_notes_on_the_dialect_of_Mayadin_eastern_Syria_in_the_late_1970s_with_Jean_Cantineaus_fieldnotes_of_1935",
+      "note": "يعطي الفصل شرحًا لمجرى السقي وقيدًا آخر لبئر تُستعمل للريّ ضمن موضعين من قائمة الألفاظ.",
+      "workTitle": "Lexical Notes on the Dialect of Mayadin",
+      "original": "lentin-mayadin-lexical-notes-and-cantineau-fieldnotes-2013",
+      "relation": "قراءة موضعيّة من الفصل نفسه بحسب موضع الشاهد الذي تعيّنه البطاقة"
+    },
+    {
+      "id": "lentin-cantineau-mayadin-plough-handle-and-beam-glosses",
+      "title": "يد المحراث وجزء من ذراعه في قيد كانتينو عن الميادين",
+      "by": "جيروم لانتان، فصل منشور لدى Brill",
+      "year": 2013,
+      "type": "نقل لأوراق بحث ميدانيّ",
+      "locator": "مطلع قيد yaddä في الياء، وقيد wṣöl في الواو، وكلاهما مرتبط بدفتر كانتينو",
+      "url": "https://www.academia.edu/30361165/Lexical_notes_on_the_dialect_of_Mayadin_eastern_Syria_in_the_late_1970s_with_Jean_Cantineaus_fieldnotes_of_1935",
+      "note": "ترد تسميتان لأجزاء من أداة الحراثة في قيدين منسوبين إلى دفتر كانتينو، مع شرح موضع كلّ جزء.",
+      "workTitle": "Lexical Notes on the Dialect of Mayadin",
+      "original": "lentin-mayadin-lexical-notes-and-cantineau-fieldnotes-2013",
+      "relation": "قراءة موضعيّة من الفصل نفسه بحسب موضع الشاهد الذي تعيّنه البطاقة"
+    },
+    {
+      "id": "omran-alkhalf-deir-istinta-page117",
+      "title": "«أنطى» وتنوّع نطقها في وصف اللهجة الفراتيّة",
+      "by": "مسعود أحمد الخلف، عمران",
+      "year": 2022,
+      "type": "بحث صوتيّ",
+      "locator": "ص ١١٧ المطبوعة، الصورة ١٧، فقرة العين والنون",
+      "url": "https://ojs.acrps.ai/index.php/omran/ar/article/view/issue041-art04",
+      "note": "يورد البحث نطق الفعل بالعين وبالنون في العيّنة المدروسة، ويضعه في باب الاستنطاء. تتضمّن صفحة الدوريّة رابط الملفّ المصوّر.",
+      "workTitle": "اللهجة الفراتية السورية في محافظة دير الزور: دراسة صوتية ودلالية",
+      "original": "omran-alkhalf-2022-dialect-method",
+      "relation": "فحص مثال الاستنطاء في صفحة محدّدة من البحث نفسه"
+    },
+    {
+      "id": "tabbal-deir-dialect-istinta-and-imala-2019",
+      "title": "الاستنطاء والإمالة في مقال عبّاس الطبّال",
+      "by": "عبّاس الطبّال، حضارة وتراث دير الزور",
+      "year": 2019,
+      "type": "مقالة لغويّة محلّيّة",
+      "locator": "الفقرتان الأولى والثانية، أمثلة فعل العطاء والإمالة",
+      "url": "https://www.deirez-zor.com/2019/01/07/%D9%84%D9%87%D8%AC%D8%A9-%D8%AF%D9%8A%D8%B1-%D8%A7%D9%84%D8%B2%D9%88%D8%B1-%D9%81%D8%B5%D9%8A%D8%AD%D8%A9/",
+      "note": "يشرح المقال مصطلح الاستنطاء ويذكر صورًا من كلام الدير، ويورد أمثلة للإمالة.",
+      "workTitle": "لهجة دير الزور سماتها وجذورها"
+    },
+    {
+      "id": "univie-ercegovcevic-medial-final-imala-deir-2019",
+      "title": "الإمالة في وسط الكلمة وآخرها في دراسة فيينا",
+      "by": "Aleksandra Ercegovčević، جامعة فيينا",
+      "year": 2019,
+      "type": "قسم من رسالة ماجستير",
+      "locator": "فهرس الفقرات ٢٫٢٫٤–٢٫٢٫٤٫٢، الصفحات ٢٠–٢١ وما يليها",
+      "url": "https://utheses.univie.ac.at/detail/49500",
+      "note": "يضع فهرس الرسالة الإمالة في قسم للحركات ثم يفرّعها بحسب موضعها داخل الكلمة وفي آخرها. تتيح بطاقة الجامعة رابط النسخة الكاملة.",
+      "workTitle": "Der arabische Dialekt von Dēr iz-Zōr (Syrien)",
+      "original": "univie-ercegovcevic-deir-dialect-vienna-corpus-2019",
+      "relation": "موضع صوتيّ محدّد في الرسالة نفسها"
+    },
+    {
+      "id": "tabbal-deir-taltala-imperfect-prefix-2019",
+      "title": "حركة أوّل المضارع في وصف عبّاس الطبّال",
+      "by": "عبّاس الطبّال، حضارة وتراث دير الزور",
+      "year": 2019,
+      "type": "مقالة لغويّة محلّيّة",
+      "locator": "تعريف التلتلة وفقرة صيغ المضارع للشخص والعدد",
+      "url": "https://www.deirez-zor.com/2019/01/07/%D8%A7%D9%84%D8%AA%D9%84%D8%AA%D9%84%D8%A9-%D9%84%D9%87%D8%AC%D8%A9-%D8%AF%D9%8A%D8%B1-%D8%A7%D9%84%D8%B2%D9%88%D8%B1/",
+      "note": "يورد الطبّال في وصف كلام أهل الدير أمثلة لكسر أوائل بعض أفعال المضارع.",
+      "workTitle": "في اللهجة الديرية ظاهرة التلتلة"
+    },
+    {
+      "id": "tabbal-deir-anaanah-hamza-ayn-2019",
+      "title": "العنعنة في مقال عن الهمزة في لهجة الدير",
+      "by": "عبّاس الطبّال، حضارة وتراث دير الزور",
+      "year": 2019,
+      "type": "مقالة لغويّة محلّيّة",
+      "locator": "تعريف العنعنة والإحالة إلى ابن فارس وأمثلة المقالة",
+      "url": "https://www.deirez-zor.com/2019/01/07/%D8%A7%D9%84%D8%B9%D9%86%D8%B9%D9%86%D8%A9-%D9%81%D9%8A-%D9%84%D9%87%D8%AC%D8%A9-%D8%AF%D9%8A%D8%B1-%D8%A7%D9%84%D8%B2%D9%88%D8%B1-%D9%88%D8%AC%D8%B0%D9%88%D8%B1%D9%87%D8%A7-%D8%A7%D9%84%D8%B9/",
+      "note": "يذكر المقال حلول العين محلّ الهمزة في بعض ألفاظ الدير ويستعمل مصطلح العنعنة.",
+      "workTitle": "العنعنة في لهجة دير الزور وجذورها العربية"
+    },
+    {
+      "id": "ercegovcevic-deir-definite-article-assimilation-section-2181",
+      "title": "إدغام أداة التعريف في عيّنة دير الزور",
+      "by": "Aleksandra Ercegovčević، جامعة فيينا",
+      "year": 2019,
+      "type": "فصل صوتيّ في رسالة ماجستير",
+      "locator": "ص ١٧، فقرة ٢٫١٫٨٫١ عن أداة التعريف il-",
+      "url": "https://utheses.univie.ac.at/detail/49500",
+      "note": "تصف الفقرة إدغام الأداة في أصوات محدّدة وتورد أمثلة من العيّنة بترميز صوتيّ. تتيح بطاقة الجامعة رابط النسخة الكاملة.",
+      "workTitle": "Der arabische Dialekt von Dēr iz-Zōr (Syrien)",
+      "original": "univie-ercegovcevic-deir-dialect-vienna-corpus-2019",
+      "relation": "موضع صوتيّ محدّد في الرسالة نفسها"
+    },
+    {
+      "id": "ercegovcevic-deir-interdental-consonants-phonology-page13",
+      "title": "الثاء والذال والذال المفخّمة في وصف أصوات الدير",
+      "by": "Aleksandra Ercegovčević، جامعة فيينا",
+      "year": 2019,
+      "type": "قسم أصوات في رسالة ماجستير",
+      "locator": "ص ١٣، الفقرة ٢٫١٫١ والجدول الذي يسبقها",
+      "url": "https://utheses.univie.ac.at/detail/49500",
+      "note": "تضع الفقرة ثلاثة أصوات بين أسنانيّة في جدول أصوات اللهجة وتشرح موقعها في الوصف. تتيح بطاقة الجامعة رابط النسخة الكاملة.",
+      "workTitle": "Der arabische Dialekt von Dēr iz-Zōr (Syrien)",
+      "original": "univie-ercegovcevic-deir-dialect-vienna-corpus-2019",
+      "relation": "موضع صوتيّ محدّد في الرسالة نفسها"
+    },
+    {
+      "id": "klyoum-deir-al-assanad-relative-lam-witness",
+      "title": "اللام الموصولة في شهادة منقولة عن جلال السنّاد",
+      "by": "جلال السنّاد كما نُقل في تغطية صحفيّة",
+      "year": "أعيد نشرها سنة ٢٠٢٥",
+      "type": "تغطية تنقل عن كتاب تراثيّ",
+      "locator": "فقرة اللام الموصوليّة في نقل عن «المثل الشعبيّ ودلالاته الاجتماعيّة»",
+      "url": "https://www.klyoum.com/syria-news/ar/70-%D8%A7%D9%84%D9%84%D9%87%D8%AC%D8%A9-%D8%A7%D9%84%D8%AF%D9%8A%D8%B1%D9%8A%D8%A9-%D8%A7%D9%84%D8%B9%D8%A7%D9%85%D9%8A%D8%A9-%D9%88%D8%B1%D9%8A%D8%AB%D8%A9-%D9%81%D8%B5%D8%AD%D9%89-%D9%82%D8%A8%D8%A7%D8%A6%D9%84-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8",
+      "note": "تذكر التغطية ثلاثة أفعال ترد مسبوقة بعلامة تُفسّر بمعنى الاسم الموصول، كما تنقل عن السنّاد.",
+      "workTitle": "اللهجة الديرية، العامية وريثة فصحى قبائل العرب"
+    },
+    {
+      "id": "syrbook-horaib-deir-infaala-verb-pattern-issue29",
+      "title": "صيغة «انفعل» في وصف أفعال لهجة دير الزور",
+      "by": "تانيا حريب، مجلّة التراث الشعبيّ",
+      "year": "العدد ٢٩",
+      "type": "بحث لغويّ مطبوع",
+      "locator": "صورة الصفحة ٦١، رأس فقرة صيغة انفعل",
+      "url": "https://syrbook.gov.sy/wp-content/uploads/2024/08/%D8%A7%D9%84%D8%AA%D8%B1%D8%A7%D8%AB-%D8%A7%D9%84%D8%B4%D8%B9%D8%A8%D9%8A-%D8%A7%D9%84%D8%B9%D8%AF%D8%AF-29-converted-1_compressed-compressed.pdf#page=61",
+      "note": "تشرح المؤلّفة الاستعمال الذي يوصف فيه الحدث دون ذكر من أحدثه، وتورد أمثلة محكيّة.",
+      "workTitle": "اللهجة المحكية في دير الزور",
+      "original": "syrbook-horaib-deir-colloquial-contractions-issue29",
+      "relation": "فقرة مستقلّة من مقالة حريب في العدد نفسه"
+    },
+    {
+      "id": "khattat-deir-demonstrative-hadak-and-hadako-2019",
+      "title": "صورتا «هذاك» و«هذاكو» في نقلٍ عن لهجة الدير",
+      "by": "رامي خطّاط، حضارة وتراث دير الزور",
+      "year": 2019,
+      "type": "مقالة تنقل كلامًا عن اللفظ الديريّ",
+      "locator": "فقرة أسماء الإشارة في حديث زهير حسّون كما تُعيد الصفحة نشره",
+      "url": "https://www.deirez-zor.com/2019/01/07/%D9%84%D9%87%D8%AC%D8%A9-%D8%AF%D9%8A%D8%B1-%D8%A7%D9%84%D8%B2%D9%88%D8%B1-%D9%88%D8%AC%D8%B0%D9%88%D8%B1%D9%87%D8%A7-%D9%81%D9%8A-%D9%81%D8%B5%D9%8A%D8%AD-%D8%A7%D9%84%D9%84%D8%BA%D8%A9-%D8%B1%D8%A7/",
+      "note": "يسجّل المقال صورتين للإشارة إلى البعيد ويذكر تركيبًا مصحوبًا بضمير.",
+      "workTitle": "لهجة دير الزور وجذورها في فصيح اللغة"
+    },
+    {
+      "id": "khattat-deir-ala-preposition-connection-example-2019",
+      "title": "اتّصال «على» بالاسم المعرّف في مثال ديريّ",
+      "by": "رامي خطّاط، حضارة وتراث دير الزور",
+      "year": 2019,
+      "type": "مقالة عن الشواهد المحكيّة",
+      "locator": "المقطع الذي يشرح كتابة حرف الجرّ مع الاسم المعرّف",
+      "url": "https://www.deirez-zor.com/2019/01/07/%D9%84%D9%87%D8%AC%D8%A9-%D8%AF%D9%8A%D8%B1-%D8%A7%D9%84%D8%B2%D9%88%D8%B1-%D9%88%D8%AC%D8%B0%D9%88%D8%B1%D9%87%D8%A7-%D9%81%D9%8A-%D9%81%D8%B5%D9%8A%D8%AD-%D8%A7%D9%84%D9%84%D8%BA%D8%A9-%D8%B1%D8%A7/",
+      "note": "يمثّل المقال لاتصال حرف الجرّ «على» بالاسم الذي يليه في صيغة مرسومة بالأحرف العربيّة.",
+      "workTitle": "لهجة دير الزور وجذورها في فصيح اللغة",
+      "original": "khattat-deir-demonstrative-hadak-and-hadako-2019",
+      "relation": "فقرة أخرى في المقابلة المنشورة نفسها"
+    },
+    {
+      "id": "syrbook-horaib-deir-diminutive-examples-issue29",
+      "title": "التصغير في «اللهجة المحكيّة في دير الزور»",
+      "by": "تانيا حريب، مجلّة التراث الشعبيّ",
+      "year": "العدد ٢٩",
+      "type": "بحث تراثيّ منشور",
+      "locator": "صورة الصفحة ٦١، فقرة التصغير ورقمها في المقالة",
+      "url": "https://syrbook.gov.sy/wp-content/uploads/2024/08/%D8%A7%D9%84%D8%AA%D8%B1%D8%A7%D8%AB-%D8%A7%D9%84%D8%B4%D8%B9%D8%A8%D9%8A-%D8%A7%D9%84%D8%B9%D8%AF%D8%AF-29-converted-1_compressed-compressed.pdf#page=61",
+      "note": "يعرض المقطع أمثلةً على صيغة التصغير في الأسماء كما دوّنتها المؤلّفة.",
+      "workTitle": "اللهجة المحكية في دير الزور",
+      "original": "syrbook-horaib-deir-colloquial-contractions-issue29",
+      "relation": "فقرة مستقلّة من مقالة حريب في العدد نفسه"
+    },
+    {
+      "id": "syrbook-horaib-deir-tool-name-patterns-issue29",
+      "title": "أوزان اسم الآلة في وصف ألفاظ دير الزور",
+      "by": "تانيا حريب، مجلّة التراث الشعبيّ",
+      "year": "العدد ٢٩",
+      "type": "بحث تراثيّ منشور",
+      "locator": "صورة الصفحة ٦١، فقرة أوزان اسم الآلة",
+      "url": "https://syrbook.gov.sy/wp-content/uploads/2024/08/%D8%A7%D9%84%D8%AA%D8%B1%D8%A7%D8%AB-%D8%A7%D9%84%D8%B4%D8%B9%D8%A8%D9%8A-%D8%A7%D9%84%D8%B9%D8%AF%D8%AF-29-converted-1_compressed-compressed.pdf#page=61",
+      "note": "تعدّ الفقرة ثلاثة أوزان لصيغ اسم الآلة وتورد مثالًا مختلفًا لكل وزن.",
+      "workTitle": "اللهجة المحكية في دير الزور",
+      "original": "syrbook-horaib-deir-colloquial-contractions-issue29",
+      "relation": "فقرة مستقلّة من مقالة حريب في العدد نفسه"
+    },
+    {
+      "id": "lentin-mayadin-lexical-notes-and-cantineau-fieldnotes-2013",
+      "title": "ملاحظات معجميّة عن لهجة الميادين ودفاتر كانتينو",
+      "by": "جيروم لانتان، Brill",
+      "year": 2013,
+      "type": "فصل بحثيّ",
+      "locator": "مقدّمة الفصل وعرض مادّة كانتينو لسنة ١٩٣٥ والملاحظات المجموعة أواخر السبعينيّات",
+      "url": "https://doi.org/10.1163/9789004256194_009",
+      "note": "يقارن لانتان مادّته من الميادين بملاحظات جان كانتينو الأسبق ويبيّن ما بقي من الدفاتر.",
+      "workTitle": "Lexical Notes on the Dialect of Mayadin (Eastern Syria) in the Late 1970s, with Jean Cantineau’s Fieldnotes of 1935"
+    },
+    {
+      "id": "univie-ercegovcevic-deir-dialect-vienna-corpus-2019",
+      "title": "لهجة مدينة دير الزور في عيّنة جُمعت في فيينا",
+      "by": "Aleksandra Ercegovčević، جامعة فيينا",
+      "year": 2019,
+      "type": "رسالة ماجستير",
+      "locator": "ملخّص الرسالة وصفحة العنوان، تاريخ الجمع وحدود الوصف",
+      "url": "https://utheses.univie.ac.at/detail/49500",
+      "note": "يحدّد الملخّص لهجة مدينة الدير موضوعًا للبحث، وفيينا مكانًا لجمع مادّته بين ٢٠١٦ و٢٠١٩.",
+      "workTitle": "Der arabische Dialekt von Dēr iz-Zōr (Syrien)"
+    },
+    {
+      "id": "essex-al-hilal-deir-conditional-thesis-2011",
+      "title": "دراسة محمد الهلال لتراكيب الشرط الديريّة",
+      "by": "محمّد الهلال، جامعة إسكس",
+      "year": 2011,
+      "type": "رسالة دكتوراه",
+      "locator": "بطاقة الرسالة وملخّص الفصول الثالث إلى السادس وتاريخ إيداع النسخة",
+      "url": "https://repository.essex.ac.uk/41457/",
+      "note": "يميّز البحث أنواع الشرط وعلاقة أداة الشرط بترتيب الجمل، ويذكر المستودع تاريخ إيداع نسخة سنة ٢٠٢٥.",
+      "workTitle": "The Syntax of Conditional Sentences in Syrian Arabic: A Study Based on the Dialect of Deir Ezour"
+    },
+    {
+      "id": "essex-alftayeh-deir-negative-polarity-2022",
+      "title": "وصف ألفاظ تتّصل بسياقات النفي في لهجة الدير",
+      "by": "محمّد صالح الفتيح، جامعة إسكس",
+      "year": 2022,
+      "type": "رسالة دكتوراه",
+      "locator": "ملخّص الرسالة وفهرس أبواب النفي، وبطاقة الإيداع",
+      "url": "https://repository.essex.ac.uk/33452/",
+      "note": "يذكر الملخّص عناصر اسميّة وفعليّة يتعلّق وقوعها بالسياق، ويعرّف مجال الدراسة بلهجة دير الزور.",
+      "workTitle": "The syntax of negative polarity items in Syrian Arabic based on the dialect of Deir Ezzor"
+    },
+    {
+      "id": "benjamins-radawi-qal-grammatical-functions-deir-2025",
+      "title": "وظائف «قال» النحويّة في العربيّة الديريّة في بحث سعيد رضاوي",
+      "by": "Saeed Radawi، Arabic Linguistics",
+      "year": "٥ أيلول ٢٠٢٥",
+      "type": "مقالة بحثيّة",
+      "locator": "المجلد ١، العدد ١، ص ٥٧–٧٦، الملخّص والفهرس الموضوعيّ",
+      "url": "https://www.benjamins.com/catalog/arli.00004.rad",
+      "note": "يصف الملخّص امتداد صيغ من فعل القول إلى التراكيب الدالّة على مصدر الخبر أو تقدير صدقه وسياقات أخرى.",
+      "workTitle": "Grammaticalization of the verb qāl ‘to say’ in the Arabic dialect of Deir Ezzour"
+    },
+    {
+      "id": "khafaji-deir-kashkasha-dialect-local-note-2021",
+      "title": "الكشكشة في مقال عن اللهجة الديريّة",
+      "by": "حضارة وتراث دير الزور",
+      "year": 2021,
+      "type": "مقالة لغويّة محلّيّة",
+      "locator": "فقرات الكشكشة ومقارنتها بما ورد في كتب اللغة",
+      "url": "https://www.deirez-zor.com/2021/04/25/%D8%A7%D9%84%D9%83%D8%B4%D9%83%D8%B4%D8%A9-%D9%81%D9%8A-%D8%A7%D9%84%D9%84%D9%87%D8%AC%D8%A9-%D8%A7%D9%84%D8%AF%D9%8A%D8%B1%D9%8A%D8%A9-%D9%85%D9%86-%D9%81%D8%B5%D9%8A%D8%AD-%D8%A7%D9%84%D9%84%D8%BA/",
+      "note": "يعرض المقال المصطلح ويربطه ببحث كاف خطاب المؤنّث وشواهد من كتب اللغة.",
+      "workTitle": "الكشكشة في اللهجة الديرية من فصيح اللغة العربية"
+    },
+    {
+      "id": "omran-alkhalf-deir-feminine-kaf-page21-2022",
+      "title": "كاف المؤنّث في دراسة اللهجة الفراتيّة",
+      "by": "مسعود أحمد الخلف، عمران",
+      "year": 2022,
+      "type": "دراسة صوتيّة ودلاليّة",
+      "locator": "الصورة ٢١ من الملفّ، موضع المثال الصوتيّ والنقاش في تسميته",
+      "url": "https://ojs.acrps.ai/index.php/omran/ar/article/view/issue041-art04",
+      "note": "يسجّل الباحث نمطًا في كاف خطاب المؤنّث، ويقدّم احتمالًا بشأن صلته بالكشكشة في تاريخ اللغة. تتضمّن صفحة الدوريّة رابط الملفّ المصوّر.",
+      "workTitle": "اللهجة الفراتية السورية في محافظة دير الزور: دراسة صوتية ودلالية",
+      "original": "omran-alkhalf-2022-dialect-kaf",
+      "relation": "إحالة إلى موضع المثال في صفحة البحث"
+    },
+    {
+      "id": "syrbook-horaib-deir-colloquial-contractions-issue29",
+      "title": "ألفاظ مركّبة في دراسة اللهجة المحكيّة في دير الزور",
+      "by": "تانيا حريب، مجلّة التراث الشعبيّ",
+      "year": "العدد ٢٩",
+      "type": "مقالة لغويّة مطبوعة",
+      "locator": "بداية المقالة في ص ٥٨، فقرة النحت وأمثلة الكتابة",
+      "url": "https://syrbook.gov.sy/wp-content/uploads/2024/08/%D8%A7%D9%84%D8%AA%D8%B1%D8%A7%D8%AB-%D8%A7%D9%84%D8%B4%D8%B9%D8%A8%D9%8A-%D8%A7%D9%84%D8%B9%D8%AF%D8%AF-29-converted-1_compressed-compressed.pdf#page=58",
+      "note": "تحفظ المقالة أشكالًا كتابيّة لثلاثة ألفاظ دارجة وتشرحها في فقرة النحت.",
+      "workTitle": "اللهجة المحكية في دير الزور"
+    },
+    {
+      "id": "lentin-behnstedt-four-euphrates-survey-points",
+      "title": "أربعة أرقام من أطلس اللهجات في مقارنة الفرات الأوسط",
+      "by": "جيروم لانتان، الفصل المعجميّ عن الميادين",
+      "year": 2013,
+      "type": "إحالة بحثيّة إلى أطلس لغويّ",
+      "locator": "فقرة مواقع المسح قرب الدير والبوكمال، في تمهيد الفصل",
+      "url": "https://www.academia.edu/30361165/Lexical_notes_on_the_dialect_of_Mayadin_eastern_Syria_in_the_late_1970s_with_Jean_Cantineaus_fieldnotes_of_1935",
+      "note": "يحفظ لانتان أرقام دير الزور والبوكمال والزباري والموضع المرسوم liGrayye في أطلس بيتر بِينشتِدت.",
+      "workTitle": "Lexical Notes on the Dialect of Mayadin",
+      "original": "lentin-mayadin-lexical-notes-and-cantineau-fieldnotes-2013",
+      "relation": "قراءة موضعيّة من الفصل نفسه بحسب موضع الشاهد الذي تعيّنه البطاقة"
+    },
+    {
+      "id": "behnstedt-syrian-linguistic-atlas-map-volume-1997",
+      "title": "قيد مجلّد الخرائط في أطلس اللهجات السوريّة",
+      "by": "بيتر بِينشتِدت، Harrassowitz",
+      "year": 1997,
+      "type": "عيّنة متاحة من مرجع خرائطيّ",
+      "locator": "صدر مجلّد الخرائط ووصف العمل",
+      "url": "https://beckassets.blob.core.windows.net/product/readingsample/147480/9783447038560_excerpt_001.pdf#page=3",
+      "note": "يعرّف المصدر المجلّد الخرائطيّ للأطلس. الأرقام الأربعة مقروءة من إحالة لانتان إلى الخرائط.",
+      "workTitle": "Sprachatlas von Syrien: Kartenband"
+    },
+    {
+      "id": "lentin-mayadin-ligrayye-perfect-plural-transcriptions",
+      "title": "لواحق الجمع في الميادين وموضع liGrayye في ملاحظة لانتان",
+      "by": "جيروم لانتان، الفصل المعجميّ عن الميادين",
+      "year": 2013,
+      "type": "ملاحظة في مقابلة موادّ ميدانيّة",
+      "locator": "الحاشية ١٥، الإحالة إلى الخريطة ١٣٩ من أطلس بِينشتِدت والمقارنة مع نسخ كانتينو",
+      "url": "https://www.academia.edu/30361165/Lexical_notes_on_the_dialect_of_Mayadin_eastern_Syria_in_the_late_1970s_with_Jean_Cantineaus_fieldnotes_of_1935",
+      "note": "يمثّل لانتان باختلاف رسم لواحق جمع الماضي ويحذّر من استخلاص حكم صوتيّ قبل مقابلة الترميز.",
+      "workTitle": "Lexical Notes on the Dialect of Mayadin",
+      "original": "lentin-mayadin-lexical-notes-and-cantineau-fieldnotes-2013",
+      "relation": "قراءة موضعيّة من الفصل نفسه بحسب موضع الشاهد الذي تعيّنه البطاقة"
+    },
+    {
+      "id": "lentin-cantineau-mayadin-helan-threshing-machine-parts",
+      "title": "«ḥēlān» وأسماء أجزائه في مفردات الميادين الميدانيّة",
+      "by": "جيروم لانتان، نشر مقابلته مع دفتر جان كانتينو",
+      "year": 2013,
+      "type": "فصل معجميّ ينقل مادّة ميدانيّة",
+      "locator": "قيد الآلة في باب الحاء والإحالات إلى عجلة الآلة ومحورها في بابَي التاء والميم",
+      "url": "https://www.academia.edu/30361165/Lexical_notes_on_the_dialect_of_Mayadin_eastern_Syria_in_the_late_1970s_with_Jean_Cantineaus_fieldnotes_of_1935",
+      "note": "يعطي الفصل اسمًا لآلة درس الحبوب وجمعه، ويورد في مواضع أخرى قيدين من الدفتر لأجزاء منها.",
+      "workTitle": "Lexical Notes on the Dialect of Mayadin",
+      "original": "lentin-mayadin-lexical-notes-and-cantineau-fieldnotes-2013",
+      "relation": "قراءة موضعيّة من الفصل نفسه بحسب موضع الشاهد الذي تعيّنه البطاقة"
     }
   ],
   "questions": [
@@ -22966,6 +23304,438 @@
       ],
       "period": "recent",
       "status": "مفتوح"
+    },
+    {
+      "id": "mayadin-lexical-collection-cantineau-1935-and-late1970s-next",
+      "title": "أيّ موادّ دفتر كانتينو بقيت خارج فصل لانتان؟",
+      "summary": "ينقل الفصل ملاحظات من دفتر ١٩٣٥ ويقابلها بمادّة ميدانيّة من أواخر السبعينيّات.",
+      "next": "عيّن رقم حفظ الدفتر، وقابل أبوابه بما أخرجه لانتان في طبعة ٢٠١٣.",
+      "refs": [
+        "lentin-mayadin-lexical-notes-and-cantineau-fieldnotes-2013"
+      ],
+      "works": [
+        "mayadin-lexical-collection-cantineau-1935-and-late1970s"
+      ],
+      "places": [
+        "mayadin"
+      ],
+      "period": "modern",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-dialect-vienna-speech-sample-collection-2016-2019-next",
+      "title": "ما لغة المقابلة في كلّ تسجيل من العيّنة؟",
+      "summary": "تصف المقدّمة جمع مادّة من متكلّمين ديريّين في فيينا.",
+      "next": "راجع وصف إجراء المقابلات والملحق قبل عزو اختيار صيغة إلى طريقة الاستنطاق.",
+      "refs": [
+        "univie-ercegovcevic-deir-dialect-vienna-corpus-2019"
+      ],
+      "works": [
+        "deir-dialect-vienna-speech-sample-collection-2016-2019"
+      ],
+      "places": [
+        "deir"
+      ],
+      "period": "recent",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-conditional-sentences-alhilal-thesis-and-digital-deposit-next",
+      "title": "كيف يتغيّر ترتيب جملة الشرط في الكلام المنقول؟",
+      "summary": "تبحث الرسالة أداة الشرط وترتيب الجمل في أمثلة من كلام الدير.",
+      "next": "قابل الأمثلة المتناظرة مع سياقها، وقيّد ما يسبق الشرط أو يلحقه في كلّ شاهد.",
+      "refs": [
+        "essex-al-hilal-deir-conditional-thesis-2011"
+      ],
+      "works": [
+        "deir-conditional-sentences-alhilal-thesis-and-digital-deposit"
+      ],
+      "places": [
+        "deir"
+      ],
+      "period": "recent",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-negative-polarity-forms-in-alftayeh-2022-next",
+      "title": "في أيّ سياقات استفهام تظهر صيغ القطبيّة؟",
+      "summary": "تعرض الرسالة أمثلة موزّعة بين سياقات تركيبية ودلالية.",
+      "next": "افهرس الأمثلة بحسب السياق وموضع الصيغة ووسم القبول الوارد في الرسالة.",
+      "refs": [
+        "essex-alftayeh-deir-negative-polarity-2022"
+      ],
+      "works": [
+        "deir-negative-polarity-forms-in-alftayeh-2022"
+      ],
+      "places": [
+        "deir"
+      ],
+      "period": "recent",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-qal-in-speaking-and-stance-functions-radawi-2025-next",
+      "title": "أين تتبدّل قراءة «قال» في الحديث الواحد؟",
+      "summary": "يصف رضّاوي وظائف متعددة في حديث ديري.",
+      "next": "قابل سياق التقديم والنقل والتعليق في الأمثلة المنشورة، وأثبت رقم كلّ مثال.",
+      "refs": [
+        "benjamins-radawi-qal-grammatical-functions-deir-2025"
+      ],
+      "works": [
+        "deir-qal-in-speaking-and-stance-functions-radawi-2025"
+      ],
+      "places": [
+        "deir"
+      ],
+      "period": "recent",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-feminine-address-kaf-kashkasha-two-recording-forms-next",
+      "title": "ما نهايات خطاب المؤنّث في عينتين من الموضع نفسه؟",
+      "summary": "يكتب الخفاجي والخلف الصيغة بطريقتين.",
+      "next": "اجمع أمثلة موثّقة للاسم والفعل والضمير من موضع واحد، وأثبت نظام كتابة النطق.",
+      "refs": [
+        "khafaji-deir-kashkasha-dialect-local-note-2021",
+        "omran-alkhalf-deir-feminine-kaf-page21-2022"
+      ],
+      "works": [
+        "deir-feminine-address-kaf-kashkasha-two-recording-forms"
+      ],
+      "places": [
+        "deir"
+      ],
+      "period": "recent",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-horaib-hassaa-and-ishkon-word-formation-notes-next",
+      "title": "كيف ترد «هسّاع» و«اشكون» في حوار ديريّ مسجّل؟",
+      "summary": "يناقش حريب تركيب اللفظين في مقالة عن بنية الكلمة.",
+      "next": "ابحث عن شاهدين سياقيّين يثبتان الاستعمال ويعيّنان موضع المتكلّم وزمن التسجيل.",
+      "refs": [
+        "syrbook-horaib-deir-colloquial-contractions-issue29"
+      ],
+      "works": [
+        "deir-horaib-hassaa-and-ishkon-word-formation-notes"
+      ],
+      "places": [
+        "deir"
+      ],
+      "period": "recent",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-aata-antaa-istinta-and-variation-next",
+      "title": "ما توزيع «أنطى» و«أعطى» في عيّنة واحدة؟",
+      "summary": "تثبت البطاقتان تداول صيغة بالنون، ويورد أحد الشاهدين تباينًا في الرواية.",
+      "next": "قابل أمثلة الماضي والأمر والمضارع مع موضع كلّ متكلّم ومقام الجملة.",
+      "refs": [
+        "omran-alkhalf-deir-istinta-page117",
+        "tabbal-deir-dialect-istinta-and-imala-2019"
+      ],
+      "works": [
+        "deir-aata-antaa-istinta-and-variation"
+      ],
+      "places": [
+        "deir"
+      ],
+      "period": "recent",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-imala-among-town-and-rural-forms-tabbal-vienna-next",
+      "title": "أيّ ألفاظ يمكن اختبار إمالتها بين المدينة والريف؟",
+      "summary": "يسجّل الطبّال أمثلة متعلّقة بالمدينة والريف، وتفصل رسالة فيينا موضعَي الإمالة.",
+      "next": "اختر ألفاظًا مشتركة من الأصلين وقابل النطق في عينات مؤرّخة من موضعين معلومين.",
+      "refs": [
+        "tabbal-deir-dialect-istinta-and-imala-2019",
+        "univie-ercegovcevic-medial-final-imala-deir-2019"
+      ],
+      "works": [
+        "deir-imala-among-town-and-rural-forms-tabbal-vienna"
+      ],
+      "places": [
+        "deir"
+      ],
+      "period": "recent",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-taltala-imperfect-prefix-vowel-tabbal-next",
+      "title": "ما حركات أوائل المضارع في الأفعال نفسها؟",
+      "summary": "يعرض الطبّال كسر حرف المضارعة بأمثلة لأكثر من ضمير.",
+      "next": "أثبت تصريف فعلين معروفين مع المتكلّم والمخاطب والغائب في شاهد مستقلّ.",
+      "refs": [
+        "tabbal-deir-taltala-imperfect-prefix-2019"
+      ],
+      "works": [
+        "deir-taltala-imperfect-prefix-vowel-tabbal"
+      ],
+      "places": [
+        "deir"
+      ],
+      "period": "recent",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-anaanah-hamza-and-ayn-tabbal-witness-next",
+      "title": "هل تظهر العين في سياقات أخرى غير مثال الطبّال؟",
+      "summary": "يسمّي المقال النطق ويعطي مثالًا مع نوع محدّد من الكلمات.",
+      "next": "قيّد موضع الهمزة في ألفاظ موازية، وقابل نطقها قبل الأحكام على الانتشار.",
+      "refs": [
+        "tabbal-deir-anaanah-hamza-ayn-2019"
+      ],
+      "works": [
+        "deir-anaanah-hamza-and-ayn-tabbal-witness"
+      ],
+      "places": [
+        "deir"
+      ],
+      "period": "recent",
+      "status": "مفتوح"
+    },
+    {
+      "id": "mayadin-briq-brij-vessels-in-two-field-records-next",
+      "title": "ما صفات الإناءين اللذين فرّق بينهما الشاهدان؟",
+      "summary": "يعيّن لانتان وظيفة وعاء الماء ويورد عن كانتينو وعاء القهوة.",
+      "next": "اطلب رسمًا أو صورة مؤرّخة لكلّ إناء، واربطها بعبارة الاستعمال في سجلّها.",
+      "refs": [
+        "lentin-mayadin-briq-brij-water-and-coffee-vessels"
+      ],
+      "works": [
+        "mayadin-briq-brij-vessels-in-two-field-records"
+      ],
+      "places": [
+        "mayadin"
+      ],
+      "period": "modern",
+      "status": "مفتوح"
+    },
+    {
+      "id": "mayadin-irrigation-channel-and-well-words-lentin-next",
+      "title": "أيّ قنوات يقصدها اسم الساقية في شهادة الميادين؟",
+      "summary": "يضمّ المعجم الميداني لفظًا لقناة ريّ وآخر لبئر.",
+      "next": "قابل التعريفات المدوّنة بتعيين الفلاحين لمواضع السقي وأسماء أجزائها.",
+      "refs": [
+        "lentin-mayadin-irrigation-channel-and-well-lexical-entries"
+      ],
+      "works": [
+        "mayadin-irrigation-channel-and-well-words-lentin"
+      ],
+      "places": [
+        "mayadin"
+      ],
+      "period": "modern",
+      "status": "مفتوح"
+    },
+    {
+      "id": "mayadin-cantineau-plough-part-vocabulary-1935-next",
+      "title": "أين تثبّت اليد في المحراث الذي وصفه كانتينو؟",
+      "summary": "تُميّز القيود المنقولة من دفتر ١٩٣٥ بين المقبض وجزء من عارضة المحراث.",
+      "next": "قابل اللفظ برسم أداة من الميادين يحمل اسم الجزء وتاريخ جمعه.",
+      "refs": [
+        "lentin-cantineau-mayadin-plough-handle-and-beam-glosses"
+      ],
+      "works": [
+        "mayadin-cantineau-plough-part-vocabulary-1935"
+      ],
+      "places": [
+        "mayadin"
+      ],
+      "period": "modern",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-demonstrative-hadak-and-hadako-khattat-witness-next",
+      "title": "في أيّ سياق نطق الخطّاط «هذاكو»؟",
+      "summary": "يرد المثال مع صيغ إشارة في وصف محليّ منشور.",
+      "next": "ابحث عن كلام مسجّل يضمّ اللفظ في جملة ويعيّن المشار إليه فيها.",
+      "refs": [
+        "khattat-deir-demonstrative-hadak-and-hadako-2019"
+      ],
+      "works": [
+        "deir-demonstrative-hadak-and-hadako-khattat-witness"
+      ],
+      "places": [
+        "deir"
+      ],
+      "period": "recent",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-ala-preposition-and-definite-noun-connection-next",
+      "title": "ما الأسماء التي يظهر معها اتصال «على» في النطق؟",
+      "summary": "يسجّل الخطّاط مثال «علطريق» في وصف لكلام الدير.",
+      "next": "قابل المثال بتركيبات مع أوائل اسميّة مختلفة، وأثبت التفريغ والسياق.",
+      "refs": [
+        "khattat-deir-ala-preposition-connection-example-2019"
+      ],
+      "works": [
+        "deir-ala-preposition-and-definite-noun-connection"
+      ],
+      "places": [
+        "deir"
+      ],
+      "period": "recent",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-horaib-bwayt-diminutive-noun-formation-next",
+      "title": "ماذا يفيد استعمال «بُوَيْت» في مثال من الكلام؟",
+      "summary": "يضع حريب «بويت» بين صيغ التصغير.",
+      "next": "اجمع سياقات تصف ما يشير إليه المتكلّم وتعيّن الفرق في المعنى بين الصيغتين.",
+      "refs": [
+        "syrbook-horaib-deir-diminutive-examples-issue29"
+      ],
+      "works": [
+        "deir-horaib-bwayt-diminutive-noun-formation"
+      ],
+      "places": [
+        "deir"
+      ],
+      "period": "recent",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-horaib-tool-noun-patterns-minjal-mikhala-next",
+      "title": "هل تتّفق تسمية الأداة في المدينة والريف؟",
+      "summary": "يورد حريب ألفاظًا لأدوات في باب بناء اسم الآلة.",
+      "next": "قابل أسماء الأدوات ببطاقات مقتنيات مؤرّخة وصور معرّفة بموضعها.",
+      "refs": [
+        "syrbook-horaib-deir-tool-name-patterns-issue29"
+      ],
+      "works": [
+        "deir-horaib-tool-noun-patterns-minjal-mikhala"
+      ],
+      "places": [
+        "deir"
+      ],
+      "period": "recent",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-definite-article-il-assimilation-vienna-sample-next",
+      "title": "في أيّ أمثلة أخرى يدغم لام التعريف في الصوت التالي؟",
+      "summary": "تعرض الرسالة صيغة أداة التعريف ومثال اتصالها باسم الشاي.",
+      "next": "استخرج المقابلات من جدول الرسالة وأثبت الأصوات كما كتبها الباحث.",
+      "refs": [
+        "ercegovcevic-deir-definite-article-assimilation-section-2181"
+      ],
+      "works": [
+        "deir-definite-article-il-assimilation-vienna-sample"
+      ],
+      "places": [
+        "deir"
+      ],
+      "period": "recent",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-interdental-consonants-in-vienna-dialect-inventory-next",
+      "title": "كيف تتوزّع أصوات الثاء والذال بين مفردات العيّنة؟",
+      "summary": "يقيد جدول الرسالة أصواتًا بين أسنانيّة في وصف كلام العيّنة.",
+      "next": "قابل جدول الجرد بألفاظ موثّقة، واختبر أثر موضع الصوت من الكلمة.",
+      "refs": [
+        "ercegovcevic-deir-interdental-consonants-phonology-page13"
+      ],
+      "works": [
+        "deir-interdental-consonants-in-vienna-dialect-inventory"
+      ],
+      "places": [
+        "deir"
+      ],
+      "period": "recent",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-relative-lam-before-verbs-in-alsannad-witness-next",
+      "title": "أين يظهر العنصر الموصول مع فاعل ومفعول مختلفين؟",
+      "summary": "ينقل السنّاد مثالًا مكتوبًا للام قبل الفعل.",
+      "next": "افهرس شواهد مستقلّة مع جملتها الكاملة وموضع المتكلّم وزمن القول.",
+      "refs": [
+        "klyoum-deir-al-assanad-relative-lam-witness"
+      ],
+      "works": [
+        "deir-relative-lam-before-verbs-in-alsannad-witness"
+      ],
+      "places": [
+        "deir"
+      ],
+      "period": "recent",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-horaib-infaala-and-event-without-agent-next",
+      "title": "متى تظهر صيغة «انفعل» من غير تسمية الفاعل في الحديث؟",
+      "summary": "يدرج حريب الشواهد في قسم أوزان الأفعال.",
+      "next": "قابل لغة الحدث في جملتين من العيّنة نفسها، وسجّل دور المشاركين في كلّ جملة.",
+      "refs": [
+        "syrbook-horaib-deir-infaala-verb-pattern-issue29"
+      ],
+      "works": [
+        "deir-horaib-infaala-and-event-without-agent"
+      ],
+      "places": [
+        "deir"
+      ],
+      "period": "recent",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-abu-kamal-and-mid-euphrates-four-linguistic-survey-points-next",
+      "title": "كيف كتب الأطلس أسماء الموضع ١٧٣ في فهرسه؟",
+      "summary": "يعيّن لانتان الموضع بالرمز ١٧٣ والكتابة liGrayye.",
+      "next": "قابل فهرس الأطلس بمواضع مسح مجاورة ووثيقة محليّة تحمل الاسم.",
+      "refs": [
+        "lentin-behnstedt-four-euphrates-survey-points",
+        "behnstedt-syrian-linguistic-atlas-map-volume-1997"
+      ],
+      "works": [
+        "deir-abu-kamal-and-mid-euphrates-four-linguistic-survey-points"
+      ],
+      "places": [
+        "deir",
+        "abu-kamal",
+        "mayadin",
+        "zabari-euphrates-linguistic-survey-point"
+      ],
+      "period": "modern",
+      "status": "مفتوح"
+    },
+    {
+      "id": "mayadin-ligrayye-past-plural-suffix-transcription-comparison-next",
+      "title": "هل تعكس كتابة لاحقة الجمع فرق نطق أو فرق تسجيل؟",
+      "summary": "يفتح لانتان احتمال اختلاف اصطلاح التدوين بين المسح وروايته.",
+      "next": "قابل مفتاح الخريطة بنظام النقل الصوتيّ في الفصل وأمثلة الماضي المناظرة.",
+      "refs": [
+        "lentin-mayadin-ligrayye-perfect-plural-transcriptions"
+      ],
+      "works": [
+        "mayadin-ligrayye-past-plural-suffix-transcription-comparison"
+      ],
+      "places": [
+        "mayadin"
+      ],
+      "period": "modern",
+      "status": "مفتوح"
+    },
+    {
+      "id": "mayadin-helan-threshing-machine-and-parts-in-fieldnotes-next",
+      "title": "كيف تُعيّن مواضع العجلة والمحور في آلة الدرس؟",
+      "summary": "يورد كانتينو ألفاظ جهاز الدرس في مادّة الميادين التي نشرها لانتان.",
+      "next": "ابحث عن رسم أو صورة موثّقة من المنطقة، وقابل ترتيب الأجزاء بألفاظ الدفتر.",
+      "refs": [
+        "lentin-cantineau-mayadin-helan-threshing-machine-parts"
+      ],
+      "works": [
+        "mayadin-helan-threshing-machine-and-parts-in-fieldnotes"
+      ],
+      "places": [
+        "mayadin"
+      ],
+      "period": "modern",
+      "status": "مفتوح"
     }
   ],
   "articles": [
@@ -32068,7 +32838,9 @@
       "scope": "النشر في دمشق سنة ٢٠١٢ وأمثلة من ألفاظ دير الزور في عرض الكتاب.",
       "related": [
         "ayyash-folklore-anthology-2007",
-        "deir-kaf-qaf-city-countryside"
+        "deir-kaf-qaf-city-countryside",
+        "deir-horaib-hassaa-and-ishkon-word-formation-notes",
+        "deir-taltala-imperfect-prefix-vowel-tabbal"
       ],
       "sections": [
         {
@@ -33225,7 +33997,10 @@
       "scope": "محافظة دير الزور بمراكزها الثلاثة وفق تقسيم دراسة «عمران».",
       "related": [
         "deir-kaf-qaf-city-countryside",
-        "deir-hassoun-dialect-dictionary-2012"
+        "deir-hassoun-dialect-dictionary-2012",
+        "mayadin-lexical-collection-cantineau-1935-and-late1970s",
+        "deir-abu-kamal-and-mid-euphrates-four-linguistic-survey-points",
+        "deir-dialect-vienna-speech-sample-collection-2016-2019"
       ],
       "sections": [
         {
@@ -67190,6 +67965,1238 @@
         "mayadin"
       ],
       "question": "mayadin-municipal-bakery-temporary-closure-meeting-nov2026-next"
+    },
+    {
+      "id": "mayadin-briq-brij-vessels-in-two-field-records",
+      "title": "اسم الإبريق بين قيدَي الماء والقهوة في مفردات الميادين",
+      "summary": "قيدان معجميّان متجاوران يختلفان في الرسم الصوتيّ وفي الدلالة التي يسجّلها كلّ شاهد.",
+      "scope": "المادّة المعجميّة التي قارن فيها لانتان عيّنته بأوراق كانتينو في وصف أوعية الاستعمال المنزليّ.",
+      "related": [
+        "mayadin-lexical-collection-cantineau-1935-and-late1970s",
+        "deir-hassoun-dialect-dictionary-2012"
+      ],
+      "sections": [
+        {
+          "id": "water",
+          "title": "إناء الماء في قيد العيّنة",
+          "text": "يورد فصل جيروم لانتان لفظًا مرمّزًا «brīq» في باب الباء، ويشرح دلالته بإناء الماء المصنوع من الزجاج. ويُحفظ في المقابلة الرسم الصوتيّ وكلمة الماء في وصف الاستعمال الذي قيّده الفصل.",
+          "grade": "original",
+          "refs": [
+            "lentin-mayadin-briq-brij-water-and-coffee-vessels"
+          ]
+        },
+        {
+          "id": "coffee",
+          "title": "قيد من ١٩٣٥ لإناء القهوة",
+          "text": "يفرد النصّ لعلامة كانتينو رسم «brīǧ» ويشرح دلالته بوعاء للقهوة. ويُربط هذا القيد بزمن الدفاتر الميدانيّة، مع إبقاء كتابة النطق كما تظهر في العمل الذي نقله.",
+          "grade": "original",
+          "refs": [
+            "lentin-mayadin-briq-brij-water-and-coffee-vessels"
+          ]
+        },
+        {
+          "id": "relation",
+          "title": "إلى ماذا يعود الفرق بين القيدين؟",
+          "text": "تتبيّن من المقابلة صيغتان متقاربتا اللفظ سجّل لهما استعمالان في مادّتين. وتُطلب شواهد من زمنٍ واحد أو سياقات توثّق الاستعمال المنزليّ لمعرفة إن كانت الدلالتان متداولتين معًا أو مرتبطتين بتغيّر في الاستعمال.",
+          "grade": "unresolved",
+          "refs": [
+            "lentin-mayadin-briq-brij-water-and-coffee-vessels"
+          ]
+        }
+      ],
+      "axis": "heritage",
+      "period": "modern",
+      "topic": "ألفاظ أوعية البيت",
+      "focus": "تعيين الدلالة وزمنها عن طريق علامة الدفتر",
+      "batch": 18,
+      "edition": 40,
+      "places": [
+        "mayadin"
+      ],
+      "question": "mayadin-briq-brij-vessels-in-two-field-records-next"
+    },
+    {
+      "id": "mayadin-irrigation-channel-and-well-words-lentin",
+      "title": "اسم مجرى السقي وبئر الريّ في معجم الميادين الميدانيّ",
+      "summary": "قيدان يعيّنان اسمًا لمجرى الريّ وآخر لمورد ماء يستعمل في السقي.",
+      "scope": "مفردات السقي في قائمتي السين والنون من وصف لانتان للميادين.",
+      "related": [
+        "mayadin-lexical-collection-cantineau-1935-and-late1970s",
+        "cuinet-zor-caravans-and-river"
+      ],
+      "sections": [
+        {
+          "id": "channel",
+          "title": "المجرى في القيد الصوتيّ",
+          "text": "يسجّل الفصل «sāǧe» ويقرنها بمعنى مجرى ماء يخصّ السقي. وتظهر في مادة قريبة صيغة الفعل بمعنى الريّ. ويصلح قيد المجرى لإسناد معنى زراعيّ إلى اللفظ في هذه العيّنة.",
+          "grade": "original",
+          "refs": [
+            "lentin-mayadin-irrigation-channel-and-well-lexical-entries"
+          ]
+        },
+        {
+          "id": "well",
+          "title": "البئر في موضع آخر من القائمة",
+          "text": "يسجّل لانتان «nabʿiyye» في قسم النون ويشرح اختصاصها في هذا الموضع ببئر للريّ. ويتيح ذلك إدراج اللفظ في مفردات مصادر المياه مع حفظ رسم الباحث وسياق الشرح.",
+          "grade": "original",
+          "refs": [
+            "lentin-mayadin-irrigation-channel-and-well-lexical-entries"
+          ]
+        },
+        {
+          "id": "map",
+          "title": "ما حدود التعيين الميدانيّ؟",
+          "text": "يعيّن المعجم نوع كلّ مرفق في الاستعمال المرويّ. ويمكن للمخطّط أو شهادة سائق ماء أو مزارع أن يوضّح كيف استُعمل الاسمان لوصف منشآت محدّدة في الميادين وحولها.",
+          "grade": "unresolved",
+          "refs": [
+            "lentin-mayadin-irrigation-channel-and-well-lexical-entries"
+          ]
+        }
+      ],
+      "axis": "heritage",
+      "period": "modern",
+      "topic": "مفردات السقي والعمل الزراعيّ",
+      "focus": "فصل لفظ المجرى عن لفظ مصدر الماء في الشهادة",
+      "batch": 18,
+      "edition": 40,
+      "places": [
+        "mayadin"
+      ],
+      "question": "mayadin-irrigation-channel-and-well-words-lentin-next"
+    },
+    {
+      "id": "mayadin-cantineau-plough-part-vocabulary-1935",
+      "title": "مقبض المحراث وجزء من ذراعه في قيد الميادين سنة ١٩٣٥",
+      "summary": "قراءة في تسميتين من أوراق كانتينو تساعدان على تعيين الجزء من الأداة في سياق اللفظ.",
+      "scope": "مدخلان عن الحراثة في دفاتر كانتينو لسنة ١٩٣٥ كما نقلهما فصل لانتان.",
+      "related": [
+        "mayadin-lexical-collection-cantineau-1935-and-late1970s",
+        "mayadin-irrigation-channel-and-well-words-lentin"
+      ],
+      "sections": [
+        {
+          "id": "handle",
+          "title": "ذكر مقبض المحراث في الدفتر",
+          "text": "يورد فصل لانتان قيدًا بعلامة كانتينو يصوّر لفظ «yedde» عند شرح مقبض المحراث. ويُحفظ هذا الموضع إلى جانب الدلالة الأوسع لليد أو المقبض في أمثلة المعجم الأخرى.",
+          "grade": "original",
+          "refs": [
+            "lentin-cantineau-mayadin-plough-handle-and-beam-glosses"
+          ]
+        },
+        {
+          "id": "beam",
+          "title": "قيد آخر لجزء من ذراع الأداة",
+          "text": "يورد مقطع آخر في فصل المقابلة رسمًا لآخر جزءٍ من ذراع المحراث منسوبًا إلى الدفتر نفسه. ويُقرأ شرح الجزء في موضع القيد، ويمكن لصور الأدوات أو رسوم الدفتر تمييز شكله داخل أداة الحراثة.",
+          "grade": "single",
+          "refs": [
+            "lentin-cantineau-mayadin-plough-handle-and-beam-glosses"
+          ]
+        },
+        {
+          "id": "compare",
+          "title": "الشاهد الذي يساعد في تعيين الأجزاء",
+          "text": "يحدّد نقل لانتان جزءًا للمقبض وآخر للذراع. ويتيح رسمٌ قديم أو وصف عامل مؤرّخ مطابقة الاسم بنوع المحراث وتعيين الجزء المقصود في كلّ حالة.",
+          "grade": "unresolved",
+          "refs": [
+            "lentin-cantineau-mayadin-plough-handle-and-beam-glosses"
+          ]
+        }
+      ],
+      "axis": "heritage",
+      "period": "modern",
+      "topic": "ألفاظ أدوات الحراثة",
+      "focus": "تعريف الجزء المسمّى كما وصفه الدفتر",
+      "batch": 18,
+      "edition": 40,
+      "places": [
+        "mayadin"
+      ],
+      "question": "mayadin-cantineau-plough-part-vocabulary-1935-next"
+    },
+    {
+      "id": "deir-aata-antaa-istinta-and-variation",
+      "title": "«أنطى» و«أعطى» في شاهدين من لهجة الدير",
+      "summary": "بحث صوتي ومقال محلّي عن صيغة فعل العطاء، مع تثبيت ما يورده البحث عن اختلاف النطق.",
+      "scope": "أمثلة الاستنطاء في وصف الطبّال ودراسة الخلف للّهجة الفراتيّة.",
+      "related": [
+        "deir-feminine-address-kaf-kashkasha-two-recording-forms",
+        "deir-dialect-vienna-speech-sample-collection-2016-2019"
+      ],
+      "sections": [
+        {
+          "id": "form",
+          "title": "القيد الصوتيّ لفعل العطاء",
+          "text": "يورد مسعود أحمد الخلف الصيغة «أنطى» في فقرة الاستنطاء، ويقابلها بالفعل «أعطى». ويخصّ المثالُ صوت العين قبل الطاء، ويساعد تحديد الفعل والموضع على مطابقة الشاهد عند ظهوره في كلامٍ مؤرّخ.",
+          "grade": "original",
+          "refs": [
+            "omran-alkhalf-deir-istinta-page117"
+          ]
+        },
+        {
+          "id": "var",
+          "title": "التنوّع في عيّنة الدراسة",
+          "text": "يذكر الخلف أنّ في العيّنة من يستبقي العين، وأنّ بعض من ينطقون بالنون يستعملون العين أيضًا. وتسجّل بطاقة اللفظ الصيغتين بحسب العيّنة التي حلّلها الباحث.",
+          "grade": "single",
+          "refs": [
+            "omran-alkhalf-deir-istinta-page117"
+          ]
+        },
+        {
+          "id": "witnesses",
+          "title": "المقالة المحلّية شاهدٌ على استعمال اللفظ",
+          "text": "يذكر الطبّال صيغة النون في مقالته ويمثّل لها من كلام المحيط الفراتيّ. وتُفهرس المقالة بوصفها شاهدًا آخر على الاستعمال، وتُقرأ الدراسة الصوتيّة لتوثيق التنويع الذي لاحظه الباحث.",
+          "grade": "corroborated",
+          "refs": [
+            "tabbal-deir-dialect-istinta-and-imala-2019",
+            "omran-alkhalf-deir-istinta-page117"
+          ]
+        }
+      ],
+      "axis": "heritage",
+      "period": "recent",
+      "topic": "تناوب العين والنون",
+      "focus": "تعيين الفعل وضبط رواية اختلاف النطق عند المتكلّمين",
+      "batch": 18,
+      "edition": 40,
+      "places": [
+        "deir"
+      ],
+      "question": "deir-aata-antaa-istinta-and-variation-next"
+    },
+    {
+      "id": "deir-imala-among-town-and-rural-forms-tabbal-vienna",
+      "title": "إمالة الألف في أسماء من كلام الدير عند الطبّال ووصف فيينا",
+      "summary": "مقابلة بين مثال محلّي لتغيّر حركة طويلة وتقسيم صوتي يفرّق بين وسط الكلمة وآخرها.",
+      "scope": "فقرة الإمالة عند الطبّال، وعناوين قسم الإمالة في رسالة فيينا عن لهجة المدينة.",
+      "related": [
+        "deir-dialect-vienna-speech-sample-collection-2016-2019",
+        "deir-aata-antaa-istinta-and-variation"
+      ],
+      "sections": [
+        {
+          "id": "word",
+          "title": "رسم «محريث» في عرض الطبّال",
+          "text": "يورد الطبّال لفظ «محريث» في كلام أهل المدينة مقابل «محراث» في أثناء شرحه الإمالة. والدلالة واحدة في المثال الذي اختاره، وتختص المقارنة عنده بالحركة في وسط الاسم. ويبقى الضبط الصوتيّ مسألة أخرى عند نقل اللفظ إلى المعجم.",
+          "grade": "original",
+          "refs": [
+            "tabbal-deir-dialect-istinta-and-imala-2019"
+          ]
+        },
+        {
+          "id": "split",
+          "title": "في وسط الكلمة أو في آخرها",
+          "text": "يقسم فهرس رسالة جامعة فيينا تناول الإمالة بحسب وقوعها في وسط الكلمة أو في طرفها. وتتيح هذه القسمة تصنيف المثال المحليّ من جهة موضع الظاهرة فيه، قبل تحويل الكتابة العربيّة إلى ترميز صوتيّ أدقّ.",
+          "grade": "original",
+          "refs": [
+            "univie-ercegovcevic-medial-final-imala-deir-2019"
+          ]
+        },
+        {
+          "id": "limits",
+          "title": "اختلاف نطاق الشهادة",
+          "text": "يصف الطبّال أمثلة في كلام المدينة ويذكر وجود صيغ مختلفة في الريف. ويمكن لمثلٍ مؤرّخ أو عيّنة ذات مكان واضح أن تبيّن انتشار كلّ صيغة وبيئة الكلام التي نُقلت منها.",
+          "grade": "unresolved",
+          "refs": [
+            "tabbal-deir-dialect-istinta-and-imala-2019",
+            "univie-ercegovcevic-medial-final-imala-deir-2019"
+          ]
+        }
+      ],
+      "axis": "heritage",
+      "period": "recent",
+      "topic": "الحركات الطويلة والإمالة",
+      "focus": "اللفظ كما كُتب وموضع الحركة في الكلمة",
+      "batch": 18,
+      "edition": 40,
+      "places": [
+        "deir"
+      ],
+      "question": "deir-imala-among-town-and-rural-forms-tabbal-vienna-next"
+    },
+    {
+      "id": "deir-taltala-imperfect-prefix-vowel-tabbal",
+      "title": "حركة أوّل المضارع في أمثلة التلتلة عند الطبّال",
+      "summary": "مقال محلّي يعيّن علامة النطق عند الياء والتاء والنون ويعرضها في صيغ نحويّة مختلفة.",
+      "scope": "صيغ المضارع كما يوردها عبّاس الطبّال في المقال المنشور سنة ٢٠١٩.",
+      "related": [
+        "deir-conditional-sentences-alhilal-thesis-and-digital-deposit",
+        "deir-imala-among-town-and-rural-forms-tabbal-vienna"
+      ],
+      "sections": [
+        {
+          "id": "prefix",
+          "title": "أين يقع الكسر في الصيغة؟",
+          "text": "يسمّي الطبّال كسر حرف المضارعة تلتلةً، ويشرحها من خلال اختلاف الضمائر التي تسبق الأفعال. ويقع الكسر في أول فعل من قبيل «تِعرف»، ولذلك تُحفظ الحركة في القيد عند كتابة المثال.",
+          "grade": "original",
+          "refs": [
+            "tabbal-deir-taltala-imperfect-prefix-2019"
+          ]
+        },
+        {
+          "id": "persons",
+          "title": "الضمائر في ترتيب الأمثلة",
+          "text": "رتّب الكاتب بعض الأمثلة بحسب الغائب والمخاطَب والمتكلّم مع الجماعة، وذكر الياء والتاء والنون في وصف أوائل المضارع. ويساعد تدوين الضمير مع المثال في تحديد صيغة الشخص والعدد إلى جانب حركة الحرف.",
+          "grade": "single",
+          "refs": [
+            "tabbal-deir-taltala-imperfect-prefix-2019"
+          ]
+        },
+        {
+          "id": "field",
+          "title": "تقييد الحركة في الاستعمال المتّصل",
+          "text": "يمكن أن تُقابل الصيغة المدوّنة بموضعها من كلامٍ متّصل مؤرّخ للتعرّف على استمرار الحركة مع اختلاف الأفعال والسياقات. ويفيد نقل المثال كما هو في المصدر في فصل ظاهرة النطق عن رسم الفعل دون ضبط.",
+          "grade": "unresolved",
+          "refs": [
+            "tabbal-deir-taltala-imperfect-prefix-2019"
+          ]
+        }
+      ],
+      "axis": "heritage",
+      "period": "recent",
+      "topic": "حركة أوائل الأفعال",
+      "focus": "التمييز بين الحرف الدالّ على الشخص وحركته",
+      "batch": 18,
+      "edition": 40,
+      "places": [
+        "deir"
+      ],
+      "question": "deir-taltala-imperfect-prefix-vowel-tabbal-next"
+    },
+    {
+      "id": "deir-anaanah-hamza-and-ayn-tabbal-witness",
+      "title": "الهمزة والعين في شواهد العنعنة عند الطبّال",
+      "summary": "عرضٌ محلّي يقيد التبدّل الصوتيّ في ألفاظ محدّدة ويحيل إلى استعمال الاسم في كتب اللغة.",
+      "scope": "ما ينسبه المقال إلى كلام الدير وما يورده من شرح مدرسيّ لمصطلح العنعنة.",
+      "related": [
+        "deir-aata-antaa-istinta-and-variation",
+        "deir-taltala-imperfect-prefix-vowel-tabbal"
+      ],
+      "sections": [
+        {
+          "id": "label",
+          "title": "تعريف المصطلح كما استعمله الكاتب",
+          "text": "يستعمل الطبّال مصطلح العنعنة لوصف إبدال الهمزة عينًا في أمثلة بعينها. ويورد اختلافًا في اللفظ عند الأداة «أنّ» ثم يحيل إلى تعاريف لغويّين سابقين؛ فتُحفظ الإحالة العلمية مع موضع المثال في المقال.",
+          "grade": "original",
+          "refs": [
+            "tabbal-deir-anaanah-hamza-ayn-2019"
+          ]
+        },
+        {
+          "id": "reference",
+          "title": "الإحالة إلى ابن فارس",
+          "text": "ينقل المقال شرحًا لابن فارس عن إبدال الهمزة في كلام منسوب إلى تميم. ويُقيّد هذا الشاهد في تاريخ استعمال المصطلح عند اللغويّين، مع تأريخ الشاهد المحلّيّ بحسب نشر مقال الطبّال.",
+          "grade": "single",
+          "refs": [
+            "tabbal-deir-anaanah-hamza-ayn-2019"
+          ]
+        },
+        {
+          "id": "recording",
+          "title": "مقابلة اللفظ بسياقه الصوتيّ",
+          "text": "تدلّ الصيغة المكتوبة على حرف اختاره الكاتب لنقل الصوت. ويمكن لمادّة مسجّلة أو رواية ذات ضبط مؤرّخ أن تبيّن موضع الصوت داخل العبارة، وأن تساعد على تعيين الفئة التي استُعمل اللفظ في كلامها.",
+          "grade": "unresolved",
+          "refs": [
+            "tabbal-deir-anaanah-hamza-ayn-2019"
+          ]
+        }
+      ],
+      "axis": "heritage",
+      "period": "recent",
+      "topic": "تبدّل الهمزة في الشهادة المحكيّة",
+      "focus": "تعيين موضع النطق والتمييز بين الشاهد المحلّي والإحالة القديمة",
+      "batch": 18,
+      "edition": 40,
+      "places": [
+        "deir"
+      ],
+      "question": "deir-anaanah-hamza-and-ayn-tabbal-witness-next"
+    },
+    {
+      "id": "deir-definite-article-il-assimilation-vienna-sample",
+      "title": "إدغام أداة التعريف في عينةٍ من كلام الدير",
+      "summary": "وصف صوتيّ يصل حركة الأداة وصامت الاسم التالي بها، ويبيّن كيف يُقيّد اللفظ مع أداة التعريف.",
+      "scope": "الفقرة المخصّصة لأداة التعريف في رسالة ألكسندرا إرتسيغوفتشيفيتش عن لهجة دير الزور.",
+      "related": [
+        "deir-dialect-vienna-speech-sample-collection-2016-2019",
+        "deir-ala-preposition-and-definite-noun-connection"
+      ],
+      "sections": [
+        {
+          "id": "marker",
+          "title": "صورة أداة التعريف في الفقرة",
+          "text": "تُرمّز الرسالة أداة التعريف في هذا القسم بـ«il-»، وتصف إدغام الصامت الأخير في الأداة مع أصوات أوّل الاسم في حالات تُذكر في الفقرة. ويُسجّل الضبط بأداة التعريف مع ضبط الاسم عند توثيق اللفظ.",
+          "grade": "original",
+          "refs": [
+            "ercegovcevic-deir-definite-article-assimilation-section-2181"
+          ]
+        },
+        {
+          "id": "example",
+          "title": "الشاي في واحد من الأمثلة",
+          "text": "تُرمّز الرسالة لفظ الشاي مع أداة التعريف بـ«ič-čāy». ويبيّن تكرار الرمز č عند الوصل أثر إدغام صوت اللام في أوّل الاسم كما تحلّله الفقرة.",
+          "grade": "original",
+          "refs": [
+            "ercegovcevic-deir-definite-article-assimilation-section-2181"
+          ]
+        },
+        {
+          "id": "test",
+          "title": "ضبط الصيغة بأداة ومن دونها",
+          "text": "يُقارن الشكل المعرّف بالشكل المنطوق للاسم منفردًا في سياق موثّق. وتساعد المقابلة على الفصل بين صوت يبدأ به الاسم وصوت متكرر بسبب اتصال الأداة به.",
+          "grade": "unresolved",
+          "refs": [
+            "ercegovcevic-deir-definite-article-assimilation-section-2181"
+          ]
+        }
+      ],
+      "axis": "heritage",
+      "period": "recent",
+      "topic": "الأداة واللفظ في الكلام المتّصل",
+      "focus": "تعيين الصامت الذي يلي أداة التعريف وأثره في رسم الشاهد",
+      "batch": 18,
+      "edition": 40,
+      "places": [
+        "deir"
+      ],
+      "question": "deir-definite-article-il-assimilation-vienna-sample-next"
+    },
+    {
+      "id": "deir-interdental-consonants-in-vienna-dialect-inventory",
+      "title": "الثاء والذال في جدول أصوات لهجة دير الزور",
+      "summary": "جدول صوتيّ يبيّن موضع أصوات بين أسنانيّة في عيّنة لهجة المدينة، وفائدة ترميزها عند نقل الألفاظ.",
+      "scope": "تعداد الأصوات الصامتة والفقرة المخصّصة للأصوات بين الأسنانيّة في دراسة فيينا.",
+      "related": [
+        "deir-dialect-vienna-speech-sample-collection-2016-2019",
+        "deir-definite-article-il-assimilation-vienna-sample"
+      ],
+      "sections": [
+        {
+          "id": "inventory",
+          "title": "أصوات مقيّدة في الجدول",
+          "text": "يحصي الجدولُ ثلاثة أصوات احتكاكيّة بين أسنانيّة بينها الثاء والذال، وتبدأ الفقرة في وصفها بالإحالة إلى رموزها المكتوبة. ويثبت هذا الشاهد حضور هذه الأصوات في نظام العينة المدوّن.",
+          "grade": "original",
+          "refs": [
+            "ercegovcevic-deir-interdental-consonants-phonology-page13"
+          ]
+        },
+        {
+          "id": "notation",
+          "title": "رمز الثاء والذال في النسخ اللاتينيّ",
+          "text": "يظهر للثاء رمز «ṯ»، وللذال رمز «ḏ» في الجدول. وتُذكر الرموز في بطاقة الشاهد عند الحاجة إلى ربط رسمٍ عربيّ باللفظ الذي أثبتته الباحثة، وتُحفظ الصفة المميّزة للصوت المفخّم في حال ورودها في المثال.",
+          "grade": "original",
+          "refs": [
+            "ercegovcevic-deir-interdental-consonants-phonology-page13"
+          ]
+        },
+        {
+          "id": "scope",
+          "title": "ما يشمله وصف العينة",
+          "text": "تعطي الدراسة وصفًا للهجة مدينة دير الزور بناءً على عيّنة حدّدتها. ويمكن لموادّ من الميادين وما حولها أن تُضاف بتواريخها في سجلّ المقابلة، لتعيين مواضع التماثل والاختلاف من شواهد مسمّاة.",
+          "grade": "unresolved",
+          "refs": [
+            "ercegovcevic-deir-interdental-consonants-phonology-page13"
+          ]
+        }
+      ],
+      "axis": "heritage",
+      "period": "recent",
+      "topic": "جرد أصوات اللهجة",
+      "focus": "قراءة الرمز الصوتيّ وتحديد موضعه في الشاهد",
+      "batch": 18,
+      "edition": 40,
+      "places": [
+        "deir"
+      ],
+      "question": "deir-interdental-consonants-in-vienna-dialect-inventory-next"
+    },
+    {
+      "id": "deir-relative-lam-before-verbs-in-alsannad-witness",
+      "title": "اللام قبل الفعل في شواهد منقولة عن جلال السنّاد",
+      "summary": "مادة صحفيّة تنقل وصف استعمالٍ ديريّ يسبق الفعلَ فيه حرفٌ يشرحُه المصدر بوظيفة الموصول.",
+      "scope": "فقرة من تغطية متداولة تنقل عن كتاب «المثل الشعبيّ ودلالاته الاجتماعيّة».",
+      "related": [
+        "deir-definite-article-il-assimilation-vienna-sample",
+        "deir-conditional-sentences-alhilal-thesis-and-digital-deposit"
+      ],
+      "sections": [
+        {
+          "id": "witness",
+          "title": "قيد «اليدري» في الفقرة المنقولة",
+          "text": "تنقل التغطية عن جلال السنّاد مثال «اليدري» وتفسّر الأداة فيه بوظيفة الموصول. ويُفهرس المثال في سياق فعلٍ يتلو الأداة بوضوح في الكتابة التي استعملها الناقل.",
+          "grade": "original",
+          "refs": [
+            "klyoum-deir-al-assanad-relative-lam-witness"
+          ]
+        },
+        {
+          "id": "attribution",
+          "title": "موضع الشاهد في طريق النقل",
+          "text": "تحيل التغطية إلى كتاب عن المثل الشعبيّ ودلالاته الاجتماعيّة. وتفيد العودة إلى موضعه في الكتاب في ضبط عنوان الباب وتاريخ الطبعة والكلام الذي استند إليه المؤلّف في شرحه.",
+          "grade": "single",
+          "refs": [
+            "klyoum-deir-al-assanad-relative-lam-witness"
+          ]
+        },
+        {
+          "id": "record",
+          "title": "فائدة الجملة التي ورد فيها الفعل",
+          "text": "يعرض الخبر أمثلة قصيرة، وتحتاج مقارنة الوظيفة الموصوليّة بوظائف أخرى للّام إلى جملةٍ كاملة من شهادة مؤرّخة تبيّن ما تشير إليه هذه الصيغة.",
+          "grade": "unresolved",
+          "refs": [
+            "klyoum-deir-al-assanad-relative-lam-witness"
+          ]
+        }
+      ],
+      "axis": "heritage",
+      "period": "recent",
+      "topic": "الأدوات الموصولة في المحكيّ",
+      "focus": "تعيين وظيفة العلامة في الموضع الذي شرحها فيه الناقل",
+      "batch": 18,
+      "edition": 40,
+      "places": [
+        "deir"
+      ],
+      "question": "deir-relative-lam-before-verbs-in-alsannad-witness-next"
+    },
+    {
+      "id": "deir-horaib-infaala-and-event-without-agent",
+      "title": "«انكسر» وصيغة الحدث دون تسمية الفاعل في دراسة الدير",
+      "summary": "فقرة عن بناء الفعل تصف حدثًا يورده المتكلّم من غير تعيين من أحدثه.",
+      "scope": "صيغة «انفعل» كما تشرحها تانيا حريب في العدد ٢٩ من مجلّة التراث الشعبيّ.",
+      "related": [
+        "deir-horaib-bwayt-diminutive-noun-formation",
+        "deir-taltala-imperfect-prefix-vowel-tabbal"
+      ],
+      "sections": [
+        {
+          "id": "shape",
+          "title": "الفعل في باب «انفعل»",
+          "text": "تورد الباحثة فعل «انكسر» في مثال على الصيغة، وتشرح أن العبارة توجّه السامع إلى حدوث الكسر. ويُسجَّل الفعل تحت هذا الوزن مع تعيين الشيء الذي تصفه الجملةُ في المصدر.",
+          "grade": "original",
+          "refs": [
+            "syrbook-horaib-deir-infaala-verb-pattern-issue29"
+          ]
+        },
+        {
+          "id": "roles",
+          "title": "من الذي تحكي عنه العبارة؟",
+          "text": "يتعلّق الفعل في المثال باسم الشيء الذي أصابه الكسر. وتشرح المقالة الصيغة من جهة ترك من أحدثه خارج العبارة. ويساعد تقييد تركيب الجملة على فهم وظيفة الفعل إلى جانب حفظ وزنه.",
+          "grade": "single",
+          "refs": [
+            "syrbook-horaib-deir-infaala-verb-pattern-issue29"
+          ]
+        },
+        {
+          "id": "usage",
+          "title": "توسيع شواهد الوزن",
+          "text": "يمكن لأمثلة من مواقف مختلفة أن توضّح متى يُستعمل الوزن للحديث عن أحداث تخصّ الأشياء أو الأشخاص. وتثبت لكلّ مثال عبارته وتاريخ النقل حتى يظهر مدى المقارنة بين استعمالات الوزن.",
+          "grade": "unresolved",
+          "refs": [
+            "syrbook-horaib-deir-infaala-verb-pattern-issue29"
+          ]
+        }
+      ],
+      "axis": "heritage",
+      "period": "recent",
+      "topic": "صيغ الأفعال في التعبير المحكيّ",
+      "focus": "علاقة بناء الفعل بوصف الحدث واختيار ما يصرّح به المتكلّم",
+      "batch": 18,
+      "edition": 40,
+      "places": [
+        "deir"
+      ],
+      "question": "deir-horaib-infaala-and-event-without-agent-next"
+    },
+    {
+      "id": "deir-demonstrative-hadak-and-hadako-khattat-witness",
+      "title": "«هذاك» و«هذاكو» في شهادة مكتوبة عن الإشارة الديريّة",
+      "summary": "يعرض مقال رامي خطّاط رسمين لاسم الإشارة وتركيبًا يوضّح مجال استعماله.",
+      "scope": "الشهادة المعاد نشرها سنة ٢٠١٩ والموضع الذي تشرح فيه اسم الإشارة إلى البعيد.",
+      "related": [
+        "deir-dialect-vienna-speech-sample-collection-2016-2019",
+        "deir-hassoun-dialect-dictionary-2012"
+      ],
+      "sections": [
+        {
+          "id": "forms",
+          "title": "الرسمان كما ظهرا في المقالة",
+          "text": "أوردت المقالة «هذاك» و«هذاكو» في سياق الإشارة إلى البعيد. وحفظ الرسمين يتيح قراءة الفرق في ختام الكلمة قبل الرجوع إلى مادة ضبطٍ صوتيّ تعيّن حركة هذا الجزء ومدّها.",
+          "grade": "original",
+          "refs": [
+            "khattat-deir-demonstrative-hadak-and-hadako-2019"
+          ]
+        },
+        {
+          "id": "context",
+          "title": "الشاهد ضمن تركيب أطول",
+          "text": "تذكر المقالة تركيبًا يتصل فيه استعمال «هذاك» بضمير، وتضعه إلى جانب الصيغة المفردة في الشرح. ويُقيّد الفرق بين رسم اللفظ مستقلًّا ورسمه في تركيب حين تُقابَل صِيغه في شهادات أخرى.",
+          "grade": "single",
+          "refs": [
+            "khattat-deir-demonstrative-hadak-and-hadako-2019"
+          ]
+        },
+        {
+          "id": "date",
+          "title": "تأريخ الشهادة ونطاقها",
+          "text": "تؤرّخ الصفحة نسخة نشر المقالة إلى كانون الثاني ٢٠١٩. ويمكن أن يختلف زمن نشرها الأول أو زمن القول الذي تنقله، فيُطلب قيد النشر الأقدم أو تسجيل الحوار من الجهة التي أجْرته.",
+          "grade": "unresolved",
+          "refs": [
+            "khattat-deir-demonstrative-hadak-and-hadako-2019"
+          ]
+        }
+      ],
+      "axis": "heritage",
+      "period": "recent",
+      "topic": "أسماء الإشارة في المحكيّ",
+      "focus": "رسم اسم الإشارة وسياق استعماله في الشهادة",
+      "batch": 18,
+      "edition": 40,
+      "places": [
+        "deir"
+      ],
+      "question": "deir-demonstrative-hadak-and-hadako-khattat-witness-next"
+    },
+    {
+      "id": "deir-ala-preposition-and-definite-noun-connection",
+      "title": "«علطريق» واتّصال حرف الجرّ بالاسم في رسم ديريّ",
+      "summary": "أمثلة محكيّة تكتب حرف الجرّ متّصلًا بالاسم المعرّف، مع عزل مثال واحد وفصل رسمه عن قياس النطق.",
+      "scope": "الصيغة الواردة في مقالة رامي خطّاط في سياق شرح الحذف والوصل.",
+      "related": [
+        "deir-horaib-hassaa-and-ishkon-word-formation-notes",
+        "deir-demonstrative-hadak-and-hadako-khattat-witness"
+      ],
+      "sections": [
+        {
+          "id": "form",
+          "title": "حرف الجرّ في كتابة «علطريق»",
+          "text": "يستعمل رامي خطّاط مثال «علطريق» لحرف «على» المتّصل باسم يبدأ بأداة التعريف. ويجعل اتصال الحروف في الرسم من العبارة شاهدًا على اختيار كاتبها طريقة تمثيل الكلام الجاري.",
+          "grade": "original",
+          "refs": [
+            "khattat-deir-ala-preposition-connection-example-2019"
+          ]
+        },
+        {
+          "id": "scope",
+          "title": "ما الذي يسمح الرسم بتعيينه؟",
+          "text": "تنقل المقالة أمثلة لأسماء مختلفة مسبوقة بحرف الجرّ. ويفيد اتصال الحرف بالاسم في فهرسة الكتابة المحليّة، بينما تُحتاج عيّنة مضبوطة أو تسجيل مؤرّخ لإثبات مقدار الحركة عند الوصل.",
+          "grade": "single",
+          "refs": [
+            "khattat-deir-ala-preposition-connection-example-2019"
+          ]
+        },
+        {
+          "id": "witness",
+          "title": "كيف يُستكمل قيد الحرف المتّصل؟",
+          "text": "يُقابل اللفظ في كلامٍ جارٍ فيه الاسم معرّفًا، ثمّ في عيّنة فيها اسمٌ من غير أداة تعريف، لتُرى حدود الكتابة والنطق في الموضعين. وتفيد إحالة زمن القول ومكانه في إسناد الصيغة.",
+          "grade": "unresolved",
+          "refs": [
+            "khattat-deir-ala-preposition-connection-example-2019"
+          ]
+        }
+      ],
+      "axis": "heritage",
+      "period": "recent",
+      "topic": "صيغ حروف الجرّ في الكلام المتّصل",
+      "focus": "تمثيل اللفظ المركّب في الكتابة المحكيّة",
+      "batch": 18,
+      "edition": 40,
+      "places": [
+        "deir"
+      ],
+      "question": "deir-ala-preposition-and-definite-noun-connection-next"
+    },
+    {
+      "id": "deir-horaib-bwayt-diminutive-noun-formation",
+      "title": "«بويت» وأمثلة التصغير في مقالة عن اللهجة الديريّة",
+      "summary": "شرح نوع كلمة مصغّرة في نصّ يبيّن التغيّر داخل صيغة الاسم.",
+      "scope": "فقرة التصغير في دراسة تانيا حريب في مجلّة التراث الشعبيّ.",
+      "related": [
+        "deir-horaib-hassaa-and-ishkon-word-formation-notes",
+        "deir-taltala-imperfect-prefix-vowel-tabbal"
+      ],
+      "sections": [
+        {
+          "id": "house",
+          "title": "مثال البيت المصغّر",
+          "text": "تورد تانيا حريب «بويت» مثالًا لتصغير اسم البيت. ويحفظ الرسم المنشور شاهدًا على تكوين صيغة داخل الاسم تحمل دلالة التصغير في هذا المثال.",
+          "grade": "original",
+          "refs": [
+            "syrbook-horaib-deir-diminutive-examples-issue29"
+          ]
+        },
+        {
+          "id": "lamp",
+          "title": "قيد آخر في السياق نفسه",
+          "text": "تذكر الفقرة مثالًا من لفظ السراج، وتمثّل تصغيره بصيغة «سريح». وتُحفظ الصيغة إلى جانب الكلمة التي يردّها إليها الشرح، ويمكن فتح مسألة النطق المقارن عند توافر مادة صوتيّة.",
+          "grade": "original",
+          "refs": [
+            "syrbook-horaib-deir-diminutive-examples-issue29"
+          ]
+        },
+        {
+          "id": "uses",
+          "title": "دلالة الصيغة في سياق الكلام",
+          "text": "تعرض المقالة مثالًا للبيت وآخر للمصباح ضمن فقرة عن بنية الاسم. وتؤدّي الشواهد المحكيّة المتّصلة دورًا إضافيًّا في معرفة متى تكون الدلالة على الصغر الماديّ ومتى تظهر دلالة أخرى من السياق.",
+          "grade": "unresolved",
+          "refs": [
+            "syrbook-horaib-deir-diminutive-examples-issue29"
+          ]
+        }
+      ],
+      "axis": "heritage",
+      "period": "recent",
+      "topic": "تصغير الأسماء في كلام الدير",
+      "focus": "قيد الكتابة وتعيين اللفظ الأساس في شرح المؤلّفة",
+      "batch": 18,
+      "edition": 40,
+      "places": [
+        "deir"
+      ],
+      "question": "deir-horaib-bwayt-diminutive-noun-formation-next"
+    },
+    {
+      "id": "deir-horaib-tool-noun-patterns-minjal-mikhala",
+      "title": "صيغ اسم الآلة من «مِنجل» إلى «مِكحلة» في وصف محلّيّ",
+      "summary": "تجمع فقرة مؤرّخة من المجلّة بين أمثلة لأدوات مختلفة وتفسّر بناءها الصرفيّ.",
+      "scope": "الأوزان الثلاثة لاسم الآلة في وصف تانيا حريب للّهجة الديريّة.",
+      "related": [
+        "mayadin-cantineau-plough-part-vocabulary-1935",
+        "deir-horaib-bwayt-diminutive-noun-formation"
+      ],
+      "sections": [
+        {
+          "id": "tool",
+          "title": "وزن المنجل في الفقرة",
+          "text": "تورد المقالة «مِنجل» مثالًا على وزن «مِفعَل». ويُحفظ في سجلّ اللفظ ضبط الاسم كما طُبع، وأين وضعته المؤلّفة ضمن الأشكال الصرفيّة لأسماء الأدوات.",
+          "grade": "original",
+          "refs": [
+            "syrbook-horaib-deir-tool-name-patterns-issue29"
+          ]
+        },
+        {
+          "id": "pattern",
+          "title": "صيغة أخرى في تجهيزات البيت",
+          "text": "تورد الفقرة اسمًا لوعاء الكحل ضمن وزن ينتهي بتاء مربوطة، وتسمّي أيضًا وزن «مِفعال» في تعداد الأشكال. ويمكن ربط كلّ صيغة بنوع الأداة التي وصفتها، حتى تُقرأ الأمثلة من جهة وظيفتها وبنائها معًا.",
+          "grade": "original",
+          "refs": [
+            "syrbook-horaib-deir-tool-name-patterns-issue29"
+          ]
+        },
+        {
+          "id": "use",
+          "title": "موضع الألفاظ في الكلام عن الأدوات",
+          "text": "يمكن لشهادة عن عملٍ زراعيّ أو عن تجهيزات البيت أن تبيّن اسم الأداة في عبارة كاملة. ويُقابل النطق الذي تعطيه الشهادة مع الصيغة التي صنّفتها الباحثة في المقالة.",
+          "grade": "unresolved",
+          "refs": [
+            "syrbook-horaib-deir-tool-name-patterns-issue29"
+          ]
+        }
+      ],
+      "axis": "heritage",
+      "period": "recent",
+      "topic": "ألفاظ الأدوات في المعجم الديريّ",
+      "focus": "مقابلة كلّ اسم بالوزن الذي تصنّفه المقالة تحته",
+      "batch": 18,
+      "edition": 40,
+      "places": [
+        "deir"
+      ],
+      "question": "deir-horaib-tool-noun-patterns-minjal-mikhala-next"
+    },
+    {
+      "id": "mayadin-lexical-collection-cantineau-1935-and-late1970s",
+      "title": "ألفاظ الميادين بين دفاتر ١٩٣٥ وعينة أواخر السبعينيّات",
+      "summary": "يبيّن فصل جيروم لانتان تاريخَي مادّة شفهيّة وطرق حفظها وتدوينها في الشواهد المعجميّة.",
+      "scope": "دفاتر جان كانتينو عن الميادين وعينة لانتان أواخر السبعينيّات كما قوبلتا في فصل نُشر سنة ٢٠١٣.",
+      "related": [
+        "deir-dialect-mayadin-and-abu-kamal-scope",
+        "deir-hassoun-dialect-dictionary-2012"
+      ],
+      "sections": [
+        {
+          "id": "earlier",
+          "title": "دفتر الميادين سنة ١٩٣٥",
+          "text": "يعرض جيروم لانتان أوراقًا كتبها جان كانتينو في سياق مسح لهجات الفرات الأوسط سنة ١٩٣٥. وتُقيّد الأوراق بوصفها مادّة ميدانيّة سابقة استعملها باحثٌ لاحق في وصف ألفاظ الميادين.",
+          "grade": "single",
+          "refs": [
+            "lentin-mayadin-lexical-notes-and-cantineau-fieldnotes-2013"
+          ]
+        },
+        {
+          "id": "later",
+          "title": "العينة المجموعة أواخر السبعينيّات",
+          "text": "يخصّ لانتان عينةً من أواخر السبعينيّات بالمقابلة مع دفاتر كانتينو. ويساعد فصل كلّ عينة بتأريخها على قراءة اشتراك الموادّ والاختلاف بينها في حدود ما جمِع من ألفاظ وبيئات حديث.",
+          "grade": "single",
+          "refs": [
+            "lentin-mayadin-lexical-notes-and-cantineau-fieldnotes-2013"
+          ]
+        },
+        {
+          "id": "publication",
+          "title": "سنة النشر في سجلّ الفهرسة",
+          "text": "تضع بطاقة الناشر الفصل في كتاب صدر سنة ٢٠١٣. وتُدوّن سنة نشر المقابلة في حقل العمل البحثيّ، فيما يبقى لكلّ ملاحظة لغويّة زمنٌ خاصّ بها يُذكر معها عند إضافة مفردة من الميادين.",
+          "grade": "original",
+          "refs": [
+            "lentin-mayadin-lexical-notes-and-cantineau-fieldnotes-2013"
+          ]
+        }
+      ],
+      "axis": "heritage",
+      "period": "modern",
+      "topic": "توثيق مادّة اللهجة عبر الزمن",
+      "focus": "فصل زمن التدوين الميدانيّ عن تاريخ نشر المقابلة",
+      "batch": 18,
+      "edition": 40,
+      "places": [
+        "mayadin"
+      ],
+      "question": "mayadin-lexical-collection-cantineau-1935-and-late1970s-next"
+    },
+    {
+      "id": "deir-dialect-vienna-speech-sample-collection-2016-2019",
+      "title": "لهجة الدير في عيّنة فيينا بين ٢٠١٦ و٢٠١٩",
+      "summary": "رسالة عن الخصائص الصوتيّة والصرفيّة تميّز مكان جمع الشهادات من المكان الذي تنسب إليه اللهجة المدروسة.",
+      "scope": "بيانات عيّنة رسالة جامعة فيينا عن لهجة مدينة دير الزور سنة ٢٠١٩.",
+      "related": [
+        "deir-dialect-mayadin-and-abu-kamal-scope",
+        "mayadin-lexical-collection-cantineau-1935-and-late1970s"
+      ],
+      "sections": [
+        {
+          "id": "collection",
+          "title": "موضوع العينة وموضع جمعها",
+          "text": "يبيّن ملخّص رسالة جامعة فيينا أنّ الدراسة تناولت لهجة مدينة دير الزور بمادّة لغويّة جمعتها الباحثة في فيينا بين ٢٠١٦ و٢٠١٩. ويُسجّل مكان الجمع في بطاقة العينة، وتُقيّد لهجة المدينة بوصفها موضوع الوصف.",
+          "grade": "original",
+          "refs": [
+            "univie-ercegovcevic-deir-dialect-vienna-corpus-2019"
+          ]
+        },
+        {
+          "id": "classification",
+          "title": "ما الذي تقابله الرسالة؟",
+          "text": "تصف الباحثة خصائص صوتيّة وصرفيّة وتقرأها إلى جانب أبحاث سابقة، وتشير إلى أثر لهجاتٍ من الجوار والمدن السوريّة الكبرى في وصف بعض السمات. وينفع تعريف عيّنة الدراسة في فهم موضع هذه المقارنة عند قراءة كلّ مثال منها.",
+          "grade": "single",
+          "refs": [
+            "univie-ercegovcevic-deir-dialect-vienna-corpus-2019"
+          ]
+        },
+        {
+          "id": "catalogue",
+          "title": "شروط إحالة لفظ إلى هذه العينة",
+          "text": "يُذكر مع كلّ لفظ من مادّة الرسالة موضعه من المتن ونوع الشاهد الذي توضّح به وصيغته الصوتيّة إن أوردتها الباحثة. ويمكن مقابلة هذا اللفظ بشهادة من المدينة مؤرّخة في زمن آخر عند إتاحتها.",
+          "grade": "unresolved",
+          "refs": [
+            "univie-ercegovcevic-deir-dialect-vienna-corpus-2019"
+          ]
+        }
+      ],
+      "axis": "heritage",
+      "period": "recent",
+      "topic": "مصادر دراسة اللفظ الديريّ",
+      "focus": "توثيق عيّنةٍ جُمعت خارج المدينة ونطاق نسبتها",
+      "batch": 18,
+      "edition": 40,
+      "places": [
+        "deir"
+      ],
+      "question": "deir-dialect-vienna-speech-sample-collection-2016-2019-next"
+    },
+    {
+      "id": "deir-conditional-sentences-alhilal-thesis-and-digital-deposit",
+      "title": "أدوات الشرط وترتيب جمله في دراسة للهجة الدير",
+      "summary": "بطاقة رسالة دكتوراه عن الشرط تفصل تاريخ البحث عن تاريخ إيداعه الرقميّ وتعرّف محورَي الأداة وترتيب الجمل.",
+      "scope": "مادّة دراسة محمّد الهلال عن تركيب الشرط في لهجة دير الزور.",
+      "related": [
+        "deir-dialect-vienna-speech-sample-collection-2016-2019",
+        "deir-dialect-mayadin-and-abu-kamal-scope"
+      ],
+      "sections": [
+        {
+          "id": "dates",
+          "title": "تاريخ الرسالة وتاريخ النسخة الرقميّة",
+          "text": "تنسب بطاقة جامعة إسكس الدراسة إلى محمّد الهلال وتؤرّخ إجازتها إلى ٢٠١١، وتذكر إيداع نسخة المستودع في آب ٢٠٢٥. ويخصّ التأريخ الأوّل العمل البحثيّ، فيما يخصّ الثاني قيد إتاحة نسخته.",
+          "grade": "original",
+          "refs": [
+            "essex-al-hilal-deir-conditional-thesis-2011"
+          ]
+        },
+        {
+          "id": "particles",
+          "title": "أدوات الشرط وما يتغيّر معها",
+          "text": "يربط الباحث اختيار أداة الشرط بنوع العلاقة بين الجملتين، ويفحص مواضع التقارب بين صيغة الشرط وصيغٍ زمنيّة تشبهها. ويستدعي فهرسة الأداة تسجيل الجملة التي تدخل عليها وسياق المثال، إلى جانب كتابة الأداة نفسها.",
+          "grade": "single",
+          "refs": [
+            "essex-al-hilal-deir-conditional-thesis-2011"
+          ]
+        },
+        {
+          "id": "order",
+          "title": "ترتيب جملة الشرط وجوابها",
+          "text": "يصف الملخّص بحث ترتيب الشرط والجواب وحالات يجيء فيها جواب الشرط قبل جملة الشرط، ثمّ يشير إلى تراكيب تُفهم شرطيًّا من ترتيب الجمل حتى في غياب أداة صريحة. ويحتاج كلّ مثال أرشيفيّ إلى رقم الصفحة وسياق الحديث.",
+          "grade": "single",
+          "refs": [
+            "essex-al-hilal-deir-conditional-thesis-2011"
+          ]
+        }
+      ],
+      "axis": "heritage",
+      "period": "recent",
+      "topic": "تراكيب الكلام في الشهادات اللغويّة",
+      "focus": "ربط لفظ أداة الشرط بسياقه وتاريخ توثيقه",
+      "batch": 18,
+      "edition": 40,
+      "places": [
+        "deir"
+      ],
+      "question": "deir-conditional-sentences-alhilal-thesis-and-digital-deposit-next"
+    },
+    {
+      "id": "deir-negative-polarity-forms-in-alftayeh-2022",
+      "title": "ألفاظ النفي وسياقات ورودها في دراسة لهجة الدير",
+      "summary": "رسالة تصف فئات من الألفاظ وتبحث السياقات التي تسمح بوقوعها، مع تأريخ العمل وإيداعه.",
+      "scope": "ملخّص دراسة محمّد صالح الفتيح في لهجة دير الزور، جامعة إسكس ٢٠٢٢.",
+      "related": [
+        "deir-conditional-sentences-alhilal-thesis-and-digital-deposit",
+        "deir-dialect-vienna-speech-sample-collection-2016-2019"
+      ],
+      "sections": [
+        {
+          "id": "topic",
+          "title": "اللفظ وبيئته النحويّة",
+          "text": "تعرض بطاقة الرسالة بحثًا في عناصر لغويّة من العربية الديريّة يتأثّر ورودها بالنفي أو بسياقات نحويّة معيّنة. ويساعد حقل السياق في فهم اللفظ كما ظهر في الجملة، قبل الاقتصار على ترجمة مفردة له في الفهرس.",
+          "grade": "original",
+          "refs": [
+            "essex-alftayeh-deir-negative-polarity-2022"
+          ]
+        },
+        {
+          "id": "classes",
+          "title": "الفئات التي سمّاها الباحث",
+          "text": "يورد الملخّص ضمائر وبعض المحدِّدات الاسميّة، ويمتدّ البحث إلى أفعال مساعدة وأفعال معجميّة. وتتيح هذه الفئات تأشير نوع كلّ عنصر قبل المقارنة بين التراكيب التي يحتمل أن يَرد فيها.",
+          "grade": "single",
+          "refs": [
+            "essex-alftayeh-deir-negative-polarity-2022"
+          ]
+        },
+        {
+          "id": "provenance",
+          "title": "قيد التاريخ وموضع المثال",
+          "text": "تؤرّخ جامعة إسكس الرسالة إلى ٢٠٢٢ وتذكر إيداعها في أيلول من السنة نفسها. ويُطلب عند تدوين لفظ من الرسالة رقمُ المثال وصفحته، وتُفحص طريقة نقل نطقه أو كتابته على موضعه في المتن.",
+          "grade": "unresolved",
+          "refs": [
+            "essex-alftayeh-deir-negative-polarity-2022"
+          ]
+        }
+      ],
+      "axis": "heritage",
+      "period": "recent",
+      "topic": "السياق النحويّ للّفظ المحكيّ",
+      "focus": "فصل تعريف اللفظ عن شروط وقوعه في الشاهد",
+      "batch": 18,
+      "edition": 40,
+      "places": [
+        "deir"
+      ],
+      "question": "deir-negative-polarity-forms-in-alftayeh-2022-next"
+    },
+    {
+      "id": "deir-qal-in-speaking-and-stance-functions-radawi-2025",
+      "title": "«قال» في الدير من حكاية الكلام إلى الإشارة إلى مصدر الخبر",
+      "summary": "تعرض دراسة لسعيد رضاوي وظائف مرتبطة بفعل القول في الديريّة وطرق التعرّف عليها من سياق الجملة.",
+      "scope": "ملخّص بحث «قال» في الديريّة وفهرس موضوعاته كما نشرتهما المجلة سنة ٢٠٢٥.",
+      "related": [
+        "deir-negative-polarity-forms-in-alftayeh-2022",
+        "deir-dialect-vienna-speech-sample-collection-2016-2019"
+      ],
+      "sections": [
+        {
+          "id": "publication",
+          "title": "قيد المقالة وموضوعها",
+          "text": "أُتيحت دراسة سعيد رضاوي إلكترونيًّا في ٥ أيلول ٢٠٢٥، وتظهر في العدد الأوّل من مجلّة Arabic Linguistics. ويحدّد عنوانها فعل «قال» في لهجة دير الزور بوصفه مدخلًا لتحليل وظائفه وتراكيبه.",
+          "grade": "original",
+          "refs": [
+            "benjamins-radawi-qal-grammatical-functions-deir-2025"
+          ]
+        },
+        {
+          "id": "functions",
+          "title": "مصدر الخبر وكيف يتلقّاه المتكلّم",
+          "text": "يسمّي الملخّص وظائف تتعلّق بالإخبار عن مصدر المعلومة، وتقدير موقف المتكلّم من الكلام، والتشبيه والاستفهام في تراكيب مختلفة. وتضبط بطاقة الشاهد وظيفته بذكر الموضع الذي ورد فيه اللفظ وما أحاط به في الجملة.",
+          "grade": "single",
+          "refs": [
+            "benjamins-radawi-qal-grammatical-functions-deir-2025"
+          ]
+        },
+        {
+          "id": "reading",
+          "title": "من الفهرس إلى أمثلة لهجة المدينة",
+          "text": "يعيّن فهرس المقالة المواضع المخصّصة لكلّ وظيفة. وعند إضافة أمثلة إلى المعجم، يُحفظ أصل اللفظ كما دُوّن وإحالته للصفحة، ثمّ يُقابل بشهادات أخرى لمعرفة شيوع الوظيفة بين سياقات الكلام.",
+          "grade": "unresolved",
+          "refs": [
+            "benjamins-radawi-qal-grammatical-functions-deir-2025"
+          ]
+        }
+      ],
+      "axis": "heritage",
+      "period": "recent",
+      "topic": "وظائف أفعال القول في النصوص المحكيّة",
+      "focus": "معنى اللفظ في سياق الخبر وطرق تصنيف وظيفته",
+      "batch": 18,
+      "edition": 40,
+      "places": [
+        "deir"
+      ],
+      "question": "deir-qal-in-speaking-and-stance-functions-radawi-2025-next"
+    },
+    {
+      "id": "deir-feminine-address-kaf-kashkasha-two-recording-forms",
+      "title": "كاف خطاب المؤنّث بين رسمها المحلّي ووصفها الصوتيّ",
+      "summary": "مقابلة موجزة بين استعمال مصطلح الكشكشة في مقالة محلّية ووصف كاف المؤنّث في دراسة صوتيّة.",
+      "scope": "اللفظ الديريّ لكاف الخطاب المؤنّث بحسب شاهدين منشورين في ٢٠٢١ و٢٠٢٢.",
+      "related": [
+        "deir-dialect-vienna-speech-sample-collection-2016-2019",
+        "deir-dialect-mayadin-and-abu-kamal-scope"
+      ],
+      "sections": [
+        {
+          "id": "term",
+          "title": "مصطلح الكشكشة في المقالة المحليّة",
+          "text": "يعرض مقالٌ من سنة ٢٠٢١ مصطلح الكشكشة في سياق كاف خطاب المؤنّث. ويسوق شواهد من كتب اللغة إلى جانب موضوع وصف اللفظ المحكيّ. ويساعد تعيين زمن الشاهد ونوع مصدره في حفظ صيغته عند إدراجها في المعجم.",
+          "grade": "single",
+          "refs": [
+            "khafaji-deir-kashkasha-dialect-local-note-2021"
+          ]
+        },
+        {
+          "id": "notation",
+          "title": "رسم المثال في دراسة الخلف",
+          "text": "يمثّل مسعود أحمد الخلف للصيغة في بحثه بالفرق بين رسمَي «قلمك» و«قلمج» في مقام خطاب المؤنّث. ويربطها بالكشكشة على وجه الاحتمال. ويُحفظ هذا الوصف مع المثال، وتُلحق به علامة صوتيّة من دراسة تقدّم ترميزًا مفصّلًا عند التحقق من اتّفاق النوعين.",
+          "grade": "original",
+          "refs": [
+            "omran-alkhalf-deir-feminine-kaf-page21-2022"
+          ]
+        },
+        {
+          "id": "comparison",
+          "title": "مواضع استعمال الصيغة",
+          "text": "تطلب مقابلة الشاهدين معرفة المخاطَب وموضع الكاف في الكلمة والظروف التي جُمعت فيها الشهادة. وتفيد أمثلة مرمّزة ومؤرّخة من المدينة والريف في تبين توزيع الصيغ التي وصفها الباحثان.",
+          "grade": "unresolved",
+          "refs": [
+            "khafaji-deir-kashkasha-dialect-local-note-2021",
+            "omran-alkhalf-deir-feminine-kaf-page21-2022"
+          ]
+        }
+      ],
+      "axis": "heritage",
+      "period": "recent",
+      "topic": "أصوات لهجة الدير",
+      "focus": "تعيين صيغة الخطاب ومقارنة الكتابة بالوصف الصوتيّ",
+      "batch": 18,
+      "edition": 40,
+      "places": [
+        "deir"
+      ],
+      "question": "deir-feminine-address-kaf-kashkasha-two-recording-forms-next"
+    },
+    {
+      "id": "deir-horaib-hassaa-and-ishkon-word-formation-notes",
+      "title": "«هساع» و«اشكون» في وصف اللهجة المحكيّة",
+      "summary": "تطرح تانيا حريب ألفاظًا قصيرة للدلالة على الوقت والسؤال، وتشرح كتابتها تحت عنوان النحت.",
+      "scope": "أمثلة فقرة النحت في بحث تانيا حريب المنشور في العدد ٢٩ من مجلّة التراث الشعبيّ.",
+      "related": [
+        "deir-hassoun-dialect-dictionary-2012",
+        "deir-dialect-vienna-speech-sample-collection-2016-2019"
+      ],
+      "sections": [
+        {
+          "id": "time",
+          "title": "«هساع» في حقل الدلالة على الوقت",
+          "text": "تضع تانيا حريب اللفظ «هساع» في أمثلتها على النحت، وتفسّره بدلالة الوقت الحاضر. ويُحفظ شكل الكلمة كما طبعته المجلة، وتُقابل حركاتها بوصف صوتيّ عند العثور على شاهد يتضمّنه.",
+          "grade": "original",
+          "refs": [
+            "syrbook-horaib-deir-colloquial-contractions-issue29"
+          ]
+        },
+        {
+          "id": "question",
+          "title": "«اشكون» في صيغة السؤال",
+          "text": "تذكر المقالة «اشكون» بصفتها لفظًا للسؤال عن شيء في استعمالٍ محكيّ. ويُقيّد ضبط المجلة في بطاقة الشاهد، وتُضاف صور رسمه الأخرى عند ثبوتها في سياقاتٍ منشورة محدّدة.",
+          "grade": "original",
+          "refs": [
+            "syrbook-horaib-deir-colloquial-contractions-issue29"
+          ]
+        },
+        {
+          "id": "witness",
+          "title": "سياق القول حين تتعدّد الرسوم",
+          "text": "تدل أمثلة العدد ٢٩ على طريق المؤلّفة في تفسير تكوين الكلمات. ويمكن لشهادة مؤرّخة أو تسجيل منشور بإذن صاحبه أن يثبّت موضع اللفظ في جملة ويعين على مقابلة رسم الكلمة بمخرجها.",
+          "grade": "unresolved",
+          "refs": [
+            "syrbook-horaib-deir-colloquial-contractions-issue29"
+          ]
+        }
+      ],
+      "axis": "heritage",
+      "period": "recent",
+      "topic": "مفردات المحكيّ الديريّ",
+      "focus": "حفظ الكتابة الواردة وتحديد معنى المثال في الشاهد",
+      "batch": 18,
+      "edition": 40,
+      "places": [
+        "deir"
+      ],
+      "question": "deir-horaib-hassaa-and-ishkon-word-formation-notes-next"
+    },
+    {
+      "id": "deir-abu-kamal-and-mid-euphrates-four-linguistic-survey-points",
+      "title": "أرقام نقاط المسح بين دير الزور والبوكمال في أطلس اللهجات",
+      "summary": "تحويل إحالة معجميّة إلى فهرس بحثيّ يعيّن أربع نقاط، ويحفظ رسم الموضع الذي يحتاج اسمه العربيّ إلى مقابلة.",
+      "scope": "أرقام المواضع المنقولة من أطلس بِينشتِدت في فقرة المقارنة عند لانتان.",
+      "related": [
+        "mayadin-lexical-collection-cantineau-1935-and-late1970s",
+        "deir-dialect-mayadin-and-abu-kamal-scope"
+      ],
+      "sections": [
+        {
+          "id": "ends",
+          "title": "دير الزور والبوكمال في الإحالة",
+          "text": "يحيل لانتان إلى دير الزور بالرقم ١٧١ وإلى البوكمال بالرقم ١٦٥ في أطلس اللهجات السوريّة. يتيح ذلك طلب الخريطة من مرجعها الطرفيّ والتعرّف على العيّنة المرتبطة بكلّ موضع.",
+          "grade": "single",
+          "refs": [
+            "lentin-behnstedt-four-euphrates-survey-points"
+          ]
+        },
+        {
+          "id": "between",
+          "title": "نقطتان بينهما في مقارنة الفرات",
+          "text": "ذكر الباحث الزباري عند النقطة ١٧٢ وموضعًا كتبه «liGrayye» عند النقطة ١٧٣. ويُحفظ الرسم اللاتينيّ في البطاقة حتى تُقابل التسمية بمفتاح الأطلس وخريطة أسماء القرى.",
+          "grade": "single",
+          "refs": [
+            "lentin-behnstedt-four-euphrates-survey-points"
+          ]
+        },
+        {
+          "id": "index",
+          "title": "الحاجة إلى خريطة مسألة معيّنة",
+          "text": "يعرّف المجلّد المنشور عمل بِينشتِدت بوصفه أطلسًا للّهجات السوريّة. وتختلف خريطة الظاهرة من موضوع لآخر، لذلك يُحفظ رقم الموضع مع رقم الخريطة التي تتناول الظاهرة المراد مقابلتها.",
+          "grade": "unresolved",
+          "refs": [
+            "behnstedt-syrian-linguistic-atlas-map-volume-1997",
+            "lentin-behnstedt-four-euphrates-survey-points"
+          ]
+        }
+      ],
+      "axis": "geography",
+      "period": "modern",
+      "topic": "خرائط الشواهد اللغويّة",
+      "focus": "الموضع في الأطلس وعلاقته بموضع العيّنة",
+      "batch": 18,
+      "edition": 40,
+      "places": [
+        "deir",
+        "abu-kamal",
+        "mayadin",
+        "zabari-euphrates-linguistic-survey-point"
+      ],
+      "question": "deir-abu-kamal-and-mid-euphrates-four-linguistic-survey-points-next"
+    },
+    {
+      "id": "mayadin-ligrayye-past-plural-suffix-transcription-comparison",
+      "title": "رسم لواحق الجمع في الماضي بين دفترين وخريطة",
+      "summary": "ملاحظة تقارن طرق نسخ لواحق الجمع في الميادين وجوارها وتُبقي اختلاف التدوين ضمن الاحتمالات.",
+      "scope": "تعليق لانتان على ماضي جمع الغائب في الخريطة ١٣٩ وفي مادّته ومادّة كانتينو عن الميادين.",
+      "related": [
+        "deir-abu-kamal-and-mid-euphrates-four-linguistic-survey-points",
+        "mayadin-lexical-collection-cantineau-1935-and-late1970s"
+      ],
+      "sections": [
+        {
+          "id": "atlas",
+          "title": "اللواحق في النقطة ١٧٣",
+          "text": "يحيل لانتان إلى الخريطة ١٣٩ من الأطلس ويورد رسمَي لواحق للمذكّر والمؤنّث في ماضي جمع الغائب عند النقطة ١٧٣. ويُقيّد كلّ واحد منهما مع رقمي الخريطة والنقطة حتى يظلّ وجه المقارنة محدّدًا.",
+          "grade": "original",
+          "refs": [
+            "lentin-mayadin-ligrayye-perfect-plural-transcriptions"
+          ]
+        },
+        {
+          "id": "field",
+          "title": "دفتران عن الميادين",
+          "text": "يقابل لانتان رسم الأطلس بصيغتين تنتهيان في مادّته بـ«-ow / -en»، ثم يذكر كتابة مختلفة في دفتر كانتينو. وتُفهرس الصيغة مع نوع الجمع وتاريخ تدوين المادّة قبل استنتاج فرق في النطق.",
+          "grade": "original",
+          "refs": [
+            "lentin-mayadin-ligrayye-perfect-plural-transcriptions"
+          ]
+        },
+        {
+          "id": "uncertainty",
+          "title": "أثر اختلاف نظام النسخ",
+          "text": "ينبّه لانتان إلى إمكان رجوع بعض الفروق إلى تقاليد النسخ لا إلى أصوات متباينة. ومن ثمّ يفيد توثيق دليل كلّ نظامٍ من أنظمة الكتابة وسماع أمثلة مؤرّخة من الموضعين في ضبط المقابلة.",
+          "grade": "unresolved",
+          "refs": [
+            "lentin-mayadin-ligrayye-perfect-plural-transcriptions"
+          ]
+        }
+      ],
+      "axis": "heritage",
+      "period": "modern",
+      "topic": "رسم اللهجة بالحروف اللاتينيّة",
+      "focus": "ضبط وحدة المقارنة بين النصّ والخريطة",
+      "batch": 18,
+      "edition": 40,
+      "places": [
+        "mayadin"
+      ],
+      "question": "mayadin-ligrayye-past-plural-suffix-transcription-comparison-next"
+    },
+    {
+      "id": "mayadin-helan-threshing-machine-and-parts-in-fieldnotes",
+      "title": "اسم آلة الدّرس وأسماء أجزائها في مفردات الميادين",
+      "summary": "مدخل عن آلة لدرس الحبوب وقيدان من دفتر كانتينو عن أجزاء يُحيل إليها المعجم.",
+      "scope": "قيد اسم الآلة ومداخل العجلة والمحور في مقابلة مفردات الميادين.",
+      "related": [
+        "mayadin-cantineau-plough-part-vocabulary-1935",
+        "mayadin-irrigation-channel-and-well-words-lentin"
+      ],
+      "sections": [
+        {
+          "id": "machine",
+          "title": "اسم الآلة في باب الحاء",
+          "text": "يورد لانتان «ḥēlān» في قيد يشرحه بآلة لدرس المحصول، ويذكر جمعها في الموضع نفسه. ويُحفظ اللفظ بترميزه ليمكن البحث عنه في خرائط المفردات وشهادات عمّال الحصاد.",
+          "grade": "original",
+          "refs": [
+            "lentin-cantineau-mayadin-helan-threshing-machine-parts"
+          ]
+        },
+        {
+          "id": "parts",
+          "title": "العجلة والمحور في قيدَي الدفتر",
+          "text": "يحيل الفصل في باب التاء إلى عجلة من الآلة بلفظٍ منقول عن أوراق كانتينو، وتظهر إحالة إلى محورها في قيد آخر في باب الميم. وتبيّن الإحالتان كيف تجمع المقابلة أسماء أجزاء الآلة عبر أكثر من موضع في المعجم.",
+          "grade": "single",
+          "refs": [
+            "lentin-cantineau-mayadin-helan-threshing-machine-parts"
+          ]
+        },
+        {
+          "id": "drawing",
+          "title": "من تعريف الجزء إلى صورة الآلة",
+          "text": "يسمح تعريف العجلة والمحور بتتبّع صورةٍ قديمة أو رسمٍ ميدانيّ لمطابقة العبارات مع أجزاء الآلة. وتُقابل الصورة، عند العثور عليها، بتأريخ استعمال اللفظ في الميادين.",
+          "grade": "unresolved",
+          "refs": [
+            "lentin-cantineau-mayadin-helan-threshing-machine-parts"
+          ]
+        }
+      ],
+      "axis": "heritage",
+      "period": "modern",
+      "topic": "ألفاظ حصاد الحبوب ودرسها",
+      "focus": "ربط اسم الآلة بمفردات أجزائها ومصدرها",
+      "batch": 18,
+      "edition": 40,
+      "places": [
+        "mayadin"
+      ],
+      "question": "mayadin-helan-threshing-machine-and-parts-in-fieldnotes-next"
     }
   ],
   "releases": [
@@ -67387,6 +69394,11 @@
       "edition": 39,
       "count": 25,
       "notes": "خمس وعشرون دراسة تُتمّ دفعة «البلديّة ونشأة المرافق». تجمع شواهد الصيدليّة البلديّة وحديقة السراي وعقارات وقف الدير العتيق، وتتتبّع أعمال الطرق والنقل الداخليّ في الميادين والكسرة، وتجهيزات مرافق المياه والصرف والنظافة والصحّة في المدينة والريف."
+    },
+    {
+      "edition": 40,
+      "count": 25,
+      "notes": "خمس وعشرون دراسة تفتح دفعة «اللفظ الديري في الشهادات». تقابل مفردات الميادين في دفتر كانتينو ووصف لانتان، وتقرأ من كلام الدير أمثلة الإمالة والاستنطاء والشرط وصيغ الخطاب. وتضيف فهرسًا لأرقام نقاط الأطلس وبطاقات لألفاظٍ تحدّد مصادرها ومواضعها."
     }
   ]
 }

@@ -3040,5 +3040,61 @@
       "finding": "تورد المتابعة هدف ترحيل ثمانية ملايين متر مكعّب."
     },
     "synthesis": "يوثّق قيد الحيّ بدء العمل، ويُراجع مقدار الإنجاز في كشف لاحق."
+  },
+  {
+    "id": "mayadin-dialect-fieldnote-and-survey-signatures",
+    "title": "دفتر الميادين وأرقام الأطلس",
+    "question": "كيف يُعيّن كلّ مرجع موضع الشاهد؟",
+    "left": {
+      "source": "lentin-mayadin-lexical-notes-and-cantineau-fieldnotes-2013",
+      "finding": "يعيّن الفصل الميادين في عرض مادته المعجميّة ويضع علامة على قيود دفتر كانتينو."
+    },
+    "right": {
+      "source": "lentin-behnstedt-four-euphrates-survey-points",
+      "finding": "ترتبط المقارنة بالأرقام عند الإحالة إلى أطلس اللهجات."
+    },
+    "synthesis": "يُحفظ اسم الموضع كما ورد في الدفتر أو الخريطة، وتضاف الخريطة التي تعالج الظاهرة عند العثور عليها."
+  },
+  {
+    "id": "deir-feminine-kaf-local-article-vs-phonetic-study",
+    "title": "الكشكشة بين المقال المحليّ والبحث الصوتيّ",
+    "question": "أيّ جزء من المثال يحدّد خطاب المؤنّث؟",
+    "left": {
+      "source": "khafaji-deir-kashkasha-dialect-local-note-2021",
+      "finding": "يعالج المصدر مصطلح الكشكشة مع شواهد لغويّة."
+    },
+    "right": {
+      "source": "omran-alkhalf-deir-feminine-kaf-page21-2022",
+      "finding": "يكتب الخلف مثالًا يميّز رسم كاف الخطاب المؤنّث ويناقش تسميتها."
+    },
+    "synthesis": "تُقابل الأمثلة بحسب موقع الكاف وصيغة المخاطب والسياق."
+  },
+  {
+    "id": "deir-imala-local-example-and-thesis-classification",
+    "title": "الإمالة في مثال الطبّال وتقسيم رسالة فيينا",
+    "question": "أين تقع الحركة التي يصفها كلّ مصدر؟",
+    "left": {
+      "source": "tabbal-deir-dialect-istinta-and-imala-2019",
+      "finding": "يقع الفرق بين «محريث» و«محراث» في وسط الاسم."
+    },
+    "right": {
+      "source": "univie-ercegovcevic-medial-final-imala-deir-2019",
+      "finding": "يميّز فهرس الرسالة بين إمالة في الوسط وإمالة في آخر الكلمة."
+    },
+    "synthesis": "يوضع المثال المحلّي عند الموضع الذي تعيّنه كتابته، ويُطلب توثيق صوته لمقارنته بالأمثلة المفصّلة."
+  },
+  {
+    "id": "deir-vienna-collection-and-local-word-formation",
+    "title": "حدود العيّنة في وصف فيينا ومقالة حريب",
+    "question": "ما بيانات الجمع التي يقدّمها كلّ شاهد؟",
+    "left": {
+      "source": "univie-ercegovcevic-deir-dialect-vienna-corpus-2019",
+      "finding": "تصف الرسالة جمع مادّة الكلام من متكلّمين في فيينا خلال مدّة محدّدة."
+    },
+    "right": {
+      "source": "syrbook-horaib-deir-colloquial-contractions-issue29",
+      "finding": "يناقش حريب تكوّن صيغ معيّنة ضمن وصف لصيغ اللهجة."
+    },
+    "synthesis": "ترافق مفردات الشاهد بياناتُ مكانها وزمنها حيث يذكرها المصدر."
   }
 ]

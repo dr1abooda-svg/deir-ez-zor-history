@@ -1646,5 +1646,105 @@
       "التواميّة"
     ],
     "category": "الحرف ومسالك السلع"
+  },
+  {
+    "id": "deir-word-antaa",
+    "category": "اللفظ الديري في الشهادات",
+    "term": "أنطى",
+    "display": "أَنْطَى",
+    "definition": "صيغة لفعل العطاء تظهر بالنون في الشاهدين.",
+    "example": "يوثّق الطبّال والخلف لفظ العطاء ضمن أمثلة الاستنطاء.",
+    "path": "article-deir-aata-antaa-istinta-and-variation.html#section-form",
+    "keywords": "أنطى استنطاء انطى"
+  },
+  {
+    "id": "deir-word-taltala",
+    "category": "اللفظ الديري في الشهادات",
+    "term": "التلتلة",
+    "display": "التَّلْتَلَة",
+    "definition": "كسر حرف المضارعة في الأمثلة التي جمعها الطبّال.",
+    "example": "تُراجع حركة أول الفعل عند تغيير ضمير المضارعة.",
+    "path": "article-deir-taltala-imperfect-prefix-vowel-tabbal.html#section-prefix",
+    "keywords": "التلتلة حركة المضارع"
+  },
+  {
+    "id": "deir-word-anaanah",
+    "category": "اللفظ الديري في الشهادات",
+    "term": "العنعنة",
+    "display": "العَنْعَنَة",
+    "definition": "تسمية يستعملها الطبّال لوصف إبدال الهمزة عينًا في ألفاظ معيّنة.",
+    "example": "يورد مثالًا مع الأداة «أنّ» في مقالته.",
+    "path": "article-deir-anaanah-hamza-and-ayn-tabbal-witness.html#section-label",
+    "keywords": "العنعنة إبدال الهمزة"
+  },
+  {
+    "id": "deir-word-imala",
+    "category": "اللفظ الديري في الشهادات",
+    "term": "الإمالة",
+    "display": "الإِمَالَة",
+    "definition": "نطق تقرب فيه الألف من الياء، بحسب المثال المصنّف في هذه القراءة.",
+    "example": "يورد الطبّال «محريث» في كلام أهل المدينة.",
+    "path": "article-deir-imala-among-town-and-rural-forms-tabbal-vienna.html#section-word",
+    "keywords": "الإمالة محريث محراث"
+  },
+  {
+    "id": "deir-word-ala-tariq",
+    "category": "اللفظ الديري في الشهادات",
+    "term": "علطريق",
+    "display": "عَلْطَريق",
+    "definition": "رسم لتركيب حرف الجرّ «على» مع اسم معرّف في شاهد الخطّاط.",
+    "example": "يورد الخبر هذا اللفظ مع شرحه لاتصال النطق.",
+    "path": "article-deir-ala-preposition-and-definite-noun-connection.html#section-form",
+    "keywords": "علطريق على الطريق"
+  },
+  {
+    "id": "deir-word-hadako",
+    "category": "اللفظ الديري في الشهادات",
+    "term": "هذاكو",
+    "display": "هذاكو",
+    "definition": "صيغة إشارة في الحديث المنشور عن اللفظ الديريّ.",
+    "example": "تُراجع الصيغة في سياق أمثلة الإشارة التي يوردها الخطّاط.",
+    "path": "article-deir-demonstrative-hadak-and-hadako-khattat-witness.html#section-forms",
+    "keywords": "هذاكو هداكو إشارة"
+  },
+  {
+    "id": "deir-word-bwayt",
+    "category": "اللفظ الديري في الشهادات",
+    "term": "بويت",
+    "display": "بُوَيْت",
+    "definition": "صيغة تصغير «بيت» في تصنيف حريب.",
+    "example": "يضعها حريب بين أمثلة تصغير الأسماء.",
+    "path": "article-deir-horaib-bwayt-diminutive-noun-formation.html#section-house",
+    "keywords": "بويت بيت تصغير"
+  },
+  {
+    "id": "mayadin-word-helan",
+    "category": "اللفظ الديري في الشهادات",
+    "term": "ḥēlān",
+    "display": "ḥēlān",
+    "definition": "اسم آلة درس المحصول في مقابلة مفردات الميادين.",
+    "example": "يتّصل قيد اسم الآلة بقيود تعرّف عجلةً ومحورًا.",
+    "path": "article-mayadin-helan-threshing-machine-and-parts-in-fieldnotes.html#section-machine",
+    "keywords": "ḥēlān helan آلة الدرس الميادين"
+  },
+  {
+    "id": "deir-word-hassaa",
+    "category": "اللفظ الديري في الشهادات",
+    "term": "هسّاع",
+    "display": "هسّاع",
+    "definition": "لفظٌ للوقت يورده حريب في باب النحت.",
+    "example": "تُراجع صيغة اللفظ وشرحها في الموضع الذي يستشهد فيه حريب بها.",
+    "path": "article-deir-horaib-hassaa-and-ishkon-word-formation-notes.html#section-time",
+    "keywords": "هساع هسّاع نحت"
+  },
+  {
+    "id": "deir-word-ishkon",
+    "category": "اللفظ الديري في الشهادات",
+    "term": "اشكون",
+    "display": "اشكون",
+    "definition": "صيغة استفهام يوردها حريب ضمن أمثلة النحت.",
+    "example": "يناقش الكاتب تركيبها في الفقرة نفسها التي يعرض فيها «هسّاع».",
+    "path": "article-deir-horaib-hassaa-and-ishkon-word-formation-notes.html#section-question",
+    "keywords": "اشكون أشكون استفهام"
   }
 ]

@@ -7794,5 +7794,30 @@
       "quriya-mahkan-sewer-rehabilitation-and-shared-scope-may2026-next",
       "east-deir-nine-town-roads-contract-works-stages-oct2026-next"
     ]
+  },
+  {
+    "id": "zabari-euphrates-linguistic-survey-point",
+    "name": "الزباري",
+    "aliases": [
+      "الزَّباري",
+      "Zabāri"
+    ],
+    "kind": "موضع مسح لهجيّ",
+    "description": "يذكر لانتان الزباري ضمن نقاط المقارنة الفراتيّة ويحيل إليها بالرقم ١٧٢ في أطلس اللهجات السوريّة.",
+    "precision": "اسم الموضع ورقم نقطة المسح في إحالة منشورة. تُراجع الخريطة لتعيين موضع القياس.",
+    "area": "far",
+    "lat": null,
+    "lon": null,
+    "reference": null,
+    "sources": [
+      "lentin-behnstedt-four-euphrates-survey-points",
+      "behnstedt-syrian-linguistic-atlas-map-volume-1997"
+    ],
+    "articles": [
+      "deir-abu-kamal-and-mid-euphrates-four-linguistic-survey-points"
+    ],
+    "questions": [
+      "deir-abu-kamal-and-mid-euphrates-four-linguistic-survey-points-next"
+    ]
   }
 ]
