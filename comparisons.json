@@ -963,5 +963,94 @@
     },
     "synthesis": "يفيد فهرس القطع في وصل المشهد المعروض بالبيت الذي حُفظت فيه الأداة.",
     "followup": "deir-house-exhibit-and-kasra-loan-lists"
+  },
+  {
+    "id": "deir-jewellery-first-makers-two-accounts",
+    "title": "أسبقيّة الصياغة في خبرَي ٢٠١٨ و٢٠٢٠",
+    "question": "أيّ صائغ تسند إليه كلّ رواية السبق؟",
+    "left": {
+      "source": "khafaji-deir-jewellery-forms-2018",
+      "finding": "تنسب رواية ٢٠١٨ السبق إلى بطرس ملكيّة."
+    },
+    "right": {
+      "source": "khafaji-deir-gold-silver-makers-2020",
+      "finding": "تقدّم رواية ٢٠٢٠ حزقيل وتذكر بطرس من القادمين لاحقًا."
+    },
+    "synthesis": "يتطلّب تعيين أوّل محلّ وثيقة مهنة معاصرة أو ختمًا في قطعة ثابتة المنشأ.",
+    "followup": "deir-goldmakers-hizqil-boutros-priority"
+  },
+  {
+    "id": "deir-kidner-1995-window-displays",
+    "title": "مشهدان من يوم السوق في مجموعة كيدنر",
+    "question": "ماذا يُرى من طريقة عرض السلع في الصورتين؟",
+    "left": {
+      "source": "kidner-deir-market-produce-2499",
+      "finding": "تنتظم الخضر والفاكهة على أوعية وصناديق بجانب الميزان."
+    },
+    "right": {
+      "source": "kidner-deir-market-bundles-2502",
+      "finding": "تُعرض الأقمشة والثياب على واجهة تتقدّمها حركة الشارع."
+    },
+    "synthesis": "تتفق البطاقتان في المدينة وسنة التصوير. يبقى تعيين الشارعين محتاجًا إلى صورة بعلامة واضحة.",
+    "followup": "kidner-market-street-1995-identification"
+  },
+  {
+    "id": "deir-hanini-egg-and-water-reports",
+    "title": "الحنيني في مصدرَي ٢٠٢٠ و٢٠٢٦",
+    "question": "أين يتطابق الوصفان وأين يختلفان؟",
+    "left": {
+      "source": "hal-deir-ramadan-pandemic-market-hanini-2020",
+      "finding": "يذكر التمر والدهن والماء في وصف السحور."
+    },
+    "right": {
+      "source": "thawra-deir-ramadan-table-2026",
+      "finding": "يذكر التمر والدهن والبيض وخبز التنّور، ويحفظ شهادة من البوكمال."
+    },
+    "synthesis": "يتقاطع الشاهدان في التمر والدهن والخبز، ويُسند كلّ عنصر إلى وصفه المؤرّخ."
+  },
+  {
+    "id": "deir-mazmala-and-bukhari-water-place",
+    "title": "المزملة والبخاريّ في وصف البيت",
+    "question": "كيف يفرّق وصف البناء عن وصف آنية الماء؟",
+    "left": {
+      "source": "thawra-deir-mazmala-water-jar-2026",
+      "finding": "يصف الجرّة وكرسيّها وكعبها في زاوية الدار."
+    },
+    "right": {
+      "source": "thawra-deir-house-tony-shaheen",
+      "finding": "يعيّن البخاريّ فراغًا للماء أسفل درج المؤونة."
+    },
+    "synthesis": "يربط موضع الجرّة بموضع الفراغ شاهد مصوّر من بيت مسمّى، إن تيسّر.",
+    "followup": "mazmala-bukhari-house-plan"
+  },
+  {
+    "id": "deir-sawwas-origin-and-son-account",
+    "title": "موطن السوّاس وصلة الأب بالابن",
+    "question": "ما الذي يُثبت نصّ القدوم وشهادة الابن؟",
+    "left": {
+      "source": "mashhad-deir-sawwas-ramadan-drinks-2022",
+      "finding": "يربط الخبر اسم مصطفى بحلب حين يصف صناعته في دير الزور."
+    },
+    "right": {
+      "source": "khafaji-adnan-sawwas-testimony-2020",
+      "finding": "يثبت عدنان اسم أبيه ومولده في الدير، ويسند إضافة التوت إلى أبناء مصطفى."
+    },
+    "synthesis": "يجمع القيد أقوال الموطن والقرابة مع إبقاء سنة القدوم في التحقيق.",
+    "followup": "sawwas-aleppo-deir-arrival-registers"
+  },
+  {
+    "id": "deir-tannur-doorstep-and-village-route",
+    "title": "بيع تنّور الهري ونقل تنانير أبي حردوب",
+    "question": "إلى أين ينتقل التنّور بعد صنعه؟",
+    "left": {
+      "source": "enab-eastern-deir-clay-ovens-2024",
+      "finding": "يبيّن التقرير اختلاف موضع التسليم عند الصانعين."
+    },
+    "right": {
+      "source": "enab-print-clay-ovens-655-2024",
+      "finding": "تثبت صورة الصفحة اسمي أبي حردوب والهري في العمودين المخصّصين للشهادتين."
+    },
+    "synthesis": "النسختان للتحقيق نفسه، والمقابلة هنا لإحكام قراءة الاسمين ومسار الصنع والبيع.",
+    "followup": "hari-shatti-tannur-family-orders"
   }
 ]

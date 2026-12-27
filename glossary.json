@@ -638,5 +638,105 @@
     "path": "article-deir-mens-qanbaz-hajiya-fur-seasons.html",
     "keywords": "حزام جنادات زبون قنباز",
     "category": "ألفاظ البيت والحِرَف"
+  },
+  {
+    "id": "deir-nadida-stacked-bedding",
+    "term": "النضيدة",
+    "display": "النضيدة",
+    "definition": "الفراش واللحف والمخادّ المرتّبة في موضع من البيت كما تصفها رواية من ريف الدير.",
+    "example": "تفصّل ملكة الصالح قطع النضيدة في تجهيز العروس.",
+    "path": "article-deir-nadida-bridal-bedding-and-chest-2024.html",
+    "keywords": "نضيدة فراش لحف بسط تجهيز عروس",
+    "category": "ألفاظ البيت والحِرَف"
+  },
+  {
+    "id": "deir-minDad-bedding-chest",
+    "term": "المنضاد",
+    "display": "المنضاد",
+    "definition": "اسم للأثاث الخشبيّ الأفقيّ الذي يُرفع عليه الفراش وتُحفظ فيه الملابس في شهادة ملكة الصالح.",
+    "example": "تصفه الشاهدة في سياق انتقال الدكّة من الطوب إلى الخشب.",
+    "path": "article-deir-nadida-bridal-bedding-and-chest-2024.html",
+    "keywords": "منضاد مناضد دولاب دكة فراش",
+    "category": "ألفاظ البيت والحِرَف"
+  },
+  {
+    "id": "deir-mazmala-clay-vessel",
+    "term": "المزملة",
+    "display": "المزملة",
+    "definition": "جرّة فخاريّة لحفظ الماء وتبريده في البيت، تستند إلى كرسيّ في الوصف المحليّ.",
+    "example": "تُسمّى الآنية ووعاء الماء تحتها في وصف سعد الخليفة.",
+    "path": "article-deir-mazmala-water-jar-and-stand.html",
+    "keywords": "مزملة مزامل جرّة فخار ماء",
+    "category": "ألفاظ البيت والحِرَف"
+  },
+  {
+    "id": "deir-mazmala-qahf",
+    "term": "القحف",
+    "display": "القحف",
+    "definition": "تسمية للإناء الذي يتلقّى ما يرشح تحت المزملة، ويرد له اسم كعب المزملة أيضًا.",
+    "example": "يُقرأ القحف مع الجرّة وكرسيّها في وصف الأداة.",
+    "path": "article-deir-mazmala-water-jar-and-stand.html",
+    "keywords": "قحف قحاف كعب مزملة",
+    "category": "ألفاظ البيت والحِرَف"
+  },
+  {
+    "id": "deir-sadwa-loom",
+    "term": "السدوة",
+    "display": "السدوة",
+    "definition": "أحد أجزاء النول اليدويّ المسمّاة في شهادة عائشة المحسن.",
+    "example": "تذكر الصفحة المطبوعة السدوة مع الدعّاسات والطوّاية والدفّ.",
+    "path": "article-deir-aisha-almohsin-loom-parts-and-dye-2024.html",
+    "keywords": "سدوة سدو نول بساط نسيج",
+    "category": "ألفاظ البيت والحِرَف"
+  },
+  {
+    "id": "deir-hanini-date-dish",
+    "term": "الحنيني",
+    "display": "الحنيني",
+    "definition": "طبق سحور من التمر والدهن في وصفين ديريّين، ويختلف ذكر الماء والبيض بينهما.",
+    "example": "يرد خبز التنّور إلى جوار الحنيني في شاهد منشور سنة ٢٠٢٦.",
+    "path": "article-deir-abu-kamal-hanini-suhur-ingredients.html",
+    "keywords": "حنيني حنينة سحور تمر سمن",
+    "category": "ألفاظ البيت والحِرَف"
+  },
+  {
+    "id": "deir-shishbarak-adhanat",
+    "term": "آذانات الشايب",
+    "display": "آذانات الشايب",
+    "definition": "اسم محليّ للششبرك يورده وصف ديريّ للطبق في مستهلّ رمضان.",
+    "example": "يذكر الخفاجي اللبن أو الكشك المصفّى في وصف مرق الطبق.",
+    "path": "article-deir-shishbarak-first-ramadan-iftar.html",
+    "keywords": "ششبرك شيشبرك أذانات آذانات الشايب",
+    "category": "ألفاظ البيت والحِرَف"
+  },
+  {
+    "id": "deir-miqdar-bangle",
+    "term": "المقدار الديريّ",
+    "display": "المقدار الديريّ",
+    "definition": "سوار عريض تذكره رواية الحليّ الديريّة وتصف تفاوت مقاساته.",
+    "example": "يَرِد في قائمة الحليّ مع الملاوي والجِردانة.",
+    "path": "article-deir-gold-jewellery-body-and-fastening.html",
+    "keywords": "مقدار مقادير ملاوي ذهب سوار",
+    "category": "ألفاظ البيت والحِرَف"
+  },
+  {
+    "id": "deir-jirdana-necklace",
+    "term": "الجِردانة",
+    "display": "الجِردانة",
+    "definition": "قلادة طويلة تتدلّى على الصدر في وصف الحليّ الديريّة.",
+    "example": "تسمّي الرواية كريم حنتي في سياق صنع هذا النوع من القلائد.",
+    "path": "article-deir-gold-jewellery-body-and-fastening.html",
+    "keywords": "جردانة قلادة صدر حنتي",
+    "category": "ألفاظ البيت والحِرَف"
+  },
+  {
+    "id": "deir-namliye-damascus-cabinet",
+    "term": "النمليّة",
+    "display": "النمليّة",
+    "definition": "اسم الخزانة الخشبيّة التي وُضعت فيها أطعمة البيوت الديريّة عند مدخل المطعم في التقرير.",
+    "example": "تضمّ الخزانة اللبن والجبن والمكدوس والكليجة في وصف سنة ٢٠١٩.",
+    "path": "article-deir-six-quarter-damascus-namliye-household-trade.html",
+    "keywords": "نملية خزانة جبن كليجة دمشق",
+    "category": "ألفاظ البيت والحِرَف"
   }
 ]

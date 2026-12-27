@@ -1174,5 +1174,70 @@
     "docs": [
       "kongra-kasra-muna-cooperative-2019"
     ]
+  },
+  {
+    "id": "abu-kamal-dar-jukh-workshop",
+    "title": "مشغل دار الجوخ في البوكمال",
+    "type": "مشغل خياطة",
+    "summary": "يعيّن التقرير اسم المشغل في خبر تفصيل الثوب الرجاليّ على الطراز الخليجيّ.",
+    "places": [
+      "abu-kamal"
+    ],
+    "articles": [
+      "abu-kamal-dar-jukh-gulf-tailoring-2026"
+    ],
+    "people": [],
+    "events": [
+      "abu-kamal-dar-jukh-report-2026-event"
+    ],
+    "docs": [
+      "hurriya-abu-kamal-dar-al-jukh-tailoring-2026"
+    ]
+  },
+  {
+    "id": "damascus-six-quarter-namliye",
+    "title": "نمليّة ستّة إلّا ربع في دمشق",
+    "type": "عرض منتجات البيوت",
+    "summary": "يصف الخبر خزانةً لعرض منتجات تصنعها أسر ديريّة نازحة داخل مطعم في دمشق.",
+    "places": [
+      "deir",
+      "damascus-city"
+    ],
+    "articles": [
+      "deir-six-quarter-damascus-namliye-household-trade"
+    ],
+    "people": [
+      "mazen-aani-namliye"
+    ],
+    "events": [
+      "deir-namliye-damascus-report-2019-event"
+    ],
+    "docs": [
+      "raseef-deir-six-minus-quarter-damascus-2019"
+    ]
+  },
+  {
+    "id": "tabqa-khaled-ali-shoemaking-shop",
+    "title": "محلّ خالد العلي في الطبقة",
+    "type": "ورشة أحذية",
+    "summary": "يؤرّخ خبر الطبقة المحلّ الحاليّ ببداية ٢٠٠٥ ويسمّي الأب والابن في مسار الحرفة.",
+    "places": [
+      "tabqa-city",
+      "deir"
+    ],
+    "articles": [
+      "deir-tabqa-ali-shoemaking-three-generations"
+    ],
+    "people": [
+      "khaled-al-ali-tabqa-shop",
+      "jamal-al-ali-tabqa-father",
+      "jamal-al-ali-tabqa-son"
+    ],
+    "events": [
+      "khaled-al-ali-tabqa-shop-2005-event"
+    ],
+    "docs": [
+      "anha-ali-shoemakers-tabqa-2024"
+    ]
   }
 ]

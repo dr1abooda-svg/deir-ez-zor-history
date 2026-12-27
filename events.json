@@ -2320,5 +2320,116 @@
     "topic": "المجموعات المنزليّة",
     "period": "recent",
     "axis": "heritage"
+  },
+  {
+    "id": "deir-kidner-market-1995-event",
+    "title": "لقطتا يوم السوق في مجموعة فرانك كيدنر",
+    "date": "١٩٩٥",
+    "iso": "1995",
+    "sort": 1995,
+    "precision": "year",
+    "source": "kidner-deir-market-produce-2499",
+    "article": "deir-kidner-market-photographs-1995-displays",
+    "places": [
+      "deir"
+    ],
+    "where": "دير الزور",
+    "description": "تؤرّخ البطاقتان تصوير عرض الخضر والألبسة إلى سنة ١٩٩٥.",
+    "topic": "الحِرَف والبيت والمائدة",
+    "period": "recent",
+    "axis": "economy"
+  },
+  {
+    "id": "khaled-al-ali-tabqa-shop-2005-event",
+    "title": "بدء عمل خالد العلي في محلّه الحاليّ بالطبقة",
+    "date": "أوائل ٢٠٠٥",
+    "iso": "2005",
+    "sort": 2005,
+    "precision": "year",
+    "source": "anha-ali-shoemakers-tabqa-2024",
+    "article": "deir-tabqa-ali-shoemaking-three-generations",
+    "places": [
+      "tabqa-city",
+      "deir"
+    ],
+    "where": "الطبقة",
+    "description": "يربط التقرير المحلّ بصناعة الكلاش وينصّ على انحدار الأسرة من الدير.",
+    "topic": "الحِرَف والبيت والمائدة",
+    "period": "recent",
+    "axis": "migration"
+  },
+  {
+    "id": "deir-namliye-damascus-report-2019-event",
+    "title": "توثيق نمليّة المأكولات الديريّة في دمشق",
+    "date": "٢٣ تمّوز ٢٠١٩",
+    "iso": "2019-07-23",
+    "sort": 2019.5561643835617,
+    "precision": "day",
+    "source": "raseef-deir-six-minus-quarter-damascus-2019",
+    "article": "deir-six-quarter-damascus-namliye-household-trade",
+    "places": [
+      "damascus-city",
+      "deir"
+    ],
+    "where": "دمشق",
+    "description": "يصف تقرير رصيف٢٢ عرض إنتاج البيوت النازحة في خزانة عند المدخل.",
+    "topic": "الحِرَف والبيت والمائدة",
+    "period": "recent",
+    "axis": "migration"
+  },
+  {
+    "id": "adnan-sawwas-interview-2020-event",
+    "title": "نشر شهادة عدنان السوّاس عن حرفة الأسرة",
+    "date": "٣٠ نيسان ٢٠٢٠",
+    "iso": "2020-04-30",
+    "sort": 2020.327868852459,
+    "precision": "day",
+    "source": "khafaji-adnan-sawwas-testimony-2020",
+    "article": "deir-sawwas-licorice-family-hawaj-and-sell",
+    "places": [
+      "deir",
+      "aleppo-city"
+    ],
+    "where": "دير الزور",
+    "description": "يسمّي الأب مصطفى ويذكر إضافة التوت الشاميّ إلى المشروبات.",
+    "topic": "الحِرَف والبيت والمائدة",
+    "period": "recent",
+    "axis": "economy"
+  },
+  {
+    "id": "aisha-loom-ronahi-1984-event",
+    "title": "صدور شهادة عائشة المحسن عن نول البُسط",
+    "date": "١٠ كانون الأوّل ٢٠٢٤",
+    "iso": "2024-12-10",
+    "sort": 2024.9398907103825,
+    "precision": "day",
+    "source": "ronahi-1984-aisha-almohsin-wool-loom",
+    "article": "deir-aisha-almohsin-loom-parts-and-dye-2024",
+    "places": [
+      "deir"
+    ],
+    "where": "ريف دير الزور",
+    "description": "تعيّن الصحيفة الاسم وتصف إعداد الخيوط وأجزاء النول.",
+    "topic": "الحِرَف والبيت والمائدة",
+    "period": "recent",
+    "axis": "heritage"
+  },
+  {
+    "id": "abu-kamal-dar-jukh-report-2026-event",
+    "title": "رصد تفصيل الكلابيّة في مشغل دار الجوخ",
+    "date": "٢٣ أيلول ٢٠٢٦",
+    "iso": "2026-09-23",
+    "sort": 2026.7260273972602,
+    "precision": "day",
+    "source": "hurriya-abu-kamal-dar-al-jukh-tailoring-2026",
+    "article": "abu-kamal-dar-jukh-gulf-tailoring-2026",
+    "places": [
+      "abu-kamal"
+    ],
+    "where": "البوكمال",
+    "description": "تصف الحرّيّة مسار خبرة الخيّاطين والأقمشة والماكينات.",
+    "topic": "الحِرَف والبيت والمائدة",
+    "period": "recent",
+    "axis": "economy"
   }
 ]

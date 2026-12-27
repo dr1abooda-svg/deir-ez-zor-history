@@ -305,6 +305,46 @@
       "note": "يصف التعليق بيع الفراء عند المفرق، وتُذكر في بطاقة التحقيق قراءة التاريخين المطبوع والرقميّ.",
       "article": "deir-fur-cloth-west-road-stalls-2024",
       "period": "recent"
+    },
+    {
+      "id": "deir-kidner-market-2499-memory",
+      "title": "خضر وفاكهة في يوم السوق بدير الزور",
+      "date": "١٩٩٥",
+      "source": "kidner-deir-market-produce-2499",
+      "kind": "صورة فوتوغرافية",
+      "note": "تتقدّم أوعية العرض وصناديق الخضر باب المحلّ، وإلى اليسار ميزان.",
+      "article": "deir-kidner-market-photographs-1995-displays",
+      "period": "recent",
+      "place": "deir",
+      "image": {
+        "path": "assets/kidner-deir-market-2499.jpg",
+        "width": 1440,
+        "height": 956,
+        "alt": "خضر وفاكهة متجاورة وميزان قرب واجهات محالّ في صورة من دير الزور",
+        "credit": "فرانك كيدنر. مجموعة دمبارتون أوكس، أمناء جامعة هارفارد، واشنطن. PHBZ024_2016_2499. رخصة CC BY-SA 4.0. خُفّضت أبعاد نسخة العرض.",
+        "creditUrl": "https://commons.wikimedia.org/wiki/File%3ADeir_ez-Zor_%28%D8%AF%D9%8E%D9%8A%D9%92%D8%B1%D9%8F_%D9%B1%D9%84%D8%B2%D9%8F%D9%91%D9%88%D8%B1%D9%90%29%2C_Syria_-_Market_day_at_Deir_es-Zor%2C_fruit_and_vegetable_stand_-_PHBZ024_2016_2499_-_Dumbarton_Oaks.jpg",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    },
+    {
+      "id": "deir-kidner-market-2502-memory",
+      "title": "واجهة ألبسة في يوم السوق بدير الزور",
+      "date": "١٩٩٥",
+      "source": "kidner-deir-market-bundles-2502",
+      "kind": "صورة فوتوغرافية",
+      "note": "تظهر ثيابٌ أمام الدكاكين وامرأتان تحملان لفافتين في الشارع.",
+      "article": "deir-kidner-market-photographs-1995-displays",
+      "period": "recent",
+      "place": "deir",
+      "image": {
+        "path": "assets/kidner-deir-market-2502.jpg",
+        "width": 1440,
+        "height": 956,
+        "alt": "محالّ تعرض الملابس وامرأتان تحملان حمولتين أمام عربة في سوق دير الزور",
+        "credit": "فرانك كيدنر. مجموعة دمبارتون أوكس، أمناء جامعة هارفارد، واشنطن. PHBZ024_2016_2502. رخصة CC BY-SA 4.0. خُفّضت أبعاد نسخة العرض.",
+        "creditUrl": "https://commons.wikimedia.org/wiki/File%3ADeir_ez-Zor_%28%D8%AF%D9%8E%D9%8A%D9%92%D8%B1%D9%8F_%D9%B1%D9%84%D8%B2%D9%8F%D9%91%D9%88%D8%B1%D9%90%29%2C_Syria_-_Market_day_at_Deir_es-Zor%2C_women_with_bundles_-_PHBZ024_2016_2502_-_Dumbarton_Oaks.jpg",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
     }
   ],
   "testimonies": [
@@ -401,6 +441,42 @@
       "source": "northpress-umair-qahtani-house-collection-2026",
       "place": "deir",
       "article": "deir-umair-qahtani-household-collection-provenance",
+      "period": "recent"
+    },
+    {
+      "id": "adnan-sawwas-ramadan-drinks-memory",
+      "title": "عدنان السوّاس يروي إضافة التوت إلى الشراب",
+      "summary": "يسمّي والده ويعزو توسيع قائمة المشروبات إلى أبناء مصطفى.",
+      "published": "٣٠ نيسان ٢٠٢٠",
+      "recalled": "العمل العائليّ في المشروبات",
+      "access": "تُقرأ الإفادة في المصدر المحال إليه.",
+      "source": "khafaji-adnan-sawwas-testimony-2020",
+      "place": "deir",
+      "article": "deir-sawwas-licorice-family-hawaj-and-sell",
+      "period": "recent"
+    },
+    {
+      "id": "aisha-almohsin-loom-memory",
+      "title": "عائشة المحسن تسرد أسماء في النول",
+      "summary": "يقابل القيد رسم أسماء أدوات النول في العدد المصوّر من روناهي.",
+      "published": "١٠ كانون الأوّل ٢٠٢٤",
+      "recalled": "تهيئة الخيوط وصبغ الصوف ونسج البساط",
+      "access": "تُقرأ الإفادة في المصدر المحال إليه.",
+      "source": "ronahi-1984-aisha-almohsin-wool-loom",
+      "place": "deir",
+      "article": "deir-aisha-almohsin-loom-parts-and-dye-2024",
+      "period": "recent"
+    },
+    {
+      "id": "maryam-al-shatti-tannur-memory",
+      "title": "مريم الشطّي تصف عمل التنّور في الهري",
+      "summary": "تنسب تعلّم الصنعة إلى والدتها، ويذكر التحقيق عمل الصانعة بمقاسات يتبدّل طلبها.",
+      "published": "٨ أيلول ٢٠٢٤",
+      "recalled": "صناعة التنّور الأسريّة في قرية الهري",
+      "access": "تُقرأ الإفادة في المصدر المحال إليه.",
+      "source": "enab-print-clay-ovens-655-2024",
+      "place": "al-hari-abu-kamal",
+      "article": "deir-clay-tannur-sales-abu-hardub-hari-2024",
       "period": "recent"
     }
   ],
@@ -638,6 +714,24 @@
         }
       ],
       "conclusion": "يُقرأ لكل خبر فعلٌ وتاريخ، وتُطلب سجلات الدكاكين لتأريخ انتظام الحركة طوال السنة."
+    },
+    {
+      "id": "deir-market-kidner-two-frames-memory",
+      "title": "سوق دير الزور في صورتين من سنة ١٩٩٥",
+      "type": "صورتان",
+      "items": [
+        {
+          "source": "kidner-deir-market-produce-2499",
+          "article": "deir-kidner-market-photographs-1995-displays",
+          "detail": "بسطة خضر وفاكهة في الإطار ٢٤٩٩."
+        },
+        {
+          "source": "kidner-deir-market-bundles-2502",
+          "article": "deir-kidner-market-photographs-1995-displays",
+          "detail": "عرض ألبسة وحركة مارّة في الإطار ٢٥٠٢."
+        }
+      ],
+      "conclusion": "تعيّن البطاقتان المدينة والسنة، ويظلّ موضع كلّ واجهة في السوق قيد المطابقة."
     }
   ]
 }
