@@ -7530,5 +7530,32 @@
     "questions": [
       "mayadin-cultural-centre-library-visit-and-reading-selection-2026-next"
     ]
+  },
+  {
+    "id": "shaafa-cultural-station-place",
+    "name": "المحطّة الثقافيّة في الشعفة",
+    "aliases": [
+      "مكتبة المحطّة الثقافيّة في الشعفة",
+      "ثقافيّ الشعفة"
+    ],
+    "kind": "محطّة ثقافيّة ومكتبة",
+    "description": "أعيد تفعيل المحطّة في نيسان ٢٠٢٦ في مقرّ مهيّأ، وافتُتحت المكتبة في آب من العام نفسه بحسب تصريح مدير المحطّة.",
+    "precision": "تعيين بحسب البلدة ووصف المقرّ في الخبر.",
+    "area": "far",
+    "lat": null,
+    "lon": null,
+    "reference": null,
+    "sources": [
+      "furat-shaafa-cultural-station-reopening-sequence-oct2026",
+      "furat-shaafa-library-opening-catalogue-aug2026"
+    ],
+    "articles": [
+      "shaafa-cultural-station-reopening-and-library-launch-2026",
+      "shaafa-library-collection-local-and-diaspora-2026"
+    ],
+    "questions": [
+      "shaafa-cultural-station-reopening-and-library-launch-2026-next",
+      "shaafa-library-collection-local-and-diaspora-2026-next"
+    ]
   }
 ]

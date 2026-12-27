@@ -6336,5 +6336,95 @@
     "topic": "المطبوعات والمكتبات",
     "period": "recent",
     "axis": "institutions"
+  },
+  {
+    "id": "deir-furat-book-exhibition-1960",
+    "iso": "1960",
+    "date": "١٩٦٠",
+    "title": "معرض الكتاب الفراتي في مناسبة نيسان",
+    "where": "مدينة دير الزور",
+    "description": "تذكر الترجمة مناسبة السابع عشر من نيسان وافتتاح المحافظ عدنان عثمان للمعرض.",
+    "precision": "year",
+    "sort": 1960,
+    "source": "oocities-ayyash-furat-book-exhibition-april-1960",
+    "article": "deir-furat-book-exhibitions-1960-and-university-2026",
+    "places": [
+      "deir"
+    ],
+    "topic": "المطبوعات والمكتبات",
+    "period": "modern",
+    "axis": "institutions"
+  },
+  {
+    "id": "shaafa-cultural-station-reactivation-april2026",
+    "iso": "2026-04-07",
+    "date": "٧ نيسان ٢٠٢٦",
+    "title": "إعادة تفعيل المحطّة الثقافيّة في الشعفة",
+    "where": "الشعفة",
+    "description": "يؤرّخ مدير المحطّة استئناف العمل في المقرّ المهيّأ إلى هذا اليوم.",
+    "precision": "day",
+    "sort": 2026.2630136986302,
+    "source": "furat-shaafa-cultural-station-reopening-sequence-oct2026",
+    "article": "shaafa-cultural-station-reopening-and-library-launch-2026",
+    "places": [
+      "shaafa-cultural-station-place"
+    ],
+    "topic": "المطبوعات والمكتبات",
+    "period": "recent",
+    "axis": "institutions"
+  },
+  {
+    "id": "shaafa-cultural-library-opening-august2026",
+    "iso": "2026-08-27",
+    "date": "٢٧ آب ٢٠٢٦",
+    "title": "افتتاح مكتبة المحطّة الثقافيّة في الشعفة",
+    "where": "الشعفة",
+    "description": "يورد التصريح تاريخ الافتتاح بعد تهيئة المقتنيات وفرزها.",
+    "precision": "day",
+    "sort": 2026.6520547945206,
+    "source": "furat-shaafa-cultural-station-reopening-sequence-oct2026",
+    "article": "shaafa-cultural-station-reopening-and-library-launch-2026",
+    "places": [
+      "shaafa-cultural-station-place"
+    ],
+    "topic": "المطبوعات والمكتبات",
+    "period": "recent",
+    "axis": "institutions"
+  },
+  {
+    "id": "deir-child-library-karma-mou-2026-07-22",
+    "iso": "2026-07-22",
+    "date": "٢٢ تمّوز ٢٠٢٦",
+    "title": "مذكّرة إعداد مكتبة الطفل بدير الزور",
+    "where": "دير الزور",
+    "description": "تنقل الصحيفة توقيع المذكرة وتتتبّع الشراكة وتجهيز رصيد المكتبة.",
+    "precision": "day",
+    "sort": 2026.5534246575342,
+    "source": "furat-deir-child-library-mou-karma-steps-jul2026",
+    "article": "deir-child-library-planned-first-stock-july-mou-2026",
+    "places": [
+      "deir"
+    ],
+    "topic": "المطبوعات والمكتبات",
+    "period": "recent",
+    "axis": "institutions"
+  },
+  {
+    "id": "deir-tamim-saib-first-contest-awards-nov2025",
+    "iso": "2025-11-25",
+    "date": "٢٥ تشرين الثاني ٢٠٢٥",
+    "title": "متابعة حفل تكريم مسابقة تميم صائب",
+    "where": "المركز الثقافيّ العربيّ في دير الزور",
+    "description": "تؤرّخ بطاقة الحدث نشر خبر التكريم، وتربطه بإعلان نتائج المسابقة.",
+    "precision": "day",
+    "sort": 2025.8986301369864,
+    "source": "sana-deir-tamim-saib-contest-award-followup-nov2025",
+    "article": "deir-tamim-saib-first-contest-planned-text-publication-2025",
+    "places": [
+      "deir"
+    ],
+    "topic": "المطبوعات والمكتبات",
+    "period": "recent",
+    "axis": "institutions"
   }
 ]

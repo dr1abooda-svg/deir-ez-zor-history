@@ -2844,5 +2844,61 @@
       "finding": "أورد المدير رقم الكتب الواردة من قطر ضمن دفعتين في خبر ٢٠٢٦."
     },
     "synthesis": "يُحفظ رقم الرصيد وحده ورقم الدفعتين وحده حتى تتاح قيود تثبت الصلة بين المجموعتين."
+  },
+  {
+    "id": "deir-nafahat-imprint-and-library-copy-mark",
+    "title": "طباعة «النفحات» وعلامات النسخة المحفوظة",
+    "question": "ما الذي يؤرّخه كلّ شاهد؟",
+    "left": {
+      "source": "aco-furati-nafahat-deir-1936",
+      "finding": "تذكر البطاقة دير الزور ومطبعة الفرات وسنة ١٩٣٦."
+    },
+    "right": {
+      "source": "aco-aub-nafahat-title-imprint-copy-67365",
+      "finding": "تظهر على الورقة عبارة هديّة وشهر نيسان من سنة ١٩٤٧."
+    },
+    "synthesis": "تُحفظ سنة الطبع في سجلّ الطبعة، وإشارة الهديّة في وصف النسخة حتّى تظهر صفحة سجلّ الاقتناء."
+  },
+  {
+    "id": "deir-shawhan-rawd-disputed-imprint-city",
+    "title": "مدينتان في إحالات «الروض البسّام»",
+    "question": "ما المدينة المثبتة في طبعة ١٩٩٣؟",
+    "left": {
+      "source": "maarif-rawd-shawhan-deir-imprint",
+      "finding": "تورد إحالة مجلّة المعارف دير الزور."
+    },
+    "right": {
+      "source": "samt-rawd-shawhan-damascus-imprint",
+      "finding": "تورد إحالة مجلّة سَمْت دمشق."
+    },
+    "synthesis": "تُطلب ورقة عنوان النسخة المحقّقة للتعرّف على مدينة الناشر والمطبعة."
+  },
+  {
+    "id": "deir-child-library-provision-agreement-and-opening",
+    "title": "الكتب المقرّرة وافتتاح مكتبة الطفل",
+    "question": "أين نقرأ كمّية الإعداد، وأين نقرأ بدء الخدمة؟",
+    "left": {
+      "source": "furat-deir-child-library-mou-karma-steps-jul2026",
+      "finding": "تنقل الفرات بندًا بتزويد المكتبة بألفَي كتاب."
+    },
+    "right": {
+      "source": "sana-child-library-deir-august-2026",
+      "finding": "تؤرّخ سانا افتتاح المكتبة إلى ٢ آب وتصف موادّها."
+    },
+    "synthesis": "يربط محضر الاستلام بين الدفعة المقرّرة والمقتنيات التي أضيفت إلى الفهرس."
+  },
+  {
+    "id": "deir-1960-fair-and-university-first-fair",
+    "title": "معرض الكتاب الفراتي وأوّل معرض كتاب في الجامعة",
+    "question": "إلى أيّ مؤسسة يُنسب وصف الأوّليّة؟",
+    "left": {
+      "source": "oocities-ayyash-furat-book-exhibition-april-1960",
+      "finding": "تذكر الترجمة معرضًا للكتاب سنة ١٩٦٠ بمناسبة السابع عشر من نيسان."
+    },
+    "right": {
+      "source": "sana-university-vice-president-first-fair-scope-2026",
+      "finding": "حدّد مسؤول جامعة الفرات الأوّليّة بإقامة معرض الكتاب فيها."
+    },
+    "synthesis": "يسجَّل كلّ معرض بحسب اسمه وتاريخه والجهة المنظّمة في مصدره."
   }
 ]

@@ -1060,6 +1060,28 @@
       "article": "deir-furati-diwan-part-two-announcement-and-contents",
       "place": "deir",
       "period": "modern"
+    },
+    {
+      "id": "deir-nafahat-title-sheet-aub-67365",
+      "title": "صفحة عنوان «النفحات» وعلامة الهديّة",
+      "date": "١٩٣٦ على الورقة، ونيسان ١٩٤٧ في الهامش",
+      "source": "aco-aub-nafahat-title-imprint-copy-67365",
+      "kind": "ورقة عنوان في أصلها الرقميّ",
+      "note": "يجمَع الرابط سطر الطبع أسفل ورقة العنوان والكتابة اليدويّة في هامش النسخة المحفوظة في بيروت.",
+      "article": "deir-nafahat-1936-title-and-aub-gift-inscription",
+      "place": "deir",
+      "period": "modern"
+    },
+    {
+      "id": "deir-nafahat-rear-list-issued-books-1936",
+      "title": "قائمة الفراتي بأعماله في آخر «النفحات»",
+      "date": "١٩٣٦",
+      "source": "aco-aub-nafahat-printed-and-forthcoming-list-1936",
+      "kind": "ورقة ختاميّة في أصلها الرقميّ",
+      "note": "تجمع الورقة عناوين مطبوعة وعناوين وصفها المؤلّف بأنّها قيد الطبع.",
+      "article": "deir-furati-nafahat-end-list-printed-and-forthcoming-1936",
+      "place": "deir",
+      "period": "modern"
     }
   ],
   "testimonies": [

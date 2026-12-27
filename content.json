@@ -1,5 +1,5 @@
 {
-  "version": "36.0.0",
+  "version": "37.0.0",
   "periods": [
     {
       "id": "ancient",
@@ -10611,6 +10611,495 @@
       "url": "https://gov.nawafith.net/ar/decrees/2019-38-1600",
       "note": "صفحة القيد تضمّ تفريغات لقرارات أخرى تبدأ بأرقام مختلفة. استُخدمت مقدّمة القرار وقائمة دير الزور فقط. قيّد الخادم طلب الصفحة المباشر عند الفحص، وقُرئ النصّ المفهرس.",
       "workTitle": "قرار ١٦٠٠/١ لعام ٢٠١٩: تعديل تسمية المراكز الثقافية"
+    },
+    {
+      "id": "waraq-ruwayli-cultural-history-parts-2021",
+      "title": "أجزاء «الحركة الثقافيّة» للرويلي في قائمة مجلّة «ورق»",
+      "by": "مجلّة ورق، اتحاد الكتاب والأدباء السوريّين الأحرار",
+      "year": "كانون الثاني ٢٠٢١",
+      "type": "ببليوغرافيا ضمن مجلّة مصوّرة",
+      "locator": "العدد الأوّل، الصفحة ٤٦، البنود ٨ و١٠ و١٢ من مؤلّفات الرويلي",
+      "url": "https://www.afaqhorra.com/wp-content/uploads/2021/01/%D9%85%D8%AC%D9%84%D8%A9-%D9%88%D8%B1%D9%82.pdf#page=46",
+      "note": "أُعيدت القائمة في ترجمة تصرّح بنقلها عن صفحة تديرها عائلة الكاتب. تورد الجزء الأوّل في دير الزور عام ٢٠٠٣، والثاني والثالث في دمشق عامَي ٢٠٠٥ و٢٠٠٧.",
+      "workTitle": "ورق، العدد الأوّل"
+    },
+    {
+      "id": "neelwafurat-ruwayli-cultural-history-set-record",
+      "title": "قيد مجلّدات «الحركة الثقافيّة في محافظة دير الزور»",
+      "by": "نيل وفرات، بطاقة فهرسة معروضة للعموم",
+      "year": "٢٠٠٦ بحسب خانة النشر في القيد",
+      "type": "بطاقة وصف ببليوغرافيّ",
+      "locator": "عنوان الكتاب، خانة الناشر وتاريخ النشر، وعدد المجلّدات في قسم المعلومات",
+      "url": "https://www.neelwafurat.com/itempage.aspx?id=lbb143349-103917&search=books",
+      "note": "تعرض البطاقة وصفًا جامعًا لثلاثة مجلّدات واسم دار التكوين. تُستخدم بيانات الوصف للمقابلة مع قائمة الأجزاء.",
+      "workTitle": "الحركة الثقافية في محافظة دير الزور خلال القرن العشرين"
+    },
+    {
+      "id": "arabency-furati-sahir-first-publication-1935",
+      "title": "ذكر «الساحر» في ترجمة الفراتي",
+      "by": "الموسوعة العربية",
+      "year": 2006,
+      "type": "موسوعة",
+      "locator": "المجلد الرابع عشر، ص ٣٤١، فقرة الآثار المطبوعة",
+      "url": "https://mail.arab-ency.com.sy/details/161528",
+      "note": "تورد ترجمة الفراتي «الساحر» ضمن أعماله وتضعه في سنة ١٩٣٥.",
+      "workTitle": "الفراتي"
+    },
+    {
+      "id": "furat-book-fair-banatul-awaj-signing-notice-2026",
+      "title": "إعلان توقيع «بنات الأعوج الصافنات»",
+      "by": "صحيفة الفرات",
+      "year": 2026,
+      "type": "إعلان صحفي",
+      "locator": "خبر ٢٦ كانون الأول، اسما المؤلّف والجهة المنظّمة وتعيين الجناح",
+      "url": "https://furat.alwehda.gov.sy/?p=214526",
+      "note": "يعلن الخبر توقيع الكتاب في جناح دار غرناطة يومَي ٢٦ و٢٧ كانون الأول ٢٠٢٦.",
+      "workTitle": "حفل توقيع كتاب «بنات الأعوج الصافنات» في جامعة الفرات"
+    },
+    {
+      "id": "oocities-ayyash-furat-book-exhibition-april-1960",
+      "title": "معرض الكتاب الفراتي في ترجمة عبد القادر عيّاش",
+      "by": "نسخة مرآة من ترجمة عبد القادر عيّاش",
+      "year": 1960,
+      "type": "ترجمة وسيرة",
+      "locator": "فقرة المعرض الثاني، مناسبة السابع عشر من نيسان واسم المحافظ",
+      "url": "https://www.oocities.org/heartland/pines/9446/ayyash.htm",
+      "note": "يخصّ السطر معرض سنة ١٩٦٠ ويذكر المناسبة واسم من افتتحه. سنة البطاقة هي سنة الواقعة.",
+      "workTitle": "عبد القادر عياش",
+      "original": "oocities-ayyash-biographical-copy",
+      "relation": "موضع آخر من الترجمة المحفوظة في"
+    },
+    {
+      "id": "sana-cultural-calendar-university-book-fair-dec20-2026",
+      "title": "موعد معرض الكتاب في مفكّرة سانا",
+      "by": "الوكالة العربية السورية للأنباء",
+      "year": 2026,
+      "type": "مفكّرة ثقافيّة",
+      "locator": "مفكرة ٢٠ كانون الأول، الفعاليات في دير الزور",
+      "url": "https://sana.sy/culture-and-arts/2669749/",
+      "note": "تدرج المفكّرة افتتاح معرض الكتاب الأول في كلية الآداب والعلوم الإنسانيّة بجامعة الفرات.",
+      "workTitle": "المفكرة الثقافية في سوريا ليوم الأحد ٢٠ كانون الأول ٢٠٢٦"
+    },
+    {
+      "id": "sana-university-vice-president-first-fair-scope-2026",
+      "title": "تصريح جامعة الفرات عن أول معرض كتاب فيها",
+      "by": "الوكالة العربية السورية للأنباء",
+      "year": 2026,
+      "type": "تغطية افتتاح",
+      "locator": "خبر ٢٠ كانون الأول، تصريح نائب رئيس الجامعة للشؤون العلمية والبحث العلمي",
+      "url": "https://sana.sy/video/2670547/",
+      "note": "يحدّد التصريح موضع الأوّليّة بجامعة الفرات في سياق افتتاح المعرض.",
+      "workTitle": "افتتاح معرض الكتاب الأول في دير الزور بمشاركة ٥٠ دار نشر و٧٠ وكالة",
+      "original": "sana-deir-book-fair-opening-december-2026",
+      "relation": "تصريح من تغطية الافتتاح التي يعرضها"
+    },
+    {
+      "id": "almarifa-646-ayyash-press-and-publishing-house-2017",
+      "title": "شراء مطبعة ودار الفرات للنشر في مقال عيسى فتّوح",
+      "by": "عيسى فتّوح، مجلّة المعرفة، العدد ٦٤٦",
+      "year": "تمّوز ٢٠١٧",
+      "type": "ترجمة منشورة في مجلّة مصوّرة",
+      "locator": "ص ١٥٦ المطبوعة، الصفحة الثامنة من الملفّ، فقرة شراء المطبعة وبيعها",
+      "url": "https://archive.org/download/AbedAlqaderAyyash/AbedAlqader%20Ayyash.pdf#page=8",
+      "note": "يخصّ هذا الموضع شراء المطبعة وإحداث الدار وخبر التوقّف. تُقابل السنة المنسوبة إلى قرار الإغلاق بأصل القرار قبل اعتمادها.",
+      "workTitle": "عبد القادر عيّاش الباحث والمؤرّخ ١٩١١–١٩٧٤",
+      "original": "fatouh-almarifa-646-ayyash-family-autobiography-excerpt",
+      "relation": "موضع آخر في مقالة السيرة المنشورة ضمن"
+    },
+    {
+      "id": "folkculture-ayyash-library-transfer-to-damascus",
+      "title": "مقتنيات مكتبة عبد القادر عيّاش في رواية معدّ المختارات",
+      "by": "مجلّة الثقافة الشعبيّة، شهادة معدّ المختارات",
+      "year": "العدد الرابع، بعد نشر المختارات سنة ٢٠٠٧",
+      "type": "حاشية في مقالة ببليوغرافيّة",
+      "locator": "الحاشية الثالثة في ختام المقالة، وفيها وجهتا نقل مجموعة المتحف والمكتبة",
+      "url": "https://folkculturebh.org/ar/index.php?id=209&issue=4&page=article",
+      "note": "تسمّي الحاشية مكتبة الأسد الوطنيّة بدمشق وجهةً لمكتبة عيّاش بعد وفاته. ورد متحف بيته في العبارة السابقة بجهة تسلّم أخرى.",
+      "workTitle": "من التراث الشعبي الفراتي، مختارات من أعمال الباحث عبد القادر عياش"
+    },
+    {
+      "id": "almarifa-646-ayyash-cultural-house-books-2017",
+      "title": "كتب البيت الثقافيّ في وصف عيسى فتّوح",
+      "by": "عيسى فتّوح، مجلّة المعرفة، العدد ٦٤٦",
+      "year": "تمّوز ٢٠١٧",
+      "type": "ترجمة مصوّرة",
+      "locator": "ص ١٥٥–١٥٦ المطبوعة، آخر الصورة السابعة ومطلع الثامنة، فقرة البيت الثقافيّ",
+      "url": "https://archive.org/download/AbedAlqaderAyyash/AbedAlqader%20Ayyash.pdf#page=7",
+      "note": "يذكر الكاتب كتبًا قدّمها عيّاش إلى مكتبة النادي، من دون قائمة بالنسخ أو محضر نقل للمجموعة.",
+      "workTitle": "عبد القادر عيّاش الباحث والمؤرّخ ١٩١١–١٩٧٤",
+      "original": "fatouh-almarifa-646-ayyash-family-autobiography-excerpt",
+      "relation": "موضع آخر في مقالة السيرة المنشورة ضمن"
+    },
+    {
+      "id": "awu-ayyash-books-request-jordan-university-2025",
+      "title": "طلب نسخ مؤلّفات عيّاش للجامعة الأردنيّة بحسب رواية منشورة",
+      "by": "اتّحاد الكتاب العرب، مقالة «الموسوعة الفراتيّة البكر»",
+      "year": "١ كانون الأوّل ٢٠٢٥",
+      "type": "مقالة تورد مقتطفات مراسلات",
+      "locator": "فقرة إهداء الكتب للباحثين ثم العبارة المنسوبة إلى ناصر الدين الأسد",
+      "url": "https://awu.sy/?p=72389",
+      "note": "تنسب المقالة إلى رئيس الجامعة الأردنيّة طلب نسختين من كل مؤلَّف. لا تعطي تاريخ الرسالة أو مرجع حفظها أو قسيمة استلام.",
+      "workTitle": "الموسوعة الفراتيّة البكر، تاريخ دير الزور الخالد"
+    },
+    {
+      "id": "awu-tamim-saib-dar-saib-imprints-2021",
+      "title": "إصدارات دار صائب في فهرس أعمال تميم صائب",
+      "by": "اتّحاد الكتاب العرب في سورية",
+      "year": "٣١ تشرين الأوّل ٢٠٢١",
+      "type": "قائمة منشورات",
+      "locator": "قسم المؤلّفات، القيود التي تسمّي دار صائب ودير الزور",
+      "url": "https://awu.sy/?p=45176",
+      "note": "تذكر القائمة أربعة عناوين للدار بين ٢٠٠٠ و٢٠٠٦، هي مجموعة شعر ونصوص نثريّة ومسرحيّة. وترد طبعات أخرى باسم جهات مختلفة.",
+      "workTitle": "تميم صائب، اتّحاد الكتاب العرب"
+    },
+    {
+      "id": "furat-tamim-saib-print-dates-2025",
+      "title": "تواريخ الأعمال في ترجمة تميم صائب في الفرات",
+      "by": "صحيفة الفرات",
+      "year": "٣ حزيران ٢٠٢٥",
+      "type": "ترجمة صحفيّة",
+      "locator": "فقرتا العناوين الشعريّة والنثريّة وذكر المسرحيّة",
+      "url": "https://furat.alwehda.gov.sy/?p=152008",
+      "note": "يذكر العرض ٢٠٠٥ لمجموعة «فراشات ملوّنة»، ويذكر فوز النصّ المسرحيّ سنة ١٩٩٧. تعيَّن السنوات كما قيلت في الشاهد.",
+      "workTitle": "الشاعر الراحل تميم صائب.. صاحب أول دار نشر في دير الزور"
+    },
+    {
+      "id": "awu-tamim-saib-oedipus-and-furat-stage-history",
+      "title": "مسرحيّة تميم صائب في قائمة طبعات الاتحاد",
+      "by": "اتّحاد الكتاب العرب في سورية",
+      "year": "٣١ تشرين الأوّل ٢٠٢١",
+      "type": "قائمة منشورات",
+      "locator": "بند «لا تفقأ عينيك يا أوديب»، في قائمة المؤلّفات",
+      "url": "https://awu.sy/?p=45176",
+      "note": "يورد البند عنوان المسرحيّة ودار صائب ودير الزور وسنة ٢٠٠٤.",
+      "workTitle": "تميم صائب، اتّحاد الكتاب العرب",
+      "original": "awu-tamim-saib-dar-saib-imprints-2021",
+      "relation": "فقرة أخرى من الترجمة التي تضمّ"
+    },
+    {
+      "id": "aco-aub-nafahat-title-imprint-copy-67365",
+      "title": "ورقة عنوان «النفحات» وعلامة النسخة في بيروت",
+      "by": "محمّد الفراتي، نسخة الجامعة الأميركيّة في بيروت",
+      "year": "١٩٣٦ في ورقة العنوان",
+      "type": "صفحة عنوان مصوّرة",
+      "locator": "الصورة ٥، سطر طبع الكتاب والختم البيضويّ ورقم ٦٧٣٦٥ وحاشية الهدية",
+      "url": "https://mc.dlib.nyu.edu/files/books/aub_aco003180/aub_aco003180_lo.pdf#page=5",
+      "note": "يظهر اسم مطبعة الفرات وسنة ١٩٣٦ في السطر المطبوع. وتظهر كلمة Gift وعبارة April 1947 بالقلم إلى جانب الورقة. لا تكفي القراءة لتأريخ قيد الاقتناء بدقة.",
+      "workTitle": "ديوان النفحات",
+      "original": "aco-furati-nafahat-deir-1936",
+      "relation": "ورقة عنوان النسخة التي يصفها"
+    },
+    {
+      "id": "aco-aub-nafahat-general-library-endpaper",
+      "title": "بطاقتا المكتبة في باطن الغلاف الختاميّ لـ«النفحات»",
+      "by": "المكتبة العامّة في الجامعة الأميركيّة في بيروت، النسخة المصوّرة",
+      "year": "سنة طبع النسخة ١٩٣٦",
+      "type": "باطن غلاف مصوّر",
+      "locator": "الصورة ٢٠٧، لصيق المكتبة العامّة ولصيق المعرّف الحديث",
+      "url": "https://mc.dlib.nyu.edu/files/books/aub_aco003180/aub_aco003180_lo.pdf#page=207",
+      "note": "تحمل البطانة اسم الجامعة والمكتبة العامّة، بينما يحمل اللصيق الحديث اسم الكتاب ومعرّفه. العلامتان لا تتضمّنان تاريخ الاقتناء في موضعهما الظاهر.",
+      "workTitle": "ديوان النفحات",
+      "original": "aco-furati-nafahat-deir-1936",
+      "relation": "ورقة ختاميّة من النسخة التي يصفها"
+    },
+    {
+      "id": "aco-aub-nafahat-printed-and-forthcoming-list-1936",
+      "title": "قائمة «آثار الشاعر الأدبيّة» في ختام «النفحات»",
+      "by": "محمّد الفراتي، نسخة الجامعة الأميركيّة في بيروت",
+      "year": "١٩٣٦ بحسب ورقة العنوان",
+      "type": "قائمة مطبوعات في نسخة مصوّرة",
+      "locator": "الصورة ٢٠٤ بعد ختام الصفحة المطبوعة ١٩٩، فقرتا المطبوع وتحت الطبع",
+      "url": "https://mc.dlib.nyu.edu/files/books/aub_aco003180/aub_aco003180_lo.pdf#page=204",
+      "note": "تصف القائمة الجزء الأوّل من الديوان و«الساحر» و«النفحات» بالمطبوعة، وتضع «الكوميديا» و«الهواجس» في بند تحت الطبع.",
+      "workTitle": "ديوان النفحات",
+      "original": "aco-furati-nafahat-deir-1936",
+      "relation": "قائمة ختاميّة من النسخة التي يصفها"
+    },
+    {
+      "id": "alquds-deir-jarrrah-club-furat-1942-retrospective",
+      "title": "جريدة الفرات ونادي الجرّاح في تقرير القدس العربيّ",
+      "by": "رند صبّاغ، القدس العربيّ",
+      "year": "٩ نيسان ٢٠١٧",
+      "type": "مقالة صحفيّة تاريخيّة في عدد مصوّر",
+      "locator": "العدد ٨٧٨٩، الصورة ١٨ من الملفّ، قسم «ثقافيًّا»",
+      "url": "https://pdf.alquds.uk/wp-content/uploads/2017/10/alquds-2017-04-09.pdf#page=18",
+      "note": "ينسب العرض إلى نادي الجرّاح إصدار جريدة الفرات سنة ١٩٤٢، من دون ترويسة عدد مصوّرة في المقالة.",
+      "workTitle": "دير الزور: مدينة على ضفاف الجنّة"
+    },
+    {
+      "id": "hindawi-tarrazi-aleppo-al-furat-two-serials",
+      "title": "الفرات في صفّين من فهرس جرائد حلب لطرازي",
+      "by": "فيليب دي طرازي، تاريخ الصحافة العربيّة، النسخة الرقميّة لدى هنداوي",
+      "year": "عن سنتَي ١٨٦٩ و١٩١٩ في فهرس تاريخيّ",
+      "type": "فهرس تاريخيّ منشور",
+      "locator": "باب جرائد سوريا، رابعًا مدينة حلب، السطران ٢ و٣٤ وحاشية غدير الفرات",
+      "url": "https://www.safahat.org/books/47590408/5.1.1/",
+      "note": "يذكر طرازي الفرات الرسميّة في صفّ ١٨٦٩، ويضع «الفرات» لصاحبها مارديروس حكيميان في صفّ مستقلّ سنة ١٩١٩. ويبيّن سياق الصحيفة العثمانيّة في الحاشية.",
+      "workTitle": "تاريخ الصحافة العربيّة، فهارس جميع الجرائد العربيّة في آسيا"
+    },
+    {
+      "id": "cinii-shawhan-euphrates-tribes-dictionary-1985",
+      "title": "قيد الطبعة الأولى من «معجم العشائر الفراتيّة»",
+      "by": "CiNii Books، فهرس المكتبات البحثيّة في اليابان",
+      "year": "١٩٨٥",
+      "type": "فهرس مجموعات مكتبيّة",
+      "locator": "قيد BA7570835X، الطبعة ومكان النشر وعدد الصفحات",
+      "url": "https://ci.nii.ac.jp/ncid/BA7570835X",
+      "note": "يعيّن القيد مكتبة التراث ودير الزور والطبعة الأولى سنة ١٩٨٥، ويورد ٥١١ صفحة.",
+      "workTitle": "معجم العشائر الفراتية"
+    },
+    {
+      "id": "alkafeel-shawhan-euphrates-tribes-holding",
+      "title": "قيد «معجم العشائر الفراتيّة» في مكتبة العتبة العباسيّة الرقميّة",
+      "by": "مكتبة العتبة العباسيّة الرقميّة",
+      "year": "١٩٨٥ بحسب قيد الكتاب",
+      "type": "فهرس مكتبة",
+      "locator": "سجلّ الكتاب ٢٧٨٩٧٥ وحقل رقم المصدر A60566",
+      "url": "https://library.alkafeel.net/dic/details/278975/",
+      "note": "يثبت الفهرس رقم مصدر تداول النسخة ضمن مجموعته. يُطلب الغلاف أو القيد الداخليّ عند التحقّق من خصائص النسخة نفسها.",
+      "workTitle": "معجم العشائر الفراتية"
+    },
+    {
+      "id": "iicss-shawhan-deir-history-imprint-1989",
+      "title": "«تاريخ دير الزور» لأحمد شوحان في ببليوغرافيا دراسة للاستعمار الفرنسيّ",
+      "by": "المركز الإسلاميّ للدراسات الاستراتيجيّة، كتاب جماعيّ",
+      "year": "١٩٨٩ في الإحالة الببليوغرافيّة",
+      "type": "مرجع في قائمة مصادر بحث",
+      "locator": "ص ٦١٢ من الكتاب، الصورة ٣٢ من الملفّ، بند شوحان",
+      "url": "https://iicss.iq/files/investigations/3seoobn0hn.pdf#page=32",
+      "note": "يورد البند مكتبة التراث ومدينة دير الزور والطبعة الأولى سنة ١٩٨٩.",
+      "workTitle": "الاستعمار الفرنسي لسورية، دراسات وبحوث"
+    },
+    {
+      "id": "baba-library-shawhan-deir-history-imprint-1989",
+      "title": "قيد شوحان في قائمة مقتنيات مكتبة البابطين",
+      "by": "مكتبة البابطين المركزيّة للشعر العربيّ",
+      "year": "١٩٨٩ في القيد",
+      "type": "قائمة عناوين مكتبيّة",
+      "locator": "الصورة ٧٧ من القائمة، السطر ٧٩١ لكتاب «تاريخ دير الزور»",
+      "url": "https://albabtainlibrary.org/wp-content/uploads/2020/05/%D9%82%D8%A7%D8%A6%D9%85%D8%A9-%D8%A7%D8%B5%D8%AF%D8%A7%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D8%B4%D8%B9%D8%B1-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A-%D8%A7%D9%84%D8%B3%D9%88%D8%B1%D9%8A.pdf#page=77",
+      "note": "يضع السطر مكتبة التراث في دمشق وسنة ١٩٨٩. يوافق الاستشهاد الآخر في الناشر والعام ويخالفه في المدينة.",
+      "workTitle": "قائمة إصدارات الشعر العربي السوري"
+    },
+    {
+      "id": "cinii-shawhan-abdallah-fadil-poems-1977",
+      "title": "الطبعة الأولى من «ديوان عبد الله الفاضل وقصّة حياته»",
+      "by": "CiNii Books، فهرس المكتبات البحثيّة في اليابان",
+      "year": "١٩٧٧",
+      "type": "فهرس مجموعات مكتبيّة",
+      "locator": "قيد BA74568991، حقل المدينة والطبعة والناشر واسم الشاعر",
+      "url": "https://ci.nii.ac.jp/ncid/BA74568991",
+      "note": "يذكر قيد الكتاب أحمد شوحان ومنشورات مكتبة التراث في دير الزور والطبعة الأولى لعام ١٩٧٧. ويفرد اسم عبد الله الفاضل في بيانات الفهرسة.",
+      "workTitle": "ديوان عبد الله الفاضل وقصة حياته"
+    },
+    {
+      "id": "cinii-shawhan-furat-ataba-works-index",
+      "title": "ديوان العتابا الفراتيّة في فهرس مؤلّفات أحمد شوحان",
+      "by": "CiNii Books، فهرس المؤلّفين",
+      "year": "١٩٨٥ في القيد",
+      "type": "فهرس أعمال",
+      "locator": "سجل المؤلف DA15209154، صفّا ديوان العتابا وديوان عبد الله الفاضل",
+      "url": "https://ci.nii.ac.jp/author/DA15209154",
+      "note": "يذكر صفّ العتابا صيغة الجمع والتحقيق لأحمد شوحان وسنة ١٩٨٥ بين معقوفين. الظاهر صفّ واحد لدار الحفظ في العرض.",
+      "workTitle": "قيد فهرس أعمال أحمد شوحان"
+    },
+    {
+      "id": "awu-ruwayli-deir-press-imprints-1982-1992",
+      "title": "مطابع مجموعات محمّد رشيد الرويلي في دير الزور",
+      "by": "اتّحاد الكتاب العرب في سورية",
+      "year": "قائمة منشورة للمؤلّفات، فُحصت في كانون الأوّل ٢٠٢٦",
+      "type": "قائمة ببليوغرافيّة منشورة",
+      "locator": "جدول المؤلّفات، البنود الثلاثة الأولى عن المجموعات القصصيّة",
+      "url": "https://awu.sy/?p=48996",
+      "note": "تذكر القائمة الفرات والفيصل والسليميّة، وتؤرّخ المجموعات في ١٩٨٢ و١٩٨٤ و١٩٩٢. تُطلب صفحات العنوان أو خواتيم الطبع للتحقّق من بيانات النسخ.",
+      "workTitle": "محمّد رشيد رويلي، اتحاد الكتاب العرب"
+    },
+    {
+      "id": "awu-deir-book-fair-writers-display-dec2026",
+      "title": "ركن المؤلّفين الديريّين في معرض الكتاب",
+      "by": "اتّحاد الكتاب العرب في سورية",
+      "year": "٢٢ كانون الأوّل ٢٠٢٦",
+      "type": "خبر عن ركن عرض",
+      "locator": "الفقرة الأولى عن صور المؤلّفين وإصداراتهم، وفقرة روايات الرويلي ومؤلّفاته التوثيقيّة",
+      "url": "https://awu.sy/?p=74117",
+      "note": "يسمّي الخبر ثلاثة مؤلّفين ويصف عرض صور وإصدارات لهم. يعرض في المتن نبذًا عن مؤلّفاتهم، ويبقى تعيين النسخ التي كانت في الركن بحاجة إلى قائمة العرض.",
+      "workTitle": "شهداء الكلمة يستعيدون حضورهم في معرض الكتاب الأول بدير الزور"
+    },
+    {
+      "id": "alpheratz-tabni-salloum-library-return-2025",
+      "title": "مكتبة محمود السلوم في التبني",
+      "by": "مجلة الفراتس",
+      "year": 2025,
+      "type": "تقرير صحفي",
+      "locator": "المقطع الخاص بتكوّن المكتبة وعودتها في تموز",
+      "url": "https://alpheratzmag.com/%D8%AA%D9%82%D8%A7%D8%B1%D9%8A%D8%B1/%D8%A7%D9%84%D9%85%D9%83%D8%AA%D8%A8%D8%A7%D8%AA-%D8%A7%D9%84%D8%B3%D9%88%D8%B1%D9%8A%D8%A9-%D8%A8%D9%85%D9%88%D8%A7%D8%AC%D9%87%D8%A9-%D8%A7%D9%84%D9%86%D9%8A%D8%B1%D8%A7%D9%86/",
+      "note": "يتتبّع التقرير المجموعة الشخصيّة منذ نشأتها، ويورد تقديرًا لحالة الكتب عند استعادتها.",
+      "workTitle": "حكايات إنقاذ المكتبات السورية خلال الحرب"
+    },
+    {
+      "id": "ajm-tabni-salloum-library-count-july2025",
+      "title": "تقدير عدد كتب مجموعة التبني",
+      "by": "الجزيرة مباشر",
+      "year": 2025,
+      "type": "تغطية صحفيّة",
+      "locator": "خبر السادس من تموز وفقرة الفرز",
+      "url": "https://www.aljazeeramubasher.net/news/miscellaneous/2025/7/6/%D8%A3%D8%BA%D9%84%D9%89-%D9%85%D9%86-%D8%A3%D9%88%D9%84%D8%A7%D8%AF%D9%8A-%D8%B3%D9%88%D8%B1%D9%8A-%D9%8A%D8%B3%D8%AA%D8%AE%D8%B1%D8%AC-%D9%85%D9%83%D8%AA%D8%A8%D8%AA%D9%87-%D8%A8%D8%B9%D8%AF",
+      "note": "يذكر الخبر نحو ألفي كتاب في وصف المجموعة. العدد تقريبي.",
+      "workTitle": "سوري يستخرج مكتبته بعد غياب ثماني سنوات"
+    },
+    {
+      "id": "cinii-shawhan-rawd-first-edition-1993",
+      "title": "قيد الطبعة الأولى من الروض البسّام",
+      "by": "CiNii Books",
+      "year": 1993,
+      "type": "قيد فهرسة",
+      "locator": "BA72748675، حقل المسؤولية والناشر والطبعة",
+      "url": "https://ci.nii.ac.jp/ncid/BA72748675",
+      "note": "يسند الفهرس التأليف إلى أبي الهدى الصيّادي والتحقيق إلى أحمد شوحان، ويقيّد مكتبة التراث سنة ١٩٩٣.",
+      "workTitle": "الروض البسام في أشهر البطون القرشية في الشام"
+    },
+    {
+      "id": "samt-rawd-shawhan-damascus-imprint",
+      "title": "إحالة إلى طبعة الروض البسّام في دمشق",
+      "by": "مجلة سَمْت",
+      "year": "عن طبعة ١٤١٣هـ / ١٩٩٣م",
+      "type": "مقالة تراثيّة",
+      "locator": "قائمة المصادر، إحالة طبعة أحمد شوحان",
+      "url": "https://samtjournal.org/turath/%D8%A7%D9%84%D8%B1%D9%8E%D9%91%D9%88%D9%92%D8%B6%D9%8F-%D8%A7%D9%84%D8%A8%D9%8E%D8%B3%D9%8E%D9%91%D8%A7%D9%85%D9%8F-%D9%81%D9%90%D9%8A-%D8%A3%D9%8E%D8%B4%D9%92%D9%87%D9%8E%D8%B1%D9%90-%D8%A7%D9%84/",
+      "note": "تسمّي قائمة المراجع دمشق مع اسم مكتبة التراث والتأريخ الهجري والميلادي.",
+      "workTitle": "الروض البسام في أشهر البطون القرشية بالشام"
+    },
+    {
+      "id": "maarif-rawd-shawhan-deir-imprint",
+      "title": "إحالة إلى طبعة الروض البسّام في دير الزور",
+      "by": "مجلة المعارف للبحوث والدراسات التاريخية",
+      "year": 2017,
+      "type": "بحث منشور",
+      "locator": "قائمة المصادر في الصورة ٥٥",
+      "url": "https://asjp.cerist.dz/en/downArticle/111/3/1/35133#page=55",
+      "note": "تذكر قائمة المصادر دير الزور عند إحالتها إلى تحقيق أحمد شوحان سنة ١٩٩٣.",
+      "workTitle": "مجلة المعارف للبحوث والدراسات التاريخية"
+    },
+    {
+      "id": "quranonline-shawhan-calligraphy-digital-entry-2022",
+      "title": "العرض الرقمي لرحلة الخط العربي",
+      "by": "مكتبة القرآن على الإنترنت",
+      "year": 2022,
+      "type": "فهرس إلكتروني",
+      "locator": "رأس القيد وتاريخ إدراجه وفهرس المحتويات",
+      "url": "https://quranonlinelibrary.com/kutub-library/Rihlat-al-khat-al-arabi-min-al-musnad-ila-al-hadees",
+      "note": "تؤرّخ الصفحة إدراجها في شباط ٢٠٢٢ وتعرض ١٤٥ صفحة وفهرس الأبواب.",
+      "workTitle": "رحلة الخط العربي من المسند إلى الحديث"
+    },
+    {
+      "id": "patrimoine-shawhan-calligraphy-publication-2001",
+      "title": "بطاقة نشر رحلة الخط العربي في دراسة عن الخط",
+      "by": "التراث العربي المخطوط",
+      "year": 2013,
+      "type": "بطاقة وصفيّة منشورة",
+      "locator": "البطاقة الويبجرافية للوثيقة الأولى",
+      "url": "https://patrimoine-arabe.blogspot.com/2013/05/blog-post.html",
+      "note": "تذكر البطاقة اتحاد الكتّاب العرب وسنة ٢٠٠١، وتعرض وصفًا لمحتويات الكتاب.",
+      "workTitle": "الخط العربي"
+    },
+    {
+      "id": "awu-shawhan-calligraphy-works-bibliography",
+      "title": "سجلّ أحمد شوحان وأعماله المنشورة",
+      "by": "اتحاد الكتّاب العرب في سوريا",
+      "year": 2021,
+      "type": "بطاقة مؤسسية",
+      "locator": "الترجمة وقائمة المؤلّفات",
+      "url": "https://awu.sy/?p=44265",
+      "note": "تربط بطاقة الاتحاد الكاتب بدير الزور، وتدرج الكتاب بين أعماله.",
+      "workTitle": "أحمد شوحان"
+    },
+    {
+      "id": "furat-shaafa-library-opening-catalogue-aug2026",
+      "title": "افتتاح المكتبة العامّة في الشعفة والتعريف بفهرسها",
+      "by": "صحيفة الفرات",
+      "year": "٣١ آب ٢٠٢٦",
+      "type": "خبر افتتاح",
+      "locator": "الفقرة التي تذكر افتتاح المكتبة وجلسة التعريف بآليّة الفهرسة",
+      "url": "https://furat.alwehda.gov.sy/?p=197660",
+      "note": "تثبت الصفحة تاريخ نشر الخبر وتصف جلسة التعريف بالفهرس؛ ويأتي اليوم المحدّد للافتتاح في تغطية تشرين الأوّل.",
+      "workTitle": "افتتاح المكتبة الثقافية العامة في مدينة الشعفة"
+    },
+    {
+      "id": "furat-shaafa-cultural-station-reopening-sequence-oct2026",
+      "title": "مراحل تأهيل المحطّة الثقافيّة ومكتبة الشعفة",
+      "by": "محمّد الطرّاد، صحيفة الفرات",
+      "year": "٢٧ تشرين الأوّل ٢٠٢٦",
+      "type": "تقرير وتصريح مدير المحطّة",
+      "locator": "المقدّمة وتصريح مدير المحطّة عن المقرّ البديل وتاريخ إعادة التفعيل والافتتاح",
+      "url": "https://furat.alwehda.gov.sy/?p=204426",
+      "note": "يسند التقرير تاريخ ٧ نيسان لإعادة التفعيل و٢٧ آب لافتتاح المكتبة. تحدد التغطية التصنيف والفهرسة عملًا سبق الافتتاح.",
+      "workTitle": "المحطة الثقافية في الشعفة.. 2000 كتاب و30 فعالية تعيد إحياء المشهد الثقافي"
+    },
+    {
+      "id": "furat-shaafa-reading-habit-lecture-oct2026",
+      "title": "محاضرة عن القراءة في محطّة الشعفة بعد افتتاح المكتبة",
+      "by": "صحيفة الفرات",
+      "year": "٦ تشرين الأوّل ٢٠٢٦",
+      "type": "خبر عن نشاط ثقافيّ",
+      "locator": "المتن الذي يصف أنواع القراءة واختيار الكتاب",
+      "url": "https://furat.alwehda.gov.sy/?p=201415",
+      "note": "يتعلّق الخبر بمحاضرة أقامتها المحطة. لا يعدّ عدد القرّاء أو مراجعي المكتبة.",
+      "workTitle": "محاضرة في الشعفة لتعزيز عادة القراءة وبناء المعرفة"
+    },
+    {
+      "id": "furat-shaafa-cultural-library-nazzal-july2026",
+      "title": "خبر استقبال مجموعة من الكتب والكتيّبات في الشعفة",
+      "by": "صحيفة الفرات",
+      "year": "١٥ تمّوز ٢٠٢٦",
+      "type": "خبر عن ورود مجموعة",
+      "locator": "الفقرة الأولى عن الضمّ إلى مكتبة المحطّة ورقم الكتب والكتيّبات",
+      "url": "https://furat.alwehda.gov.sy/?p=194654",
+      "note": "يفيد الخبر عن أكثر من ٤٠٠ كتاب وكتيّب من مجموعة محلّية. ورد تقدير مقارب في حصيلة أكتوبر ضمن إجماليّ أوسع.",
+      "workTitle": "تبرع أدبي يعزّز المكتبة العامة في المحطة الثقافية بمدينة الشعفة"
+    },
+    {
+      "id": "northpulse-kasra-cultural-centre-books-sept2024",
+      "title": "رفد مكتبة المركز الثقافيّ في الكسرة بكتب في أيلول ٢٠٢٤",
+      "by": "شبكة نبض الشمال",
+      "year": "١٧ أيلول ٢٠٢٤",
+      "type": "تغطية فعاليّة محليّة",
+      "locator": "فقرة موقع الفعاليّة عقب المقدّمة، وسطر العدد المجموع لصالح المكتبة",
+      "url": "https://www.north-pulse.net/?p=84086",
+      "note": "يرد عدد ٣٥٣ كتابًا لصالح مكتبة مركز الكسرة في خبر مناسبةٍ واحدة. يتعلّق العدد بما جُمع في الفعاليّة بحسب الجهة التي نشرت الخبر.",
+      "workTitle": "دعماً لثقافة القراءة … فعالية في مقاطعة دير الزور بعنوان تبرّع ولو بكتاب"
+    },
+    {
+      "id": "furat-deir-child-library-mou-karma-steps-jul2026",
+      "title": "مذكّرة تجهيز مكتبة الطفل في مبنى مديريّة الثقافة",
+      "by": "صحيفة الفرات",
+      "year": "٢٢ تمّوز ٢٠٢٦",
+      "type": "خبر توقيع مذكّرة تفاهم",
+      "locator": "فقرة الأطراف وبنود الدفعة الأولى قبل الافتتاح",
+      "url": "https://furat.alwehda.gov.sy/?p=195035",
+      "note": "ينسب الخبر التوقيع إلى المديريّة وجمعيّة خطوات بالتعاون مع دار الكرمة. ويتعلّق رقم ألفَي كتاب بما نصّ الخبر على تزويد المكتبة به قبل الافتتاح.",
+      "workTitle": "تعاون ثقافي يفتح باب القراءة للأطفال في دير الزور"
+    },
+    {
+      "id": "sana-deir-tamim-saib-contest-publication-plan-nov2025",
+      "title": "إعلان نتائج الدورة الأولى لمسابقة تميم صائب وخطّة إتاحة النصوص",
+      "by": "الوكالة العربيّة السوريّة للأنباء، سانا",
+      "year": "١٥ تشرين الثاني ٢٠٢٥",
+      "type": "خبر نتائج وإعلان إتاحة",
+      "locator": "فقرتا فئتي المسابقة ثم فقرة النشر التتابعيّ للأعمال",
+      "url": "https://sana.sy/culture-and-arts/2329318/",
+      "note": "ينقل الخبر عناوين الأعمال واسمَي الفئتين، ويذكر نية النشر على صفحة فرع اتّحاد الكتاب العرب. ما نُشر بالفعل يطلب من السلسلة اللاحقة.",
+      "workTitle": "فرع اتحاد الكتاب العرب بدير الزور يعلن نتائج مسابقة الأديب «تميم صائب» السنوية"
+    },
+    {
+      "id": "sana-deir-tamim-saib-contest-award-followup-nov2025",
+      "title": "متابعة تكريم الفائزين في دورة تميم صائب",
+      "by": "الوكالة العربيّة السوريّة للأنباء، سانا",
+      "year": "٢٥ تشرين الثاني ٢٠٢٥",
+      "type": "خبر متابعة بعد التكريم",
+      "locator": "فقرة انعقاد الاحتفاليّة في المركز الثقافيّ العربيّ ووصف برنامجها",
+      "url": "https://sana.sy/culture-and-arts/2336806/",
+      "note": "تثبت المتابعة حصول التكريم وتصف برنامجه، مع بقاء إصدار الأعمال أو رفعها في سجلّ مستقلّ.",
+      "workTitle": "اتحاد الكتاب العرب بدير الزور يكرّم الفائزين بمسابقة «تميم صائب» الأدبية"
     }
   ],
   "questions": [
@@ -20327,6 +20816,472 @@
       ],
       "places": [
         "mayadin"
+      ],
+      "period": "recent",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-ruwayli-cultural-history-parts-and-set-record-next",
+      "title": "ما ترتيب أجزاء «الحركة الثقافيّة في دير الزور»؟",
+      "summary": "تصف الفهارس المجلّدات بصيغ متغايرة.",
+      "next": "قابِل أوراق العنوان للأجزاء وثبّت رقم كلّ جزء ومدينة نشره.",
+      "refs": [
+        "waraq-ruwayli-cultural-history-parts-2021",
+        "awu-ruwayli-deir-press-imprints-1982-1992",
+        "neelwafurat-ruwayli-cultural-history-set-record"
+      ],
+      "works": [
+        "deir-ruwayli-cultural-history-parts-and-set-record"
+      ],
+      "places": [
+        "deir"
+      ],
+      "period": "modern",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-furati-sahir-separate-and-collected-publication-next",
+      "title": "أين توجد طبعة «الساحر» المستقلّة؟",
+      "summary": "تؤرّخ الترجمة العنوان إلى ١٩٣٥ وتدرجه قائمة الفراتي بين مطبوعاته.",
+      "next": "اطلب صفحة عنوان الطبعة الأولى وقابلها بموضع القصّة في الديوان.",
+      "refs": [
+        "arabency-furati-sahir-first-publication-1935",
+        "aco-aub-nafahat-printed-and-forthcoming-list-1936",
+        "aco-furati-diwan-princeton-stories-contents"
+      ],
+      "works": [
+        "deir-furati-sahir-separate-and-collected-publication"
+      ],
+      "places": [
+        "deir"
+      ],
+      "period": "modern",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-book-fair-banatul-awaj-signing-announcement-next",
+      "title": "أيّ يوم شهد توقيع «بنات الأعوج الصافنات»؟",
+      "summary": "سمّى الإعلان يومين وجناحًا محدّدًا في المعرض.",
+      "next": "اطلب برنامج الختام أو خبرًا مؤرّخًا، ثمّ قارن بياناته بنسخة الكتاب.",
+      "refs": [
+        "furat-book-fair-banatul-awaj-signing-notice-2026",
+        "sana-deir-book-fair-third-day-audience-dec2026"
+      ],
+      "works": [
+        "deir-book-fair-banatul-awaj-signing-announcement"
+      ],
+      "places": [
+        "deir",
+        "furat-university-seat-place"
+      ],
+      "period": "recent",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-furat-book-exhibitions-1960-and-university-2026-next",
+      "title": "ما وثيقة معرض الكتاب الفراتي سنة ١٩٦٠؟",
+      "summary": "تورد التراجم سنة المعرض ومناسبته واسم من افتتحه.",
+      "next": "ابحث عن دعوة أو خبر معاصر يثبت الموعد والمقرّ وقائمة العارضين.",
+      "refs": [
+        "oocities-ayyash-furat-book-exhibition-april-1960",
+        "arabency-ayyash-exhibition-dates",
+        "sana-cultural-calendar-university-book-fair-dec20-2026",
+        "sana-university-vice-president-first-fair-scope-2026"
+      ],
+      "works": [
+        "deir-furat-book-exhibitions-1960-and-university-2026"
+      ],
+      "places": [
+        "deir",
+        "furat-university-seat-place"
+      ],
+      "period": "recent",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-ayyash-publishing-house-press-purchase-and-sale-next",
+      "title": "كيف وُصفت دار الفرات ومطبعتها في الأوراق المعاصرة؟",
+      "summary": "تورد السيرة مشروع الدار واقتناء آلة الطبع وبيعها.",
+      "next": "اطلب سجلّ ترخيص أو عقدًا يعيّن تاريخ الملكيّة، وقابله بسطر مطبعة الفرات في النسخ.",
+      "refs": [
+        "almarifa-646-ayyash-press-and-publishing-house-2017",
+        "arab-ency-abd-al-qadir-ayyash"
+      ],
+      "works": [
+        "deir-ayyash-publishing-house-press-purchase-and-sale"
+      ],
+      "places": [
+        "deir"
+      ],
+      "period": "modern",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-ayyash-library-holdings-and-national-library-transfer-next",
+      "title": "هل بقي كشف للمجموعة التي انتقلت إلى دمشق؟",
+      "summary": "تذكر الرواية نقل مكتبة العيّاش إلى المكتبة الوطنيّة.",
+      "next": "ابحث عن محضر التسليم وعن قيود تَعزو النسخ المفردة إلى المجموعة.",
+      "refs": [
+        "almarifa-646-ayyash-cultural-house-books-2017",
+        "folkculture-ayyash-library-transfer-to-damascus"
+      ],
+      "works": [
+        "deir-ayyash-library-holdings-and-national-library-transfer"
+      ],
+      "places": [
+        "deir",
+        "damascus-city"
+      ],
+      "period": "modern",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-ayyash-jordan-university-copy-request-and-mustansiriya-entry-next",
+      "title": "هل وصلت الكتب المطلوبة إلى الجامعة الأردنيّة؟",
+      "summary": "يختلف قيد طلب الكتب عن قيد النسخة الجامعيّة المتاحة للفحص.",
+      "next": "قابل مراسلة الطلب بسجل كتب الجامعة الأردنيّة، ووثّق قيد المستنصريّة مستقلًّا.",
+      "refs": [
+        "awu-ayyash-books-request-jordan-university-2025",
+        "mustansiriya-ayyash-ana-wa-al-furat"
+      ],
+      "works": [
+        "deir-ayyash-jordan-university-copy-request-and-mustansiriya-entry"
+      ],
+      "places": [
+        "deir"
+      ],
+      "period": "modern",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-dar-saib-tamim-imprints-and-farashat-dating-next",
+      "title": "ما سنة طبعة «فراشات للصيف الدائم»؟",
+      "summary": "يظهر للكتاب تأريخان في القوائم.",
+      "next": "اطلب غلاف كلّ نسخة وورقة عنوانها لتمييز اختلاف الطبعة من اختلاف الفهرسة.",
+      "refs": [
+        "awu-tamim-saib-dar-saib-imprints-2021",
+        "furat-tamim-saib-print-dates-2025"
+      ],
+      "works": [
+        "deir-dar-saib-tamim-imprints-and-farashat-dating"
+      ],
+      "places": [
+        "deir"
+      ],
+      "period": "modern",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-tamim-saib-oedipus-festival-and-book-imprint-next",
+      "title": "أين تُحفظ ورقة نتيجة جائزة النصّ المسرحيّ؟",
+      "summary": "تورد الترجمة تاريخ جائزة وآخر للكتاب المطبوع.",
+      "next": "قابل سجلّ المهرجان بصفحة عنوان الكتاب وصحيفة صدوره.",
+      "refs": [
+        "furat-tamim-saib-print-dates-2025",
+        "awu-tamim-saib-oedipus-and-furat-stage-history"
+      ],
+      "works": [
+        "deir-tamim-saib-oedipus-festival-and-book-imprint"
+      ],
+      "places": [
+        "deir",
+        "aleppo-city"
+      ],
+      "period": "modern",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-nafahat-1936-title-and-aub-gift-inscription-next",
+      "title": "ما القيد المقابل لرقم نسخة «النفحات» ٦٧٣٦٥؟",
+      "summary": "تحمل النسخة سطر طبع وإشارة هديّة ورقمًا داخليًّا.",
+      "next": "اطلب سجلّ الإضافات للمكتبة العامّة وقابل حقوله بالعلامات الظاهرة في النسخة.",
+      "refs": [
+        "aco-aub-nafahat-title-imprint-copy-67365",
+        "aco-furati-nafahat-deir-1936",
+        "aco-aub-nafahat-general-library-endpaper"
+      ],
+      "works": [
+        "deir-nafahat-1936-title-and-aub-gift-inscription"
+      ],
+      "places": [
+        "deir"
+      ],
+      "period": "modern",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-furati-nafahat-end-list-printed-and-forthcoming-1936-next",
+      "title": "هل ظهرت طبعة مستقلّة لكلّ عنوان أعلن الفراتي أنّه قيد الطبع؟",
+      "summary": "تحفظ «النفحات» قائمة بالأعمال المطبوعة وعنوانين قيد الطبع.",
+      "next": "اطلب صفحات العنوان والبيانات الببليوغرافيّة لكلّ عمل بالاسم الذي أثبته المؤلّف.",
+      "refs": [
+        "aco-aub-nafahat-printed-and-forthcoming-list-1936",
+        "aco-furati-diwan-princeton-back-cover-part-two"
+      ],
+      "works": [
+        "deir-furati-nafahat-end-list-printed-and-forthcoming-1936"
+      ],
+      "places": [
+        "deir"
+      ],
+      "period": "modern",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-al-furat-shared-newspaper-title-deir-aleppo-next",
+      "title": "ما أقدم ترويسة باقية لـ«الفرات» الديريّة؟",
+      "summary": "تَرِد تسميات متشابهة في دير الزور وحلب.",
+      "next": "ابحث عن ترويسة تذكر المدينة والسنة ورقم العدد واسم المسؤول عنه.",
+      "refs": [
+        "syrmh-deir-retrospective-press-calendar-2018",
+        "alquds-deir-jarrrah-club-furat-1942-retrospective",
+        "hindawi-tarrazi-aleppo-al-furat-two-serials",
+        "aco-furat-al-yawm-title-page-1950"
+      ],
+      "works": [
+        "deir-al-furat-shared-newspaper-title-deir-aleppo"
+      ],
+      "places": [
+        "deir"
+      ],
+      "period": "modern",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-shawhan-tribes-dictionary-first-edition-and-holdings-next",
+      "title": "هل تصف فهارس المعجم النسخة الأولى نفسها؟",
+      "summary": "تتيح أرقام الفهرسة مقارنة موضع الحفظ ووصف الطبعة.",
+      "next": "قابل صفحات العنوان والترقيم في النسختين بأرقام الحفظ.",
+      "refs": [
+        "cinii-shawhan-euphrates-tribes-dictionary-1985",
+        "alkafeel-shawhan-euphrates-tribes-holding"
+      ],
+      "works": [
+        "deir-shawhan-tribes-dictionary-first-edition-and-holdings"
+      ],
+      "places": [
+        "deir"
+      ],
+      "period": "modern",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-shawhan-history-1989-two-publication-place-records-next",
+      "title": "ما المدينة التي تحملها طبعة «تاريخ دير الزور»؟",
+      "summary": "تتباين إحالتان إلى طبعة ١٩٨٩.",
+      "next": "اطلب ورقة العنوان وخاتمة الطبع، وسجّل الناشر والمطبعة كلًّا في موضعه.",
+      "refs": [
+        "iicss-shawhan-deir-history-imprint-1989",
+        "baba-library-shawhan-deir-history-imprint-1989"
+      ],
+      "works": [
+        "deir-shawhan-history-1989-two-publication-place-records"
+      ],
+      "places": [
+        "deir",
+        "damascus-city"
+      ],
+      "period": "modern",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-shawhan-fadil-and-ataba-collecting-credits-next",
+      "title": "كيف سُمّي عمل شوحان في الديوان وفهرس العتابا؟",
+      "summary": "تفصل الفهارس بين أدوار أصحاب النصوص وجامعيها.",
+      "next": "راجع صيغة كلّ دور على ورقة العنوان وفي المقدّمة.",
+      "refs": [
+        "cinii-shawhan-abdallah-fadil-poems-1977",
+        "cinii-shawhan-furat-ataba-works-index"
+      ],
+      "works": [
+        "deir-shawhan-fadil-and-ataba-collecting-credits"
+      ],
+      "places": [
+        "deir"
+      ],
+      "period": "modern",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-ruwayli-story-collection-local-presses-1982-1992-next",
+      "title": "أين صور صفحات عنوان مجموعتي الرويلي؟",
+      "summary": "تسمّي قائمة المؤلّف مطابع مرتبطة بالمجموعتين.",
+      "next": "قابل الترجمة بنسختين تظهران طبعة كلّ كتاب وسطر المطبعة.",
+      "refs": [
+        "awu-ruwayli-deir-press-imprints-1982-1992"
+      ],
+      "works": [
+        "deir-ruwayli-story-collection-local-presses-1982-1992"
+      ],
+      "places": [
+        "deir"
+      ],
+      "period": "modern",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-book-fair-authors-display-and-edition-identification-2026-next",
+      "title": "أيّ طبعات عُرضت في ركن اتّحاد الكتّاب؟",
+      "summary": "يثبت التقرير حضور الركن وعناوين من المعروضات.",
+      "next": "اطلب قائمة المعروضات مع صور صفحة الناشر وبيانات الطبعات.",
+      "refs": [
+        "awu-deir-book-fair-writers-display-dec2026"
+      ],
+      "works": [
+        "deir-book-fair-authors-display-and-edition-identification-2026"
+      ],
+      "places": [
+        "deir",
+        "furat-university-seat-place"
+      ],
+      "period": "recent",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-tabni-salloum-private-library-recovery-next",
+      "title": "كم نسخةً استعيدت من مكتبة التبني؟",
+      "summary": "يخصّ تقدير الألفين حجم المجموعة وتخصّ تقديرات أخرى حالة الكتب.",
+      "next": "قابِل الأخبار بقائمة فرز مؤرّخة يعطي صاحب المجموعة الإذن بإتاحتها.",
+      "refs": [
+        "alpheratz-tabni-salloum-library-return-2025",
+        "ajm-tabni-salloum-library-count-july2025"
+      ],
+      "works": [
+        "deir-tabni-salloum-private-library-recovery"
+      ],
+      "places": [
+        "tabni-town",
+        "deir",
+        "damascus-city"
+      ],
+      "period": "recent",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-shawhan-rawd-al-bassam-first-edition-next",
+      "title": "أيّ مدينة تُثبتها ورقة عنوان «الروض البسّام»؟",
+      "summary": "تتفق الإحالات على المحقّق والسنة وتتباين في المدينة.",
+      "next": "قابل نسخة الطبعة الأولى بموضعي النشر والطبع في بياناتها.",
+      "refs": [
+        "cinii-shawhan-rawd-first-edition-1993",
+        "samt-rawd-shawhan-damascus-imprint",
+        "maarif-rawd-shawhan-deir-imprint"
+      ],
+      "works": [
+        "deir-shawhan-rawd-al-bassam-first-edition"
+      ],
+      "places": [
+        "deir",
+        "damascus-city"
+      ],
+      "period": "modern",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-shawhan-calligraphy-print-and-digital-record-next",
+      "title": "هل يعرض القيد الرقمي صفحات الطبعة الأولى؟",
+      "summary": "يتوافق القيد والوصف في عدد الصفحات وبنية الأبواب.",
+      "next": "قابل صورة بيانات النشر بالبطاقة الرقمية وسجلّ الاتحاد.",
+      "refs": [
+        "patrimoine-shawhan-calligraphy-publication-2001",
+        "awu-shawhan-calligraphy-works-bibliography",
+        "quranonline-shawhan-calligraphy-digital-entry-2022"
+      ],
+      "works": [
+        "deir-shawhan-calligraphy-print-and-digital-record"
+      ],
+      "places": [
+        "deir"
+      ],
+      "period": "recent",
+      "status": "مفتوح"
+    },
+    {
+      "id": "shaafa-cultural-station-reopening-and-library-launch-2026-next",
+      "title": "متى بدأ سجلّ الإعارة في مكتبة الشعفة؟",
+      "summary": "تثبت الأخبار إعادة التفعيل والافتتاح ونشاطًا لاحقًا.",
+      "next": "اطلب أوّل قيد متاح للإعارة أو كشفًا إجماليًّا مؤرّخًا لخدمات المكتبة.",
+      "refs": [
+        "furat-shaafa-cultural-station-reopening-sequence-oct2026",
+        "furat-shaafa-library-opening-catalogue-aug2026",
+        "furat-shaafa-reading-habit-lecture-oct2026"
+      ],
+      "works": [
+        "shaafa-cultural-station-reopening-and-library-launch-2026"
+      ],
+      "places": [
+        "shaafa-cultural-station-place"
+      ],
+      "period": "recent",
+      "status": "مفتوح"
+    },
+    {
+      "id": "shaafa-library-collection-local-and-diaspora-2026-next",
+      "title": "كيف يُوزّع رصيد مكتبة الشعفة على الدفعات؟",
+      "summary": "تتضمن الأخبار تقديرات للرصيد ولمجموعتين من مقتنياته.",
+      "next": "قابل سجلّ الإضافات بكشوف الاستلام لتعيين الكتب والكتيّبات والعناوين.",
+      "refs": [
+        "furat-shaafa-cultural-library-nazzal-july2026",
+        "furat-shaafa-cultural-station-reopening-sequence-oct2026"
+      ],
+      "works": [
+        "shaafa-library-collection-local-and-diaspora-2026"
+      ],
+      "places": [
+        "shaafa-cultural-station-place"
+      ],
+      "period": "recent",
+      "status": "مفتوح"
+    },
+    {
+      "id": "kasra-cultural-centre-book-collection-sept2024-next",
+      "title": "ما الذي حدث بعد جمع كتب الكسرة؟",
+      "summary": "يَخصّ رقم ٣٥٣ فعاليّة محدّدة سنة ٢٠٢٤.",
+      "next": "اطلب كشف التسليم لتعيين ما أُدخل في رصيد المكتبة.",
+      "refs": [
+        "northpulse-kasra-cultural-centre-books-sept2024"
+      ],
+      "works": [
+        "kasra-cultural-centre-book-collection-sept2024"
+      ],
+      "places": [
+        "al-kasra-nahiya-deir"
+      ],
+      "period": "recent",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-child-library-planned-first-stock-july-mou-2026-next",
+      "title": "هل استُلِمت كامل الدفعة المذكورة في مذكّرة مكتبة الطفل؟",
+      "summary": "ترد الألفان في الاتفاق ويصف خبر آب افتتاح المكتبة.",
+      "next": "قابل بند تزويد المكتبة بمحضر الاستلام وفهرس الافتتاح.",
+      "refs": [
+        "furat-deir-child-library-mou-karma-steps-jul2026",
+        "sana-child-library-deir-august-2026"
+      ],
+      "works": [
+        "deir-child-library-planned-first-stock-july-mou-2026"
+      ],
+      "places": [
+        "deir"
+      ],
+      "period": "recent",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-tamim-saib-first-contest-planned-text-publication-2025-next",
+      "title": "أين أُتيح كلّ نصّ من نصوص مسابقة تميم صائب الأولى؟",
+      "summary": "تحدّد الأخبار نتائج المسابقة وقناة نشر الأعمال ووقت التكريم.",
+      "next": "اطلب روابط النصوص المؤرّخة أو فهرس نشر صادرًا عن فرع الاتحاد.",
+      "refs": [
+        "sana-deir-tamim-saib-contest-publication-plan-nov2025",
+        "sana-deir-tamim-saib-contest-award-followup-nov2025"
+      ],
+      "works": [
+        "deir-tamim-saib-first-contest-planned-text-publication-2025"
+      ],
+      "places": [
+        "deir"
       ],
       "period": "recent",
       "status": "مفتوح"
@@ -30742,7 +31697,8 @@
       "related": [
         "deir-cultural-house-1944",
         "deir-clark-market-and-serail-postcards",
-        "ayyash-home-museum-and-deir-museums"
+        "ayyash-home-museum-and-deir-museums",
+        "deir-furat-book-exhibitions-1960-and-university-2026"
       ],
       "sections": [
         {
@@ -32424,7 +33380,9 @@
       "related": [
         "deir-furat-university-regional-colleges-2025",
         "deir-child-library-and-reading-programme-2026",
-        "deir-book-fair-first-three-days-visitor-count-2026"
+        "deir-book-fair-first-three-days-visitor-count-2026",
+        "deir-book-fair-banatul-awaj-signing-announcement",
+        "deir-furat-book-exhibitions-1960-and-university-2026"
       ],
       "sections": [
         {
@@ -33674,7 +34632,9 @@
         "deir-furati-name-in-print-and-biography",
         "deir-saib-al-jawl-newspaper-issue-records",
         "deir-furati-diwan-second-edition-two-holdings",
-        "deir-furati-diwan-part-two-announcement-and-contents"
+        "deir-furati-diwan-part-two-announcement-and-contents",
+        "deir-furati-nafahat-end-list-printed-and-forthcoming-1936",
+        "deir-furati-sahir-separate-and-collected-publication"
       ],
       "sections": [
         {
@@ -60760,6 +61720,1273 @@
         "al-jalaa-nahiya"
       ],
       "question": "deir-cultural-centres-station-and-centre-gazette-2019-next"
+    },
+    {
+      "id": "deir-ruwayli-cultural-history-parts-and-set-record",
+      "title": "أجزاء «الحركة الثقافيّة» للرويلي بين دار صائب ودار التكوين",
+      "summary": "تعطي قائمة أجزاء الرويلي تواريخ منفصلة في دير الزور ودمشق، فيما يصف قيد جامع ثلاثة مجلّدات ببيان نشر واحد.",
+      "scope": "قائمة المؤلّفات وجداول وصف مجموعة «الحركة الثقافيّة في محافظة دير الزور خلال القرن العشرين».",
+      "related": [
+        "deir-ruwayli-story-collection-local-presses-1982-1992",
+        "deir-book-fair-authors-display-and-edition-identification-2026",
+        "deir-furati-printed-poetry-1931-1959"
+      ],
+      "sections": [
+        {
+          "id": "first-part",
+          "title": "دار صائب في قيد الجزء الأوّل",
+          "text": "تضع قائمتا «ورق» واتحاد الكتاب العرب الجزء الأوّل لدى دار صائب بدير الزور سنة ٢٠٠٣. هذا الوصف مفتاح للبحث عن صفحة عنوان الجزء وبيان الطبعة. وتُعيَّن درجة استقلال القائمتين بعد معرفة مصدر قائمة الاتّحاد.",
+          "grade": "single",
+          "refs": [
+            "waraq-ruwayli-cultural-history-parts-2021",
+            "awu-ruwayli-deir-press-imprints-1982-1992"
+          ]
+        },
+        {
+          "id": "two-parts",
+          "title": "من الواحد إلى ثلاثة",
+          "text": "تضع القائمتان الجزء الثاني لدى دار التكوين بدمشق عام ٢٠٠٥ والثالث عام ٢٠٠٧. لهذا يحتاج القارئ الذي يريد توثيق صفحة من أحدهما إلى رقم الجزء وموضعه في نسخة محدّدة.",
+          "grade": "single",
+          "refs": [
+            "waraq-ruwayli-cultural-history-parts-2021",
+            "awu-ruwayli-deir-press-imprints-1982-1992"
+          ]
+        },
+        {
+          "id": "set-date",
+          "title": "سنة واحدة في وصف المجلّدات الثلاثة",
+          "text": "يعرض الوصف الجامع ثلاثة مجلّدات تحت اسم دار التكوين وسنة ٢٠٠٦. تُطلب صفحات العنوان لمعرفة هل الوصف لقيد تجميعيّ، أم لطبعة تقع في تاريخ مختلف عن سنوات صدور الأجزاء منفردةً كما روتها القائمتان.",
+          "grade": "unresolved",
+          "refs": [
+            "waraq-ruwayli-cultural-history-parts-2021",
+            "neelwafurat-ruwayli-cultural-history-set-record"
+          ]
+        }
+      ],
+      "axis": "modern",
+      "period": "modern",
+      "topic": "المؤلّفات متعدّدة الأجزاء وقيود فهرستها",
+      "focus": "مقابلة تواريخ النشر المنسوبة إلى الأجزاء بالوصف الجامع للمجلّدات",
+      "batch": 16,
+      "edition": 37,
+      "places": [
+        "deir"
+      ],
+      "question": "deir-ruwayli-cultural-history-parts-and-set-record-next"
+    },
+    {
+      "id": "deir-furati-sahir-separate-and-collected-publication",
+      "title": "«الساحر» للفراتي من الإصدار المستقلّ إلى فهرس القصص",
+      "summary": "تتبع ثلاث إشارات مطبوعة إلى عنوان «الساحر»، من ترجمة تؤرّخ ظهوره إلى قائمة الفراتي وفهرس قصصه.",
+      "scope": "الإصدار والفهرسة، مع متابعة الموضع الذي عاد فيه العنوان إلى الديوان.",
+      "related": [
+        "deir-furati-printed-poetry-1931-1959",
+        "deir-furati-nafahat-end-list-printed-and-forthcoming-1936"
+      ],
+      "sections": [
+        {
+          "id": "date",
+          "title": "أقدم تأريخ في الترجمة",
+          "text": "تدرج ترجمة الفراتي في الموسوعة العربية «الساحر» في سنة ١٩٣٥. ويعين هذا التاريخ على طلب النسخة الأولى من العمل، مع إبقاء بيانات مطبعتها وصفحاتها معلّقة حتى تظهر صفحة عنوانها أو خاتمة طبعها.",
+          "grade": "single",
+          "refs": [
+            "arabency-furati-sahir-first-publication-1935"
+          ]
+        },
+        {
+          "id": "list",
+          "title": "كيف وصفه الفراتي؟",
+          "text": "تضع القائمة التي أُلحقَت بكتاب «النفحات» سنة ١٩٣٦ «الساحر» بين الأعمال المطبوعة، وتسميه قصة شعريّة رمزيّة. ويثبت ورود العنوان في هذه الخانة أن الفراتي قدّمه آنذاك بوصفه أثرًا صدر بالفعل.",
+          "grade": "original",
+          "refs": [
+            "aco-aub-nafahat-printed-and-forthcoming-list-1936"
+          ]
+        },
+        {
+          "id": "contents",
+          "title": "موضع العنوان في الديوان",
+          "text": "في فهرس «أروع القصص» من نسخة الديوان المحفوظة في برينستون يظهر «الساحر» بإحالة إلى الصفحة ٢٤٨. ويصل هذا الموضع بين عنوان ظهر مستقلًّا في قائمة الفراتي وعنوان أعاده الديوان إلى سياق القصص. وتتيح الصفحة المحال إليها بدء مقابلة النسختين حين تظهر الطبعة الأولى.",
+          "grade": "original",
+          "refs": [
+            "aco-furati-diwan-princeton-stories-contents",
+            "aco-aub-nafahat-printed-and-forthcoming-list-1936"
+          ]
+        }
+      ],
+      "axis": "institutions",
+      "period": "modern",
+      "topic": "تاريخ الطبعات",
+      "focus": "ظهور عنوان أدبي ضمن أكثر من مطبوع",
+      "batch": 16,
+      "edition": 37,
+      "places": [
+        "deir"
+      ],
+      "question": "deir-furati-sahir-separate-and-collected-publication-next"
+    },
+    {
+      "id": "deir-book-fair-banatul-awaj-signing-announcement",
+      "title": "إعلان توقيع «بنات الأعوج الصافنات» في جناح دار غرناطة",
+      "summary": "خبر معاصر يسمّي المؤلّف ويحدّد يومَي التوقيع وموقع الجناح، ويتيح تعقّب أثر اللقاء بعد المعرض.",
+      "scope": "إعلان التوقيع في ختام معرض جامعة الفرات في كانون الأول ٢٠٢٦.",
+      "related": [
+        "deir-book-fair-faculty-of-arts-december-2026"
+      ],
+      "sections": [
+        {
+          "id": "title",
+          "title": "عنوان الكتاب واسم صاحبه",
+          "text": "نشرت صحيفة الفرات إعلانًا يسمّي «بنات الأعوج الصافنات» كتابًا لخليل جبير الجراح العقيدي. يضبط الخبر كتابة الاسم والعنوان في برنامج المعرض، وتبقى بيانات نشر الكتاب وعدد صفحاته مرتبطة بالعثور على نسخة منه أو سجلّه لدى الناشر.",
+          "grade": "original",
+          "refs": [
+            "furat-book-fair-banatul-awaj-signing-notice-2026"
+          ]
+        },
+        {
+          "id": "venue",
+          "title": "جهة التنظيم وموعد الجناح",
+          "text": "يسند الخبر تنظيم التوقيع إلى دار غرناطة للنشر والتوزيع، ويعيّن الجناح رقم ١ في كلية الآداب بجامعة الفرات يومَي السبت والأحد ٢٦ و٢٧ كانون الأول. وتذكر تغطية اليوم الثالث مشاركة الدار في المعرض. هكذا يمكن إدراج اسمها في حقل تنظيم اللقاء وأجنحة المعرض.",
+          "grade": "corroborated",
+          "refs": [
+            "furat-book-fair-banatul-awaj-signing-notice-2026",
+            "sana-deir-book-fair-third-day-audience-dec2026"
+          ]
+        },
+        {
+          "id": "record",
+          "title": "كيف يُستكمل سجلّ اللقاء؟",
+          "text": "يصف الإعلان موعدَي التوقيع المقرّرين حتّى ختام المعرض. ويمكن أن يحسم خبر ختامي أو برنامج مؤشّر بالتنفيذ أو نسخة مؤرّخة تحمل توقيعًا أيّ الموعدين أُقيم. وتصلح ورقة عنوان الكتاب والتحرير المطبوع في ظهرها لتوثيق الطبعة على نحو مستقلّ عن انعقاد اللقاء.",
+          "grade": "unresolved",
+          "refs": [
+            "furat-book-fair-banatul-awaj-signing-notice-2026"
+          ]
+        }
+      ],
+      "axis": "institutions",
+      "period": "recent",
+      "topic": "المعارض والتوقيع",
+      "focus": "خبر مدوّن عن كتاب ومؤلّفه",
+      "batch": 16,
+      "edition": 37,
+      "places": [
+        "deir",
+        "furat-university-seat-place"
+      ],
+      "question": "deir-book-fair-banatul-awaj-signing-announcement-next"
+    },
+    {
+      "id": "deir-furat-book-exhibitions-1960-and-university-2026",
+      "title": "معرض الكتاب الفراتي سنة ١٩٦٠ ومعرض جامعة الفرات سنة ٢٠٢٦",
+      "summary": "قيدان يعيدان لكلّ معرض اسمَه وسياقه، من مناسبة نيسان في عهد عبد القادر عيّاش إلى افتتاح معرض جامعة الفرات.",
+      "scope": "الإشارات التاريخيّة إلى المعرضين ومجال وصف معرض سنة ٢٠٢٦ بالأوّل.",
+      "related": [
+        "deir-ayyash-photo-exhibition-chronology",
+        "deir-book-fair-faculty-of-arts-december-2026"
+      ],
+      "sections": [
+        {
+          "id": "occasion",
+          "title": "المعرض الفراتي في مناسبة نيسان",
+          "text": "تضع ترجمة عبد القادر عيّاش معرض الكتاب الفراتي في سنة ١٩٦٠، وتذكر أنّه أقيم في مناسبة السابع عشر من نيسان وافتتحه المحافظ عدنان عثمان. وتدرج الموسوعة العربية فعاليّة الكتب ضمن سلسلة معارض عيّاش. ويمكن لبطاقة دعوة أو خبر معاصر أن يثبت يوم الافتتاح ومقرّه.",
+          "grade": "corroborated",
+          "refs": [
+            "oocities-ayyash-furat-book-exhibition-april-1960",
+            "arabency-ayyash-exhibition-dates"
+          ]
+        },
+        {
+          "id": "scope",
+          "title": "موضع الأوّليّة في تصريح الجامعة",
+          "text": "أدرجت مفكّرة سانا يوم ٢٠ كانون الأول ٢٠٢٦ موعد افتتاح المعرض في كلية الآداب والعلوم الإنسانيّة. وفي تغطية حفل الافتتاح، حدّد نائب رئيس جامعة الفرات علي امرير الأوّليّة بإقامة معرض كتاب في الجامعة. وتضبط عبارته حقل ترتيب المعرض في سجلّ الفعاليّات الجامعيّة.",
+          "grade": "original",
+          "refs": [
+            "sana-cultural-calendar-university-book-fair-dec20-2026",
+            "sana-university-vice-president-first-fair-scope-2026"
+          ]
+        },
+        {
+          "id": "index",
+          "title": "قيدان في فهرس معارض المدينة",
+          "text": "يضمّ الفهرس قيدًا لـ«معرض الكتاب الفراتي» سنة ١٩٦٠ وقيدًا لمعرض جامعة الفرات سنة ٢٠٢٦. ويُبحث لكلّ واحد عنهما عن برنامج وأسماء عارضين ووثيقة افتتاح، مع حفظ صيغته كما وردت في شهادة زمانه. ويُبنى تسلسل معارض المدينة من الشواهد التي تظهر بين القيدين.",
+          "grade": "unresolved",
+          "refs": [
+            "oocities-ayyash-furat-book-exhibition-april-1960",
+            "sana-university-vice-president-first-fair-scope-2026"
+          ]
+        }
+      ],
+      "axis": "institutions",
+      "period": "recent",
+      "topic": "تاريخ المعارض",
+      "focus": "اسم الحدث ونطاق ترتيب المعارض",
+      "batch": 16,
+      "edition": 37,
+      "places": [
+        "deir",
+        "furat-university-seat-place"
+      ],
+      "question": "deir-furat-book-exhibitions-1960-and-university-2026-next"
+    },
+    {
+      "id": "deir-ayyash-publishing-house-press-purchase-and-sale",
+      "title": "شراء مطبعة عبد القادر عيّاش ومشروع دار الفرات للنشر",
+      "summary": "تذكر ترجمتان شراء المطبعة سنة ١٩٤٧، وتصف إحداهما استعمالها المقصود وبيعها بعد قرار إغلاق المجلة.",
+      "scope": "دار الفرات للنشر ومطبعة عبد القادر عيّاش في ترجمته الموسوعيّة ومقال عيسى فتّوح.",
+      "related": [
+        "ayyash-voice-of-euphrates-chronology",
+        "deir-furat-al-yawm-imprint-and-princeton-copy-1950"
+      ],
+      "sections": [
+        {
+          "id": "purchase",
+          "title": "شراء المطبعة سنة ١٩٤٧",
+          "text": "تذكر ترجمة عيّاش في الموسوعة العربيّة أنّه اشترى مطبعة عام ١٩٤٧، وتورد اسم «دار الفرات للنشر». ويذكر فتّوح التاريخ نفسه ويصف الغرض من الشراء بطبع المجلّة والمنشورات المتعلّقة بالفرات. تربط الترجمتان المشروع بوسيلة الطبع ومتنه المقترح.",
+          "grade": "corroborated",
+          "refs": [
+            "almarifa-646-ayyash-press-and-publishing-house-2017",
+            "arab-ency-abd-al-qadir-ayyash"
+          ]
+        },
+        {
+          "id": "sale",
+          "title": "بيع المطبعة في رواية فتّوح",
+          "text": "يربط فتّوح بيع المطبعة بتوقّف مشروع الدار عقب قرار إغلاق المجلّة، ويذكر ١٩٤٨ في سياق القرار. يبقى تاريخ البيع قائمًا على الرواية إلى أن يظهر عقد أو سجلّ انتقال ملكيّة يعيّن يومه ومشتري المطبعة.",
+          "grade": "single",
+          "refs": [
+            "almarifa-646-ayyash-press-and-publishing-house-2017"
+          ]
+        },
+        {
+          "id": "imprint",
+          "title": "من اسم الدار إلى أثر مطبوع",
+          "text": "يمكن لصفحة عنوان كتاب أو إعلان في عدد من «صوت الفرات» أن يعيّن عمل الدار الفعليّ، كما يمكن لسجلّ المطبعة أن يضبط صلتها باسمها. يظلّ شراء الآلة والإعلان عن مشروع الدار وتحقيق كلّ إصدار وقائع تحتاج إلى قيودها الخاصّة.",
+          "grade": "unresolved",
+          "refs": [
+            "almarifa-646-ayyash-press-and-publishing-house-2017"
+          ]
+        }
+      ],
+      "axis": "modern",
+      "period": "modern",
+      "topic": "نشأة دور النشر المحليّة وأدوات الطبع",
+      "focus": "تمييز شراء المطبعة عن إصدار الدار والبحث عن وثيقة التوقّف",
+      "batch": 16,
+      "edition": 37,
+      "places": [
+        "deir"
+      ],
+      "question": "deir-ayyash-publishing-house-press-purchase-and-sale-next"
+    },
+    {
+      "id": "deir-ayyash-library-holdings-and-national-library-transfer",
+      "title": "كتب عبد القادر عيّاش بين مكتبة النادي ورواية نقل مكتبته إلى دمشق",
+      "summary": "يذكر فتّوح كتبًا أهدى عيّاش إلى البيت الثقافيّ، وتسمّي حاشية المختارات جهة تسلّم مكتبته الخاصّة بعد وفاته.",
+      "scope": "الشهادات على مجموعة البيت الثقافيّ ومكتبة عيّاش الخاصّة مع تعيين وجهة كلّ رواية.",
+      "related": [
+        "ayyash-home-museum-and-deir-museums",
+        "ayyash-folklore-anthology-2007"
+      ],
+      "sections": [
+        {
+          "id": "club-books",
+          "title": "كتب في نادي البيت الثقافيّ",
+          "text": "ينسب عيسى فتّوح إلى عيّاش إهداء كتب لمكتبة نادي البيت الثقافيّ، ويصفها بالآلاف في سياق تأسيس النادي في الأربعينيات. يثبت ذكر المجموعة ووظيفتها في النادي موضوعًا للبحث، وتظلّ الكميّة وصفًا تقريبيًّا في الترجمة.",
+          "grade": "single",
+          "refs": [
+            "almarifa-646-ayyash-cultural-house-books-2017"
+          ]
+        },
+        {
+          "id": "national-library",
+          "title": "جهة مكتبته الخاصّة",
+          "text": "تذكر الحاشية الثالثة في مقالة مختارات التراث الشعبيّ أنّ ورثة عيّاش قدّموا مكتبته إلى مكتبة الأسد الوطنيّة في دمشق. وتذكر الحاشية نفسها تسلّم البلدية مقتنيات متحف البيت. في كلّ حالة تصف الإفادة نوع مجموعة وجهة استلام مختلفة.",
+          "grade": "single",
+          "refs": [
+            "folkculture-ayyash-library-transfer-to-damascus"
+          ]
+        },
+        {
+          "id": "copy-provenance",
+          "title": "قيد مستقلّ لكلّ نسخة",
+          "text": "يفيد جرد مكتبة النادي ومحضر الهبة اللاحقة في تعيين ما إذا بقيت علامات تملّك على الكتب. ويمكن أن يبيّن سجلّ دخول المكتبة الوطنيّة أسماء العناوين وموعد ورودها، قبل جمع أيّ من القائمتين في مجموعة واحدة.",
+          "grade": "unresolved",
+          "refs": [
+            "almarifa-646-ayyash-cultural-house-books-2017",
+            "folkculture-ayyash-library-transfer-to-damascus"
+          ]
+        }
+      ],
+      "axis": "institutions",
+      "period": "modern",
+      "topic": "انتقال مجموعات الكتب وقيود الاقتناء",
+      "focus": "تمييز كتب النادي من كتب المكتبة الخاصّة وتعيين شاهد انتقال كلّ مجموعة",
+      "batch": 16,
+      "edition": 37,
+      "places": [
+        "deir",
+        "damascus-city"
+      ],
+      "question": "deir-ayyash-library-holdings-and-national-library-transfer-next"
+    },
+    {
+      "id": "deir-ayyash-jordan-university-copy-request-and-mustansiriya-entry",
+      "title": "طلب مؤلّفات العيّاش للجامعة الأردنيّة وقيد «أنا والفرات» في المستنصريّة",
+      "summary": "يصوّر طلب منسوب إلى رئيس الجامعة الأردنيّة طريقًا محتملًا لانتقال الكتب، بينما يعيّن فهرس المستنصريّة نسخةً محدّدة بقيدها.",
+      "scope": "تداول مؤلّفات عيّاش بين الباحثين والمكتبات الجامعيّة كما ترويه مقالة الاتحاد وتثبته الفهرسة.",
+      "related": [
+        "ayyash-ana-wa-al-furat-catalogue",
+        "deir-ayyash-library-holdings-and-national-library-transfer"
+      ],
+      "sections": [
+        {
+          "id": "request",
+          "title": "نسختان للجامعة في طلب منسوب",
+          "text": "تنسب مقالة عن عيّاش إلى ناصر الدين الأسد، بصفته رئيس الجامعة الأردنيّة، طلب نسختين من كلّ كتاب. يعيّن النصّ الجهة والكمّيّة المطلوبة، ويظلّ تاريخ الرسالة وتسليم الكتب بحاجة إلى شاهد من أرشيف الجامعة أو المرسل.",
+          "grade": "single",
+          "refs": [
+            "awu-ayyash-books-request-jordan-university-2025"
+          ]
+        },
+        {
+          "id": "actual-copy",
+          "title": "قيد نسخة في المستنصريّة",
+          "text": "تفهرس الجامعة المستنصريّة كتاب «أنا والفرات» وتذكر ١٩٦٧ في قيد ٢٢١٩٨. يعيّن هذا الفهرس جهة تحفظ نسخة من عمل العيّاش. ويحتاج تحديد مسار دخولها إلى المكتبة إلى قيد إهداء أو سجلّ اقتناء.",
+          "grade": "original",
+          "refs": [
+            "mustansiriya-ayyash-ana-wa-al-furat"
+          ]
+        },
+        {
+          "id": "institutional-date",
+          "title": "استكمال سجلّ التوزيع",
+          "text": "يُطلب أصل الطلب في الجامعة الأردنيّة، ثم يراجع فهرس الهبات لديها بأسماء المؤلّف وعناوينه. وتُتابع نسخة بغداد من رقمها. يتيح ذلك تعيين طريق كلّ نسخة وتاريخ دخولها إن ظهر سجلّ مناسب.",
+          "grade": "unresolved",
+          "refs": [
+            "awu-ayyash-books-request-jordan-university-2025",
+            "mustansiriya-ayyash-ana-wa-al-furat"
+          ]
+        }
+      ],
+      "axis": "modern",
+      "period": "modern",
+      "topic": "توزيع المؤلّفات واقتناؤها في المكتبات الجامعيّة",
+      "focus": "تمييز طلب الكتاب من العثور على نسخة لها سجلّ حفظ محدّد",
+      "batch": 16,
+      "edition": 37,
+      "places": [
+        "deir"
+      ],
+      "question": "deir-ayyash-jordan-university-copy-request-and-mustansiriya-entry-next"
+    },
+    {
+      "id": "deir-dar-saib-tamim-imprints-and-farashat-dating",
+      "title": "طبعات دار صائب الديريّة وتاريخ «فراشات ملوّنة»",
+      "summary": "تعطي قائمة تميم صائب أربعة أمثلة لكتب الدار في الدير، وتختلف سنة إحدى المجموعات النثريّة بين الفهرسة والتغطية الصحفيّة.",
+      "scope": "ما نُسب إلى دار صائب في قائمة الاتحاد وترجمة الفرات بشأن أعوام ٢٠٠٠–٢٠٠٦.",
+      "related": [
+        "deir-ruwayli-cultural-history-parts-and-set-record",
+        "deir-ruwayli-story-collection-local-presses-1982-1992"
+      ],
+      "sections": [
+        {
+          "id": "imprints",
+          "title": "دار صائب على أربعة قيود",
+          "text": "تربط بطاقة الاتحاد «هذا حصاري» سنة ٢٠٠٠ و«ومضات» سنة ٢٠٠٣ بنشر دار صائب في دير الزور. وتضيف مسرحيّة «لا تفقأ عينيك يا أوديب» سنة ٢٠٠٤ ونصوص «فراشات ملوّنة» في ٢٠٠٦. بهذا يظهر تنوّع ما تنسبه القائمة إلى الدار.",
+          "grade": "single",
+          "refs": [
+            "awu-tamim-saib-dar-saib-imprints-2021"
+          ]
+        },
+        {
+          "id": "dating",
+          "title": "سنتان لـ«فراشات ملوّنة»",
+          "text": "تؤرّخ ترجمة الفرات «فراشات ملوّنة» بسنة ٢٠٠٥، وتضعها قائمة الاتّحاد سنة ٢٠٠٦. تُحفظ السنتان في خانة التحقيق، وتُطلب ورقة عنوان مطبوعة أو إفادة للناشر لتحديد ما إذا تعلّق القيدان بإصدار واحد أو بمرحلتين.",
+          "grade": "conflicting",
+          "refs": [
+            "awu-tamim-saib-dar-saib-imprints-2021",
+            "furat-tamim-saib-print-dates-2025"
+          ]
+        },
+        {
+          "id": "early-record",
+          "title": "السجلّ الذي يؤرّخ عمل الدار",
+          "text": "أقدم قيد باسم الدار في القائمة التي فُحصت يعود إلى ٢٠٠٠. ويحتاج تعيين افتتاحها وأسبقيّتها في المدينة إلى إجازة نشر أو قيد تجاريّ وقائمة مبكّرة من مطبوعاتها. يظلّ اسم المطبعة حقلاً مستقلًّا عن الناشر.",
+          "grade": "unresolved",
+          "refs": [
+            "awu-tamim-saib-dar-saib-imprints-2021",
+            "furat-tamim-saib-print-dates-2025"
+          ]
+        }
+      ],
+      "axis": "modern",
+      "period": "modern",
+      "topic": "دور النشر في دير الزور وتواريخ مؤلّفاتها",
+      "focus": "ضبط الناشر والمدينة والسنة وربط الاختلاف بين القائمتين بالطبعة المطلوبة",
+      "batch": 16,
+      "edition": 37,
+      "places": [
+        "deir"
+      ],
+      "question": "deir-dar-saib-tamim-imprints-and-farashat-dating-next"
+    },
+    {
+      "id": "deir-tamim-saib-oedipus-festival-and-book-imprint",
+      "title": "مسرحيّة تميم صائب بين خبر مهرجان حلب وطبعة دير الزور",
+      "summary": "تورد الفرات فوز النصّ في حلب سنة ١٩٩٧، وتقيد قائمة الاتّحاد الكتاب باسم دار صائب بدير الزور سنة ٢٠٠٤.",
+      "scope": "تاريخٌ لاعتراف المهرجان بالنصّ وتاريخٌ لطبعة المسرحيّة في القائمة الببليوغرافيّة.",
+      "related": [
+        "deir-dar-saib-tamim-imprints-and-farashat-dating",
+        "deir-ruwayli-cultural-history-parts-and-set-record"
+      ],
+      "sections": [
+        {
+          "id": "festival-reference",
+          "title": "حلب في خبر الجائزة",
+          "text": "تذكر ترجمة الفرات أنّ نصّ «لا تفقأ عينيك يا أوديب» نال الجائزة الأولى لأفضل نصّ في مهرجان حلب سنة ١٩٩٧. يقيّد هذا الخبر المناسبة كما ترويها الصحيفة. ويُطلب برنامج الدورة لتعيين اسم الفعاليّة وموعد إعلان نتائجها.",
+          "grade": "single",
+          "refs": [
+            "furat-tamim-saib-print-dates-2025"
+          ]
+        },
+        {
+          "id": "publisher",
+          "title": "طبعة في دير الزور سنة ٢٠٠٤",
+          "text": "يقيد الاتحاد النصّ بعنوانه نفسه تحت دار صائب في دير الزور سنة ٢٠٠٤. تُفهرس هذه السنة في حقل نشر المسرحيّة، ويُطلب أصل الكتاب لرؤية رقم الطبعة وموضع الطبع والفصول.",
+          "grade": "single",
+          "refs": [
+            "awu-tamim-saib-oedipus-and-furat-stage-history"
+          ]
+        },
+        {
+          "id": "stage-and-volume",
+          "title": "نسخة تتصل بنصّ المهرجان",
+          "text": "يمكن استرداد نصّ المشاركة أو برنامج المهرجان ومقابلته بصفحة عنوان الكتاب أو مقدّمته. وتساعد المقابلة على تعيين ما طُبع من النصّ الذي كان موضوع الجائزة، وتحديد ما يُروى عن عرض مسرحيّ بعينه.",
+          "grade": "unresolved",
+          "refs": [
+            "furat-tamim-saib-print-dates-2025",
+            "awu-tamim-saib-oedipus-and-furat-stage-history"
+          ]
+        }
+      ],
+      "axis": "modern",
+      "period": "modern",
+      "topic": "جوائز النصوص المسرحيّة وطبعاتها",
+      "focus": "ضبط تاريخ خبر المسرحيّة في المهرجان وتاريخ بصمتها الببليوغرافيّة",
+      "batch": 16,
+      "edition": 37,
+      "places": [
+        "deir",
+        "aleppo-city"
+      ],
+      "question": "deir-tamim-saib-oedipus-festival-and-book-imprint-next"
+    },
+    {
+      "id": "deir-nafahat-1936-title-and-aub-gift-inscription",
+      "title": "«النفحات» من مطبعة الفرات إلى نسخة تحمل علامات مكتبة بيروت",
+      "summary": "تثبت ورقة العنوان طبع الديوان سنة ١٩٣٦، وتحمل النسخة ختم الجامعة الأميركيّة وملاحظة تتصل بهدية ونيسان ١٩٤٧.",
+      "scope": "نسخة ديوان النفحات المصوّرة، معرّف aub_aco003180، في الجامعة الأميركيّة في بيروت.",
+      "related": [
+        "deir-furati-printed-poetry-1931-1959",
+        "deir-furati-diwan-second-edition-two-holdings",
+        "deir-furat-al-yawm-imprint-and-princeton-copy-1950"
+      ],
+      "sections": [
+        {
+          "id": "press-line",
+          "title": "مطبعة الفرات وسنة ١٩٣٦",
+          "text": "تحمل ورقة عنوان «النفحات» اسم محمّد الفراتي وسطرًا يثبت الطبع بمطبعة الفرات عام ١٩٣٦. ويعيّن الفهرس دير الزور في خانة النشر. تُقرأ المدينة من القيد واسم المطبعة من الورقة التي وقع عليها الختم.",
+          "grade": "original",
+          "refs": [
+            "aco-aub-nafahat-title-imprint-copy-67365",
+            "aco-furati-nafahat-deir-1936"
+          ]
+        },
+        {
+          "id": "marks",
+          "title": "علامات النسخة في ورقة العنوان وباطن الغلاف",
+          "text": "يظهر اسم مكتبة الجامعة الأميركيّة في بيروت في ختم بيضويّ على الورقة، وتظهر على البطانة الختاميّة بطاقة للمكتبة العامّة ولصيق يعرّف النسخة. يَرِد الرقم ٦٧٣٦٥ على ورقة العنوان، ويمكن استعماله لمراجعة سجلّ المكتبة.",
+          "grade": "original",
+          "refs": [
+            "aco-aub-nafahat-title-imprint-copy-67365",
+            "aco-aub-nafahat-general-library-endpaper"
+          ]
+        },
+        {
+          "id": "gift-note",
+          "title": "إشارة بالقلم إلى نيسان ١٩٤٧",
+          "text": "في الهامش الأيمن على ورقة العنوان تظهر كلمة «هدية» بالإنكليزيّة وعبارة نيسان ١٩٤٧. يُطلب سجلّ الإضافة لربط الرقم الظاهر على الورقة بجهة الإهداء ولتمييز وقت ورود النسخة من وقت قيدها في المكتبة.",
+          "grade": "unresolved",
+          "refs": [
+            "aco-aub-nafahat-title-imprint-copy-67365"
+          ]
+        }
+      ],
+      "axis": "modern",
+      "period": "modern",
+      "topic": "تاريخ الطبع وعلامات الاقتناء على النسخة",
+      "focus": "تمييز سطر المطبعة عن الختم والرقم وتاريخ اليد على ورقة العنوان",
+      "batch": 16,
+      "edition": 37,
+      "places": [
+        "deir"
+      ],
+      "question": "deir-nafahat-1936-title-and-aub-gift-inscription-next"
+    },
+    {
+      "id": "deir-furati-nafahat-end-list-printed-and-forthcoming-1936",
+      "title": "كتبٌ مطبوعة وأعمال تحت الطبع في خاتمة «النفحات»",
+      "summary": "تبيّن قائمة في آخر طبعة ١٩٣٦ العناوين التي قدّمها الفراتي مطبوعةً وتلك التي أعلن أنها تحت الطبع آنذاك.",
+      "scope": "صفحة «آثار الشاعر الأدبيّة» في آخر النسخة المصوّرة، ومقارنتها بإعلان لاحق على غلاف ديوان الفراتي.",
+      "related": [
+        "deir-furati-diwan-part-two-announcement-and-contents",
+        "deir-furati-printed-poetry-1931-1959"
+      ],
+      "sections": [
+        {
+          "id": "printed",
+          "title": "ما أدرجه الفراتي في قائمة المطبوع",
+          "text": "تتلو نهاية القصائد ورقة عنوانها «آثار الشاعر الأدبيّة». وتعدّ تحت المطبوع ثلاثة بنود هي الجزء الأوّل من ديوان الفراتي، وقصّة «الساحر»، و«النفحات». تؤرّخ هذه القائمة وصف الأعمال حتى وقت إعداد طبعة ١٩٣٦.",
+          "grade": "original",
+          "refs": [
+            "aco-aub-nafahat-printed-and-forthcoming-list-1936"
+          ]
+        },
+        {
+          "id": "in-press",
+          "title": "«الكوميديا» و«الهواجس» في القسم التالي",
+          "text": "يضع الفراتي عنوانَي «الكوميديا» و«الهواجس» تحت عبارة «تحت الطبع». يصف الأوّل مشروعًا شعريًّا ويقدّم الثاني ديوانًا يُرجى صدوره. تبيّن العبارة حال العنوانَين على صفحة الإعلان ولا تعيّن طبعة أنجزت يومها.",
+          "grade": "original",
+          "refs": [
+            "aco-aub-nafahat-printed-and-forthcoming-list-1936"
+          ]
+        },
+        {
+          "id": "later-announcement",
+          "title": "تكرار «الهواجس» في إعلان الطبعة التالية",
+          "text": "يعود اسم «الهواجس» على غلاف الجزء الأوّل من طبعة الديوان الثانية ضمن محتويات جزء ثانٍ معلن. يدلّ التكرار على استمرار استعمال العنوان في كلام عن النشر. يحتاج ربط النصَّين بكتاب صادر إلى العثور على نسخة تذكر الناشر والسنة والمحتويات.",
+          "grade": "unresolved",
+          "refs": [
+            "aco-aub-nafahat-printed-and-forthcoming-list-1936",
+            "aco-furati-diwan-princeton-back-cover-part-two"
+          ]
+        }
+      ],
+      "axis": "modern",
+      "period": "modern",
+      "topic": "الإعلانات الببليوغرافيّة في خواتيم مطبوعات دير الزور",
+      "focus": "قراءة تصنيف المؤلّف لمؤلّفاته وقت الطبع وتتبّع تكرار عنوان الهواجس",
+      "batch": 16,
+      "edition": 37,
+      "places": [
+        "deir"
+      ],
+      "question": "deir-furati-nafahat-end-list-printed-and-forthcoming-1936-next"
+    },
+    {
+      "id": "deir-al-furat-shared-newspaper-title-deir-aleppo",
+      "title": "عنوان «الفرات» بين قوائم صحافة الدير وحلب",
+      "summary": "تسمّي مراجع دير الزور مجلّة في ١٩٣٨ وجريدة في ١٩٤٢، ويضع فهرس طرازي عنوان «الفرات» في صفّين مستقلّين لجرائد حلب.",
+      "scope": "قيود العنوان المشترك في ثلاثة مراجع وتأريخها بحسب المدينة والجهة المنسوب إليها الإصدار.",
+      "related": [
+        "deir-al-thaqafa-journal-editorial-labour-and-issue-count",
+        "deir-furat-al-yawm-imprint-and-princeton-copy-1950",
+        "deir-saib-al-jawl-newspaper-issue-records"
+      ],
+      "sections": [
+        {
+          "id": "local-entries",
+          "title": "مجلّة ١٩٣٨ وجريدة ١٩٤٢ في قيدَي الدير",
+          "text": "يحفظ فهرس التاريخ السوريّ المعاصر «مجلّة الفرات» في دير الزور عند سنة ١٩٣٨. وتنسب «القدس العربيّ» إلى نادي الجرّاح إصدار «جريدة الفرات» في ١٩٤٢. تُسجّل صفة كلّ عنوان وسنته كما يوردها مصدره.",
+          "grade": "single",
+          "refs": [
+            "syrmh-deir-retrospective-press-calendar-2018",
+            "alquds-deir-jarrrah-club-furat-1942-retrospective"
+          ]
+        },
+        {
+          "id": "aleppo-entries",
+          "title": "الصحيفة الرسميّة وصحيفة حكيميان",
+          "text": "يضع طرازي في باب حلب «الفرات» الرسميّة عند ١٨٦٩، ويربط اسمها بما سبقه من «غدير الفرات». ويسجّل في موضع ثانٍ «الفرات» لمارديروس حكيميان في ٨ تشرين الأوّل ١٩١٩. تفيد خانة المالك أو الصفة الرسميّة في تعيين أيّهما يقصده استشهاد لاحق.",
+          "grade": "single",
+          "refs": [
+            "hindawi-tarrazi-aleppo-al-furat-two-serials"
+          ]
+        },
+        {
+          "id": "name-and-publisher",
+          "title": "صفحة عنوان أو رخصة لكلّ مطبوع",
+          "text": "يمكن لترويسة من الدير أن تعيّن اسم المحرّر والناشر والدوريّة والمدينة في كلّ عدد، وتُقابل بتاريخَي ١٩٣٨ و١٩٤٢. ويُقرأ «الفرات اليوم» سنة ١٩٥٠ من عنوان الكتاب المطبوع الذي يحتفظ باسم مكتب نشره ومطبعته.",
+          "grade": "unresolved",
+          "refs": [
+            "alquds-deir-jarrrah-club-furat-1942-retrospective",
+            "syrmh-deir-retrospective-press-calendar-2018",
+            "aco-furat-al-yawm-title-page-1950"
+          ]
+        }
+      ],
+      "axis": "modern",
+      "period": "modern",
+      "topic": "العناوين المتشابهة وتعيين مكان الإصدار",
+      "focus": "إثبات التمييز الببليوغرافيّ بين عناوين حلب وقيدَي الدير إلى أن تظهر ترويسات الأعداد",
+      "batch": 16,
+      "edition": 37,
+      "places": [
+        "deir"
+      ],
+      "question": "deir-al-furat-shared-newspaper-title-deir-aleppo-next"
+    },
+    {
+      "id": "deir-shawhan-tribes-dictionary-first-edition-and-holdings",
+      "title": "الطبعة الأولى من معجم أحمد شوحان وفهارس حفظها",
+      "summary": "تعطي تسجيلة CiNii لطبعة المعجم اسم مكتبة التراث ودير الزور، وتثبت لها مكتبة العتبة العباسيّة قيدًا برقم مصدر مستقلّ.",
+      "scope": "البيانات الببليوغرافيّة لطبعة ١٩٨٥ وللنسخ المحفوظة باسم «معجم العشائر الفراتيّة».",
+      "related": [
+        "deir-shawhan-rawd-al-bassam-first-edition",
+        "deir-ruwayli-story-collection-local-presses-1982-1992"
+      ],
+      "sections": [
+        {
+          "id": "first-edition",
+          "title": "بيانات الطبعة في الفهرس اليابانيّ",
+          "text": "تذكر بطاقة CiNii مكتبة التراث ناشرًا والطبعة الأولى عام ١٩٨٥ في دير الزور. وتعدّ صفحات المعجم ٥١١. يجمع رقم BA7570835X هذه البيانات في قيد واحد لطبعة يمكن طلبها باسمها.",
+          "grade": "original",
+          "refs": [
+            "cinii-shawhan-euphrates-tribes-dictionary-1985"
+          ]
+        },
+        {
+          "id": "local-catalogue",
+          "title": "القيد في مجموعة العتبة العباسيّة",
+          "text": "تربط مكتبة العتبة العباسيّة الرقميّة عنوان المعجم برقم المصدر A60566. يتعلّق الرقم بنظام الفهرسة لديها. ويُستعمل مع رقم سجلّ الكتاب الظاهر في رابط المجموعة لتعيين النسخة أو صورة غلافها عند مراجعتها.",
+          "grade": "original",
+          "refs": [
+            "alkafeel-shawhan-euphrates-tribes-holding"
+          ]
+        },
+        {
+          "id": "imprint",
+          "title": "موضع النشر والطبع",
+          "text": "يظهر اسم دير الزور في حقل النشر وتظهر مكتبة التراث في حقل الناشر. وتُطلب ورقة العنوان أو خاتمة النسخة لمعرفة إن كانت تطبع اسم مطبعة مستقلّة، ومراجعة مدى توافق عدد الصفحات بين القيود والنسخ.",
+          "grade": "unresolved",
+          "refs": [
+            "cinii-shawhan-euphrates-tribes-dictionary-1985",
+            "alkafeel-shawhan-euphrates-tribes-holding"
+          ]
+        }
+      ],
+      "axis": "modern",
+      "period": "modern",
+      "topic": "طبع المعاجم المحلّيّة ومسارات الفهرسة",
+      "focus": "ضبط طبعة المعجم وموضع نشرها وتعيين وظيفة كلّ رقم فهرسة",
+      "batch": 16,
+      "edition": 37,
+      "places": [
+        "deir"
+      ],
+      "question": "deir-shawhan-tribes-dictionary-first-edition-and-holdings-next"
+    },
+    {
+      "id": "deir-shawhan-history-1989-two-publication-place-records",
+      "title": "مدينة نشر «تاريخ دير الزور» في فهرستين لطبعة ١٩٨٩",
+      "summary": "يسمّي القيدان مكتبة التراث وسنة ١٩٨٩، ويختلفان بين دمشق ودير الزور في خانة المكان.",
+      "scope": "كتاب «تاريخ دير الزور» لأحمد شوحان وقيداه في قائمة بحث وفهرسة مكتبيّة.",
+      "related": [
+        "deir-shawhan-tribes-dictionary-first-edition-and-holdings",
+        "deir-ruwayli-cultural-history-parts-and-set-record"
+      ],
+      "sections": [
+        {
+          "id": "place-deir",
+          "title": "دير الزور في قائمة المراجع",
+          "text": "تذكر قائمة مصادر دراسة الاستعمار الفرنسيّ «تاريخ دير الزور» لأحمد شوحان. وتقيّده بصفته طبعة أولى صدرت لدى مكتبة التراث في دير الزور عام ١٩٨٩. يدعم هذا النصّ صيغة بحث تجمع المدينة والعام والناشر.",
+          "grade": "single",
+          "refs": [
+            "iicss-shawhan-deir-history-imprint-1989"
+          ]
+        },
+        {
+          "id": "place-damascus",
+          "title": "دمشق في بند البابطين",
+          "text": "يظهر المؤلّف والعنوان ومكتبة التراث وسنة ١٩٨٩ في بند البابطين رقم ٧٩١، لكن خانة المكان تسمي دمشق. وتُحفظ صيغة القيد كما في القائمة كيما يمكن مطابقتها بالنسخة عند طلبها.",
+          "grade": "original",
+          "refs": [
+            "baba-library-shawhan-deir-history-imprint-1989"
+          ]
+        },
+        {
+          "id": "check-leaf",
+          "title": "صفحة العنوان تحسم صلة الحقلين",
+          "text": "الاختلاف في اسم المدينة مع اشتراك القيدين في الكتاب والناشر والسنة. تُطلب الصفحة الأولى وخاتمة الطبع لتعيين ما إذا كان الموضعان يؤديان وظيفتين، أو كان أحدهما بحاجة إلى تصحيح فهرسيّ.",
+          "grade": "conflicting",
+          "refs": [
+            "iicss-shawhan-deir-history-imprint-1989",
+            "baba-library-shawhan-deir-history-imprint-1989"
+          ]
+        }
+      ],
+      "axis": "modern",
+      "period": "modern",
+      "topic": "اختلاف بيانات مكان النشر في المراجع الديريّة",
+      "focus": "تعيين حقل المدينة المختلف بين القيدين وتعقّب ورقة عنوان الطبعة",
+      "batch": 16,
+      "edition": 37,
+      "places": [
+        "deir",
+        "damascus-city"
+      ],
+      "question": "deir-shawhan-history-1989-two-publication-place-records-next"
+    },
+    {
+      "id": "deir-shawhan-fadil-and-ataba-collecting-credits",
+      "title": "ديوان الفاضل وديوان العتابا في فهرسة منشورات أحمد شوحان",
+      "summary": "تبيّن البطاقتان فرقًا بين اسم صاحب الديوان واسم الجامع المحقّق، وتؤرّخان منشورَين لمكتبة التراث في مرحلتين.",
+      "scope": "قيد ديوان عبد الله الفاضل سنة ١٩٧٧ وقيد العتابا المجموع والمحقّق والمنسوب إلى سنة ١٩٨٥.",
+      "related": [
+        "deir-shawhan-tribes-dictionary-first-edition-and-holdings",
+        "deir-furati-printed-poetry-1931-1959"
+      ],
+      "sections": [
+        {
+          "id": "fadil",
+          "title": "ديوانٌ باسم عبد الله الفاضل",
+          "text": "يقيّد فهرس CiNii «ديوان عبد الله الفاضل وقصّة حياته» باسم أحمد شوحان، ويُدرج عبد الله الفاضل في بيانات الأسماء والموضوع. ويثبت منشورات مكتبة التراث والطبعة الأولى في دير الزور سنة ١٩٧٧. بهذه الصيغة يبقى صاحب الشعر مميّزًا من صاحب إعداد الكتاب.",
+          "grade": "original",
+          "refs": [
+            "cinii-shawhan-abdallah-fadil-poems-1977"
+          ]
+        },
+        {
+          "id": "ataba-role",
+          "title": "الجمع والتحقيق في ديوان العتابا",
+          "text": "يظهر في سجلّ المؤلِّف ديوان للعتابا ينسب إلى شوحان الجمع والتحقيق. ويسمي مكتبة التراث، ويضع ١٩٨٥ بين معقوفين. يعطي القيد لغة تعريف عمله في الديوان، ويحتاج اليوم أو السنة المطبوعة إلى معاينة النسخة.",
+          "grade": "original",
+          "refs": [
+            "cinii-shawhan-furat-ataba-works-index"
+          ]
+        },
+        {
+          "id": "further-collation",
+          "title": "المقدّمة وشواهد الرواية",
+          "text": "تُقابل مقدّمتا الكتابين لتعيين مادّة الرواية الشفهيّة ومصادرها، وما إذا كانت بيانات الجمع في العتابا معاد استعمالها في الكتاب الآخر. ويُحفظ لكلّ قيد رقم طلبه ووظيفته في وصف الكتاب.",
+          "grade": "unresolved",
+          "refs": [
+            "cinii-shawhan-abdallah-fadil-poems-1977",
+            "cinii-shawhan-furat-ataba-works-index"
+          ]
+        }
+      ],
+      "axis": "modern",
+      "period": "modern",
+      "topic": "فهرسة دواوين الشعر الشعبيّ وتمييز أدوار المحقّقين",
+      "focus": "ربط اسم صاحب الشعر واسم العامل على إصدار الديوان بعبارة التصدير في القيد",
+      "batch": 16,
+      "edition": 37,
+      "places": [
+        "deir"
+      ],
+      "question": "deir-shawhan-fadil-and-ataba-collecting-credits-next"
+    },
+    {
+      "id": "deir-ruwayli-story-collection-local-presses-1982-1992",
+      "title": "مجموعات الرويلي القصصيّة بين مطبعة الفرات والفيصل والسليميّة",
+      "summary": "تضع ببليوغرافيا الاتحاد ثلاث مجموعات قصصيّة في مطابع دير الزور بين ١٩٨٢ و١٩٩٢، وتذكر دارًا في دمشق في قيد المجموعة التالية.",
+      "scope": "البنود الأولى من قائمة منشورات محمّد رشيد الرويلي في بطاقة اتحاد الكتاب العرب.",
+      "related": [
+        "deir-furat-al-yawm-imprint-and-princeton-copy-1950",
+        "deir-furati-diwan-second-edition-two-holdings"
+      ],
+      "sections": [
+        {
+          "id": "three-local-prints",
+          "title": "ثلاث مجموعات وثلاث مطابع",
+          "text": "يذكر الاتّحاد مطبعة الفرات لـ«الرباط الواهي» سنة ١٩٨٢، ومطبعة الفيصل لـ«هدباء» سنة ١٩٨٤، والمطبعة السليميّة لـ«المعارة» سنة ١٩٩٢. يربط السجلّ كلّ قيد بمدينة دير الزور ويصف الكتب مجموعات قصصيّة.",
+          "grade": "single",
+          "refs": [
+            "awu-ruwayli-deir-press-imprints-1982-1992"
+          ]
+        },
+        {
+          "id": "damascus-publisher",
+          "title": "دار نشر في قيدٍ لاحق",
+          "text": "يورد القيد التالي «ليل الظهيرة» في دمشق لدى دار حسّان عطوان سنة ١٩٩٦. يُحفظ اسم الدار كما ورد في القائمة. ويحتاج تعيين مكان طبع النسخة إلى سطر المطبعة فيها، مستقلًّا عن عنوان الدار.",
+          "grade": "single",
+          "refs": [
+            "awu-ruwayli-deir-press-imprints-1982-1992"
+          ]
+        },
+        {
+          "id": "copy-locators",
+          "title": "بحث مواضع حفظ المجموعات",
+          "text": "يؤخذ من بطاقة المؤلّف مفتاح البحث باسم العنوان وسنته. وتبيّن صفحة العنوان وخاتمة الطبع في النسخ المتاحة صفة الجهة المذكورة ورقم الطبعة، ويعيّن قيد مكتبيّ مكان حفظ كلّ نسخة.",
+          "grade": "unresolved",
+          "refs": [
+            "awu-ruwayli-deir-press-imprints-1982-1992"
+          ]
+        }
+      ],
+      "axis": "modern",
+      "period": "modern",
+      "topic": "المطابع المحلّيّة في قوائم المجموعات القصصيّة",
+      "focus": "ربط أسماء المطابع بدلالة القيد والتثبت من دور كلّ جهة في النسخة",
+      "batch": 16,
+      "edition": 37,
+      "places": [
+        "deir"
+      ],
+      "question": "deir-ruwayli-story-collection-local-presses-1982-1992-next"
+    },
+    {
+      "id": "deir-book-fair-authors-display-and-edition-identification-2026",
+      "title": "ركن الكتب والصور لمؤلّفين من دير الزور في معرض ٢٠٢٦",
+      "summary": "يذكر اتّحاد الكتاب عرض صور وإصدارات لأدباء من المدينة. تُقرأ قائمة المؤلّفات في الخبر دليلًا للبحث عن النسخ المعروضة.",
+      "scope": "ركن المؤلّفين في معرض كليّة الآداب بدير الزور، كما وصفه اتّحاد الكتاب في ٢٢ كانون الأوّل ٢٠٢٦.",
+      "related": [
+        "deir-book-fair-faculty-of-arts-december-2026",
+        "deir-book-fair-first-three-days-visitor-count-2026",
+        "deir-cultural-library-walaw-accession-2025-2026"
+      ],
+      "sections": [
+        {
+          "id": "display-section",
+          "title": "مؤلّفو الركن بحسب التغطية",
+          "text": "ذكر اتّحاد الكتاب أنّ الركن جمع صورًا وإصدارات لبشير العاني ومحمّد رشيد الرويلي وإبراهيم خريط. يؤرّخ خبر ٢٢ كانون الأوّل وجود هذا الركن في المعرض، ويعيّن الأسماء التي انتُظمت حولها المعروضات.",
+          "grade": "single",
+          "refs": [
+            "awu-deir-book-fair-writers-display-dec2026"
+          ]
+        },
+        {
+          "id": "work-lists",
+          "title": "قائمة المؤلّفات ومسألة المعروض",
+          "text": "يورد خبر الركن مجموعة من كتب الرويلي، ومنها «الرباط الواهي» و«هدباء»، كما يذكر «القافلة والصحراء» من كتب خريط. تُستعمل هذه العناوين مفاتيح لمراجعة بطاقات العرض ومعرفة السنوات والطبعات التي أمكن عرضها.",
+          "grade": "single",
+          "refs": [
+            "awu-deir-book-fair-writers-display-dec2026"
+          ]
+        },
+        {
+          "id": "exhibit-register",
+          "title": "سجلّ الركن وأصل النسخ",
+          "text": "تتيح قائمة المعروضات، إذا عُثر عليها، تعيين صاحب كلّ نسخة والطبعة التي أُحضرت إلى المعرض وما إذا كانت من مقتنيات مؤسسة أو استعارة مؤقّتة. تبقى إحالة الخبر إلى مجمل عمل الكاتب مستقلّة عن بيانات الاقتناء.",
+          "grade": "unresolved",
+          "refs": [
+            "awu-deir-book-fair-writers-display-dec2026"
+          ]
+        }
+      ],
+      "axis": "recent",
+      "period": "recent",
+      "topic": "معارض الكتب المحليّة ومصادر وصف المعروضات",
+      "focus": "تعيين محتوى الركن كما وصفه الخبر والبحث عن بطاقات تعريف النسخ",
+      "batch": 16,
+      "edition": 37,
+      "places": [
+        "deir",
+        "furat-university-seat-place"
+      ],
+      "question": "deir-book-fair-authors-display-and-edition-identification-2026-next"
+    },
+    {
+      "id": "deir-tabni-salloum-private-library-recovery",
+      "title": "مكتبة محمود السلّوم في التِّبني من الاقتناء إلى الاستعادة",
+      "summary": "شهادة عن أوّل كتاب سنة ١٩٩٩، ومجموعة استعيدت في تموز ٢٠٢٥، وتقديران مختلفان لنطاقها وحالة مقتنياتها.",
+      "scope": "المجموعة الشخصيّة في التبني وصلتها بسوق الكتاب في دير الزور ودمشق.",
+      "related": [
+        "deir-ayyash-library-holdings-and-national-library-transfer"
+      ],
+      "sections": [
+        {
+          "id": "formation",
+          "title": "أوّل كتاب ومسالك الاقتناء",
+          "text": "يردّ تقرير الفراتس نشأة مكتبة محمود السلّوم في التِّبني إلى سنة ١٩٩٩، حين اقتنى نسخته الأولى من «رياض الصالحين». ويذكر تردّده لاحقًا إلى دار الأرقم، ثمّ اتّساع المجموعة في سنوات الدراسة الجامعيّة من خلال المعارض وبسطات الكتب في دمشق. وتردّ دار الأرقم في هذه الشهادة بوصفها مكانًا للقراءة والإرشاد إلى عناوين جديدة.",
+          "grade": "single",
+          "refs": [
+            "alpheratz-tabni-salloum-library-return-2025"
+          ]
+        },
+        {
+          "id": "return",
+          "title": "استعادة المجموعة في تموز",
+          "text": "يؤرّخ التقرير عودة السلّوم إلى التبني في تموز ٢٠٢٥ واستعادة المجموعة بعد عودته، ويصف بقاء نحو ثلاثة أرباعها بحالة سليمة. ويذكر في وصف التالف نسخة من «نكت الهميان في نكت العميان» مؤرّخة سنة ١٩١١. ويتيح عنوان الكتاب وسنة طبعه التعرّف على الطبعة عند ظهور قيد اقتناء أو صورة للنسخة.",
+          "grade": "single",
+          "refs": [
+            "alpheratz-tabni-salloum-library-return-2025"
+          ]
+        },
+        {
+          "id": "count",
+          "title": "ما الذي يعنيه تقدير الألفين؟",
+          "text": "قدّرت تغطية صحفيّة منشورة في ٦ تموز حجم المكتبة بنحو ألفي كتاب. ويورد تقرير الفراتس تقديرًا آخر يخصّ نسبة ما بقي صالحًا من المجموعة. ويحتاج إحصاء النسخ المستعادة إلى قائمة فرز تضيء الفرق بين حجم المجموعة السابقة، وعدد ما أمكن استعادته، وحالة كلّ نسخة.",
+          "grade": "unresolved",
+          "refs": [
+            "alpheratz-tabni-salloum-library-return-2025",
+            "ajm-tabni-salloum-library-count-july2025"
+          ]
+        }
+      ],
+      "axis": "institutions",
+      "period": "recent",
+      "topic": "تاريخ المجموعات الخاصة",
+      "focus": "اقتناء الكتب واستعادتها",
+      "batch": 16,
+      "edition": 37,
+      "places": [
+        "tabni-town",
+        "deir",
+        "damascus-city"
+      ],
+      "question": "deir-tabni-salloum-private-library-recovery-next"
+    },
+    {
+      "id": "deir-shawhan-rawd-al-bassam-first-edition",
+      "title": "أحمد شوحان محقّقًا لـ«الروض البسّام»",
+      "summary": "قيد الطبعة الأولى سنة ١٩٩٣ يسمّي المؤلّف والمحقّق، وإحالتان تتباينان في تعيين مدينة النشر.",
+      "scope": "تحقيق «الروض البسّام» الصادر باسم مكتبة التراث سنة ١٩٩٣.",
+      "related": [
+        "deir-shawhan-tribes-dictionary-first-edition-and-holdings"
+      ],
+      "sections": [
+        {
+          "id": "roles",
+          "title": "المؤلّف والمحقّق في القيد",
+          "text": "يقيد فهرس CiNii «الروض البسّام في أشهر البطون القرشيّة في الشام» باسم أبي الهدى الصيّادي، ويثبت لأحمد شوحان صفة المحقّق. وتسمح هذه العبارة بإدراج الكتاب في قائمة الأعمال المحقّقة لشوحان، مع حفظ اسم الصيّادي في حقل المؤلّف.",
+          "grade": "single",
+          "refs": [
+            "cinii-shawhan-rawd-first-edition-1993"
+          ]
+        },
+        {
+          "id": "edition",
+          "title": "ما ثبت في وصف الطبعة",
+          "text": "ترد مكتبة التراث في القيد باسم الناشر، وتظهر سنة ١٩٩٣ مع وصف الطبعة الأولى. وتؤرّخ إحالة مجلة سَمْت التحقيق بـ١٤١٣هـ و١٩٩٣م. وتتيح مطابقةُ العنوان والمحقّق والناشر متابعةَ النسخة نفسها عند البحث عن صورة ورقة عنوانها.",
+          "grade": "corroborated",
+          "refs": [
+            "cinii-shawhan-rawd-first-edition-1993",
+            "samt-rawd-shawhan-damascus-imprint"
+          ]
+        },
+        {
+          "id": "city",
+          "title": "موضع مدينة النشر",
+          "text": "تعيّن مجلّة المعارف دير الزور في قائمة المصادر، وتذكر مجلّة سَمْت دمشق. ويظلّ الحقل الجغرافي معلّقًا إلى أن تُقابَل الإحالتان بصفحة عنوان طبعة سنة ١٩٩٣ أو خاتمة طبعها. وقد يبيّن السطر المطبوع موضع الناشر وموضع المطبعة على حدة.",
+          "grade": "conflicting",
+          "refs": [
+            "samt-rawd-shawhan-damascus-imprint",
+            "maarif-rawd-shawhan-deir-imprint"
+          ]
+        }
+      ],
+      "axis": "institutions",
+      "period": "modern",
+      "topic": "التحقيق والنشر",
+      "focus": "مسؤوليّة النص وسطر الطبع",
+      "batch": 16,
+      "edition": 37,
+      "places": [
+        "deir",
+        "damascus-city"
+      ],
+      "question": "deir-shawhan-rawd-al-bassam-first-edition-next"
+    },
+    {
+      "id": "deir-shawhan-calligraphy-print-and-digital-record",
+      "title": "«رحلة الخط العربي» لأحمد شوحان بين النشر والفهرسة الرقميّة",
+      "summary": "تاريخ نشر منسوب إلى اتحاد الكتّاب العرب سنة ٢٠٠١، وقيد رقمي مؤرّخ في ٢٢ شباط ٢٠٢٢.",
+      "scope": "بطاقة نشر الكتاب وقيده الإلكتروني، وصلته بأعمال كاتب من دير الزور.",
+      "related": [
+        "deir-shawhan-rawd-al-bassam-first-edition"
+      ],
+      "sections": [
+        {
+          "id": "publication",
+          "title": "سنة النشر واسم الجهة",
+          "text": "تضع بطاقة وصفيّة للكتاب صدوره عن اتحاد الكتّاب العرب في سنة ٢٠٠١. وتدرجه ترجمة شوحان في موقع الاتحاد بين أعمال الكاتب المنسوب إلى دير الزور. وتجمع البطاقتان خيطَي الدراسة، وهما بيانات النشر وصلة المؤلّف بسجلّ التأليف في المدينة.",
+          "grade": "corroborated",
+          "refs": [
+            "patrimoine-shawhan-calligraphy-publication-2001",
+            "awu-shawhan-calligraphy-works-bibliography"
+          ]
+        },
+        {
+          "id": "catalogue",
+          "title": "تاريخ ظهور القيد الإلكتروني",
+          "text": "يحمل القيد الإلكتروني تاريخ الثلاثاء ٢٢ شباط ٢٠٢٢، ويعرض الكتاب في ١٤٥ صفحة مع فهرس للتصفّح. وهذه بيانات القيد الرقمي الظاهر؛ يظلّ تاريخ الطبع في حقل مستقلّ، وتُراجع كتابة اسم الناشر في مصدر النشر.",
+          "grade": "original",
+          "refs": [
+            "quranonline-shawhan-calligraphy-digital-entry-2022"
+          ]
+        },
+        {
+          "id": "contents",
+          "title": "الفهرس بوصفه دليل مقابلة",
+          "text": "يتوافق وصف البطاقة والفهرس الإلكتروني في ترتيب الأبواب الثلاثة الأولى عن مسار الخطّ وأنواعه وأدوات الخطّاطين. ويعزّز اتفاق الترتيب وعدد الصفحات التعرف على المادّة المفهرسة عبر الموقعين. ويمكن لصورة ورقة العنوان أن تضبط تطابق الطبعة وتوضح الهيئة التي اتخذها النص عند نشره.",
+          "grade": "corroborated",
+          "refs": [
+            "quranonline-shawhan-calligraphy-digital-entry-2022",
+            "patrimoine-shawhan-calligraphy-publication-2001"
+          ]
+        }
+      ],
+      "axis": "institutions",
+      "period": "recent",
+      "topic": "الفهارس الرقميّة",
+      "focus": "تاريخ النشر وتاريخ الإدراج",
+      "batch": 16,
+      "edition": 37,
+      "places": [
+        "deir"
+      ],
+      "question": "deir-shawhan-calligraphy-print-and-digital-record-next"
+    },
+    {
+      "id": "shaafa-cultural-station-reopening-and-library-launch-2026",
+      "title": "افتتاح مكتبة الشعفة في مقرّ المحطّة الثقافيّة البديل",
+      "summary": "تؤرّخ تغطية تشرين الأوّل بدء إعادة التفعيل في نيسان وافتتاح المكتبة في آب، وتصف تغطية الافتتاح تعريف الأهالي بالفهرس.",
+      "scope": "مراحل استعمال المقرّ البديل وبدء خدمة المكتبة العامّة في الشعفة خلال ٢٠٢٦.",
+      "related": [
+        "mayadin-cultural-centre-library-visit-and-reading-selection-2026",
+        "deir-cultural-centres-station-and-centre-gazette-2019"
+      ],
+      "sections": [
+        {
+          "id": "new-premises",
+          "title": "بدء العمل في المقرّ البديل",
+          "text": "أوضح مدير المحطّة الثقافيّة لصحيفة الفرات أنّ إعادة تفعيل المحطّة بدأت في ٧ نيسان ٢٠٢٦. ويصف التقرير تأهيل مقرّ بديل بعد تضرّر المقرّ السابق وتخصيص قاعة للنشاط. يعيّن هذا التاريخ بداية مرحلة تتّسع للمكتبة وسائر أعمال المحطّة.",
+          "grade": "single",
+          "refs": [
+            "furat-shaafa-cultural-station-reopening-sequence-oct2026"
+          ]
+        },
+        {
+          "id": "opening",
+          "title": "افتتاح المكتبة والتعريف بالفهرس",
+          "text": "يؤرّخ التقرير اللاحق افتتاح المكتبة إلى ٢٧ آب، بعد الفرز والتصنيف والفهرسة. ويصف خبر ٣١ آب جلسةً لشرح مراحل إنشاء المكتبة وطريقة العثور على الكتب. يُحفظ تاريخ الخبر مع التاريخ المحدّد للافتتاح في التصريح.",
+          "grade": "single",
+          "refs": [
+            "furat-shaafa-library-opening-catalogue-aug2026",
+            "furat-shaafa-cultural-station-reopening-sequence-oct2026"
+          ]
+        },
+        {
+          "id": "later-activity",
+          "title": "أنشطة بعد بدء الخدمة",
+          "text": "تصف تغطية ٦ تشرين الأوّل محاضرة في المحطّة عن أنواع القراءة واختيار الكتاب. يقدّم الخبر شاهدًا على نشاط مؤرّخ بعد الافتتاح. ويبقى تتبّع الإعارة والمطالعة بانتظام محتاجًا إلى سجلات المكتبة نفسها.",
+          "grade": "single",
+          "refs": [
+            "furat-shaafa-reading-habit-lecture-oct2026"
+          ]
+        }
+      ],
+      "axis": "institutions",
+      "period": "recent",
+      "topic": "بدء خدمات المكتبات في شرق محافظة دير الزور",
+      "focus": "تمييز وقت إعادة تفعيل المحطة عن افتتاح المكتبة وممارسة النشاط فيها",
+      "batch": 16,
+      "edition": 37,
+      "places": [
+        "shaafa-cultural-station-place"
+      ],
+      "question": "shaafa-cultural-station-reopening-and-library-launch-2026-next"
+    },
+    {
+      "id": "shaafa-library-collection-local-and-diaspora-2026",
+      "title": "مقتنيات مكتبة الشعفة بين المجموعة المحلّية والكتب الواردة من الكويت",
+      "summary": "يورد خبر تمّوز مجموعةً محلّيّة تفوق ٤٠٠ كتاب وكتيّب. ويصف تقرير لاحق إجماليًّا يقارب ٢٬٠٠٠، ويحدّد ضمنه مجموعة وردت من أبناء الشعفة في الكويت.",
+      "scope": "وحدات عدّ مقتنيات مكتبة الشعفة كما ترد في تقرير تمّوز وحصيلة تشرين الأوّل ٢٠٢٦.",
+      "related": [
+        "shaafa-cultural-station-reopening-and-library-launch-2026",
+        "deir-cultural-library-walaw-accession-2025-2026"
+      ],
+      "sections": [
+        {
+          "id": "local-batch",
+          "title": "مجموعة تمّوز في خبر الاستلام",
+          "text": "يذكر خبر تمّوز تقديم أكثر من ٤٠٠ كتاب وكتيّب إلى مكتبة المحطّة من أحد أبناء الشعفة. ويورد التقرير اللاحق عددًا مقاربًا لمجموعة محلّية في وصف حصيلة الإعداد. تُقرأ العبارتان تقديرين متقاربين للدفعة كما عرّفها الخبران.",
+          "grade": "single",
+          "refs": [
+            "furat-shaafa-cultural-library-nazzal-july2026",
+            "furat-shaafa-cultural-station-reopening-sequence-oct2026"
+          ]
+        },
+        {
+          "id": "kuwait-route",
+          "title": "الكتب الواردة من أبناء المدينة في الكويت",
+          "text": "تتضمّن حصيلة تشرين الأوّل أكثر من ١٬٢٠٠ كتاب ساهم بها أبناء الشعفة في الكويت، وتذكر مرورها بدمشق قبل وصولها إلى المحطّة. يضع التقرير هذه المجموعة ضمن موادّ متعدّدة شكّلت رصيدًا يقارب ٢٬٠٠٠ كتاب وكتيّب.",
+          "grade": "single",
+          "refs": [
+            "furat-shaafa-cultural-station-reopening-sequence-oct2026"
+          ]
+        },
+        {
+          "id": "accession-list",
+          "title": "تعيين عناوين المجموعة ونسخها",
+          "text": "يفيد سجلّ الاقتناء لكلّ مجموعة في إحصاء العناوين والنسخ والكتيّبات، وتحديد تاريخ إتاحتها في القاعة. وتسمح قوائم الفهرسة بالمقارنة بين إجماليّ الرصيد ودفعتَيه المذكورتين من غير جمع الرقمين مع الإجماليّ.",
+          "grade": "unresolved",
+          "refs": [
+            "furat-shaafa-cultural-library-nazzal-july2026",
+            "furat-shaafa-cultural-station-reopening-sequence-oct2026"
+          ]
+        }
+      ],
+      "axis": "institutions",
+      "period": "recent",
+      "topic": "مسارات اقتناء الكتب من المدينة ومن الاغتراب",
+      "focus": "قراءة الأجزاء الداخلة في الرصيد وتقريب الأرقام بحسب كلّ تصريح",
+      "batch": 16,
+      "edition": 37,
+      "places": [
+        "shaafa-cultural-station-place"
+      ],
+      "question": "shaafa-library-collection-local-and-diaspora-2026-next"
+    },
+    {
+      "id": "kasra-cultural-centre-book-collection-sept2024",
+      "title": "٣٥٣ كتابًا لمكتبة المركز الثقافيّ في الكسرة في خبر أيلول ٢٠٢٤",
+      "summary": "وثّق خبر فعاليّة في مقرّ المركز عدد الكتب المجموعة، وعيّن المكتبة التي خُصّصت لها.",
+      "scope": "فعاليّة جمع كتب في الكسرة غربيّ دير الزور في ١٧ أيلول ٢٠٢٤.",
+      "related": [
+        "deir-cultural-library-walaw-accession-2025-2026",
+        "deir-cultural-centres-station-and-centre-gazette-2019"
+      ],
+      "sections": [
+        {
+          "id": "venue",
+          "title": "مكان الفعاليّة والجهة المستفيدة",
+          "text": "يضع خبر نبض الشمال الفعاليّة في مبنى المركز الثقافيّ في الكسرة بتاريخ ١٧ أيلول ٢٠٢٤. ويذكر أنّ الكتب التي جُمعت خُصّصت لمكتبة المركز. بهذا يعيّن الخبر موضع التسلّم المعلن والجهة التي يُطلب منها جرد المجموعة.",
+          "grade": "single",
+          "refs": [
+            "northpulse-kasra-cultural-centre-books-sept2024"
+          ]
+        },
+        {
+          "id": "count",
+          "title": "حدود عدد الكتب المجموعة",
+          "text": "يورد الخبر ٣٥٣ كتابًا في حصيلة الفعاليّة. ويتعلّق الرقم بما جمعه المشاركون لصالح مكتبة الكسرة في المناسبة المذكورة. وتُفهرس أسماء الجهات المنظمة وفق الخبر وتاريخه عند البحث عن الإعلان أو محضر التسليم.",
+          "grade": "single",
+          "refs": [
+            "northpulse-kasra-cultural-centre-books-sept2024"
+          ]
+        },
+        {
+          "id": "register",
+          "title": "من رقم الفعاليّة إلى فهرس المكتبة",
+          "text": "من شأن محضر الاستلام أن يبيّن أسماء العناوين وعدد النسخ وتسلسل تقييدها. وتساعد قائمة الفهرسة على إثبات إتاحة هذه الكتب للمطالعة، مع تمييزها من مجموعاتٍ وردت في مناسبات أخرى.",
+          "grade": "unresolved",
+          "refs": [
+            "northpulse-kasra-cultural-centre-books-sept2024"
+          ]
+        }
+      ],
+      "axis": "recent",
+      "period": "recent",
+      "topic": "اقتناء الكتب في مكتبات غربيّ دير الزور",
+      "focus": "ضبط نطاق رقم ٣٥٣ وعلاقة الفعاليّة بمقتنيات مكتبة الكسرة",
+      "batch": 16,
+      "edition": 37,
+      "places": [
+        "al-kasra-nahiya-deir"
+      ],
+      "question": "kasra-cultural-centre-book-collection-sept2024-next"
+    },
+    {
+      "id": "deir-child-library-planned-first-stock-july-mou-2026",
+      "title": "ألفا كتاب في مذكّرة تجهيز مكتبة الطفل بدير الزور",
+      "summary": "يذكر خبر التوقيع دار الكرمة شريكًا في التجهيز ويحدّد ألفَي كتاب للدفعة الأولى قبل الافتتاح، فيما يثبت خبر آب بدء الخدمة في المبنى.",
+      "scope": "مذكّرة تفاهم في ٢٢ تمّوز ٢٠٢٦ وخبر افتتاح مكتبة الطفل في آب.",
+      "related": [
+        "deir-child-library-and-reading-programme-2026",
+        "deir-cultural-centre-new-reading-room-2021-counts"
+      ],
+      "sections": [
+        {
+          "id": "signed-actors",
+          "title": "أطراف التجهيز في خبر التوقيع",
+          "text": "تقول الفرات إنّ مديريّة الثقافة وجمعيّة خطوات وقّعتا مذكّرة تفاهم في ٢٢ تمّوز، بالتعاون مع دار الكرمة للنشر. ويذكر الخبر مبنى المديريّة مكانًا للمكتبة. يعرّف التوقيع بالجهات المشاركة في الإعداد قبل موعد الخدمة.",
+          "grade": "single",
+          "refs": [
+            "furat-deir-child-library-mou-karma-steps-jul2026"
+          ]
+        },
+        {
+          "id": "planned-books",
+          "title": "ألفا كتاب في بند الدفعة الأولى",
+          "text": "ينقل الخبر بند تزويد المكتبة بألفَي كتاب للأطفال قبل الافتتاح. تُحفظ هذه الكميّة كما وردت في وصف الاتفاق؛ ويسمح كشف استلام مؤرّخ بتعيين ما ورد منها وإلى أيّ فئات عمريّة صُنّفت الكتب.",
+          "grade": "single",
+          "refs": [
+            "furat-deir-child-library-mou-karma-steps-jul2026"
+          ]
+        },
+        {
+          "id": "opening-scope",
+          "title": "ما يثبته خبر الافتتاح",
+          "text": "تؤرّخ سانا افتتاح المكتبة إلى ٢ آب وتذكر كتبًا وقصصًا وموادّ تعلّم. يثبت الخبر مباشرة الخدمة في المبنى، ويبقى ربط الكتب المعروضة بكميّة الدفعة المقرّرة رهين محضر الاستلام وفهرس المكتبة.",
+          "grade": "unresolved",
+          "refs": [
+            "furat-deir-child-library-mou-karma-steps-jul2026",
+            "sana-child-library-deir-august-2026"
+          ]
+        }
+      ],
+      "axis": "institutions",
+      "period": "recent",
+      "topic": "تجهيز مجموعات مكتبات الأطفال قبل فتحها",
+      "focus": "الفصل بين عدد الكتب المخطّط ووثيقة الاستلام وخبر الافتتاح",
+      "batch": 16,
+      "edition": 37,
+      "places": [
+        "deir"
+      ],
+      "question": "deir-child-library-planned-first-stock-july-mou-2026-next"
+    },
+    {
+      "id": "deir-tamim-saib-first-contest-planned-text-publication-2025",
+      "title": "نتائج مسابقة تميم صائب وخطّة إتاحة النصوص الفائزة",
+      "summary": "تعيّن تغطيتا تشرين الثاني فئتي المسابقة وتوثّقان الانتقال من إعلان النتائج إلى التكريم، وتورد الأولى نيّة إتاحة النصوص تباعًا.",
+      "scope": "الدورة الأولى من مسابقة تميم صائب الأدبيّة وإعلان إتاحة أعمالها سنة ٢٠٢٥.",
+      "related": [
+        "deir-dar-saib-tamim-imprints-and-farashat-dating",
+        "deir-book-fair-authors-display-and-edition-identification-2026"
+      ],
+      "sections": [
+        {
+          "id": "results",
+          "title": "الشعر والقصّة في الإعلان",
+          "text": "نقلت سانا في ١٥ تشرين الثاني إعلان فرع اتحاد الكتاب العرب لنتائج الدورة الأولى في الشعر والقصّة القصيرة. ويضع الإعلان أسماء الأعمال والفائزين في كلّ فئة، ما يتيح البحث عن النصوص بحسب عناوينها بعد نشرها.",
+          "grade": "single",
+          "refs": [
+            "sana-deir-tamim-saib-contest-publication-plan-nov2025"
+          ]
+        },
+        {
+          "id": "channel",
+          "title": "قناة النشر المقترحة",
+          "text": "ذكر الإعلان نشر الأعمال الفائزة تباعًا على صفحة الفرع، إلى جانب نصوص أخرى اختارها القائمون على الدورة. تعيّن العبارة قناة النشر ووصفه المتتابع، فيما يبقى إثبات الإتاحة مرتبطًا بصفحة كلّ نصّ أو بفهرسٍ صادر عن الفرع.",
+          "grade": "single",
+          "refs": [
+            "sana-deir-tamim-saib-contest-publication-plan-nov2025"
+          ]
+        },
+        {
+          "id": "followup",
+          "title": "التكريم في خبر المتابعة",
+          "text": "تثبت متابعة ٢٥ تشرين الثاني انعقاد احتفاليّة للفائزين في المركز الثقافيّ العربيّ. يُحفظ خبر التكريم في تاريخه، وتُطلب سلسلة منشورات الفرع لتعيين النصوص التي أتيحت فعليًّا وموعد إتاحة كلّ منها.",
+          "grade": "unresolved",
+          "refs": [
+            "sana-deir-tamim-saib-contest-publication-plan-nov2025",
+            "sana-deir-tamim-saib-contest-award-followup-nov2025"
+          ]
+        }
+      ],
+      "axis": "recent",
+      "period": "recent",
+      "topic": "نشر النصوص الأدبيّة بعد المسابقات المحلّيّة",
+      "focus": "توثيق أسماء الفئات وفصل النشر المزمع عن خبر انعقاد حفل التكريم",
+      "batch": 16,
+      "edition": 37,
+      "places": [
+        "deir"
+      ],
+      "question": "deir-tamim-saib-first-contest-planned-text-publication-2025-next"
     }
   ],
   "releases": [
@@ -60942,6 +63169,11 @@
       "edition": 36,
       "count": 25,
       "notes": "خمس وعشرون دراسة تفتتح دفعة «المطبوعات والمكتبات». تقرأ ورقة عنوان «الفرات اليوم» ونسختَي ديوان الفراتي، وتتابع دار الكتب وقاعات المطالعة. وتوثّق الأعداد المصوّرة من دوريّات دير الزور والميادين والبوكمال والعشارة وتقابل تواريخ الترويسات بقيود الفهارس."
+    },
+    {
+      "edition": 37,
+      "count": 25,
+      "notes": "خمس وعشرون دراسة تُتمّ دفعة «المطبوعات والمكتبات». تقرأ نسخة «النفحات» وعلامة الهديّة المحفوظة في بيروت، وتتابع بيانات طبع كتب أحمد شوحان ومجموعات العيّاش. وتوثّق مكتبتَي الشعفة والكسرة ومجموعة التبني، وتقابل خبر معرض الكتاب الفراتي سنة ١٩٦٠ بوثائق معرض جامعة الفرات سنة ٢٠٢٦."
     }
   ]
 }

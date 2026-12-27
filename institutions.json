@@ -2221,5 +2221,28 @@
       "furat-mayadin-library-selection-workshop-sept2026",
       "nawafith-syrian-gazette-deir-cultural-centres-1600-2019"
     ]
+  },
+  {
+    "id": "shaafa-cultural-station-reading-library",
+    "title": "مكتبة المحطّة الثقافيّة في الشعفة",
+    "type": "مكتبة محطّة ثقافيّة",
+    "summary": "افتُتحت في آب ٢٠٢٦. وتذكر المصادر مجموعتين قدمتا من الشعفة ومن أبنائها في الكويت ضمن رصيد المكتبة.",
+    "places": [
+      "shaafa-cultural-station-place"
+    ],
+    "articles": [
+      "shaafa-cultural-station-reopening-and-library-launch-2026",
+      "shaafa-library-collection-local-and-diaspora-2026"
+    ],
+    "people": [],
+    "events": [
+      "shaafa-cultural-station-reactivation-april2026",
+      "shaafa-cultural-library-opening-august2026"
+    ],
+    "docs": [
+      "furat-shaafa-library-opening-catalogue-aug2026",
+      "furat-shaafa-cultural-station-reopening-sequence-oct2026",
+      "furat-shaafa-cultural-library-nazzal-july2026"
+    ]
   }
 ]
