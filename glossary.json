@@ -738,5 +738,65 @@
     "path": "article-deir-six-quarter-damascus-namliye-household-trade.html",
     "keywords": "نملية خزانة جبن كليجة دمشق",
     "category": "ألفاظ البيت والحِرَف"
+  },
+  {
+    "id": "deir-postmark-transit",
+    "term": "ختم العبور",
+    "display": "ختم العبور",
+    "definition": "علامة بريدية يسجّل بها مكتب وسيط مرور الظرف.",
+    "example": "يذكر فهرس ظرف لندن عبوره القسطنطينيّة.",
+    "path": "article-deir-postal-covers-aleppo-london-tiflis-1892-1909.html",
+    "keywords": "ختم إبطال بريد قسطنطينية طرابزون",
+    "category": "ألفاظ الطرق والمواصلات"
+  },
+  {
+    "id": "deir-postmark-arrival",
+    "term": "ختم الوصول",
+    "display": "ختم الوصول",
+    "definition": "علامة بريديّة تدلّ على ورود الإرسال إلى مكتب الوصول.",
+    "example": "يدلّ خبر الفهرس على وجود ختم وصول في لندن.",
+    "path": "article-deir-postal-covers-aleppo-london-tiflis-1892-1909.html",
+    "keywords": "ختم وصول لندن ظرف بريد",
+    "category": "ألفاظ الطرق والمواصلات"
+  },
+  {
+    "id": "deir-registered-airmail",
+    "term": "البريد الجوّي المسجّل",
+    "display": "البريد الجوّي المسجّل",
+    "definition": "خدمة بريديّة جوّيّة تُعامل فيها الرسالة على أنها مسجّلة.",
+    "example": "تظهر طوابع الجسر على ظرف من دمشق الصالحيّة إلى بيروت.",
+    "path": "article-deir-bridge-airmail-1940-design-and-registered-cover.html",
+    "keywords": "بريد جوي مسجل دمشق ظرف",
+    "category": "ألفاظ الطرق والمواصلات"
+  },
+  {
+    "id": "deir-culvert-road",
+    "term": "العبّارة المائيّة الطرقيّة",
+    "display": "العبّارة المائيّة الطرقيّة",
+    "definition": "منشأة لتصريف المياه عند الطريق وتحافظ على استمرار المجرى عبره.",
+    "example": "يكشف فرع الطرق العبّارات على محور الدير والرقة.",
+    "path": "article-deir-raqqa-culverts-inspection-october-2026.html",
+    "keywords": "عبارة قناة تصريف سيل طريق",
+    "category": "ألفاظ الطرق والمواصلات"
+  },
+  {
+    "id": "deir-road-diversion",
+    "term": "التحويلة",
+    "display": "التحويلة",
+    "definition": "طريق بديل مؤقّت لحمل المرور حول مقطع من الطريق.",
+    "example": "جسر التحويلة في السويعيّة مُقيّد ببيان مستقلّ عن جسرها الأساسيّ.",
+    "path": "article-suwaiya-wadi-ali-bridge-and-detour-2026.html",
+    "keywords": "تحويلة طريق بديل السويعية",
+    "category": "ألفاظ الطرق والمواصلات"
+  },
+  {
+    "id": "deir-postal-service-counter",
+    "term": "الكُوّة البريديّة",
+    "display": "الكُوّة البريديّة",
+    "definition": "نقطة يقدم فيها موظّفو البريد خدمة داخل مرفق مبيّن في الخبر.",
+    "example": "يسمّي خبر شباط الهرابش والقصر العدليّ موضعَي كُوى بريديّة.",
+    "path": "article-deir-western-post-offices-and-counters-2026.html",
+    "keywords": "كوة كُوى بريد مكتب",
+    "category": "ألفاظ الطرق والمواصلات"
   }
 ]

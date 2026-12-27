@@ -1239,5 +1239,109 @@
     "docs": [
       "anha-ali-shoemakers-tabqa-2024"
     ]
+  },
+  {
+    "id": "mayadin-post-office",
+    "title": "مكتب بريد الميادين",
+    "type": "مكتب بريد",
+    "summary": "يتحوّل المكتب في الأخبار المؤرّخة من اقتراح سنة ٢٠٢١ إلى خدمات ورد ذكرها سنة ٢٠٢٢.",
+    "places": [
+      "deir",
+      "mayadin"
+    ],
+    "articles": [
+      "mayadin-post-office-2021-proposal-2022-service"
+    ],
+    "people": [],
+    "events": [],
+    "docs": [
+      "furat-mayadin-post-office-proposed-2021",
+      "thawra-mayadin-post-office-service-2022"
+    ]
+  },
+  {
+    "id": "tabni-shumaytiyya-post-offices",
+    "title": "مكتبا بريد التبنّي والشميطيّة",
+    "type": "مكتبا بريد",
+    "summary": "يسمّيهما خبر افتتاح مكاتب الريف في شباط ٢٠٢٦.",
+    "places": [
+      "tabni-town",
+      "shumaytiyya-village",
+      "deir"
+    ],
+    "articles": [
+      "deir-western-post-offices-and-counters-2026"
+    ],
+    "people": [],
+    "events": [
+      "deir-western-post-opening-2026-event"
+    ],
+    "docs": [
+      "sana-tibni-shumaytiyya-post-offices-feb2026"
+    ]
+  },
+  {
+    "id": "asharah-post-office",
+    "title": "مكتب بريد العشارة",
+    "type": "مكتب بريد",
+    "summary": "عادت إليه الخدمة في أيلول ٢٠٢٦ بعد تجهيز الربط.",
+    "places": [
+      "deir",
+      "ashara-terqa"
+    ],
+    "articles": [
+      "asharah-post-reopening-and-fibre-september-2026"
+    ],
+    "people": [],
+    "events": [
+      "asharah-post-office-reopened-2026-event"
+    ],
+    "docs": [
+      "sana-asharah-post-office-reopened-sep2026",
+      "chamtimes-asharah-connection-before-post-reopening"
+    ]
+  },
+  {
+    "id": "hamidiyya-post-building-deir",
+    "title": "مركز بريد الحميديّة في المدينة",
+    "type": "مركز بريد",
+    "summary": "تعيّنه الجولة التفقّديّة في كانون الثاني ٢٠٢٦ بصفته مركز المدينة الرئيسيّ.",
+    "places": [
+      "deir",
+      "hamidiyya-deir-city"
+    ],
+    "articles": [
+      "deir-hamidiyya-post-offices-damage-survey-jan-2026"
+    ],
+    "people": [],
+    "events": [
+      "deir-hamidiyya-post-survey-2026-event"
+    ],
+    "docs": [
+      "sana-deir-hamidiyya-khasham-post-survey-jan2026",
+      "sana-deir-hamidiyya-post-survey-photos-2026"
+    ]
+  },
+  {
+    "id": "boukamal-bus-departure-centre",
+    "title": "مركز انطلاق حافلات البوكمال",
+    "type": "محطّة نقل ركّاب",
+    "summary": "أعادت المؤسّسة فتحه في آب ٢٠٢٥، وذكر خبرها السفر المباشر إلى دمشق.",
+    "places": [
+      "abu-kamal",
+      "deir"
+    ],
+    "articles": [
+      "boukamal-bus-station-reopening-august-2025"
+    ],
+    "people": [
+      "khaled-ali-transport-deir"
+    ],
+    "events": [
+      "boukamal-bus-station-opening-2025-event"
+    ],
+    "docs": [
+      "sana-boukamal-bus-station-reopen-2025"
+    ]
   }
 ]

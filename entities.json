@@ -1547,5 +1547,96 @@
     "links": [],
     "period": "recent",
     "type": "شخص"
+  },
+  {
+    "id": "ibn-aqab-caravan-deir",
+    "name": "ابن عكّاب",
+    "aliases": [
+      "ابن عكاب",
+      "قافلة ابن عكّاب"
+    ],
+    "summary": "اسمٌ ربطه الراوي بقافلة سفر أوائل ١٩٢١ بين دمشق والدير.",
+    "relation": "ترد الصيغة في كتاب «البادية»، واسم صاحب القافلة الكامل بحاجة إلى شاهد آخر.",
+    "refs": [
+      "rawi-badiya-1949-ibn-aqab-caravan-map-route"
+    ],
+    "places": [
+      "deir",
+      "damascus-city"
+    ],
+    "articles": [
+      "deir-rawi-ibn-aqab-caravan-1921-stages"
+    ],
+    "events": [],
+    "roles": [
+      {
+        "label": "قيد سفر بالقافلة",
+        "detail": "ترد الصيغة في كتاب «البادية»، واسم صاحب القافلة الكامل بحاجة إلى شاهد آخر.",
+        "source": "rawi-badiya-1949-ibn-aqab-caravan-map-route"
+      }
+    ],
+    "links": [],
+    "period": "modern",
+    "type": "شخص"
+  },
+  {
+    "id": "jaber-alhajj-rabah-caravan",
+    "name": "جابر الحاجّ رباح",
+    "aliases": [
+      "جابر الحاج رباح"
+    ],
+    "summary": "يسمّيه عبد الجبّار الراوي بين رفاقه في رحلة القافلة إلى الدير.",
+    "relation": "يظهر اسمه عند نهاية وصف السفر في الطبعة الثانية من كتاب «البادية».",
+    "refs": [
+      "rawi-badiya-1949-ibn-aqab-caravan-map-route"
+    ],
+    "places": [
+      "deir"
+    ],
+    "articles": [
+      "deir-rawi-ibn-aqab-caravan-1921-stages"
+    ],
+    "events": [],
+    "roles": [
+      {
+        "label": "رفيق سفر في شهادة",
+        "detail": "يظهر اسمه عند نهاية وصف السفر في الطبعة الثانية من كتاب «البادية».",
+        "source": "rawi-badiya-1949-ibn-aqab-caravan-map-route"
+      }
+    ],
+    "links": [],
+    "period": "modern",
+    "type": "شخص"
+  },
+  {
+    "id": "khaled-ali-transport-deir",
+    "name": "خالد العلي، مدير نقل الركّاب",
+    "aliases": [
+      "خالد العلي"
+    ],
+    "summary": "يدير مؤسّسة نقل الركّاب بدير الزور بحسب خبر افتتاح محطّة البوكمال.",
+    "relation": "يصف الانطلاق المباشر من البوكمال إلى دمشق في تصريح آب ٢٠٢٥.",
+    "refs": [
+      "sana-boukamal-bus-station-reopen-2025"
+    ],
+    "places": [
+      "deir",
+      "abu-kamal",
+      "damascus-city"
+    ],
+    "articles": [
+      "boukamal-bus-station-reopening-august-2025"
+    ],
+    "events": [],
+    "roles": [
+      {
+        "label": "إدارة نقل الركّاب",
+        "detail": "يصف الانطلاق المباشر من البوكمال إلى دمشق في تصريح آب ٢٠٢٥.",
+        "source": "sana-boukamal-bus-station-reopen-2025"
+      }
+    ],
+    "links": [],
+    "period": "recent",
+    "type": "شخص"
   }
 ]

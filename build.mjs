@@ -199,10 +199,9 @@ function validateContent() {
     assert.ok(f.evidence.length && f.articles.every(id=>byArticle.has(id)), f.id);
     assert.ok(Object.hasOwn(familyEntryTypes, familyType(f)), f.id);
     assert.ok(f.see.every(id=>byFamily.has(id)&&id!==f.id),f.id);
-    if (f.lookupForms) {
-      assert.ok(f.lookupForms.every(form=>typeof form==="string"&&form.trim()),f.id);
-      assert.equal(new Set([f.name,...f.variants,...f.lookupForms]).size,1+f.variants.length+f.lookupForms.length,f.id);
-    }
+    const forms = [f.name, ...f.variants, ...(f.lookupForms ?? [])];
+    assert.ok(forms.every(form => typeof form === "string" && form.trim()), f.id);
+    assert.equal(new Set(forms).size, forms.length, f.id);
     validateReferences({refs:f.evidence.map(e=>e.source)});
     for(const e of f.evidence) {
       assert.ok(Object.hasOwn(familyLabels,e.kind),f.id);
@@ -255,7 +254,8 @@ function validateContent() {
     } else {
       assert.ok(Number.isFinite(place.lat) && Math.abs(place.lat) <= 90, place.id);
       assert.ok(Number.isFinite(place.lon) && Math.abs(place.lon) <= 180, place.id);
-      assert.ok(["www.openstreetmap.org","mapcarta.com","gertrudebell.ncl.ac.uk","whc.unesco.org"].includes(new URL(place.reference).hostname), place.id);
+      assert.ok(["www.openstreetmap.org","mapcarta.com","gertrudebell.ncl.ac.uk","whc.unesco.org",
+        "assets.publishing.service.gov.uk","syriaca.org"].includes(new URL(place.reference).hostname), place.id);
     }
     validateReferences({ ...place, refs: place.sources });
     for (const id of place.articles) assert.ok(articles.some(item => item.id === id), id);
@@ -643,11 +643,11 @@ function familyAssessment({grade, witnesses, gap, question}) {
   </div>`;
 }
 for (const family of families) {
-  const recorded = (familyResearch[family.id] || []).length;
+  const readings = familyResearch[family.id] ?? [];
   const description = familyRecords.find(record => record.path === familyPath(family.id)).text;
   const indexLink = "families.html#" + family.id;
-  const refs = [...new Set([...family.evidence.map(e => e.source), ...(familyResearch[family.id] || []).flatMap(n => n.refs)])];
-  const periodNote = recorded
+  const refs = [...new Set([...family.evidence.map(e => e.source), ...readings.flatMap(n => n.refs)])];
+  const periodNote = readings.length
     ? "قراءات للشواهد المتاحة وما يلزم للتحقّق من تاريخ استعمال الاسم وأماكن وروده."
     : "مواضع ورود الاسم في القوائم والشواهد المتاحة.";
   page(familyPath(family.id), family.name + " · عائلات دير الزور", description, `
@@ -662,12 +662,22 @@ for (const family of families) {
       <aside aria-label="دليل الصفحة">
         <nav aria-label="أقسام الصفحة"><ul>
           ${Object.entries(familySections).map(([section,title])=>`<li><a href="#${section}">${title}</a></li>`).join("")}
+          ${readings.length ? `<li><a href="#family-readings">جدول القراءات</a></li>` : ""}
           <li><a href="#family-refs">المراجع</a></li></ul>
         </nav>
         <a href="${indexLink}">موضع الاسم في الفهرس</a>
       </aside>
       <article class="reading family-study" aria-label="مواد الصفحة وشواهدها">
         ${Object.entries(familySections).map(([id,title])=>renderFamilySection(family,id,title)).join("")}
+        ${readings.length ? `<section id="family-readings"><h2>جدول القراءات</h2>
+          <div class="table-wrap" tabindex="0" role="region" aria-label="جدول قراءات هذا المدخل"><table>
+          <thead><tr><th scope="col">القراءة</th><th scope="col">درجة الثبوت</th><th scope="col">الأسانيد</th><th scope="col">مسألة التحقيق</th></tr></thead>
+          <tbody>${readings.map((note, index) => `<tr>
+            <th scope="row"><a href="#${html(note.id ? `claim-${note.id}` : note.section)}">${familySections[note.section]} (${number(index + 1)})</a></th>
+            <td>${familyGrades[note.assessment?.grade] ?? "قيد التحقيق"}</td>
+            <td>${note.refs.map(id => `<a href="${sourcePath(id)}">${html(sourcesById.get(id).title)}</a>`).join(" · ")}</td>
+            <td>${note.assessment?.question ? `<a href="${questionPath(note.assessment.question)}">${html(questions.find(entry=>entry.id===note.assessment.question).title)}</a>` : "—"}</td>
+          </tr>`).join("")}</tbody></table></div></section>` : ""}
         <section id="family-refs"><h2>المراجع</h2>${citations(refs)}
           ${family.see.length ? `<p>أسماء للمقارنة · ${family.see.map(familyLink).join("، ")}</p>` : ""}
           ${family.articles.length ? `<h3>دراسات ذات صلة</h3><ul class="citations">${family.articles.map(id => `<li><a href="${articlePath(id)}">${html(byArticle.get(id).title)}</a></li>`).join("")}</ul>` : ""}
@@ -680,15 +690,19 @@ const familyReviewNotes = Object.values(familyResearch).flat();
 const familyReviewDescription = "حصيلة توثيق أخبار أسر دير الزور وفجوات التحقيق.";
 const familyReviewGrades = [...Object.entries(familyGrades), ["unresolved", "قيد التحقيق"]];
 const familyGradeCounts = Object.groupBy(familyReviewNotes.filter(note => note.assessment), note => note.assessment.grade);
+const familyTypeCounts = Object.groupBy(families, familyType);
+const familyVariantCount = families.reduce((total, family) => total + family.variants.length, 0);
 page("families-review.html", "حصيلة توثيق عائلات دير الزور", familyReviewDescription, `
   ${heading("حصيلة توثيق عائلات دير الزور", "تُحصى الصفحات والقراءات والمصادر كلٌّ على حدة.")}
   <article class="reading">
     <dl class="source-facts">
       <div><dt>مداخل الفهرس</dt><dd>${number(families.length)}</dd></div>
-      <div><dt>الأسر</dt><dd>${number(families.filter(family=>familyType(family)==="family").length)}</dd></div>
+      <div><dt>مداخل الأسر المميّزة</dt><dd>${number(familyTypeCounts.family?.length ?? 0)}</dd></div>
+      <div><dt>الصيغ المُحالة إلى مداخلها</dt><dd>${number(familyVariantCount)}</dd></div>
       <div><dt>القراءات المسندة</dt><dd>${number(familyReviewNotes.length)}</dd></div>
       <div><dt>بطاقات المصادر</dt><dd>${number(new Set(familyReviewNotes.flatMap(note => note.refs)).size)}</dd></div>
     </dl>
+    <ul class="citations" aria-label="عدد المداخل بحسب نوع الاسم">${Object.entries(familyEntryTypes).map(([type,label]) => `<li>${label} · ${number(familyTypeCounts[type]?.length ?? 0)}</li>`).join("")}</ul>
     <ul class="citations" aria-label="عدد القراءات بحسب درجة الثبوت">${familyReviewGrades.map(([grade,label]) => `<li>${label} · ${number(familyGradeCounts[grade]?.length ?? 0)}</li>`).join("")}</ul>
     <p><a href="families.html">فهرس العائلات</a> · <a href="method.html#family-documentation">كيف تُقرأ درجات التوثيق؟</a></p>
   </article>`);

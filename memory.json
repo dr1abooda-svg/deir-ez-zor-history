@@ -345,6 +345,50 @@
         "creditUrl": "https://commons.wikimedia.org/wiki/File%3ADeir_ez-Zor_%28%D8%AF%D9%8E%D9%8A%D9%92%D8%B1%D9%8F_%D9%B1%D9%84%D8%B2%D9%8F%D9%91%D9%88%D8%B1%D9%90%29%2C_Syria_-_Market_day_at_Deir_es-Zor%2C_women_with_bundles_-_PHBZ024_2016_2502_-_Dumbarton_Oaks.jpg",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
       }
+    },
+    {
+      "id": "deir-bridge-1931-inaugural-group-memory",
+      "title": "صورة من حفل افتتاح الجسر المعلّق",
+      "date": "٢٣ أيّار ١٩٣١",
+      "source": "pcm-deir-suspension-bridge-inauguration-1931",
+      "kind": "صورة فوتوغرافية",
+      "note": "الشكل الرابع في صفحة افتتاح الجسر من نشرة الأشغال.",
+      "article": "deir-suspension-bridge-inauguration-23-may-1931",
+      "period": "modern",
+      "place": "suspension-bridge"
+    },
+    {
+      "id": "deir-1931-floating-ferry-pcm-memory",
+      "title": "عبّارة الفرات في نشرة الجسر المعلّق",
+      "date": "نشرها العدد الصادر سنة ١٩٣١",
+      "source": "pcm-deir-suspension-bridge-inauguration-1931",
+      "kind": "صورة فوتوغرافية",
+      "note": "الشكل الأول في ص ٤٣. لا تعيّن البطاقة زمن التقاط الصورة.",
+      "article": "deir-bridge-materials-jerablus-rail-and-river-1931",
+      "period": "modern",
+      "place": "deir"
+    },
+    {
+      "id": "deir-1940-airmail-registered-cover-memory",
+      "title": "صورة ظرف يحمل سلسلة طوابع جسر الدير",
+      "date": "١٥ أيّار ١٩٤٠",
+      "source": "kugel-airmail-series-deir-bridge-1940",
+      "kind": "صورة فوتوغرافية",
+      "note": "تُعاين الفئات في لوحة عرض بريد جوّي تسجّل ظرفًا من دمشق الصالحيّة إلى بيروت.",
+      "article": "deir-bridge-airmail-1940-design-and-registered-cover",
+      "period": "modern",
+      "place": "deir"
+    },
+    {
+      "id": "deir-hamidiyya-post-visit-memory",
+      "title": "معاينة مركز بريد الحميديّة في المدينة",
+      "date": "٢٣ كانون الثاني ٢٠٢٦",
+      "source": "sana-deir-hamidiyya-post-survey-photos-2026",
+      "kind": "صورة فوتوغرافية",
+      "note": "ألبوم ناشر الخبر في صفحة الصور.",
+      "article": "deir-hamidiyya-post-offices-damage-survey-jan-2026",
+      "period": "recent",
+      "place": "hamidiyya-deir-city"
     }
   ],
   "testimonies": [
@@ -477,6 +521,18 @@
       "source": "enab-print-clay-ovens-655-2024",
       "place": "al-hari-abu-kamal",
       "article": "deir-clay-tannur-sales-abu-hardub-hari-2024",
+      "period": "recent"
+    },
+    {
+      "id": "deir-decmber-student-crossing-memory",
+      "title": "شذى الراشد تصف رحلتها إلى الجامعة",
+      "summary": "تروي أثر الانتظار في محاضراتها قبل عودة الجسر المعدنيّ.",
+      "published": "كانون الأوّل ٢٠٢٦",
+      "recalled": "عبور النهر للدراسة في الفترة السابقة",
+      "access": "تُقرأ الإفادة في خبر عنب بلدي.",
+      "source": "enab-deir-metal-bridge-student-market-dec2026",
+      "place": "deir-metal-bridge",
+      "article": "deir-metal-bridge-december-2026-daily-crossing",
       "period": "recent"
     }
   ],
@@ -732,6 +788,24 @@
         }
       ],
       "conclusion": "تعيّن البطاقتان المدينة والسنة، ويظلّ موضع كلّ واجهة في السوق قيد المطابقة."
+    },
+    {
+      "id": "mayadin-temporary-crossing-and-bridge-project-memory",
+      "title": "معبر الميادين والمشروع الأساسيّ",
+      "type": "خبران مؤرّخان",
+      "items": [
+        {
+          "source": "sana-mayadin-opening-photos-august-2026",
+          "article": "mayadin-crossings-temporary-and-main-project-2026",
+          "detail": "صفحة افتتاح المعبر المؤقّت في آب."
+        },
+        {
+          "source": "furat-siyasiya-mayadin-project-progress-december-2026",
+          "article": "mayadin-crossings-temporary-and-main-project-2026",
+          "detail": "قيد إنجاز الجسر الأساسيّ في كانون الأوّل."
+        }
+      ],
+      "conclusion": "تُفهرَس صورة الافتتاح وخبر الأشغال في سجلّين لأنّهما يصفان عملين متوازيين."
     }
   ]
 }

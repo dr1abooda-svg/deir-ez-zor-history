@@ -1052,5 +1052,93 @@
     },
     "synthesis": "النسختان للتحقيق نفسه، والمقابلة هنا لإحكام قراءة الاسمين ومسار الصنع والبيع.",
     "followup": "hari-shatti-tannur-family-orders"
+  },
+  {
+    "id": "deir-suspension-span-readings-comparison",
+    "title": "قياس الجسر في نشرة ١٩٣١ وجرد ١٩٤٩",
+    "question": "إلى ماذا يعود اختلاف الطول وعدد الفتحات؟",
+    "left": {
+      "source": "pcm-deir-suspension-bridge-inauguration-1931",
+      "finding": "٤٠٦ أمتار وخمس فتحات."
+    },
+    "right": {
+      "source": "ibrd-finne-syrian-roads-1949-inventory-1951",
+      "finding": "٧٢٠ قدمًا وثلاثة أقسام."
+    },
+    "synthesis": "يبقى كلّ بيان في قيده إلى مطابقة المنشأة ونطاق القياس برسم معاصر.",
+    "followup": "deir-two-channel-bridge-dimensions-compared"
+  },
+  {
+    "id": "suwar-photo-and-1960-plan-comparison",
+    "title": "الصور بين وصف الجسر المصوّر وخطة سنة ١٩٦٠",
+    "question": "أيّ بناء يشير إليه المصدران؟",
+    "left": {
+      "source": "timbresponts-suwar-deir-gisclard-pair",
+      "finding": "خبر الجسر المصوّر سنة ١٩٢٨."
+    },
+    "right": {
+      "source": "syria-planning-fiveyear-bridges-1960",
+      "finding": "جسر في الصور على قائمة الخابور."
+    },
+    "synthesis": "تعيين الاستبدال أو استمرار المنشأة يحتاج إلى خريطة واستلام مؤرّخ.",
+    "followup": "suwar-khabur-bridge-plan-to-construction"
+  },
+  {
+    "id": "london-deir-cover-similar-descriptions",
+    "title": "قيدا ظرف لندن سنة ١٨٩٦",
+    "question": "ما الذي تضيفه البطاقة الثانية؟",
+    "left": {
+      "source": "gaertner-auction31-deir-letters-1385-1387-1389",
+      "finding": "إرسال من الدير وعبور القسطنطينيّة ووصول لندن."
+    },
+    "right": {
+      "source": "koehler-auction386-deir-london-cover-16020",
+      "finding": "وصف مماثل وصيغة رقميّة لتاريخ الوصول."
+    },
+    "synthesis": "يُطلب تصوير الوجه والظهر لتمييز احتمال إعادة فهرسة الظرف نفسه.",
+    "followup": "deir-1896-1909-postal-cover-fronts-and-backs"
+  },
+  {
+    "id": "mayadin-post-proposal-and-service-comparison",
+    "title": "المكتب البريديّ في الميادين من الاقتراح إلى العمل",
+    "question": "متى يظهر عمل المكتب في الخبر؟",
+    "left": {
+      "source": "furat-mayadin-post-office-proposed-2021",
+      "finding": "يتحدّث الفرع عن فتح مستهدف سنة ٢٠٢١."
+    },
+    "right": {
+      "source": "thawra-mayadin-post-office-service-2022",
+      "finding": "يثبت عمل المكتب وخدماته في خبر سنة ٢٠٢٢."
+    },
+    "synthesis": "تظلّ وثيقة يوم الافتتاح مطلوبة إلى جانب خبر الخدمة.",
+    "followup": "mayadin-post-office-opening-and-first-quarter-count"
+  },
+  {
+    "id": "ashara-fibre-and-mail-comparison",
+    "title": "اتصال مركز العشارة وفتح المكتب",
+    "question": "ما الخطوة التي يؤرّخها كلّ خبر؟",
+    "left": {
+      "source": "chamtimes-asharah-connection-before-post-reopening",
+      "finding": "تجهيز للربط قبل إعادة التشغيل."
+    },
+    "right": {
+      "source": "sana-asharah-post-office-reopened-sep2026",
+      "finding": "فتح مكتب البريد في ١ أيلول ٢٠٢٦."
+    },
+    "synthesis": "تُثبت الصلة الزمنيّة بحفظ قيد التجهيز وقيد الافتتاح."
+  },
+  {
+    "id": "bus-caravan-maps-1921-and-1949",
+    "title": "مسار قافلة تدمر وجرد طريق البادية",
+    "question": "ما حدود زمن السفر ووصف الطريق؟",
+    "left": {
+      "source": "rawi-badiya-1949-ibn-aqab-caravan-map-route",
+      "finding": "يقيّد منازل الرحلة كما تذكّرها مسافر سنة ١٩٢١."
+    },
+    "right": {
+      "source": "ibrd-finne-syrian-roads-1949-inventory-1951",
+      "finding": "يقيّد الطول والسطح في وصف الطريق سنة ١٩٤٩."
+    },
+    "synthesis": "تُسند رحلة القافلة إلى شاهدها، ووصف السطح إلى زمن المسح."
   }
 ]

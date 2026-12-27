@@ -1719,5 +1719,75 @@
       },
       "relatedFamily": "family-al-aani-nisba"
     }
+  ],
+  "family-ibn-aqab-caravan-name": [
+    {
+      "id": "source-name",
+      "section": "history",
+      "text": "يربط الراوي اسم ابن عكّاب بالقافلة التي سافر معها من دمشق إلى دير الزور. يظهر الاسم في صيغة واحدة في النصّ المتاح.",
+      "refs": [
+        "rawi-badiya-1949-ibn-aqab-caravan-map-route"
+      ],
+      "profile": "ibn-aqab-caravan-deir",
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "rawi-badiya-1949-ibn-aqab-caravan-map-route",
+            "type": "original",
+            "locator": "ص ٥٦، مطلع الرحلة من دمشق إلى العراق"
+          }
+        ],
+        "gap": "تُطلب وثيقة ذات أسماء كاملة لتعيين صاحب القافلة وصلته بالأسماء القريبة.",
+        "question": "deir-rawi-caravan-ibn-aqab-rabah-records"
+      }
+    }
+  ],
+  "family-rabah-jaber-caravan-name": [
+    {
+      "id": "source-name",
+      "section": "people",
+      "text": "يذكر عبد الجبّار الراوي جابر الحاجّ رباح بين مرافقيه في رحلة أوائل ١٩٢١. تُثبت صيغة الاسم في نصّ الطبعة الثانية من البادية.",
+      "refs": [
+        "rawi-badiya-1949-ibn-aqab-caravan-map-route"
+      ],
+      "profile": "jaber-alhajj-rabah-caravan",
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "rawi-badiya-1949-ibn-aqab-caravan-map-route",
+            "type": "original",
+            "locator": "ص ٥٧، خاتمة المبحث ٢٩"
+          }
+        ],
+        "gap": "لا تتضمّن الفقرة سجّلًا لقراباته أو فروع بيته. تُطلب ترجمة أو وثيقة معاصرة.",
+        "question": "deir-rawi-caravan-ibn-aqab-rabah-records"
+      }
+    }
+  ],
+  "family-ali-khaled-transport-deir-name": [
+    {
+      "id": "source-name",
+      "section": "people",
+      "text": "يورد خبر ١٧ آب ٢٠٢٥ خالد العلي في إدارة النقل. تُحفظ الصيغة مع المؤسّسة وزمن الخبر، وتتاح إحالة إلى الاسم المتشابه في قيد مختلف.",
+      "refs": [
+        "sana-boukamal-bus-station-reopen-2025"
+      ],
+      "profile": "khaled-ali-transport-deir",
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "sana-boukamal-bus-station-reopen-2025",
+            "type": "original",
+            "locator": "فقرة قول مدير مؤسسة نقل الركّاب"
+          }
+        ],
+        "gap": "المهنة والموضع سياق ضبط للاسم، وتوثيق أيّ صلة بين القيدين يحتاج ترجمة أو وثيقة شخصيّة منشورة.",
+        "question": "deir-khaled-ali-transport-name-distinction"
+      },
+      "relatedFamily": "family-al-ali-tabqa-shoemaking"
+    }
   ]
 }

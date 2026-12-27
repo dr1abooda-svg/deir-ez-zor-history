@@ -431,8 +431,7 @@
     "entryType": "label",
     "name": "الفراتي",
     "variants": [
-      "محمّد الفراتي",
-      null
+      "محمّد الفراتي"
     ],
     "lookupForms": [
       "محمد بن عطا الله بن محمود عبود"
@@ -925,7 +924,9 @@
     "articles": [
       "deir-tabqa-ali-shoemaking-three-generations"
     ],
-    "see": [],
+    "see": [
+      "family-ali-khaled-transport-deir-name"
+    ],
     "evidence": [
       {
         "kind": "journey",
@@ -1070,6 +1071,80 @@
         "source": "raseef-deir-six-minus-quarter-damascus-2019",
         "info": "يذكر التقرير مازن العاني في سياق إدارة مطعم «ستّة إلّا ربع» وطعام الأسر الديريّة.",
         "place": "damascus-city"
+      }
+    ]
+  },
+  {
+    "id": "family-ibn-aqab-caravan-name",
+    "name": "ابن عكّاب في رحلة الراوي",
+    "variants": [
+      "ابن عكاب",
+      "قافلة ابن عكّاب"
+    ],
+    "lookupForms": [
+      "قافلة دمشق دير الزور ١٩٢١"
+    ],
+    "entryType": "recordedName",
+    "articles": [
+      "deir-rawi-ibn-aqab-caravan-1921-stages"
+    ],
+    "see": [],
+    "evidence": [
+      {
+        "kind": "record",
+        "source": "rawi-badiya-1949-ibn-aqab-caravan-map-route",
+        "info": "يسمّي عبد الجبّار الراوي قافلة ابن عكّاب في خبر سفره أوائل ١٩٢١.",
+        "place": "deir"
+      }
+    ]
+  },
+  {
+    "id": "family-rabah-jaber-caravan-name",
+    "name": "رباح في شهادة جابر الحاجّ رباح",
+    "variants": [
+      "جابر الحاج رباح",
+      "جابر الحاجّ رباح"
+    ],
+    "lookupForms": [
+      "جابر رباح رحلة ١٩٢١"
+    ],
+    "entryType": "recordedName",
+    "articles": [
+      "deir-rawi-ibn-aqab-caravan-1921-stages"
+    ],
+    "see": [],
+    "evidence": [
+      {
+        "kind": "record",
+        "source": "rawi-badiya-1949-ibn-aqab-caravan-map-route",
+        "info": "يسمّي الراوي جابر الحاجّ رباح في ختام وصف وصوله إلى دير الزور.",
+        "place": "deir"
+      }
+    ]
+  },
+  {
+    "id": "family-ali-khaled-transport-deir-name",
+    "name": "العلي في خبر خالد العلي للنقل",
+    "variants": [
+      "خالد العلي في النقل",
+      "خالد العلي مدير نقل الركّاب"
+    ],
+    "lookupForms": [
+      "افتتاح كراج البوكمال ٢٠٢٥"
+    ],
+    "entryType": "recordedName",
+    "articles": [
+      "boukamal-bus-station-reopening-august-2025"
+    ],
+    "see": [
+      "family-al-ali-tabqa-shoemaking"
+    ],
+    "evidence": [
+      {
+        "kind": "record",
+        "source": "sana-boukamal-bus-station-reopen-2025",
+        "info": "يسمّي الخبر خالد العلي مدير مؤسّسة نقل الركّاب بدير الزور في سياق افتتاح المحطّة.",
+        "place": "abu-kamal"
       }
     ]
   }

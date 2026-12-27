@@ -369,7 +369,32 @@
       "deir-shishbarak-first-ramadan-iftar",
       "deir-abu-kamal-hanini-suhur-ingredients",
       "old-deir-abu-shayma-noodle-pantry",
-      "deir-clay-tannur-sales-abu-hardub-hari-2024"
+      "deir-clay-tannur-sales-abu-hardub-hari-2024",
+      "deir-postal-covers-aleppo-london-tiflis-1892-1909",
+      "deir-rawi-ibn-aqab-caravan-1921-stages",
+      "deir-suspension-bridge-inauguration-23-may-1931",
+      "deir-bridge-materials-jerablus-rail-and-river-1931",
+      "deir-euphrates-two-channels-bridges-finne-1951",
+      "suwar-khabur-gisclard-bridge-1928-and-1960-plan",
+      "deir-ash-sabkha-tabni-euphrates-road-1949",
+      "deir-qutayfa-sukhna-palmyra-road-seasonality-1949",
+      "deir-khabur-bridges-fiveyear-plan-1960",
+      "deir-bridge-airmail-1940-design-and-registered-cover",
+      "deir-palmyra-rutbah-rerouting-press-1935",
+      "boukamal-1987-bridge-and-susa-wooden-crossing",
+      "asharah-bridge-three-reports-2026",
+      "mayadin-crossings-temporary-and-main-project-2026",
+      "deir-siyasiya-bridge-progress-2026-three-reports",
+      "deir-metal-bridge-december-2026-daily-crossing",
+      "deir-raqqa-culverts-inspection-october-2026",
+      "deir-hasakeh-highway-ramco-scope-100-and-95",
+      "suwaiya-wadi-ali-bridge-and-detour-2026",
+      "mayadin-post-office-2021-proposal-2022-service",
+      "deir-western-post-offices-and-counters-2026",
+      "asharah-post-reopening-and-fibre-september-2026",
+      "deir-hamidiyya-post-offices-damage-survey-jan-2026",
+      "boukamal-phone-and-post-building-services-2022-2026",
+      "boukamal-bus-station-reopening-august-2025"
     ],
     "questions": [
       "identify-crossings",
@@ -541,7 +566,18 @@
       "kidner-market-street-1995-identification",
       "aisha-loom-labelled-parts",
       "mazmala-bukhari-house-plan",
-      "farhan-abaya-issue-38-original"
+      "farhan-abaya-issue-38-original",
+      "deir-1896-1909-postal-cover-fronts-and-backs",
+      "deir-rawi-caravan-ibn-aqab-rabah-records",
+      "deir-suspension-bridge-opening-construction-records",
+      "deir-two-channel-bridge-dimensions-compared",
+      "suwar-khabur-bridge-plan-to-construction",
+      "deir-palmyra-rutbah-press-original-pages",
+      "deir-siyasiya-bridge-acceptance-log",
+      "ramco-deir-hasakeh-100-95-km-contract",
+      "mayadin-post-office-opening-and-first-quarter-count",
+      "boukamal-wooden-and-1987-bridge-registers",
+      "deir-khaled-ali-transport-name-distinction"
     ],
     "area": "city",
     "lat": 35.33117867,
@@ -668,11 +704,17 @@
     ],
     "articles": [
       "euphrates-crossings",
-      "huweiqa-divider-and-bridge-names"
+      "huweiqa-divider-and-bridge-names",
+      "deir-suspension-bridge-inauguration-23-may-1931",
+      "deir-bridge-materials-jerablus-rail-and-river-1931",
+      "deir-euphrates-two-channels-bridges-finne-1951",
+      "deir-bridge-airmail-1940-design-and-registered-cover"
     ],
     "questions": [
       "identify-crossings",
-      "huweiqa-street-alias"
+      "huweiqa-street-alias",
+      "deir-suspension-bridge-opening-construction-records",
+      "deir-two-channel-bridge-dimensions-compared"
     ],
     "area": "city",
     "lat": null,
@@ -715,7 +757,8 @@
       "khabur-headwaters-and-busayrah-confluence-1884",
       "khabur-33-villages-in-1884-memorandum",
       "zor-water-and-administrative-plans-1892",
-      "furat-three-qadas-table-1932"
+      "furat-three-qadas-table-1932",
+      "deir-hamidiyya-post-offices-damage-survey-jan-2026"
     ],
     "questions": [
       "bank-toponym",
@@ -938,7 +981,9 @@
       "deir-nahiya-directors-decree-95-1925",
       "hilal-zor-districts-and-local-group-labels",
       "furat-three-qadas-table-1932",
-      "deir-courts-service-resumption-june-2025"
+      "deir-courts-service-resumption-june-2025",
+      "asharah-bridge-three-reports-2026",
+      "asharah-post-reopening-and-fibre-september-2026"
     ],
     "questions": [
       "ashara-village-school-opening-records",
@@ -1004,7 +1049,13 @@
       "deir-mens-qanbaz-hajiya-fur-seasons",
       "abu-kamal-dar-jukh-gulf-tailoring-2026",
       "deir-abu-kamal-hanini-suhur-ingredients",
-      "deir-clay-tannur-sales-abu-hardub-hari-2024"
+      "deir-clay-tannur-sales-abu-hardub-hari-2024",
+      "deir-ash-sabkha-tabni-euphrates-road-1949",
+      "deir-palmyra-rutbah-rerouting-press-1935",
+      "boukamal-1987-bridge-and-susa-wooden-crossing",
+      "suwaiya-wadi-ali-bridge-and-detour-2026",
+      "boukamal-phone-and-post-building-services-2022-2026",
+      "boukamal-bus-station-reopening-august-2025"
     ],
     "questions": [
       "deir-electricity-original-register",
@@ -1021,7 +1072,9 @@
       "deir-qaimmaqam-names-1918",
       "deir-adliya-resumption-dated-order-2025",
       "deir-post-judicial-record-first-issues-2026",
-      "hari-shatti-tannur-family-orders"
+      "hari-shatti-tannur-family-orders",
+      "boukamal-wooden-and-1987-bridge-registers",
+      "deir-khaled-ali-transport-name-distinction"
     ]
   },
   {
@@ -1134,7 +1187,9 @@
       "furat-governorate-administrative-bodies-1936",
       "qaimmaqam-postings-raqqa-hasakeh-160-1925",
       "mutassarifs-appointment-classes-245-1926",
-      "deir-tabqa-ali-shoemaking-three-generations"
+      "deir-tabqa-ali-shoemaking-three-generations",
+      "deir-ash-sabkha-tabni-euphrates-road-1949",
+      "deir-raqqa-culverts-inspection-october-2026"
     ],
     "questions": [
       "raqqa-allegiance-order",
@@ -1423,7 +1478,8 @@
       "harmoon-deir-east"
     ],
     "articles": [
-      "deir-eastward-khsarat-sinaa-harabish"
+      "deir-eastward-khsarat-sinaa-harabish",
+      "deir-western-post-offices-and-counters-2026"
     ],
     "questions": [],
     "area": "city",
@@ -1619,7 +1675,11 @@
       "deir-postal-judicial-record-service-expansion-2026",
       "amsha-dadouni-rudaysat-old-deir-trade",
       "mayadin-qunu-and-asaya-womens-dress",
-      "deir-mens-qanbaz-hajiya-fur-seasons"
+      "deir-mens-qanbaz-hajiya-fur-seasons",
+      "deir-ash-sabkha-tabni-euphrates-road-1949",
+      "deir-palmyra-rutbah-rerouting-press-1935",
+      "mayadin-crossings-temporary-and-main-project-2026",
+      "mayadin-post-office-2021-proposal-2022-service"
     ],
     "questions": [
       "deir-electricity-original-register",
@@ -1634,7 +1694,8 @@
       "deir-adliya-resumption-dated-order-2025",
       "deir-post-judicial-record-first-issues-2026",
       "amsha-dadouni-dwelling-and-witness",
-      "mayadin-asaya-dress-piece-photo"
+      "mayadin-asaya-dress-piece-photo",
+      "mayadin-post-office-opening-and-first-quarter-count"
     ],
     "area": "near",
     "lat": 35.0191,
@@ -2140,7 +2201,8 @@
     "articles": [
       "deir-meskene-and-tadmur-eastern-routes-1920",
       "deir-western-road-khans-tabni-meskene",
-      "deir-meskene-derzor-forced-deportation-1915"
+      "deir-meskene-derzor-forced-deportation-1915",
+      "deir-ash-sabkha-tabni-euphrates-road-1949"
     ],
     "questions": [
       "deir-western-road-khan-inventory"
@@ -2186,7 +2248,10 @@
       "furat-governorate-administrative-bodies-1936",
       "qaimmaqam-postings-raqqa-hasakeh-160-1925",
       "mutassarifs-appointment-classes-245-1926",
-      "makram-atassi-deir-governor-dating"
+      "makram-atassi-deir-governor-dating",
+      "deir-euphrates-two-channels-bridges-finne-1951",
+      "deir-khabur-bridges-fiveyear-plan-1960",
+      "deir-hasakeh-highway-ramco-scope-100-and-95"
     ],
     "questions": [
       "deir-hasakeh-1926-bridge-record",
@@ -2196,7 +2261,9 @@
       "furat-jazira-order-number-1930",
       "karo-kabro-cartographic-witness",
       "makram-atassi-deir-governorship-decrees",
-      "makram-atassi-family-kinship-records"
+      "makram-atassi-family-kinship-records",
+      "deir-two-channel-bridge-dimensions-compared",
+      "ramco-deir-hasakeh-100-95-km-contract"
     ]
   },
   {
@@ -2251,7 +2318,9 @@
       "deir-grain-receiving-centres-june-2026",
       "furat-three-qadas-table-1932",
       "furat-suwar-tabna-kasra-revision-1933",
-      "deir-courts-service-resumption-june-2025"
+      "deir-courts-service-resumption-june-2025",
+      "deir-ash-sabkha-tabni-euphrates-road-1949",
+      "deir-western-post-offices-and-counters-2026"
     ],
     "questions": [
       "deir-western-road-khan-inventory",
@@ -2551,7 +2620,8 @@
     ],
     "articles": [
       "deir-ramadan-shallash-graduation-dates",
-      "deir-ramadan-shallash-birth-and-residence"
+      "deir-ramadan-shallash-birth-and-residence",
+      "deir-western-post-offices-and-counters-2026"
     ],
     "questions": [
       "deir-shallash-school-graduation-original",
@@ -2604,11 +2674,14 @@
       "deir-suwar-school-complex-october-2026",
       "deir-nahiya-directors-decree-95-1925",
       "furat-three-qadas-table-1932",
-      "furat-suwar-tabna-kasra-revision-1933"
+      "furat-suwar-tabna-kasra-revision-1933",
+      "suwar-khabur-gisclard-bridge-1928-and-1960-plan",
+      "deir-khabur-bridges-fiveyear-plan-1960"
     ],
     "questions": [
       "deir-suwar-class-roster-and-rehabilitation",
-      "furat-932-official-text"
+      "furat-932-official-text",
+      "suwar-khabur-bridge-plan-to-construction"
     ]
   },
   {
@@ -2657,7 +2730,8 @@
     ],
     "articles": [
       "furat-and-jazira-separation-1930",
-      "khabur-headwaters-and-busayrah-confluence-1884"
+      "khabur-headwaters-and-busayrah-confluence-1884",
+      "deir-khabur-bridges-fiveyear-plan-1960"
     ],
     "questions": []
   },
@@ -2683,7 +2757,8 @@
     ],
     "articles": [
       "furat-and-jazira-separation-1930",
-      "deir-nahiya-directors-decree-95-1925"
+      "deir-nahiya-directors-decree-95-1925",
+      "deir-khabur-bridges-fiveyear-plan-1960"
     ],
     "questions": []
   },
@@ -2838,7 +2913,8 @@
       "deir-tabqa-ali-shoemaking-three-generations"
     ],
     "questions": [
-      "ali-tabqa-shoemaking-shop-records"
+      "ali-tabqa-shoemaking-shop-records",
+      "deir-khaled-ali-transport-name-distinction"
     ]
   },
   {
@@ -2863,10 +2939,17 @@
     "articles": [
       "deir-six-quarter-damascus-namliye-household-trade",
       "deir-niello-silver-makers-and-regional-trade",
-      "deir-tea-coffeehouses-damascus-and-deir"
+      "deir-tea-coffeehouses-damascus-and-deir",
+      "deir-rawi-ibn-aqab-caravan-1921-stages",
+      "deir-qutayfa-sukhna-palmyra-road-seasonality-1949",
+      "deir-bridge-airmail-1940-design-and-registered-cover",
+      "deir-palmyra-rutbah-rerouting-press-1935",
+      "boukamal-bus-station-reopening-august-2025"
     ],
     "questions": [
-      "mazen-aani-damascus-nisba-witness"
+      "mazen-aani-damascus-nisba-witness",
+      "deir-rawi-caravan-ibn-aqab-rabah-records",
+      "deir-palmyra-rutbah-press-original-pages"
     ]
   },
   {
@@ -2963,11 +3046,15 @@
     ],
     "articles": [
       "deir-sawwas-licorice-family-hawaj-and-sell",
-      "deir-niello-silver-makers-and-regional-trade"
+      "deir-niello-silver-makers-and-regional-trade",
+      "deir-postal-covers-aleppo-london-tiflis-1892-1909",
+      "deir-bridge-materials-jerablus-rail-and-river-1931",
+      "deir-ash-sabkha-tabni-euphrates-road-1949"
     ],
     "questions": [
       "sawwas-aleppo-deir-arrival-registers",
-      "farhan-abaya-issue-38-original"
+      "farhan-abaya-issue-38-original",
+      "deir-1896-1909-postal-cover-fronts-and-backs"
     ]
   },
   {
@@ -2989,11 +3076,344 @@
       "van-roode-deir-silver-trade-2024"
     ],
     "articles": [
-      "deir-niello-silver-makers-and-regional-trade"
+      "deir-niello-silver-makers-and-regional-trade",
+      "deir-palmyra-rutbah-rerouting-press-1935"
     ],
     "questions": [
       "deir-niello-silver-makers-marks",
       "farhan-abaya-issue-38-original"
+    ]
+  },
+  {
+    "id": "jerablus-town",
+    "name": "جرابلس",
+    "aliases": [
+      "جرابلس على الفرات",
+      "Djérablous"
+    ],
+    "kind": "بلدة على الفرات",
+    "description": "تسمّيها نشرة ١٩٣١ نقطة تبديل بين السكّة الحديديّة والمراكب التي حملت موادّ جسر الدير.",
+    "precision": "نقطة تقريبية للموضع في المرجع الجغرافيّ.",
+    "area": "far",
+    "lat": 36.81812,
+    "lon": 38.00983,
+    "reference": "https://mapcarta.com/12684036",
+    "sources": [
+      "pcm-deir-suspension-bridge-inauguration-1931"
+    ],
+    "articles": [
+      "deir-bridge-materials-jerablus-rail-and-river-1931"
+    ],
+    "questions": []
+  },
+  {
+    "id": "palmyra-town",
+    "name": "تدمر",
+    "aliases": [
+      "Palmyra",
+      "مدينة تدمر"
+    ],
+    "kind": "بلدة على طريق البادية",
+    "description": "ترد منزلًا لقافلة ابن عكّاب وموضعًا على طريق القطيفة إلى الدير في الجرد.",
+    "precision": "نقطة تقريبية للموضع في المرجع الجغرافيّ.",
+    "area": "far",
+    "lat": 34.56083,
+    "lon": 38.28056,
+    "reference": "https://assets.publishing.service.gov.uk/media/6981e293015e2ba11991bb6d/Syria_Toponymic_Factfile.pdf#page=16",
+    "sources": [
+      "rawi-badiya-1949-ibn-aqab-caravan-map-route",
+      "ibrd-finne-syrian-roads-1949-inventory-1951"
+    ],
+    "articles": [
+      "deir-rawi-ibn-aqab-caravan-1921-stages",
+      "deir-qutayfa-sukhna-palmyra-road-seasonality-1949",
+      "deir-palmyra-rutbah-rerouting-press-1935"
+    ],
+    "questions": [
+      "deir-rawi-caravan-ibn-aqab-rabah-records",
+      "deir-palmyra-rutbah-press-original-pages"
+    ]
+  },
+  {
+    "id": "sukhna-road-town",
+    "name": "السخنة",
+    "aliases": [
+      "السخنة في البادية",
+      "Sukneh"
+    ],
+    "kind": "بلدة على طريق البادية",
+    "description": "ترد بعد تدمر في قافلة سنة ١٩٢١ وفي قيود الميل في جرد الطرق.",
+    "precision": "نقطة تقريبية للموضع في المرجع الجغرافيّ.",
+    "area": "far",
+    "lat": 34.900877,
+    "lon": 38.882857,
+    "reference": "https://syriaca.org/place/514",
+    "sources": [
+      "rawi-badiya-1949-ibn-aqab-caravan-map-route",
+      "ibrd-finne-syrian-roads-1949-inventory-1951"
+    ],
+    "articles": [
+      "deir-rawi-ibn-aqab-caravan-1921-stages",
+      "deir-qutayfa-sukhna-palmyra-road-seasonality-1949",
+      "deir-palmyra-rutbah-rerouting-press-1935"
+    ],
+    "questions": []
+  },
+  {
+    "id": "susah-abu-kamal",
+    "name": "السوسة",
+    "aliases": [
+      "السوسة بريف البوكمال",
+      "As Susah"
+    ],
+    "kind": "بلدة على الفرات",
+    "description": "يربطها وصف البوكمال بالجسر الخشبيّ إلى ضفّة الفرات اليسرى.",
+    "precision": "نقطة تقريبية للموضع في المرجع الجغرافيّ.",
+    "area": "near",
+    "lat": 34.52528,
+    "lon": 40.96,
+    "reference": "https://mapcarta.com/12690508",
+    "sources": [
+      "syrmh-boukamal-two-bridges-1987"
+    ],
+    "articles": [
+      "boukamal-1987-bridge-and-susa-wooden-crossing"
+    ],
+    "questions": [
+      "boukamal-wooden-and-1987-bridge-registers"
+    ]
+  },
+  {
+    "id": "al-hawayij-dhiban",
+    "name": "الحوايج",
+    "aliases": [
+      "الحوايج قرب الميادين",
+      "حوايج ذيبان"
+    ],
+    "kind": "بلدة على الفرات",
+    "description": "يذكرها تقرير العبور المؤقّت مقابلةً للميادين في جزيرة الفرات.",
+    "precision": "على مستوى الموضع الذي تسميه الوثيقة، ويُطلب شاهد لتعيين نقطة أدقّ.",
+    "area": "near",
+    "lat": null,
+    "lon": null,
+    "reference": null,
+    "sources": [
+      "enab-deir-rural-bridges-repairs-2026"
+    ],
+    "articles": [
+      "mayadin-crossings-temporary-and-main-project-2026"
+    ],
+    "questions": []
+  },
+  {
+    "id": "siyasiya-bridge-deir",
+    "name": "جسر السياسيّة",
+    "aliases": [
+      "جسر السياسية",
+      "جسر حطلة"
+    ],
+    "kind": "جسر",
+    "description": "تضع أخبار الأشغال الجسر عند مدخل دير الزور الشماليّ. تؤرّخ بطاقته مراحل الإنجاز كما أُعلنت.",
+    "precision": "على مستوى الموضع الذي تسميه الوثيقة، ويُطلب شاهد لتعيين نقطة أدقّ.",
+    "area": "city",
+    "lat": null,
+    "lon": null,
+    "reference": null,
+    "sources": [
+      "sana-siyasiya-progress-17-july-2026",
+      "sana-siyasiya-progress-44-october-2026",
+      "furat-siyasiya-mayadin-project-progress-december-2026"
+    ],
+    "articles": [
+      "deir-siyasiya-bridge-progress-2026-three-reports"
+    ],
+    "questions": [
+      "deir-siyasiya-bridge-acceptance-log"
+    ]
+  },
+  {
+    "id": "deir-metal-bridge",
+    "name": "الجسر المعدنيّ",
+    "aliases": [
+      "الجسر المعدني",
+      "الجسر الترابي سابقًا"
+    ],
+    "kind": "جسر",
+    "description": "خبر ٦ كانون الأوّل ٢٠٢٦ يذكر عودته للخدمة ويقيّد اسمه قبل التأهيل وبعده.",
+    "precision": "على مستوى الموضع الذي تسميه الوثيقة، ويُطلب شاهد لتعيين نقطة أدقّ.",
+    "area": "city",
+    "lat": null,
+    "lon": null,
+    "reference": null,
+    "sources": [
+      "sana-deir-metal-bridge-opened-december-2026",
+      "enab-deir-metal-bridge-student-market-dec2026"
+    ],
+    "articles": [
+      "deir-metal-bridge-december-2026-daily-crossing"
+    ],
+    "questions": []
+  },
+  {
+    "id": "suwayiya-boukamal",
+    "name": "السويعيّة",
+    "aliases": [
+      "السويعية",
+      "جسر وادي علي"
+    ],
+    "kind": "موضع على طريق البوكمال",
+    "description": "تسمّي الأخبار جسر السويعيّة وجسر التحويلة فيما تصف أثر السيول على طريق البوكمال.",
+    "precision": "على مستوى الموضع الذي تسميه الوثيقة، ويُطلب شاهد لتعيين نقطة أدقّ.",
+    "area": "near",
+    "lat": null,
+    "lon": null,
+    "reference": null,
+    "sources": [
+      "sy24-suwayiya-wadi-ali-detour-2026",
+      "sana-suwayiya-bridge-and-detour-survey-2026"
+    ],
+    "articles": [
+      "suwaiya-wadi-ali-bridge-and-detour-2026"
+    ],
+    "questions": []
+  },
+  {
+    "id": "muhaymida-village",
+    "name": "محيميدة",
+    "aliases": [
+      "محيمدة",
+      "Muḥaymīdah"
+    ],
+    "kind": "بلدة على الفرات",
+    "description": "يسمّيها خبر افتتاح مركز بريد في ربيع ٢٠٢٦.",
+    "precision": "نقطة تقريبية لتعيين البلدة في الخريطة الحاليّة.",
+    "area": "near",
+    "lat": 35.4484,
+    "lon": 40.0792,
+    "reference": "https://mapcarta.com/12679172",
+    "sources": [
+      "sana-muhaymida-post-office-may2026",
+      "enab-deir-metal-bridge-student-market-dec2026"
+    ],
+    "articles": [
+      "deir-western-post-offices-and-counters-2026"
+    ],
+    "questions": []
+  },
+  {
+    "id": "hamidiyya-deir-city",
+    "name": "الحميديّة في مدينة الدير",
+    "aliases": [
+      "حي الحميدية",
+      "الحميدية داخل دير الزور"
+    ],
+    "kind": "حيّ",
+    "description": "تعيّن جولة كانون الثاني ٢٠٢٦ مركز البريد الرئيسيّ في حيّ الحميديّة داخل المدينة.",
+    "precision": "على مستوى الموضع الذي تسميه الوثيقة، ويُطلب شاهد لتعيين نقطة أدقّ.",
+    "area": "city",
+    "lat": null,
+    "lon": null,
+    "reference": null,
+    "sources": [
+      "sana-deir-hamidiyya-khasham-post-survey-jan2026",
+      "sana-deir-hamidiyya-post-survey-photos-2026"
+    ],
+    "articles": [
+      "deir-hamidiyya-post-offices-damage-survey-jan-2026"
+    ],
+    "questions": []
+  },
+  {
+    "id": "sabkha-raqqa-route",
+    "name": "السبخة",
+    "aliases": [
+      "سبخة الرقة",
+      "Sabkha"
+    ],
+    "kind": "بلدة على طريق الفرات",
+    "description": "ترد عند الميل ١٣٨ في جرد طريق حلب إلى البوكمال، وإليها ينصرف وصف الوادي الشرقيّ للرقة في ذلك القيد.",
+    "precision": "نقطة تقريبية للموضع في المرجع الجغرافيّ.",
+    "area": "far",
+    "lat": 35.81164,
+    "lon": 39.26306,
+    "reference": "https://mapcarta.com/12690700",
+    "sources": [
+      "ibrd-finne-syrian-roads-1949-inventory-1951"
+    ],
+    "articles": [
+      "deir-ash-sabkha-tabni-euphrates-road-1949"
+    ],
+    "questions": []
+  },
+  {
+    "id": "anah-town",
+    "name": "عانة",
+    "aliases": [
+      "عانة العراق",
+      "Anah"
+    ],
+    "kind": "مدينة على الفرات",
+    "description": "ترد في وصف طريق العراق والبوكمال في كتاب البادية وفي إعادة بناء نقاش طريق بغداد سنة ١٩٣٥.",
+    "precision": "على مستوى الموضع الذي تسميه الوثيقة، ويُطلب شاهد لتعيين نقطة أدقّ.",
+    "area": "far",
+    "lat": null,
+    "lon": null,
+    "reference": null,
+    "sources": [
+      "rawi-badiya-1949-ibn-aqab-caravan-map-route",
+      "jaquier-syria-iraq-garages-routes-2024"
+    ],
+    "articles": [
+      "deir-palmyra-rutbah-rerouting-press-1935"
+    ],
+    "questions": [
+      "deir-palmyra-rutbah-press-original-pages"
+    ]
+  },
+  {
+    "id": "trabzon-city",
+    "name": "طرابزون",
+    "aliases": [
+      "طرابزون العبوريّة",
+      "Trebizonde"
+    ],
+    "kind": "مدينة",
+    "description": "يسمّيها فهرس الأظرف موضع عبور لظرف أُرسل من الدير إلى تفليس سنة ١٩٠٩.",
+    "precision": "نقطة تقريبية للموضع في المرجع الجغرافيّ.",
+    "area": "far",
+    "lat": 41.0055,
+    "lon": 39.7301,
+    "reference": "https://mapcarta.com/Trabzon",
+    "sources": [
+      "gaertner-auction31-deir-letters-1385-1387-1389"
+    ],
+    "articles": [
+      "deir-postal-covers-aleppo-london-tiflis-1892-1909"
+    ],
+    "questions": []
+  },
+  {
+    "id": "tbilisi-city",
+    "name": "تفليس",
+    "aliases": [
+      "تبليسي",
+      "Tiflis"
+    ],
+    "kind": "مدينة",
+    "description": "تظهر وجهةً لظرف من دير الزور سنة ١٩٠٩ بحسب فهرس بريديّ.",
+    "precision": "نقطة تقريبية للموضع في المرجع الجغرافيّ.",
+    "area": "far",
+    "lat": 41.7167,
+    "lon": 44.7833,
+    "reference": "https://mapcarta.com/Tbilisi",
+    "sources": [
+      "gaertner-auction31-deir-letters-1385-1387-1389"
+    ],
+    "articles": [
+      "deir-postal-covers-aleppo-london-tiflis-1892-1909"
+    ],
+    "questions": [
+      "deir-1896-1909-postal-cover-fronts-and-backs"
     ]
   }
 ]

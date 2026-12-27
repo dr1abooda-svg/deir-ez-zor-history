@@ -2431,5 +2431,223 @@
     "topic": "الحِرَف والبيت والمائدة",
     "period": "recent",
     "axis": "economy"
+  },
+  {
+    "id": "deir-suspension-bridge-opening-1931-event",
+    "title": "افتتاح الجسر المعلّق",
+    "date": "٢٣ أيّار ١٩٣١",
+    "iso": "1931-05-23",
+    "sort": 1931.3890410958904,
+    "precision": "day",
+    "source": "pcm-deir-suspension-bridge-inauguration-1931",
+    "article": "deir-suspension-bridge-inauguration-23-may-1931",
+    "places": [
+      "deir",
+      "suspension-bridge"
+    ],
+    "where": "دير الزور",
+    "description": "تؤرّخ نشرة تشرين الأوّل حفل الافتتاح وتورد صورة منه.",
+    "topic": "المعابر والبريد والطرق",
+    "period": "modern",
+    "axis": "modern",
+    "question": "boukamal-wooden-and-1987-bridge-registers"
+  },
+  {
+    "id": "deir-bridge-1940-airmail-issue-event",
+    "title": "إصدار طوابع البريد الجوّي بصورة جسر الدير",
+    "date": "١٥ أيّار ١٩٤٠",
+    "iso": "1940-05-15",
+    "sort": 1940.3688524590164,
+    "precision": "day",
+    "source": "kugel-airmail-series-deir-bridge-1940",
+    "article": "deir-bridge-airmail-1940-design-and-registered-cover",
+    "places": [
+      "deir",
+      "suspension-bridge",
+      "damascus-city"
+    ],
+    "where": "جسر الدير في التصميم ودمشق في ختم الظرف",
+    "description": "تعرض اللوحة سلسلة الطوابع على ظرف مسجّل.",
+    "topic": "المعابر والبريد والطرق",
+    "period": "modern",
+    "axis": "heritage"
+  },
+  {
+    "id": "deir-caravan-ibn-aqab-1921-event",
+    "title": "رحلة قافلة ابن عكّاب إلى دير الزور",
+    "date": "أوائل ١٩٢١",
+    "iso": "1921",
+    "sort": 1921,
+    "precision": "year",
+    "source": "rawi-badiya-1949-ibn-aqab-caravan-map-route",
+    "article": "deir-rawi-ibn-aqab-caravan-1921-stages",
+    "places": [
+      "deir",
+      "damascus-city",
+      "palmyra-town",
+      "sukhna-road-town"
+    ],
+    "where": "دمشق وتدمر ودير الزور",
+    "description": "يورد عبد الجبّار الراوي منازل نزول القافلة ومدّة السفر.",
+    "topic": "المعابر والبريد والطرق",
+    "period": "modern",
+    "axis": "economy",
+    "question": "deir-rawi-caravan-ibn-aqab-rabah-records"
+  },
+  {
+    "id": "boukamal-bus-station-opening-2025-event",
+    "title": "إعادة فتح مركز انطلاق حافلات البوكمال",
+    "date": "١٧ آب ٢٠٢٥",
+    "iso": "2025-08-17",
+    "sort": 2025.6246575342466,
+    "precision": "day",
+    "source": "sana-boukamal-bus-station-reopen-2025",
+    "article": "boukamal-bus-station-reopening-august-2025",
+    "places": [
+      "deir",
+      "abu-kamal",
+      "damascus-city"
+    ],
+    "where": "البوكمال",
+    "description": "يذكر مدير النقل عودة السفر المباشر إلى دمشق.",
+    "topic": "المعابر والبريد والطرق",
+    "period": "recent",
+    "axis": "economy"
+  },
+  {
+    "id": "deir-western-post-opening-2026-event",
+    "title": "فتح مكتبي التبنّي والشميطيّة",
+    "date": "١٣ شباط ٢٠٢٦",
+    "iso": "2026-02-13",
+    "sort": 2026.1178082191782,
+    "precision": "day",
+    "source": "sana-tibni-shumaytiyya-post-offices-feb2026",
+    "article": "deir-western-post-offices-and-counters-2026",
+    "places": [
+      "deir",
+      "tabni-town",
+      "shumaytiyya-village"
+    ],
+    "where": "ريف دير الزور الغربيّ",
+    "description": "يسمّي الخبر مكتبين ريفيّين وكُوى في الهرابش والقصر العدليّ.",
+    "topic": "المعابر والبريد والطرق",
+    "period": "recent",
+    "axis": "institutions"
+  },
+  {
+    "id": "muhaymida-post-office-opening-2026-event",
+    "title": "افتتاح مركز بريد محيميدة",
+    "date": "١٨ أيّار ٢٠٢٦",
+    "iso": "2026-05-18",
+    "sort": 2026.3753424657534,
+    "precision": "day",
+    "source": "sana-muhaymida-post-office-may2026",
+    "article": "deir-western-post-offices-and-counters-2026",
+    "places": [
+      "muhaymida-village",
+      "deir"
+    ],
+    "where": "محيميدة",
+    "description": "تذكر مديرة الفرع خدمات المركز وما كان مقرّرًا إتاحته لاحقًا.",
+    "topic": "المعابر والبريد والطرق",
+    "period": "recent",
+    "axis": "institutions"
+  },
+  {
+    "id": "deir-hamidiyya-post-survey-2026-event",
+    "title": "معاينة بريد الحميديّة ومراكز من الريف الشرقيّ",
+    "date": "٢٣ كانون الثاني ٢٠٢٦",
+    "iso": "2026-01-23",
+    "sort": 2026.0602739726028,
+    "precision": "day",
+    "source": "sana-deir-hamidiyya-khasham-post-survey-jan2026",
+    "article": "deir-hamidiyya-post-offices-damage-survey-jan-2026",
+    "places": [
+      "deir",
+      "hamidiyya-deir-city",
+      "busayrah"
+    ],
+    "where": "دير الزور وريفها",
+    "description": "طالت الجولة مبنى الحميديّة ومراكز خشام وجديد بكّارة والبصيرة.",
+    "topic": "المعابر والبريد والطرق",
+    "period": "recent",
+    "axis": "institutions"
+  },
+  {
+    "id": "asharah-post-office-reopened-2026-event",
+    "title": "عودة مكتب بريد العشارة إلى الخدمة",
+    "date": "١ أيلول ٢٠٢٦",
+    "iso": "2026-09-01",
+    "sort": 2026.6657534246576,
+    "precision": "day",
+    "source": "sana-asharah-post-office-reopened-sep2026",
+    "article": "asharah-post-reopening-and-fibre-september-2026",
+    "places": [
+      "ashara-terqa",
+      "deir"
+    ],
+    "where": "العشارة",
+    "description": "يضع الخبر الافتتاح بعد توصيل الكبل الضوئيّ والتجهيز.",
+    "topic": "المعابر والبريد والطرق",
+    "period": "recent",
+    "axis": "institutions"
+  },
+  {
+    "id": "deir-metal-bridge-open-dec-2026-event",
+    "title": "عودة الجسر المعدنيّ إلى الخدمة",
+    "date": "٦ كانون الأوّل ٢٠٢٦",
+    "iso": "2026-12-06",
+    "sort": 2026.9287671232876,
+    "precision": "day",
+    "source": "sana-deir-metal-bridge-opened-december-2026",
+    "article": "deir-metal-bridge-december-2026-daily-crossing",
+    "places": [
+      "deir",
+      "deir-metal-bridge"
+    ],
+    "where": "دير الزور",
+    "description": "تربط الأخبار العودة بتسهيل رحلة الأهالي والآليّات.",
+    "topic": "المعابر والبريد والطرق",
+    "period": "recent",
+    "axis": "recent"
+  },
+  {
+    "id": "deir-siyasiya-progress-dec-2026-event",
+    "title": "قيد متابعة أشغال جسر السياسيّة",
+    "date": "٢ كانون الأوّل ٢٠٢٦",
+    "iso": "2026-12-02",
+    "sort": 2026.9178082191781,
+    "precision": "day",
+    "source": "furat-siyasiya-mayadin-project-progress-december-2026",
+    "article": "deir-siyasiya-bridge-progress-2026-three-reports",
+    "places": [
+      "deir",
+      "siyasiya-bridge-deir"
+    ],
+    "where": "دير الزور",
+    "description": "أعلنت الفرات نسبة ٥١ بالمئة في تاريخ الجولة الميدانيّة.",
+    "topic": "المعابر والبريد والطرق",
+    "period": "recent",
+    "axis": "recent",
+    "question": "deir-siyasiya-bridge-acceptance-log"
+  },
+  {
+    "id": "mayadin-temporary-crossing-aug-2026-event",
+    "title": "نشر ألبوم افتتاح معبر الميادين المؤقّت",
+    "date": "٣١ آب ٢٠٢٦",
+    "iso": "2026-08-31",
+    "sort": 2026.66301369863,
+    "precision": "day",
+    "source": "sana-mayadin-opening-photos-august-2026",
+    "article": "mayadin-crossings-temporary-and-main-project-2026",
+    "places": [
+      "mayadin",
+      "al-hawayij-dhiban"
+    ],
+    "where": "الميادين",
+    "description": "يتبع الألبوم خبر بدء الأعمال في اليوم السابق.",
+    "topic": "المعابر والبريد والطرق",
+    "period": "recent",
+    "axis": "recent"
   }
 ]
