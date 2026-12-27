@@ -1830,5 +1830,30 @@
     "docs": [
       "upv-halabiya-praetorium-survey-2008"
     ]
+  },
+  {
+    "id": "kasra-syrian-excavation-mission-2006-2010",
+    "title": "بعثة تلّ الكسرة السوريّة",
+    "type": "بعثة أثريّة",
+    "summary": "نشر يعرب عبد الله تقرير مواسمها الخمسة، وفيه مسقط القاعات وسجلّ المدفن E2 والفسيفساء.",
+    "places": [
+      "tell-kasra-byzantine-excavation"
+    ],
+    "articles": [
+      "kasra-e2-burial-wall-recesses-and-plaster-figure",
+      "kasra-frigidarium-found-mosaic-and-missing-panel",
+      "kasra-sector-x-bath-rooms-and-2010-plan"
+    ],
+    "people": [],
+    "events": [
+      "kasra-e2-burial-excavated-2008",
+      "kasra-frigidarium-mosaic-found-2009",
+      "kasra-sector-x-bath-exposure-2010"
+    ],
+    "docs": [
+      "abdullah-tell-al-kasra-burial-e2-2011",
+      "abdullah-tell-al-kasra-frigidarium-mosaic-2011",
+      "abdullah-tell-al-kasra-sector-x-bath-plan-2011"
+    ]
   }
 ]

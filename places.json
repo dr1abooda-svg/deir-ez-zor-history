@@ -556,7 +556,11 @@
       "deir-capuchin-facade-and-ornament-january-2025",
       "deir-naqshbandi-takiyya-courtyard-and-mihrab-changes",
       "deir-hripsime-foundation-two-may-dates-1985",
-      "deir-armenian-memorial-design-competition-subterranean-hall"
+      "deir-armenian-memorial-design-competition-subterranean-hall",
+      "deir-saray-photo-1930-and-souk-gate-recovered-fragments",
+      "tell-es-sin-necropolis-sector-plan-and-mapped-tombs",
+      "tell-es-sin-t163-stair-niche-and-museum-boxes",
+      "deir-virgin-mary-bells-and-unfinished-building-reuse-2026"
     ],
     "questions": [
       "identify-crossings",
@@ -847,7 +851,11 @@
       "deir-armenian-memorial-design-competition-subterranean-hall-next",
       "deir-museum-building-exhibit-storage-and-inventory-next",
       "deir-capuchin-facade-and-ornament-january-2025-next",
-      "deir-naqshbandi-takiyya-courtyard-and-mihrab-changes-next"
+      "deir-naqshbandi-takiyya-courtyard-and-mihrab-changes-next",
+      "deir-saray-photo-1930-and-souk-gate-recovered-fragments-next",
+      "tell-es-sin-necropolis-sector-plan-and-mapped-tombs-next",
+      "tell-es-sin-t163-stair-niche-and-museum-boxes-next",
+      "deir-virgin-mary-bells-and-unfinished-building-reuse-2026-next"
     ],
     "area": "city",
     "lat": 35.33117867,
@@ -906,7 +914,8 @@
       "deir-2021-photogrammetry-three-public-landmarks",
       "deir-hassan-taha-arch-outside-old-core",
       "deir-rashdiyah-riverfront-map-and-photo-1915-1920",
-      "deir-khirmah-sulaiman-alhamad-qasouda-name"
+      "deir-khirmah-sulaiman-alhamad-qasouda-name",
+      "deir-saray-photo-1930-and-souk-gate-recovered-fragments"
     ],
     "questions": [
       "old-city-boundaries",
@@ -922,7 +931,8 @@
       "deir-chesney-houses-count-register",
       "deir-2021-photogrammetry-model-catalogue",
       "deir-1850-urban-plan-citation",
-      "deir-khirmah-ritha-first-attestation"
+      "deir-khirmah-ritha-first-attestation",
+      "deir-saray-photo-1930-and-souk-gate-recovered-fragments-next"
     ],
     "area": "city",
     "lat": null,
@@ -1094,7 +1104,11 @@
       "dura-roman-palace-route-peristyles-and-naming",
       "dura-f3-bath-phases-and-water-main",
       "dura-azzanathkona-w13-temple-and-archive",
-      "dura-bel-pronaos-wall-and-terentius-yale"
+      "dura-bel-pronaos-wall-and-terentius-yale",
+      "dura-atargatis-courtyard-basin-two-interpretations",
+      "dura-zeus-megistos-six-phases-and-late-rooms",
+      "dura-x9-north-temple-court-and-altar-fragments",
+      "dura-gadde-brown-plan-humbert-and-reuse-159"
     ],
     "questions": [
       "dura-worker-names",
@@ -1104,7 +1118,11 @@
       "dura-roman-palace-route-peristyles-and-naming-next",
       "dura-f3-bath-phases-and-water-main-next",
       "dura-azzanathkona-w13-temple-and-archive-next",
-      "dura-bel-pronaos-wall-and-terentius-yale-next"
+      "dura-bel-pronaos-wall-and-terentius-yale-next",
+      "dura-atargatis-courtyard-basin-two-interpretations-next",
+      "dura-zeus-megistos-six-phases-and-late-rooms-next",
+      "dura-x9-north-temple-court-and-altar-fragments-next",
+      "dura-gadde-brown-plan-humbert-and-reuse-159-next"
     ],
     "area": "far",
     "lat": 34.74781111111111,
@@ -1194,7 +1212,12 @@
       "mari-house-layouts-city-i-ii-iii",
       "mari-ishtar-temple-levels-and-stone-tombs",
       "mari-dagan-lion-temple-wall-and-louvre-fragment",
-      "mari-red-massif-terraces-and-foundation-deposits"
+      "mari-red-massif-terraces-and-foundation-deposits",
+      "mari-city-one-kiln-workshop-floor-remains",
+      "mari-conservation-sacred-enclosure-royal-official-sector",
+      "mari-first-city-fill-platform-and-wall-foundations",
+      "mari-palace-court-106-papahum-64-office-and-service",
+      "mari-ninizaza-ishtarat-shared-plan-and-1952-statues"
     ],
     "questions": [
       "mari-palace-painting-numbers",
@@ -1202,7 +1225,12 @@
       "mari-house-layouts-city-i-ii-iii-next",
       "mari-ishtar-temple-levels-and-stone-tombs-next",
       "mari-dagan-lion-temple-wall-and-louvre-fragment-next",
-      "mari-red-massif-terraces-and-foundation-deposits-next"
+      "mari-red-massif-terraces-and-foundation-deposits-next",
+      "mari-city-one-kiln-workshop-floor-remains-next",
+      "mari-conservation-sacred-enclosure-royal-official-sector-next",
+      "mari-first-city-fill-platform-and-wall-foundations-next",
+      "mari-palace-court-106-papahum-64-office-and-service-next",
+      "mari-ninizaza-ishtarat-shared-plan-and-1952-statues-next"
     ],
     "reference": "https://whc.unesco.org/en/tentativelists/5702/"
   },
@@ -1315,14 +1343,24 @@
       "asharah-post-reopening-and-fibre-september-2026",
       "terqa-ninkarrak-sanctuary-superimposed-floors",
       "terqa-puzurum-house-burnt-archive-room",
-      "terqa-mudbrick-rings-area-b-dates"
+      "terqa-mudbrick-rings-area-b-dates",
+      "tell-qraya-are-sdg-three-building-sequences",
+      "masaikh-assyrian-settlement-before-governor-palace",
+      "masaikh-lower-town-subfloor-and-ceramic-storeroom",
+      "masaikh-wall-e33-painted-base-and-collapsed-fragments",
+      "masaikh-e-f-roman-and-islamic-cemetery-overlap"
     ],
     "questions": [
       "ashara-village-school-opening-records",
       "hilal-zor-folio-and-names",
       "terqa-ninkarrak-sanctuary-superimposed-floors-next",
       "terqa-puzurum-house-burnt-archive-room-next",
-      "terqa-mudbrick-rings-area-b-dates-next"
+      "terqa-mudbrick-rings-area-b-dates-next",
+      "tell-qraya-are-sdg-three-building-sequences-next",
+      "masaikh-assyrian-settlement-before-governor-palace-next",
+      "masaikh-lower-town-subfloor-and-ceramic-storeroom-next",
+      "masaikh-wall-e33-painted-base-and-collapsed-fragments-next",
+      "masaikh-e-f-roman-and-islamic-cemetery-overlap-next"
     ]
   },
   {
@@ -1453,10 +1491,16 @@
     "articles": [
       "rahba-old-and-new-abu-fida",
       "rahba-malik-origin-accounts",
-      "deyr-rahba-ottoman-name-guide"
+      "deyr-rahba-ottoman-name-guide",
+      "rahba-mayadin-1976-1978-three-excavation-sites",
+      "rahba-mayadin-reused-bricks-in-nineteenth-century-houses",
+      "rahba-conservation-clearing-and-brick-dome-dates"
     ],
     "questions": [
-      "rahba-medieval-identification"
+      "rahba-medieval-identification",
+      "rahba-mayadin-1976-1978-three-excavation-sites-next",
+      "rahba-mayadin-reused-bricks-in-nineteenth-century-houses-next",
+      "rahba-conservation-clearing-and-brick-dome-dates-next"
     ]
   },
   {
@@ -1640,7 +1684,8 @@
       "deir-rashdiyah-bank-promenade-old-lane",
       "deir-rashdiyah-riverfront-map-and-photo-1915-1920",
       "deir-abu-salih-farhan-abuhaf-kin-names",
-      "deir-capuchin-facade-and-ornament-january-2025"
+      "deir-capuchin-facade-and-ornament-january-2025",
+      "deir-virgin-mary-bells-and-unfinished-building-reuse-2026"
     ],
     "questions": [
       "old-deir-landing-coordinate",
@@ -1657,7 +1702,8 @@
       "deir-armenian-catholic-church-map-entry",
       "deir-rashdiyah-urban-edge-before-park",
       "deir-farhan-abuhaf-first-family-act",
-      "deir-capuchin-facade-and-ornament-january-2025-next"
+      "deir-capuchin-facade-and-ornament-january-2025-next",
+      "deir-virgin-mary-bells-and-unfinished-building-reuse-2026-next"
     ],
     "area": "city",
     "lat": 35.33728,
@@ -2144,7 +2190,11 @@
       "deir-mayadin-mahmud-mashouh-umar-and-ana-grandfather",
       "deir-ahmad-abdulghafur-rawi-family-poetry-record",
       "deir-rahbi-three-generations-mayadin-teaching",
-      "deir-labiba-dakhil-abdulqadir-farhan-two-kin-records"
+      "deir-labiba-dakhil-abdulqadir-farhan-two-kin-records",
+      "rahba-mayadin-1976-1978-three-excavation-sites",
+      "rahba-mayadin-reused-bricks-in-nineteenth-century-houses",
+      "mayadin-alalwa-poplar-roofs-and-courtyard-parcels",
+      "rahba-conservation-clearing-and-brick-dome-dates"
     ],
     "questions": [
       "deir-electricity-original-register",
@@ -2169,7 +2219,11 @@
       "deir-mashouh-ana-mayadin-kin-doc",
       "deir-ahmad-alrawi-majed-manuscript",
       "deir-rahbi-father-and-son-ijaza-line",
-      "deir-labiba-abdulqadir-farhan-marriage-and-parent"
+      "deir-labiba-abdulqadir-farhan-marriage-and-parent",
+      "rahba-mayadin-1976-1978-three-excavation-sites-next",
+      "rahba-mayadin-reused-bricks-in-nineteenth-century-houses-next",
+      "mayadin-alalwa-poplar-roofs-and-courtyard-parcels-next",
+      "rahba-conservation-clearing-and-brick-dome-dates-next"
     ],
     "area": "near",
     "lat": 35.0191,
@@ -2509,9 +2563,12 @@
     ],
     "articles": [
       "deir-syriac-orthodox-liturgy-2018",
-      "deir-tally-of-church-buildings-two-surveys"
+      "deir-tally-of-church-buildings-two-surveys",
+      "deir-virgin-mary-bells-and-unfinished-building-reuse-2026"
     ],
-    "questions": []
+    "questions": [
+      "deir-virgin-mary-bells-and-unfinished-building-reuse-2026-next"
+    ]
   },
   {
     "id": "tabni-school-place",
@@ -3026,10 +3083,12 @@
       "deir-euphrates-calligraphy-forum-august-2026",
       "deir-national-museum-detainees-exhibition-2026",
       "ayyash-home-museum-and-deir-museums",
-      "deir-museum-building-exhibit-storage-and-inventory"
+      "deir-museum-building-exhibit-storage-and-inventory",
+      "tell-es-sin-t163-stair-niche-and-museum-boxes"
     ],
     "questions": [
-      "deir-museum-building-exhibit-storage-and-inventory-next"
+      "deir-museum-building-exhibit-storage-and-inventory-next",
+      "tell-es-sin-t163-stair-niche-and-museum-boxes-next"
     ]
   },
   {
@@ -3325,13 +3384,19 @@
       "kasra-women-seasonal-muna-cooperative-2019",
       "kasra-cultural-centre-euphrates-heritage-exhibit-2026",
       "deir-kisreh-muhasan-tabni-sur-july2023-estimates",
-      "deir-reach-shelter-documents-six-subdistricts-2018"
+      "deir-reach-shelter-documents-six-subdistricts-2018",
+      "kasra-e2-burial-wall-recesses-and-plaster-figure",
+      "kasra-frigidarium-found-mosaic-and-missing-panel",
+      "kasra-sector-x-bath-rooms-and-2010-plan"
     ],
     "questions": [
       "furat-932-official-text",
       "kasra-muna-coop-members-and-location-2019",
       "deir-house-exhibit-and-kasra-loan-lists",
-      "deir-2018-shelter-counting-unit"
+      "deir-2018-shelter-counting-unit",
+      "kasra-e2-burial-wall-recesses-and-plaster-figure-next",
+      "kasra-frigidarium-found-mosaic-and-missing-panel-next",
+      "kasra-sector-x-bath-rooms-and-2010-plan-next"
     ]
   },
   {
@@ -5459,10 +5524,12 @@
       "culture-fr-mari-palace-room-closeups"
     ],
     "articles": [
-      "mari-royal-palace-sections-throne-hall-levels"
+      "mari-royal-palace-sections-throne-hall-levels",
+      "mari-palace-court-106-papahum-64-office-and-service"
     ],
     "questions": [
-      "mari-royal-palace-sections-throne-hall-levels-next"
+      "mari-royal-palace-sections-throne-hall-levels-next",
+      "mari-palace-court-106-papahum-64-office-and-service-next"
     ]
   },
   {
@@ -5741,6 +5808,250 @@
     ],
     "questions": [
       "deir-naqshbandi-takiyya-courtyard-and-mihrab-changes-next"
+    ]
+  },
+  {
+    "id": "tell-masaikh-archaeological-site",
+    "name": "تلّ مسايخ",
+    "aliases": [
+      "Tell Masaïkh",
+      "كار آشور ناصربال",
+      "تلّ مسايخ"
+    ],
+    "kind": "تلّ أثريّ",
+    "description": "تضعه تقارير الحفر على الضفّة اليسرى للفرات صعودًا من العشارة. تُميّز مخطّطاته القصر والبلدة السفلى.",
+    "precision": "تعيين وصفيّ من المصدر المسند.",
+    "area": "far",
+    "lat": null,
+    "lon": null,
+    "reference": null,
+    "sources": [
+      "soltysiak-tell-masaikh-excavation-report-1998-2007",
+      "masetti-rouault-tell-masaikh-old-levels-new-palace",
+      "bisi-macginnis-tell-masaikh-lower-town-2009",
+      "poli-masaikh-area-g-wall-paintings"
+    ],
+    "articles": [
+      "masaikh-assyrian-settlement-before-governor-palace",
+      "masaikh-lower-town-subfloor-and-ceramic-storeroom",
+      "masaikh-wall-e33-painted-base-and-collapsed-fragments",
+      "masaikh-e-f-roman-and-islamic-cemetery-overlap"
+    ],
+    "questions": [
+      "masaikh-assyrian-settlement-before-governor-palace-next",
+      "masaikh-lower-town-subfloor-and-ceramic-storeroom-next",
+      "masaikh-wall-e33-painted-base-and-collapsed-fragments-next",
+      "masaikh-e-f-roman-and-islamic-cemetery-overlap-next"
+    ]
+  },
+  {
+    "id": "tell-kasra-byzantine-excavation",
+    "name": "تلّ الكسرة الأثريّ",
+    "aliases": [
+      "Tell Al Kasra",
+      "الكسرة البيزنطيّة"
+    ],
+    "kind": "تلّ أثريّ",
+    "description": "يتعلّق القيد بموضع حفريّات بعثة الكسرة، وتُعيَّن فيه رقعتا E وX بمخطّط المسح.",
+    "precision": "تعيين وصفيّ من المصدر المسند.",
+    "area": "near",
+    "lat": null,
+    "lon": null,
+    "reference": null,
+    "sources": [
+      "abdullah-tell-al-kasra-burial-e2-2011",
+      "abdullah-tell-al-kasra-frigidarium-mosaic-2011",
+      "abdullah-tell-al-kasra-sector-x-bath-plan-2011"
+    ],
+    "articles": [
+      "kasra-e2-burial-wall-recesses-and-plaster-figure",
+      "kasra-frigidarium-found-mosaic-and-missing-panel",
+      "kasra-sector-x-bath-rooms-and-2010-plan"
+    ],
+    "questions": [
+      "kasra-e2-burial-wall-recesses-and-plaster-figure-next",
+      "kasra-frigidarium-found-mosaic-and-missing-panel-next",
+      "kasra-sector-x-bath-rooms-and-2010-plan-next"
+    ]
+  },
+  {
+    "id": "tell-es-sin-byzantine-necropolis",
+    "name": "جبّانة تلّ السنّ",
+    "aliases": [
+      "تل السن",
+      "Tell es-Sin",
+      "Tall As-Sin"
+    ],
+    "kind": "جبّانة أثريّة",
+    "description": "تعرض مسوحات تلّ السنّ الجبّانة مع البلدة السفلى والمرتفع، وتعيّن مواضع المدافن بقطاعاتها.",
+    "precision": "تعيين وصفيّ من المصدر المسند.",
+    "area": "near",
+    "lat": null,
+    "lon": null,
+    "reference": null,
+    "sources": [
+      "upv-tall-es-sinn-sector-tomb-mapping-2007",
+      "martinez-tell-es-sin-t163-museum-samples-2019"
+    ],
+    "articles": [
+      "tell-es-sin-necropolis-sector-plan-and-mapped-tombs",
+      "tell-es-sin-t163-stair-niche-and-museum-boxes"
+    ],
+    "questions": [
+      "tell-es-sin-necropolis-sector-plan-and-mapped-tombs-next",
+      "tell-es-sin-t163-stair-niche-and-museum-boxes-next"
+    ]
+  },
+  {
+    "id": "tell-qraya-archaeological-site",
+    "name": "تلّ قرايا شمال العشارة",
+    "aliases": [
+      "Tell Qraya",
+      "تل قرايا"
+    ],
+    "kind": "تلّ أثريّ",
+    "description": "على الضفّة الغربيّة في وصف البعثة، شمال العشارة بنحو خمسة كيلومترات.",
+    "precision": "تعيين وصفيّ من المصدر المسند.",
+    "area": "far",
+    "lat": null,
+    "lon": null,
+    "reference": null,
+    "sources": [
+      "shimabuku-tell-qraya-building-sequences-2020"
+    ],
+    "articles": [
+      "tell-qraya-are-sdg-three-building-sequences"
+    ],
+    "questions": [
+      "tell-qraya-are-sdg-three-building-sequences-next"
+    ]
+  },
+  {
+    "id": "mayadin-tall-alalwa-urban-nucleus",
+    "name": "تلّ العلوة في الميادين",
+    "aliases": [
+      "تل العلوة",
+      "نواة الميادين"
+    ],
+    "kind": "نواة عمرانيّة",
+    "description": "يضعه وصف نشأة الميادين قرب مجرى الفرات، ويميّزه تقرير الحفر من البلدة عند القلعة.",
+    "precision": "تعيين وصفيّ من المصدر المسند.",
+    "area": "far",
+    "lat": null,
+    "lon": null,
+    "reference": null,
+    "sources": [
+      "syrmh-mayadin-tall-alalwa-roofs-2023",
+      "bianquis-rahba-mayadin-excavation-sites-1986"
+    ],
+    "articles": [
+      "mayadin-alalwa-poplar-roofs-and-courtyard-parcels",
+      "rahba-mayadin-reused-bricks-in-nineteenth-century-houses"
+    ],
+    "questions": [
+      "rahba-mayadin-reused-bricks-in-nineteenth-century-houses-next",
+      "mayadin-alalwa-poplar-roofs-and-courtyard-parcels-next"
+    ]
+  },
+  {
+    "id": "lower-rahba-excavations-below-castle",
+    "name": "الرحبة أسفل القلعة",
+    "aliases": [
+      "قطاع Rahba",
+      "البلدة المملوكيّة"
+    ],
+    "kind": "قطاع حفر",
+    "description": "اسم قطاع البلدة عند أسفل القلعة في تقرير بعثة الرحبة والميادين.",
+    "precision": "تعيين وصفيّ من المصدر المسند.",
+    "area": "far",
+    "lat": null,
+    "lon": null,
+    "reference": null,
+    "sources": [
+      "bianquis-rahba-mayadin-excavation-sites-1986"
+    ],
+    "articles": [
+      "rahba-mayadin-1976-1978-three-excavation-sites",
+      "rahba-mayadin-reused-bricks-in-nineteenth-century-houses"
+    ],
+    "questions": [
+      "rahba-mayadin-1976-1978-three-excavation-sites-next",
+      "rahba-mayadin-reused-bricks-in-nineteenth-century-houses-next"
+    ]
+  },
+  {
+    "id": "dura-gadde-temple-place",
+    "name": "معبد الغادّيه في دورا",
+    "aliases": [
+      "معبد غاد تدمر",
+      "Temple of the Gaddē"
+    ],
+    "kind": "معبد أثريّ",
+    "description": "ترد حدوده في مخطّطَي براون وأومبير ضمن دراسة لوريش.",
+    "precision": "تعيين وصفيّ من المصدر المسند.",
+    "area": "far",
+    "lat": null,
+    "lon": null,
+    "reference": null,
+    "sources": [
+      "leriche-dura-gadde-brown-humbert-plans",
+      "met-dura-palmyra-gad-1938-5313"
+    ],
+    "articles": [
+      "dura-gadde-brown-plan-humbert-and-reuse-159"
+    ],
+    "questions": [
+      "dura-gadde-brown-plan-humbert-and-reuse-159-next"
+    ]
+  },
+  {
+    "id": "dura-north-temple-x9-place",
+    "name": "المعبد الشماليّ X9 في دورا",
+    "aliases": [
+      "X9",
+      "المعبد الشماليّ"
+    ],
+    "kind": "معبد أثريّ",
+    "description": "يعيّن الشكل ١٢٫١٣ الفناء وموقع المذبح في القطاع.",
+    "precision": "تعيين وصفيّ من المصدر المسند.",
+    "area": "far",
+    "lat": null,
+    "lon": null,
+    "reference": null,
+    "sources": [
+      "leriche-dura-north-temple-x9-altar-and-plan"
+    ],
+    "articles": [
+      "dura-x9-north-temple-court-and-altar-fragments"
+    ],
+    "questions": [
+      "dura-x9-north-temple-court-and-altar-fragments-next"
+    ]
+  },
+  {
+    "id": "mari-ninizaza-ishtarat-sector",
+    "name": "قطاع نيني زازا وإشتارات في ماري",
+    "aliases": [
+      "نيني زازا",
+      "إشتارات",
+      "Nini-ZaZa",
+      "Ištarat"
+    ],
+    "kind": "قطاع معابد",
+    "description": "يربط المسقط قطاع المعابد بالكتلة الحمراء ضمن عمران المدينة الثانية.",
+    "precision": "تعيين وصفيّ من المصدر المسند.",
+    "area": "far",
+    "lat": null,
+    "lon": null,
+    "reference": null,
+    "sources": [
+      "obreja-mari-ninizaza-ishtarat-plan-photo"
+    ],
+    "articles": [
+      "mari-ninizaza-ishtarat-shared-plan-and-1952-statues"
+    ],
+    "questions": [
+      "mari-ninizaza-ishtarat-shared-plan-and-1952-statues-next"
     ]
   }
 ]

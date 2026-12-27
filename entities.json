@@ -3489,5 +3489,51 @@
     "links": [],
     "period": "modern",
     "type": "شخص"
+  },
+  {
+    "id": "yaarob-abdullah",
+    "name": "يعرب عبد الله",
+    "aliases": [
+      "Yaarob Abdullah"
+    ],
+    "summary": "أثريّ نشر نتائج مواسم بعثة تلّ الكسرة السوريّة.",
+    "relation": "يَرِد اسمه على التقرير الذي يعيّن مدفن E2 ومخطّط الحمّام.",
+    "refs": [
+      "abdullah-tell-al-kasra-burial-e2-2011"
+    ],
+    "places": [
+      "tell-kasra-byzantine-excavation"
+    ],
+    "articles": [
+      "kasra-e2-burial-wall-recesses-and-plaster-figure"
+    ],
+    "events": [],
+    "roles": [],
+    "links": [],
+    "period": "modern",
+    "type": "شخص"
+  },
+  {
+    "id": "sidonia-obreja",
+    "name": "سيدونيا أوبريجا",
+    "aliases": [
+      "Sidonia Obreja"
+    ],
+    "summary": "باحثة في سياقات لقى معابد ماري الثانية.",
+    "relation": "تقابل مخطّط بارّو بصورة التماثيل من أرشيف البعثة.",
+    "refs": [
+      "obreja-mari-ninizaza-ishtarat-plan-photo"
+    ],
+    "places": [
+      "mari-ninizaza-ishtarat-sector"
+    ],
+    "articles": [
+      "mari-ninizaza-ishtarat-shared-plan-and-1952-statues"
+    ],
+    "events": [],
+    "roles": [],
+    "links": [],
+    "period": "modern",
+    "type": "شخص"
   }
 ]

@@ -1,5 +1,5 @@
 {
-  "version": "30.0.0",
+  "version": "31.0.0",
   "periods": [
     {
       "id": "ancient",
@@ -8624,6 +8624,270 @@
       "url": "https://soorpstepanos.org/wp-content/uploads/2016/08/2014-jrak-oct-dec.pdf#page=17",
       "note": "تُعيد الدوريّة الكنسيّة ذكر ٥ أيّار ١٩٩١ وتسمّي كاريكين الثاني في خبر التكريس.",
       "workTitle": "Jrak"
+    },
+    {
+      "id": "leriche-dura-atargatis-courtyard-basin",
+      "title": "رصف فناء أترعتا والحوض في دراسة لوريش",
+      "by": "بيير لوريش؛ ترجمة ماورا ك. هاين",
+      "year": "٢٠١٦، نشر المجلّد",
+      "type": "قراءة معماريّة محكَّمة",
+      "locator": "Icon, Cult, and Context، الفصل ١٢، صفحتا الملفّ ١٩٠ و١٩١، وصف الفناء والملاط",
+      "url": "https://escholarship.org/content/qt61x16383/qt61x16383.pdf#page=190",
+      "note": "يقابل المؤلّف تفسير كومون للحوض بسياق أعمال ترميم محتملة في الفناء.",
+      "workTitle": "Recent Discoveries Concerning Religious Life in Europos-Dura"
+    },
+    {
+      "id": "leriche-dura-zeus-megistos-six-construction-phases",
+      "title": "أطوار معبد زيوس ميغيستوس في دورا وعمل التدعيم",
+      "by": "بيير لوريش؛ ترجمة ماورا ك. هاين",
+      "year": "٢٠١٦، نشر المجلّد",
+      "type": "قراءة معماريّة تعرض نتائج إعادة الحفر",
+      "locator": "Icon, Cult, and Context، الفصل ١٢، صفحة الملفّ ١٩٨، الأطوار الستّة والشكل ١٢٫١١",
+      "url": "https://escholarship.org/content/qt61x16383/qt61x16383.pdf#page=198",
+      "note": "يورد قراءة البعثة للأطوار، ويفصل بينها وبين أعمال تدعيم جدران القاعة لاحقًا.",
+      "workTitle": "Recent Discoveries Concerning Religious Life in Europos-Dura"
+    },
+    {
+      "id": "leriche-dura-north-temple-x9-altar-and-plan",
+      "title": "مخطّط فناء المعبد الشماليّ X9 في دورا",
+      "by": "بيير لوريش؛ ترجمة ماورا ك. هاين",
+      "year": "٢٠١٦، نشر المجلّد",
+      "type": "مخطّط ووصف بعثة",
+      "locator": "Icon, Cult, and Context، الفصل ١٢، صفحتا الملفّ ١٩٩ و٢٠٠، الشكل ١٢٫١٣",
+      "url": "https://escholarship.org/content/qt61x16383/qt61x16383.pdf#page=199",
+      "note": "يصف المسقط والملحقات، ويذكر ما سجّلته الحفريّات من كِسَر المذبح في موضعه.",
+      "workTitle": "Recent Discoveries Concerning Religious Life in Europos-Dura"
+    },
+    {
+      "id": "bianquis-rahba-mayadin-excavation-sites-1986",
+      "title": "مواضع الحفر والآجرّ المعاد استعماله في تقرير الرحبة والميادين",
+      "by": "تييري بيانكيس",
+      "year": "١٩٨٦",
+      "type": "تقرير عضو بعثة الحفر",
+      "locator": "Quelques problèmes d’hydraulique، ص ١٢٣، وصف الميادين وتاريخ البعثة",
+      "url": "https://www.persee.fr/doc/mom_0766-0510_1986_sem_11_1_2076?pageId=T1_123",
+      "note": "يميّز التقرير الميادين عند الفرات عن البلدة أسفل القلعة وعن القلعة، ويسجّل استعمال الآجرّ القديم في بناء لاحق.",
+      "workTitle": "Quelques problèmes d’hydraulique soulevés lors des fouilles de Rahba-Mayadin"
+    },
+    {
+      "id": "shimabuku-tell-qraya-building-sequences-2020",
+      "title": "المقاطع وتسلسل البناء في تقرير تلّ قرايا",
+      "by": "دانيال شيمابوكو",
+      "year": "٢٠٢٠؛ أعمال موسم ١٩٨١",
+      "type": "معاينة ومختصر تقرير نهائيّ",
+      "locator": "Terqa Final Reports 4، ملخّص المجلّد وفهرس الفصلين ٢ و٣",
+      "url": "https://undena.com/EL-UP/Edited_PDF/BM32.PDF#page=5",
+      "note": "يسمّي التقرير مربّع ARE ومقطع SDG R13، ويبيّن مواضع السلاسل المعماريّة الثلاث في فهرس الأطوار.",
+      "workTitle": "Tell Qraya on the Middle Euphrates: Final Report of the 1981 Season"
+    },
+    {
+      "id": "digdoc-deir-old-saray-mosque-photo-1930",
+      "title": "بطاقة سرايا دير الزور مع جامع السرايا",
+      "by": "دار الوثائق الرقميّة التاريخيّة",
+      "year": "١٩٣٠ في القيد؛ نُشرت البطاقة ١١ شباط ٢٠٢٠",
+      "type": "بطاقة صورة تاريخيّة",
+      "locator": "الصورة التي تجمع سرايا دير الزور مع جامع السرايا",
+      "url": "https://www.dig-doc.org/index.php?id=MTA5&lan=YXI%3D&op=ZGlzcGxheV9waG90b19nYWxsZXJ5X2RldGFpbHM%3D&page=cGhvdG9fZ2FsbGVyeQ%3D%3D",
+      "note": "تسمي البطاقة معلمين في لقطة واحدة وتؤرّخها بسنة ١٩٣٠. وتحتفظ الصفحة بتاريخ النشر منفصلًا.",
+      "workTitle": "دير الزور — ١٩٣٠ — سرايا دير الزور مع جامع السرايا"
+    },
+    {
+      "id": "syrmh-mayadin-tall-alalwa-roofs-2023",
+      "title": "موادّ عمران تلّ العلوة في وصف الميادين",
+      "by": "موقع التاريخ السوريّ المعاصر",
+      "year": "٢٩ تشرين الثاني ٢٠٢٣",
+      "type": "مدخل تاريخيّ جغرافيّ",
+      "locator": "فقرة نشأة النواة السكنيّة وموادّ سقوف البيوت",
+      "url": "https://syrmh.com/2023/11/29/%D8%A7%D9%84%D9%85%D9%8A%D8%A7%D8%AF%D9%8A%D9%86/",
+      "note": "يذكر المدخل تلّ العلوة والآجرّ المعاد استعماله وسقوفًا من جذوع الحور، ويُقابل بتقرير البعثة.",
+      "workTitle": "الميادين"
+    },
+    {
+      "id": "upv-tall-es-sinn-sector-tomb-mapping-2007",
+      "title": "رفع مدافن تلّ السن وتقسيم قطاعاتها",
+      "by": "فرناندو فيغاس وكاميلا ميليتو وفالنتينا كريستيني",
+      "year": "٢٠٠٧",
+      "type": "رفع معماريّ",
+      "locator": "Arché ٢، ص ١٥٩–١٦٦، منهج الترقيم والمخطّط",
+      "url": "https://resarquitectura.blogs.upv.es/wp-content/uploads/2022/01/2007_02_159_166.pdf#page=1",
+      "note": "يربط المدافن المرقّمة بمسقط عام وخطوط قطاعات، ويميّز العدّ الميدانيّ من تقدير العدد الأصليّ.",
+      "workTitle": "Hypogeum Tombs in the Byzantine Necropolis at Tall-es-Sinn, Syria"
+    },
+    {
+      "id": "martinez-tell-es-sin-t163-museum-samples-2019",
+      "title": "سجلّ الحنايا والدفن المحفوظ من تلّ السن",
+      "by": "لورا م. مارتينيز وزملاؤها، Bioarchaeology of the Near East",
+      "year": "المجلّد ١٣، ٢٠١٩",
+      "type": "تقرير دراسة موادّ الحفر",
+      "locator": "الجدول ١ ومنهج تسجيل الحنايا، ص ٤ و٧ من الملفّ",
+      "url": "https://www.anthropology.uw.edu.pl/13/bne-13-06.pdf#page=4",
+      "note": "يعرّف مَدلول ترقيم الحنايا ويميز عيّنات مواسم الحفر من موادّ سبق حفظها في متحف دير الزور.",
+      "workTitle": "Short fieldwork report. Human remains from Tell es-Sin, Syria, 2006-2007"
+    },
+    {
+      "id": "culture-fr-mari-first-city-workshop-archaeology",
+      "title": "مواقد إنتاج المعادن والفخّار في ماري الأولى",
+      "by": "وزارة الثقافة الفرنسيّة؛ بوّابة بعثة ماري",
+      "year": "عرض البعثة",
+      "type": "قراءة معمارية ولقى من ورش الحفر",
+      "locator": "La ville des origines، فقرة أعمال المعدن والفخّار في المدينة الأولى",
+      "url": "https://archeologie.culture.gouv.fr/mari/fr/la-ville-des-origines",
+      "note": "يربط عرض الكشف مواضع العمل بمخلّفات بقيت في طبقات المواقد وبالقرب من أفران الفخّار.",
+      "workTitle": "La ville des origines"
+    },
+    {
+      "id": "culture-fr-mari-1997-and-2004-conservation",
+      "title": "برنامج حفظ عمارة اللَّبِن في ماري",
+      "by": "وزارة الثقافة الفرنسيّة؛ بوّابة بعثة ماري",
+      "year": "أعمال منذ ١٩٩٧ و٢٠٠٤",
+      "type": "وصف مؤسّسيّ لحفظ المباني",
+      "locator": "Conservation du site، فقرة التجارب وإعادة التأهيل",
+      "url": "https://archeologie.culture.gouv.fr/mari/fr/conservation-du-site",
+      "note": "يفصل بين حفظ منشآت المكان المقدّس في قصر أقدم وترميم القطاع الرسميّ في القصر الكبير في المدينة الثالثة.",
+      "workTitle": "Conservation du site"
+    },
+    {
+      "id": "masetti-rouault-tell-masaikh-old-levels-new-palace",
+      "title": "تسوية أبنية التأسيس وبناء القصر في تلّ مسايخ",
+      "by": "ماريا غراتسيا ماسِتّي-روو",
+      "year": "نشر المجلّد ٢٠١٤",
+      "type": "دراسة عضو البعثة",
+      "locator": "ص ٥٩–٦٠، الشكلان ٣٫٣ و٣٫٤، موضع القصر والبلدة السفلى",
+      "url": "https://www.mprl-series.mpg.de/media/proceedings/7/5/proc7chap3.pdf#page=12",
+      "note": "يفصل البحث بين عمران التأسيس الآشوريّ وبين مرحلة القصر التي تعلوه، ويذكر زمنًا مرجّحًا للتجديد.",
+      "workTitle": "Globalization and Imperialism: Political and Ideological Reactions to the Assyrian Presence in Syria"
+    },
+    {
+      "id": "soltysiak-tell-masaikh-excavation-report-1998-2007",
+      "title": "مواضع الكشف وأطوار الاستعمال في تلّ مسايخ",
+      "by": "أركاديوش سووتيسياك؛ Bioarchaeology of the Near East",
+      "year": "٢٠٠٨؛ مواسم ١٩٩٨–٢٠٠٧",
+      "type": "تقرير أثريّ مختصر",
+      "locator": "ص ٩٥–٩٧، وصف خنادق D–H والدفن اللاحق",
+      "url": "https://www.anthropology.uw.edu.pl/02/bne-02-07.pdf#page=2",
+      "note": "يسمّي القطاعات والطبقات المنشورة، ويفصّل صعوبات تأريخ قبور الحفر البسيطة.",
+      "workTitle": "Short fieldwork report. Tell Masaikh (Syria), seasons 1998–2007"
+    },
+    {
+      "id": "bisi-macginnis-tell-masaikh-lower-town-2009",
+      "title": "جدران ومخزن في البلدة السفلى بتلّ مسايخ",
+      "by": "جون مكغينيس؛ المعهد البريطانيّ لدراسة العراق",
+      "year": "خريف ٢٠٠٩",
+      "type": "وصف ميدانيّ معاصر للحفر",
+      "locator": "النشرة ٢٤، ص ٩–١٠، وصف معاينة البلدة السفلى",
+      "url": "https://www.bisi.ac.uk/wp-content/uploads/Newsletter-24-Autumn-2009.pdf#page=9",
+      "note": "يصف الأرضيّات ومخزن الفخّار، ويقارن العلامات السطحيّة بالجدران التي كشفها الحفر.",
+      "workTitle": "Tell Masaikh Field Season 2009"
+    },
+    {
+      "id": "poli-masaikh-area-g-wall-paintings",
+      "title": "موضع اللياسة الملوّنة في قطاعَي E وG بتلّ مسايخ",
+      "by": "باولا بولي",
+      "year": "دراسة منشورة",
+      "type": "قراءة أثريّة لرسوم جداريّة",
+      "locator": "ص ٣٢٠–٣٢٣، الأشكال ١ و٢ و٨ و٩، أصل الرسم وموضع سقوطه",
+      "url": "https://www.academia.edu/98366641/New_InterpretatIons_of_the_Neo_assyrIan_wall_paIntIgs_from_the_palace_of_tell_MasaIkh_kar_AssurnasIrpal_1",
+      "note": "يفصل البحث بين صور في موضعها وصور سقطت منه، ويميز زخارف القاعة وزخارف القطاع G.",
+      "workTitle": "New Interpretations of the Neo-Assyrian Wall Paintings from the Palace of Tell Masaikh-Kar-Assurnasirpal"
+    },
+    {
+      "id": "abdullah-tell-al-kasra-burial-e2-2011",
+      "title": "حجرة الدفن E2 في تلّ الكسرة",
+      "by": "يعرب عبد الله، بعثة تلّ الكسرة السوريّة",
+      "year": "٢٠١١؛ كشف ٢٠٠٨",
+      "type": "تقرير حفريّات",
+      "locator": "Res Antiquitatis ٢، ص ٢٧٣–٢٧٤، الشكلان ٥ و٦",
+      "url": "https://revistas.fcsh.unl.pt/res/article/download/581/497/2347#page=5",
+      "note": "يصف مساحة الحجرة ومواضع الدفن الجداريّة ويعيّن موضع اكتشاف تمثال جصيّ.",
+      "workTitle": "The Works of the Syrian Mission in the Byzantine City (Tell Al Kasra) in Five Seasons (2006–2010)"
+    },
+    {
+      "id": "abdullah-tell-al-kasra-frigidarium-mosaic-2011",
+      "title": "فسيفساء قاعة الحمّام الباردة في تلّ الكسرة",
+      "by": "يعرب عبد الله، بعثة تلّ الكسرة السوريّة",
+      "year": "٢٠١١؛ كشف ٢٠٠٩",
+      "type": "تقرير حفريّات",
+      "locator": "Res Antiquitatis ٢، ص ٢٧٤، والشكل ٧",
+      "url": "https://revistas.fcsh.unl.pt/res/article/download/581/497/2347#page=6",
+      "note": "يميّز مساحة لوحة الفسيفساء ومساحة الجزء المفقود، ويصل الصور بموضع الكشف.",
+      "workTitle": "The Works of the Syrian Mission in the Byzantine City (Tell Al Kasra) in Five Seasons (2006–2010)"
+    },
+    {
+      "id": "abdullah-tell-al-kasra-sector-x-bath-plan-2011",
+      "title": "مسقط الحمّام عند وصل مربّعات القطاع X في تلّ الكسرة",
+      "by": "يعرب عبد الله، بعثة تلّ الكسرة السوريّة",
+      "year": "٢٠١١؛ كشف ٢٠١٠",
+      "type": "تقرير حفريّات",
+      "locator": "Res Antiquitatis ٢، ص ٢٧٥ وما يليها؛ الشكل ٨",
+      "url": "https://revistas.fcsh.unl.pt/res/article/download/581/497/2347#page=7",
+      "note": "يصف كشف الامتداد بين المربّعات والانتقال بين القاعات وآثار عناصر التدفئة والماء.",
+      "workTitle": "The Works of the Syrian Mission in the Byzantine City (Tell Al Kasra) in Five Seasons (2006–2010)"
+    },
+    {
+      "id": "culture-fr-mari-initial-raised-platform",
+      "title": "القاعدة الترابيّة لتأسيس مدينة ماري",
+      "by": "وزارة الثقافة الفرنسيّة؛ بوّابة بعثة ماري",
+      "year": "عرض البعثة",
+      "type": "ملخّص أثريّ لقراءة طبقات التأسيس",
+      "locator": "Planifier une ville nouvelle، فقرة الأتربة المنقولة والأساسات",
+      "url": "https://archeologie.culture.gouv.fr/mari/fr/planifier-une-ville-nouvelle",
+      "note": "يعرض منسوب القاعدة تحت المباني وأساسات الكتل الجصيّة، ويميّز دليل القناة الداخليّة من فرضيّة تأريخ قناة الضفّة اليسرى.",
+      "workTitle": "Planifier une ville nouvelle"
+    },
+    {
+      "id": "culture-fr-mari-palace-sectors-106-64",
+      "title": "قطاعات القصر الملكيّ في ماري والباحة ١٠٦",
+      "by": "وزارة الثقافة الفرنسيّة؛ بوّابة بعثة ماري",
+      "year": "عرض البعثة",
+      "type": "وصف معماريّ منشور",
+      "locator": "L’architecture du palais، القطاع M ومسار الباحة ١٠٦ والبهو ٦٤",
+      "url": "https://archeologie.culture.gouv.fr/mari/fr/larchitecture-du-palais",
+      "note": "يعرّف العرض المخطّط المرقّم وأماكن الوظائف الرسميّة والإداريّة والخدميّة بحسب قراءة البعثة.",
+      "workTitle": "L’architecture du palais"
+    },
+    {
+      "id": "sohr-deir-virgin-mary-bells-2may2026",
+      "title": "رصد عودة قرع أجراس كنيسة مريم العذراء في دير الزور",
+      "by": "المرصد السوريّ لحقوق الإنسان",
+      "year": "٢ أيّار ٢٠٢٦",
+      "type": "خبر معاينة مبنى وحدث",
+      "locator": "فقرتا قرع الأجراس ووصف حالة مبنى الكنيسة",
+      "url": "https://www.syriahr.com/%D8%B9%D9%88%D8%AF%D8%A9-%D9%82%D8%B1%D8%B9-%D8%A3%D8%AC%D8%B1%D8%A7%D8%B3-%D9%83%D9%86%D9%8A%D8%B3%D8%A9-%D9%85%D8%B1%D9%8A%D9%85-%D8%A7%D9%84%D8%B9%D8%B0%D8%B1%D8%A7%D8%A1-%D8%A8%D8%B9%D8%AF-15/",
+      "note": "يسجّل الخبر عودة قرع الأجراس ويصف أجزاءً متضرّرة، ولا يذكر تسلّم أعمال تأهيل مكتملة.",
+      "workTitle": "عودة قرع أجراس كنيسة مريم العذراء بعد ١٥ عامًا من الصمت"
+    },
+    {
+      "id": "leriche-dura-gadde-brown-humbert-plans",
+      "title": "مخطّط براون ومراجعة مسقط معبد الغادّيه في دورا",
+      "by": "بيير لوريش؛ ترجمة ماورا هاين",
+      "year": "٢٠١٦، نشر المجلّد",
+      "type": "دراسة معماريّة تعرض مخطّطَي عمل",
+      "locator": "Icon, Cult, and Context، الفصل ١٢، الشكلان ١٢٫٦ و١٢٫٧",
+      "url": "https://escholarship.org/content/qt61x16383/qt61x16383.pdf#page=192",
+      "note": "يصف دمج أبنية سابقة ويقارن رسم فرانك براون برسم البعثة اللاحقة.",
+      "workTitle": "Recent Discoveries Concerning Religious Life in Europos-Dura"
+    },
+    {
+      "id": "met-dura-palmyra-gad-1938-5313",
+      "title": "نقش ترميم معبد الغادّيه في لوحة غاد تدمر",
+      "by": "المتحف المتروبوليتان؛ من مقتنيات معرض جامعة ييل للفنون",
+      "year": "٢٠١٩، نشر الكتالوغ",
+      "type": "بطاقة مقتنى مع قراءة نقش",
+      "locator": "The World Between Empires، القطعة ١٣٨، رقم ييل 1938.5313",
+      "url": "https://resources.metmuseum.org/resources/metpublications/pdf/The_World_between_Empires_Art_and_Identity_in_the_Ancient_Middle_East.pdf#page=220",
+      "note": "يعيّن رقم اللوحة ويقرأ نقشًا تدمريًّا يؤرّخ تجديدًا كبيرًا للمعبد ويذكر الكاهن حيران.",
+      "workTitle": "Relief of the Gad (Fortune) of Palmyra"
+    },
+    {
+      "id": "obreja-mari-ninizaza-ishtarat-plan-photo",
+      "title": "مسقط نيني زازا وإشتارات وشواهد التماثيل",
+      "by": "سيدونيا أوبريجا",
+      "year": "٢٠٢٣",
+      "type": "دراسة سياق اللقى مع مخطّط وصورة أرشيفيّة",
+      "locator": "Depositional Patterns of Temple Artifacts at Mari، ص ٤٥٣ و٤٦١، الشكلان ٩ و١٠",
+      "url": "https://cris.unibo.it/retrieve/ec403161-f360-435d-9a9b-1488453bb7c5/978-3-447-11873-6_Free%20Open%20Access%20Download_compressed.pdf#page=474",
+      "note": "ينسب المسقط إلى رسم بارّو بعد تعديله، وينسب صورة التماثيل إلى أرشيف بعثة ماري برقم ٥٢١٦.",
+      "workTitle": "Depositional Patterns of Temple Artifacts at Mari during the City II Period, 2550–2300 BC"
     }
   ],
   "questions": [
@@ -15542,6 +15806,471 @@
         "deir",
         "takaya-street",
         "deir-ahmad-naqshbandi-takiyya-place"
+      ],
+      "period": "modern",
+      "status": "مفتوح"
+    },
+    {
+      "id": "dura-atargatis-courtyard-basin-two-interpretations-next",
+      "title": "حوض معبد أترعتا",
+      "summary": "معبد أترعتا في دورا أوروبوس وحوض الفناء في قراءة تقرير الحفر القديم وإعادة دراسته.",
+      "next": "مطابقة موضع الحوض مع رصف الفناء ومخطّط انتشار الكتل الكلسيّة في تقرير الحفر.",
+      "refs": [
+        "leriche-dura-atargatis-courtyard-basin"
+      ],
+      "works": [
+        "dura-atargatis-courtyard-basin-two-interpretations"
+      ],
+      "places": [
+        "dura-europos"
+      ],
+      "period": "ancient",
+      "status": "مفتوح"
+    },
+    {
+      "id": "dura-zeus-megistos-six-phases-and-late-rooms-next",
+      "title": "محضر تدعيم زيوس ميغيستوس",
+      "summary": "زيوس ميغيستوس في دورا أوروبوس كما يعرض لوريش عمل البعثة على قطاع المعبد.",
+      "next": "تعيين ما يعود إلى المعبد وما يخصّ تدعيم الجدران، بمقابلة الصورتين ورقم كلّ تدخّل.",
+      "refs": [
+        "leriche-dura-zeus-megistos-six-construction-phases"
+      ],
+      "works": [
+        "dura-zeus-megistos-six-phases-and-late-rooms"
+      ],
+      "places": [
+        "dura-europos"
+      ],
+      "period": "ancient",
+      "status": "مفتوح"
+    },
+    {
+      "id": "dura-x9-north-temple-court-and-altar-fragments-next",
+      "title": "طبقة كِسَر مذبح X9",
+      "summary": "المعبد الشماليّ ذو الرمز X9 في دورا أوروبوس.",
+      "next": "تعيين المستوى الذي غطّى أجزاء المذبح وطلب قائمة اللقى المؤرّخة فيه.",
+      "refs": [
+        "leriche-dura-north-temple-x9-altar-and-plan"
+      ],
+      "works": [
+        "dura-x9-north-temple-court-and-altar-fragments"
+      ],
+      "places": [
+        "dura-europos",
+        "dura-north-temple-x9-place"
+      ],
+      "period": "ancient",
+      "status": "مفتوح"
+    },
+    {
+      "id": "rahba-mayadin-1976-1978-three-excavation-sites-next",
+      "title": "مخطّط قطاعات حملة الرحبة والميادين",
+      "summary": "فصل مواقع الأعمال عند الفرات وأسفل القلعة وفيها بين عامَي ١٩٧٦ و١٩٧٨.",
+      "next": "وصل أسماء القطاعات الثلاثة بمخطّط البعثة وأرقام الصور والجسّات.",
+      "refs": [
+        "bianquis-rahba-mayadin-excavation-sites-1986"
+      ],
+      "works": [
+        "rahba-mayadin-1976-1978-three-excavation-sites"
+      ],
+      "places": [
+        "mayadin",
+        "rahba-castle",
+        "lower-rahba-excavations-below-castle"
+      ],
+      "period": "modern",
+      "status": "مفتوح"
+    },
+    {
+      "id": "rahba-mayadin-reused-bricks-in-nineteenth-century-houses-next",
+      "title": "موضع الآجرّ المنقول إلى الميادين",
+      "summary": "المباني المشاهدة عند بعثة الرحبة ونشأة نواة من مساكن القرن التاسع عشر في الميادين.",
+      "next": "مقابلة مقاسات مدماك في دار موثّقة بآجرّ القطاع أسفل القلعة.",
+      "refs": [
+        "bianquis-rahba-mayadin-excavation-sites-1986"
+      ],
+      "works": [
+        "rahba-mayadin-reused-bricks-in-nineteenth-century-houses"
+      ],
+      "places": [
+        "mayadin",
+        "rahba-castle",
+        "mayadin-tall-alalwa-urban-nucleus",
+        "lower-rahba-excavations-below-castle"
+      ],
+      "period": "ottoman",
+      "status": "مفتوح"
+    },
+    {
+      "id": "tell-qraya-are-sdg-three-building-sequences-next",
+      "title": "مقاطع سلاسل البناء الثلاث في تلّ قرايا",
+      "summary": "تلّ قرايا شمال العشارة، والمقطعان ARE وSDG R13 من موسم ١٩٨١.",
+      "next": "طلب رسمَي ARE وSDG R13 مع فهرس العناصر لربط أرضيّة كلّ عمل برقم طوره.",
+      "refs": [
+        "shimabuku-tell-qraya-building-sequences-2020"
+      ],
+      "works": [
+        "tell-qraya-are-sdg-three-building-sequences"
+      ],
+      "places": [
+        "ashara-terqa",
+        "tell-qraya-archaeological-site"
+      ],
+      "period": "ancient",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-saray-photo-1930-and-souk-gate-recovered-fragments-next",
+      "title": "تعيين موضع لقطة السرايا وجامعها",
+      "summary": "طرف السوق المقبّي والسرايا في دير الزور، في سجلّ الصورة القديمة ووصف أعمال الكشف.",
+      "next": "مقابلة وجه الصورة بأرقام بطاقات كلارك وخطّ الواجهة في مخطّط الأسواق.",
+      "refs": [
+        "digdoc-deir-old-saray-mosque-photo-1930",
+        "oxford-clark-deir-postcards-items",
+        "alkhabar-covered-market-crafts",
+        "alkhabar-deir-serail-and-souk-2021",
+        "khafaji-government-works-deir-1928-1931"
+      ],
+      "works": [
+        "deir-saray-photo-1930-and-souk-gate-recovered-fragments"
+      ],
+      "places": [
+        "deir",
+        "old-deir"
+      ],
+      "period": "modern",
+      "status": "مفتوح"
+    },
+    {
+      "id": "mayadin-alalwa-poplar-roofs-and-courtyard-parcels-next",
+      "title": "قطع بيوت تلّ العلوة في مخطّط الميادين",
+      "summary": "تلّ العلوة والأبنية القريبة منه، ثمّ شبكة الشوارع وقطع الدور في عهد الانتداب.",
+      "next": "البحث في المخطّط العقاريّ عن قطع تُعرَف فيها الأفنية وسقوف الحور من صورة مؤرّخة.",
+      "refs": [
+        "syrmh-mayadin-tall-alalwa-roofs-2023",
+        "bianquis-rahba-mayadin-excavation-sites-1986"
+      ],
+      "works": [
+        "mayadin-alalwa-poplar-roofs-and-courtyard-parcels"
+      ],
+      "places": [
+        "mayadin",
+        "mayadin-tall-alalwa-urban-nucleus"
+      ],
+      "period": "modern",
+      "status": "مفتوح"
+    },
+    {
+      "id": "tell-es-sin-necropolis-sector-plan-and-mapped-tombs-next",
+      "title": "مقابلة ترقيم مدافن تلّ السنّ",
+      "summary": "جبّانة تلّ السن البيزنطيّ في حوض الفرات، ومسقط الفريق المنشور سنة ٢٠٠٧.",
+      "next": "مقارنة أرقام المسح المعماريّ بعدد المدافن في الفهرس النهائيّ مع تاريخ كلّ حصر.",
+      "refs": [
+        "upv-tall-es-sinn-sector-tomb-mapping-2007",
+        "martinez-tell-es-sin-t163-museum-samples-2019"
+      ],
+      "works": [
+        "tell-es-sin-necropolis-sector-plan-and-mapped-tombs"
+      ],
+      "places": [
+        "deir",
+        "tell-es-sin-byzantine-necropolis"
+      ],
+      "period": "ancient",
+      "status": "مفتوح"
+    },
+    {
+      "id": "tell-es-sin-t163-stair-niche-and-museum-boxes-next",
+      "title": "ربط قيد T.163 برقم الحفظ",
+      "summary": "المدفن T.163 في تلّ السن وموادّ أخرى من الجبّانة حفظها متحف دير الزور وقت الدراسة.",
+      "next": "طلب قيد كلّ علبة مُعارة للدراسة ومقابلته برقم الحنية ورقم المدفن في التقرير.",
+      "refs": [
+        "martinez-tell-es-sin-t163-museum-samples-2019"
+      ],
+      "works": [
+        "tell-es-sin-t163-stair-niche-and-museum-boxes"
+      ],
+      "places": [
+        "deir",
+        "deir-national-museum-place",
+        "tell-es-sin-byzantine-necropolis"
+      ],
+      "period": "ancient",
+      "status": "مفتوح"
+    },
+    {
+      "id": "mari-city-one-kiln-workshop-floor-remains-next",
+      "title": "مواضع المواقد واللقى المعدنيّة في ماري الأولى",
+      "summary": "مواضع العمل المعروفة من أوائل عمران ماري، والقرائن التي تصفها بوّابة البعثة.",
+      "next": "ربط رقم كلّ بُوتقة أو خَبَث بمخطّط الحفر وقائمة العمل الصناعيّ.",
+      "refs": [
+        "culture-fr-mari-first-city-workshop-archaeology"
+      ],
+      "works": [
+        "mari-city-one-kiln-workshop-floor-remains"
+      ],
+      "places": [
+        "mari-tell-hariri"
+      ],
+      "period": "ancient",
+      "status": "مفتوح"
+    },
+    {
+      "id": "mari-conservation-sacred-enclosure-royal-official-sector-next",
+      "title": "محاضر حفظ قصرَي ماري",
+      "summary": "مشروعا حفظ العمارة اللَّبِنيّة في تلّ الحريريّ منذ ١٩٩٧ ومنذ ٢٠٠٤.",
+      "next": "مطابقة الجدار أو الأرضيّة وصورتها برقم التدخّل وتاريخ انتهاء العمل.",
+      "refs": [
+        "culture-fr-mari-1997-and-2004-conservation",
+        "culture-fr-mari-palace-sectors-106-64"
+      ],
+      "works": [
+        "mari-conservation-sacred-enclosure-royal-official-sector"
+      ],
+      "places": [
+        "mari-tell-hariri"
+      ],
+      "period": "modern",
+      "status": "مفتوح"
+    },
+    {
+      "id": "masaikh-assyrian-settlement-before-governor-palace-next",
+      "title": "التسوية بين طورَي العمران الآشوريّ",
+      "summary": "أعلى الجزء الغربيّ من تلّ مسايخ والبلدة السفلى إلى الشرق.",
+      "next": "قراءة المقطع الذي يربط منشآت القرن التاسع بأرضيّات إعادة تنظيم التلّ في القرن الثامن ق.م.",
+      "refs": [
+        "soltysiak-tell-masaikh-excavation-report-1998-2007",
+        "masetti-rouault-tell-masaikh-old-levels-new-palace"
+      ],
+      "works": [
+        "masaikh-assyrian-settlement-before-governor-palace"
+      ],
+      "places": [
+        "ashara-terqa",
+        "tell-masaikh-archaeological-site"
+      ],
+      "period": "ancient",
+      "status": "مفتوح"
+    },
+    {
+      "id": "masaikh-lower-town-subfloor-and-ceramic-storeroom-next",
+      "title": "سجلّ أواني مخزن البلدة السفلى",
+      "summary": "رقعة العمل في البلدة السفلى كما يصفها جون مكغينيس في نشرة خريف ٢٠٠٩.",
+      "next": "مقابلة التصوير من الجوّ بمخطّط المخزن وجرد الأواني التي عُثر عليها متكسّرة.",
+      "refs": [
+        "bisi-macginnis-tell-masaikh-lower-town-2009"
+      ],
+      "works": [
+        "masaikh-lower-town-subfloor-and-ceramic-storeroom"
+      ],
+      "places": [
+        "ashara-terqa",
+        "tell-masaikh-archaeological-site"
+      ],
+      "period": "ancient",
+      "status": "مفتوح"
+    },
+    {
+      "id": "masaikh-wall-e33-painted-base-and-collapsed-fragments-next",
+      "title": "سجلّ الكسوة في قطاعَي E وG",
+      "summary": "القطاع G من تلّ مسايخ والحجرة الملاصقة للفناء، مع مقابلتها بقرائن القطاع E.",
+      "next": "طلب صور كلّ جدار قبل العمل وصور القطع الساقطة مع رقم أرضيّة العثور.",
+      "refs": [
+        "poli-masaikh-area-g-wall-paintings",
+        "masetti-rouault-tell-masaikh-old-levels-new-palace"
+      ],
+      "works": [
+        "masaikh-wall-e33-painted-base-and-collapsed-fragments"
+      ],
+      "places": [
+        "ashara-terqa",
+        "tell-masaikh-archaeological-site"
+      ],
+      "period": "ancient",
+      "status": "مفتوح"
+    },
+    {
+      "id": "masaikh-e-f-roman-and-islamic-cemetery-overlap-next",
+      "title": "استعمال المقبرتين في E وF",
+      "summary": "القطاعان E وF من تلّ مسايخ في جدول الدفن المنشور عن مواسم ١٩٩٨–٢٠٠٧.",
+      "next": "مطابقة القبور التي تختلف قرائنها مع بطاقات الحفر وأرقام اللقى المؤرّخة.",
+      "refs": [
+        "soltysiak-tell-masaikh-excavation-report-1998-2007"
+      ],
+      "works": [
+        "masaikh-e-f-roman-and-islamic-cemetery-overlap"
+      ],
+      "places": [
+        "ashara-terqa",
+        "tell-masaikh-archaeological-site"
+      ],
+      "period": "medieval",
+      "status": "مفتوح"
+    },
+    {
+      "id": "kasra-e2-burial-wall-recesses-and-plaster-figure-next",
+      "title": "رقم التمثال الجصّي من المدفن E2",
+      "summary": "المدفن E2 في القطاع E من تلّ الكسرة.",
+      "next": "طلب بطاقة مخزن أو متحف تُطابق صورة الشكل السادس برقم العثور.",
+      "refs": [
+        "abdullah-tell-al-kasra-burial-e2-2011"
+      ],
+      "works": [
+        "kasra-e2-burial-wall-recesses-and-plaster-figure"
+      ],
+      "places": [
+        "al-kasra-nahiya-deir",
+        "tell-kasra-byzantine-excavation"
+      ],
+      "period": "ancient",
+      "status": "مفتوح"
+    },
+    {
+      "id": "kasra-frigidarium-found-mosaic-and-missing-panel-next",
+      "title": "مصير أجزاء فسيفساء تلّ الكسرة",
+      "summary": "قاعة الحمّام الباردة في القطاع الشماليّ الغربيّ من التلّ.",
+      "next": "تعيين مساحة القطع المحفوظة في الموقع وما يُثبت نقل غيرها من محاضر الحفظ إن وُجدت.",
+      "refs": [
+        "abdullah-tell-al-kasra-frigidarium-mosaic-2011"
+      ],
+      "works": [
+        "kasra-frigidarium-found-mosaic-and-missing-panel"
+      ],
+      "places": [
+        "al-kasra-nahiya-deir",
+        "tell-kasra-byzantine-excavation"
+      ],
+      "period": "ancient",
+      "status": "مفتوح"
+    },
+    {
+      "id": "kasra-sector-x-bath-rooms-and-2010-plan-next",
+      "title": "اتّصال أرضيّات حمّام تلّ الكسرة",
+      "summary": "القطاع X والمربّعات X1 وX2 وX3 في موسم ٢٠١٠، مع شاهد أرضيّة ٢٠٠٩.",
+      "next": "مقابلة مناسيب مربّعات X1 وX2 وX3 بمخطّط القاعات وخطّ الحوض.",
+      "refs": [
+        "abdullah-tell-al-kasra-sector-x-bath-plan-2011",
+        "abdullah-tell-al-kasra-frigidarium-mosaic-2011"
+      ],
+      "works": [
+        "kasra-sector-x-bath-rooms-and-2010-plan"
+      ],
+      "places": [
+        "al-kasra-nahiya-deir",
+        "tell-kasra-byzantine-excavation"
+      ],
+      "period": "ancient",
+      "status": "مفتوح"
+    },
+    {
+      "id": "mari-first-city-fill-platform-and-wall-foundations-next",
+      "title": "مقاطع قاعدة الأتربة في ماري الأولى",
+      "summary": "طور المدينة الأولى في تلّ الحريريّ كما تعرضه بوّابة ماري وقراءة طبقاتها.",
+      "next": "جمع مناسيب المقطع مع أساس الجدار المرصود لتعيين مقدار الردم بين موضع وآخر.",
+      "refs": [
+        "culture-fr-mari-initial-raised-platform",
+        "fr-mari-stratigraphy"
+      ],
+      "works": [
+        "mari-first-city-fill-platform-and-wall-foundations"
+      ],
+      "places": [
+        "mari-tell-hariri"
+      ],
+      "period": "ancient",
+      "status": "مفتوح"
+    },
+    {
+      "id": "mari-palace-court-106-papahum-64-office-and-service-next",
+      "title": "عتبات الباحة ١٠٦ والبهو ٦٤",
+      "summary": "قطاعات القصر الملكيّ في ماري وقراءة البعثة لوظائفها.",
+      "next": "ربط أرقام القطاعات بمخطّط تفصيليّ يبرز آثار العتبات ومسار الانتقال.",
+      "refs": [
+        "culture-fr-mari-palace-sectors-106-64",
+        "culture-fr-mari-palace-sections"
+      ],
+      "works": [
+        "mari-palace-court-106-papahum-64-office-and-service"
+      ],
+      "places": [
+        "mari-tell-hariri",
+        "mari-palace-throne-hall-place"
+      ],
+      "period": "ancient",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-virgin-mary-bells-and-unfinished-building-reuse-2026-next",
+      "title": "سجلّ أشغال كنيسة مريم العذراء",
+      "summary": "كنيسة السيّدة العذراء للسريان الأرثوذكس في الرشديّة، وشاهدا الاستعمال في ٢٠١٨ و٢٠٢٦.",
+      "next": "مقابلة خبر قرع الأجراس بمحضر تقييم واجهة الكنيسة وببرنامج أعمال الرعيّة.",
+      "refs": [
+        "sohr-deir-virgin-mary-bells-2may2026",
+        "afp-deir-syriac-liturgy-2018"
+      ],
+      "works": [
+        "deir-virgin-mary-bells-and-unfinished-building-reuse-2026"
+      ],
+      "places": [
+        "deir",
+        "rashdiyah",
+        "deir-syriac-orthodox-mary-place"
+      ],
+      "period": "recent",
+      "status": "مفتوح"
+    },
+    {
+      "id": "dura-gadde-brown-plan-humbert-and-reuse-159-next",
+      "title": "مطابقة معرّف غاد تدمر مع مكان اللوحة",
+      "summary": "معبد الغادّيه في دورا أوروبوس واللوحة التدمريّة المحفوظة في ييل.",
+      "next": "مقابلة الرسم ودفتر اللقى وصورة اللوحة 1938.5313 لتعيين موضعها في آخر مسقط.",
+      "refs": [
+        "leriche-dura-gadde-brown-humbert-plans",
+        "met-dura-palmyra-gad-1938-5313"
+      ],
+      "works": [
+        "dura-gadde-brown-plan-humbert-and-reuse-159"
+      ],
+      "places": [
+        "dura-europos",
+        "dura-gadde-temple-place"
+      ],
+      "period": "ancient",
+      "status": "مفتوح"
+    },
+    {
+      "id": "mari-ninizaza-ishtarat-shared-plan-and-1952-statues-next",
+      "title": "قيد صورة التماثيل ٥٢١٦",
+      "summary": "محور المعابد قرب الكتلة الحمراء في ماري الثانية؛ الشكلان ٩ و١٠ من دراسة أوبريجا.",
+      "next": "مطابقة نسخة الصورة برقم الجرد وموضع تمثال بعينه من سجلّ البعثة.",
+      "refs": [
+        "obreja-mari-ninizaza-ishtarat-plan-photo"
+      ],
+      "works": [
+        "mari-ninizaza-ishtarat-shared-plan-and-1952-statues"
+      ],
+      "places": [
+        "mari-tell-hariri",
+        "mari-ninizaza-ishtarat-sector"
+      ],
+      "period": "ancient",
+      "status": "مفتوح"
+    },
+    {
+      "id": "rahba-conservation-clearing-and-brick-dome-dates-next",
+      "title": "ملفّ تدعيم القبّة الآجريّة في الرحبة",
+      "summary": "أعمال الحفظ المعماريّ الموثّقة في القلعة عند الميادين.",
+      "next": "مقابلة صور القبّة قبل التدعيم وبعده بمحضر العمل وتوقّف الترميم.",
+      "refs": [
+        "arab-ency-rahba-castle",
+        "bianquis-rahba-mayadin-excavation-sites-1986"
+      ],
+      "works": [
+        "rahba-conservation-clearing-and-brick-dome-dates"
+      ],
+      "places": [
+        "rahba-castle",
+        "mayadin"
       ],
       "period": "modern",
       "status": "مفتوح"
@@ -48391,6 +49120,1272 @@
         "ashara-terqa"
       ],
       "question": "terqa-mudbrick-rings-area-b-dates-next"
+    },
+    {
+      "id": "dura-atargatis-courtyard-basin-two-interpretations",
+      "title": "حوض فناء معبد أترعتا بين قراءتَي كومون ولوريش",
+      "summary": "تصف إعادة دراسة العمارة حوضًا إلى جنوب أرضيّة الفناء؛ وتربطه إحدى القراءتين بطقس، والأخرى بموادّ عمل معماريّ.",
+      "scope": "معبد أترعتا في دورا أوروبوس وحوض الفناء في قراءة تقرير الحفر القديم وإعادة دراسته.",
+      "related": [
+        "dura-gadde-brown-plan-humbert-and-reuse-159",
+        "dura-f3-bath-phases-and-water-main"
+      ],
+      "sections": [
+        {
+          "id": "basin",
+          "title": "حوض جنوب الرصف",
+          "text": "يصف لوريش حوضًا يقرب شكلُه من شبه المنحرف إلى الجنوب من رصف الفناء. ويربط إمكان تفسيره بخشونة بنائه ووجود كتل من الحجر الكلسيّ في نطاق المعبد.",
+          "grade": "original",
+          "refs": [
+            "leriche-dura-atargatis-courtyard-basin"
+          ]
+        },
+        {
+          "id": "readings",
+          "title": "تفسير طقسيّ وقراءة مرتبطة بالعمارة",
+          "text": "ينقل لوريش عن فرانتس كومون اقتراح استعمال طقسيّ للحوض. ويقترح هو أن الحوض والكتل قد يرتبطان بتجهيز عمل كبير لإعادة البناء لم يكتمل. يُطلب قيد يربط استعمال الحوض بطبقة من الفناء بين القراءتين.",
+          "grade": "conflicting",
+          "refs": [
+            "leriche-dura-atargatis-courtyard-basin"
+          ]
+        },
+        {
+          "id": "walls",
+          "title": "مادّة الجدران واتّساع المجمّع",
+          "text": "يفصل وصف لوريش بين قواعد حجريّة تعلوها لبنات رماديّة في المعبد، وأجزاء محيطيّة يصفها ببناء من الحجارة غير المشذّبة. ويقرأ هذه الفروق قرينة على إضافة حجرات حول الكتلة الأساسيّة عبر مراحل متعاقبة.",
+          "grade": "single",
+          "refs": [
+            "leriche-dura-atargatis-courtyard-basin"
+          ]
+        }
+      ],
+      "axis": "archaeology",
+      "period": "ancient",
+      "topic": "حوض معبد أترعتا في دورا",
+      "focus": "حوض شبه منحرف، رصف، فرضيّتا الاستعمال",
+      "batch": 13,
+      "edition": 31,
+      "places": [
+        "dura-europos"
+      ],
+      "question": "dura-atargatis-courtyard-basin-two-interpretations-next"
+    },
+    {
+      "id": "dura-zeus-megistos-six-phases-and-late-rooms",
+      "title": "أطوار معبد زيوس ميغيستوس والحجرات الغربيّة اللاحقة",
+      "summary": "تعيد معاينة أرضيّات المعبد تنظيم أطواره الستّة، وتفصل بين بقايا مبنى سابق وحجرات أضيفت في آخر التسلسل.",
+      "scope": "زيوس ميغيستوس في دورا أوروبوس كما يعرض لوريش عمل البعثة على قطاع المعبد.",
+      "related": [
+        "dura-gadde-brown-plan-humbert-and-reuse-159",
+        "dura-atargatis-courtyard-basin-two-interpretations"
+      ],
+      "sections": [
+        {
+          "id": "early",
+          "title": "أطوار تسبق المعبد",
+          "text": "ينقل لوريش تقسيم الباحثة المسؤولة عن إعادة الحفر إلى ستّة أطوار. وترجع الأطوار الموسومة I وI.A وII في هذه القراءة إلى بناءٍ أسبق من المعبد. يظهر بذلك أثر التمييز بين منشآت الجسّات وبناء المعبد الذي حمل الاسم في الخرائط.",
+          "grade": "single",
+          "refs": [
+            "leriche-dura-zeus-megistos-six-construction-phases"
+          ]
+        },
+        {
+          "id": "late",
+          "title": "ثلاث حجرات غربيّة في الطور السادس",
+          "text": "يربط العرض الطور السادس بثلاث غرف متأخّرة في الجهة الغربيّة، ويفتح احتمال استعمالها إسطبلًا. يبقى إثبات الاستعمال متوقّفًا على شواهد الأرضيّات وموادّ الغُرَف المنشورة.",
+          "grade": "single",
+          "refs": [
+            "leriche-dura-zeus-megistos-six-construction-phases"
+          ]
+        },
+        {
+          "id": "conservation",
+          "title": "الجدران قبل التدعيم",
+          "text": "يحفظ الشكل ١٢٫١١ صورةً لجهة قاعة العبادة قبل تدعيمها. ويسمّي الوصف أجزاء شملتها أعمال الحفظ. يُستعمل تاريخ هذه الصورة عند مقارنة هيئة الجدار التاريخيّ بما قد يظهر في صور بعد العمل.",
+          "grade": "original",
+          "refs": [
+            "leriche-dura-zeus-megistos-six-construction-phases"
+          ]
+        }
+      ],
+      "axis": "archaeology",
+      "period": "ancient",
+      "topic": "أطوار معبد زيوس ميغيستوس",
+      "focus": "بناء سابق، وظيفة محتملة، تدعيم لاحق",
+      "batch": 13,
+      "edition": 31,
+      "places": [
+        "dura-europos"
+      ],
+      "question": "dura-zeus-megistos-six-phases-and-late-rooms-next"
+    },
+    {
+      "id": "dura-x9-north-temple-court-and-altar-fragments",
+      "title": "فناء المعبد الشماليّ X9 وآخر استعمال لمذبحه",
+      "summary": "يقرأ مخطّط المعبد الشماليّ مواضع قاعاته نسبة إلى الفناء، ويصف لوريش كِسَر مذبح بقيت في موضعه عند الكشف.",
+      "scope": "المعبد الشماليّ ذو الرمز X9 في دورا أوروبوس.",
+      "related": [
+        "dura-gadde-brown-plan-humbert-and-reuse-159",
+        "dura-atargatis-courtyard-basin-two-interpretations"
+      ],
+      "sections": [
+        {
+          "id": "plan",
+          "title": "الفناء وغرف المقاعد",
+          "text": "يُظهر المخطّط فناءً كبيرًا تحيط به أجزاء من أروقة شمالًا وجنوبًا. ويصف لوريش حجرتين بمقاعد جداريّة في الغرب. يتيح ترتيب الغرف قراءة استعمال الفناء قبل الاستدلال بوظيفة كلّ حجرة على حدة.",
+          "grade": "original",
+          "refs": [
+            "leriche-dura-north-temple-x9-altar-and-plan"
+          ]
+        },
+        {
+          "id": "altar",
+          "title": "المذبح إلى الشرق من القاعات",
+          "text": "يذكر وصف الحفر مذبحًا طوله نحو ٢٫٨ متر. ويربطه بموقع قبالة مدخل المعبد وبدرج قصير مبيّن في الدراسة. تُنسب الأبعاد إلى الهيئة التي نشرها الحفّار.",
+          "grade": "original",
+          "refs": [
+            "leriche-dura-north-temple-x9-altar-and-plan"
+          ]
+        },
+        {
+          "id": "fragments",
+          "title": "كِسَر المذبح وقراءة المرحلة الأخيرة",
+          "text": "يذكر لوريش وجود أجزاء المذبح مرتّبة في موضعه، ويقرأ هذا الترتيب أثرًا لإنهاء استعماله الطقسيّ. ويُطلب لتأريخ الفعل سجلّ طبقة العثور وما يلتحم بها من قرائن مؤرّخة.",
+          "grade": "single",
+          "refs": [
+            "leriche-dura-north-temple-x9-altar-and-plan"
+          ]
+        }
+      ],
+      "axis": "archaeology",
+      "period": "ancient",
+      "topic": "مراحل استعمال المعبد الشماليّ في دورا",
+      "focus": "الفناء والأروقة، الدرج، سياق أجزاء المذبح",
+      "batch": 13,
+      "edition": 31,
+      "places": [
+        "dura-europos",
+        "dura-north-temple-x9-place"
+      ],
+      "question": "dura-x9-north-temple-court-and-altar-fragments-next"
+    },
+    {
+      "id": "rahba-mayadin-1976-1978-three-excavation-sites",
+      "title": "الميادين والرحبة والقلعة في سجلّ ثلاثة مواقع للحفر",
+      "summary": "تدلّ أسماء الحفر في تقرير بعثة الرحبة والميادين على ثلاثة مواضع معمارية، وتتحكّم حدود كلّ موضع في نسبة اللقى إليه.",
+      "scope": "فصل مواقع الأعمال عند الفرات وأسفل القلعة وفيها بين عامَي ١٩٧٦ و١٩٧٨.",
+      "related": [
+        "rahba-old-and-new-abu-fida",
+        "rahba-malik-origin-accounts"
+      ],
+      "sections": [
+        {
+          "id": "shore",
+          "title": "موقع عند الفرات في الميادين",
+          "text": "يذكر بيانكيس أن بلديّة الميادين سلّمت البعثة أرضًا فضاء قريبة من السراي العثمانيّة على شاطئ الفرات. اختارها الفريق السوريّ للحفر سنة ١٩٧٦، وصارت الميادين اسم هذا الموضع في تقرير الحملة.",
+          "grade": "original",
+          "refs": [
+            "bianquis-rahba-mayadin-excavation-sites-1986"
+          ]
+        },
+        {
+          "id": "lower",
+          "title": "موضع حفر في البلدة أسفل القلعة",
+          "text": "يضع التقرير موضعًا آخر في البلدة التي يصفها بالمملوكيّة، ويبيّن كيف تمركز مربّع الحفر حول جزء سميك من بناء. وسمّته البعثة الرحبة في سجلّها. تُعزى مبانيه ولقاه إلى القطاع حيث ظهر كلّ منها.",
+          "grade": "original",
+          "refs": [
+            "bianquis-rahba-mayadin-excavation-sites-1986"
+          ]
+        },
+        {
+          "id": "citadel",
+          "title": "رفع القلعة بعد بدء الحفريّات",
+          "text": "يسجّل بيانكيس بدء باييه وإليسّييف أعمال الرفع والجسّ في القلعة بعد عامين من بدء المشروع، ويفرد لهما اسم قلعة الرحبة. ولربط رقم لُقية بأحد المواقع الثلاثة يُطلب لوح الحفر أو قيد الجرد الذي يسمّي موقعها.",
+          "grade": "original",
+          "refs": [
+            "bianquis-rahba-mayadin-excavation-sites-1986"
+          ]
+        }
+      ],
+      "also": [
+        "islamic"
+      ],
+      "axis": "archaeology",
+      "period": "modern",
+      "topic": "مواضع الحفريّات في الرحبة والميادين",
+      "focus": "قطاع الميادين، الرحبة السفلى، قلعة الرحبة",
+      "batch": 13,
+      "edition": 31,
+      "places": [
+        "mayadin",
+        "rahba-castle",
+        "lower-rahba-excavations-below-castle"
+      ],
+      "question": "rahba-mayadin-1976-1978-three-excavation-sites-next"
+    },
+    {
+      "id": "rahba-mayadin-reused-bricks-in-nineteenth-century-houses",
+      "title": "الآجرّ المعاد استعماله من الرحبة إلى بيوت الميادين",
+      "summary": "يصف بيانكيس آجرًّا مربّعًا شوهد في بقايا قديمة، ويذكر انتقال موادّ بناء من البلدة عند القلعة إلى مساكن على تلّ الميادين.",
+      "scope": "المباني المشاهدة عند بعثة الرحبة ونشأة نواة من مساكن القرن التاسع عشر في الميادين.",
+      "related": [
+        "rahba-mayadin-1976-1978-three-excavation-sites",
+        "rahba-old-and-new-abu-fida"
+      ],
+      "sections": [
+        {
+          "id": "sizes",
+          "title": "الآجرّ المربّع في البقايا القديمة",
+          "text": "يذكر بيانكيس آجرًّا محروقًا مربّعًا في بقايا متفرقة، ويعطي طول أضلاع يبدأ من نحو ١٩ ويصل إلى ٢٥ سنتيمترًا، وسماكة بين ٤ و٦ سنتيمترات. ترتبط هذه القياسات بالآجرّ الذي وصفه في البقايا، وتُقابل بعينات كلّ بناء.",
+          "grade": "original",
+          "refs": [
+            "bianquis-rahba-mayadin-excavation-sites-1986"
+          ]
+        },
+        {
+          "id": "movement",
+          "title": "عودة الآجرّ إلى البناء السكنيّ",
+          "text": "يضع التقرير نواةً من المساكن على تلّ الميادين في القرن التاسع عشر، ويصف نقل موادّ معاد استعمالها من البلدة أسفل القلعة. يحدّد هذا الوصف اتّجاه انتقال مادّة البناء وزمنًا تقريبيًّا لاستعمالها السكنيّ.",
+          "grade": "single",
+          "refs": [
+            "bianquis-rahba-mayadin-excavation-sites-1986"
+          ]
+        },
+        {
+          "id": "phase",
+          "title": "الجدار المضيف والقطعة الأقدم",
+          "text": "يدلّ الآجرّ على مادّة يمكن نقلها بين جدارين متباعدين في العمر. لتتبّع موضع قطعة بعينها تُفحص رابطة المدماك والمِلاط في الجدار المضيف، وتُطلب صورة قديمة أو وصف للبيت يضبط وقت بنائه.",
+          "grade": "unresolved",
+          "refs": [
+            "bianquis-rahba-mayadin-excavation-sites-1986"
+          ]
+        }
+      ],
+      "also": [],
+      "axis": "geography",
+      "period": "ottoman",
+      "topic": "إعادة استعمال الآجرّ في الميادين",
+      "focus": "آجرّ قديم، نقل موادّ، عمارة سكنيّة",
+      "batch": 13,
+      "edition": 31,
+      "places": [
+        "mayadin",
+        "rahba-castle",
+        "mayadin-tall-alalwa-urban-nucleus",
+        "lower-rahba-excavations-below-castle"
+      ],
+      "question": "rahba-mayadin-reused-bricks-in-nineteenth-century-houses-next"
+    },
+    {
+      "id": "tell-qraya-are-sdg-three-building-sequences",
+      "title": "ثلاث سلاسل للبناء في تلّ قرايا ومقاطع مربّع ARE",
+      "summary": "يفرّق التقرير النهائيّ لتلّ قرايا بين تسمية مواضع الحفر وترقيم أطوارها وترقيم السلاسل المعماريّة التي ظهرت فيها.",
+      "scope": "تلّ قرايا شمال العشارة، والمقطعان ARE وSDG R13 من موسم ١٩٨١.",
+      "related": [
+        "terqa-tablets-and-layers"
+      ],
+      "sections": [
+        {
+          "id": "grids",
+          "title": "مربّع ARE وجسّ SDG R13",
+          "text": "يضع شيمابوكو تلّ قرايا على ضفّة الفرات الغربيّة شمال العشارة بنحو خمسة كيلومترات. ويسمّي ARE مربّع الحفر الرئيس، وأبعاده عشرة أمتار في عشرة، ويفرد جوارَه في فهرس الطبقات مقاطع للجسّ SDG R13.",
+          "grade": "original",
+          "refs": [
+            "shimabuku-tell-qraya-building-sequences-2020"
+          ]
+        },
+        {
+          "id": "phases",
+          "title": "السلاسل المعماريّة داخل ترقيم الأطوار",
+          "text": "يربط فهرس التقرير سلسلة البناء الأولى بالطور الرابع، والثانية بالخامس، والثالثة بالسابع. ويضع الدفن في المربّع ARE ضمن وصف الطور الأوّل. يساعد هذا التقسيم في العودة إلى الموضع المنشور عند قراءة رقم طور أو رقم سلسلة.",
+          "grade": "original",
+          "refs": [
+            "shimabuku-tell-qraya-building-sequences-2020"
+          ]
+        },
+        {
+          "id": "range",
+          "title": "نطاق ما يمكن تعيينه من الملخّص",
+          "text": "يؤرّخ الملخّص أكثر بقايا التلّ إلى أواخر الألف الرابع قبل الميلاد، ويذكر فخّارًا مصبوغًا قد يفيد في معرفة الصلات الثقافيّة. وينبغي تعيين أرضيّة كلّ لُقية وتاريخها من جدول السياقات قبل وصلها بأحد الجدران.",
+          "grade": "unresolved",
+          "refs": [
+            "shimabuku-tell-qraya-building-sequences-2020"
+          ]
+        }
+      ],
+      "also": [],
+      "axis": "archaeology",
+      "period": "ancient",
+      "topic": "تسلسل البناء في تلّ قرايا",
+      "focus": "مربّعات الحفر، سلاسل معماريّة، أجزاء منشورة",
+      "batch": 13,
+      "edition": 31,
+      "places": [
+        "ashara-terqa",
+        "tell-qraya-archaeological-site"
+      ],
+      "question": "tell-qraya-are-sdg-three-building-sequences-next"
+    },
+    {
+      "id": "deir-saray-photo-1930-and-souk-gate-recovered-fragments",
+      "title": "السرايا وجامعها في صورة ١٩٣٠ وقطع البوّابة عند السوق",
+      "summary": "تضع بطاقة الصورة معلمين في لقطة واحدة، ويعيّن تقرير الكشف البوّابة بين السوق والسرايا وكيف عُثر على بعض أجزائها.",
+      "scope": "طرف السوق المقبّي والسرايا في دير الزور، في سجلّ الصورة القديمة ووصف أعمال الكشف.",
+      "related": [
+        "deir-clark-market-and-serail-postcards",
+        "deir-justice-saray-government-report-1931",
+        "covered-souk"
+      ],
+      "sections": [
+        {
+          "id": "photo",
+          "title": "جامع السرايا في عنوان اللقطة",
+          "text": "يضع فهرس دار الوثائق عام ١٩٣٠ في عنوان بطاقة تجمع سرايا دير الزور مع جامع السرايا. وتعود صفحة الإتاحة إلى سنة ٢٠٢٠. ويمكن مقابلة اللقطة بصورة شارع السرايا والجامع الكبير في فهرس كلارك لتعيين إن كانت الواجهات والمآذن فيها واحدة.",
+          "grade": "original",
+          "refs": [
+            "digdoc-deir-old-saray-mosque-photo-1930",
+            "oxford-clark-deir-postcards-items"
+          ]
+        },
+        {
+          "id": "gate",
+          "title": "البوّابة بين السوق ومبنى السرايا",
+          "text": "يضع وصف دائرة المتاحف البوّابة العثمانيّة عند الفصل بين الأسواق ومبنى السرايا. ويورد تقرير العمل العثور على أجزاء منها خلال التنقيب وتنظيف الأسواق. تثبت هذه الإفادة اكتشاف أجزاء في موضعها العامّ، ويُطلب لها كشف عناصر مرقّم.",
+          "grade": "single",
+          "refs": [
+            "alkhabar-covered-market-crafts",
+            "alkhabar-deir-serail-and-souk-2021"
+          ]
+        },
+        {
+          "id": "scope",
+          "title": "الفرق بين تاريخ اللقطة وتاريخ المبنى",
+          "text": "تؤرّخ البطاقة المشهد الظاهر، بينما تنسب الرواية الصحفيّة إنشاء السرايا القديمة إلى مرحلة عثمانيّة سابقة. وتفيد مقابلة صورة الشارع بمسقط الدار في تعيين الجزء المصوَّر، وفي تمييزه من مبنى العدليّة المسمّى في وثائق الأشغال.",
+          "grade": "unresolved",
+          "refs": [
+            "digdoc-deir-old-saray-mosque-photo-1930",
+            "alkhabar-deir-serail-and-souk-2021",
+            "khafaji-government-works-deir-1928-1931"
+          ]
+        }
+      ],
+      "axis": "heritage",
+      "period": "modern",
+      "topic": "صور ومكوّنات السرايا والسوق",
+      "focus": "تعيين الصورة، قطع البوّابة، حدود نسبة الترميم",
+      "batch": 13,
+      "edition": 31,
+      "places": [
+        "deir",
+        "old-deir"
+      ],
+      "question": "deir-saray-photo-1930-and-souk-gate-recovered-fragments-next"
+    },
+    {
+      "id": "mayadin-alalwa-poplar-roofs-and-courtyard-parcels",
+      "title": "سقوف الحور وقطع الأراضي ذات الأفنية في نواة الميادين",
+      "summary": "يوثّق وصف الميادين مادّة سقوف بيوتها الأولى. ويضع تقرير البعثة الأفنية في تنظيم عمرانيّ لاحق شهد اتّساع مساحات البناء.",
+      "scope": "تلّ العلوة والأبنية القريبة منه، ثمّ شبكة الشوارع وقطع الدور في عهد الانتداب.",
+      "related": [
+        "rahba-mayadin-reused-bricks-in-nineteenth-century-houses",
+        "rahba-mayadin-1976-1978-three-excavation-sites"
+      ],
+      "sections": [
+        {
+          "id": "nucleus",
+          "title": "سقوف من جذوع الحور في نواة التلّ",
+          "text": "يضع المدخل نواة الميادين الحديثة على تلّ يسمّيه تلّ العلوة، ويصف مباني متقاربة وأزقّة ضيّقة وسقوفًا من جذوع الحور الفراتيّ. يختص وصف السقوف بالنواة التي يتناولها المدخل.",
+          "grade": "single",
+          "refs": [
+            "syrmh-mayadin-tall-alalwa-roofs-2023"
+          ]
+        },
+        {
+          "id": "parcels",
+          "title": "قطع البناء الواسعة في عهد الانتداب",
+          "text": "يصف بيانكيس شبكة من الشوارع العريضة المتقاطعة في عهد الانتداب. ويذكر اقتناء بعض الوافدين قطعًا واسعةً لتشييد دور حول أفنية تحيط بها الجدران. يعرض الوصف صيغةً أخرى لتوزيع الأرض داخل الرقعة السكنيّة.",
+          "grade": "single",
+          "refs": [
+            "bianquis-rahba-mayadin-excavation-sites-1986"
+          ]
+        },
+        {
+          "id": "footprints",
+          "title": "تعيين الأبنية التي تنتمي إلى كلّ مرحلة",
+          "text": "تتوافق الروايتان على استعمال موادّ من الآثار في عمران الميادين. ويبقى تعيين حدود الأزقّة الأولى وموضع الدُّور ذات السقوف الخشبيّة في خريطة الانتداب محتاجًا إلى مخطّط عقاريّ وصورة لداخل دار معروفة.",
+          "grade": "unresolved",
+          "refs": [
+            "syrmh-mayadin-tall-alalwa-roofs-2023",
+            "bianquis-rahba-mayadin-excavation-sites-1986"
+          ]
+        }
+      ],
+      "axis": "geography",
+      "period": "modern",
+      "topic": "تبدّل العمارة السكنيّة في الميادين",
+      "focus": "سقوف الحور، حوش الدار، توسيع رقعة البناء",
+      "batch": 13,
+      "edition": 31,
+      "places": [
+        "mayadin",
+        "mayadin-tall-alalwa-urban-nucleus"
+      ],
+      "question": "mayadin-alalwa-poplar-roofs-and-courtyard-parcels-next"
+    },
+    {
+      "id": "tell-es-sin-necropolis-sector-plan-and-mapped-tombs",
+      "title": "قطاعات مدافن تلّ السن وترقيمها على المسقط العامّ",
+      "summary": "يوثّق فريق الرفع مواقع المدافن قبل تصنيفها. وتساعد مقابلة الرمز والمسقط على قراءة اختلاف أحجام القطاعات.",
+      "scope": "جبّانة تلّ السن البيزنطيّ في حوض الفرات، ومسقط الفريق المنشور سنة ٢٠٠٧.",
+      "related": [
+        "kasra-e2-burial-wall-recesses-and-plaster-figure"
+      ],
+      "sections": [
+        {
+          "id": "sectors",
+          "title": "ترقيم المواضع في قطاعات A وB وC",
+          "text": "يصف التقرير تثبيت أرقام المُدافن الظاهرة على المسقط العامّ، ثم تقسيم الجبّانة إلى قطاعات تحمل الحروف A وB وC وفروعًا داخل بعضها. وبذلك يتّصل رقم المدفن أولًا بخطّ قطاعه وموقعه على الرسم.",
+          "grade": "original",
+          "refs": [
+            "upv-tall-es-sinn-sector-tomb-mapping-2007"
+          ]
+        },
+        {
+          "id": "count",
+          "title": "عدد المدافن في نطاق الرفع",
+          "text": "يذكر الفريق حصر ١٦٨ مدفنًا في عمله. ويقدّر احتمال وجود مواضع أخرى غير مكشوفة. يُحفظ الرقم مع اسم المسح، حتى تُفصل قيود الكشف المباشر عن التقدير العدديّ للجبّانة الأوسع.",
+          "grade": "original",
+          "refs": [
+            "upv-tall-es-sinn-sector-tomb-mapping-2007"
+          ]
+        },
+        {
+          "id": "areas",
+          "title": "الجبّانة والبلدة السفلى والمرتفع",
+          "text": "يقدّم تقرير مارتينيز خريطة للمرتفع والبلدة السفلى والجبّانة، ويشرح أثر تآكل أطراف الموقع في المساحة الباقية. تسمح الخريطة بموضعة المدافن داخل قراءة الموقع العامّة من غير توسيع حدود الكشف إلى كامل التلّ.",
+          "grade": "corroborated",
+          "refs": [
+            "martinez-tell-es-sin-t163-museum-samples-2019",
+            "upv-tall-es-sinn-sector-tomb-mapping-2007"
+          ]
+        }
+      ],
+      "axis": "archaeology",
+      "period": "ancient",
+      "topic": "رفع مدافن تلّ السن",
+      "focus": "قطاعات الجبّانة، ترقيم المدافن، مدى الكشف",
+      "batch": 13,
+      "edition": 31,
+      "places": [
+        "deir",
+        "tell-es-sin-byzantine-necropolis"
+      ],
+      "question": "tell-es-sin-necropolis-sector-plan-and-mapped-tombs-next"
+    },
+    {
+      "id": "tell-es-sin-t163-stair-niche-and-museum-boxes",
+      "title": "حَنيَة الدرج في المدفن T.163 وسجلّ الحفظ بمتحف دير الزور",
+      "summary": "يربط تقرير تلّ السن رمزًا محدّدًا بحنية من درج المدفن، ويميّز عيّنات التحليل القَطَعيّة من صناديق محفوظة من أعمال أسبق.",
+      "scope": "المدفن T.163 في تلّ السن وموادّ أخرى من الجبّانة حفظها متحف دير الزور وقت الدراسة.",
+      "related": [
+        "tell-es-sin-necropolis-sector-plan-and-mapped-tombs",
+        "deir-museum-building-exhibit-storage-and-inventory"
+      ],
+      "sections": [
+        {
+          "id": "niche",
+          "title": "حنية خارجيّة عند درج المدفن",
+          "text": "يسجّل التقرير الرمز T.163NN1 لقيْد دفن في حنية خارجيّة على يمين الدرج المؤدّي إلى داخل المدفن. ويفسّر الحرفين NN بالحنية الشماليّة. يتيح هذا الرمز نقل موضع العثور من الرسم إلى سجلّ التحليل.",
+          "grade": "original",
+          "refs": [
+            "martinez-tell-es-sin-t163-museum-samples-2019"
+          ]
+        },
+        {
+          "id": "sample",
+          "title": "عشرة مدافن وصناديق من أعمال سابقة",
+          "text": "يتناول التقرير موادّ من عشرة مدافن ضمن أعمال ٢٠٠٦–٢٠٠٧، ويفرد خمس علب من أعمال أسبق كانت محفوظة في متحف دير الزور وقت الدراسة. تنتظم الإحالة إلى كلّ مجموعة بحسب قيد مصدرها.",
+          "grade": "original",
+          "refs": [
+            "martinez-tell-es-sin-t163-museum-samples-2019"
+          ]
+        },
+        {
+          "id": "record",
+          "title": "موضع العثور وقيد الجهة الحافظة",
+          "text": "يُثبَت قيد الحنية باسم المدفن وموضع الدرج. وتُسجّل علب الحفظ من قيد المتحف عند تعيين مادّتها، على أن يُقابَل رقم العلبة برقم الموقع قبل إسنادها إلى المدفن T.163 أو مدفن آخر.",
+          "grade": "unresolved",
+          "refs": [
+            "martinez-tell-es-sin-t163-museum-samples-2019"
+          ]
+        }
+      ],
+      "axis": "archaeology",
+      "period": "ancient",
+      "topic": "سياق الدفن والحفظ في تلّ السن",
+      "focus": "المدفن T.163، ترقيم الحنية، صناديق الدراسة",
+      "batch": 13,
+      "edition": 31,
+      "places": [
+        "deir",
+        "deir-national-museum-place",
+        "tell-es-sin-byzantine-necropolis"
+      ],
+      "question": "tell-es-sin-t163-stair-niche-and-museum-boxes-next"
+    },
+    {
+      "id": "mari-city-one-kiln-workshop-floor-remains",
+      "title": "أفران ماري الأولى ومخلّفات العمل في طبقات الورش",
+      "summary": "يجمع وصف المدينة الأولى بين مرافق الشيّ ومواقد قُرئ استعمالها من بقاياها، ويميّز دلائل الإنتاج في الموضع من أشكال اللقى المتنقّلة.",
+      "scope": "مواضع العمل المعروفة من أوائل عمران ماري، والقرائن التي تصفها بوّابة البعثة.",
+      "related": [
+        "mari-first-city-fill-platform-and-wall-foundations",
+        "mari-house-layouts-city-i-ii-iii"
+      ],
+      "sections": [
+        {
+          "id": "kilns",
+          "title": "مرافق الحرق في رقعة العمل",
+          "text": "يصف عرض المدينة الأولى أفرانًا للفخّار ومواضع للشيّ، ويضع إلى جوارها مواقد تميّزت برواسبها. ويتيح الجمع بين الأفران وبقاياها تحديد مناطق إنتاج داخل العمران المبكّر.",
+          "grade": "original",
+          "refs": [
+            "culture-fr-mari-first-city-workshop-archaeology"
+          ]
+        },
+        {
+          "id": "metal",
+          "title": "قرائن إنتاج المعدن قرب المواقد",
+          "text": "تذكر البعثة قطعًا من البواتق وفوّهات للأفران وحفرًا مع بقايا الخَبَث وشظايا نحاس. تربط هذه الشواهد تفسير الموضع بعمل المعدن، ويُطلب جدول اللقى لتعيين المرفق الذي خرجت منه القطعة المفردة.",
+          "grade": "original",
+          "refs": [
+            "culture-fr-mari-first-city-workshop-archaeology"
+          ]
+        },
+        {
+          "id": "rooms",
+          "title": "تعيين وظيفة الحجرة أو الساحة",
+          "text": "تدلّ المخلّفات الموضعيّة على العمل الصناعيّ حيث سُجّلت. ويساعد سجلّ أمكنة العثور في تمييز غرفة عمل تمارس فيها الحرفة من ساحة أُلقيت فيها البقايا. يُطلب مسقط مرقّم ومقطع يُظهر موضع الخَبَث أو البُوتقة لكلّ مثال.",
+          "grade": "unresolved",
+          "refs": [
+            "culture-fr-mari-first-city-workshop-archaeology"
+          ]
+        }
+      ],
+      "axis": "archaeology",
+      "period": "ancient",
+      "topic": "مواضع الإنتاج في ماري الأولى",
+      "focus": "أفران، مواقد، آثار عمل النحاس",
+      "batch": 13,
+      "edition": 31,
+      "places": [
+        "mari-tell-hariri"
+      ],
+      "question": "mari-city-one-kiln-workshop-floor-remains-next"
+    },
+    {
+      "id": "mari-conservation-sacred-enclosure-royal-official-sector",
+      "title": "حفظ حرم القصر الأقدم والقطاع الرسميّ من قصر ماري",
+      "summary": "يسجّل مشروع الحفظ عمليّتين متعاقبتين في مبنيين مختلفين، ويصل أعمال المعالجة بمواضع تآكل اللَّبِن.",
+      "scope": "مشروعا حفظ العمارة اللَّبِنيّة في تلّ الحريريّ منذ ١٩٩٧ ومنذ ٢٠٠٤.",
+      "related": [
+        "mari-palace-court-106-papahum-64-office-and-service",
+        "mari-red-massif-terraces-and-foundation-deposits"
+      ],
+      "sections": [
+        {
+          "id": "older",
+          "title": "العمل في حرم القصر الأقدم",
+          "text": "تؤرّخ صفحة الحفظ بدء عمليّة عام ١٩٩٧ في الجزء المقدّس من قصر يعود إلى منتصف الألف الثالث قبل الميلاد. وترتبط هذه الأعمال بدراسة تآكل آثار اللَّبِن وتجريب طرق حمايتها.",
+          "grade": "original",
+          "refs": [
+            "culture-fr-mari-1997-and-2004-conservation"
+          ]
+        },
+        {
+          "id": "younger",
+          "title": "القطاع الرسميّ من قصر المدينة الثالثة",
+          "text": "تذكر البوّابة بدء أعمال أخرى عام ٢٠٠٤ في القطاع الرسمي من القصر الملكيّ الكبير من طور ماري الثالث. ويساعد مسقط القصر على تعيين أسماء القاعات والأفنية التي قد تظهر في وثائق العمل.",
+          "grade": "original",
+          "refs": [
+            "culture-fr-mari-1997-and-2004-conservation",
+            "culture-fr-mari-palace-sectors-106-64"
+          ]
+        },
+        {
+          "id": "photos",
+          "title": "الصورة قبل الترميم وبعده",
+          "text": "يحتاج القيد المصوّر أن يبيّن تاريخ اللقطة، ورقم الجدار ومرحلة المعالجة؛ إذ تُستعمل صورة الحفظ في قراءة الهيئة التي بلغها الجدار يوم التصوير. تبقى مطابقة كلّ رقعة معالجة مرهونة برسوم التدخّل الميدانيّ.",
+          "grade": "unresolved",
+          "refs": [
+            "culture-fr-mari-1997-and-2004-conservation"
+          ]
+        }
+      ],
+      "axis": "heritage",
+      "period": "modern",
+      "topic": "حملات حفظ العمارة في ماري",
+      "focus": "عناصر اللَّبِن، المبنى الأقدم، القطاع الرسميّ",
+      "batch": 13,
+      "edition": 31,
+      "places": [
+        "mari-tell-hariri"
+      ],
+      "question": "mari-conservation-sacred-enclosure-royal-official-sector-next"
+    },
+    {
+      "id": "masaikh-assyrian-settlement-before-governor-palace",
+      "title": "طبقة التأسيس الآشوريّ ومرحلة القصر في تلّ مسايخ",
+      "summary": "يقرأ فريق الحفر عمرانًا آشوريًّا مبكّرًا أُعيدت تسوية أجزائه قبل إنشاء القصر والمنشآت المعاصرة له.",
+      "scope": "أعلى الجزء الغربيّ من تلّ مسايخ والبلدة السفلى إلى الشرق.",
+      "related": [
+        "terqa-tablets-and-layers"
+      ],
+      "sections": [
+        {
+          "id": "layers",
+          "title": "طبقات تحت مستوى القصر",
+          "text": "يذكر التقرير المختصر جدارًا حجريًّا من أفق حلف، وقرية من العصر البابليّ القديم في الجسّ D، وآثار القصر في طبقات أعلى بالقطاعين D وE. يضبط هذا التسلسل ما يعود إلى كلّ رصد في الجزء الغربيّ من التلّ.",
+          "grade": "original",
+          "refs": [
+            "soltysiak-tell-masaikh-excavation-report-1998-2007"
+          ]
+        },
+        {
+          "id": "later",
+          "title": "إعادة التسوية قبل القصر",
+          "text": "تقرأ ماسِتّي-روو في مقطع الحفر إزالةً وتسوية لأبنية مرحلة تأسيس آشوريّة من منتصف القرن التاسع ق.م. وتضع إعادة ترتيب المدينة التي تتّصل بالقصر في مطلع الثامن، في عهد أداد نيراري الثالث، مع ترجيح صلة الحاكم نرغال إيرش بالأعمال.",
+          "grade": "original",
+          "refs": [
+            "masetti-rouault-tell-masaikh-old-levels-new-palace"
+          ]
+        },
+        {
+          "id": "town",
+          "title": "القصر والبلدة السفلى على المسقط",
+          "text": "يظهر القصر على مرتفع غربيّ، والبلدة السفلى ذات المخطّط المستطيل في الجهة الشرقيّة. تربط الدراسة ذلك بالمحيط المبنيّ الجامع بينهما. ويُطلب من سجلّ الجسّات ما يعيّن تاريخ كلّ مقطع من المحيط بالنسبة إلى أرضيّات القصر.",
+          "grade": "single",
+          "refs": [
+            "masetti-rouault-tell-masaikh-old-levels-new-palace",
+            "soltysiak-tell-masaikh-excavation-report-1998-2007"
+          ]
+        }
+      ],
+      "axis": "archaeology",
+      "period": "ancient",
+      "topic": "أطوار عمران تلّ مسايخ",
+      "focus": "مستوطنة آشوريّة مبكرة، طبقة تسوية، قصر",
+      "batch": 13,
+      "edition": 31,
+      "places": [
+        "ashara-terqa",
+        "tell-masaikh-archaeological-site"
+      ],
+      "question": "masaikh-assyrian-settlement-before-governor-palace-next"
+    },
+    {
+      "id": "masaikh-lower-town-subfloor-and-ceramic-storeroom",
+      "title": "طبقات تحت أرضيّات البلدة السفلى ومخزن أوانيها",
+      "summary": "يسجّل موسم ٢٠٠٩ جدرانًا وأرضيّات في تلّ مسايخ، ويربط الأواني المكسورة بغرفة معيّنة من مباني البلدة السفلى.",
+      "scope": "رقعة العمل في البلدة السفلى كما يصفها جون مكغينيس في نشرة خريف ٢٠٠٩.",
+      "related": [
+        "masaikh-assyrian-settlement-before-governor-palace"
+      ],
+      "sections": [
+        {
+          "id": "floor",
+          "title": "رصّ أسفل سطح الأرضيّة",
+          "text": "يصف مكغينيس طبقات رصف متماسكة تحت السطح المستعمل للأرضيّة، ويذكر جدرانًا تبلغ في عدّة مواضع سماكة لبنتين ونصف. تظهر بنية هذين العنصرين في أعمال الحفر التي أشرف عليها بالبلدة السفلى.",
+          "grade": "original",
+          "refs": [
+            "bisi-macginnis-tell-masaikh-lower-town-2009"
+          ]
+        },
+        {
+          "id": "jars",
+          "title": "أوانٍ مكسورة في موضع الاستعمال",
+          "text": "يصف التقرير مخزنًا اشتمل على أوانٍ فخّاريّة وُجدت مكسورة في مكانها. تدلّ الهيئة المحفوظة على استعمال الحجرة قبل انكسار الأواني. وللمقابلة مع المخازن المجاورة تُطلب أرقام الأواني ومخطّط توزيعها.",
+          "grade": "original",
+          "refs": [
+            "bisi-macginnis-tell-masaikh-lower-town-2009"
+          ]
+        },
+        {
+          "id": "surface",
+          "title": "من الخطّ السطحيّ إلى الجدار المكشوف",
+          "text": "وُضع رسم العلامات الطوليّة الظاهرة قبل الحفر ثم قورنت بالجدران التي ظهرت تحتها. وسجّل الفريق هيئة المجموعة بالتصوير المحمول على طائرة ورقيّة. تصل هذه الشواهد بين تفسير سطح التلّ وما تبيّن بالحفر.",
+          "grade": "original",
+          "refs": [
+            "bisi-macginnis-tell-masaikh-lower-town-2009"
+          ]
+        }
+      ],
+      "axis": "archaeology",
+      "period": "ancient",
+      "topic": "مباني البلدة السفلى بتلّ مسايخ",
+      "focus": "حشو تحت الأرضيّة، مخزن، تصوير جويّ قريب",
+      "batch": 13,
+      "edition": 31,
+      "places": [
+        "ashara-terqa",
+        "tell-masaikh-archaeological-site"
+      ],
+      "question": "masaikh-lower-town-subfloor-and-ceramic-storeroom-next"
+    },
+    {
+      "id": "masaikh-wall-e33-painted-base-and-collapsed-fragments",
+      "title": "رسوم جدار e33 في تلّ مسايخ والقطع التي سقطت من مواضعها",
+      "summary": "يقارن تقرير الرسوم ما بقي عند قاعدة جدار القصر بما عُثر عليه من كسوة ساقطة على أرضيّات حجراته.",
+      "scope": "القطاع G من تلّ مسايخ والحجرة الملاصقة للفناء، مع مقابلتها بقرائن القطاع E.",
+      "related": [
+        "masaikh-assyrian-settlement-before-governor-palace"
+      ],
+      "sections": [
+        {
+          "id": "base",
+          "title": "رسم محفوظ على الجدار e33",
+          "text": "تعيّن بولي الرسم في أسفل الجدار e33، على جانب الفناء الخارجيّ في القطاع G. وتصف طول الجزء الظاهر بنحو أربعة أمتار ونصف، وارتفاعه بين ثلاثين وأربعين سنتيمترًا عن الأرضيّة.",
+          "grade": "original",
+          "refs": [
+            "poli-masaikh-area-g-wall-paintings"
+          ]
+        },
+        {
+          "id": "fallen",
+          "title": "كسوتان من حجرة قريبة",
+          "text": "تذكر الدراسة شريطًا بخطوط عموديّة سود على أرضيّة لونيّة بيضاء بقي على جدار حجرة إلى غرب الفناء. وتعرض إلى جواره قطعة مزخرفة وُجدت ساقطةً على أرض الحجرة ونسبتها إلى أعلى الجدار نفسه.",
+          "grade": "original",
+          "refs": [
+            "poli-masaikh-area-g-wall-paintings"
+          ]
+        },
+        {
+          "id": "hall",
+          "title": "الفناء المرصوف وزخرفة القطاع E",
+          "text": "تضع الدراسة فناءً مرصوفًا بالآجرّ في القطاع E وقاعة واسعة شماله، وتورد مشاهدات للكسوة البيضاء وشظايا تحمل خطوطًا هندسيّة. ويظلّ إسناد كلّ قطعة إلى جدار معيّن معتمدًا على رقم السياق ونوع العثور.",
+          "grade": "original",
+          "refs": [
+            "poli-masaikh-area-g-wall-paintings",
+            "masetti-rouault-tell-masaikh-old-levels-new-palace"
+          ]
+        }
+      ],
+      "axis": "archaeology",
+      "period": "ancient",
+      "topic": "موضع الرسم الجداريّ في القصر الآشوريّ",
+      "focus": "الجدار e33، قاعدة الكسوة، رسوم من ردم الأرضيّة",
+      "batch": 13,
+      "edition": 31,
+      "places": [
+        "ashara-terqa",
+        "tell-masaikh-archaeological-site"
+      ],
+      "question": "masaikh-wall-e33-painted-base-and-collapsed-fragments-next"
+    },
+    {
+      "id": "masaikh-e-f-roman-and-islamic-cemetery-overlap",
+      "title": "استعمال قطاعَي E وF للدفن بعد مراحل السكن في تلّ مسايخ",
+      "summary": "يبيّن تقارب قبور متأخّرة في رقعة واحدة حدود الفصل بين الاستعمال الرومانيّ المتأخّر والاستعمال الإسلاميّ.",
+      "scope": "القطاعان E وF من تلّ مسايخ في جدول الدفن المنشور عن مواسم ١٩٩٨–٢٠٠٧.",
+      "related": [
+        "masaikh-assyrian-settlement-before-governor-palace",
+        "terqa-tablets-and-layers"
+      ],
+      "sections": [
+        {
+          "id": "reuse",
+          "title": "سكن متأخّر وتحويل جزء من الموقع",
+          "text": "يعرض التقرير شواهد سكن جزئيّ بعد نهاية العمران الآشوريّ، ثم استعمال قطاعات من التلّ للدفن. ويضع بعض مدافن العصر الآشوريّ في سياق مختلف أسفل أرضيّات مساكن في البلدة السفلى.",
+          "grade": "original",
+          "refs": [
+            "soltysiak-tell-masaikh-excavation-report-1998-2007"
+          ]
+        },
+        {
+          "id": "overlap",
+          "title": "تداخل المقبرتين في E وF",
+          "text": "تغطّي المقبرة الرومانيّة المتأخّرة والمقبرة الإسلاميّة في التقرير مساحتين متقاربتين. ويشرح الباحث صعوبة التمييز في القبور البسيطة قليلة اللقى، مع محاولات تأريخ اعتمدت اتّجاه الدفن ووضعه.",
+          "grade": "original",
+          "refs": [
+            "soltysiak-tell-masaikh-excavation-report-1998-2007"
+          ]
+        },
+        {
+          "id": "tail",
+          "title": "آخر زمن للدفن في جدول التقرير",
+          "text": "يقرّب التقرير استمرار المقبرة الإسلاميّة إلى القرن الثالث عشر، ويورد دفنًا أحدث في جنوب التلّ. يشير هذا التأريخ إلى مراحل استعمال للدفن تلي مراحل البناء، ويتطلّب تأريخ قبر مفرد شواهده المرقّمة.",
+          "grade": "single",
+          "refs": [
+            "soltysiak-tell-masaikh-excavation-report-1998-2007"
+          ]
+        }
+      ],
+      "axis": "archaeology",
+      "period": "medieval",
+      "topic": "تعاقب وظيفة السكن والدفن في تلّ مسايخ",
+      "focus": "القبور المتداخلة، قرائن التأريخ، حدود العيّنة",
+      "batch": 13,
+      "edition": 31,
+      "places": [
+        "ashara-terqa",
+        "tell-masaikh-archaeological-site"
+      ],
+      "question": "masaikh-e-f-roman-and-islamic-cemetery-overlap-next"
+    },
+    {
+      "id": "kasra-e2-burial-wall-recesses-and-plaster-figure",
+      "title": "جدران مدفن E2 والتمثال الجصّي في تلّ الكسرة",
+      "summary": "يربط تقرير موسم ٢٠٠٨ مسقط المدفن بمواضع الدفن في الجدران وشظايا تمثال وجدت داخله.",
+      "scope": "المدفن E2 في القطاع E من تلّ الكسرة.",
+      "related": [
+        "halabiya-fieldwork",
+        "zalabiya-two-wall-fabrics-and-occupation"
+      ],
+      "sections": [
+        {
+          "id": "plan",
+          "title": "المساحة الكلّيّة والحجرة الوسطى",
+          "text": "يقيس التقرير مساحة المدفن شبه المربّع بنحو ٢٠٫٧٥ مترًا مربّعًا، والحجرة الوسطى بنحو ٦٫٥٣ أمتار مربّعة. ويسجّل عتبات في جهة الدخول، يمكن تمييز مواضعها على الشكل الخامس.",
+          "grade": "original",
+          "refs": [
+            "abdullah-tell-al-kasra-burial-e2-2011"
+          ]
+        },
+        {
+          "id": "niches",
+          "title": "ثلاث حنايا مرتبطة بالجدران",
+          "text": "يصف عبد الله ثلاث حنايا للدفن موزّعة على جوانب الحجرة. ويحدّد حنيتَي الغرب والشمال داخل كتلة الجدار مع قوس وطبقة رقيقة من الجصّ. ويضع الحنية الثالثة قبالة المدخل.",
+          "grade": "original",
+          "refs": [
+            "abdullah-tell-al-kasra-burial-e2-2011"
+          ]
+        },
+        {
+          "id": "object",
+          "title": "قطعتان جصيّتان في سياق المدفن",
+          "text": "يذكر تقرير الحفر العثور على قطعتين من تمثال آدميّ جصّي وقاعدة تمثال. ويعرض الشكل السادس صورة مادة جصيّة من المدفن في موسم ٢٠٠٨. تعيّن الصورة سياق العثور، ولتحديد مكان الحفظ يُطلب رقم الجرد.",
+          "grade": "original",
+          "refs": [
+            "abdullah-tell-al-kasra-burial-e2-2011"
+          ]
+        }
+      ],
+      "axis": "archaeology",
+      "period": "ancient",
+      "topic": "عمارة مدفن E2 في تلّ الكسرة",
+      "focus": "مسقط المدفن، حنايا الدفن، قيد التمثال",
+      "batch": 13,
+      "edition": 31,
+      "places": [
+        "al-kasra-nahiya-deir",
+        "tell-kasra-byzantine-excavation"
+      ],
+      "question": "kasra-e2-burial-wall-recesses-and-plaster-figure-next"
+    },
+    {
+      "id": "kasra-frigidarium-found-mosaic-and-missing-panel",
+      "title": "أرضيّة القاعة الباردة وحدود فسيفسائها في تلّ الكسرة",
+      "summary": "يسجّل تقرير موسم ٢٠٠٩ موضع لوحة الفسيفساء في أرضيّة الحمّام ويميّز المساحة المرسومة من الجزء المفقود.",
+      "scope": "قاعة الحمّام الباردة في القطاع الشماليّ الغربيّ من التلّ.",
+      "related": [
+        "kasra-e2-burial-wall-recesses-and-plaster-figure",
+        "dura-f3-bath-phases-and-water-main"
+      ],
+      "sections": [
+        {
+          "id": "surface",
+          "title": "الفسيفساء على أرضيّة القاعة الباردة",
+          "text": "ينسب تقرير الحفر اللوحة إلى أرضيّة القاعة الباردة من الحمّام. ويذكر لها مساحة ٤٤٫٨٢ مترًا مربّعًا، ويقدّر الجزء المفقود من اللوحة بنحو ١١٫٨٨ مترًا مربّعًا. يُقرأ الرقمان مع تعريف مساحة كلّ جزء في التقرير.",
+          "grade": "original",
+          "refs": [
+            "abdullah-tell-al-kasra-frigidarium-mosaic-2011"
+          ]
+        },
+        {
+          "id": "border",
+          "title": "الإطار والمشاهد في صور الكشف",
+          "text": "يصف التقرير إطارًا مضفور الزخرفة وعناصر حيوانيّة وهندسيّة. وتعرض صور الشكل السابع قطاعات من الفسيفساء بحواشيها، فتدلّ على ما أمكن تصويره من الأصل وقت الكشف.",
+          "grade": "original",
+          "refs": [
+            "abdullah-tell-al-kasra-frigidarium-mosaic-2011"
+          ]
+        },
+        {
+          "id": "holding",
+          "title": "القيد بين العثور والحفظ",
+          "text": "يعيّن وصف الأرضيّة موضع الفسيفساء في الحمّام عام ٢٠٠٩. ويُطلب قيد جرد أو محضر رفع لكي يُعرف أيّ جزء بقي في الموقع وأين حُفظ الجزء المنقول إن ورد ما يثبت نقله.",
+          "grade": "unresolved",
+          "refs": [
+            "abdullah-tell-al-kasra-frigidarium-mosaic-2011"
+          ]
+        }
+      ],
+      "axis": "archaeology",
+      "period": "ancient",
+      "topic": "فسيفساء الحمّام في تلّ الكسرة",
+      "focus": "الأرضيّة الباردة، مساحة اللوحة، موضع الحفظ",
+      "batch": 13,
+      "edition": 31,
+      "places": [
+        "al-kasra-nahiya-deir",
+        "tell-kasra-byzantine-excavation"
+      ],
+      "question": "kasra-frigidarium-found-mosaic-and-missing-panel-next"
+    },
+    {
+      "id": "kasra-sector-x-bath-rooms-and-2010-plan",
+      "title": "مربّعات القطاع X ومسقط حمّام تلّ الكسرة في ٢٠١٠",
+      "summary": "جمع العمل في ثلاثة مربّعات أجزاء الحمّام في مسقط واحد، وأظهر الفروق بين أرضيّات قاعاته وتجهيزاتها.",
+      "scope": "القطاع X والمربّعات X1 وX2 وX3 في موسم ٢٠١٠، مع شاهد أرضيّة ٢٠٠٩.",
+      "related": [
+        "kasra-frigidarium-found-mosaic-and-missing-panel",
+        "halabiya-praetorium-grid-vaults-and-gypsum"
+      ],
+      "sections": [
+        {
+          "id": "extent",
+          "title": "اكتمال الكشف بين المربّعات",
+          "text": "يسمّي التقرير مربّعات X1 وX2 وX3، ويذكر رفع الحواجز الترابيّة بينها لبيان اتّصال البناء. ويفصل في رسم الحمّام القاعات عن مرافقها، ويقدّر مساحته الإجماليّة بنحو ٣٣٤٫٤٠ مترًا مربّعًا.",
+          "grade": "original",
+          "refs": [
+            "abdullah-tell-al-kasra-sector-x-bath-plan-2011"
+          ]
+        },
+        {
+          "id": "basin",
+          "title": "الرصف وحوض الماء في القاعة الوسطى",
+          "text": "يصف التقرير أرضيّة مرصوفة بالآجرّ ومكسوّة بالجصّ في القاعة الوسطى، وحوضًا نصف دائريّ في جانبها الغربيّ. وهي عناصر يعيّنها المسقط ضمن نطاق اتّصل بالقاعة الباردة.",
+          "grade": "original",
+          "refs": [
+            "abdullah-tell-al-kasra-sector-x-bath-plan-2011"
+          ]
+        },
+        {
+          "id": "seasons",
+          "title": "تاريخان لكشف أجزاء المبنى",
+          "text": "نشر الفريق وصف الفسيفساء المكتشفة سنة ٢٠٠٩، ثمّ سجّل رفع امتداد القاعات في موسم ٢٠١٠. يتعلّق التاريخان بتعاقب أعمال الكشف، ويبقى تأريخ تجديد قاعة بعينها رهينًا بمقطع أرضيّتها.",
+          "grade": "single",
+          "refs": [
+            "abdullah-tell-al-kasra-sector-x-bath-plan-2011",
+            "abdullah-tell-al-kasra-frigidarium-mosaic-2011"
+          ]
+        }
+      ],
+      "axis": "archaeology",
+      "period": "ancient",
+      "topic": "تمييز وظائف قاعات الحمّام في تلّ الكسرة",
+      "focus": "المسقط، حجرة الماء، آثار التدفئة",
+      "batch": 13,
+      "edition": 31,
+      "places": [
+        "al-kasra-nahiya-deir",
+        "tell-kasra-byzantine-excavation"
+      ],
+      "question": "kasra-sector-x-bath-rooms-and-2010-plan-next"
+    },
+    {
+      "id": "mari-first-city-fill-platform-and-wall-foundations",
+      "title": "ردم التأسيس وكتل أساس سور ماري الأولى",
+      "summary": "يفرّق عرض البعثة بين طبقة أتربة نُقلت عند تأسيس المدينة والكتل الجصيّة التي وُضعت في أساساتها.",
+      "scope": "طور المدينة الأولى في تلّ الحريريّ كما تعرضه بوّابة ماري وقراءة طبقاتها.",
+      "related": [
+        "mari-layered-city",
+        "mari-house-layouts-city-i-ii-iii"
+      ],
+      "sections": [
+        {
+          "id": "fill",
+          "title": "ارتفاع قاعدة من الأتربة المنقولة",
+          "text": "يضع عرض البعثة المباني على قاعدة من الأتربة المنقولة، يتراوح ارتفاعها في وصفه من نصف متر إلى متر. ويشرح علاقتها بقرب منسوب المياه الجوفيّة من قواعد الأبنية. يصحّ تعميم القياس على الموضع الذي عيّنته المقاطع وما يماثله بعد التحقّق.",
+          "grade": "original",
+          "refs": [
+            "culture-fr-mari-initial-raised-platform"
+          ]
+        },
+        {
+          "id": "gypsum",
+          "title": "كتل الأساس وحجم عمل التأسيس",
+          "text": "يصف العرض كتلًا من الجصّ تَحمل أساسات الجدران المبنيّة باللبن، ويشير إلى كتل قد تتجاوز خمسة أطنان. تستدلّ البعثة بثقل مادّة البناء على أهميّة الوصول المائيّ في هذا الطور.",
+          "grade": "single",
+          "refs": [
+            "culture-fr-mari-initial-raised-platform"
+          ]
+        },
+        {
+          "id": "sequence",
+          "title": "تعيين القاعدة في تعاقب المدينة",
+          "text": "تعرض صفحة الطبقات ماري فوق مصطبة طبيعيّة على ضفّة الفرات اليمنى. ويشير وصف التأسيس إلى قاعدة مبنيّة من ردم منقول داخل مشروع المدينة؛ فيُقرأ سطح المصطبة وظروف تسويتها بحسب الموضع المعيّن في سجلّ الحفر.",
+          "grade": "corroborated",
+          "refs": [
+            "culture-fr-mari-initial-raised-platform",
+            "fr-mari-stratigraphy"
+          ]
+        }
+      ],
+      "axis": "archaeology",
+      "period": "ancient",
+      "topic": "تهيئة سطح التأسيس في ماري",
+      "focus": "ردم منقول، أساسات الجصّ، منسوب الأبنية",
+      "batch": 13,
+      "edition": 31,
+      "places": [
+        "mari-tell-hariri"
+      ],
+      "question": "mari-first-city-fill-platform-and-wall-foundations-next"
+    },
+    {
+      "id": "mari-palace-court-106-papahum-64-office-and-service",
+      "title": "الباحة ١٠٦ والبهو ٦٤ في توزيع وظائف قصر ماري",
+      "summary": "يربط مخطّط القصر باحة رسميّة ببهوٍ يصل إلى قاعة العرش، ويضع قطاعات الإدارة والمطابخ في أجنحة منفصلة.",
+      "scope": "قطاعات القصر الملكيّ في ماري وقراءة البعثة لوظائفها.",
+      "related": [
+        "mari-royal-palace-sections-throne-hall-levels",
+        "mari-palace-painting"
+      ],
+      "sections": [
+        {
+          "id": "official",
+          "title": "مسار القطاع الرسميّ M",
+          "text": "تضع قراءة المسقط الرسم الجداريّ على الجهة الجنوبيّة من الباحة ١٠٦، وتصف البهو ٦٤ بوصفه جزءًا من الطريق إلى قاعة العرش. ويربط العرض تمثال الإلهة ذات الإناء الذي تنساب منه المياه بمحور المدخل في البهو.",
+          "grade": "original",
+          "refs": [
+            "culture-fr-mari-palace-sectors-106-64"
+          ]
+        },
+        {
+          "id": "services",
+          "title": "قطاع المطبخ والجناح الإداريّ",
+          "text": "يسمّي العرض القطاع O في الغرب للمطابخ، والقطاعين P وL للإدارة. وتجاورهما الأجزاء I وK وH التي يصفها القائمون على العرض بمواضع سكن في زاوية القصر الشماليّة الغربيّة. يُسجّل تعيين الوظائف على مستوى القطاع الذي سمّاه الوصف.",
+          "grade": "single",
+          "refs": [
+            "culture-fr-mari-palace-sectors-106-64"
+          ]
+        },
+        {
+          "id": "sections",
+          "title": "حدود قراءة الارتفاع والممرّات",
+          "text": "يعرّف المسقط مواضع الحركة بين الباحة والبهو والقاعة، وتعرض المقاطع هيئة بعض المساحات في الارتفاع. وتبقى تفاصيل بعض الممرّات العلويّة في مجال إعادة التصوّر، وتُقابل مع مخطّط الحفر قبل نسبتها إلى طور بعينه.",
+          "grade": "single",
+          "refs": [
+            "culture-fr-mari-palace-sectors-106-64",
+            "culture-fr-mari-palace-sections"
+          ]
+        }
+      ],
+      "axis": "archaeology",
+      "period": "ancient",
+      "topic": "توزيع الوظائف في قصر ماري",
+      "focus": "الباحة ١٠٦، البهو ٦٤، قطاعات الإدارة والخدمة",
+      "batch": 13,
+      "edition": 31,
+      "places": [
+        "mari-tell-hariri",
+        "mari-palace-throne-hall-place"
+      ],
+      "question": "mari-palace-court-106-papahum-64-office-and-service-next"
+    },
+    {
+      "id": "deir-virgin-mary-bells-and-unfinished-building-reuse-2026",
+      "title": "قرع أجراس كنيسة مريم العذراء وحالة المبنى في أيّار ٢٠٢٦",
+      "summary": "يصف خبر أيّار ٢٠٢٦ قرع الأجراس مع بقاء أضرار في المبنى، وتتيح مقابلته بخبر قدّاس ٢٠١٨ تتبّع استعمالين موثّقين للكنيسة.",
+      "scope": "كنيسة السيّدة العذراء للسريان الأرثوذكس في الرشديّة، وشاهدا الاستعمال في ٢٠١٨ و٢٠٢٦.",
+      "related": [
+        "deir-syriac-orthodox-liturgy-2018",
+        "deir-tally-of-church-buildings-two-surveys"
+      ],
+      "sections": [
+        {
+          "id": "occasion",
+          "title": "قرع الأجراس في خبر أيّار",
+          "text": "رصد المرصد يوم السبت ٢ أيّار ٢٠٢٦ قرع الأجراس في كنيسة مريم العذراء، وذكر أنّ الواقعة جرت في يوم نشر الخبر. ويصف قرعها داخل الكنيسة المتضرّرة في سياق الحديث عن استئناف النشاط الدينيّ.",
+          "grade": "original",
+          "refs": [
+            "sohr-deir-virgin-mary-bells-2may2026"
+          ]
+        },
+        {
+          "id": "fabric",
+          "title": "العناصر التي بقيت متضرّرة",
+          "text": "يصف الخبر أضرارًا ظاهرة في الجدران ويذكر حال الأبواب والنوافذ. ويفصل في وصفه هذه المشاهدة عن دعوات ترميم الكنيسة وتأهيلها. ويُطلب مسح يعيّن حالة العناصر التي تدخل في الأعمال ومواعيد تسلّمها.",
+          "grade": "single",
+          "refs": [
+            "sohr-deir-virgin-mary-bells-2may2026"
+          ]
+        },
+        {
+          "id": "separate",
+          "title": "قدّاس ٢٠١٨ وقرع الأجراس في ٢٠٢٦",
+          "text": "يسجّل تقرير ٢٠١٨ قدّاسًا في الكنيسة، بينما يخصّ خبر ٢٠٢٦ قرع الأجراس. يميّز سجلّ المبنى بين إقامة الصلاة في يومها ووصف تجهيزات الكنيسة في معاينة لاحقة، وتُطلب محاضر الرعيّة لتقصّي الاستعمال المنتظم.",
+          "grade": "corroborated",
+          "refs": [
+            "sohr-deir-virgin-mary-bells-2may2026",
+            "afp-deir-syriac-liturgy-2018"
+          ]
+        }
+      ],
+      "axis": "heritage",
+      "period": "recent",
+      "topic": "استعمال كنيسة مريم العذراء بعد تضرّر مبناها",
+      "focus": "مراسم مؤرّخة، معاينة حالة، ملفّ تأهيل",
+      "batch": 13,
+      "edition": 31,
+      "places": [
+        "deir",
+        "rashdiyah",
+        "deir-syriac-orthodox-mary-place"
+      ],
+      "question": "deir-virgin-mary-bells-and-unfinished-building-reuse-2026-next"
+    },
+    {
+      "id": "dura-gadde-brown-plan-humbert-and-reuse-159",
+      "title": "مخطّطا معبد الغادّيه في دورا ونقش عمارة سنة ١٥٩",
+      "summary": "يربط لوريش جزءًا من مسقط معبد الغادّيه ببيوت سبقته، وتعين لوحة محفوظة في ييل تاريخ تجديد كبير في المعبد.",
+      "scope": "معبد الغادّيه في دورا أوروبوس واللوحة التدمريّة المحفوظة في ييل.",
+      "related": [
+        "dura-bel-pronaos-wall-and-terentius-yale",
+        "dura-citadel-palace-south-wing-second-phase"
+      ],
+      "sections": [
+        {
+          "id": "brown",
+          "title": "قسمان في مخطّط سنة ١٩٣٥",
+          "text": "يقرأ لوريش مخطّط فرانك براون الموقّع سنة ١٩٣٥ على أنّه يقسّم البناء بين المعبد جنوبًا ووحدة متّصلة بقاعة ذات مدرّجات شمالًا. ويلاحظ اختلاف اتجاهات الجدران في الوحدة الشماليّة عن انتظام القسم الآخر.",
+          "grade": "original",
+          "refs": [
+            "leriche-dura-gadde-brown-humbert-plans"
+          ]
+        },
+        {
+          "id": "reuse",
+          "title": "من أبنية سابقة إلى مجمّع معبد",
+          "text": "يذكر وصف الأطوار أنّ المعبد أُنشئ في كتلة مبانٍ سكنيّة أقدم. ويرد رسم آخر لجان أومبير ضمن الدراسة مع مفتاح للمقارنة. تُراجع الخطوط التي تُسند إلى أبنية مختلفة مع شواهد الجدران عند تعيين المرحلة.",
+          "grade": "single",
+          "refs": [
+            "leriche-dura-gadde-brown-humbert-plans"
+          ]
+        },
+        {
+          "id": "relief",
+          "title": "التجديد في نقش لوحة غاد تدمر",
+          "text": "يقرأ كتالوغ المعرض نقشًا تدمريًّا يسمّي الكاهن حيران في خبر إعادة بناء سنة ١٥٩م. ويضع لوريش تلك السنة عند طور متأخّر من المعبد. تُفهرس اللوحة برقم 1938.5313 لدى معرض جامعة ييل للفنون، ويظلّ العثور منسوبًا إلى دورا.",
+          "grade": "corroborated",
+          "refs": [
+            "leriche-dura-gadde-brown-humbert-plans",
+            "met-dura-palmyra-gad-1938-5313"
+          ]
+        }
+      ],
+      "axis": "archaeology",
+      "period": "ancient",
+      "topic": "أطوار معبد الغادّيه في دورا",
+      "focus": "مخطّط الحفر، البناء السابق، نقش التجديد",
+      "batch": 13,
+      "edition": 31,
+      "places": [
+        "dura-europos",
+        "dura-gadde-temple-place"
+      ],
+      "question": "dura-gadde-brown-plan-humbert-and-reuse-159-next"
+    },
+    {
+      "id": "mari-ninizaza-ishtarat-shared-plan-and-1952-statues",
+      "title": "مسقط نيني زازا وإشتارات وصورة التماثيل في ماري",
+      "summary": "تجمع دراسة لقى المعابد بين رسم أبنية متجاورة وصورة تماثيل مؤرّخة، وتُبقي نسبة كلّ قطعة إلى حجرتها رهينة بسجلّها.",
+      "scope": "محور المعابد قرب الكتلة الحمراء في ماري الثانية؛ الشكلان ٩ و١٠ من دراسة أوبريجا.",
+      "related": [
+        "mari-ishtar-temple-levels-and-stone-tombs",
+        "mari-red-massif-terraces-and-foundation-deposits"
+      ],
+      "sections": [
+        {
+          "id": "plans",
+          "title": "موضع البناءين في قلب المدينة",
+          "text": "تضع الدراسة نيني زازا وإشتارات قرب الكتلة الحمراء. وتعرض في الشكل التاسع مسقطًا يعيد رسم خطوط الحُجَر المتجاورة اعتمادًا على لوحة بارّو. وتُقرأ أسماء المواضع كما سجّلها الباحثون في كلّ رسم.",
+          "grade": "original",
+          "refs": [
+            "obreja-mari-ninizaza-ishtarat-plan-photo"
+          ]
+        },
+        {
+          "id": "one",
+          "title": "إمكان قراءة المجموعتين وحدةً واحدة",
+          "text": "تذكر الدراسة أنّ منشورات أعادت النظر في الاسمين واقترحت اعتبار الموضعين معبدًا واحدًا. يتعلّق الخلاف بحدود الوحدة المعماريّة، وتعينه مقارنة مواضع الالتقاء بين الجدران والأرضيّات.",
+          "grade": "single",
+          "refs": [
+            "obreja-mari-ninizaza-ishtarat-plan-photo"
+          ]
+        },
+        {
+          "id": "photo",
+          "title": "صورة سنة ١٩٥٢ ورقمها",
+          "text": "يحمل شرح الشكل العاشر رقم ٥٢١٦ من أرشيف أندريه بارّو مع تاريخ ١٩٥٢. تجمع الصورة تماثيل مرتبطة بالمعبدَين في وصفها. عند فهرسة تمثال منفرد يُطلب رقم العثور وموضعه ورقم حفظه لدى الجهة القائمة عليه.",
+          "grade": "original",
+          "refs": [
+            "obreja-mari-ninizaza-ishtarat-plan-photo"
+          ]
+        }
+      ],
+      "axis": "archaeology",
+      "period": "ancient",
+      "topic": "حيّ نيني زازا وإشتارات في ماري",
+      "focus": "مسقط مجاور، نقاش وحدة المبنى، صورة الحفر",
+      "batch": 13,
+      "edition": 31,
+      "places": [
+        "mari-tell-hariri",
+        "mari-ninizaza-ishtarat-sector"
+      ],
+      "question": "mari-ninizaza-ishtarat-shared-plan-and-1952-statues-next"
+    },
+    {
+      "id": "rahba-conservation-clearing-and-brick-dome-dates",
+      "title": "كشف الردم وتدعيم القبّة الآجريّة في قلعة الرحبة",
+      "summary": "يميّز سجلّ الترميم العملَ على العناصر الحاملة من زمن الحفر، ويحدّد قبّةً وصفتها الموسوعة ضمن مواضع التدعيم.",
+      "scope": "أعمال الحفظ المعماريّ الموثّقة في القلعة عند الميادين.",
+      "related": [
+        "rahba-mayadin-1976-1978-three-excavation-sites",
+        "rahba-old-and-new-abu-fida"
+      ],
+      "sections": [
+        {
+          "id": "campaign",
+          "title": "إزالة الردم في فترة عمل البعثة",
+          "text": "تضع مادّة الرحبة وصف أعمال التنظيف والكشف والتدعيم بين ١٩٨١ و١٩٩٧. وتذكر انكشاف أجزاء كانت مغطّاة بالردم، فتسهم هذه المرحلة في تفسير اختلاف ما يظهر في صور القلعة تبعًا إلى تاريخ المعاينة.",
+          "grade": "single",
+          "refs": [
+            "arab-ency-rahba-castle"
+          ]
+        },
+        {
+          "id": "dome",
+          "title": "قبّة من الآجرّ في سجلّ التدعيم",
+          "text": "تفرد الموسوعة قبّة مبنيّة بالآجرّ ضمن الأعمال التي عولج فيها تراكم الأتربة والحجارة على السقف وتدعيم الحجرة. يثبت القيد وجود تدخل حديث في هذا العنصر من المبنى التاريخيّ.",
+          "grade": "single",
+          "refs": [
+            "arab-ency-rahba-castle"
+          ]
+        },
+        {
+          "id": "end",
+          "title": "تاريخ توقّف الأعمال في السجلّ",
+          "text": "يذكر المدخل سنة ٢٠٠٣ لتوقّف أعمال الترميم. وتسبق هذا التاريخ تقارير الرفع والجسّ في القلعة التي يعرضها بيانكيس ضمن أعمال بعثة ١٩٧٦–١٩٨٠. تُطلب محاضر الأشغال والصور لتعيين ما نُفّذ في كلّ جزء.",
+          "grade": "single",
+          "refs": [
+            "arab-ency-rahba-castle",
+            "bianquis-rahba-mayadin-excavation-sites-1986"
+          ]
+        }
+      ],
+      "axis": "heritage",
+      "period": "modern",
+      "topic": "ترميم قلعة الرحبة في سجلّ الموسوعة",
+      "focus": "إزالة الردم، تدعيم معماريّ، تواريخ العمل",
+      "batch": 13,
+      "edition": 31,
+      "places": [
+        "rahba-castle",
+        "mayadin"
+      ],
+      "question": "rahba-conservation-clearing-and-brick-dome-dates-next"
     }
   ],
   "releases": [
@@ -48543,6 +50538,11 @@
       "edition": 30,
       "count": 25,
       "notes": "خمس وعشرون دراسة تفتتح دفعة «مراحل البناء والاستعمال». تفصل بين طبقات العمارة ومواضع العثور والحفظ في ماري ودورا وترقا وتلّ الشيخ حمد، وتقرأ خرائط الحَلَبيّة والزّلبيّة، وتضبط مراحل مبنى متحف دير الزور ومقام شهداء الأرمن وتوثيق كنيسة الكبّوشيّين وتكيّة النقشبنديّ الكبير."
+    },
+    {
+      "edition": 31,
+      "count": 25,
+      "notes": "تُتمّ خمس وعشرون دراسة دفعة «مراحل البناء والاستعمال». تُعيّن قطاعات حفر الرحبة والميادين وتلّ قرايا، وتفهرس أطوار تلّ مسايخ وفسيفساء تلّ الكسرة ومدافن تلّ السنّ. وتربط مخطّطات معابد دورا بنقوشها، وتقابل سجلات حفظ مباني ماري وقلعة الرحبة وصور الدير."
     }
   ]
 }

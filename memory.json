@@ -741,6 +741,83 @@
       "article": "deir-capuchin-facade-and-ornament-january-2025",
       "place": "deir-capuchin-jesus-king-building",
       "period": "recent"
+    },
+    {
+      "id": "deir-saray-saray-mosque-1930-card",
+      "title": "السرايا وجامع السرايا",
+      "date": "١٩٣٠ في القيد",
+      "source": "digdoc-deir-old-saray-mosque-photo-1930",
+      "kind": "صورة أو مخطّط منشور",
+      "note": "تتاح الصورة في صفحة الفهرس، ويظهر تاريخ نشرها الرقميّ مستقلاً.",
+      "article": "deir-saray-photo-1930-and-souk-gate-recovered-fragments",
+      "place": "old-deir",
+      "period": "modern"
+    },
+    {
+      "id": "kasra-plaster-figurine-field-photo",
+      "title": "التمثال الجصّي من المدفن E2",
+      "date": "كشف ٢٠٠٨",
+      "source": "abdullah-tell-al-kasra-burial-e2-2011",
+      "kind": "صورة أو مخطّط منشور",
+      "note": "صورة الشكل السادس يُقرأ معها رقم المدفن.",
+      "article": "kasra-e2-burial-wall-recesses-and-plaster-figure",
+      "place": "tell-kasra-byzantine-excavation",
+      "period": "ancient"
+    },
+    {
+      "id": "kasra-frigidarium-mosaic-field-plate",
+      "title": "صور فسيفساء القاعة الباردة",
+      "date": "كشف ٢٠٠٩",
+      "source": "abdullah-tell-al-kasra-frigidarium-mosaic-2011",
+      "kind": "صورة أو مخطّط منشور",
+      "note": "تظهر أجزاء من المشهد المصوّر تحت رقم الشكل ٧.",
+      "article": "kasra-frigidarium-found-mosaic-and-missing-panel",
+      "place": "tell-kasra-byzantine-excavation",
+      "period": "ancient"
+    },
+    {
+      "id": "tell-es-sin-necropolis-survey-map",
+      "title": "رفع قطاعات جبّانة تلّ السنّ",
+      "date": "نشر ٢٠٠٧",
+      "source": "upv-tall-es-sinn-sector-tomb-mapping-2007",
+      "kind": "صورة أو مخطّط منشور",
+      "note": "تُقرأ رموز القطاعات والأرقام في مسقط العمل.",
+      "article": "tell-es-sin-necropolis-sector-plan-and-mapped-tombs",
+      "place": "tell-es-sin-byzantine-necropolis",
+      "period": "ancient"
+    },
+    {
+      "id": "mari-statues-excavation-photo-5216",
+      "title": "تماثيل نيني زازا وإشتارات",
+      "date": "١٩٥٢",
+      "source": "obreja-mari-ninizaza-ishtarat-plan-photo",
+      "kind": "صورة أو مخطّط منشور",
+      "note": "تحفظ إعادة النشر رقم الصورة ٥٢١٦.",
+      "article": "mari-ninizaza-ishtarat-shared-plan-and-1952-statues",
+      "place": "mari-ninizaza-ishtarat-sector",
+      "period": "ancient"
+    },
+    {
+      "id": "dura-zeus-before-consolidation-image",
+      "title": "قاعة معبد زيوس قبل التدعيم",
+      "date": "تسبق أعمال التدعيم",
+      "source": "leriche-dura-zeus-megistos-six-construction-phases",
+      "kind": "صورة أو مخطّط منشور",
+      "note": "اتّجاه الصورة إلى الغرب في وصف الشكل ١٢٫١١.",
+      "article": "dura-zeus-megistos-six-phases-and-late-rooms",
+      "place": "dura-europos",
+      "period": "modern"
+    },
+    {
+      "id": "dura-palmyra-gad-1938-5313-catalog-photo",
+      "title": "لوحة غاد تدمر",
+      "date": "صورة فهرسيّة منشورة ٢٠١٩",
+      "source": "met-dura-palmyra-gad-1938-5313",
+      "kind": "صورة أو مخطّط منشور",
+      "note": "يُطابَق رقم الحفظ مع صورة اللوحة وقراءة نقشها.",
+      "article": "dura-gadde-brown-plan-humbert-and-reuse-159",
+      "place": "dura-gadde-temple-place",
+      "period": "ancient"
     }
   ],
   "testimonies": [

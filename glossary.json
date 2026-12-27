@@ -1287,5 +1287,75 @@
       "مقطع"
     ],
     "category": "العمارة والسجلّ الأثريّ"
+  },
+  {
+    "id": "masonry-reused-fired-brick",
+    "term": "آجرّ معاد الاستعمال",
+    "display": "آجرّ معاد الاستعمال",
+    "definition": "قطعة آجرّ تُنقل من بناء أو ردم قديم لتدخل في جدار أو أرضيّة لاحقة.",
+    "example": "الآجرّ الذي يصف بيانكيس استعماله في أبنية الميادين.",
+    "path": "article-rahba-mayadin-reused-bricks-in-nineteenth-century-houses.html",
+    "keywords": [
+      "آجر",
+      "مدماك",
+      "إعادة استعمال"
+    ],
+    "category": "العمارة والسجلّ الأثريّ"
+  },
+  {
+    "id": "arcosolium-burial-recess",
+    "term": "حَنيَة الدفن المعقودة",
+    "display": "حَنيَة الدفن المعقودة",
+    "definition": "تجويف يُدمج في الجدار أو يُنحت فيه ليستقبل دفنًا وتعلوه هيئة قوس.",
+    "example": "حنايا المدفن E2 في الكسرة.",
+    "path": "article-kasra-e2-burial-wall-recesses-and-plaster-figure.html",
+    "keywords": [
+      "حَنيَة",
+      "مدفن",
+      "قوس"
+    ],
+    "category": "العمارة والسجلّ الأثريّ"
+  },
+  {
+    "id": "ancient-bath-frigidarium",
+    "term": "القاعة الباردة في الحمّام",
+    "display": "القاعة الباردة في الحمّام",
+    "definition": "قاعة في مسقط الحمّام يعرّف التقرير وظيفتها بالبرودة نسبةً إلى قاعات الاستحمام المجاورة.",
+    "example": "أرضيّة الفسيفساء في حمّام تلّ الكسرة.",
+    "path": "article-kasra-frigidarium-found-mosaic-and-missing-panel.html",
+    "keywords": [
+      "حمّام",
+      "فسيفساء",
+      "Frigidarium"
+    ],
+    "category": "العمارة والسجلّ الأثريّ"
+  },
+  {
+    "id": "subfloor-packing",
+    "term": "رصف تحت الأرضيّة",
+    "display": "رصف تحت الأرضيّة",
+    "definition": "طبقة مرصوصة تهيّئ قاعدة السطح الذي يُستعمل في الحجرة.",
+    "example": "وصف مكغينيس لأرضيّات البلدة السفلى.",
+    "path": "article-masaikh-lower-town-subfloor-and-ceramic-storeroom.html",
+    "keywords": [
+      "رصف",
+      "طبقة استعمال",
+      "مقطع"
+    ],
+    "category": "العمارة والسجلّ الأثريّ"
+  },
+  {
+    "id": "architectural-consolidation-phase",
+    "term": "مرحلة التدعيم",
+    "display": "مرحلة التدعيم",
+    "definition": "عمل للحفاظ على ثبات عنصر قائم، يُقيَّد بتاريخ التدخّل وموضعه ومادّته.",
+    "example": "مقابلة مراحل الحفظ في موضعين من قصرَي ماري.",
+    "path": "article-mari-conservation-sacred-enclosure-royal-official-sector.html",
+    "keywords": [
+      "ترميم",
+      "حفظ",
+      "تدعيم"
+    ],
+    "category": "العمارة والسجلّ الأثريّ"
   }
 ]

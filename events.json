@@ -4693,5 +4693,234 @@
     "topic": "واجهة كنيسة الكبّوشيّين وزخارفها في صور كانون الثاني ٢٠٢٥",
     "period": "recent",
     "axis": "heritage"
+  },
+  {
+    "id": "rahba-two-main-excavation-sites-1976",
+    "title": "بدء الحفر في قطاعَي الرحبة والميادين",
+    "date": "١٩٧٦",
+    "iso": "1976",
+    "sort": 1976,
+    "precision": "year",
+    "source": "bianquis-rahba-mayadin-excavation-sites-1986",
+    "article": "rahba-mayadin-1976-1978-three-excavation-sites",
+    "places": [
+      "mayadin",
+      "rahba-castle",
+      "lower-rahba-excavations-below-castle"
+    ],
+    "where": "الرحبة أسفل القلعة",
+    "description": "يسمّي بيانكيس موضع الميادين عند النهر وموضع الرحبة أسفل القلعة.",
+    "topic": "الميادين والرحبة والقلعة في سجلّ ثلاثة مواقع للحفر",
+    "period": "modern",
+    "axis": "archaeology"
+  },
+  {
+    "id": "tell-qraya-main-area-1981-season",
+    "title": "حفر المربّع الرئيس في تلّ قرايا",
+    "date": "١٩٨١",
+    "iso": "1981",
+    "sort": 1981,
+    "precision": "year",
+    "source": "shimabuku-tell-qraya-building-sequences-2020",
+    "article": "tell-qraya-are-sdg-three-building-sequences",
+    "places": [
+      "ashara-terqa",
+      "tell-qraya-archaeological-site"
+    ],
+    "where": "تلّ قرايا شمال العشارة",
+    "description": "يؤرّخ شيمابوكو موسم المربّع ARE والجسّات بهذه السنة.",
+    "topic": "ثلاث سلاسل للبناء في تلّ قرايا ومقاطع مربّع ARE",
+    "period": "modern",
+    "axis": "archaeology"
+  },
+  {
+    "id": "rahba-conservation-1981-1997-record",
+    "title": "أعمال الكشف والتدعيم في قلعة الرحبة",
+    "date": "١٩٨١–١٩٩٧",
+    "iso": "1981",
+    "sort": 1981,
+    "precision": "range",
+    "source": "arab-ency-rahba-castle",
+    "article": "rahba-conservation-clearing-and-brick-dome-dates",
+    "places": [
+      "rahba-castle",
+      "mayadin"
+    ],
+    "where": "أعمال الحفظ المعماريّ الموثّقة في القلعة عند الميادين.",
+    "description": "تضع الموسوعة أعمال كشف الردم وبعض تدخّلات الحفظ في هذه الفترة.",
+    "topic": "كشف الردم وتدعيم القبّة الآجريّة في قلعة الرحبة",
+    "period": "modern",
+    "axis": "heritage",
+    "until": 1997
+  },
+  {
+    "id": "rahba-restoration-stops-2003",
+    "title": "توقّف أعمال ترميم الرحبة وفق الموسوعة",
+    "date": "٢٠٠٣",
+    "iso": "2003",
+    "sort": 2003,
+    "precision": "year",
+    "source": "arab-ency-rahba-castle",
+    "article": "rahba-conservation-clearing-and-brick-dome-dates",
+    "places": [
+      "rahba-castle",
+      "mayadin"
+    ],
+    "where": "أعمال الحفظ المعماريّ الموثّقة في القلعة عند الميادين.",
+    "description": "تذكر مادّة الموسوعة هذه السنة موعدًا لتوقّف الأعمال.",
+    "topic": "كشف الردم وتدعيم القبّة الآجريّة في قلعة الرحبة",
+    "period": "modern",
+    "axis": "heritage"
+  },
+  {
+    "id": "deir-saray-mosque-photo-labelled-1930",
+    "title": "صورة السرايا مع جامعها بحسب دار الوثائق",
+    "date": "١٩٣٠ في قيد الصورة",
+    "iso": "1930",
+    "sort": 1930,
+    "precision": "year",
+    "source": "digdoc-deir-old-saray-mosque-photo-1930",
+    "article": "deir-saray-photo-1930-and-souk-gate-recovered-fragments",
+    "places": [
+      "deir",
+      "old-deir"
+    ],
+    "where": "طرف السوق المقبّي والسرايا في دير الزور، في سجلّ الصورة القديمة ووصف أعمال الكشف.",
+    "description": "يفصل القيد بين هذه السنة ونشر الصورة رقميًّا في ٢٠٢٠.",
+    "topic": "السرايا وجامعها في صورة ١٩٣٠ وقطع البوّابة عند السوق",
+    "period": "modern",
+    "axis": "heritage"
+  },
+  {
+    "id": "kasra-e2-burial-excavated-2008",
+    "title": "كشف المدفن E2 في تلّ الكسرة",
+    "date": "٢٠٠٨",
+    "iso": "2008",
+    "sort": 2008,
+    "precision": "year",
+    "source": "abdullah-tell-al-kasra-burial-e2-2011",
+    "article": "kasra-e2-burial-wall-recesses-and-plaster-figure",
+    "places": [
+      "al-kasra-nahiya-deir",
+      "tell-kasra-byzantine-excavation"
+    ],
+    "where": "تلّ الكسرة الأثريّ",
+    "description": "يعيّن تقرير البعثة المدفن في القطاع E.",
+    "topic": "جدران مدفن E2 والتمثال الجصّي في تلّ الكسرة",
+    "period": "modern",
+    "axis": "archaeology"
+  },
+  {
+    "id": "kasra-frigidarium-mosaic-found-2009",
+    "title": "كشف فسيفساء القاعة الباردة",
+    "date": "٢٠٠٩",
+    "iso": "2009",
+    "sort": 2009,
+    "precision": "year",
+    "source": "abdullah-tell-al-kasra-frigidarium-mosaic-2011",
+    "article": "kasra-frigidarium-found-mosaic-and-missing-panel",
+    "places": [
+      "al-kasra-nahiya-deir",
+      "tell-kasra-byzantine-excavation"
+    ],
+    "where": "تلّ الكسرة الأثريّ",
+    "description": "يذكر التقرير أنّ صورتَي الكشف تخصّان أرضيّة الحمّام.",
+    "topic": "أرضيّة القاعة الباردة وحدود فسيفسائها في تلّ الكسرة",
+    "period": "modern",
+    "axis": "archaeology"
+  },
+  {
+    "id": "kasra-sector-x-bath-exposure-2010",
+    "title": "كشف امتداد قاعات حمّام تلّ الكسرة",
+    "date": "٢٠١٠",
+    "iso": "2010",
+    "sort": 2010,
+    "precision": "year",
+    "source": "abdullah-tell-al-kasra-sector-x-bath-plan-2011",
+    "article": "kasra-sector-x-bath-rooms-and-2010-plan",
+    "places": [
+      "al-kasra-nahiya-deir",
+      "tell-kasra-byzantine-excavation"
+    ],
+    "where": "تلّ الكسرة الأثريّ",
+    "description": "قوبلت أجزاء المبنى في مربّعات القطاع X خلال الموسم الخامس.",
+    "topic": "مربّعات القطاع X ومسقط حمّام تلّ الكسرة في ٢٠١٠",
+    "period": "modern",
+    "axis": "archaeology"
+  },
+  {
+    "id": "mari-sacred-enclosure-conservation-start-1997",
+    "title": "بدء حفظ الموضع المقدّس في قصر ماري الأقدم",
+    "date": "١٩٩٧",
+    "iso": "1997",
+    "sort": 1997,
+    "precision": "year",
+    "source": "culture-fr-mari-1997-and-2004-conservation",
+    "article": "mari-conservation-sacred-enclosure-royal-official-sector",
+    "places": [
+      "mari-tell-hariri"
+    ],
+    "where": "مشروعا حفظ العمارة اللَّبِنيّة في تلّ الحريريّ منذ ١٩٩٧ ومنذ ٢٠٠٤.",
+    "description": "تؤرّخ بوّابة البعثة بهذه السنة أوّل عمل في البرنامج المذكور.",
+    "topic": "حفظ حرم القصر الأقدم والقطاع الرسميّ من قصر ماري",
+    "period": "modern",
+    "axis": "heritage"
+  },
+  {
+    "id": "mari-third-city-official-sector-restoration-2004",
+    "title": "بدء حفظ القطاع الرسميّ في قصر ماري الكبير",
+    "date": "٢٠٠٤",
+    "iso": "2004",
+    "sort": 2004,
+    "precision": "year",
+    "source": "culture-fr-mari-1997-and-2004-conservation",
+    "article": "mari-conservation-sacred-enclosure-royal-official-sector",
+    "places": [
+      "mari-tell-hariri"
+    ],
+    "where": "مشروعا حفظ العمارة اللَّبِنيّة في تلّ الحريريّ منذ ١٩٩٧ ومنذ ٢٠٠٤.",
+    "description": "يفصل سجلّ الحفظ هذا العمل عن عمليّة ١٩٩٧ في مبنى آخر.",
+    "topic": "حفظ حرم القصر الأقدم والقطاع الرسميّ من قصر ماري",
+    "period": "modern",
+    "axis": "heritage"
+  },
+  {
+    "id": "deir-virgin-mary-bells-report-may-2026",
+    "title": "نشر خبر قرع أجراس كنيسة مريم العذراء",
+    "date": "٢ أيّار ٢٠٢٦",
+    "iso": "2026-05-02",
+    "sort": 2026.331506849315,
+    "precision": "day",
+    "source": "sohr-deir-virgin-mary-bells-2may2026",
+    "article": "deir-virgin-mary-bells-and-unfinished-building-reuse-2026",
+    "places": [
+      "deir",
+      "rashdiyah",
+      "deir-syriac-orthodox-mary-place"
+    ],
+    "where": "كنيسة السيّدة العذراء للسريان الأرثوذكس في الرشديّة، وشاهدا الاستعمال في ٢٠١٨ و٢٠٢٦.",
+    "description": "يُسجّل تاريخ صدور الخبر، ويصف بقاء أضرار في المبنى.",
+    "topic": "قرع أجراس كنيسة مريم العذراء وحالة المبنى في أيّار ٢٠٢٦",
+    "period": "recent",
+    "axis": "heritage"
+  },
+  {
+    "id": "mari-archive-parrot-statues-5216-1952",
+    "title": "الصورة ٥٢١٦ من مجموعة تماثيل معابد ماري",
+    "date": "١٩٥٢",
+    "iso": "1952",
+    "sort": 1952,
+    "precision": "year",
+    "source": "obreja-mari-ninizaza-ishtarat-plan-photo",
+    "article": "mari-ninizaza-ishtarat-shared-plan-and-1952-statues",
+    "places": [
+      "mari-tell-hariri",
+      "mari-ninizaza-ishtarat-sector"
+    ],
+    "where": "قطاع نيني زازا وإشتارات في ماري",
+    "description": "يحمل الشكل العاشر تاريخ الصورة ورقمها عند البعثة.",
+    "topic": "مسقط نيني زازا وإشتارات وصورة التماثيل في ماري",
+    "period": "modern",
+    "axis": "archaeology"
   }
 ]

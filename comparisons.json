@@ -2099,5 +2099,110 @@
     },
     "synthesis": "يوافق خبر المجلة المعاصر والنشرة الكنسيّة خبر يوم الأحد؛ يُرجَّح الخامس وتبقى رواية الرابع مُحالة إلى الدراسة التي أوردتها.",
     "followup": "deir-hripsime-foundation-two-may-dates-1985-next"
+  },
+  {
+    "id": "dura-gadde-plan-and-hairan-inscription",
+    "title": "مخطّط الغادّيه ونقش التجديد",
+    "question": "كيف يرتبط موضع كلّ شاهد بالمرحلة التي يصفها؟",
+    "left": {
+      "source": "leriche-dura-gadde-brown-humbert-plans",
+      "finding": "يتتبّع أطوار المعبد فوق مبانٍ سابقة."
+    },
+    "right": {
+      "source": "met-dura-palmyra-gad-1938-5313",
+      "finding": "يعيّن تاريخ ١٥٩م في قراءة نقش التجديد."
+    },
+    "synthesis": "تُربط مرحلتان من السياق المعماريّ والرسم بالقطعة المحفوظة في ييل.",
+    "followup": "dura-gadde-brown-plan-humbert-and-reuse-159-next"
+  },
+  {
+    "id": "kasra-fig-7-and-fig-8",
+    "title": "الفسيفساء ومخطّط الحمّام في موسمين",
+    "question": "كيف يرتبط موضع كلّ شاهد بالمرحلة التي يصفها؟",
+    "left": {
+      "source": "abdullah-tell-al-kasra-frigidarium-mosaic-2011",
+      "finding": "يضع الفسيفساء على أرضيّة القاعة الباردة."
+    },
+    "right": {
+      "source": "abdullah-tell-al-kasra-sector-x-bath-plan-2011",
+      "finding": "يسجّل وصل أجزاء الحمّام عند كشف المربعات الثلاثة."
+    },
+    "synthesis": "التاريخان يؤرّخان مسار الكشف. تُطلب طبقات الأرضيّات لتحديد تواريخ الاستعمال.",
+    "followup": "kasra-sector-x-bath-rooms-and-2010-plan-next"
+  },
+  {
+    "id": "tell-es-sin-tomb-and-niche-register",
+    "title": "من مسقط الجبّانة إلى رقم الحنية",
+    "question": "كيف يرتبط موضع كلّ شاهد بالمرحلة التي يصفها؟",
+    "left": {
+      "source": "upv-tall-es-sinn-sector-tomb-mapping-2007",
+      "finding": "يضع أرقام المدافن ضمن قطاعات المسح."
+    },
+    "right": {
+      "source": "martinez-tell-es-sin-t163-museum-samples-2019",
+      "finding": "يربط رمز المدفن والحنيَة بموضع العثور."
+    },
+    "synthesis": "يبدأ الربط بالمخطّط وينتهي بقيد العيّنة والجهة الحافظة.",
+    "followup": "tell-es-sin-t163-stair-niche-and-museum-boxes-next"
+  },
+  {
+    "id": "deir-saray-photo-and-souk-gate-recovery",
+    "title": "صورة السرايا وقيد أجزاء البوّابة",
+    "question": "كيف يرتبط موضع كلّ شاهد بالمرحلة التي يصفها؟",
+    "left": {
+      "source": "digdoc-deir-old-saray-mosque-photo-1930",
+      "finding": "يسمّي السرايا والجامع في صورة ١٩٣٠."
+    },
+    "right": {
+      "source": "alkhabar-covered-market-crafts",
+      "finding": "يضع البوّابة بين السرايا والأسواق ويذكر كشف أجزاء منها."
+    },
+    "synthesis": "يستلزم تثبيت موضع القطع مطابقة المسقط والصور مع سجلّ الورشة.",
+    "followup": "deir-saray-photo-1930-and-souk-gate-recovered-fragments-next"
+  },
+  {
+    "id": "rahba-excavation-and-consolidation-distinction",
+    "title": "تنقيب الرحبة وحفظ بناء القلعة",
+    "question": "كيف يرتبط موضع كلّ شاهد بالمرحلة التي يصفها؟",
+    "left": {
+      "source": "bianquis-rahba-mayadin-excavation-sites-1986",
+      "finding": "يميّز القطاعات الثلاثة للعمل الميدانيّ."
+    },
+    "right": {
+      "source": "arab-ency-rahba-castle",
+      "finding": "تصف الموسوعة أعمال تدعيم وكشفًا متأخّرًا."
+    },
+    "synthesis": "تحفظ تواريخ الحفر والترميم على مستوى الأعمال التي تسمّيها الوثيقتان.",
+    "followup": "rahba-conservation-clearing-and-brick-dome-dates-next"
+  },
+  {
+    "id": "mayadin-alalwa-material-and-parcels-witnesses",
+    "title": "سقف الدار وقطعة الأرض في وصف الميادين",
+    "question": "كيف يرتبط موضع كلّ شاهد بالمرحلة التي يصفها؟",
+    "left": {
+      "source": "syrmh-mayadin-tall-alalwa-roofs-2023",
+      "finding": "يسمّي تلّ العلوة وموادّ الجدار والسقف."
+    },
+    "right": {
+      "source": "bianquis-rahba-mayadin-excavation-sites-1986",
+      "finding": "يصف الآجرّ المعاد استعماله ونظام الشوارع وقطع الأرض."
+    },
+    "synthesis": "تتقاطع الروايتان في مادّة البناء، وتحتاج الصلة بين البيوت المفردة والقطع إلى مخطّط عقاريّ.",
+    "followup": "mayadin-alalwa-poplar-roofs-and-courtyard-parcels-next"
+  },
+  {
+    "id": "masaikh-palace-plan-and-wall-painting-registration",
+    "title": "مسقط القصر وطبقات الرسم في تلّ مسايخ",
+    "question": "كيف يرتبط موضع كلّ شاهد بالمرحلة التي يصفها؟",
+    "left": {
+      "source": "masetti-rouault-tell-masaikh-old-levels-new-palace",
+      "finding": "يصف تنظيم مرتفع القصر والبلدة السفلى."
+    },
+    "right": {
+      "source": "poli-masaikh-area-g-wall-paintings",
+      "finding": "يفرّق بين رسم الجدار e33 وقطع سقطت داخل قاعة."
+    },
+    "synthesis": "يتدرّج الفهرس من رقعة القصر إلى رقم الجدار والأرضيّة.",
+    "followup": "masaikh-wall-e33-painted-base-and-collapsed-fragments-next"
   }
 ]
