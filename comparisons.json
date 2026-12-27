@@ -3410,5 +3410,110 @@
     },
     "synthesis": "تُسجّل درجة الإسناد كما في كلّ فهرس.",
     "followup": "deir-euphrates-biorn-archive-reference-and-probable-authorship-next"
+  },
+  {
+    "id": "khayat-and-simbl-mingana-photography",
+    "title": "ختم مصوّر الموصل وكتابة ظهر صورة دير الزور",
+    "question": "ما الذي يعيّنه كلّ قيد؟",
+    "left": {
+      "source": "bham-mingana-simbl-mossoul-photographic-stamp",
+      "finding": "يفرّغ الفهرس ختم Joussuf Simbl. Photographe Mossoul."
+    },
+    "right": {
+      "source": "bham-mingana-khayat-portrait-1924",
+      "finding": "يفرّغ الفهرس اسم هنري خيّاط في الوجه ويورد إهداءه وعنوان منغنا في الظهر."
+    },
+    "synthesis": "يرتبط الختم والكتابة بقيدين مختلفين في المجموعة نفسها.",
+    "followup": "deir-mingana-neighbouring-khayat-and-mosul-studio-stamp-next"
+  },
+  {
+    "id": "hamidie-paired-mingana-card-cataloguing",
+    "title": "الأصل الموصوف ونسخة بطاقة شارع الحميديّة",
+    "question": "ما الذي يعيّنه كلّ قيد؟",
+    "left": {
+      "source": "bham-mingana-hamidie-duplicate-postcard-catalogue",
+      "finding": "يصف الفهرس القيدين ٥ و٦ بأنهما بطاقتان متكررتان."
+    },
+    "right": {
+      "source": "oxford-clark-deir-rue-du-pont-two-items",
+      "finding": "يستعمل فهرس بيتر كلارك عنوان شارع الجسر في قيدين برقمين مختلفين."
+    },
+    "synthesis": "يُقرأ حكم التكرار من نصّ كلّ فهرس ثم تُقابل النسخ.",
+    "followup": "deir-mingana-hamidie-street-two-postcard-impressions-next"
+  },
+  {
+    "id": "capuchin-azma-school-photo-credits",
+    "title": "أسماء المعلّمين ونسبة التصوير في صورتين مدرسيّتين",
+    "question": "ما الذي يعيّنه كلّ قيد؟",
+    "left": {
+      "source": "khafaji-deir-parsaghian-yusuf-azma-class-photo-1957",
+      "finding": "يذكر تعليق صورة يوسف العظمة الأستاذ إبراهيم رويلي والمصوّر بارسغيان."
+    },
+    "right": {
+      "source": "khafaji-deir-capuchin-class-photo-1965",
+      "finding": "يسمّي تعليق الكبّوشيّة الأستاذ سهيل رومانوس ويعرّف الصفّ."
+    },
+    "synthesis": "تُسجّل صفة كلّ شخص كما تظهر في تعليق صورته.",
+    "followup": "deir-parsaghian-yusuf-alazma-class-photo-1957-next"
+  },
+  {
+    "id": "abu-kamal-two-glass-plate-sets",
+    "title": "قيدا البوكمال في سجلّ ألواح بعثة ماري",
+    "question": "ما الذي يعيّنه كلّ قيد؟",
+    "left": {
+      "source": "msh-mari-abukamal-mission-glass-plates-thm561",
+      "finding": "مجموعة من ستّة ألواح مؤرّخة بسنة ١٩٣٤، وفيها صورتا دار البعثة."
+    },
+    "right": {
+      "source": "msh-abukamal-euphrates-glass-plates-thm562",
+      "finding": "مجموعة أربعة ألواح بلا تاريخ مسجّل وتضمّ صور فرع الفرات والنواعير."
+    },
+    "synthesis": "تأريخ كلّ بند مستقلّ عن تاريخ البند المجاور.",
+    "followup": "abu-kamal-noria-and-euphrates-glass-plates-thm562-next"
+  },
+  {
+    "id": "vahe-shahinian-title-caption-deir",
+    "title": "الجسر وساحة الذاكرة في قيدَي شاهينيان",
+    "question": "ما الذي يعيّنه كلّ قيد؟",
+    "left": {
+      "source": "ifpo-vahe-shahinian-deir-bridge-medihal-4926071",
+      "finding": "يسمّي الوصف جسرًا على الفرات في دير الزور."
+    },
+    "right": {
+      "source": "ifpo-vahe-shahinian-deir-memorial-medihal-4928421",
+      "finding": "يذكر العنوان الفرنسيّ ساحة الذاكرة ويذكر التعليق الإنكليزيّ جسرًا على الفرات."
+    },
+    "synthesis": "يتعيّن وجه المطابقة من حقل الوصف الأصليّ والصورة.",
+    "followup": "deir-shahinian-1995-bridge-and-memorial-metadata-next"
+  },
+  {
+    "id": "deir-samaan-stefanescu-two-source-date-types",
+    "title": "تاريخ الصورة في قيدَي سمعان وشتيفانسكو",
+    "question": "ما الذي يعيّنه كلّ قيد؟",
+    "left": {
+      "source": "commons-deir-samaan-bridge-date-fields",
+      "finding": "تتفاوت قيمة تاريخ التصوير المدوّن مع تاريخ الرفع وبيانات الكاميرا."
+    },
+    "right": {
+      "source": "commons-deir-stefanescu-street-photo-may-2008",
+      "finding": "تتوافق بيانات التصوير المسجّلة مع وصف الشارع بتاريخ ٢٦ أيّار ٢٠٠٨."
+    },
+    "synthesis": "تُعامل التواريخ بحسب وظيفة كلّ حقل وما يسانده.",
+    "followup": "deir-samaan-bridge-photograph-competing-date-fields-next"
+  },
+  {
+    "id": "deir-levant-albums-1930-1936",
+    "title": "وصفا ألبومَي الرحلات اللذين يذكران دير الزور",
+    "question": "ما الذي يعيّنه كلّ قيد؟",
+    "left": {
+      "source": "kline-tour-of-levant-album-item-271",
+      "finding": "٥٨ صورة مثبتة على أوراق الألبوم، والمؤرّخ نحو ١٩٣٠."
+    },
+    "right": {
+      "source": "drouot-levant-album-1936-white-ink-labels",
+      "finding": "٤٤ طبعة فضّيّة مثبتة مع تعليقات بالحبر الأبيض، نحو ١٩٣٦."
+    },
+    "synthesis": "لا يقدم الفهرسان حصرًا مستقلًّا لصور دير الزور ضمن مجموع كلّ ألبوم.",
+    "followup": "deir-two-levant-travel-albums-commercial-catalogue-1930s-next"
   }
 ]

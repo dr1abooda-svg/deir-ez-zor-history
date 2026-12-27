@@ -1280,6 +1280,105 @@
       "note": "تعيّن بطاقة ١٥٦٧٣ اسم المصوّرة ومجموعة الحفظ وبيان الحقوق.",
       "kind": "صورة فوتوغرافية",
       "period": "modern"
+    },
+    {
+      "id": "deir-khayat-1924-postcard-catalogue",
+      "title": "وجه بطاقة هنري خيّاط وظهرها",
+      "date": "١٩٢٤",
+      "article": "deir-mingana-khayat-1924-portrait-reverse-dedication",
+      "source": "bham-mingana-khayat-portrait-1924",
+      "place": "deir",
+      "note": "يحفظ فهرس منغنا نصّ النسبة في الوجه ووصف الإهداء على الظهر.",
+      "kind": "صورة فوتوغرافية",
+      "period": "modern"
+    },
+    {
+      "id": "deir-parsaghian-azma-1957-photo-card",
+      "title": "صورة الصفّ الثاني في مدرسة يوسف العظمة",
+      "date": "١٩٥٧",
+      "article": "deir-parsaghian-yusuf-alazma-class-photo-1957",
+      "source": "khafaji-deir-parsaghian-yusuf-azma-class-photo-1957",
+      "place": "yusuf-al-azma-school-place",
+      "note": "ينسب التعليق التصوير إلى بارسغيان ويذكر الأستاذ إبراهيم رويلي.",
+      "kind": "صورة فوتوغرافية",
+      "period": "modern"
+    },
+    {
+      "id": "deir-capuchin-school-romanus-1965-photo-card",
+      "title": "طلاب مدرسة الكبّوشيّة مع سهيل رومانوس",
+      "date": "١٩٦٥",
+      "article": "deir-capuchin-class-photo-teacher-label-1965",
+      "source": "khafaji-deir-capuchin-class-photo-1965",
+      "place": "deir-capuchin-school-1965-photo-place",
+      "note": "تُقرأ أسماء الدفعة في تعليق الصورة المنشور عند صاحب الإحالة.",
+      "kind": "صورة فوتوغرافية",
+      "period": "modern"
+    },
+    {
+      "id": "husseiniyeh-camp-1975-photo-archive-card",
+      "title": "معسكر الحسينيّة في تعليقين على النسخة",
+      "date": "١٩٧٥",
+      "article": "husseiniyeh-1975-camp-photo-two-archive-credits",
+      "source": "syrmh-husseiniyeh-school-camp-two-archive-credits-1975",
+      "place": "husseiniyeh-agricultural-secondary-1975-photo-place",
+      "note": "تُحفظ الإحالتان إلى أرشيف صادق فيّاض وسعد خضر الخليفة.",
+      "kind": "صورة فوتوغرافية",
+      "period": "modern"
+    },
+    {
+      "id": "abu-kamal-1934-mari-glass-mission-card",
+      "title": "بعثة ماري أمام دارها في البوكمال",
+      "date": "١٩٣٤",
+      "article": "abu-kamal-mari-mission-house-glass-plates-1934",
+      "source": "msh-mari-abukamal-mission-glass-plates-thm561",
+      "place": "abu-kamal-mari-mission-house-album-place",
+      "note": "يعرض الفهرس رقم اللوح ١٣٨٩ واللوح ١٣٩٢ مع موضوع كلّ مشهد.",
+      "kind": "صورة فوتوغرافية",
+      "period": "modern"
+    },
+    {
+      "id": "rahba-1939-glass-plate-catalogue-card",
+      "title": "قلعة الرحبة في لوح آذار ١٩٣٩",
+      "date": "آذار ١٩٣٩",
+      "article": "rahba-ifpo-1939-oblique-glass-plate-and-digital-record",
+      "source": "ifpo-rahba-oblique-dry-photographic-plate-22736",
+      "place": "rahba-castle",
+      "note": "يُراجع مشهد اللوح الجافّ المائل في بطاقة المعهد الفرنسيّ للشرق الأدنى.",
+      "kind": "صورة فوتوغرافية",
+      "period": "modern"
+    },
+    {
+      "id": "halabiya-1969-ifpo-picture-card",
+      "title": "الفرات عند الحلبيّة في فهرس المعهد الفرنسيّ",
+      "date": "١٩٦٩",
+      "article": "halabiya-1969-ifpo-photo-description-and-keywords",
+      "source": "ifpo-medihal-505715-halabiya-euphrates-1969",
+      "place": "halabiya-zenobia",
+      "note": "تُراجع اللقطة في المعرّف medihal-00505715 وبيان الحفظ والترخيص.",
+      "kind": "صورة فوتوغرافية",
+      "period": "modern"
+    },
+    {
+      "id": "deir-old-street-stefanescu-photo-card",
+      "title": "شارع من دير الزور في أيّار ٢٠٠٨",
+      "date": "٢٦ أيّار ٢٠٠٨",
+      "article": "deir-stefanescu-street-photo-original-and-later-caption-2008",
+      "source": "commons-deir-stefanescu-street-photo-may-2008",
+      "place": "deir",
+      "note": "تنسب بطاقة الإتاحة الصورة إلى كريستيان يوهان شتيفانسكو وتؤرّخ اللقطة باليوم.",
+      "kind": "صورة فوتوغرافية",
+      "period": "modern"
+    },
+    {
+      "id": "deir-clovis-th-photo-catalogue-card",
+      "title": "بطاقة الفرات الفوتوغرافيّة من مجموعة شيلر",
+      "date": "نحو عشرينيّات القرن العشرين",
+      "article": "deir-clovis-thevenet-postcard-schiller-provenance",
+      "source": "photorientalist-clovis-thevenet-deir-postcard-dez0009",
+      "place": "deir",
+      "note": "يورد الفهرس اسم Clovis Thevenet ومقاس البطاقة ٩ × ١٤ سم.",
+      "kind": "صورة فوتوغرافية",
+      "period": "modern"
     }
   ],
   "testimonies": [

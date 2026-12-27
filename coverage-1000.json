@@ -1,0 +1,297 @@
+{
+  "edition": 45,
+  "studies": 1000,
+  "baseline": 750,
+  "axes": [
+    {
+      "id": "archaeology",
+      "title": "التاريخ القديم والآثار",
+      "earlier": 65,
+      "current": 65,
+      "target": 90
+    },
+    {
+      "id": "islamic",
+      "title": "التاريخ الإسلامي والعثماني",
+      "earlier": 9,
+      "current": 9,
+      "target": 150
+    },
+    {
+      "id": "modern",
+      "title": "التاريخ الحديث",
+      "earlier": 23,
+      "current": 42,
+      "target": 120
+    },
+    {
+      "id": "geography",
+      "title": "الجغرافيا والأحياء والمعالم",
+      "earlier": 105,
+      "current": 108,
+      "target": 210
+    },
+    {
+      "id": "people",
+      "title": "الأسر والأعلام",
+      "earlier": 98,
+      "current": 98,
+      "target": 270
+    },
+    {
+      "id": "heritage",
+      "title": "الحياة الاجتماعية والتراث الشعبي",
+      "earlier": 90,
+      "current": 189,
+      "target": 150
+    },
+    {
+      "id": "institutions",
+      "title": "المؤسّسات والتعليم ودور العبادة",
+      "earlier": 151,
+      "current": 265,
+      "target": 150
+    },
+    {
+      "id": "economy",
+      "title": "الاقتصاد والحرف والتجارة",
+      "earlier": 115,
+      "current": 116,
+      "target": 120
+    },
+    {
+      "id": "migration",
+      "title": "الاغتراب والهجرة",
+      "earlier": 50,
+      "current": 50,
+      "target": 90
+    },
+    {
+      "id": "recent",
+      "title": "التاريخ المعاصر",
+      "earlier": 44,
+      "current": 58,
+      "target": 150
+    }
+  ],
+  "periods": [
+    {
+      "id": "ancient",
+      "title": "العصور القديمة",
+      "earlier": 70,
+      "current": 70
+    },
+    {
+      "id": "medieval",
+      "title": "العصور الإسلامية والوسيطة",
+      "earlier": 8,
+      "current": 8
+    },
+    {
+      "id": "ottoman",
+      "title": "العهد العثماني",
+      "earlier": 108,
+      "current": 112
+    },
+    {
+      "id": "modern",
+      "title": "من ١٩١٨ إلى ٢٠١٠",
+      "earlier": 305,
+      "current": 391
+    },
+    {
+      "id": "recent",
+      "title": "منذ ٢٠١١",
+      "earlier": 259,
+      "current": 419
+    }
+  ],
+  "grades": [
+    {
+      "id": "conflicting",
+      "title": "conflicting",
+      "earlier": 62,
+      "current": 77
+    },
+    {
+      "id": "corroborated",
+      "title": "corroborated",
+      "earlier": 201,
+      "current": 216
+    },
+    {
+      "id": "original",
+      "title": "original",
+      "earlier": 652,
+      "current": 943
+    },
+    {
+      "id": "single",
+      "title": "single",
+      "earlier": 967,
+      "current": 1222
+    },
+    {
+      "id": "unresolved",
+      "title": "unresolved",
+      "earlier": 374,
+      "current": 548
+    }
+  ],
+  "neighbourhoods": [
+    {
+      "id": "old-deir",
+      "title": "الدير العتيق",
+      "earlier": 36,
+      "current": 39
+    },
+    {
+      "id": "rashdiyah",
+      "title": "الرشديّة",
+      "earlier": 30,
+      "current": 32
+    },
+    {
+      "id": "qusoor",
+      "title": "القصور",
+      "earlier": 15,
+      "current": 16
+    },
+    {
+      "id": "joura",
+      "title": "الجورة",
+      "earlier": 15,
+      "current": 18
+    },
+    {
+      "id": "ardi",
+      "title": "العَرضي",
+      "earlier": 5,
+      "current": 6
+    },
+    {
+      "id": "huweiqa",
+      "title": "الحويقة",
+      "earlier": 7,
+      "current": 8
+    },
+    {
+      "id": "jbeila",
+      "title": "الجبيلة",
+      "earlier": 14,
+      "current": 17
+    },
+    {
+      "id": "harabish",
+      "title": "هرابش",
+      "earlier": 6,
+      "current": 7
+    },
+    {
+      "id": "old-airport",
+      "title": "المطار القديم (حطّين)",
+      "earlier": 5,
+      "current": 5
+    },
+    {
+      "id": "muhajireen-deir",
+      "title": "حيّ المهاجرين",
+      "earlier": 5,
+      "current": 5
+    },
+    {
+      "id": "workers-neighborhood",
+      "title": "حيّ العمال",
+      "earlier": 5,
+      "current": 6
+    },
+    {
+      "id": "sheikh-yasin",
+      "title": "حيّ الشيخ ياسين",
+      "earlier": 11,
+      "current": 11
+    },
+    {
+      "id": "hamidiyya-deir-city",
+      "title": "الحميديّة في مدينة الدير",
+      "earlier": 4,
+      "current": 6
+    },
+    {
+      "id": "thawra",
+      "title": "ضاحية الثورة",
+      "earlier": 4,
+      "current": 4
+    }
+  ],
+  "geography": [
+    {
+      "id": "city",
+      "title": "city",
+      "earlier": 368,
+      "current": 522
+    },
+    {
+      "id": "beyondCity",
+      "title": "beyondCity",
+      "earlier": 95,
+      "current": 148
+    },
+    {
+      "id": "both",
+      "title": "both",
+      "earlier": 286,
+      "current": 329
+    },
+    {
+      "id": "unassigned",
+      "title": "unassigned",
+      "earlier": 1,
+      "current": 1
+    }
+  ],
+  "support": [
+    {
+      "id": "oneReference",
+      "title": "oneReference",
+      "earlier": 1489,
+      "current": 2103
+    },
+    {
+      "id": "sharedReference",
+      "title": "sharedReference",
+      "earlier": 64,
+      "current": 72
+    },
+    {
+      "id": "differentGroups",
+      "title": "differentGroups",
+      "earlier": 703,
+      "current": 831
+    }
+  ],
+  "sources": [
+    {
+      "id": "total",
+      "title": "total",
+      "earlier": 957,
+      "current": 1307
+    },
+    {
+      "id": "cited",
+      "title": "cited",
+      "earlier": 954,
+      "current": 1304
+    },
+    {
+      "id": "works",
+      "title": "works",
+      "earlier": 842,
+      "current": 1114
+    }
+  ],
+  "paragraphs": {
+    "earlier": 2256,
+    "current": 3006
+  }
+}

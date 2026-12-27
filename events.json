@@ -7498,5 +7498,190 @@
     "topic": "ألبومات الأسر والمصوّرون",
     "period": "recent",
     "axis": "heritage"
+  },
+  {
+    "id": "album45-deir-mingana-khayat-1924-portrait-reverse-dedication",
+    "iso": "",
+    "date": "١٩٢٤",
+    "title": "قيد صورة هنري خيّاط في دير الزور",
+    "where": "دير الزور",
+    "description": "يفرّغ الفهرس من الوجه اسم خيّاط، ومن الظهر عبارة الإهداء وعنوان منغنا.",
+    "precision": "year",
+    "sort": 1924,
+    "source": "bham-mingana-khayat-portrait-1924",
+    "article": "deir-mingana-khayat-1924-portrait-reverse-dedication",
+    "places": [
+      "deir"
+    ],
+    "topic": "ألبومات الأسر والمصوّرون",
+    "period": "modern",
+    "axis": "heritage"
+  },
+  {
+    "id": "album45-abu-kamal-mari-mission-house-glass-plates-1934",
+    "iso": "",
+    "date": "١٩٣٤",
+    "title": "دار البعثة في ألواح البوكمال",
+    "where": "البوكمال",
+    "description": "يميّز الفهرس لقطة البعثة ولقطة مركبتها أمام الدار من سائر مشاهد المجموعة.",
+    "precision": "year",
+    "sort": 1934,
+    "source": "msh-mari-abukamal-mission-glass-plates-thm561",
+    "article": "abu-kamal-mari-mission-house-glass-plates-1934",
+    "places": [
+      "abu-kamal",
+      "abu-kamal-mari-mission-house-album-place"
+    ],
+    "topic": "ألبومات الأسر والمصوّرون",
+    "period": "modern",
+    "axis": "heritage"
+  },
+  {
+    "id": "album45-rahba-ifpo-1939-oblique-glass-plate-and-digital-record",
+    "iso": "",
+    "date": "آذار ١٩٣٩",
+    "title": "منظر جوّيّ مائل لقلعة الرحبة",
+    "where": "الميادين",
+    "description": "يورد الفهرس تاريخ الالتقاط ويعرض رفع النسخة الرقميّة في خانة أخرى.",
+    "precision": "month",
+    "sort": 1939.1616438356164,
+    "source": "ifpo-rahba-oblique-dry-photographic-plate-22736",
+    "article": "rahba-ifpo-1939-oblique-glass-plate-and-digital-record",
+    "places": [
+      "mayadin",
+      "rahba-castle"
+    ],
+    "topic": "ألبومات الأسر والمصوّرون",
+    "period": "modern",
+    "axis": "heritage"
+  },
+  {
+    "id": "album45-deir-nizam-al-din-personal-archive-barazi-photo-1946",
+    "iso": "",
+    "date": "١٩٤٦",
+    "title": "لقطة توفيق نظام الدين وسهيل البرازي",
+    "where": "دير الزور",
+    "description": "تجمع البطاقة اسمَي الظاهرين والمدينة والسنة، وتظهر جهة النسخة في نسبة النشر.",
+    "precision": "year",
+    "sort": 1946,
+    "source": "syrmh-deir-nizam-al-din-barazi-portrait-1946",
+    "article": "deir-nizam-al-din-personal-archive-barazi-photo-1946",
+    "places": [
+      "deir"
+    ],
+    "topic": "ألبومات الأسر والمصوّرون",
+    "period": "modern",
+    "axis": "heritage"
+  },
+  {
+    "id": "album45-deir-parsaghian-yusuf-alazma-class-photo-1957",
+    "iso": "",
+    "date": "١٩٥٧",
+    "title": "صورة الصفّ الثاني في مدرسة يوسف العظمة",
+    "where": "دير الزور",
+    "description": "يطبع التعليق اسم بارسغيان وينسب إليه التصوير.",
+    "precision": "year",
+    "sort": 1957,
+    "source": "khafaji-deir-parsaghian-yusuf-azma-class-photo-1957",
+    "article": "deir-parsaghian-yusuf-alazma-class-photo-1957",
+    "places": [
+      "deir",
+      "yusuf-al-azma-school-place"
+    ],
+    "topic": "ألبومات الأسر والمصوّرون",
+    "period": "modern",
+    "axis": "heritage"
+  },
+  {
+    "id": "album45-deir-capuchin-class-photo-teacher-label-1965",
+    "iso": "",
+    "date": "١٩٦٥",
+    "title": "صورة صفّ سهيل رومانوس في الكبّوشيّة",
+    "where": "دير الزور",
+    "description": "يعيّن الناشر المدرسة والأستاذ، وتبقى نسبة العدسة وموضع الصفّ مفتوحتين.",
+    "precision": "year",
+    "sort": 1965,
+    "source": "khafaji-deir-capuchin-class-photo-1965",
+    "article": "deir-capuchin-class-photo-teacher-label-1965",
+    "places": [
+      "deir",
+      "deir-capuchin-school-1965-photo-place"
+    ],
+    "topic": "ألبومات الأسر والمصوّرون",
+    "period": "modern",
+    "axis": "heritage"
+  },
+  {
+    "id": "album45-halabiya-1969-ifpo-photo-description-and-keywords",
+    "iso": "",
+    "date": "١٩٦٩",
+    "title": "قيد صورة الفرات عند الحلبيّة",
+    "where": "الحلبية، زينوبيا",
+    "description": "تُقرأ تسمية الحلبيّة من عنوان الصورة ووصفها.",
+    "precision": "year",
+    "sort": 1969,
+    "source": "ifpo-medihal-505715-halabiya-euphrates-1969",
+    "article": "halabiya-1969-ifpo-photo-description-and-keywords",
+    "places": [
+      "deir",
+      "halabiya-zenobia"
+    ],
+    "topic": "ألبومات الأسر والمصوّرون",
+    "period": "modern",
+    "axis": "heritage"
+  },
+  {
+    "id": "album45-husseiniyeh-1975-camp-photo-two-archive-credits",
+    "iso": "",
+    "date": "١٩٧٥",
+    "title": "صورة معسكر الثانويّة الزراعيّة في الحسينيّة",
+    "where": "تجمّع الحسينيّة عبر الفرات",
+    "description": "تحمل الصفحة نسبتين للأرشيف في موضعين.",
+    "precision": "year",
+    "sort": 1975,
+    "source": "syrmh-husseiniyeh-school-camp-two-archive-credits-1975",
+    "article": "husseiniyeh-1975-camp-photo-two-archive-credits",
+    "places": [
+      "husseineih-village",
+      "deir",
+      "husseiniyeh-agricultural-secondary-1975-photo-place"
+    ],
+    "topic": "ألبومات الأسر والمصوّرون",
+    "period": "modern",
+    "axis": "heritage"
+  },
+  {
+    "id": "album45-deir-stefanescu-street-photo-original-and-later-caption-2008",
+    "iso": "2008-05-26",
+    "date": "٢٦ أيّار ٢٠٠٨",
+    "title": "لقطة كريستيان شتيفانسكو لشارع في دير الزور",
+    "where": "دير الزور",
+    "description": "تتوافق خانة التصوير وتوقيت البيانات على اليوم والساعة.",
+    "precision": "day",
+    "sort": 2008.3989071038252,
+    "source": "commons-deir-stefanescu-street-photo-may-2008",
+    "article": "deir-stefanescu-street-photo-original-and-later-caption-2008",
+    "places": [
+      "deir"
+    ],
+    "topic": "ألبومات الأسر والمصوّرون",
+    "period": "modern",
+    "axis": "heritage"
+  },
+  {
+    "id": "album45-deir-jumaa-sulayman-damascus-photo-exhibits-2011-2012",
+    "iso": "2012-03-01",
+    "date": "١ آذار ٢٠١٢",
+    "title": "مشاركة جمعة السليمان في «أبواب وشبابيك» في دمشق",
+    "where": "دمشق",
+    "description": "يسمّي النصّ مكانَي العرض ونوع المشاركة في كلّ منهما.",
+    "precision": "day",
+    "sort": 2012.1639344262296,
+    "source": "khafaji-jumaa-damascus-exhibition-catalogue-2011-2012",
+    "article": "deir-jumaa-sulayman-damascus-photo-exhibits-2011-2012",
+    "places": [],
+    "topic": "ألبومات الأسر والمصوّرون",
+    "period": "recent",
+    "axis": "heritage"
   }
 ]

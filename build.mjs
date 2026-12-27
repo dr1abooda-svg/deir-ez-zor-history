@@ -24,6 +24,8 @@ const program = JSON.parse(readFileSync(resolve(root, "program.json"), "utf8"));
 const coverage500 = JSON.parse(readFileSync(resolve(root, "coverage-500.json"), "utf8"));
 const coverage750File = resolve(root, "coverage-750.json");
 const coverage750 = existsSync(coverage750File) ? JSON.parse(readFileSync(coverage750File, "utf8")) : null;
+const coverage1000File = resolve(root, "coverage-1000.json");
+const coverage1000 = existsSync(coverage1000File) ? JSON.parse(readFileSync(coverage1000File, "utf8")) : null;
 const siteUrl = "https://dr1abooda-svg.github.io/deir-ez-zor-history/";
 const siteName = "أرشيف دير الزور";
 const draftLink = (path, anchor = "") => `<a class="draft-link" href="contribute.html?material=${encodeURIComponent(path + anchor)}">أعدّ مسوّدة تصحيح</a>`;
@@ -174,6 +176,28 @@ function validateContent() {
     assert.equal(sources.length, coverage500.sources.total);
     assert.equal(articles.flatMap(article => article.sections).length,
       Object.values(coverage500.grades).reduce((total, item) => total + item.current, 0));
+  }
+  if (articles.length >= 1000) assert.ok(coverage1000, "Missing the thousand-study coverage report");
+  if (coverage1000) {
+    const covered = articles.filter(article => article.edition <= coverage1000.edition);
+    const retained = covered.filter(article => article.edition <= coverage750.edition);
+    assert.equal(covered.length, 1000);
+    assert.equal(retained.length, 750);
+    assert.equal(coverage1000.studies, covered.length);
+    assert.equal(coverage1000.baseline, retained.length);
+    for (const group of [coverage1000.axes, coverage1000.periods, coverage1000.geography]) {
+      assert.equal(group.reduce((total, row) => total + row.current, 0), covered.length);
+      assert.equal(group.reduce((total, row) => total + row.earlier, 0), retained.length);
+    }
+    for (const group of [coverage1000.grades, coverage1000.support]) {
+      assert.equal(group.reduce((total, row) => total + row.current, 0), coverage1000.paragraphs.current);
+      assert.equal(group.reduce((total, row) => total + row.earlier, 0), coverage1000.paragraphs.earlier);
+    }
+    assert.ok(coverage1000.neighbourhoods.every(row => placesById.has(row.id)));
+    if (Number(data.version.split(".")[0]) === coverage1000.edition) {
+      assert.equal(sources.length, coverage1000.sources.find(row => row.id === "total").current);
+      assert.equal(covered.reduce((total, article) => total + article.sections.length, 0), coverage1000.paragraphs.current);
+    }
   }
   assert.equal(new Set(glossary.map(entry => entry.id)).size, glossary.length);
   for(const [id,notes] of Object.entries(familyResearch)) {
@@ -1018,6 +1042,55 @@ if (coverage750) {
     </section>`);
 }
 
+if (coverage1000) {
+  const report = coverage1000;
+  const columns = ["وجه المقابلة", "عند ٧٥٠ دراسة", "عند ١٬٠٠٠ دراسة"];
+  const remaining = report.axes.reduce((total, axis) => total + Math.max(axis.target - axis.current, 0), 0);
+  const excess = report.axes.reduce((total, axis) => total + Math.max(axis.current - axis.target, 0), 0);
+  const programmeTarget = program.reduce((total, batch) => total + batch.target, 0);
+  const geographyLabels = {city: "المدينة وحدها", beyondCity: "الوادي وجواره وصلاته خارج المدينة", both: "المدينة ومواضع خارجها معًا", unassigned: "بلا إحالة إلى موضع مفهرس"};
+  const evidenceLabels = {oneReference: "بطاقة واحدة", sharedReference: "بطاقات من مرجع واحد بحسب الفهرس", differentGroups: "إحالات إلى مجموعتين مختلفتين أو أكثر"};
+  const sourceLabels = {total: "بطاقات المصادر", cited: "البطاقات المستشهد بها في الفقرات", works: "مجموعات الإحالات بعد التقريب بحسب العمل والأصل"};
+  const title = "مراجعة التغطية عند ١٬٠٠٠ دراسة";
+  page("coverage-1000.html", title, "مقارنة المحاور والعصور والمواضع ودرجات السند بين حصيلتَي ٧٥٠ و١٬٠٠٠ دراسة.", `
+    ${heading(title, "مقارنة حصيلة ألف دراسة بالإصدار الذي أثبت ٧٥٠، مع بيان المواضع والأسانيد التي تحتاج إلى توسعة.")}
+    <p><a href="program.html">برنامج الدراسات</a> · <a href="releases.html#edition-${report.edition}">الإصدار ${number(report.edition)}</a> · <a href="coverage-750.html">تقرير ٧٥٠ دراسة</a></p>
+    <section class="reading" id="coverage-axes"><h2>المحاور والفترات</h2>
+      <p>تُحسب كلّ دراسة تحت محور وفترة رئيسَين. يبيّن العمود الأخير مقدار الحصّة المقرّرة لكلّ محور حتى إتمام برنامج الألف والخمسمئة.</p>
+      ${coverageTable("الدراسات بحسب المحور الرئيس", [...columns, "الحصّة المقرّرة"], report.axes.map(item => [
+        `<a href="topics.html#${html(item.id)}">${html(item.title)}</a>`, item.earlier, item.current, item.target
+      ]))}
+      ${coverageTable("الدراسات بحسب الفترة الرئيسة", columns, coverageRows(report.periods, item => html(item.title)))}
+    </section>
+    <section class="reading" id="coverage-balance"><h2>توزيع ما تبقّى من البرنامج</h2>
+      <p>تحتاج المحاور التي لم تبلغ حصّتها إلى ${number(remaining)} دراسة بحسب التصنيف الحاليّ. وتزيد الدراسات في المحاور التي تجاوزت حصصها على المقرّر بـ${number(excess)} دراسة. ويبلغ الباقي من برنامج النشر ${number(programmeTarget - report.studies)} دراسة.</p>
+      ${coverageTable("الفارق بين المنشور والحصّة المقرّرة لكلّ محور", ["المحور", "المتبقّي إلى الحصّة", "فوق الحصّة"], report.axes.map(item => [
+        `<a href="topics.html#${html(item.id)}">${html(item.title)}</a>`, Math.max(item.target - item.current, 0), Math.max(item.current - item.target, 0)
+      ]))}
+      <p>تُراجع المحاور الرئيسة للدراسات ذات الموضوعات المتداخلة وفق السؤال الذي تجيب عنه الشواهد. وتُسجّل قرارات التصنيف في سجلّ المراجعة ليستطيع القارئ تتبّع أثرها في الحصائل التالية.</p>
+    </section>
+    <section class="reading" id="coverage-neighbourhoods"><h2>المدينة والوادي</h2>
+      <p>يُحسب النطاق من مواضع الدراسة وروابطها في الأطلس. ويتكرّر احتساب الدراسة في جدول الأحياء عند ورود أكثر من حيّ فيها. تدخل مواضع المقارنة الأبعد في مجموعة خارج المدينة.</p>
+      ${coverageTable("مجال المواضع المرتبطة بالدراسات", columns, coverageRows(report.geography, item => html(geographyLabels[item.id])))}
+      ${coverageTable("امتداد تغطية الأحياء والضواحي التي يتابعها البرنامج", columns, coverageRows(report.neighbourhoods, item => `<a href="${placePath(item.id)}">${html(item.title)}</a>`))}
+    </section>
+    <section class="reading" id="coverage-evidence"><h2>درجة الثبوت واستقلال الإحالات</h2>
+      <p>أُحصيت درجات الفقرات بحسب ما تقرّر في سجلّ المراجعة. تُجمع البطاقات عند التصريح بالأصل المشترك، أو اشتراك رابط الصفحة، أو تطابق عنوان العمل والجهة. ويُراجع استقلال الأخبار عند قراءة محتوى كلّ شاهد.</p>
+      ${coverageTable("درجات فقرات الدراسات", columns, coverageRows(report.grades, item => html(reportGrades[item.id])))}
+      ${coverageTable("الفقرات بحسب مجموعات الإحالات", columns, coverageRows(report.support, item => html(evidenceLabels[item.id])))}
+      ${coverageTable("بطاقات المصادر ومجموعات الإحالات", columns, coverageRows(report.sources, item => html(sourceLabels[item.id])))}
+    </section>
+    <section class="reading" id="coverage-priorities"><h2>أولويّات التحرير التالية</h2>
+      <ul>
+        <li>تُقدّم مخطّطات ضمّ الأطراف وقيود البلديّة التي تعيّن الموضع وزمن دخوله في حدّ المدينة.</li>
+        <li>تُقابل التراجم بسجلّات المهنة والملكيّة التي تذكر أسماء النساء وتضبط تاريخ الصفة أو الحقّ المثبت.</li>
+        <li>تُقابل صور الأعيان المنقولة بجرد الحفظ ومحاضر التسليم، وتُحفظ أوصاف الصور المقيّدة في إحالاتها.</li>
+        <li>تُطلب شواهد مستقلّة لدراسات المواضع والأسر ذات الإحالة الواحدة حين تتيحها الفهارس.</li>
+      </ul>
+      <p><a href="program.html#batch-21">دفعة المخطّطات وضمّ الأطراف</a> · <a href="program.html#batch-22">دفعة النساء في سجلّات المهن والملك</a> · <a href="program.html#batch-23">دفعة ما اندثر وما نُقل</a></p>
+    </section>`);
+}
+
 page("program.html", "برنامج الدراسات", "ثلاثون دفعة لتوثيق دير الزور وأهلها وعمرانها.", `
   ${heading("برنامج الدراسات", "يُعدّ كلّ معرّف لدراسة واحدة. تُحسب دراسة التأسيس ضمن دفعتها، وتُفهرس البطاقات والوثائق على حدة.")}
   <section class="reading" id="first-round"><h2>الجولة الموسوعيّة الأولى</h2>
@@ -1035,6 +1108,7 @@ page("program.html", "برنامج الدراسات", "ثلاثون دفعة ل�
   <p>${number(articles.length)} دراسة من ${number(program.reduce((n,b) => n+b.target,0))} مستهدفة. <a href="topics.html">تقدّم المحاور العشرة</a></p>
   <p><a href="coverage-500.html">مراجعة تغطية أول ٥٠٠ دراسة</a></p>
   ${coverage750 ? '<p><a href="coverage-750.html">مراجعة التغطية عند ٧٥٠ دراسة</a></p>' : ""}
+  ${coverage1000 ? '<p><a href="coverage-1000.html">مراجعة التغطية عند ١٬٠٠٠ دراسة</a></p>' : ""}
   <p>تضمّ الدفعات الخمس الأولى دراسات الجولة الموسوعيّة في مجموعات من خمسين بحسب ترتيب النشر. وتبيّن عناوين الدفعات أولويّات التحقيق على امتداد البرنامج.</p>
   <div class="axis-grid">${program.map(batch => {
     const done = articles.filter(a => a.batch === batch.batch).length;
