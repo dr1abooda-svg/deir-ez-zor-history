@@ -928,6 +928,61 @@
       "article": "deir-sectors-three-five-irrigation-restart-and-area-definitions-2020",
       "place": "deir",
       "period": "recent"
+    },
+    {
+      "id": "dura-african-red-slip-catalogue-figs-3-1-3-2",
+      "title": "صورتا طبقَي الفخّار الأفريقيّ من دورا",
+      "date": "كتالوغ ٢٠١١",
+      "source": "isaw-dura-african-red-slip-pieces-2011",
+      "kind": "صورة أو رسم في مصدره",
+      "note": "تُراجع أرقام القطعتين وتعليقات مكان العثور والتصنيع في الكتالوغ.",
+      "article": "dura-african-red-slip-dishes-and-western-exchange",
+      "place": "dura-europos",
+      "period": "ancient"
+    },
+    {
+      "id": "cleveland-dura-wool-fragment-in-source",
+      "title": "قطعة صوف دورا رقم 1938.405",
+      "date": "القرن الثالث؛ اقتناء ١٩٣٨",
+      "source": "cleveland-dura-wool-tapestry-1938-405",
+      "kind": "صورة أو رسم في مصدره",
+      "note": "صورة الجزء وأبعاده وتقنيّته في بطاقة المتحف.",
+      "article": "dura-wool-tapestry-1938-405-and-collection-provenance",
+      "place": "dura-europos",
+      "period": "ancient"
+    },
+    {
+      "id": "enab-deir-truffle-stalls-feb-2024-photos",
+      "title": "صور عرض الكمأة في بسطات دير الزور",
+      "date": "٢٤ شباط ٢٠٢٤",
+      "source": "enab-deir-truffle-stalls-and-market-types-spring-2024",
+      "kind": "صورة أو رسم في مصدره",
+      "note": "يفصل تاريخ الصورة عن تاريخ نشر مقالة نيسان.",
+      "article": "deir-truffle-stalls-and-price-grading-spring-2024",
+      "place": "deir",
+      "period": "recent"
+    },
+    {
+      "id": "jadid-baggara-carpentry-workshop-nov-2026",
+      "title": "صور ورشة النجارة في شهادة جديد بقارة",
+      "date": "٢ تشرين الثاني ٢٠٢٦",
+      "source": "northpress-jadid-baggara-carpentry-apprenticeship-2026",
+      "kind": "صورة أو رسم في مصدره",
+      "note": "تُقرأ الصور بجانب وصف انتقال خبرة صناعة الأثاث.",
+      "article": "jadid-baggara-family-carpentry-and-tabqa-workshop-knowledge-2026",
+      "place": "jadid-baggara-carpentry-place",
+      "period": "recent"
+    },
+    {
+      "id": "unfpa-deir-handmade-event-decoration-photos",
+      "title": "صور زينة المناسبات في ورشة دير الزور",
+      "date": "٢٨ أيلول ٢٠٢٥",
+      "source": "unfpa-deir-decoration-handmade-event-workshop-2025",
+      "kind": "صورة أو رسم في مصدره",
+      "note": "يحمل تقرير الصندوق صور العمل ويذكر موسميّة الطلب.",
+      "article": "deir-event-decoration-handmade-materials-and-graduation-demand-2025",
+      "place": "deir",
+      "period": "recent"
     }
   ],
   "testimonies": [
@@ -1372,6 +1427,42 @@
       "summary": "تورد الوكالة وصفاً محلّياً للمناوبة بين الحقول في صيف ٢٠٢٣.",
       "article": "raqqa-khatuniya-cotton-water-turn-and-deir-east-intake-2023",
       "place": "khatuniya-raqqa-cotton-fields-place",
+      "period": "recent"
+    },
+    {
+      "id": "qamishli-kallash-apprenticeship-interview",
+      "title": "شهادة صانع الكلاش الديريّ في القامشليّ",
+      "published": "٢٥ تشرين الثاني ٢٠٢٤",
+      "recalled": "مراحل العمل التي توردها الشهادة",
+      "source": "welat-qamishli-deiri-kallash-apprenticeship-2024",
+      "access": "تُقرأ المقابلة لدى الجهة الناشرة.",
+      "summary": "بدأ العمل عند صنّاع من دير الزور كما يروي في المقابلة.",
+      "article": "qamishli-deiri-kallash-workshop-transfer-and-size-requests-2024",
+      "place": "qamishli-city",
+      "period": "recent"
+    },
+    {
+      "id": "deir-ghee-vessels-suda-ali-interview",
+      "title": "شهادة عن الشجوة والمزبد والعكّة",
+      "published": "١٩ حزيران ٢٠٢٣",
+      "recalled": "مراحل العمل التي توردها الشهادة",
+      "source": "jinha-deir-ghee-aqqa-vessel-chain-june2023",
+      "access": "تُقرأ المقابلة لدى الجهة الناشرة.",
+      "summary": "تحدد الراوية استخدامات الأوعية وفق مراحل تحضير السمن.",
+      "article": "deir-ghee-vessels-shajwa-mizbad-aqqa-2023",
+      "place": "deir",
+      "period": "recent"
+    },
+    {
+      "id": "jadid-baggara-carpentry-family-interview",
+      "title": "النجارة في رواية حرفيّ من جديد بقارة",
+      "published": "٢ تشرين الثاني ٢٠٢٦",
+      "recalled": "مراحل العمل التي توردها الشهادة",
+      "source": "northpress-jadid-baggara-carpentry-apprenticeship-2026",
+      "access": "تُقرأ المقابلة لدى الجهة الناشرة.",
+      "summary": "يميّز الراوي تعلّم الأثاث في الأسرة من أثر العمل والسفر.",
+      "article": "jadid-baggara-family-carpentry-and-tabqa-workshop-knowledge-2026",
+      "place": "jadid-baggara-carpentry-place",
       "period": "recent"
     }
   ],
@@ -1987,6 +2078,24 @@
         }
       ],
       "conclusion": "تثبت كلّ وثيقة عملها وموضعها وتاريخه بالقدر المنشور في مصدرها."
+    },
+    {
+      "id": "deir-cotton-shipments-and-price-decisions",
+      "title": "وزن القطن وقرار وجهة البيع",
+      "type": "شاهدان من موسمين",
+      "items": [
+        {
+          "source": "almashhad-deir-cotton-weighing-invoices-and-hama-aleppo-2023",
+          "article": "deir-cotton-invoice-workflow-and-hama-aleppo-shipments-2023",
+          "detail": "يسجّل خبر سنة ٢٠٢٣ الوزن وبدء الفواتير."
+        },
+        {
+          "source": "alhurriyah-deir-cotton-gin-and-trader-sales-nov2025",
+          "article": "deir-cotton-gin-deliveries-and-private-buyers-november-2025",
+          "detail": "يحفظ خبر سنة ٢٠٢٥ شهادة عن بيع القطن للتجّار."
+        }
+      ],
+      "conclusion": "يُقابل وصول الحمولة بسجلّ الوزن، ويتتبّع قيد السداد إن توافر."
     }
   ]
 }

@@ -5482,5 +5482,357 @@
     "topic": "نشر نقاش عدّادات كهرباء جمعيّات الريّ",
     "period": "recent",
     "axis": "institutions"
+  },
+  {
+    "id": "deir-caravan-economic-handbook-published-1920",
+    "iso": "1920",
+    "date": "١٩٢٠",
+    "title": "نشر دليل يصف محور القوافل بين دمشق ودير الزور",
+    "where": "دمشق وتدمر ودير الزور",
+    "description": "أورد الدليل مسار القوافل البرّي، ووضع بجانبه طريق البضائع عبر مسكنة والفرات.",
+    "precision": "year",
+    "sort": 1920.5,
+    "source": "hmsobook-deir-palmyra-caravan-itinerary-1920",
+    "article": "damascus-palmyra-deir-caravan-itinerary-1920-handbook",
+    "places": [
+      "deir",
+      "palmyra-town",
+      "damascus-city",
+      "aleppo-city",
+      "meskene"
+    ],
+    "topic": "الطريق البرّي والنقل النهري في دليل المواصلات",
+    "period": "modern",
+    "axis": "geography"
+  },
+  {
+    "id": "deir-customs-attachment-decision-1921-09-06",
+    "iso": "1921-09-06",
+    "date": "٦ أيلول ١٩٢١",
+    "title": "تاريخ قرار إلحاق مكتب جمارك دير الزور",
+    "where": "دير الزور",
+    "description": "يضع الفهرس موضع الدير تحت إدارة جمارك حلب، ويربط مكاتباتها بمركز بيروت.",
+    "precision": "day",
+    "sort": 1921.6794520547944,
+    "source": "eljaride-deir-customs-aleppo-attachment-1921",
+    "article": "deir-customs-office-and-aleppo-beirut-attachment-1921",
+    "places": [
+      "deir",
+      "deir-customs-mandate-office-place",
+      "aleppo-city"
+    ],
+    "topic": "سلسلة المراسلات الجمركيّة في مطلع الانتداب",
+    "period": "modern",
+    "axis": "institutions"
+  },
+  {
+    "id": "dura-fifth-hoard-found-1930-11-15",
+    "iso": "1930-11-15",
+    "date": "١٥ تشرين الثاني ١٩٣٠",
+    "title": "العثور على دفين دورا الخامس",
+    "where": "دورا أوروبوس",
+    "description": "وُجدت مجموعة النقود غرب الدار وحفظ بعض سطحها أثر القماش الذي لفّها.",
+    "precision": "day",
+    "sort": 1930.8712328767124,
+    "source": "oxford-chre-dura-fifth-hoard-9792",
+    "article": "dura-fifth-silver-hoard-coin-groups-and-cloth-container",
+    "places": [
+      "dura-europos",
+      "salihya-dura",
+      "dura-fifth-hoard-street-place"
+    ],
+    "topic": "تجمّع نقود التداول في موضع من دورا",
+    "period": "ancient",
+    "axis": "archaeology"
+  },
+  {
+    "id": "deir-trade-chamber-remit-decree-1934",
+    "iso": "1934",
+    "date": "١٩٣٤",
+    "title": "قيد دير الزور مقرّاً لغرفة تجارة الفرات والجزيرة",
+    "where": "دير الزور",
+    "description": "يُثبت قيد المرسوم رقم ٣١٨٧ اختصاص الغرفة، ويُترك يوم الصدور إلى مقابلة النشرة.",
+    "precision": "year",
+    "sort": 1934.4986301369863,
+    "source": "aco-deir-chamber-territorial-remit-decree-3187-1934",
+    "article": "deir-chamber-territorial-remit-euphrates-jazira-decree-3187",
+    "places": [
+      "deir",
+      "deir-chamber-archive-place"
+    ],
+    "topic": "المقرّ واختصاص غرفة التجارة زمن الانتداب",
+    "period": "modern",
+    "axis": "institutions"
+  },
+  {
+    "id": "deir-chamber-members-appointed-1935-02-06",
+    "iso": "1935-02-06",
+    "date": "٦ شباط ١٩٣٥",
+    "title": "تاريخ مرسوم تعيين أعضاء غرفة تجارة دير الزور",
+    "where": "دير الزور",
+    "description": "تتضمّن قائمة دير الزور في نصّ المرسوم ثمانية عشر اسماً.",
+    "precision": "day",
+    "sort": 1935.0986301369862,
+    "source": "syrmh-deir-chamber-appointments-decree-3487-1935",
+    "article": "deir-chamber-commerce-eighteen-appointments-decree-1935",
+    "places": [
+      "deir",
+      "deir-chamber-archive-place"
+    ],
+    "topic": "العضويّة في غرفة تجارة دير الزور في ثلاثينيّات القرن العشرين",
+    "period": "modern",
+    "axis": "institutions"
+  },
+  {
+    "id": "dura-wool-fragment-cleveland-gift-1938",
+    "iso": "1938",
+    "date": "١٩٣٨",
+    "title": "هبة قطعة صوف من دورا إلى متحف كليفلاند",
+    "where": "من ييل إلى كليفلاند",
+    "description": "تسجّل بطاقة الاقتناء انتقال القطعة رقم 1938.405 من ييل إلى متحف كليفلاند.",
+    "precision": "year",
+    "sort": 1938.4986301369863,
+    "source": "cleveland-dura-wool-tapestry-1938-405",
+    "article": "dura-wool-tapestry-1938-405-and-collection-provenance",
+    "places": [
+      "dura-europos"
+    ],
+    "topic": "نسيج الصوف وشواهد الحرفة",
+    "period": "ancient",
+    "axis": "heritage"
+  },
+  {
+    "id": "deir-cotton-ginning-capacity-appraisal-1978-11-02",
+    "iso": "1978-11-02",
+    "date": "٢ تشرين الثاني ١٩٧٨",
+    "title": "نشر تقييم يورد سعة الحلج وطريق القطن إلى حلب",
+    "where": "دير الزور وحلب",
+    "description": "يعرض التقرير سعة قائمة واقتراح رفعها، ويضعهما في حساب توزّع المحالج.",
+    "precision": "day",
+    "sort": 1978.835616438356,
+    "source": "ibrd-deir-cotton-ginning-and-aleppo-routes-1978",
+    "article": "deir-cotton-ginning-capacity-and-aleppo-raw-cotton-route-1978",
+    "places": [
+      "deir",
+      "raqqa",
+      "deir-cotton-gin-archive-place",
+      "aleppo-city"
+    ],
+    "topic": "مسالك القطن الخام بين حقول الشرق ومحالج حلب",
+    "period": "modern",
+    "axis": "economy"
+  },
+  {
+    "id": "deir-oilseed-agreement-cancellation-request-1981-05-11",
+    "iso": "1981-05-11",
+    "date": "١١ أيار ١٩٨١",
+    "title": "طلب إنهاء اتفاق مشروع معالجة البذور الزيتيّة",
+    "where": "دير الزور",
+    "description": "تؤرّخ المراجعة طلب الإلغاء قبل نفاذ الاتفاق الذي شمل إنشاء معمل في دير الزور.",
+    "precision": "day",
+    "sort": 1981.3561643835617,
+    "source": "ibrd-deir-oilseed-project-performance-audit-1982",
+    "article": "deir-oilseed-project-site-title-and-loan-cancellation-1981",
+    "places": [
+      "deir",
+      "deir-historic-oilseed-project-place"
+    ],
+    "topic": "مآل اتفاق معمل البذور الزيتيّة وموقعه",
+    "period": "modern",
+    "axis": "institutions"
+  },
+  {
+    "id": "deir-chamber-board-confirmation-1996-12-01",
+    "iso": "1996-12-01",
+    "date": "١ كانون الأول ١٩٩٦",
+    "title": "المصادقة على أعضاء مجلس الغرفة وتعيين أعضاء آخرين",
+    "where": "دير الزور",
+    "description": "يبدأ عمل المجلس وفق البند الرابع في أول سنة ١٩٩٧.",
+    "precision": "day",
+    "sort": 1996.9153005464482,
+    "source": "syrmh-deir-chamber-elections-confirmation-3173-1996",
+    "article": "deir-chamber-elected-and-appointed-board-seats-1996",
+    "places": [
+      "deir",
+      "deir-chamber-archive-place"
+    ],
+    "topic": "مجلس غرفة التجارة ومؤسّسات التموين والصناعة",
+    "period": "modern",
+    "axis": "institutions"
+  },
+  {
+    "id": "deir-cotton-central-region-supply-report-2020-01-26",
+    "iso": "2020-01-26",
+    "date": "٢٦ كانون الثاني ٢٠٢٠",
+    "title": "نشر كشف التوريد وشحن القطن إلى المنطقة الوسطى",
+    "where": "دير الزور",
+    "description": "بلغ وزن القطن المستلم حتى موعد التقرير ٦٤٠٥ أطنان.",
+    "precision": "day",
+    "sort": 2020.068306010929,
+    "source": "thawra-deir-cotton-receipts-central-ginneries-jan2020",
+    "article": "deir-cotton-receipts-and-central-region-ginning-2020",
+    "places": [
+      "deir",
+      "deir-cotton-gin-archive-place"
+    ],
+    "topic": "مسار القطن بين الاستلام والحلج واستعادة البذار",
+    "period": "recent",
+    "axis": "economy"
+  },
+  {
+    "id": "deir-ghee-vessels-interview-published-2023-06-19",
+    "iso": "2023-06-19",
+    "date": "١٩ حزيران ٢٠٢٣",
+    "title": "نشر شهادة صناعة السمن وحفظه في العكّة",
+    "where": "ريف دير الزور",
+    "description": "سمّت الراوية الشجوة والمزبد والعكّة بحسب مراحل العمل.",
+    "precision": "day",
+    "sort": 2023.4630136986302,
+    "source": "jinha-deir-ghee-aqqa-vessel-chain-june2023",
+    "article": "deir-ghee-vessels-shajwa-mizbad-aqqa-2023",
+    "places": [
+      "deir"
+    ],
+    "topic": "أوعية صناعة السمن ووظائفها",
+    "period": "recent",
+    "axis": "heritage"
+  },
+  {
+    "id": "deir-cotton-invoices-and-receipts-2023-12-03",
+    "iso": "2023-12-03",
+    "date": "٣ كانون الأول ٢٠٢٣",
+    "title": "خبر وزن القطن وتوزيع فواتيره في موسم ٢٠٢٣",
+    "where": "دير الزور",
+    "description": "يذكر خبر المحلج تحويل القطن إلى حماة وحلب بعد الوزن.",
+    "precision": "day",
+    "sort": 2023.9205479452055,
+    "source": "almashhad-deir-cotton-weighing-invoices-and-hama-aleppo-2023",
+    "article": "deir-cotton-invoice-workflow-and-hama-aleppo-shipments-2023",
+    "places": [
+      "deir",
+      "deir-cotton-gin-archive-place",
+      "aleppo-city"
+    ],
+    "topic": "توريد سلعة القطن ووثائق الوزن والسداد",
+    "period": "recent",
+    "axis": "economy"
+  },
+  {
+    "id": "deir-truffle-stalls-photographed-2024-02-24",
+    "iso": "2024-02-24",
+    "date": "٢٤ شباط ٢٠٢٤",
+    "title": "تصوير بسطات الكمأة في دير الزور",
+    "where": "مدينة دير الزور",
+    "description": "نُشرت صور يوم المشاهدة في تقرير نيسان عن العرض وتسميات الأصناف.",
+    "precision": "day",
+    "sort": 2024.1475409836066,
+    "source": "enab-deir-truffle-stalls-and-market-types-spring-2024",
+    "article": "deir-truffle-stalls-and-price-grading-spring-2024",
+    "places": [
+      "deir",
+      "mayadin",
+      "abu-kamal"
+    ],
+    "topic": "تسويق الكمأة بالبسطة وفرز الأصناف",
+    "period": "recent",
+    "axis": "economy"
+  },
+  {
+    "id": "qamishli-deiri-kallash-interview-2024-11-25",
+    "iso": "2024-11-25",
+    "date": "٢٥ تشرين الثاني ٢٠٢٤",
+    "title": "نشر شهادة حفّاف الكلاش الديريّ في القامشلي",
+    "where": "القامشلي",
+    "description": "وصف الحرفيّ ما أخذه عن صنّاع من الدير وكيف لُبّيت طلبات التفصيل.",
+    "precision": "day",
+    "sort": 2024.8989071038252,
+    "source": "welat-qamishli-deiri-kallash-apprenticeship-2024",
+    "article": "qamishli-deiri-kallash-workshop-transfer-and-size-requests-2024",
+    "places": [
+      "deir",
+      "qamishli-city"
+    ],
+    "topic": "انتقال حرفة الأحذية بين المدينتين",
+    "period": "recent",
+    "axis": "heritage"
+  },
+  {
+    "id": "deir-cotton-partial-deliveries-report-2025-11-19",
+    "iso": "2025-11-19",
+    "date": "١٩ تشرين الثاني ٢٠٢٥",
+    "title": "نشر كشف مرحليّ لتوريد القطن إلى المحلج",
+    "where": "دير الزور",
+    "description": "ينقل التقرير مقدار التوريد حتى اليوم السابق ومقارنة اللجوء إلى شراء التجّار.",
+    "precision": "day",
+    "sort": 2025.8821917808218,
+    "source": "alhurriyah-deir-cotton-gin-and-trader-sales-nov2025",
+    "article": "deir-cotton-gin-deliveries-and-private-buyers-november-2025",
+    "places": [
+      "deir",
+      "deir-cotton-gin-archive-place"
+    ],
+    "topic": "توريد القطن الخام ومنافذ شرائه في 2025",
+    "period": "recent",
+    "axis": "economy"
+  },
+  {
+    "id": "deir-public-bakeries-first-work-march-2026",
+    "iso": "2026-03-29",
+    "date": "٢٩ آذار ٢٠٢٦",
+    "title": "إعلان بدء تأهيل فرنَي الجورة والفرن الآليّ",
+    "where": "دير الزور",
+    "description": "يشمل خبر المرحلة الأولى موقعين من أصل أربعة في الخطة.",
+    "precision": "day",
+    "sort": 2026.2383561643835,
+    "source": "sana-deir-public-bakeries-two-first-stage-march-2026",
+    "article": "deir-public-bakeries-joura-and-automatic-lines-rehabilitation-2026",
+    "places": [
+      "deir",
+      "joura"
+    ],
+    "topic": "مراحل تجهيز الأفران وخطوط الخبز",
+    "period": "recent",
+    "axis": "economy"
+  },
+  {
+    "id": "deir-concrete-grain-silos-preseason-report-2026-04-30",
+    "iso": "2026-04-30",
+    "date": "٣٠ نيسان ٢٠٢٦",
+    "title": "خبر تجهيز مراكز استلام القمح قبل الموسم",
+    "where": "دير الزور والميادين والبوكمال",
+    "description": "يسمّي الخبر مواضع الاستلام ويورد سعة الصوامع البيتونيّة.",
+    "precision": "day",
+    "sort": 2026.3260273972603,
+    "source": "sana-deir-wheat-silos-capacity-preseason-april-2026",
+    "article": "deir-wheat-silo-capacity-and-receiving-centres-april-2026",
+    "places": [
+      "deir",
+      "mayadin",
+      "abu-kamal",
+      "deir-concrete-grain-silos-place"
+    ],
+    "topic": "مراكز استلام القمح وحجم مخزون الموسم",
+    "period": "recent",
+    "axis": "economy"
+  },
+  {
+    "id": "tabni-wednesday-livestock-market-news-2026-12-05",
+    "iso": "2026-12-05",
+    "date": "٥ كانون الأول ٢٠٢٦",
+    "title": "نشر افتتاح سوق المواشي الأسبوعيّة في التبنّي",
+    "where": "التبنّي",
+    "description": "تذكر التغطية يوم الأربعاء موعداً لعرض المواشي وتبادلها.",
+    "precision": "day",
+    "sort": 2026.9260273972602,
+    "source": "furat-tabni-weekly-livestock-market-dec2026",
+    "article": "tabni-wednesday-livestock-market-opening-december-2026",
+    "places": [
+      "tabni-town",
+      "deir",
+      "tabni-weekly-livestock-market-place"
+    ],
+    "topic": "موعد السوق الأسبوعيّة وصلتها بمربّي القرى",
+    "period": "recent",
+    "axis": "economy"
   }
 ]

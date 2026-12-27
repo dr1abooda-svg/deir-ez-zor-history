@@ -1497,5 +1497,84 @@
       "العينات"
     ],
     "category": "الماء والريّ"
+  },
+  {
+    "id": "shajwa-fermented-milk-churn",
+    "term": "الشجوة",
+    "display": "الشجوة",
+    "definition": "وعاء جلديّ لخضّ اللبن في شهادة حرفيّة من ريف دير الزور.",
+    "example": "تستعملها الراوية قبل جمع الزبدة في المزبد.",
+    "path": "article-deir-ghee-vessels-shajwa-mizbad-aqqa-2023.html",
+    "keywords": [
+      "الخاثر",
+      "الخضّ"
+    ],
+    "category": "الحرف ومسالك السلع"
+  },
+  {
+    "id": "mizbad-butter-collecting-vessel",
+    "term": "المزبد",
+    "display": "المزبد",
+    "definition": "وعاء يُجمع فيه ناتج خضّ اللبن قبل تذويب الزبدة في الشهادة المحلّيّة.",
+    "example": "احتفظت به الصانعة بحصيلة أكثر من يوم.",
+    "path": "article-deir-ghee-vessels-shajwa-mizbad-aqqa-2023.html",
+    "keywords": [
+      "الزبدة",
+      "السمن"
+    ],
+    "category": "الحرف ومسالك السلع"
+  },
+  {
+    "id": "aqqa-ghee-leather-container",
+    "term": "العكّة",
+    "display": "العكّة",
+    "definition": "وعاء جلديّ مدبوغ لحفظ السمن في بعض الأرياف الفراتيّة.",
+    "example": "تميّز الشهادة دباغة العكّة من خضّ اللبن في الشجوة.",
+    "path": "article-deir-ghee-vessels-shajwa-mizbad-aqqa-2023.html",
+    "keywords": [
+      "العكة",
+      "السمن العربيّ"
+    ],
+    "category": "الحرف ومسالك السلع"
+  },
+  {
+    "id": "cotton-gin-seed-cotton-input",
+    "term": "القطن الخام قبل الحلج",
+    "display": "القطن الخام قبل الحلج",
+    "definition": "مادّة تدخل المحلج قبل فصل الألياف من البذور.",
+    "example": "تُحسب سعة استقبال المحلج بوزن مادّة القطن الخام.",
+    "path": "article-deir-cotton-ginning-capacity-and-aleppo-raw-cotton-route-1978.html",
+    "keywords": [
+      "الحلج",
+      "الأقطان"
+    ],
+    "category": "الحرف ومسالك السلع"
+  },
+  {
+    "id": "cottonseed-meal-feed",
+    "term": "كُسبة بذور القطن",
+    "display": "كُسبة بذور القطن",
+    "definition": "ناتج صلب يبقى من معالجة البذور لاستخراج الزيت، ويُذكر ضمن مخرجات الأعلاف في التقييم.",
+    "example": "قدّر التقرير إنتاج الكسبة مع ناتج زيت البذور.",
+    "path": "article-deir-oilseed-mill-project-and-cottonseed-products-1978.html",
+    "keywords": [
+      "بذور القطن",
+      "استخراج الزيت"
+    ],
+    "category": "الحرف ومسالك السلع"
+  },
+  {
+    "id": "african-red-slip-dura",
+    "term": "الفخّار الأفريقيّ ذو الطلاء الأحمر",
+    "display": "الفخّار الأفريقيّ ذو الطلاء الأحمر",
+    "definition": "تصنيف لأوانٍ فخاريّة مغطّاة بطبقة حمراء وصُنعت في شمال أفريقيا بحسب كتالوغ لقى دورا.",
+    "example": "ترد قطعتان من الشكلين ٤٩ و٤٥ في كتالوغ المعرض.",
+    "path": "article-dura-african-red-slip-dishes-and-western-exchange.html",
+    "keywords": [
+      "ARS",
+      "هايز",
+      "أواني دورا"
+    ],
+    "category": "الحرف ومسالك السلع"
   }
 ]

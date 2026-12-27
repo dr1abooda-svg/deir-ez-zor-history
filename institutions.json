@@ -1989,5 +1989,94 @@
     "docs": [
       "fao-marrat-water-user-and-deir-vegetable-markets-2020"
     ]
+  },
+  {
+    "id": "deir-chamber-of-commerce-and-industry-archive",
+    "title": "غرفة تجارة وصناعة دير الزور",
+    "type": "غرفة تجاريّة وصناعيّة",
+    "summary": "تؤرّخ بطاقاتها تعيين مقرّها، وتسمية أعضائها، وتشكيل مجلسها في ولايات مختلفة.",
+    "places": [
+      "deir-chamber-archive-place"
+    ],
+    "articles": [
+      "deir-chamber-territorial-remit-euphrates-jazira-decree-3187",
+      "deir-chamber-commerce-eighteen-appointments-decree-1935",
+      "deir-chamber-elected-and-appointed-board-seats-1996"
+    ],
+    "people": [],
+    "events": [
+      "deir-trade-chamber-remit-decree-1934",
+      "deir-chamber-members-appointed-1935-02-06",
+      "deir-chamber-board-confirmation-1996-12-01"
+    ],
+    "docs": [
+      "aco-deir-chamber-territorial-remit-decree-3187-1934",
+      "syrmh-deir-chamber-appointments-decree-3487-1935",
+      "syrmh-deir-chamber-elections-confirmation-3173-1996"
+    ]
+  },
+  {
+    "id": "deir-customs-mandate-office-1921",
+    "title": "مكتب جمارك دير الزور",
+    "type": "مكتب جمارك تاريخيّ",
+    "summary": "يفهرس قرار 1921 انتقال مرجعيّة المكتب إلى إدارة حلب ضمن تنظيم الجمارك.",
+    "places": [
+      "deir-customs-mandate-office-place"
+    ],
+    "articles": [
+      "deir-customs-office-and-aleppo-beirut-attachment-1921"
+    ],
+    "people": [],
+    "events": [
+      "deir-customs-attachment-decision-1921-09-06"
+    ],
+    "docs": [
+      "eljaride-deir-customs-aleppo-attachment-1921"
+    ]
+  },
+  {
+    "id": "deir-cotton-ginning-and-receiving-establishment",
+    "title": "محلج دير الزور",
+    "type": "منشأة صناعيّة وتجاريّة",
+    "summary": "تتبّع البطاقة مشروعات السعة وتقارير استلام القطن وتحويله إلى محالج أخرى.",
+    "places": [
+      "deir-cotton-gin-archive-place"
+    ],
+    "articles": [
+      "deir-cotton-gin-and-spinning-company-in-retrospective-industry-list",
+      "deir-cotton-gin-deliveries-and-private-buyers-november-2025",
+      "deir-cotton-receipts-and-central-region-ginning-2020",
+      "deir-cotton-invoice-workflow-and-hama-aleppo-shipments-2023",
+      "deir-cotton-ginning-capacity-and-aleppo-raw-cotton-route-1978"
+    ],
+    "people": [],
+    "events": [
+      "deir-cotton-ginning-capacity-appraisal-1978-11-02",
+      "deir-cotton-central-region-supply-report-2020-01-26"
+    ],
+    "docs": [
+      "syrmh-mousa-deir-factories-and-crafts-1993-p262",
+      "alhurriyah-deir-cotton-gin-and-trader-sales-nov2025",
+      "thawra-deir-cotton-receipts-central-ginneries-jan2020",
+      "almashhad-deir-cotton-weighing-invoices-and-hama-aleppo-2023",
+      "ibrd-deir-cotton-ginning-and-aleppo-routes-1978"
+    ]
+  },
+  {
+    "id": "deir-euphrates-yarn-company-retrospective",
+    "title": "شركة الفرات للغزل",
+    "type": "شركة صناعيّة",
+    "summary": "ترد الشركة في قائمة المنشآت الصناعيّة التي أحال إليها كتاب علي حسن موسى.",
+    "places": [
+      "deir"
+    ],
+    "articles": [
+      "deir-cotton-gin-and-spinning-company-in-retrospective-industry-list"
+    ],
+    "people": [],
+    "events": [],
+    "docs": [
+      "syrmh-mousa-deir-factories-and-crafts-1993-p262"
+    ]
   }
 ]

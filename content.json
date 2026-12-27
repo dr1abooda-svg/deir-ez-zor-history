@@ -1,5 +1,5 @@
 {
-  "version": "33.0.0",
+  "version": "34.0.0",
   "periods": [
     {
       "id": "ancient",
@@ -9449,6 +9449,281 @@
       "url": "https://npasyria.com/161864/",
       "note": "تسمّي الشهادة القرية والموسم، وتصف توزيع الماء بين القرى والأراضي بالدور في زمن نقصه.",
       "workTitle": "عوامل عدّة تؤثّر على المحصول: مزارعو القطن في الرقّة يتوقّعون الخسارة"
+    },
+    {
+      "id": "isaw-dura-african-red-slip-pieces-2011",
+      "title": "قطعتا آنية بطبقة حمراء من شمال أفريقيا في دورا",
+      "by": "سيباستيان هيث، معهد دراسة العالم القديم بجامعة نيويورك",
+      "year": "2011",
+      "type": "كتالوغ معرض ودراسة لُقى",
+      "locator": "الشكلان 3–1 و3–2، صفحة PDF السادسة",
+      "url": "https://isaw.nyu.edu/exhibitions/edge-of-empires/trading-at-the-edge-pottery-coins-and-household-objects-at-dura-europos/at_download/file#page=6",
+      "note": "يعيّن كتالوغ المعرض قطعتين أثريّتين ويقترح طريقاً محتملاً لمرور هذه البضائع إلى الفرات.",
+      "workTitle": "Trading at the Edge: Pottery, Coins, and Household Objects at Dura-Europos"
+    },
+    {
+      "id": "cleveland-dura-wool-tapestry-1938-405",
+      "title": "قيد نسيج من صوف دورا أوروبوس في متحف كليفلاند",
+      "by": "متحف كليفلاند للفنون",
+      "year": "القرن الثالث الميلاديّ، قيد الاقتناء 1938",
+      "type": "بطاقة متحف",
+      "locator": "بطاقة 1938.405، المادّة وتقنيّة النسيج ومسار الحفظ",
+      "url": "https://www.clevelandart.org/art/1938.405",
+      "note": "تعيّن البطاقة موضع القطعة وأبعاد الجزء الصوفيّ وتقنيّته وانتقاله من ييل إلى كليفلاند.",
+      "workTitle": "Wool Fragment"
+    },
+    {
+      "id": "oxford-chre-dura-fifth-hoard-9792",
+      "title": "الدفين الخامس من فضّة دورا أوروبوس",
+      "by": "جامعة أكسفورد ومتحف أشموليان، مشروع دفائن نقود الإمبراطوريّة الرومانيّة",
+      "year": "اكتشاف 15 تشرين الثاني 1930؛ قيد مفهرس",
+      "type": "سجلّ تنقيب ونقود",
+      "locator": "قيد 9792، الخلاصة والسياق الأثريّ ووعاء النقود",
+      "url": "https://chre.ashmus.ox.ac.uk/hoard/9792",
+      "note": "يفهرس 29 قطعة فضيّة من تجمّع واحد ويبيّن موضع العثور وأثر الوعاء القماشيّ.",
+      "workTitle": "Dura Europos 5"
+    },
+    {
+      "id": "aco-deir-chamber-territorial-remit-decree-3187-1934",
+      "title": "دير الزور مقرّ غرفة التجارة واختصاصها في مرسوم 3187",
+      "by": "مجموعة تشريعيّة سوريّة، نسخة المكتبة العربيّة على الإنترنت",
+      "year": "1934",
+      "type": "قيد مرسوم في مجموعة تشريعيّة مصوّرة",
+      "locator": "ص 54 المطبوعة، عقب المادة 42 من نظام الغرف، إحالة النشرة الرسمية ص 346",
+      "url": "https://mc.dlib.nyu.edu/files/books/aub_aco003977/aub_aco003977_hi.pdf#page=54",
+      "note": "يذكر قيد المرسوم اسم المقرّ دير الزور ويعيّن مجال الغرفة في الفرات والجزيرة. يحتاج يوم صدور المرسوم إلى مقابلة أصل النشرة.",
+      "workTitle": "إحداث الغرف التجارية، المرسوم 3187"
+    },
+    {
+      "id": "enab-deir-truffle-stalls-and-market-types-spring-2024",
+      "title": "عرض الكمأة في بسطات دير الزور في ربيع 2024",
+      "by": "عنب بلدي",
+      "year": "1 نيسان 2024؛ صور السوق في 24 شباط",
+      "type": "تقرير وصور سوق مؤرّخة",
+      "locator": "صور البسطات وفقرة تصنيف النوع والحجم بحسب بائع",
+      "url": "https://www.enabbaladi.net/693844/%D8%B1%D8%BA%D9%85-%D9%85%D8%AE%D8%A7%D8%B7%D8%B1-%D8%AC%D9%85%D8%B9%D9%87%D8%A7-%D8%A7%D9%84%D9%83%D9%85%D8%A3%D8%A9-%D8%AD%D8%A7%D8%B6%D8%B1%D8%A9-%D9%81%D9%8A-%D8%A3%D8%B3%D9%88%D8%A7%D9%82/",
+      "note": "يجمع التقرير بين تاريخ تصوير العرض في المدينة وقراءة تاجر لاختلاف قيمة الأصناف والأحجام.",
+      "workTitle": "رغم مخاطر جمعها.. الكمأة حاضرة في أسواق دير الزور"
+    },
+    {
+      "id": "syrmh-mousa-deir-factories-and-crafts-1993-p262",
+      "title": "قائمة منشآت الصناعة في دير الزور عن كتاب علي حسن موسى",
+      "by": "التاريخ السوريّ المعاصر، بالإحالة إلى علي حسن موسى",
+      "year": "14 تشرين الأول 2022؛ أصل الإحالة 1993",
+      "type": "خلاصة تاريخيّة بإحالة إلى كتاب محلّيّ",
+      "locator": "القائمة الأخيرة، علي حسن موسى، محافظة دير الزور، وزارة الثقافة، ص 262",
+      "url": "https://syrmh.com/2022/10/14/%D8%A7%D9%84%D8%B5%D9%86%D8%A7%D8%B9%D8%A9-%D9%81%D9%8A-%D9%85%D8%AD%D8%A7%D9%81%D8%B8%D8%A9-%D8%AF%D9%8A%D8%B1-%D8%A7%D9%84%D8%B2%D9%88%D8%B1/",
+      "note": "يذكر النص محلج القطن وشركة الفرات للغزل ومنشآت أخرى في عرض للصناعة، ويحدد صفحة الكتاب الذي يستند إليه.",
+      "workTitle": "الصناعة في محافظة دير الزور"
+    },
+    {
+      "id": "syrmh-deir-chamber-appointments-decree-3487-1935",
+      "title": "مرسوم تعيين أعضاء الغرفة التجاريّة في دير الزور",
+      "by": "الجريدة الرسميّة السوريّة، نقل التاريخ السوريّ المعاصر",
+      "year": "6 شباط 1935، نشر في 15 شباط",
+      "type": "مرسوم منشور، نسخة نصيّة",
+      "locator": "المرسوم 3487، المادة الأولى، بند دير الزور؛ الجريدة الرسميّة، العدد 3",
+      "url": "https://syrmh.com/2017/09/05/%D9%85%D8%B1%D8%B3%D9%88%D9%85-%D8%AA%D8%B9%D9%8A%D9%8A%D9%86-%D8%A3%D8%B9%D8%B6%D8%A7%D8%A1-%D8%A7%D9%84%D8%BA%D8%B1%D9%81-%D8%A7%D9%84%D8%AA%D8%AC%D8%A7%D8%B1%D9%8A%D8%A9-%D9%81%D9%8A-%D8%B3%D9%88/",
+      "note": "يسرد نصّ المرسوم الأعضاء المعينين في الغرف التجاريّة ويجمع أسماء غرفة دير الزور تحت عنوانها.",
+      "workTitle": "مرسوم تعيين أعضاء الغرف التجارية في الجمهورية السورية"
+    },
+    {
+      "id": "alhurriyah-deir-cotton-gin-and-trader-sales-nov2025",
+      "title": "توريد القطن لمحلج دير الزور والبيع للتجّار في تشرين الثاني 2025",
+      "by": "عثمان الخلف، صحيفة الحرّيّة",
+      "year": "19 تشرين الثاني 2025",
+      "type": "تقرير يتضمّن تصريحات مزارعين ومديريّة الزراعة",
+      "locator": "قسم المتوقع توريده لمحلج دير الزور، وحديث المزارعين",
+      "url": "https://alhurriyah.sy/%D9%82%D8%B7%D8%A7%D9%81-%D8%A7%D9%84%D9%82%D8%B7%D9%86-%D9%85%D8%B3%D8%AA%D9%85%D8%B1/",
+      "note": "يميز التقرير بين تقدير المحصول والفترة التي يغطيها التوريد للمحلج، ويصف أسباب اللجوء إلى مشترين آخرين.",
+      "workTitle": "تأخر صدور تسعيرته يدفع الفلاحين لبيعه للتجار.. قطاف القطن مستمر بدير الزور والمورَّد منه 2554 طناً"
+    },
+    {
+      "id": "furat-tabni-weekly-livestock-market-dec2026",
+      "title": "السوق الأسبوعيّة للمواشي في التبنّي",
+      "by": "صحيفة الفرات",
+      "year": "5 كانون الأول 2026",
+      "type": "خبر محلّي مؤرّخ",
+      "locator": "المتن عن الافتتاح ويوم العرض ونطاق استقبال المربّين",
+      "url": "https://furat.alwehda.gov.sy/?p=211494",
+      "note": "يثبّت تاريخ نشر خبر افتتاح سوق المواشي، وموعد العرض الأسبوعيّ، ومن وصفهم التقرير بزوّار السوق.",
+      "workTitle": "افتتاح سوق جديد للمواشي في مدينة التبني بريف دير الزور الغربي"
+    },
+    {
+      "id": "northpress-jadid-baggara-carpentry-apprenticeship-2026",
+      "title": "شهادة نجّار من جديد بقارة عن تعلّم صناعة الأثاث ونقلها",
+      "by": "وكالة نورث برس",
+      "year": "2 تشرين الثاني 2026",
+      "type": "مقابلة مهنيّة مصحوبة بصور",
+      "locator": "الفقرات عن الأسرة والطبقة والسفر وتطوير العمل",
+      "url": "https://npasyria.com/248401/",
+      "note": "يصف الحرفيّ تعلّم المهنة من والده وخبرات صُقلت خارج القرية ثم أثّرت في تجهيز الورشة المحليّة.",
+      "workTitle": "من الأب إلى الأبناء.. نجار من دير الزور يحافظ على حرفة العائلة رغم تحديات سنين الحرب"
+    },
+    {
+      "id": "eljaride-deir-customs-aleppo-attachment-1921",
+      "title": "قيد قرار إلحاق مكتب جمارك دير الزور بإدارة حلب",
+      "by": "فهرس الجريدة الرسميّة اللبنانيّة، مبادرة غربال",
+      "year": "6 أيلول 1921",
+      "type": "قيد وثيقة تاريخيّة مع ملخّص",
+      "locator": "القرار 1017، حقل تاريخ النص وموجز ما يتضمنه",
+      "url": "https://eljaride.org/en/law/184658/",
+      "note": "يعيّن رقم القرار وتاريخه وتاريخ بدء الارتباط، ويصف تدرّج المراسلات من الدير إلى حلب وبيروت.",
+      "workTitle": "Attachment of the Customs Office in Deir ez-Zor to the Customs District of Syria and Lebanon"
+    },
+    {
+      "id": "syrmh-deir-chamber-elections-confirmation-3173-1996",
+      "title": "قرار 3173 بشأن مجلس إدارة غرفة تجارة وصناعة دير الزور",
+      "by": "وزارة التموين والتجارة الداخليّة؛ تلخيص التاريخ السوريّ المعاصر",
+      "year": "1 كانون الأول 1996",
+      "type": "قرار وزاريّ، قراءة من الجريدة الرسميّة",
+      "locator": "الجريدة الرسميّة، العدد 50، الجزء الأوّل، ص 1630؛ البنود 1–4 في القراءة",
+      "url": "https://syrmh.com/2025/11/04/%D9%82%D8%B1%D8%A7%D8%B1-%D8%A7%D9%84%D9%85%D8%B5%D8%A7%D8%AF%D9%82%D8%A9-%D8%B9%D9%84%D9%89-%D8%A7%D9%86%D8%AA%D8%AE%D8%A7%D8%A8-%D8%A3%D8%B9%D8%B6%D8%A7%D8%A1-%D9%81%D9%8A-%D9%85%D8%AC%D9%84%D8%B3/",
+      "note": "يفصل القرار بين تسعة مصدّق على انتخابهم وأربعة معيّنين، ويحدّد بدء الولاية وانتخاب المكتب.",
+      "workTitle": "قرار المصادقة على انتخاب أعضاء في مجلس إدارة غرفة تجارة وصناعة دير الزور عام 1996م"
+    },
+    {
+      "id": "thawra-deir-cotton-receipts-central-ginneries-jan2020",
+      "title": "استلام أقطان دير الزور وشحنها إلى محالج المنطقة الوسطى",
+      "by": "صحيفة الثورة، عن مدير المحلج",
+      "year": "26 كانون الثاني 2020، ويظهر تاريخ عدد 27 كانون الثاني",
+      "type": "خبر مؤرّخ من أرشيف صحفيّ",
+      "locator": "فقرة الكميّات المستلمة والشحن وفقرة توقّع البذار",
+      "url": "https://archive.thawra.sy/?p=191323",
+      "note": "يحصي التوريد حتى موعد التغطية، ويورد وجهة الحلج ووزن كميّة القطن الزراعي المخصّصة لاستخراج البذار.",
+      "workTitle": "6405 أطنان كميات الأقطان المستلمة بدير الزور"
+    },
+    {
+      "id": "hmsobook-deir-palmyra-caravan-itinerary-1920",
+      "title": "دير الزور وتدمر في دليل طريق القوافل نحو بغداد",
+      "by": "وزارة الخارجيّة البريطانيّة، سلسلة أدلّة مؤتمر السلام",
+      "year": "1920",
+      "type": "دليل جغرافيّ تاريخيّ، تفريغ طبعة 1920",
+      "locator": "الدليل 60، الفصل الرابع، المواصلات وطرق القوافل، المسار الثالث",
+      "url": "https://en.wikisource.org/wiki/Syria_and_Palestine/Chapter_4",
+      "note": "يصف طريق دمشق–تدمر–دير الزور ويضع إلى جانبه خط حلب–مسكنة وما يتّصل به من نقل نهري.",
+      "workTitle": "Syria and Palestine"
+    },
+    {
+      "id": "sana-deir-wheat-silos-capacity-preseason-april-2026",
+      "title": "تجهيز صوامع ومراكز قمح دير الزور قبل موسم 2026",
+      "by": "الوكالة العربيّة السوريّة للأنباء",
+      "year": "30 نيسان 2026",
+      "type": "خبر عن استلام الحبوب والاستعداد للموسم",
+      "locator": "فقرة أسماء المراكز وسعة الصوامع البيتونيّة",
+      "url": "https://sana.sy/locals/2464174/",
+      "note": "يسمّي مراكز الاستلام وأعمال الصيانة وينسب سعة نحو مئة ألف طن للصوامع البيتونيّة.",
+      "workTitle": "السورية للحبوب تواصل تجهيز صوامع دير الزور لاستقبال القمح ورفع الطاقة التخزينية"
+    },
+    {
+      "id": "jinha-deir-ghee-aqqa-vessel-chain-june2023",
+      "title": "أواني إعداد السمن وحفظه في ريف دير الزور",
+      "by": "كوثر الجاسم، وكالة أنباء المرأة",
+      "year": "19 حزيران 2023",
+      "type": "مقابلة توثيق حرفيّ",
+      "locator": "شهادة سودة العلي عن الشجوة والمزبد والعكّة",
+      "url": "https://jinhaagency.com/ar/althqaft-w-alfn/alkt-snat-tqlydyt-la-tzal-nsa-dyr-alzwr-thafzn-lyha-37505",
+      "note": "تعرض المقابلة ثلاث تسميات لأوعية جلديّة بحسب المرحلة وتصف دباغة وعاء الحفظ.",
+      "workTitle": "العكة... صناعة تقليدية لا تزال نساء دير الزور تحافظن عليها"
+    },
+    {
+      "id": "unfpa-deir-decoration-handmade-event-workshop-2025",
+      "title": "صناعة زينة المناسبات في دير الزور في شهادة منشورة سنة 2025",
+      "by": "صندوق الأمم المتحدة للسكّان",
+      "year": "28 أيلول 2025",
+      "type": "شهادة منشورة وصور مرافقة",
+      "locator": "فقرات المواد التي استُعملت وأثر التدريب وموسم الطلب",
+      "url": "https://syria.unfpa.org/en/news/halas-journey-turning-creativity-thriving-business-deir-ezzor",
+      "note": "تصف الشهادة كيف تطوّرت صناعة الزينة اليدوية إلى خدمة للمناسبات، وتربط جانباً من الطلب بموسم التخرّج.",
+      "workTitle": "Hala’s Journey: Turning Creativity into a Thriving Business in Deir-Ezzor"
+    },
+    {
+      "id": "almashhad-deir-cotton-weighing-invoices-and-hama-aleppo-2023",
+      "title": "وزن القطن وفواتيره وشحنه من دير الزور إلى حماة وحلب",
+      "by": "مالك الجاسم، المشهد أونلاين",
+      "year": "3 كانون الأول 2023",
+      "type": "خبر محلّي عن دورة تسويق القطن",
+      "locator": "المتن عن الاستلام والوزن والفواتير ووجهة الشحن",
+      "url": "https://almashhadonline.net/article/656c3b4285726",
+      "note": "يصف تسلّم دفعة من القطن ووزنها وإحالة فواتيرها إلى المصرف، ويسمّي محافظات المعالجة.",
+      "workTitle": "اكثر من 12500 طن كمية الأقطان المسوقة بمحافظة دير الزور"
+    },
+    {
+      "id": "mptf-shmaitieh-and-deir-wholesale-market-baseline-and-plan-2025",
+      "title": "سوقا الجملة في الشميطيّة ودير الزور في خطة أمميّة",
+      "by": "صندوق الأمم المتحدة الاستئمانيّ المتعدّد الشركاء، خطة البرنامج المشترك",
+      "year": "2025، تاريخ إتاحة الملحق",
+      "type": "ملحق خطّة عمل",
+      "locator": "البند السادس عن سوق الجملة، صفحة PDF العشرون",
+      "url": "https://mptf.undp.org/sites/default/files/documents/2025-05/all_annexes_0.pdf#page=20",
+      "note": "يفصل بين تجهيز سوق الخضر في الشميطيّة وتنظيف موقع سوق المدينة، ويبيّن الخطوة التالية المقرّرة لكلّ موقع.",
+      "workTitle": "Urban–Rural Livelihoods Sustainability Work Plan"
+    },
+    {
+      "id": "welat-qamishli-deiri-kallash-apprenticeship-2024",
+      "title": "شهادة صانع الكلاش الديري في القامشلي",
+      "by": "ولات تي في",
+      "year": "25 تشرين الثاني 2024",
+      "type": "مقابلة حرفيّة وتصوير عمل الورشة",
+      "locator": "الفقرات عن عمل المتدرّب داخل الدكّان وأخذ المقاسات",
+      "url": "https://www.welattv.net/ar/node/7396",
+      "note": "يصف الصانع انتقال مهارة الكلاش من حرفيّي الدير إلى عامل في القامشلي وسبب استمرار التفصيل بحسب مقاس الزبون.",
+      "workTitle": "قامشلو.. «الكلاش الديري» حرفة يدوية عمرها 70 عاماً على وشك الزوال"
+    },
+    {
+      "id": "sana-deir-public-bakeries-two-first-stage-march-2026",
+      "title": "مرحلة تأهيل الأفران العامّة في مدينة دير الزور",
+      "by": "الوكالة العربيّة السوريّة للأنباء",
+      "year": "29 آذار 2026",
+      "type": "خبر رسميّ يتضمن تصريح مدير الأفران",
+      "locator": "الفقرات عن بدء تأهيل فرنين ومقصد تأهيل أربعة وخطوط الخبز",
+      "url": "https://sana.sy/en/syria/2306372/",
+      "note": "يربط بين بداية العمل في فرنين وخطة أوسع لأربعة، ويحدّد اختلاف الأعمال بين الفرن الآليّ وفرن الجورة.",
+      "workTitle": "UNDP supports rehabilitation of bakeries in Deir Ezzor"
+    },
+    {
+      "id": "ibrd-deir-cotton-ginning-and-aleppo-routes-1978",
+      "title": "طاقة الحلج ومسالك القطن الخام بين شرق سورية وحلب",
+      "by": "البنك الدوليّ",
+      "year": "2 تشرين الثاني 1978",
+      "type": "تقرير تقييم مشروع",
+      "locator": "التقرير 2139-SYR، الفقرة 2.07، صفحتا PDF 12 و13",
+      "url": "https://documents1.worldbank.org/curated/en/535971468132267160/pdf/multi-page.pdf#page=12",
+      "note": "يجمع التقرير بين طاقة الحلج القائم في دير الزور ومسالك القطن الخام إلى حلب وخطط التوسعة.",
+      "workTitle": "Staff Appraisal Report of the Oilseed Processing Project, Syrian Arab Republic"
+    },
+    {
+      "id": "ibrd-deir-oilseed-processing-and-product-flow-1978",
+      "title": "صلة محلج دير الزور بمعمل البذور الزيتيّة المقترح",
+      "by": "البنك الدوليّ",
+      "year": "2 تشرين الثاني 1978",
+      "type": "تقرير تقييم مشروع",
+      "locator": "التقرير 2139-SYR، الفقرات 3.05 و3.07–3.08، صفحتا PDF 22 و23",
+      "url": "https://documents1.worldbank.org/curated/en/535971468132267160/pdf/multi-page.pdf#page=23",
+      "note": "يتتبّع التقرير انتقال بذور القطن من المحلج إلى المعمل والتمييز بين مدخلات المعمل ومخرجاته.",
+      "workTitle": "Staff Appraisal Report of the Oilseed Processing Project, Syrian Arab Republic"
+    },
+    {
+      "id": "kassioun-deir-artisans-employment-estimate-may2018",
+      "title": "تقدير الحرفيّين والعمّال والمعالين في تقرير قاسيون",
+      "by": "زهير مشعان، قاسيون",
+      "year": "6 أيار 2018",
+      "type": "تقرير صحفيّ",
+      "locator": "بند تقدير حجم الحرف والعمّال والإعالة",
+      "url": "https://kassioun.org/unions-and-workers/item/59300%3A33137",
+      "note": "يورد التقرير رقماً تقريبياً للحرفيين ويشتقّ منه تقديراً للعمّال والمعالين بافتراضات مذكورة في المتن.",
+      "workTitle": "حرفيو دير الزور كحال مدينتهم!"
+    },
+    {
+      "id": "ibrd-deir-oilseed-project-performance-audit-1982",
+      "title": "تقرير مراجعة مشروع معمل البذور الزيتيّة ومآل اتفاقه",
+      "by": "قسم تقييم العمليات في البنك الدوليّ",
+      "year": "21 حزيران 1982",
+      "type": "تقرير مراجعة مشروع محفوظ",
+      "locator": "التقرير 3990، ملخص الصفحة الخامسة، وتقرير الإنجاز، الفقرتان 1.01 و4.01",
+      "url": "https://documents1.worldbank.org/curated/en/498841468914367949/pdf/multi0page.pdf#page=18",
+      "note": "يؤرّخ التوقيع وعدم نفاذ الاتفاق وإلغاءه، ويعرض ما جرى في التهيئة لموقع المعمل في دير الزور.",
+      "workTitle": "Project Performance Audit Report: Syrian Arab Republic – Oilseed Processing Project (Loan 1631-SYR)"
     }
   ],
   "questions": [
@@ -17768,6 +18043,469 @@
         "khatuniya-raqqa-cotton-fields-place"
       ],
       "period": "recent",
+      "status": "مفتوح"
+    },
+    {
+      "id": "dura-african-red-slip-dishes-and-western-exchange-next",
+      "title": "أيّ مسار يفسّر وصول أواني شمال أفريقيا؟",
+      "summary": "يدلّ فهرس قطعتين من أطباق المائدة على وصول نتاج ورش شمال أفريقيا إلى دورا، ويعرض الطريق الغربيّ بصفة ترجيح.",
+      "next": "مقابلة رقمَي القطعتين بسجلات ييل وبتوزيع أشكال مماثلة بين الساحل والفرات.",
+      "refs": [
+        "isaw-dura-african-red-slip-pieces-2011"
+      ],
+      "works": [
+        "dura-african-red-slip-dishes-and-western-exchange"
+      ],
+      "places": [
+        "dura-europos"
+      ],
+      "period": "ancient",
+      "status": "مفتوح"
+    },
+    {
+      "id": "dura-wool-tapestry-1938-405-and-collection-provenance-next",
+      "title": "وظيفة قطعة الصوف وموضع العثور",
+      "summary": "يحفظ قيد المتحف وصف جزء صغير من نسيج الصوف وتقنيّته، ويسمح بفصل تاريخ القطعة الأثريّ من تاريخ حيازتها المتحفيّة.",
+      "next": "الرجوع إلى أرشيف حفريات دورا لتعيين رقم القطاع والموضع ومقارنة نسيج القطعة بشظايا مرافقة.",
+      "refs": [
+        "cleveland-dura-wool-tapestry-1938-405"
+      ],
+      "works": [
+        "dura-wool-tapestry-1938-405-and-collection-provenance"
+      ],
+      "places": [
+        "dura-europos"
+      ],
+      "period": "ancient",
+      "status": "مفتوح"
+    },
+    {
+      "id": "dura-fifth-silver-hoard-coin-groups-and-cloth-container-next",
+      "title": "ماذا يؤرّخ نقد فاليريان في الدفين الخامس؟",
+      "summary": "يكشف دفين الشارع الغربيّ لتجمّع سكنيّ في دورا اجتماع نقود من فئات وعصور مختلفة، ويحفظ أثراً مادياً لكيس حملها.",
+      "next": "مقابلة بطاقة الدفين برسوم تقرير نيول وبتعليق بلنغر، وفصل أحدث ضربة نقد من تاريخ تجمّع القطع.",
+      "refs": [
+        "oxford-chre-dura-fifth-hoard-9792"
+      ],
+      "works": [
+        "dura-fifth-silver-hoard-coin-groups-and-cloth-container"
+      ],
+      "places": [
+        "dura-europos",
+        "salihya-dura",
+        "dura-fifth-hoard-street-place"
+      ],
+      "period": "ancient",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-chamber-territorial-remit-euphrates-jazira-decree-3187-next",
+      "title": "يوم صدور المرسوم 3187",
+      "summary": "يميّز القيد بين مقرّ الغرفة ونطاق اختصاصها الواسع، ويكشف اختلاف قراءة تاريخ المرسوم المحال إليه في قائمة التعيين اللاحقة.",
+      "next": "مقابلة صورة النشرة الرسمية ص 346 بقيد الإحداث وإحالة مرسوم التعيين رقم 3487 لتثبيت يوم الصدور.",
+      "refs": [
+        "aco-deir-chamber-territorial-remit-decree-3187-1934",
+        "syrmh-deir-chamber-appointments-decree-3487-1935"
+      ],
+      "works": [
+        "deir-chamber-territorial-remit-euphrates-jazira-decree-3187"
+      ],
+      "places": [
+        "deir",
+        "deir-chamber-archive-place"
+      ],
+      "period": "modern",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-truffle-stalls-and-price-grading-spring-2024-next",
+      "title": "دورة عرض الكمأة في سوق الدير",
+      "summary": "تربط صور السوق زمناً موثّقاً لعرض الكمأة بشهادة بائع عن التفاوت بحسب النوع والحجم في ربيع 2024.",
+      "next": "مقابلة تاريخ الصور بشهادات الباعة وكشف أوزان يعيّن الصنف ونطاق البيع في كلّ يوم.",
+      "refs": [
+        "enab-deir-truffle-stalls-and-market-types-spring-2024"
+      ],
+      "works": [
+        "deir-truffle-stalls-and-price-grading-spring-2024"
+      ],
+      "places": [
+        "deir",
+        "mayadin",
+        "abu-kamal"
+      ],
+      "period": "recent",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-cotton-gin-and-spinning-company-in-retrospective-industry-list-next",
+      "title": "تأريخ محلج دير الزور في قوائم الصناعة",
+      "summary": "توضح المقابلة بين عرض علي حسن موسى وتقرير 1978 كيف يُبحث تاريخ منشآت القطن ويميز الحلج من الغزل ومن معالجة البذور.",
+      "next": "مقابلة قائمة ص 262 بقرار توسعة المحلج وسجلات استلام الغزل والمحلج في الثمانينيّات.",
+      "refs": [
+        "syrmh-mousa-deir-factories-and-crafts-1993-p262",
+        "ibrd-deir-cotton-ginning-and-aleppo-routes-1978"
+      ],
+      "works": [
+        "deir-cotton-gin-and-spinning-company-in-retrospective-industry-list"
+      ],
+      "places": [
+        "deir",
+        "deir-cotton-gin-archive-place"
+      ],
+      "period": "modern",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-chamber-commerce-eighteen-appointments-decree-1935-next",
+      "title": "غرفة 1935 ومهن أعضاء قائمتها",
+      "summary": "يقرأ البحث قائمة الأعضاء في المرسوم رقم 3487 ويُعيّن ما تثبته من صفة العضويّة، وما يلزم لمعرفة الحرفة ومكان الدكّان واتجاه التجارة.",
+      "next": "مطابقة أسماء قائمة التعيين بالإعلانات التجاريّة وسجلّ أول اجتماع، وتثبيت الحرفة والدكّان لكل عضو بشاهد مسمّى.",
+      "refs": [
+        "syrmh-deir-chamber-appointments-decree-3487-1935"
+      ],
+      "works": [
+        "deir-chamber-commerce-eighteen-appointments-decree-1935"
+      ],
+      "places": [
+        "deir",
+        "deir-chamber-archive-place"
+      ],
+      "period": "modern",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-cotton-gin-deliveries-and-private-buyers-november-2025-next",
+      "title": "إقفال سجلّ القطن لمحصول 2025",
+      "summary": "يوثّق التقرير كميّة التوريد حتى منتصف تشرين الثاني، ويشرح كيف ربط مزارعون اختيار المشتري بموعد قبض ثمن القطن وحاجة الموسم التالي.",
+      "next": "مقابلة كشف التوريد في 18 تشرين الثاني بسجلّ إقفال المحلج وأوزان مشتريات التجّار خلال الموسم.",
+      "refs": [
+        "alhurriyah-deir-cotton-gin-and-trader-sales-nov2025"
+      ],
+      "works": [
+        "deir-cotton-gin-deliveries-and-private-buyers-november-2025"
+      ],
+      "places": [
+        "deir",
+        "deir-cotton-gin-archive-place"
+      ],
+      "period": "recent",
+      "status": "مفتوح"
+    },
+    {
+      "id": "tabni-wednesday-livestock-market-opening-december-2026-next",
+      "title": "أوّل دورة موثّقة لسوق التبنّي",
+      "summary": "تعيّن التغطية يوم السوق الأسبوعيّ والمجال الذي خُصّص للمربّين والتجّار القادمين من التبنّي وقراها المجاورة.",
+      "next": "تعيين أوّل أربعاء لعرض المواشي من سجلّ السوق، ومقابلة مدخلات قرى التبنّي بما عُرض أو بيع في ذلك اليوم.",
+      "refs": [
+        "furat-tabni-weekly-livestock-market-dec2026"
+      ],
+      "works": [
+        "tabni-wednesday-livestock-market-opening-december-2026"
+      ],
+      "places": [
+        "tabni-town",
+        "deir",
+        "tabni-weekly-livestock-market-place"
+      ],
+      "period": "recent",
+      "status": "مفتوح"
+    },
+    {
+      "id": "jadid-baggara-family-carpentry-and-tabqa-workshop-knowledge-2026-next",
+      "title": "من انتقال الورشة إلى انتقال الأثاث",
+      "summary": "تصف شهادة نجّار من جديد بقارة ما أخذه عن والده، وأثر رحلات التعلّم وتنقّل الأسرة في تنويع تجهيزات الورشة وأعمالها.",
+      "next": "مقابلة رواية التعلّم في الطبقة وجديد بقارة بسندات طلبيّات أثاث مؤرّخة، وتعيين وجهة التوريد.",
+      "refs": [
+        "northpress-jadid-baggara-carpentry-apprenticeship-2026"
+      ],
+      "works": [
+        "jadid-baggara-family-carpentry-and-tabqa-workshop-knowledge-2026"
+      ],
+      "places": [
+        "deir",
+        "tabqa-city",
+        "jadid-baggara-carpentry-place"
+      ],
+      "period": "recent",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-customs-office-and-aleppo-beirut-attachment-1921-next",
+      "title": "وثائق جمارك دير الزور بعد الإلحاق بحلب",
+      "summary": "يثبّت الفهرس القرار الذي ربط المكتب بإدارة حلب، ويسمح بمتابعة مسار مراسلات دير الزور في سلسلة الجمارك الجديدة.",
+      "next": "استعادة أصل القرار 1017 ومراجعة نماذج كتب مكتب الدير قبل بدء الإلحاق وبعده.",
+      "refs": [
+        "eljaride-deir-customs-aleppo-attachment-1921"
+      ],
+      "works": [
+        "deir-customs-office-and-aleppo-beirut-attachment-1921"
+      ],
+      "places": [
+        "deir",
+        "deir-customs-mandate-office-place",
+        "aleppo-city"
+      ],
+      "period": "modern",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-chamber-elected-and-appointed-board-seats-1996-next",
+      "title": "محضر انتخاب مكتب غرفة التجارة",
+      "summary": "يبيّن القرار طريقة تشكيل مجلس الغرفة وتاريخ مباشرة ولايته، ويعيّن أربع مؤسّسات مثّلها أعضاء بالتعيين.",
+      "next": "مقابلة قرار 3173 بمحضر انتخاب المكتب في الولاية 1997–2000 لتمييز المنتخبين والمُعيّنين ورئيس المكتب.",
+      "refs": [
+        "syrmh-deir-chamber-elections-confirmation-3173-1996"
+      ],
+      "works": [
+        "deir-chamber-elected-and-appointed-board-seats-1996"
+      ],
+      "places": [
+        "deir",
+        "deir-chamber-archive-place"
+      ],
+      "period": "modern",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-cotton-receipts-and-central-region-ginning-2020-next",
+      "title": "المحالج التي استقبلت قطناً من موسم 2019–2020",
+      "summary": "يُظهر قيد المحلج الفصل بين مكان وزن القطن ومكان حلجه، ويبيّن كيف تُعزل حصة من المحصول لتأمين بذار الموسم التالي.",
+      "next": "مراجعة إيصالات شحن القطن إلى المنطقة الوسطى ونتائج الحلج لتعيين حصة كلّ محلج وكميّة البذار الناتجة.",
+      "refs": [
+        "thawra-deir-cotton-receipts-central-ginneries-jan2020"
+      ],
+      "works": [
+        "deir-cotton-receipts-and-central-region-ginning-2020"
+      ],
+      "places": [
+        "deir",
+        "deir-cotton-gin-archive-place"
+      ],
+      "period": "recent",
+      "status": "مفتوح"
+    },
+    {
+      "id": "damascus-palmyra-deir-caravan-itinerary-1920-handbook-next",
+      "title": "تواتر حضور القافلة في دير الزور",
+      "summary": "يفصل الدليل بين الطريق البرّي المارّ بدير الزور ومسار البضائع الذي يصفه على الفرات عند مسكنة، ويعيّن مجال التواتر الذي ورد في النص.",
+      "next": "مقارنة تقدير دليل دمشق–بغداد بدفاتر وصول القوافل في الدير وبوصف البضائع المحمّلة على عوامات مسكنة.",
+      "refs": [
+        "hmsobook-deir-palmyra-caravan-itinerary-1920"
+      ],
+      "works": [
+        "damascus-palmyra-deir-caravan-itinerary-1920-handbook"
+      ],
+      "places": [
+        "deir",
+        "palmyra-town",
+        "damascus-city",
+        "aleppo-city",
+        "meskene"
+      ],
+      "period": "modern",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-wheat-silo-capacity-and-receiving-centres-april-2026-next",
+      "title": "وزن القمح وحيّزه داخل الصوامع",
+      "summary": "يسمّي خبر نيسان أماكن العمل قبل وصول المحصول، ويُميّز السعة الاسميّة للصوامع من كشف القمح الذي ورد إليها أثناء الموسم.",
+      "next": "مقارنة قوائم المراكز التي جُهّزت قبل الموسم بكشوف الوزن والتخزين والتحويل إلى المطحنة في موسم واحد.",
+      "refs": [
+        "sana-deir-wheat-silos-capacity-preseason-april-2026",
+        "sana-deir-grain-centres-june-11-2026"
+      ],
+      "works": [
+        "deir-wheat-silo-capacity-and-receiving-centres-april-2026"
+      ],
+      "places": [
+        "deir",
+        "mayadin",
+        "abu-kamal",
+        "deir-concrete-grain-silos-place"
+      ],
+      "period": "recent",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-ghee-vessels-shajwa-mizbad-aqqa-2023-next",
+      "title": "ألفاظ أوعية السمن بين القرى",
+      "summary": "تعيّن شهادة من ريف دير الزور ثلاث وظائف لأوعية الجلد بحسب ما يمرّ بها من اللبن إلى الزبدة ثم السمن.",
+      "next": "تسجيل أسماء الأوعية مع جسم الوعاء ومرحلة الاستعمال في شهادات مأذونة من قرى مختلفة.",
+      "refs": [
+        "jinha-deir-ghee-aqqa-vessel-chain-june2023"
+      ],
+      "works": [
+        "deir-ghee-vessels-shajwa-mizbad-aqqa-2023"
+      ],
+      "places": [
+        "deir"
+      ],
+      "period": "recent",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-event-decoration-handmade-materials-and-graduation-demand-2025-next",
+      "title": "الزينة في تقويم المواسم المحلّيّة",
+      "summary": "تُظهر شهادة صاحبة ورشة صغيرة كيف تحوّل صنع الهدايا اليدويّة إلى تجهيز مناسبات، وكيف أثّر موسم التخرّج في الطلب على عملها.",
+      "next": "مقابلة خبر موسم التخرّج بطلبيّات مؤرّخة حسب نوع الزينة والمادّة المستعملة ومكان التسليم.",
+      "refs": [
+        "unfpa-deir-decoration-handmade-event-workshop-2025"
+      ],
+      "works": [
+        "deir-event-decoration-handmade-materials-and-graduation-demand-2025"
+      ],
+      "places": [
+        "deir"
+      ],
+      "period": "recent",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-cotton-invoice-workflow-and-hama-aleppo-shipments-2023-next",
+      "title": "سجلات الفاتورة والشحن لكلّ دفعة من القطن",
+      "summary": "يتتبّع التقرير خطوات توريد القطن في كانون الأول 2023 من الوزن وإصدار الفاتورة إلى تحويل الحمولة إلى محافظتَي حماة وحلب.",
+      "next": "مقابلة وزن المحلج ودفتر الفواتير بسند الاستلام في حماة أو حلب وتاريخ الصرف عبر المصرف.",
+      "refs": [
+        "almashhad-deir-cotton-weighing-invoices-and-hama-aleppo-2023"
+      ],
+      "works": [
+        "deir-cotton-invoice-workflow-and-hama-aleppo-shipments-2023"
+      ],
+      "places": [
+        "deir",
+        "deir-cotton-gin-archive-place",
+        "aleppo-city"
+      ],
+      "period": "recent",
+      "status": "مفتوح"
+    },
+    {
+      "id": "shmaitieh-and-deir-wholesale-markets-different-rehabilitation-stages-next",
+      "title": "متى استؤنف التداول في السوقين؟",
+      "summary": "تميّز خطة أمميّة بين سوق زراعيّة ريفيّة جرى تجهيزها وموضع سوق المدينة الذي شملته إزالة الأنقاض، وتربط السوقين بتوريد السلع من الريف.",
+      "next": "مقابلة نهاية المرحلة الأولى ببيانات فتح السوقين للمنتجين والتجّار، وتعيين أوّل قيد بيع في كل موقع.",
+      "refs": [
+        "mptf-shmaitieh-and-deir-wholesale-market-baseline-and-plan-2025"
+      ],
+      "works": [
+        "shmaitieh-and-deir-wholesale-markets-different-rehabilitation-stages"
+      ],
+      "places": [
+        "deir",
+        "shumaytiyya-village",
+        "shmaitieh-wholesale-market-place",
+        "deir-city-wholesale-market-un-plan-place"
+      ],
+      "period": "recent",
+      "status": "مفتوح"
+    },
+    {
+      "id": "qamishli-deiri-kallash-workshop-transfer-and-size-requests-2024-next",
+      "title": "تثبيت تاريخ دكّان الكلاش بالقامشلي",
+      "summary": "تروي مقابلة في القامشلي انتقال خبرة تفصيل الكلاش من حرفيّين من دير الزور إلى عامل تعلّم عندهم. وتبيّن لماذا ظلّ بعض المشترين يقصدون الدكّان للتفصيل.",
+      "next": "البحث عن صورة دكّان مؤرّخة أو رخصة عمل مبكّرة، ومقابلتها بتاريخ التدرّب الذي حفظته المقابلة.",
+      "refs": [
+        "welat-qamishli-deiri-kallash-apprenticeship-2024"
+      ],
+      "works": [
+        "qamishli-deiri-kallash-workshop-transfer-and-size-requests-2024"
+      ],
+      "places": [
+        "deir",
+        "qamishli-city"
+      ],
+      "period": "recent",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-public-bakeries-joura-and-automatic-lines-rehabilitation-2026-next",
+      "title": "وقت بدء إنتاج خطوط الخبز",
+      "summary": "يوثّق الخبر بداية تأهيل فرنين عامّين، ويبيّن الفرق بين صيانة بناء فرن الجورة وإضافة خطوط إنتاج مخطّطة في الفرن الآليّ.",
+      "next": "مقابلة بداية تأهيل فرن الجورة والفرن الآليّ بكشوف استلام الأعمال وأول يوم بيع أو توزيع بعد التشغيل.",
+      "refs": [
+        "sana-deir-public-bakeries-two-first-stage-march-2026"
+      ],
+      "works": [
+        "deir-public-bakeries-joura-and-automatic-lines-rehabilitation-2026"
+      ],
+      "places": [
+        "deir",
+        "joura"
+      ],
+      "period": "recent",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-cotton-ginning-capacity-and-aleppo-raw-cotton-route-1978-next",
+      "title": "سجلات المحلج بعد اقتراح رفع السعة",
+      "summary": "يشرح تقرير تقييم معمل البذور الزيتيّة كيف أثّر توزّع المحالج في مسار القطن القادم من دير الزور والحسكة والرقة.",
+      "next": "مراجعة كشوف الاستلام والنقل في 1981 و1982 لمقارنة السعة المصمّمة بما دخل المحلج من كميات فعليّة.",
+      "refs": [
+        "ibrd-deir-cotton-ginning-and-aleppo-routes-1978"
+      ],
+      "works": [
+        "deir-cotton-ginning-capacity-and-aleppo-raw-cotton-route-1978"
+      ],
+      "places": [
+        "deir",
+        "raqqa",
+        "deir-cotton-gin-archive-place",
+        "aleppo-city"
+      ],
+      "period": "modern",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-oilseed-mill-project-and-cottonseed-products-1978-next",
+      "title": "مآل موقع المعمل المقترح بعد ملفّ التقييم",
+      "summary": "يُبيّن التقرير مسار البذور بعد الحلج، ويُميّز الكميّات المخطّطة للمعالجة من زيت النبات والعلف المتوقع إنتاجهما.",
+      "next": "ربط قرار الموقع وقيد آلة الحلج بوثائق بناء وتشغيل منفصلة لرصد ما صار إليه المشروع بعد خطة 1978.",
+      "refs": [
+        "ibrd-deir-oilseed-processing-and-product-flow-1978"
+      ],
+      "works": [
+        "deir-oilseed-mill-project-and-cottonseed-products-1978"
+      ],
+      "places": [
+        "deir",
+        "deir-historic-oilseed-project-place"
+      ],
+      "period": "modern",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-artisan-workshop-estimate-household-assumptions-2018-next",
+      "title": "عدد أصحاب الورش والعمّال في سجلّين منفصلين",
+      "summary": "يفحص البحث كيف انتقل تقرير قاسيون من تقدير عدد الحرفيين إلى تقدير العمال والأسر، ويثبت الافتراضات التي تحكم قراءة الأعداد.",
+      "next": "العثور على كشف الحرفيين الذي يمكن مقارنته بالخبر، وفصل صاحب الورشة من عماله وأفراد الأسرة العاملين.",
+      "refs": [
+        "kassioun-deir-artisans-employment-estimate-may2018"
+      ],
+      "works": [
+        "deir-artisan-workshop-estimate-household-assumptions-2018"
+      ],
+      "places": [
+        "deir"
+      ],
+      "period": "recent",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-oilseed-project-site-title-and-loan-cancellation-1981-next",
+      "title": "هل استُخدم موقع المعمل لاتفاق لاحق؟",
+      "summary": "يفصّل تقرير المراجعة ما جرى بين توقيع الاتفاق وعرض شروط التنفيذ وإلغاء القرض، ويحفظ رتبة الأخبار المتعلّقة بموقع معمل دير الزور.",
+      "next": "مراجعة محضر تخصيص موقع المصنع ومحاضر البناء والتجهيز بعد 1981 وفصلها من سجل إلغاء الاتفاق الأوّل.",
+      "refs": [
+        "ibrd-deir-oilseed-project-performance-audit-1982"
+      ],
+      "works": [
+        "deir-oilseed-project-site-title-and-loan-cancellation-1981"
+      ],
+      "places": [
+        "deir",
+        "deir-historic-oilseed-project-place"
+      ],
+      "period": "modern",
       "status": "مفتوح"
     }
   ],
@@ -54413,6 +55151,1260 @@
         "khatuniya-raqqa-cotton-fields-place"
       ],
       "question": "raqqa-khatuniya-cotton-water-turn-and-deir-east-intake-2023-next"
+    },
+    {
+      "id": "dura-african-red-slip-dishes-and-western-exchange",
+      "title": "قطع الفخّار الأفريقي ذي الطلاء الأحمر في دورا أوروبوس",
+      "summary": "يدلّ فهرس قطعتين من أطباق المائدة على وصول نتاج ورش شمال أفريقيا إلى دورا، ويعرض الطريق الغربيّ بصفة ترجيح.",
+      "scope": "دورا أوروبوس، القرن الثالث الميلاديّ؛ كتالوغ 2011",
+      "related": [
+        "dura-fifth-silver-hoard-coin-groups-and-cloth-container",
+        "dura-wool-tapestry-1938-405-and-collection-provenance"
+      ],
+      "sections": [
+        {
+          "id": "objects",
+          "title": "قطعتان من شكلين مختلفين",
+          "text": "يسمّي هيث قطعة الطبق ذات الرقم 1938.4971 من مجموعة ييل وينسبها إلى الشكل 49 في تصنيف هايز، ويقابلها بقطعة من الشكل 45. يصنّف الكتالوغ القطعتين ضمن الفخّار المطليّ ببطانة حمراء من إنتاج شمال أفريقيا، وقد عُثر عليهما في دورا.",
+          "grade": "original",
+          "refs": [
+            "isaw-dura-african-red-slip-pieces-2011"
+          ]
+        },
+        {
+          "id": "route",
+          "title": "طريق محتمل من أنطاكية",
+          "text": "يضع هيث انتقال الأواني من أنطاكية برّاً نحو الفرات بين الطرق المرجّحة. قرينة المنشأ تضع دورا ضمن مجال تداول هذا الفخّار، بينما يبقى المرور بمدينة بعينها عرضة للتحقيق من واقع اللقى المؤرّخة في المحطات الوسيطة.",
+          "grade": "single",
+          "refs": [
+            "isaw-dura-african-red-slip-pieces-2011"
+          ]
+        },
+        {
+          "id": "weight",
+          "title": "مدى تمثيل القطعتين لمائدة دورا",
+          "text": "يُستفاد من القطعتين في إثبات حضور الصنف. تقدير نصيبه من أواني المدينة يحتاج إلى عدّ اللقى المستوردة والمحلّيّة في طبقات متقاربة الزمن، وإلى توثيق الأجزاء التي خلّفتها الحفريات القديمة دون جرد عدديّ جامع.",
+          "grade": "unresolved",
+          "refs": [
+            "isaw-dura-african-red-slip-pieces-2011"
+          ]
+        }
+      ],
+      "axis": "archaeology",
+      "period": "ancient",
+      "topic": "الفخّار المستورد وآثار المبادلة في الفرات",
+      "focus": "تمييز منشأ التصنيع من طريق السلعة",
+      "batch": 15,
+      "edition": 34,
+      "places": [
+        "dura-europos"
+      ],
+      "question": "dura-african-red-slip-dishes-and-western-exchange-next"
+    },
+    {
+      "id": "dura-wool-tapestry-1938-405-and-collection-provenance",
+      "title": "قطعة صوف من دورا أوروبوس ومسارها إلى كليفلاند",
+      "summary": "يحفظ قيد المتحف وصف جزء صغير من نسيج الصوف وتقنيّته، ويسمح بفصل تاريخ القطعة الأثريّ من تاريخ حيازتها المتحفيّة.",
+      "scope": "دورا أوروبوس، القرن الثالث الميلاديّ؛ هبة متحفيّة مؤرّخة بسنة 1938",
+      "related": [
+        "dura-fifth-silver-hoard-coin-groups-and-cloth-container",
+        "dura-african-red-slip-dishes-and-western-exchange"
+      ],
+      "sections": [
+        {
+          "id": "textile",
+          "title": "وصف الجزء المنسوج",
+          "text": "يقيّد المتحف القطعة بالرقم 1938.405، ويصفها بالصوف المنسوج بتقنيّة اللحمة الزخرفيّة، ويعطي أبعادها التقريبيّة 7.7 في 2.6 سنتيمتر. حجم الجزء المحفوظ يضبط ما تقبل الصورة إسناده إلى شكل القطعة الأصليّة.",
+          "grade": "original",
+          "refs": [
+            "cleveland-dura-wool-tapestry-1938-405"
+          ]
+        },
+        {
+          "id": "custody",
+          "title": "مسار الحفظ المثبت",
+          "text": "تذكر بطاقة الاقتناء دورا أوروبوس في سلسلة الحيازة، وتثبت انتقال القطعة من جامعة ييل إلى متحف كليفلاند سنة 1938. يسند تاريخ الهبة احتفاظ المتحف بالقطعة، ويُقرأ تأريخ النسيج إلى القرن الثالث في حقل مختلف.",
+          "grade": "original",
+          "refs": [
+            "cleveland-dura-wool-tapestry-1938-405"
+          ]
+        },
+        {
+          "id": "workshop",
+          "title": "الورشة ووظيفة النسيج",
+          "text": "يبيّن وصف الكليفلاند نوع الخيط والتقنيّة. ويحتاج تعيين ورشة الصنع ووظيفة القطعة إلى سياق الحفر وتقرير الألياف أو مقارنة النسيج بأجزاء أخرى تحمل نفس البنية والزخرفة.",
+          "grade": "unresolved",
+          "refs": [
+            "cleveland-dura-wool-tapestry-1938-405"
+          ]
+        }
+      ],
+      "axis": "heritage",
+      "period": "ancient",
+      "topic": "نسيج الصوف وشواهد الحرفة",
+      "focus": "مادة القطعة وتقنيّتها وأثر انتقالها",
+      "batch": 15,
+      "edition": 34,
+      "places": [
+        "dura-europos"
+      ],
+      "question": "dura-wool-tapestry-1938-405-and-collection-provenance-next"
+    },
+    {
+      "id": "dura-fifth-silver-hoard-coin-groups-and-cloth-container",
+      "title": "تجمّع فضّة دورا الخامس وأثر الكيس القماشيّ",
+      "summary": "يكشف دفين الشارع الغربيّ لتجمّع سكنيّ في دورا اجتماع نقود من فئات وعصور مختلفة، ويحفظ أثراً مادياً لكيس حملها.",
+      "scope": "دورا أوروبوس، سياق أثريّ كُشف في 15 تشرين الثاني 1930",
+      "related": [
+        "dura-wool-tapestry-1938-405-and-collection-provenance"
+      ],
+      "sections": [
+        {
+          "id": "street",
+          "title": "موضع الدفين في الشارع",
+          "text": "يربط السجلّ الاكتشاف بتنقيب سنة 1930 في شارع غربيّ الدار المعروفة في الفهرس ببيت الصهريج. كانت النقود ملتئمة عند مستوى الأرضيّة بمحاذاة الجدار، وهي قرينة أدقّ للتتبّع من الاكتفاء بنسبة الدفين إلى دورا.",
+          "grade": "original",
+          "refs": [
+            "oxford-chre-dura-fifth-hoard-9792"
+          ]
+        },
+        {
+          "id": "coinsets",
+          "title": "تركيب الفئات الفضّيّة",
+          "text": "يصنّف الفهرس القطع التسع والعشرين في أربع مجموعات، تضمّ خمس عشرة رباعيّة الدراخما باسم فيليب فيلادلفوس بعد وفاته، وسبع رباعيّات دراخما من أنطاكية، وستّة دنانير إمبراطوريّة، وقطعة ذات تاج إشعاعيّ من عهد فاليريان. يختلف زمن ضرب كلّ فئة عن زمن جمع الكيس.",
+          "grade": "original",
+          "refs": [
+            "oxford-chre-dura-fifth-hoard-9792"
+          ]
+        },
+        {
+          "id": "container",
+          "title": "أثر الكيس وتحديد زمن الجمع",
+          "text": "بقي أثر نسيج الوعاء على سطح كتل النقود بعد تحلّل القماش. ويحتفظ الفهرس باحتمال إضافة قطعة فاليريان في وقت لاحق، لأن تاريخ أحدث ضربة لا يكفي وحده لتأريخ تجميع بقيّة النقود أو تحديد صاحبها.",
+          "grade": "unresolved",
+          "refs": [
+            "oxford-chre-dura-fifth-hoard-9792"
+          ]
+        }
+      ],
+      "axis": "archaeology",
+      "period": "ancient",
+      "topic": "تجمّع نقود التداول في موضع من دورا",
+      "focus": "جرد الفئات وقرينة وعاء الحمل",
+      "batch": 15,
+      "edition": 34,
+      "places": [
+        "dura-europos",
+        "salihya-dura",
+        "dura-fifth-hoard-street-place"
+      ],
+      "question": "dura-fifth-silver-hoard-coin-groups-and-cloth-container-next"
+    },
+    {
+      "id": "deir-chamber-territorial-remit-euphrates-jazira-decree-3187",
+      "title": "دير الزور مقرّاً لغرفة الفرات والجزيرة في مرسوم 1934",
+      "summary": "يميّز القيد بين مقرّ الغرفة ونطاق اختصاصها الواسع، ويكشف اختلاف قراءة تاريخ المرسوم المحال إليه في قائمة التعيين اللاحقة.",
+      "scope": "دير الزور والفرات والجزيرة، قيد مرسوم سنة 1934 ومقابل من سنة 1935",
+      "related": [
+        "deir-chamber-commerce-eighteen-appointments-decree-1935"
+      ],
+      "sections": [
+        {
+          "id": "scope",
+          "title": "المقرّ وحدود الاختصاص",
+          "text": "يسمّي قيد المرسوم 3187 دير الزور بين مراكز الغرف التجاريّة في سورية، ويضع الفرات والجزيرة في مجال اختصاصها. يقيّد الأرشيف صيغة الاختصاص كما في الدليل، ويحفظ وقوع المقرّ في المدينة مدخلاً مستقلاً.",
+          "grade": "single",
+          "refs": [
+            "aco-deir-chamber-territorial-remit-decree-3187-1934"
+          ]
+        },
+        {
+          "id": "date",
+          "title": "اختلاف اليوم في قيدَي المرسوم",
+          "text": "تكتب المجموعة التشريعيّة تاريخ المرسوم 31 كانون الأوّل 1934، بينما يحيل تفريغ مرسوم تعيين الأعضاء لسنة 1935 إلى الرقم نفسه بتاريخ 6 كانون الأوّل 1934. تتفق القراءتان على رقم 3187 وسنة 1934، ويحتاج اليوم إلى التحقّق في النشرة المسمّاة.",
+          "grade": "conflicting",
+          "refs": [
+            "aco-deir-chamber-territorial-remit-decree-3187-1934",
+            "syrmh-deir-chamber-appointments-decree-3487-1935"
+          ]
+        },
+        {
+          "id": "reach",
+          "title": "كيف يُقرأ اتّساع مجال الغرفة؟",
+          "text": "تعيّن وثيقة المقرّ والاختصاص المرجع الإداريّ الذي يصل إليه التاجر. واستعادة دفاتر انتساب تجّار من خارج المدينة وخطاباتهم تتيح تعيين الأماكن التي وصلتها خدمات الغرفة فعلياً، ومقارنة ذلك بالنطاق المذكور في المرسوم.",
+          "grade": "unresolved",
+          "refs": [
+            "aco-deir-chamber-territorial-remit-decree-3187-1934"
+          ]
+        }
+      ],
+      "axis": "institutions",
+      "period": "modern",
+      "topic": "المقرّ واختصاص غرفة التجارة زمن الانتداب",
+      "focus": "مقابلة تاريخ قيد إحداث الغرفة ومرسوم تعيين أعضائها",
+      "batch": 15,
+      "edition": 34,
+      "places": [
+        "deir",
+        "deir-chamber-archive-place"
+      ],
+      "question": "deir-chamber-territorial-remit-euphrates-jazira-decree-3187-next"
+    },
+    {
+      "id": "deir-truffle-stalls-and-price-grading-spring-2024",
+      "title": "بسطات الكمأة وأصناف العرض في دير الزور سنة 2024",
+      "summary": "تربط صور السوق زمناً موثّقاً لعرض الكمأة بشهادة بائع عن التفاوت بحسب النوع والحجم في ربيع 2024.",
+      "scope": "مدينتا دير الزور والميادين والبوكمال في سياق أسواق المحافظة؛ شباط إلى نيسان 2024",
+      "related": [
+        "deir-friday-market-from-thawra-to-port-said-july2022",
+        "shmaitieh-and-deir-wholesale-markets-different-rehabilitation-stages"
+      ],
+      "sections": [
+        {
+          "id": "stalls",
+          "title": "زمن اللقطة وزمن التغطية",
+          "text": "يظهر بيع الكمأة على بسطات في المدينة في صور مؤرّخة في 24 شباط 2024 ضمن تقرير نشر في الأول من نيسان. تاريخ اللقطة يضبط الحضور في السوق في يوم التصوير، ويصف المتن امتداد الموسم على أشهر متقاربة.",
+          "grade": "original",
+          "refs": [
+            "enab-deir-truffle-stalls-and-market-types-spring-2024"
+          ]
+        },
+        {
+          "id": "grades",
+          "title": "تمييز النوع والحجم عند العرض",
+          "text": "ينقل التقرير عن بائع أن السعر يتغيّر بحسب النوع وحجم الحبة، ويورد اسم الحرقة لصنف وصفه بارتفاع الطلب والثمن قياساً بما شاهده. تُعامل التسمية بوصفها استعمالاً تجاريّاً في المقابلة وتحتاج نسبتها النباتيّة إلى مصدر مختصّ.",
+          "grade": "single",
+          "refs": [
+            "enab-deir-truffle-stalls-and-market-types-spring-2024"
+          ]
+        },
+        {
+          "id": "weighing",
+          "title": "ما يحتاجه حساب الحركة التجارية",
+          "text": "يستدعي حساب كميّات تداول الكمأة تحديد السوق واليوم والصنف ووحدة الوزن. صور البسطات توثّق حضور الصنف وطريقة العرض، ويمكن وضعها بجانب قيد شراء جملة لتتبع وصول الحمولة قبل عرضها بالتجزئة.",
+          "grade": "unresolved",
+          "refs": [
+            "enab-deir-truffle-stalls-and-market-types-spring-2024"
+          ]
+        }
+      ],
+      "axis": "economy",
+      "period": "recent",
+      "topic": "تسويق الكمأة بالبسطة وفرز الأصناف",
+      "focus": "تمييز تاريخ المشاهدة من تاريخ نشر التقرير",
+      "batch": 15,
+      "edition": 34,
+      "places": [
+        "deir",
+        "mayadin",
+        "abu-kamal"
+      ],
+      "question": "deir-truffle-stalls-and-price-grading-spring-2024-next"
+    },
+    {
+      "id": "deir-cotton-gin-and-spinning-company-in-retrospective-industry-list",
+      "title": "محلج القطن وشركة الفرات للغزل في سرد الصناعة في دير الزور",
+      "summary": "توضح المقابلة بين عرض علي حسن موسى وتقرير 1978 كيف يُبحث تاريخ منشآت القطن ويميز الحلج من الغزل ومن معالجة البذور.",
+      "scope": "محافظة دير الزور، تقرير 1978 وقراءة لاحقة لكتاب 1993",
+      "related": [
+        "deir-cotton-ginning-capacity-and-aleppo-raw-cotton-route-1978",
+        "deir-oilseed-project-site-title-and-loan-cancellation-1981"
+      ],
+      "sections": [
+        {
+          "id": "list",
+          "title": "أسماء أعمال متجاورة في سرد الصناعة",
+          "text": "يذكر الموقع محلج أقطان دير الزور وشركة الفرات للغزل، ويضيف إلى عرض المنشآت مطحنة الفرات الآليّة ومعمل الكونسروة. يفيد الفصل بين هذه الأسماء في تتبّع مراحل تداول القطن وإعداد الغذاء قبل مقابلة تواريخ وصول كل منشأة إلى العمل.",
+          "grade": "single",
+          "refs": [
+            "syrmh-mousa-deir-factories-and-crafts-1993-p262"
+          ]
+        },
+        {
+          "id": "chronology",
+          "title": "القدرة القائمة قبل القائمة المتأخّرة",
+          "text": "يضع السرد المنشآت ضمن سياق توسّع صناعيّ في أواخر الثمانينيّات. وفي تقييم 1978 يوجد محلج عامل ضمن خطّ أساس المشروع مع قرار بتوسعة سعة الاستقبال وتغيير الموقع. تقتضي المقابلة فصل اسم المنشأة عن وحدة الإنتاج الأصلية أو مرحلة توسعتها اللاحقة.",
+          "grade": "corroborated",
+          "refs": [
+            "syrmh-mousa-deir-factories-and-crafts-1993-p262",
+            "ibrd-deir-cotton-ginning-and-aleppo-routes-1978"
+          ]
+        },
+        {
+          "id": "records",
+          "title": "ما يمكن التحقّق منه في سجلات العمل",
+          "text": "يُطلب بيان افتتاح المواقع وصكوك تغيير أسمائها لتعيين موضع المحلج الأول، ثم سجلات الشركة لمعرفة موعد بدء الغزل وإلى أين وردت الموادّ. وإثبات مآل مشروع معمل الزيت يحتاج إلى فصل اتفاقه عن المنشآت المثبتة في القائمة.",
+          "grade": "unresolved",
+          "refs": [
+            "syrmh-mousa-deir-factories-and-crafts-1993-p262"
+          ]
+        }
+      ],
+      "axis": "economy",
+      "period": "modern",
+      "topic": "تأريخ منشآت سلسلة القطن وتحولات أسمائها",
+      "focus": "تمييز تأسيس المحلج من نقل موقعه وتوسيع سعة الحلج",
+      "batch": 15,
+      "edition": 34,
+      "places": [
+        "deir",
+        "deir-cotton-gin-archive-place"
+      ],
+      "question": "deir-cotton-gin-and-spinning-company-in-retrospective-industry-list-next"
+    },
+    {
+      "id": "deir-chamber-commerce-eighteen-appointments-decree-1935",
+      "title": "تعيين ثمانية عشر عضواً لغرفة تجارة دير الزور سنة 1935",
+      "summary": "يقرأ البحث قائمة الأعضاء في المرسوم رقم 3487 ويُعيّن ما تثبته من صفة العضويّة، وما يلزم لمعرفة الحرفة ومكان الدكّان واتجاه التجارة.",
+      "scope": "دير الزور، مرسوم 6 شباط 1935 ونشره في 15 شباط",
+      "related": [
+        "deir-chamber-territorial-remit-euphrates-jazira-decree-3187",
+        "deir-chamber-elected-and-appointed-board-seats-1996"
+      ],
+      "sections": [
+        {
+          "id": "names",
+          "title": "قائمة دير الزور في المادّة الأولى",
+          "text": "تضمّ النسخة النصيّة للمرسوم ثمانية عشر اسماً تحت عنوان دير الزور. يسجّل الأرشيف العضويّة كما وردت في التعيين، ويترك صفة العمل التجاريّ التفصيلي لكلّ عضو إلى شاهد يسمّي متجره أو نوع السلعة التي اتّجر بها.",
+          "grade": "original",
+          "refs": [
+            "syrmh-deir-chamber-appointments-decree-3487-1935"
+          ]
+        },
+        {
+          "id": "dates",
+          "title": "تاريخ المرسوم وتاريخ ظهوره في الجريدة",
+          "text": "تحمل خاتمة المرسوم تاريخ 6 شباط 1935. وتسند إحالة الناشر النصّ إلى العدد الثالث من الجريدة الرسميّة في دمشق، المؤرّخ في 15 شباط. ييسّر الفصل بين التاريخين مقارنة سند التعيين بأول محضر لاجتماع الغرفة.",
+          "grade": "single",
+          "refs": [
+            "syrmh-deir-chamber-appointments-decree-3487-1935"
+          ]
+        },
+        {
+          "id": "reach",
+          "title": "ما يُستعاد من ملفات الغرفة",
+          "text": "تحتاج صلة الأعضاء بمراكز السوق والقرى إلى مقابلة قائمة التعيين بدفاتر الانتساب والمعاملات المحفوظة. عند تشابه اسمين تقبل المطابقة من سند يثبت المهنة أو موضع العمل أو صلة أخرى يمكن التحقق منها.",
+          "grade": "unresolved",
+          "refs": [
+            "syrmh-deir-chamber-appointments-decree-3487-1935"
+          ]
+        }
+      ],
+      "axis": "institutions",
+      "period": "modern",
+      "topic": "العضويّة في غرفة تجارة دير الزور في ثلاثينيّات القرن العشرين",
+      "focus": "مرسوم تعيين وأسماء وجرد مهنيّ",
+      "batch": 15,
+      "edition": 34,
+      "places": [
+        "deir",
+        "deir-chamber-archive-place"
+      ],
+      "question": "deir-chamber-commerce-eighteen-appointments-decree-1935-next"
+    },
+    {
+      "id": "deir-cotton-gin-deliveries-and-private-buyers-november-2025",
+      "title": "قطن دير الزور بين التوريد للمحلج والبيع للتجّار في موسم 2025",
+      "summary": "يوثّق التقرير كميّة التوريد حتى منتصف تشرين الثاني، ويشرح كيف ربط مزارعون اختيار المشتري بموعد قبض ثمن القطن وحاجة الموسم التالي.",
+      "scope": "دير الزور، موسم 2025، قراءة مؤرخة في 19 تشرين الثاني",
+      "related": [
+        "deir-cotton-ginning-capacity-and-aleppo-raw-cotton-route-1978"
+      ],
+      "sections": [
+        {
+          "id": "reported",
+          "title": "الكميّة التي تسلّمها المحلج",
+          "text": "قال معاون مدير الزراعة إن 2554 طناً وُرّدت للمحلج حتى 18 تشرين الثاني، ووضعها في سياق إنتاج متوقّع يبلغ 4800 طن في المساحة التي تناولها تقديره. الكميّة الأولى كشف مرحليّ للتوريد، والثانية تقدير للموسم في نطاقه المذكور.",
+          "grade": "single",
+          "refs": [
+            "alhurriyah-deir-cotton-gin-and-trader-sales-nov2025"
+          ]
+        },
+        {
+          "id": "buyers",
+          "title": "ثمن المحصول وتوقيت قبضه",
+          "text": "يربط مزارعون تحدّثوا للصحيفة البيع للوسيط بسهولة الحصول على الثمن في وقت إعداد القمح. يسجّل التقرير أن موعد صدور التسعيرة الرسميّة وموعد السداد ارتبطا بقرار وجهة البيع، ويُسند ذلك إلى إفاداتهم وملاحظات المديرية.",
+          "grade": "single",
+          "refs": [
+            "alhurriyah-deir-cotton-gin-and-trader-sales-nov2025"
+          ]
+        },
+        {
+          "id": "season",
+          "title": "بيانات نهاية الموسم",
+          "text": "توقّعت المديريّة وصول توريد المحلج إلى نحو ثلاثة آلاف طن. يُستكمل قيد الخريف بمطابقة إقفال المحلج مع بيانات التسويق الأخرى حتى تتعيّن حصة كلّ جهة شراء ومساحة الحقول التي جاء منها القطن.",
+          "grade": "unresolved",
+          "refs": [
+            "alhurriyah-deir-cotton-gin-and-trader-sales-nov2025"
+          ]
+        }
+      ],
+      "axis": "economy",
+      "period": "recent",
+      "topic": "توريد القطن الخام ومنافذ شرائه في 2025",
+      "focus": "فترة الكشف وطريقة السداد ووجهة الحمولة",
+      "batch": 15,
+      "edition": 34,
+      "places": [
+        "deir",
+        "deir-cotton-gin-archive-place"
+      ],
+      "question": "deir-cotton-gin-deliveries-and-private-buyers-november-2025-next"
+    },
+    {
+      "id": "tabni-wednesday-livestock-market-opening-december-2026",
+      "title": "سوق الأربعاء للمواشي في التبنّي",
+      "summary": "تعيّن التغطية يوم السوق الأسبوعيّ والمجال الذي خُصّص للمربّين والتجّار القادمين من التبنّي وقراها المجاورة.",
+      "scope": "التبنّي في ريف دير الزور الغربيّ، خبر 5 كانون الأول 2026",
+      "related": [
+        "deir-abu-abed-livestock-trade-and-manakha"
+      ],
+      "sections": [
+        {
+          "id": "opening",
+          "title": "إعلان فتح موضع للتبادل",
+          "text": "نشرت صحيفة الفرات في 5 كانون الأول خبر افتتاح سوق مواشٍ جديدة في التبنّي. يربط الخبر العمل بتنظيم عرض المواشي في الريف الغربيّ وبإتاحة موضع لقاء بين المربّين والتجّار.",
+          "grade": "single",
+          "refs": [
+            "furat-tabni-weekly-livestock-market-dec2026"
+          ]
+        },
+        {
+          "id": "rhythm",
+          "title": "موعد العرض ومجال القرى",
+          "text": "يذكر الخبر يوم الأربعاء موعداً أسبوعيّاً لاستقبال العارضين والمشترين. ويمكن مقارنة هذا الموعد بعمل الأسواق في البلدات المجاورة لفهم مواعيد وصول التجّار والقطعان، بعد تثبيت ما إذا كانت السوق قد التزمت الأسبوع المعلن.",
+          "grade": "single",
+          "refs": [
+            "furat-tabni-weekly-livestock-market-dec2026"
+          ]
+        },
+        {
+          "id": "entries",
+          "title": "أسئلة سجلّ دورة السوق",
+          "text": "تُستكمل صورة افتتاح السوق بمحضر أول دورة وأسماء القرى التي سجلت حركة مواشٍ خلالها. وتكشف دفاتر العرض أو الرصد البلديّ إن كانت السوق موضع بيعٍ مستمرّ أو ملتقى لمواسم معيّنة.",
+          "grade": "unresolved",
+          "refs": [
+            "furat-tabni-weekly-livestock-market-dec2026"
+          ]
+        }
+      ],
+      "axis": "economy",
+      "period": "recent",
+      "topic": "موعد السوق الأسبوعيّة وصلتها بمربّي القرى",
+      "focus": "جغرافيا العرض يوم الأربعاء",
+      "batch": 15,
+      "edition": 34,
+      "places": [
+        "tabni-town",
+        "deir",
+        "tabni-weekly-livestock-market-place"
+      ],
+      "question": "tabni-wednesday-livestock-market-opening-december-2026-next"
+    },
+    {
+      "id": "jadid-baggara-family-carpentry-and-tabqa-workshop-knowledge-2026",
+      "title": "نجارة جديد بقارة وانتقال خبرة الأثاث بين الورش",
+      "summary": "تصف شهادة نجّار من جديد بقارة ما أخذه عن والده، وأثر رحلات التعلّم وتنقّل الأسرة في تنويع تجهيزات الورشة وأعمالها.",
+      "scope": "جديد بقارة في ريف دير الزور، والطبقة بوصفها موضع خبرة في رواية الحرفيّ",
+      "related": [
+        "deir-wood-market-architecture-and-crafts"
+      ],
+      "sections": [
+        {
+          "id": "training",
+          "title": "خبرة تعلّمها في الأسرة",
+          "text": "يروي صاحب الورشة أنه تعلّم صناعة الأثاث من والده بمراقبة العمل والمشاركة فيه. ويربط تطوّر خبرة الأب بانتقاله إلى الطبقة ولقائه أشخاصاً من مناطق مختلفة، وهو انتقال لأهل الحرفة كما ورد في ذاكرة الأسرة.",
+          "grade": "single",
+          "refs": [
+            "northpress-jadid-baggara-carpentry-apprenticeship-2026"
+          ]
+        },
+        {
+          "id": "technique",
+          "title": "تغيّر تجهيز الورشة",
+          "text": "يصف التقرير مناشير وآلات قطع في الورشة التي عاينها. ويذكر الحرفيّ أن الأبناء والعاملين جمعوا بين تقنيات حديثة في الأثاث وخبرة تعلّموها من الأسرة، وأن ذلك ساعد في تلبية طلبات تتباين تصاميمها.",
+          "grade": "single",
+          "refs": [
+            "northpress-jadid-baggara-carpentry-apprenticeship-2026"
+          ]
+        },
+        {
+          "id": "sales",
+          "title": "من الطلب إلى توثيق القطعة",
+          "text": "تركز الشهادة على تعلّم العمل وتغيير أدواته، ويُستكمل وصف سوق الأثاث بكشف طلبات مؤرّخ يحفظ موضع الزبون ونوع القطعة وحجم الطلب. عندها يمكن مقارنة انتقال الحرفة بانتقال المنتج نفسه بين القرى أو إلى المدينة.",
+          "grade": "unresolved",
+          "refs": [
+            "northpress-jadid-baggara-carpentry-apprenticeship-2026"
+          ]
+        }
+      ],
+      "axis": "economy",
+      "period": "recent",
+      "topic": "تعلّم النجارة ونقل تقنيّات الورشة إلى الأبناء",
+      "focus": "انتقال المهارة من الأسرة وعبر العمل خارج القرية",
+      "batch": 15,
+      "edition": 34,
+      "places": [
+        "deir",
+        "tabqa-city",
+        "jadid-baggara-carpentry-place"
+      ],
+      "question": "jadid-baggara-family-carpentry-and-tabqa-workshop-knowledge-2026-next"
+    },
+    {
+      "id": "deir-customs-office-and-aleppo-beirut-attachment-1921",
+      "title": "مكتب جمارك دير الزور في قيد الإلحاق بإدارة حلب سنة 1921",
+      "summary": "يثبّت الفهرس القرار الذي ربط المكتب بإدارة حلب، ويسمح بمتابعة مسار مراسلات دير الزور في سلسلة الجمارك الجديدة.",
+      "scope": "دير الزور وحلب وبيروت؛ آب وأيلول 1921",
+      "related": [
+        "cuinet-deir-post-and-gendarmerie"
+      ],
+      "sections": [
+        {
+          "id": "dates",
+          "title": "تاريخ القرار وبدء الإلحاق",
+          "text": "يسجّل فهرس غربال القرار 1017 بتاريخ السادس من أيلول 1921، وينسب بدء الإلحاق إلى الأول من آب في السنة نفسها. يفيد حفظ التاريخين في تعيين الجهة المرسِل إليها عند مقابلة كتب مكتب دير الزور قبل القرار وبعده.",
+          "grade": "single",
+          "refs": [
+            "eljaride-deir-customs-aleppo-attachment-1921"
+          ]
+        },
+        {
+          "id": "route",
+          "title": "من دير الزور إلى حلب ثم بيروت",
+          "text": "يذكر ملخّص الفهرس إلحاق المكتب بخدمة الجمارك في سوريّة ولبنان، ووضعه تحت إدارة حلب التي تمرّ عبرها مراسلاته إلى الإدارة المركزية في بيروت. موضوع القيد مسار تبادل المكاتبات، وتُستخرج حركة السلع من دفتر البضائع حين يتاح.",
+          "grade": "single",
+          "refs": [
+            "eljaride-deir-customs-aleppo-attachment-1921"
+          ]
+        },
+        {
+          "id": "archives",
+          "title": "موضع استكمال القراءة",
+          "text": "يحيل الفهرس إلى النشر في الجريدة الرسميّة سنة 1921. يبقى نصّ القرار المطلوب لاستكمال الأحكام التفصيلية مرجعاً مختلفاً عن ملخصه، وتُطلب سجلات البضائع مع مقدار الحمولة واسم المعبر قبل نسبة أثر اقتصادي إليه.",
+          "grade": "unresolved",
+          "refs": [
+            "eljaride-deir-customs-aleppo-attachment-1921"
+          ]
+        }
+      ],
+      "axis": "institutions",
+      "period": "modern",
+      "topic": "سلسلة المراسلات الجمركيّة في مطلع الانتداب",
+      "focus": "رقم القرار وتاريخ الأثر والجهة المشرفة",
+      "batch": 15,
+      "edition": 34,
+      "places": [
+        "deir",
+        "deir-customs-mandate-office-place",
+        "aleppo-city"
+      ],
+      "question": "deir-customs-office-and-aleppo-beirut-attachment-1921-next"
+    },
+    {
+      "id": "deir-chamber-elected-and-appointed-board-seats-1996",
+      "title": "مجلس غرفة تجارة دير الزور بين الانتخاب والتعيين سنة 1996",
+      "summary": "يبيّن القرار طريقة تشكيل مجلس الغرفة وتاريخ مباشرة ولايته، ويعيّن أربع مؤسّسات مثّلها أعضاء بالتعيين.",
+      "scope": "مدينة دير الزور؛ قرار 1 كانون الأول 1996 وولاية 1997–2000",
+      "related": [
+        "deir-chamber-commerce-eighteen-appointments-decree-1935"
+      ],
+      "sections": [
+        {
+          "id": "composition",
+          "title": "تركيب المجلس في القرار",
+          "text": "تسرد القراءة تسعة أعضاء صُدّق على انتخابهم وأربعة جرى تعيينهم. أُثبتت صفة كل طريق إلى العضويّة لأن قرار المصادقة يجمع القائمتين تحت مجلس واحد ويختلف في كيفية تسمية كل منهما.",
+          "grade": "single",
+          "refs": [
+            "syrmh-deir-chamber-elections-confirmation-3173-1996"
+          ]
+        },
+        {
+          "id": "representatives",
+          "title": "المناصب المؤسّسية للأعضاء المعيّنين",
+          "text": "ينسب القرار التعيين إلى شاغلي مناصب في فرع المصرف التجاري السوري، وفرع المؤسسة الاستهلاكية، وفرع شركة التجزئة، ومعمل الكونسروة. يعرض هذا التشكيل جهات محليّة تتصل بالتمويل والتموين والإنتاج ضمن مجلس الغرفة.",
+          "grade": "single",
+          "refs": [
+            "syrmh-deir-chamber-elections-confirmation-3173-1996"
+          ]
+        },
+        {
+          "id": "tenure",
+          "title": "تاريخ المصادقة وبدء العمل",
+          "text": "تضع القراءة بدء عمل المجلس في أوّل سنة 1997 وانتهاء الولاية بنهاية 2000، وتترك للمجلس انتخاب مكتبه. يُستكمل تحديد أسماء المكتب والرئيس من محضر الانتخاب بعد القرار.",
+          "grade": "single",
+          "refs": [
+            "syrmh-deir-chamber-elections-confirmation-3173-1996"
+          ]
+        }
+      ],
+      "axis": "institutions",
+      "period": "modern",
+      "topic": "مجلس غرفة التجارة ومؤسّسات التموين والصناعة",
+      "focus": "العضويّة المنتخبة والمعيّنة وموعد الولاية",
+      "batch": 15,
+      "edition": 34,
+      "places": [
+        "deir",
+        "deir-chamber-archive-place"
+      ],
+      "question": "deir-chamber-elected-and-appointed-board-seats-1996-next"
+    },
+    {
+      "id": "deir-cotton-receipts-and-central-region-ginning-2020",
+      "title": "استلام القطن في دير الزور وحلجه في المنطقة الوسطى مطلع 2020",
+      "summary": "يُظهر قيد المحلج الفصل بين مكان وزن القطن ومكان حلجه، ويبيّن كيف تُعزل حصة من المحصول لتأمين بذار الموسم التالي.",
+      "scope": "دير الزور والمنطقة الوسطى، موسم 2019–2020، تغطية كانون الثاني 2020",
+      "related": [
+        "deir-cotton-gin-deliveries-and-private-buyers-november-2025",
+        "deir-cotton-ginning-capacity-and-aleppo-raw-cotton-route-1978"
+      ],
+      "sections": [
+        {
+          "id": "weight",
+          "title": "الكميّة الموزونة حتى وقت الخبر",
+          "text": "أورد مدير المحلج كميّة قدرها 6405 أطنان لغاية التغطية، وقال إن الاستلام بدأ أول تشرين الثاني الماضي واستمر إلى الموعد المحدد في آخر كانون الثاني. يوثّق الرقم مرحلةً قبل إقفال الاستلام، وتستكملها القائمة النهائيّة للموسم عند توافرها.",
+          "grade": "single",
+          "refs": [
+            "thawra-deir-cotton-receipts-central-ginneries-jan2020"
+          ]
+        },
+        {
+          "id": "movement",
+          "title": "محلّ الحلج ووجهة الشحنة",
+          "text": "ذكر المدير أن الكميّة شُحنت لمحالج المنطقة الوسطى. يبيّن الخبر أنّ مراكز الاستلام في دير الزور استطاعت جمع القطن ووزنه مع انتقال مرحلة معالجة الألياف إلى محالج أخرى في ذلك الموسم.",
+          "grade": "single",
+          "refs": [
+            "thawra-deir-cotton-receipts-central-ginneries-jan2020"
+          ]
+        },
+        {
+          "id": "seed",
+          "title": "بذار مخصّص للموسم التالي",
+          "text": "ذكر المدير ألفي طن من الأقطان ذات الغرض الزراعيّ ضمن الكميّة المورّدة، وقدّر أن الحلج سيوفّر منها نحو ألف وأربعمئة طن بذاراً من صنف دير الزور 22. ويحتاج تحقق هذا التقدير إلى كشف كمية البذار الناتجة قبل مقارنة الوعود بالتوزيع الفعليّ.",
+          "grade": "unresolved",
+          "refs": [
+            "thawra-deir-cotton-receipts-central-ginneries-jan2020"
+          ]
+        }
+      ],
+      "axis": "economy",
+      "period": "recent",
+      "topic": "مسار القطن بين الاستلام والحلج واستعادة البذار",
+      "focus": "وجهة الشحن والجزء المخصص للبذار",
+      "batch": 15,
+      "edition": 34,
+      "places": [
+        "deir",
+        "deir-cotton-gin-archive-place"
+      ],
+      "question": "deir-cotton-receipts-and-central-region-ginning-2020-next"
+    },
+    {
+      "id": "damascus-palmyra-deir-caravan-itinerary-1920-handbook",
+      "title": "طريق دمشق–تدمر–دير الزور في دليل القوافل المنشور سنة 1920",
+      "summary": "يفصل الدليل بين الطريق البرّي المارّ بدير الزور ومسار البضائع الذي يصفه على الفرات عند مسكنة، ويعيّن مجال التواتر الذي ورد في النص.",
+      "scope": "دمشق وتدمر ودير الزور وحلب–مسكنة، طبعة 1920",
+      "related": [
+        "cuinet-zor-caravans-and-river",
+        "deir-musil-wool-butter-and-river-grain-1912"
+      ],
+      "sections": [
+        {
+          "id": "land",
+          "title": "تعيين تدمر ودير الزور في الطريق",
+          "text": "يضع الدليل مسار دمشق إلى دير الزور عبر تدمر بين أهم الطرق الشرقية المؤدية إلى العراق. ويسمّي النبك والقريتين على الجزء المعتاد بين دمشق وتدمر. يضيء ذلك على الطريق كما صنّفه دليل المواصلات في تلك الحقبة.",
+          "grade": "original",
+          "refs": [
+            "hmsobook-deir-palmyra-caravan-itinerary-1920"
+          ]
+        },
+        {
+          "id": "frequency",
+          "title": "أين قِيس تباعد القوافل؟",
+          "text": "يصف الدليل حركة قوافل دمشق وبغداد بأن قافلة تمرّ في كلّ اتجاه كلّ أربعين أو ستين يوماً مع تراجعها صيفاً. يُنسب التواتر إلى نطاق دمشق–بغداد في الدليل، ويُطلب سجلّ وصول محلّي إذا أُريد تحديد عدد القوافل التي دخلت دير الزور.",
+          "grade": "single",
+          "refs": [
+            "hmsobook-deir-palmyra-caravan-itinerary-1920"
+          ]
+        },
+        {
+          "id": "parallel",
+          "title": "مسار موازٍ عبر مسكنة",
+          "text": "يضع النص إلى جانب الطريق البرّي مساراً من حلب إلى مسكنة، يصف عندها تحميل بضائع متّجهة إلى بغداد على عوامات إلى الفلّوجة. يُفهرس المساران منفصلين في النقل، وتبقى نقطة انتقال السلع أو إعادة شحنها متعلّقة بسجلّ كلّ حمولة.",
+          "grade": "original",
+          "refs": [
+            "hmsobook-deir-palmyra-caravan-itinerary-1920"
+          ]
+        }
+      ],
+      "axis": "geography",
+      "period": "modern",
+      "topic": "الطريق البرّي والنقل النهري في دليل المواصلات",
+      "focus": "تواتر القافلة على محور إقليميّ",
+      "batch": 15,
+      "edition": 34,
+      "places": [
+        "deir",
+        "palmyra-town",
+        "damascus-city",
+        "aleppo-city",
+        "meskene"
+      ],
+      "question": "damascus-palmyra-deir-caravan-itinerary-1920-handbook-next"
+    },
+    {
+      "id": "deir-wheat-silo-capacity-and-receiving-centres-april-2026",
+      "title": "مراكز استلام القمح وسعة الصوامع البيتونيّة في دير الزور",
+      "summary": "يسمّي خبر نيسان أماكن العمل قبل وصول المحصول، ويُميّز السعة الاسميّة للصوامع من كشف القمح الذي ورد إليها أثناء الموسم.",
+      "scope": "البوكمال والميادين ودير الزور، نيسان 2026",
+      "related": [
+        "deir-public-bakeries-joura-and-automatic-lines-rehabilitation-2026"
+      ],
+      "sections": [
+        {
+          "id": "network",
+          "title": "توزّع مراكز الالتقاء بالمزارعين",
+          "text": "يسمّي مدير فرع الحبوب مراكز في البوكمال والميادين والفرات، مع صوامع العشرة كيلومترات ومركز الصوامع البيتونيّة. يجمع الخبر هذه المواقع في استعداد الموسم؛ ونطاق خدمة كل مركز يتعيّن بقرى التوريد الفعليّة.",
+          "grade": "single",
+          "refs": [
+            "sana-deir-wheat-silos-capacity-preseason-april-2026"
+          ]
+        },
+        {
+          "id": "capacity",
+          "title": "ما الذي تقيسه المئة ألف طن؟",
+          "text": "ينسب خبر نيسان إلى الصوامع البيتونيّة سعة تقريبيّة مقدارها مئة ألف طن. وفي 11 حزيران أورد فرع الحبوب استلام 6245 طناً حتى تاريخ الخبر على مستوى مراكز المحافظة. يقيّد كل رقم في حقله، فسعة الموقع في نيسان لا تعيّن مقدار ما خُزن فيه من الرقم المجمّع في حزيران.",
+          "grade": "single",
+          "refs": [
+            "sana-deir-wheat-silos-capacity-preseason-april-2026",
+            "sana-deir-grain-centres-june-11-2026"
+          ]
+        },
+        {
+          "id": "chain",
+          "title": "من الصومعة إلى المطحنة والفرن",
+          "text": "يربط الخبر عمل المؤسسة بتخزين القمح وتأمين الطحين للمخابز. ويُطلب لتعريف مسار حمولة بعينها سند استلامها في المركز، ثم قيد خروجها إلى مطحنة وتوريد الطحين منها.",
+          "grade": "unresolved",
+          "refs": [
+            "sana-deir-wheat-silos-capacity-preseason-april-2026"
+          ]
+        }
+      ],
+      "axis": "economy",
+      "period": "recent",
+      "topic": "مراكز استلام القمح وحجم مخزون الموسم",
+      "focus": "تهيئة الصوامع والطاقة التخزينيّة قبل التوريد",
+      "batch": 15,
+      "edition": 34,
+      "places": [
+        "deir",
+        "mayadin",
+        "abu-kamal",
+        "deir-concrete-grain-silos-place"
+      ],
+      "question": "deir-wheat-silo-capacity-and-receiving-centres-april-2026-next"
+    },
+    {
+      "id": "deir-ghee-vessels-shajwa-mizbad-aqqa-2023",
+      "title": "الشجوة والمزبد والعكّة في صناعة السمن الفراتيّ",
+      "summary": "تعيّن شهادة من ريف دير الزور ثلاث وظائف لأوعية الجلد بحسب ما يمرّ بها من اللبن إلى الزبدة ثم السمن.",
+      "scope": "أرياف دير الزور في مقابلة منشورة سنة 2023",
+      "related": [
+        "deir-musil-wool-butter-and-river-grain-1912"
+      ],
+      "sections": [
+        {
+          "id": "churn",
+          "title": "وعاء الخضّ واسمُه في الشهادة",
+          "text": "تفصل الراوية بين الوعاء الجلديّ المعلّق لخضّ الخاثر، ووعاء حفظ المادة التي انفصلت منه. وسمّت الأول الشجوة في النص المنشور. يسجّل المصطلح بهذه الصيغة مع سياقه حتى تقابَل صيغ نطقه في قرى أخرى.",
+          "grade": "single",
+          "refs": [
+            "jinha-deir-ghee-aqqa-vessel-chain-june2023"
+          ]
+        },
+        {
+          "id": "intermediate",
+          "title": "تجميع الزبدة في المزبد",
+          "text": "تصف الشهادة جمع الزبدة في وعاء جلديّ أصغر يدعى المزبد قبل تذويب حصة أيام عدّة. يبيّن ترتيب الأوعية أنّ تغيير المرحلة في إعداد السمن يتبعه اختيار وعاء مناسب لمادّة مختلفة.",
+          "grade": "single",
+          "refs": [
+            "jinha-deir-ghee-aqqa-vessel-chain-june2023"
+          ]
+        },
+        {
+          "id": "storage",
+          "title": "صناعة وعاء السمن",
+          "text": "تُفرِد الراوية دباغة جلد العكّة وخياطته قبل استعمالها لحفظ السمن. يجمع القيد بين صنعةٍ في معالجة الجلد وصناعة غذاء منزليّة، ويترك تحديد مجال تداول هذه الأوعية وأسعارها لسجلّ مستقلّ عن وصف الإعداد.",
+          "grade": "single",
+          "refs": [
+            "jinha-deir-ghee-aqqa-vessel-chain-june2023"
+          ]
+        }
+      ],
+      "axis": "heritage",
+      "period": "recent",
+      "topic": "أوعية صناعة السمن ووظائفها",
+      "focus": "مصطلحات الخض والتجميع والحفظ",
+      "batch": 15,
+      "edition": 34,
+      "places": [
+        "deir"
+      ],
+      "question": "deir-ghee-vessels-shajwa-mizbad-aqqa-2023-next"
+    },
+    {
+      "id": "deir-event-decoration-handmade-materials-and-graduation-demand-2025",
+      "title": "زينة المناسبات اليدويّة ودورة الطلب في دير الزور سنة 2025",
+      "summary": "تُظهر شهادة صاحبة ورشة صغيرة كيف تحوّل صنع الهدايا اليدويّة إلى تجهيز مناسبات، وكيف أثّر موسم التخرّج في الطلب على عملها.",
+      "scope": "دير الزور، مقابلة منشورة في أيلول 2025",
+      "related": [
+        "jadid-baggara-family-carpentry-and-tabqa-workshop-knowledge-2026",
+        "deir-artisan-workshop-estimate-household-assumptions-2018"
+      ],
+      "sections": [
+        {
+          "id": "materials",
+          "title": "المواد التي حملت العمل بين مرحلتين",
+          "text": "تذكر الشهادة أن صاحبة العمل واصلت إعداد الزينة فترةً بمواد مثل الورق الملوّن والبالونات والغراء. حضور هذه المواد في الوصف يعرّف طريقة عمل الورشة خلال فترة التكيّف التي ترويها، وتبقى كمية الشراء وأصل التوريد في ذمّة سجلّ الطلبات.",
+          "grade": "single",
+          "refs": [
+            "unfpa-deir-decoration-handmade-event-workshop-2025"
+          ]
+        },
+        {
+          "id": "skills",
+          "title": "التصميم والتدريب في عمل الحرفة",
+          "text": "يذكر تقرير الصندوق تعلّم التصوير وبرامج إعداد الصورة وتنسيق المناسبات في أوقات مختلفة، ثم مشاركة صاحبة الورشة في برنامج تدريبيّ في المدينة. وتمثل هذه الصلة تعلّم مهارة مكمّلة للحرفة ودمجها في طلبات الزينة.",
+          "grade": "single",
+          "refs": [
+            "unfpa-deir-decoration-handmade-event-workshop-2025"
+          ]
+        },
+        {
+          "id": "calendar",
+          "title": "موسم التخرّج في تقويم الطلبات",
+          "text": "تذكر صاحبة العمل أن الطلب يقوى في مناسبات مثل التخرّج. ويمكن مقارنة تقويم مناسبات الورشة بكشف طلبات مؤرّخ لمعرفة حجم الفرق بين أشهر السنة ونوع القطع التي يتكرر طلبها.",
+          "grade": "unresolved",
+          "refs": [
+            "unfpa-deir-decoration-handmade-event-workshop-2025"
+          ]
+        }
+      ],
+      "axis": "economy",
+      "period": "recent",
+      "topic": "الحرفة اليدويّة وموسميّة طلب المناسبات",
+      "focus": "استعمال المواد البسيطة وتعليم التصميم",
+      "batch": 15,
+      "edition": 34,
+      "places": [
+        "deir"
+      ],
+      "question": "deir-event-decoration-handmade-materials-and-graduation-demand-2025-next"
+    },
+    {
+      "id": "deir-cotton-invoice-workflow-and-hama-aleppo-shipments-2023",
+      "title": "وزن القطن وصرف فواتيره في دير الزور وشحنه إلى حماة وحلب",
+      "summary": "يتتبّع التقرير خطوات توريد القطن في كانون الأول 2023 من الوزن وإصدار الفاتورة إلى تحويل الحمولة إلى محافظتَي حماة وحلب.",
+      "scope": "دير الزور–حماة–حلب، مرحلة من موسم 2023",
+      "related": [
+        "deir-cotton-receipts-and-central-region-ginning-2020",
+        "deir-cotton-gin-deliveries-and-private-buyers-november-2025"
+      ],
+      "sections": [
+        {
+          "id": "weighing",
+          "title": "الوزن عند الاستلام",
+          "text": "يسجّل التقرير 12507 أطنان مورّدة حتى تاريخ نشره، مقارنة بتقدير أوليّ يناهز أحد عشر ألف طن. الرقم الأول قيد توريد مرحليّ، والثاني مرجع مسبق للمقارنة. تُستبعد من الحساب عبارة المساحة ذات الوحدة الملتبسة إلى أن يعيّنها سجلّ آخر.",
+          "grade": "single",
+          "refs": [
+            "almashhad-deir-cotton-weighing-invoices-and-hama-aleppo-2023"
+          ]
+        },
+        {
+          "id": "shipping",
+          "title": "وجهتان واضحتان للحلج خارج المحافظة",
+          "text": "ذكر مدير محلج دير الزور استقبال القطن ووزنه وتحويله نحو محالج في حماة وحلب. تُقرأ تسمية المحافظتين مع وصف المرحلة في 2023، ويمكن مقارنة ما شُحن إلى كلّ واحدة منهما عند استعادة سندات الإرسال.",
+          "grade": "single",
+          "refs": [
+            "almashhad-deir-cotton-weighing-invoices-and-hama-aleppo-2023"
+          ]
+        },
+        {
+          "id": "payment",
+          "title": "الفاتورة والمصرف في دورة التوريد",
+          "text": "بيّن مدير المحلج أن تسليم الفواتير للمزارعين بدأ تمهيداً لصرف القيمة عبر المصرف الزراعيّ. إصدار الفاتورة والتسوية عبر المصرف مرحلتان لكلّ منهما تاريخ وقيد، وهو فصل يفيد عند قراءة مواعيد تسلّم المزارع ثمن محاصيله.",
+          "grade": "single",
+          "refs": [
+            "almashhad-deir-cotton-weighing-invoices-and-hama-aleppo-2023"
+          ]
+        }
+      ],
+      "axis": "economy",
+      "period": "recent",
+      "topic": "توريد سلعة القطن ووثائق الوزن والسداد",
+      "focus": "سلسلة الاستلام والإيصال ووجهة الشحنة",
+      "batch": 15,
+      "edition": 34,
+      "places": [
+        "deir",
+        "deir-cotton-gin-archive-place",
+        "aleppo-city"
+      ],
+      "question": "deir-cotton-invoice-workflow-and-hama-aleppo-shipments-2023-next"
+    },
+    {
+      "id": "shmaitieh-and-deir-wholesale-markets-different-rehabilitation-stages",
+      "title": "سوق الشميطيّة وسوق جملة دير الزور في مراحل التأهيل",
+      "summary": "تميّز خطة أمميّة بين سوق زراعيّة ريفيّة جرى تجهيزها وموضع سوق المدينة الذي شملته إزالة الأنقاض، وتربط السوقين بتوريد السلع من الريف.",
+      "scope": "الشميطيّة غربيّ دير الزور ومدينة دير الزور، الخطة المنشورة سنة 2025",
+      "related": [
+        "deir-jbeila-wholesale-and-butchers-markets-2018",
+        "deir-wheat-silo-capacity-and-receiving-centres-april-2026"
+      ],
+      "sections": [
+        {
+          "id": "rural",
+          "title": "ما أُنجز في سوق الشميطيّة",
+          "text": "تضع الخطة تأهيل سوق المنتجات الزراعيّة في الشميطيّة ضمن منجزات المرحلة الأولى، وتذكر أعمال تسويرها وإنارتها بالطاقة الشمسيّة. هذا وصف للتجهيز يحدّد سبل الاستدلال على مباشرة النشاط، وفي مقدّمتها قيد العارضين وأول يوم تداول.",
+          "grade": "original",
+          "refs": [
+            "mptf-shmaitieh-and-deir-wholesale-market-baseline-and-plan-2025"
+          ]
+        },
+        {
+          "id": "urban",
+          "title": "أعمال مختلفة في سوق المدينة",
+          "text": "تنسب الخطة إلى المرحلة الأولى تنظيف موضع سوق الجملة في مدينة دير الزور من الركام والنفايات. وتقترح ترميم الموقع في دورة لاحقة لاستعادة دوره التجاريّ، فتسجّل خطوتَي تنظيف الموضع وتأهيله في بندين.",
+          "grade": "original",
+          "refs": [
+            "mptf-shmaitieh-and-deir-wholesale-market-baseline-and-plan-2025"
+          ]
+        },
+        {
+          "id": "network",
+          "title": "قياس حركة الخضر بين الريف والمدينة",
+          "text": "ترتبط السوقان ضمن خطة لإحياء الصلة بين منتجي الريف وتجار الجملة. ويمكن قياس عودة الاتصال بعد مقارنة وصول الخضر والأصناف المعروضة ودفاتر التداول في الموضعين خلال مواسم متزامنة.",
+          "grade": "unresolved",
+          "refs": [
+            "mptf-shmaitieh-and-deir-wholesale-market-baseline-and-plan-2025"
+          ]
+        }
+      ],
+      "axis": "economy",
+      "period": "recent",
+      "topic": "تأهيل موضعي تبادل في المدينة والريف",
+      "focus": "سوق الجملة ومراحل تجهيزها قبل البيع",
+      "batch": 15,
+      "edition": 34,
+      "places": [
+        "deir",
+        "shumaytiyya-village",
+        "shmaitieh-wholesale-market-place",
+        "deir-city-wholesale-market-un-plan-place"
+      ],
+      "question": "shmaitieh-and-deir-wholesale-markets-different-rehabilitation-stages-next"
+    },
+    {
+      "id": "qamishli-deiri-kallash-workshop-transfer-and-size-requests-2024",
+      "title": "من الدير إلى القامشلي، انتقال حرفة الكلاش بالتدرّب في الدكّان",
+      "summary": "تروي مقابلة في القامشلي انتقال خبرة تفصيل الكلاش من حرفيّين من دير الزور إلى عامل تعلّم عندهم. وتبيّن لماذا ظلّ بعض المشترين يقصدون الدكّان للتفصيل.",
+      "scope": "القامشلي ودير الزور في شهادة منشورة سنة 2024",
+      "related": [
+        "deir-klash-family-and-neighborhood-workshops",
+        "jadid-baggara-family-carpentry-and-tabqa-workshop-knowledge-2026"
+      ],
+      "sections": [
+        {
+          "id": "training",
+          "title": "العمل المأجور طريقاً للتعلّم",
+          "text": "يقول صانع الكلاش في المقابلة إنه بدأ عاملاً عند جماعة من دير الزور في الدكّان القامشليّ، وتعلّم منهم المهنة. ينتقل الأثر هنا عبر العمل المباشر مع الصانع، ويمكن مقارنة اسم الدكّان بتاريخ تأسيسه حين يظهر سند محلّي.",
+          "grade": "single",
+          "refs": [
+            "welat-qamishli-deiri-kallash-apprenticeship-2024"
+          ]
+        },
+        {
+          "id": "size",
+          "title": "المقاس وجهة استمرار الطلب",
+          "text": "يجعل الصانع أخذ المقاس وصنع القالب جزءاً من تلبية الطلب لمن لا تناسبهم الأحذية الجاهزة في السوق، ويذكر إعداد القالب والخياطة ضمن العمل. يضيء الوصف جانباً من ارتباط استمرار الدكّان بطلبيات محدّدة.",
+          "grade": "single",
+          "refs": [
+            "welat-qamishli-deiri-kallash-apprenticeship-2024"
+          ]
+        },
+        {
+          "id": "duration",
+          "title": "عمر الدكّان في ذاكرة راويه",
+          "text": "قدّر الصانع عمر المحلّ بما يزيد على سبعين عاماً. تفيد الشهادة في ترتيب البحث عن سجلّ إشغال قديم أو إعلان أو صورة تثبّت عنوان الدكّان وزمن استقرار المهنة في القامشلي.",
+          "grade": "unresolved",
+          "refs": [
+            "welat-qamishli-deiri-kallash-apprenticeship-2024"
+          ]
+        }
+      ],
+      "axis": "heritage",
+      "period": "recent",
+      "topic": "انتقال حرفة الأحذية بين المدينتين",
+      "focus": "أجرة التدرّب وحاجة الزبون إلى التفصيل",
+      "batch": 15,
+      "edition": 34,
+      "places": [
+        "deir",
+        "qamishli-city"
+      ],
+      "question": "qamishli-deiri-kallash-workshop-transfer-and-size-requests-2024-next"
+    },
+    {
+      "id": "deir-public-bakeries-joura-and-automatic-lines-rehabilitation-2026",
+      "title": "فرن الجورة والفرن الآليّ في سلسلة تجهيز الخبز في دير الزور",
+      "summary": "يوثّق الخبر بداية تأهيل فرنين عامّين، ويبيّن الفرق بين صيانة بناء فرن الجورة وإضافة خطوط إنتاج مخطّطة في الفرن الآليّ.",
+      "scope": "مدينة دير الزور وحيّ الجورة، آذار 2026",
+      "related": [
+        "deir-grain-receiving-centres-june-2026",
+        "deir-wheat-silo-capacity-and-receiving-centres-april-2026"
+      ],
+      "sections": [
+        {
+          "id": "phase",
+          "title": "فرنان بدأ تأهيلهما من أصل أربعة",
+          "text": "أعلن الخبر بداية تأهيل فرنين عامّين في دير الزور من خطة تستهدف أربعة أفران على مراحل بحسب مدير المؤسسة. تُبيّن المقارنة بين العددين مسافةً بين ما بدأ العمل فيه وبين نطاق التغطية المقرّر للبرنامج.",
+          "grade": "single",
+          "refs": [
+            "sana-deir-public-bakeries-two-first-stage-march-2026"
+          ]
+        },
+        {
+          "id": "works",
+          "title": "نوع العمل في كلّ موقع",
+          "text": "ينصّ التقرير على إضافة خطّي إنتاج للفرن الآليّ ضمن البرنامج، ويذكر إصلاح البناء وتحديث التجهيز في فرن الجورة. تحدّد البنود طريقة اختلاف قياس العمل بين منشأة تحتاج خطوطاً وبين أخرى تتطلب تأهيل البناء والمنظومة.",
+          "grade": "single",
+          "refs": [
+            "sana-deir-public-bakeries-two-first-stage-march-2026"
+          ]
+        },
+        {
+          "id": "daily",
+          "title": "أثر التأهيل في وصول الخبز",
+          "text": "ربط المسؤولون أعمالهم بارتفاع الطلب بعد عودة أسر إلى المدينة. ويحتاج قياس التحسّن إلى معرفة الإنتاج اليوميّ وتاريخ بدء إنتاج كل خطّ ومواقع التوزيع في المدة نفسها، إلى جانب بيان العمل الهندسيّ.",
+          "grade": "unresolved",
+          "refs": [
+            "sana-deir-public-bakeries-two-first-stage-march-2026"
+          ]
+        }
+      ],
+      "axis": "economy",
+      "period": "recent",
+      "topic": "مراحل تجهيز الأفران وخطوط الخبز",
+      "focus": "عدد الأفران التي بدأ العمل بها واتّساع الخطّة",
+      "batch": 15,
+      "edition": 34,
+      "places": [
+        "deir",
+        "joura"
+      ],
+      "question": "deir-public-bakeries-joura-and-automatic-lines-rehabilitation-2026-next"
+    },
+    {
+      "id": "deir-cotton-ginning-capacity-and-aleppo-raw-cotton-route-1978",
+      "title": "من حقول دير الزور إلى محالجها ومحالج حلب في تقييم 1978",
+      "summary": "يشرح تقرير تقييم معمل البذور الزيتيّة كيف أثّر توزّع المحالج في مسار القطن القادم من دير الزور والحسكة والرقة.",
+      "scope": "محافظات دير الزور والحسكة والرقة وحلب، تقييم سنة 1978 وتوقّعات 1981–1982",
+      "related": [
+        "deir-1970-pumps-tractors-and-cultivated-land-distribution",
+        "euphrates-state-irrigation-metral-targets-and-prior-pumping-1987"
+      ],
+      "sections": [
+        {
+          "id": "places",
+          "title": "توزّع المحصول وطاقة المحالج",
+          "text": "قدّر التقرير أن المحافظات الثلاث، الحسكة ودير الزور والرقة، تسهم بنحو ثلاثة أخماس المحصول السوري من القطن. ويذكر أن حلب كانت تضم نحو ثلاثة أخماس طاقة الحلج الوطنيّة، ما جعل جزءاً كبيراً من القطن الخام المزروع في الشرق يشحن إلى محالجها.",
+          "grade": "original",
+          "refs": [
+            "ibrd-deir-cotton-ginning-and-aleppo-routes-1978"
+          ]
+        },
+        {
+          "id": "capacity",
+          "title": "سعة محلج دير الزور في الخطة",
+          "text": "ينصّ التقرير على رفع سعة استقبال القطن الخام في محلج دير الزور من ستين ألف طن سنوياً إلى سبعين ألفاً وفق الخطة. يشير الرقم الأول إلى السعة التي بنى عليها معدّو التقييم، والثاني إلى القدرة التي يفترض بلوغها بعد التوسعة.",
+          "grade": "original",
+          "refs": [
+            "ibrd-deir-cotton-ginning-and-aleppo-routes-1978"
+          ]
+        },
+        {
+          "id": "trips",
+          "title": "قراءة استمرار النقل إلى حلب",
+          "text": "في تقدير معدّي التقرير بقيت حمولة من الحسكة ودير الزور ومحصول الرقة متّجهة إلى حلب للحلج حتى بعد التوسعة المفترضة. تُختبر خريطة المسالك بكشوف الإرسال في مواسم التنفيذ لتعيين مقدار ما شُحن بالفعل.",
+          "grade": "unresolved",
+          "refs": [
+            "ibrd-deir-cotton-ginning-and-aleppo-routes-1978"
+          ]
+        }
+      ],
+      "axis": "economy",
+      "period": "modern",
+      "topic": "مسالك القطن الخام بين حقول الشرق ومحالج حلب",
+      "focus": "محلّ الإنتاج وطاقة الحلج ومسار الحمولة",
+      "batch": 15,
+      "edition": 34,
+      "places": [
+        "deir",
+        "raqqa",
+        "deir-cotton-gin-archive-place",
+        "aleppo-city"
+      ],
+      "question": "deir-cotton-ginning-capacity-and-aleppo-raw-cotton-route-1978-next"
+    },
+    {
+      "id": "deir-oilseed-mill-project-and-cottonseed-products-1978",
+      "title": "بذور القطن من محلج دير الزور إلى معمل الزيت في مخطّط 1978",
+      "summary": "يُبيّن التقرير مسار البذور بعد الحلج، ويُميّز الكميّات المخطّطة للمعالجة من زيت النبات والعلف المتوقع إنتاجهما.",
+      "scope": "دير الزور وتوريد البذور من الحسكة، مشروع معمل البذور الزيتيّة في تقييم 1978",
+      "related": [
+        "deir-cotton-ginning-capacity-and-aleppo-raw-cotton-route-1978",
+        "deir-oilseed-project-site-title-and-loan-cancellation-1981"
+      ],
+      "sections": [
+        {
+          "id": "transfers",
+          "title": "تقصير الرحلة بين المحلج ومعمل الزيت",
+          "text": "يعالج التقرير اقتراح معالجة بذور القطن الواردة من محالج منطقة دير الزور والحسكة في معمل زيت بدير الزور. وفي مسار المقارنة تستمرّ البذور بالذهاب إلى حلب للمعالجة ثم تُعاد منتجات منها الزيت والكُسبة إلى أسواق الشرق.",
+          "grade": "original",
+          "refs": [
+            "ibrd-deir-oilseed-processing-and-product-flow-1978"
+          ]
+        },
+        {
+          "id": "output",
+          "title": "مدخلات مصنع مقترح ومخرجاته",
+          "text": "قدّر التقييم في حالة التشغيل الكامل معالجة خمسة وسبعين ألف طن من بذور القطن وستة آلاف طن من فول الصويا سنوياً. وقدّر إنتاج أربعة عشر ألفاً ومئة طن من الزيت النباتي ونحو ثمانية وثلاثين ألفاً وخمسمئة طن من حبيبات كُسبة المحصولين.",
+          "grade": "original",
+          "refs": [
+            "ibrd-deir-oilseed-processing-and-product-flow-1978"
+          ]
+        },
+        {
+          "id": "delivery",
+          "title": "تمييز بدء العمل من الحصيلة",
+          "text": "تصف الوثيقة مجاورة المحلج والمعمل ضمن خطة التنفيذ. ويتيح العثور على سجلّ الاستلام أو إنتاج أول موسم مقارنة ما دخل المعمل من البذور بما بيع من الزيت والكُسبة للبلدات والأسواق.",
+          "grade": "unresolved",
+          "refs": [
+            "ibrd-deir-oilseed-processing-and-product-flow-1978"
+          ]
+        }
+      ],
+      "axis": "economy",
+      "period": "modern",
+      "topic": "معالجة بذور القطن ونقل الزيت والعلف",
+      "focus": "انتقال السلعة بين الحلج واستخراج الزيت",
+      "batch": 15,
+      "edition": 34,
+      "places": [
+        "deir",
+        "deir-historic-oilseed-project-place"
+      ],
+      "question": "deir-oilseed-mill-project-and-cottonseed-products-1978-next"
+    },
+    {
+      "id": "deir-artisan-workshop-estimate-household-assumptions-2018",
+      "title": "الحرفيّ والعامل وأسرته في تقدير صحفي لدير الزور سنة 2018",
+      "summary": "يفحص البحث كيف انتقل تقرير قاسيون من تقدير عدد الحرفيين إلى تقدير العمال والأسر، ويثبت الافتراضات التي تحكم قراءة الأعداد.",
+      "scope": "دير الزور، تقرير صحفي مؤرّخ في أيار 2018",
+      "related": [
+        "jadid-baggara-family-carpentry-and-tabqa-workshop-knowledge-2026",
+        "deir-cotton-gin-and-spinning-company-in-retrospective-industry-list"
+      ],
+      "sections": [
+        {
+          "id": "baseline",
+          "title": "من أين بدأ التقدير؟",
+          "text": "أورد التقرير نحو تسعة آلاف حرفيّ في دير الزور، وذكر تفاوت عدد العاملين عند الحرفيّ. يحتفظ الأرشيف بالعدد بوصفه تقديراً صحفيّاً، ويبحث عن سنة سجلّ القيد ومداه إن عثر على قاعدة إحصائيّة وراء رقم الحرفيين.",
+          "grade": "single",
+          "refs": [
+            "kassioun-deir-artisans-employment-estimate-may2018"
+          ]
+        },
+        {
+          "id": "arithmetic",
+          "title": "ما الذي عدّه حاصل الضرب؟",
+          "text": "استعمل الكاتب متوسطاً افتراضياً قدره خمسة عمّال وضربه في عدد الحرفيّين فوصل إلى نحو خمسة وأربعين ألفاً. إذا قُرئ المتوسط على أنه عدد العمّال لدى كل حرفيّ، فالناتج يمثّل العمّال التابعين، وإضافة أصحاب الورش أنفسهم تحتاج إلى خطوة أخرى. تُحفظ عبارة التقرير مع ملاحظة هذا الالتباس في المقام.",
+          "grade": "single",
+          "refs": [
+            "kassioun-deir-artisans-employment-estimate-may2018"
+          ]
+        },
+        {
+          "id": "households",
+          "title": "حدود الاستدلال على الأسر",
+          "text": "يشتقّ التقرير تقدير الإعالة من متوسط آخر لحجم الأسرة. يتطلّب تقدير الأسر الفريدة فصل العامل عن الحرفيّ في الدفتر، ومعرفة عدد أفراد كلّ أسرة وتعدّد العاملين منها في الورشة أو المهنة نفسها.",
+          "grade": "unresolved",
+          "refs": [
+            "kassioun-deir-artisans-employment-estimate-may2018"
+          ]
+        }
+      ],
+      "axis": "economy",
+      "period": "recent",
+      "topic": "عدد الحرفيّين والعمل المرتبط بالدكّان",
+      "focus": "وحدات العدّ ومقارنة الخبر بسجل المهن",
+      "batch": 15,
+      "edition": 34,
+      "places": [
+        "deir"
+      ],
+      "question": "deir-artisan-workshop-estimate-household-assumptions-2018-next"
+    },
+    {
+      "id": "deir-oilseed-project-site-title-and-loan-cancellation-1981",
+      "title": "موقع معمل البذور الزيتيّة وإلغاء اتفاقه سنة 1981",
+      "summary": "يفصّل تقرير المراجعة ما جرى بين توقيع الاتفاق وعرض شروط التنفيذ وإلغاء القرض، ويحفظ رتبة الأخبار المتعلّقة بموقع معمل دير الزور.",
+      "scope": "دير الزور، اتفاق 1978 وإلغاؤه سنة 1981 كما راجعه تقرير 1982",
+      "related": [
+        "deir-oilseed-mill-project-and-cottonseed-products-1978",
+        "deir-cotton-ginning-capacity-and-aleppo-raw-cotton-route-1978"
+      ],
+      "sections": [
+        {
+          "id": "sequence",
+          "title": "من التوقيع إلى الإلغاء",
+          "text": "يسجّل التقرير توقيع الاتفاق في 13 كانون الأول 1978 وإلغاء القرض في أيار 1981 بطلب من الحكومة قبل دخوله حيّز النفاذ. يفيد هذا التسلسل في تمييز أحكام تقييم المصنع في 1978 من مآل الاتفاق الذي كان يفترض تمويله.",
+          "grade": "original",
+          "refs": [
+            "ibrd-deir-oilseed-project-performance-audit-1982"
+          ]
+        },
+        {
+          "id": "site",
+          "title": "ملكيّة موقع البناء في تقارير البعثات",
+          "text": "تضمّنت شروط النفاذ إثبات ملكيّة موقع البناء في دير الزور وتعيين الاستشاريّين. تنقل المراجعة إفادة الجهة المعنيّة لبعثة آذار 1979 بتأمين الموقع، ثم تصف حدود ما استطاعت بعثة شباط 1980 التحقّق منه بشأن استيفاء الشروط.",
+          "grade": "original",
+          "refs": [
+            "ibrd-deir-oilseed-project-performance-audit-1982"
+          ]
+        },
+        {
+          "id": "separate",
+          "title": "الملفّ اللاحق للموقع",
+          "text": "تغلق المراجعة ملفّ اتفاق محدّد رقم 1631-SYR. يبقى البحث في حمل الموقع بعد ذلك اسماً آخر أو إدراجه في مشروع محلّي مرتبطاً بمحضر تخصيص مستقلّ أو سجلّ بناء وتشغيل يسمّي الجهة والمكان والتاريخ.",
+          "grade": "unresolved",
+          "refs": [
+            "ibrd-deir-oilseed-project-performance-audit-1982"
+          ]
+        }
+      ],
+      "axis": "institutions",
+      "period": "modern",
+      "topic": "مآل اتفاق معمل البذور الزيتيّة وموقعه",
+      "focus": "التوقيع وشروط النفاذ والإلغاء",
+      "batch": 15,
+      "edition": 34,
+      "places": [
+        "deir",
+        "deir-historic-oilseed-project-place"
+      ],
+      "question": "deir-oilseed-project-site-title-and-loan-cancellation-1981-next"
     }
   ],
   "releases": [
@@ -54580,6 +56572,11 @@
       "edition": 33,
       "count": 25,
       "notes": "خمس وعشرون دراسة تُكمل دفعة «السواقي وحقوق الماء». توثّق أسماء الحقول والقنوات في الفرات والخابور، وتقرأ سجلات الطمي والتصريف ومساحات الريّ، وتتابع أعمال البزل ومناوبات السقي وتسليم المشاريع في ريف دير الزور."
+    },
+    {
+      "edition": 34,
+      "count": 25,
+      "notes": "خمس وعشرون دراسة تفتتح دفعة «الحرف ومسالك السلع». توثّق لقى النسيج والخزف والنقود من دورا، وتقرأ سجلات الجمارك وغرفة التجارة، وتتبع القطن والقمح والكمأة بين الورشة والمحلج والسوق."
     }
   ]
 }
