@@ -469,7 +469,25 @@
       "deir-1994-2004-district-totals-jica-annex",
       "deir-reach-shelter-documents-six-subdistricts-2018",
       "deir-abu-kamal-four-nahiyas-1994-2004",
-      "deir-huweiqa-hamidiyya-home-and-shop-returns-dec2026"
+      "deir-huweiqa-hamidiyya-home-and-shop-returns-dec2026",
+      "deir-joura-thawra-two-names-and-city-maps",
+      "deir-wadi-street-joura-workshops-and-road-use-2011",
+      "deir-friday-market-from-thawra-to-port-said-july2022",
+      "deir-qusoor-joura-other-district-rent-offers-may2021",
+      "deir-ardi-return-services-two-reports-2025",
+      "deir-ardi-water-and-sewer-stages-2026",
+      "deir-arfi-bousaraya-connections-2018-2025",
+      "deir-1850-plan-claim-and-aloe-1873",
+      "deir-nantes-annual-reports-runs-1928-1933",
+      "deir-ocha-2017-husainia-city-village",
+      "deir-ocha-2017-central-neighbourhood-codes",
+      "deir-regional-map-ca246-and-lyon-editions",
+      "deir-i37e-calcutta-and-ams-map-editions",
+      "deir-sanjak-1929-1930-map-in-nantes",
+      "deir-2015-water-supply-neighbourhood-chart",
+      "deir-2015-sanitation-and-waste-neighbourhood-map",
+      "deir-old-airport-workers-baladi-ahla-june2025",
+      "deir-port-said-road-rehabilitation-2026"
     ],
     "questions": [
       "identify-crossings",
@@ -700,7 +718,13 @@
       "deir-2026-ddd-followup-intents",
       "deir-2026-unhcr-two-returns-durable-residence",
       "deir-2018-shelter-counting-unit",
-      "deir-huweiqa-hamidiyya-reoccupation-service-ledger"
+      "deir-huweiqa-hamidiyya-reoccupation-service-ledger",
+      "deir-2017-center-codes-map-origin",
+      "deir-ca246-map-visible-city-fabric",
+      "deir-i37e-printing-relationship",
+      "deir-nantes-1593h9-map-image",
+      "deir-nantes-annual-reports-civil-streets",
+      "deir-1850-urban-plan-citation"
     ],
     "area": "city",
     "lat": 35.33117867,
@@ -753,7 +777,10 @@
       "deir-chesney-houses-count-and-canal-1850",
       "deir-population-in-baedeker-and-musil-1906-1912",
       "deir-mahalls-in-musil-arrival-april1912",
-      "deir-bell-qadi-debt-hearing-march1909"
+      "deir-bell-qadi-debt-hearing-march1909",
+      "deir-1850-plan-claim-and-aloe-1873",
+      "deir-ocha-2017-central-neighbourhood-codes",
+      "deir-2021-photogrammetry-three-public-landmarks"
     ],
     "questions": [
       "old-city-boundaries",
@@ -766,7 +793,9 @@
       "deir-bedding-original-object-labels",
       "amsha-dadouni-dwelling-and-witness",
       "balangi-mosul-trade-records",
-      "deir-chesney-houses-count-register"
+      "deir-chesney-houses-count-register",
+      "deir-2021-photogrammetry-model-catalogue",
+      "deir-1850-urban-plan-citation"
     ],
     "area": "city",
     "lat": null,
@@ -800,7 +829,8 @@
       "deir-wood-market-architecture-and-crafts",
       "deir-souk-miri-construction-chronology",
       "deir-birecik-khan-and-market-name",
-      "deir-covered-market-hamza-bridal-fabrics"
+      "deir-covered-market-hamza-bridal-fabrics",
+      "deir-maysat-street-municipal-works-2022"
     ],
     "questions": [
       "market-trades",
@@ -1428,7 +1458,10 @@
       "fayyad-house-rashdiyah-caption-and-ownership",
       "amsha-dadouni-rudaysat-old-deir-trade",
       "deir-mahalls-in-musil-arrival-april1912",
-      "deir-huweiqa-hamidiyya-home-and-shop-returns-dec2026"
+      "deir-huweiqa-hamidiyya-home-and-shop-returns-dec2026",
+      "deir-tally-of-church-buildings-two-surveys",
+      "deir-2015-water-supply-neighbourhood-chart",
+      "deir-2015-sanitation-and-waste-neighbourhood-map"
     ],
     "questions": [
       "old-deir-landing-coordinate",
@@ -1441,7 +1474,8 @@
       "rashdiyah-fayyad-house-divan-record",
       "amsha-dadouni-dwelling-and-witness",
       "deir-musil-serai-and-mahalls-map-key",
-      "deir-huweiqa-hamidiyya-reoccupation-service-ledger"
+      "deir-huweiqa-hamidiyya-reoccupation-service-ledger",
+      "deir-armenian-catholic-church-map-entry"
     ],
     "area": "city",
     "lat": 35.33728,
@@ -1471,7 +1505,9 @@
       "deir-klash-family-and-neighborhood-workshops",
       "deir-habiyya-and-eid-courtyards",
       "deir-return-busayrah-qusoor-november-2017",
-      "deir-collective-shelter-child-support-may2018"
+      "deir-collective-shelter-child-support-may2018",
+      "deir-qusoor-joura-other-district-rent-offers-may2021",
+      "deir-2015-water-supply-neighbourhood-chart"
     ],
     "questions": [
       "qusoor-first-zoning",
@@ -1504,11 +1540,17 @@
       "deir-city-bus-lines-2026",
       "deir-klash-family-and-neighborhood-workshops",
       "deir-return-busayrah-qusoor-november-2017",
-      "deir-collective-shelter-child-support-may2018"
+      "deir-collective-shelter-child-support-may2018",
+      "deir-joura-thawra-two-names-and-city-maps",
+      "deir-wadi-street-joura-workshops-and-road-use-2011",
+      "deir-friday-market-from-thawra-to-port-said-july2022",
+      "deir-qusoor-joura-other-district-rent-offers-may2021",
+      "deir-ardi-return-services-two-reports-2025"
     ],
     "questions": [
       "deir-city-bus-court-route-2026",
-      "deir-2018-return-rolls-qusoor-joura"
+      "deir-2018-return-rolls-qusoor-joura",
+      "deir-joura-thawra-naming-decree"
     ],
     "area": "city",
     "lat": null,
@@ -1533,9 +1575,14 @@
     ],
     "articles": [
       "deir-joura-thawra-western-growth",
-      "deir-habitat-displacement-2015"
+      "deir-habitat-displacement-2015",
+      "deir-joura-thawra-two-names-and-city-maps",
+      "deir-friday-market-from-thawra-to-port-said-july2022"
     ],
-    "questions": [],
+    "questions": [
+      "deir-joura-thawra-naming-decree",
+      "deir-friday-market-transfer-followup"
+    ],
     "area": "city",
     "lat": 35.3474,
     "lon": 40.12167,
@@ -1560,9 +1607,15 @@
       "un-deir-neighborhood-map1"
     ],
     "articles": [
-      "ali-bek-ardi-neighborhood-name"
+      "ali-bek-ardi-neighborhood-name",
+      "deir-ardi-return-services-two-reports-2025",
+      "deir-ardi-water-and-sewer-stages-2026",
+      "deir-ocha-2017-central-neighbourhood-codes",
+      "deir-hassan-taha-street-urban-link"
     ],
-    "questions": [],
+    "questions": [
+      "deir-ardi-water-and-sewer-reception"
+    ],
     "area": "city",
     "lat": null,
     "lon": null,
@@ -1592,7 +1645,8 @@
       "deir-dar-al-muallimat-1955-1957",
       "deir-may-2026-flood-local-riverbanks",
       "deir-sawwas-licorice-family-hawaj-and-sell",
-      "deir-huweiqa-hamidiyya-home-and-shop-returns-dec2026"
+      "deir-huweiqa-hamidiyya-home-and-shop-returns-dec2026",
+      "deir-2015-sanitation-and-waste-neighbourhood-map"
     ],
     "questions": [
       "huweiqa-street-alias",
@@ -1627,7 +1681,9 @@
       "deir-jbeila-workers-landline-recovery-2026",
       "deir-straw-sulayman-chair-workshops",
       "deir-klash-family-and-neighborhood-workshops",
-      "deir-jbeila-ramadan-drink-stalls-2025"
+      "deir-jbeila-ramadan-drink-stalls-2025",
+      "deir-qusoor-joura-other-district-rent-offers-may2021",
+      "deir-ardi-return-services-two-reports-2025"
     ],
     "questions": [
       "deir-city-bus-court-route-2026",
@@ -1656,9 +1712,15 @@
     ],
     "articles": [
       "deir-eastward-khsarat-sinaa-harabish",
-      "deir-western-post-offices-and-counters-2026"
+      "deir-western-post-offices-and-counters-2026",
+      "deir-ocha-eastern-neighbourhood-terminology",
+      "deir-2015-water-supply-neighbourhood-chart",
+      "deir-port-said-road-rehabilitation-2026"
     ],
-    "questions": [],
+    "questions": [
+      "deir-eastern-atlas-settlement-designation",
+      "deir-port-said-2026-completion-record"
+    ],
     "area": "city",
     "lat": null,
     "lon": null,
@@ -1684,7 +1746,10 @@
     ],
     "articles": [
       "deir-old-airfield-hittin-name",
-      "deir-old-airfield-recouly-journey-1922"
+      "deir-old-airfield-recouly-journey-1922",
+      "deir-ocha-eastern-neighbourhood-terminology",
+      "deir-2015-water-supply-neighbourhood-chart",
+      "deir-old-airport-workers-baladi-ahla-june2025"
     ],
     "questions": [
       "old-airfield-hittin-perimeter"
@@ -1715,7 +1780,8 @@
       "deir-takaya-industry-sewer-2026",
       "deir-rawi-takiyya-teaching-and-foundation",
       "deir-mingana-worship-postcards",
-      "deir-habiyya-and-eid-courtyards"
+      "deir-habiyya-and-eid-courtyards",
+      "deir-hassan-taha-street-urban-link"
     ],
     "questions": [
       "deir-rawi-waqf-and-care-records",
@@ -1771,7 +1837,8 @@
       "deir-habitat-municipal-boundary-2006",
       "deir-habitat-2010-population-baseline",
       "deir-habitat-displacement-2015",
-      "deir-school-operations-habitat-2015"
+      "deir-school-operations-habitat-2015",
+      "deir-joura-thawra-two-names-and-city-maps"
     ],
     "questions": [
       "deir-census-urban-series-boundaries"
@@ -1911,7 +1978,9 @@
     ],
     "articles": [
       "deir-city-bus-lines-2026",
-      "deir-jbeila-workers-landline-recovery-2026"
+      "deir-jbeila-workers-landline-recovery-2026",
+      "deir-qusoor-joura-other-district-rent-offers-may2021",
+      "deir-old-airport-workers-baladi-ahla-june2025"
     ],
     "questions": [],
     "area": "city",
@@ -1964,13 +2033,15 @@
       "deir-mingana-worship-postcards",
       "deir-tea-coffeehouses-damascus-and-deir",
       "deir-mahalls-in-musil-arrival-april1912",
-      "deir-huweiqa-hamidiyya-home-and-shop-returns-dec2026"
+      "deir-huweiqa-hamidiyya-home-and-shop-returns-dec2026",
+      "deir-hassan-taha-street-urban-link"
     ],
     "questions": [
       "almahmoud-shoemakers-workshop-record",
       "deir-rawi-waqf-and-care-records",
       "deir-takaya-built-neighborhood-captions",
-      "deir-musil-serai-and-mahalls-map-key"
+      "deir-musil-serai-and-mahalls-map-key",
+      "deir-hassan-taha-street-naming-and-segments"
     ],
     "area": "city",
     "lat": 35.33398,
@@ -2118,10 +2189,12 @@
       "sana-deir-umari-mosque-2026"
     ],
     "articles": [
-      "deir-umari-hazaa-and-waqf-shops"
+      "deir-umari-hazaa-and-waqf-shops",
+      "deir-2021-photogrammetry-three-public-landmarks"
     ],
     "questions": [
-      "deir-umari-waqf-register"
+      "deir-umari-waqf-register",
+      "deir-2021-photogrammetry-model-catalogue"
     ]
   },
   {
@@ -2176,11 +2249,13 @@
     "articles": [
       "deir-armenian-holy-martyrs-memorial",
       "deir-armenian-president-memorial-visit-2010",
-      "deir-armenians-1919-rescue-photo-record"
+      "deir-armenians-1919-rescue-photo-record",
+      "deir-tally-of-church-buildings-two-surveys"
     ],
     "questions": [
       "deir-armenian-memorial-construction-file",
-      "deir-1919-adamyan-photo-archive-number"
+      "deir-1919-adamyan-photo-archive-number",
+      "deir-armenian-catholic-church-map-entry"
     ]
   },
   {
@@ -2202,7 +2277,8 @@
       "northpress-deir-churches-after-conflict"
     ],
     "articles": [
-      "deir-syriac-orthodox-liturgy-2018"
+      "deir-syriac-orthodox-liturgy-2018",
+      "deir-tally-of-church-buildings-two-surveys"
     ],
     "questions": []
   },
@@ -2325,9 +2401,12 @@
       "sana-covered-souk"
     ],
     "articles": [
-      "deir-wood-market-architecture-and-crafts"
+      "deir-wood-market-architecture-and-crafts",
+      "deir-2021-photogrammetry-three-public-landmarks"
     ],
-    "questions": []
+    "questions": [
+      "deir-2021-photogrammetry-model-catalogue"
+    ]
   },
   {
     "id": "rashdiyah-riverbank-place",
@@ -3489,7 +3568,8 @@
       "furat-siyasiya-mayadin-project-progress-december-2026"
     ],
     "articles": [
-      "deir-siyasiya-bridge-progress-2026-three-reports"
+      "deir-siyasiya-bridge-progress-2026-three-reports",
+      "deir-old-airport-workers-baladi-ahla-june2025"
     ],
     "questions": [
       "deir-siyasiya-bridge-acceptance-log"
@@ -3584,7 +3664,9 @@
     ],
     "articles": [
       "deir-hamidiyya-post-offices-damage-survey-jan-2026",
-      "deir-huweiqa-hamidiyya-home-and-shop-returns-dec2026"
+      "deir-huweiqa-hamidiyya-home-and-shop-returns-dec2026",
+      "deir-qusoor-joura-other-district-rent-offers-may2021",
+      "deir-2015-water-supply-neighbourhood-chart"
     ],
     "questions": [
       "deir-huweiqa-hamidiyya-reoccupation-service-ledger"
@@ -4029,6 +4111,412 @@
     ],
     "questions": [
       "deir-1981-census-volume-title-sheet"
+    ]
+  },
+  {
+    "id": "port-said-street",
+    "name": "شارع بورسعيد",
+    "aliases": [
+      "شارع بور سعيد",
+      "Port Said Street"
+    ],
+    "kind": "محور مروريّ وتجاريّ",
+    "description": "يرد في إعلان نقل سوق الجمعة سنة 2022، وفي متابعة صيانة المقطع المؤدّي إلى هرابش سنة 2026.",
+    "precision": "تعيين وصفيّ من المصدر المسمّى.",
+    "area": "city",
+    "lat": null,
+    "lon": null,
+    "reference": null,
+    "sources": [
+      "furat-deir-friday-market-transfer-july2022",
+      "furat-port-said-works-apr2026"
+    ],
+    "articles": [
+      "deir-port-said-road-rehabilitation-2026",
+      "deir-friday-market-from-thawra-to-port-said-july2022",
+      "deir-qusoor-joura-other-district-rent-offers-may2021",
+      "deir-arfi-bousaraya-connections-2018-2025"
+    ],
+    "questions": [
+      "deir-friday-market-transfer-followup",
+      "deir-arfi-street-opening-record",
+      "deir-port-said-2026-completion-record"
+    ]
+  },
+  {
+    "id": "al-arfi-neighborhood",
+    "name": "حيّ العرفيّ",
+    "aliases": [
+      "العرفي",
+      "Al Arfi"
+    ],
+    "kind": "حيّ في المدينة",
+    "description": "يفصّل خبر 2018 محوَرَي فتح الطريق المرتبطَين بالحيّ.",
+    "precision": "تعيين وصفيّ من المصدر المسمّى.",
+    "area": "city",
+    "lat": null,
+    "lon": null,
+    "reference": null,
+    "sources": [
+      "snacksyrian-deir-arfi-roads-oct2018"
+    ],
+    "articles": [
+      "deir-arfi-bousaraya-connections-2018-2025",
+      "deir-qusoor-joura-other-district-rent-offers-may2021"
+    ],
+    "questions": [
+      "deir-arfi-street-opening-record"
+    ]
+  },
+  {
+    "id": "bousaraya-street",
+    "name": "شارع البوسرايا",
+    "aliases": [
+      "البوسرايا",
+      "شارع البو سرايا"
+    ],
+    "kind": "شارع في المدينة",
+    "description": "يرد طرفًا في فتح طريق نحو بورسعيد في خبر 2018، وفي متابعة خدمات الحيّ عام 2025.",
+    "precision": "تعيين وصفيّ من المصدر المسمّى.",
+    "area": "city",
+    "lat": null,
+    "lon": null,
+    "reference": null,
+    "sources": [
+      "snacksyrian-deir-arfi-roads-oct2018",
+      "almashhad-deir-ghazi-ayyash-and-bousaraya-dec2025"
+    ],
+    "articles": [
+      "deir-arfi-bousaraya-connections-2018-2025"
+    ],
+    "questions": [
+      "deir-arfi-street-opening-record"
+    ]
+  },
+  {
+    "id": "employees-neighborhood",
+    "name": "حيّ الموظّفين",
+    "aliases": [
+      "حي الموظفين",
+      "الموظفين"
+    ],
+    "kind": "حيّ سكنيّ",
+    "description": "يرد في وصف حرمون لنشأة العمران، وترد صلته بالبوسرايا في متابعة محليّة أواخر 2025.",
+    "precision": "تعيين وصفيّ من المصدر المسمّى.",
+    "area": "city",
+    "lat": null,
+    "lon": null,
+    "reference": null,
+    "sources": [
+      "harmoon-deir-central-west",
+      "almashhad-deir-ghazi-ayyash-and-bousaraya-dec2025"
+    ],
+    "articles": [
+      "deir-arfi-bousaraya-connections-2018-2025"
+    ],
+    "questions": []
+  },
+  {
+    "id": "al-husainia-ocha",
+    "name": "حيّ الحسينيّة في خريطة المدينة",
+    "aliases": [
+      "الحسينية N0412",
+      "Al Husainia",
+      "N0412"
+    ],
+    "kind": "وحدة أحياء في أطلس 2017",
+    "description": "يسجّلها الأطلس ضمن نطاق رسم أحياء المدينة بالرمز N0412.",
+    "precision": "تعيين وصفيّ من المصدر المسمّى.",
+    "area": "city",
+    "lat": null,
+    "lon": null,
+    "reference": null,
+    "sources": [
+      "ocha-deir-city-reference-atlas-2017"
+    ],
+    "articles": [
+      "deir-ocha-2017-husainia-city-village"
+    ],
+    "questions": [
+      "deir-ocha-husainia-municipal-lines"
+    ]
+  },
+  {
+    "id": "husseineih-village",
+    "name": "تجمّع الحسينيّة عبر الفرات",
+    "aliases": [
+      "الحسينية C6311",
+      "Husseineih",
+      "C6311"
+    ],
+    "kind": "تجمّع في محيط المدينة",
+    "description": "يظهر بالرمز C6311 على الضفّة الأخرى من موضع N0412.",
+    "precision": "تعيين وصفيّ من المصدر المسمّى.",
+    "area": "near",
+    "lat": null,
+    "lon": null,
+    "reference": null,
+    "sources": [
+      "ocha-deir-city-reference-atlas-2017"
+    ],
+    "articles": [
+      "deir-ocha-2017-husainia-city-village"
+    ],
+    "questions": [
+      "deir-ocha-husainia-municipal-lines"
+    ]
+  },
+  {
+    "id": "hawijat-qatea",
+    "name": "حويجة كاطع",
+    "aliases": [
+      "حويجة قاطع",
+      "Hwaijet Qate’",
+      "C6528"
+    ],
+    "kind": "موضع نهريّ في أطلس المدينة",
+    "description": "اسم على مجرى الفرات ترسمه ورقة المدينة وتحفظ له الرمز C6528.",
+    "precision": "تعيين وصفيّ من المصدر المسمّى.",
+    "area": "near",
+    "lat": null,
+    "lon": null,
+    "reference": null,
+    "sources": [
+      "ocha-deir-city-reference-atlas-2017"
+    ],
+    "articles": [
+      "deir-ocha-2017-husainia-city-village"
+    ],
+    "questions": []
+  },
+  {
+    "id": "hatla-ocha",
+    "name": "حطلة في أطلس المدينة",
+    "aliases": [
+      "حطلة",
+      "Hatla",
+      "N0417"
+    ],
+    "kind": "نطاق مسمّى في أطلس 2017",
+    "description": "تظهر حطلة بالرمز N0417 على ورقة المدينة ومحيطها.",
+    "precision": "تعيين وصفيّ من المصدر المسمّى.",
+    "area": "near",
+    "lat": null,
+    "lon": null,
+    "reference": null,
+    "sources": [
+      "ocha-deir-city-reference-atlas-2017"
+    ],
+    "articles": [
+      "deir-ocha-2017-husainia-city-village"
+    ],
+    "questions": []
+  },
+  {
+    "id": "boughailia-ocha",
+    "name": "البغيليّة في أطلس المدينة",
+    "aliases": [
+      "البغيلية",
+      "Al Bougailia",
+      "N0411"
+    ],
+    "kind": "نطاق مسمّى في أطلس 2017",
+    "description": "يعيّن الأطلس اسم البغيليّة بالرمز N0411 في محيط رسم المدينة.",
+    "precision": "تعيين وصفيّ من المصدر المسمّى.",
+    "area": "near",
+    "lat": null,
+    "lon": null,
+    "reference": null,
+    "sources": [
+      "ocha-deir-city-reference-atlas-2017"
+    ],
+    "articles": [
+      "deir-ocha-2017-husainia-city-village"
+    ],
+    "questions": []
+  },
+  {
+    "id": "abu-abed-ocha",
+    "name": "حيّ أبي عابد",
+    "aliases": [
+      "حي أبو عابد",
+      "أبو عابد N0422",
+      "Abu Abed"
+    ],
+    "kind": "حيّ وسط دير الزور",
+    "description": "تظهر الوحدة بالرمز N0422 في الأطلس، وتَرِد حارة المزار ضمن الحيّ في خبر أسبق.",
+    "precision": "تعيين وصفيّ من المصدر المسمّى.",
+    "area": "city",
+    "lat": null,
+    "lon": null,
+    "reference": null,
+    "sources": [
+      "ocha-deir-city-reference-atlas-2017",
+      "kassioun-mazar-alley-2009-2010"
+    ],
+    "articles": [
+      "deir-ocha-2017-central-neighbourhood-codes",
+      "deir-six-minus-quarter-street-name-layers",
+      "deir-mazar-alley-water-and-paving-2009-2010"
+    ],
+    "questions": [
+      "deir-2017-center-codes-map-origin",
+      "deir-mazar-alley-work-orders"
+    ]
+  },
+  {
+    "id": "shuhada-ocha",
+    "name": "حيّ الشهداء",
+    "aliases": [
+      "الشهداء N0424",
+      "Shuhuda",
+      "N0424"
+    ],
+    "kind": "وحدة أحياء في أطلس 2017",
+    "description": "تُفرد ورقة المدينة الاسم والرمز N0424 في قسم أحياء الوسط.",
+    "precision": "تعيين وصفيّ من المصدر المسمّى.",
+    "area": "city",
+    "lat": null,
+    "lon": null,
+    "reference": null,
+    "sources": [
+      "ocha-deir-city-reference-atlas-2017"
+    ],
+    "articles": [
+      "deir-ocha-2017-central-neighbourhood-codes"
+    ],
+    "questions": [
+      "deir-2017-center-codes-map-origin"
+    ]
+  },
+  {
+    "id": "maysalun-ocha",
+    "name": "ميسلون في أطلس المدينة",
+    "aliases": [
+      "حي ميسلون",
+      "Maysalun",
+      "N0428"
+    ],
+    "kind": "وحدة أحياء في أطلس 2017",
+    "description": "يظهر اسم ميسلون في الطرف الشرقيّ من ورقة دير الزور.",
+    "precision": "تعيين وصفيّ من المصدر المسمّى.",
+    "area": "city",
+    "lat": null,
+    "lon": null,
+    "reference": null,
+    "sources": [
+      "ocha-deir-city-reference-atlas-2017"
+    ],
+    "articles": [
+      "deir-ocha-eastern-neighbourhood-terminology"
+    ],
+    "questions": [
+      "deir-eastern-atlas-settlement-designation"
+    ]
+  },
+  {
+    "id": "jafra-ocha",
+    "name": "الجفرة عند الطرف الشرقيّ",
+    "aliases": [
+      "قرية الجفرة",
+      "Al Jafra",
+      "N0429"
+    ],
+    "kind": "موضع شرق مدينة دير الزور",
+    "description": "تظهر الجفرة برمز N0429 في ورقة المدينة وتُسمّى قريةً في تقرير سنة 2016.",
+    "precision": "تعيين وصفيّ من المصدر المسمّى.",
+    "area": "near",
+    "lat": null,
+    "lon": null,
+    "reference": null,
+    "sources": [
+      "ocha-deir-city-reference-atlas-2017",
+      "alhal-jafra-village-and-harabish-2016"
+    ],
+    "articles": [
+      "deir-ocha-eastern-neighbourhood-terminology"
+    ],
+    "questions": [
+      "deir-eastern-atlas-settlement-designation"
+    ]
+  },
+  {
+    "id": "hassan-taha-street",
+    "name": "شارع حسن الطه",
+    "aliases": [
+      "شارع حسن طه",
+      "حسن الطه"
+    ],
+    "kind": "شارع تجاريّ",
+    "description": "تصفه المصادر صلةً من التكايا إلى ساحة الحرّيّة وحدًّا عند سوق عابد.",
+    "precision": "تعيين وصفيّ من المصدر المسمّى.",
+    "area": "city",
+    "lat": null,
+    "lon": null,
+    "reference": null,
+    "sources": [
+      "sana-hassan-taha-dec2025",
+      "harmoon-deir-central-west"
+    ],
+    "articles": [
+      "deir-hassan-taha-street-urban-link",
+      "deir-six-minus-quarter-street-name-layers"
+    ],
+    "questions": [
+      "deir-hassan-taha-street-naming-and-segments"
+    ]
+  },
+  {
+    "id": "sitt-illa-rub-street",
+    "name": "شارع ستّة إلّا ربع",
+    "aliases": [
+      "ستة الاربع",
+      "شارع الميسات",
+      "شارع الأتاسي"
+    ],
+    "kind": "شارع تجاريّ",
+    "description": "تجمع الصحافة المعاصرة بين اسمه الشعبيّ واسم الميسات، وتنقل رواية مؤرّخة عن توسعته.",
+    "precision": "تعيين وصفيّ من المصدر المسمّى.",
+    "area": "city",
+    "lat": null,
+    "lon": null,
+    "reference": null,
+    "sources": [
+      "sana-six-minus-quarter-names-2025",
+      "furat-six-minus-quarter-market-works-2022"
+    ],
+    "articles": [
+      "deir-six-minus-quarter-street-name-layers",
+      "deir-hassan-taha-street-urban-link",
+      "deir-maysat-street-municipal-works-2022",
+      "deir-mazar-alley-water-and-paving-2009-2010"
+    ],
+    "questions": [
+      "deir-sitt-illa-rub-width-and-maysat-name"
+    ]
+  },
+  {
+    "id": "mazar-alley",
+    "name": "حارة المزار",
+    "aliases": [
+      "المزار",
+      "حارة المزار في أبي عابد"
+    ],
+    "kind": "حارة في الوسط",
+    "description": "يتفرّع الزقاق عن شارع ستّة إلّا ربع في وصف قاسيون سنة 2010.",
+    "precision": "تعيين وصفيّ من المصدر المسمّى.",
+    "area": "city",
+    "lat": null,
+    "lon": null,
+    "reference": null,
+    "sources": [
+      "kassioun-mazar-alley-2009-2010"
+    ],
+    "articles": [
+      "deir-mazar-alley-water-and-paving-2009-2010"
+    ],
+    "questions": [
+      "deir-mazar-alley-work-orders"
     ]
   }
 ]

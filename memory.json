@@ -488,6 +488,50 @@
       "article": "deir-reach-shelter-documents-six-subdistricts-2018",
       "place": "deir",
       "period": "recent"
+    },
+    {
+      "id": "deir-ocha-2017-reference-map-memory",
+      "title": "ورقة أحياء دير الزور بأسمائها المزدوجة",
+      "date": "2017",
+      "source": "ocha-deir-city-reference-atlas-2017",
+      "kind": "خريطة",
+      "note": "تربط رمز المدينة ومدخلَي الحسينيّة باسم كلّ موضع في الرسم.",
+      "article": "deir-ocha-2017-husainia-city-village",
+      "place": "deir",
+      "period": "recent"
+    },
+    {
+      "id": "deir-i37e-texas-map-memory",
+      "title": "ورقة دير الزور I-37 E في مجموعة تكساس",
+      "date": "طبعة تاريخيّة",
+      "source": "texas-deir-map-ams-k501-i37e",
+      "kind": "خريطة",
+      "note": "تتبع ورقة دير الزور في فهرس الخرائط الإقليميّة على مستوى رقم اللوحة.",
+      "article": "deir-i37e-calcutta-and-ams-map-editions",
+      "place": "deir",
+      "period": "modern"
+    },
+    {
+      "id": "deir-three-landmark-models-report-memory",
+      "title": "أسماء ثلاثة معالم في جولة تصوير سنة 2021",
+      "date": "2021",
+      "source": "habitat-unit-deir-heritage-2025",
+      "kind": "تقرير توثيق مصوّر",
+      "note": "يُظْهر وصف التقرير الأجزاء التي اختارها فريق التصوير في الدير العتيق.",
+      "article": "deir-2021-photogrammetry-three-public-landmarks",
+      "place": "old-deir",
+      "period": "recent"
+    },
+    {
+      "id": "deir-port-said-april2026-report-memory",
+      "title": "صيانة مقطع في شارع بورسعيد",
+      "date": "نيسان 2026",
+      "source": "furat-port-said-works-apr2026",
+      "kind": "وصف تسجيل عامّ",
+      "note": "حدّدت متابعة الفرات نيوز المقطع بين الدلّة وهرابش.",
+      "article": "deir-port-said-road-rehabilitation-2026",
+      "place": "port-said-street",
+      "period": "recent"
     }
   ],
   "testimonies": [
@@ -777,6 +821,30 @@
       "article": "deir-huweiqa-hamidiyya-home-and-shop-returns-dec2026",
       "place": "huweiqa",
       "period": "recent"
+    },
+    {
+      "id": "deir-six-minus-quarter-widening-testimony-memory",
+      "title": "ذاكرة توسيع زقاق ستّة إلّا ربع",
+      "published": "30 تشرين الثاني 2025",
+      "recalled": "توسعة 1954 في الشهادة",
+      "source": "sana-six-minus-quarter-names-2025",
+      "access": "يُقرأ النصّ عند الجهة الناشرة.",
+      "summary": "ينسب شاهد التسمية المتداولة إلى عرض الزقاق بعد توسيعه، ويذكر اسم الأتاسي.",
+      "article": "deir-six-minus-quarter-street-name-layers",
+      "place": "sitt-illa-rub-street",
+      "period": "modern"
+    },
+    {
+      "id": "deir-mazar-alley-public-services-testimony-memory",
+      "title": "معروضا المياه والرصف كما روتهما قاسيون",
+      "published": "26 أيلول 2010",
+      "recalled": "طلبات أيلول 2009",
+      "source": "kassioun-mazar-alley-2009-2010",
+      "access": "يُقرأ النصّ عند الجهة الناشرة.",
+      "summary": "تربط الإفادات بين موضع الزقاق ونوع الطلب والجهة المسؤولة عن الخدمة.",
+      "article": "deir-mazar-alley-water-and-paving-2009-2010",
+      "place": "mazar-alley",
+      "period": "modern"
     }
   ],
   "pairs": [
@@ -1103,6 +1171,42 @@
         }
       ],
       "conclusion": "يتّفق تاريخ النسختين ويعرّف عنوان كلّ رسم جمهورَه وكيف تُقرأ دائرته."
+    },
+    {
+      "id": "deir-i37e-two-editions-memory",
+      "title": "ورقة دير الزور I-37 E في فهرسين",
+      "type": "بطاقتا خريطة",
+      "items": [
+        {
+          "source": "british-library-deir-i37e-1941",
+          "article": "deir-i37e-calcutta-and-ams-map-editions",
+          "detail": "يظهر تاريخ المراجعة في كلكتّا وبيان النشر."
+        },
+        {
+          "source": "texas-deir-map-ams-k501-i37e",
+          "article": "deir-i37e-calcutta-and-ams-map-editions",
+          "detail": "يظهر رقم الورقة والمقياس في فهرس الصورة."
+        }
+      ],
+      "conclusion": "تضبط بطاقة كلّ نسخة اسم السلسلة ورقم اللوحة قبل قراءة حاشيتها."
+    },
+    {
+      "id": "deir-six-minus-quarter-two-names-memory",
+      "title": "الميسات وستّة إلّا ربع في خبر وشهادة",
+      "type": "خبران محليّان",
+      "items": [
+        {
+          "source": "furat-six-minus-quarter-market-works-2022",
+          "article": "deir-six-minus-quarter-street-name-layers",
+          "detail": "يسمّي الخبر المحورَ شارع الميسات ويقرنه بالاسم الدارج."
+        },
+        {
+          "source": "sana-six-minus-quarter-names-2025",
+          "article": "deir-six-minus-quarter-street-name-layers",
+          "detail": "تذكر الشهادة الاسم الدارج وتسميته بشارع الأتاسي."
+        }
+      ],
+      "conclusion": "يتداخل اسم الشارع في ذاكرة مستخدميه مع الأسماء التي تَرِد في العمل البلديّ."
     }
   ]
 }

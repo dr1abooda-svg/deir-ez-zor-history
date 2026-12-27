@@ -1525,5 +1525,66 @@
       "reach-deir-shelter-key-informants-aug2018",
       "reach-deir-housing-occupancy-documents-aug2018"
     ]
+  },
+  {
+    "id": "deir-ocha-urban-reference-atlas",
+    "title": "مكتب تنسيق الشؤون الإنسانيّة، فريق الأطلس السوريّ",
+    "type": "جهة نشر خريطة",
+    "summary": "ناشر ورقة المدينة التي تميّز رموز الأحياء والمعالم والتجمّعات المحيطة.",
+    "places": [
+      "deir"
+    ],
+    "articles": [
+      "deir-ocha-2017-husainia-city-village",
+      "deir-ocha-2017-central-neighbourhood-codes",
+      "deir-ocha-eastern-neighbourhood-terminology"
+    ],
+    "people": [],
+    "events": [
+      "deir-2017-ocha-city-atlas-event"
+    ],
+    "docs": [
+      "ocha-deir-city-reference-atlas-2017"
+    ]
+  },
+  {
+    "id": "nantes-deir-sanjak-records",
+    "title": "مركز نانت للأرشيف الدبلوماسيّ",
+    "type": "مركز حفظ وفهرسة",
+    "summary": "يحفظ جرد بيروت وتقارير الانتداب التي تتضمّن خرائط وإحالات إلى وثائق دير الزور.",
+    "places": [
+      "deir"
+    ],
+    "articles": [
+      "deir-sanjak-1929-1930-map-in-nantes",
+      "deir-nantes-annual-reports-runs-1928-1933"
+    ],
+    "people": [],
+    "events": [
+      "deir-nantes-sanjak-1929-1930-event"
+    ],
+    "docs": [
+      "nantes-deir-sanjak-map-inventory-1929",
+      "nantes-deir-annual-reports-1928-1933"
+    ]
+  },
+  {
+    "id": "habitat-unit-deir-heritage-report",
+    "title": "وحدة الموئل في الجامعة التقنية ببرلين",
+    "type": "جهة نشر أكاديميّ",
+    "summary": "نشرت فصلًا يعرّف مبادرة مكتبة التراث ويسجّل ثلاثة أعمال توثيق لمعالم عامّة سنة 2021.",
+    "places": [
+      "old-deir"
+    ],
+    "articles": [
+      "deir-2021-photogrammetry-three-public-landmarks"
+    ],
+    "people": [],
+    "events": [
+      "deir-landmark-2021-photogrammetry-event"
+    ],
+    "docs": [
+      "habitat-unit-deir-heritage-2025"
+    ]
   }
 ]

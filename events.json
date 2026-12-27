@@ -3439,5 +3439,287 @@
     "topic": "ذاكرة العودة",
     "period": "recent",
     "axis": "migration"
+  },
+  {
+    "id": "deir-1941-calcutta-revision-event",
+    "title": "مراجعة ورقة دير الزور في كلكتّا",
+    "date": "شباط 1941",
+    "iso": "1941-02",
+    "sort": 1941.0833333333333,
+    "precision": "month",
+    "source": "british-library-deir-i37e-1941",
+    "article": "deir-i37e-calcutta-and-ams-map-editions",
+    "places": [
+      "deir"
+    ],
+    "where": "دير الزور، ورقة I-37E",
+    "description": "تؤرّخ بطاقة المكتبة البريطانية مراجعة الورقة الشهرية في طبعة كلكتّا.",
+    "topic": "الخرائط",
+    "period": "modern",
+    "axis": "geography"
+  },
+  {
+    "id": "deir-1945-ca246-map-event",
+    "title": "إعداد الورقة CA246 باسم دير الزور",
+    "date": "1945",
+    "iso": "1945",
+    "sort": 1945,
+    "precision": "year",
+    "source": "cnrs-deir-ca246-map-1945",
+    "article": "deir-regional-map-ca246-and-lyon-editions",
+    "places": [
+      "deir"
+    ],
+    "where": "دير الزور",
+    "description": "يضع الجرد الفرنسيّ سنة 1945 تاريخًا لإنشاء القطعة.",
+    "topic": "الخرائط",
+    "period": "modern",
+    "axis": "geography"
+  },
+  {
+    "id": "deir-nantes-sanjak-1929-1930-event",
+    "title": "الفترة التي يغطيها ملفّ السنجق وخريطته",
+    "date": "1929–1930",
+    "iso": "1929",
+    "sort": 1929,
+    "precision": "range",
+    "source": "nantes-deir-sanjak-map-inventory-1929",
+    "article": "deir-sanjak-1929-1930-map-in-nantes",
+    "places": [
+      "deir"
+    ],
+    "where": "لواء دير الزور",
+    "description": "التاريخ يخصّ مجموعة الوثائق المعنونة في الجرد.",
+    "topic": "سجلات الانتداب",
+    "period": "modern",
+    "axis": "institutions",
+    "until": 1930
+  },
+  {
+    "id": "deir-mazar-alley-2010-press-event",
+    "title": "نشر تحقيق حارة المزار عن المياه والرصف",
+    "date": "26 أيلول 2010",
+    "iso": "2010-09-26",
+    "sort": 2010.7342465753425,
+    "precision": "day",
+    "source": "kassioun-mazar-alley-2009-2010",
+    "article": "deir-mazar-alley-water-and-paving-2009-2010",
+    "places": [
+      "abu-abed-ocha",
+      "mazar-alley"
+    ],
+    "where": "أبو عابد، حارة المزار",
+    "description": "سجّل التحقيق مطالب الأهالي وتاريخ معروضَيهم إلى جهات الخدمة.",
+    "topic": "خدمات الحارات",
+    "period": "modern",
+    "axis": "modern"
+  },
+  {
+    "id": "deir-joura-wadi-2011-press-event",
+    "title": "وصف صحفيّ لأنشطة شارع الوادي في الجورة",
+    "date": "7 حزيران 2011",
+    "iso": "2011-06-07",
+    "sort": 2011.4301369863015,
+    "precision": "day",
+    "source": "kassioun-deir-joura-wadi-june2011",
+    "article": "deir-wadi-street-joura-workshops-and-road-use-2011",
+    "places": [
+      "joura"
+    ],
+    "where": "الجورة",
+    "description": "وصفٌ معاصر للسوق والورش وحركة الشارع قبيل أعوام الاضطراب الطويلة.",
+    "topic": "أسواق وشوارع",
+    "period": "recent",
+    "axis": "economy"
+  },
+  {
+    "id": "deir-2017-ocha-city-atlas-event",
+    "title": "إدراج ورقة دير الزور في أطلس الأمم المتحدة",
+    "date": "2017",
+    "iso": "2017",
+    "sort": 2017,
+    "precision": "year",
+    "source": "ocha-deir-city-reference-atlas-2017",
+    "article": "deir-ocha-2017-husainia-city-village",
+    "places": [
+      "deir",
+      "al-husainia-ocha",
+      "husseineih-village"
+    ],
+    "where": "مدينة دير الزور ومحيطها",
+    "description": "تُظهر الورقة رموز الأحياء والتجمّعات فوق خلفيّة صور تحمل تاريخ 2016.",
+    "topic": "الخرائط",
+    "period": "recent",
+    "axis": "geography"
+  },
+  {
+    "id": "deir-arfi-road-work-2018-report-event",
+    "title": "نشر خبر فتح طريقَين في العرفيّ",
+    "date": "16 تشرين الأوّل 2018",
+    "iso": "2018-10-16",
+    "sort": 2018.7890410958903,
+    "precision": "day",
+    "source": "snacksyrian-deir-arfi-roads-oct2018",
+    "article": "deir-arfi-bousaraya-connections-2018-2025",
+    "places": [
+      "al-arfi-neighborhood",
+      "bousaraya-street",
+      "port-said-street"
+    ],
+    "where": "العرفيّ والبوسرايا",
+    "description": "يعيّن الخبر محور كلية العلوم ومسجد العرفيّ، ومحور البوسرايا إلى بورسعيد.",
+    "topic": "فتح الطرق",
+    "period": "recent",
+    "axis": "recent"
+  },
+  {
+    "id": "deir-landmark-2021-photogrammetry-event",
+    "title": "توثيق ثلاثة معالم عامّة بالتصوير المساحيّ",
+    "date": "2021",
+    "iso": "2021",
+    "sort": 2021,
+    "precision": "year",
+    "source": "habitat-unit-deir-heritage-2025",
+    "article": "deir-2021-photogrammetry-three-public-landmarks",
+    "places": [
+      "old-deir",
+      "khashaba-souk-place",
+      "umari-hazaa-place"
+    ],
+    "where": "الدير العتيق",
+    "description": "يؤرّخ تقرير لاحق جولة لثلاثة معالم في النطاق التراثيّ.",
+    "topic": "التوثيق المعماريّ",
+    "period": "recent",
+    "axis": "heritage"
+  },
+  {
+    "id": "deir-friday-market-jul2022-transfer-event",
+    "title": "موعد نفاذ نقل سوق الجمعة إلى بورسعيد",
+    "date": "22 تمّوز 2022",
+    "iso": "2022-07-22",
+    "sort": 2022.5534246575342,
+    "precision": "day",
+    "source": "furat-deir-friday-market-transfer-july2022",
+    "article": "deir-friday-market-from-thawra-to-port-said-july2022",
+    "places": [
+      "thawra",
+      "port-said-street"
+    ],
+    "where": "حيّ الثورة وشارع بورسعيد",
+    "description": "يعيّن الإعلان يوم النقل والمكان الجديد قرب الكراجات.",
+    "topic": "الأسواق",
+    "period": "recent",
+    "axis": "economy"
+  },
+  {
+    "id": "deir-airport-workers-june2025-announcement-event",
+    "title": "الإعلان عن أعمال في المطار القديم والعمّال",
+    "date": "3 حزيران 2025",
+    "iso": "2025-06-03",
+    "sort": 2025.4191780821918,
+    "precision": "day",
+    "source": "sana-deir-baladi-ahla-airport-workers-june03-2025",
+    "article": "deir-old-airport-workers-baladi-ahla-june2025",
+    "places": [
+      "old-airport",
+      "workers-neighborhood"
+    ],
+    "where": "حيّا المطار القديم والعمّال",
+    "description": "يذكر الخبر الأعمال المعلنة لإزالة الأنقاض وفتح الطرق.",
+    "topic": "خدمات الأحياء",
+    "period": "recent",
+    "axis": "recent"
+  },
+  {
+    "id": "deir-six-minus-quarter-names-2025-report-event",
+    "title": "نشر روايات اسم شارع ستّة إلّا ربع",
+    "date": "30 تشرين الثاني 2025",
+    "iso": "2025-11-30",
+    "sort": 2025.9123287671232,
+    "precision": "day",
+    "source": "sana-six-minus-quarter-names-2025",
+    "article": "deir-six-minus-quarter-street-name-layers",
+    "places": [
+      "sitt-illa-rub-street"
+    ],
+    "where": "وسط دير الزور",
+    "description": "تعود شهادات الاسم إلى أكثر من تفسير محليّ، منها عرض الشارع المرويّ.",
+    "topic": "أسماء المدينة",
+    "period": "recent",
+    "axis": "heritage"
+  },
+  {
+    "id": "deir-hassan-taha-commerce-dec2025-event",
+    "title": "متابعة محالّ شارع حسن الطه بعد عودة النشاط",
+    "date": "30 كانون الأوّل 2025",
+    "iso": "2025-12-30",
+    "sort": 2025.9945205479453,
+    "precision": "day",
+    "source": "sana-hassan-taha-dec2025",
+    "article": "deir-hassan-taha-street-urban-link",
+    "places": [
+      "hassan-taha-street",
+      "takaya-street"
+    ],
+    "where": "شارع حسن الطه",
+    "description": "يؤرّخ التقرير أوضاع بعض المحالّ والخدمات المتصلة بالعودة.",
+    "topic": "الأسواق",
+    "period": "recent",
+    "axis": "economy"
+  },
+  {
+    "id": "deir-port-said-apr2026-works-report-event",
+    "title": "خبر بدء تأهيل مقطع في بورسعيد",
+    "date": "2 نيسان 2026",
+    "iso": "2026-04-02",
+    "sort": 2026.2493150684932,
+    "precision": "day",
+    "source": "sana-port-said-road-2026",
+    "article": "deir-port-said-road-rehabilitation-2026",
+    "places": [
+      "port-said-street",
+      "harabish"
+    ],
+    "where": "شارع بورسعيد",
+    "description": "أفاد مجلس المدينة بمباشرة أعمال التأهيل في أعقاب أمطار الشتاء.",
+    "topic": "أعمال الطرق",
+    "period": "recent",
+    "axis": "recent"
+  },
+  {
+    "id": "deir-ardi-aug2026-water-report-event",
+    "title": "إعلان بداية أعمال مياه الشرب في العرضيّ",
+    "date": "4 آب 2026",
+    "iso": "2026-08-04",
+    "sort": 2026.5890410958905,
+    "precision": "day",
+    "source": "sana-deir-ardi-water-works-aug2026",
+    "article": "deir-ardi-water-and-sewer-stages-2026",
+    "places": [
+      "ardi"
+    ],
+    "where": "العرضيّ",
+    "description": "يؤرّخ الإعلان نطاق أعمال مياه الشرب والوصلات.",
+    "topic": "خدمات الأحياء",
+    "period": "recent",
+    "axis": "recent"
+  },
+  {
+    "id": "deir-ardi-dec2026-sewer-report-event",
+    "title": "تحديث عن أعمال الصرف الصحيّ في العرضيّ",
+    "date": "21 كانون الأوّل 2026",
+    "iso": "2026-12-21",
+    "sort": 2026.9698630136986,
+    "precision": "day",
+    "source": "sana-deir-ardi-sewer-works-dec2026",
+    "article": "deir-ardi-water-and-sewer-stages-2026",
+    "places": [
+      "ardi"
+    ],
+    "where": "العرضيّ",
+    "description": "يفصّل الخبر نطاق تأهيل شبكات الصرف المرتبطة بالحيّ.",
+    "topic": "خدمات الأحياء",
+    "period": "recent",
+    "axis": "recent"
   }
 ]

@@ -32,11 +32,12 @@
   <div class="page-heading"><h1>ذاكرة المدينة</h1><p>تصفّح صور الأماكن والخرائط والشهادات، مع تاريخ كل مادة وموضعها وحقوق عرضها.</p></div>
   <nav class="memory-links" aria-label="داخل ذاكرة المدينة">
     <a href="#pairs">قارن الشواهد</a><a href="#map-compare">الخرائط عبر الزمن</a><a href="#photographs">الصور</a><a href="#oral-history">الشهادات</a>
+    <a href="#visual-reports">التقارير المصوّرة</a>
   </nav>
   <section class="period" id="pairs">
     <div class="section-heading"><h2>قارن الشواهد</h2><a href="library.html">مقارنات الوثائق</a></div>
     <div class="pair-switch" hidden><label for="pair-choice">اختر سؤالًا للمقارنة</label>
-    <select id="pair-choice"><option value="two-bridge-witnesses">معابر بِلّ وصورة الجسر المعلّق</option><option value="dura-two-exhibitions">صور الحفريّات في الصالحية ودمشق</option><option value="old-deir-core-and-complex-memory">الدير العتيق وموقع المجمّع في صورتَي الوصف</option><option value="deir-electricity-two-dates-memory">الصورة والمرجع المحليّ في تاريخ شركة الكهرباء</option><option value="deir-arfi-club-print-pair">صفحتا الإلقاء والطباعة لمحاضرة العرفي</option><option value="deir-armenian-memorial-two-views">مقام الشهداء بين رواية البناء ووصف المجمّع</option><option value="deir-rawi-catalogue-and-teaching">التكيّة بين بطاقة المكان ورواية التعلّم</option><option value="deir-rashdiyah-water-and-bank">جلب الماء ومنظر الضفة عند الرشديّة</option><option value="deir-kanama-model-and-khan-name">خان كنامة بين النموذج وخبر الخان القديم</option><option value="deir-clark-cards-and-glass-plates">البطاقة المفردة ودفعة الألواح الفوتوغرافيّة</option><option value="deir-two-fortress-bell-photos-memory">الحلبية وزلبيّة في صورتين مؤرّختين</option><option value="deir-forced-displacement-letter-and-1919-image">رسالة الخان وصورة الأطفال بعد الحرب</option><option value="deir-fouad-works-and-seasonal-market">سوق سينما فؤاد بين فتح الشارع وموسم المدرسة</option><option value="deir-market-kidner-two-frames-memory">سوق دير الزور في صورتين من سنة ١٩٩٥</option><option value="mayadin-temporary-crossing-and-bridge-project-memory">معبر الميادين والمشروع الأساسيّ</option><option value="deir-two-1920s-airmail-covers-memory">ظرفان جويّان أحدهما صادر عن الدير والآخر إليه</option><option value="deir-blunt-two-1878-arrivals-memory">لقاء السراي وانتظار البريد في يوميّات بلنت</option><option value="deir-two-unhcr-return-dashboards-memory">خريطتان لفئتَي عودة في تاريخ واحد</option></select>
+    <select id="pair-choice"><option value="two-bridge-witnesses">معابر بِلّ وصورة الجسر المعلّق</option><option value="dura-two-exhibitions">صور الحفريّات في الصالحية ودمشق</option><option value="old-deir-core-and-complex-memory">الدير العتيق وموقع المجمّع في صورتَي الوصف</option><option value="deir-electricity-two-dates-memory">الصورة والمرجع المحليّ في تاريخ شركة الكهرباء</option><option value="deir-arfi-club-print-pair">صفحتا الإلقاء والطباعة لمحاضرة العرفي</option><option value="deir-armenian-memorial-two-views">مقام الشهداء بين رواية البناء ووصف المجمّع</option><option value="deir-rawi-catalogue-and-teaching">التكيّة بين بطاقة المكان ورواية التعلّم</option><option value="deir-rashdiyah-water-and-bank">جلب الماء ومنظر الضفة عند الرشديّة</option><option value="deir-kanama-model-and-khan-name">خان كنامة بين النموذج وخبر الخان القديم</option><option value="deir-clark-cards-and-glass-plates">البطاقة المفردة ودفعة الألواح الفوتوغرافيّة</option><option value="deir-two-fortress-bell-photos-memory">الحلبية وزلبيّة في صورتين مؤرّختين</option><option value="deir-forced-displacement-letter-and-1919-image">رسالة الخان وصورة الأطفال بعد الحرب</option><option value="deir-fouad-works-and-seasonal-market">سوق سينما فؤاد بين فتح الشارع وموسم المدرسة</option><option value="deir-market-kidner-two-frames-memory">سوق دير الزور في صورتين من سنة ١٩٩٥</option><option value="mayadin-temporary-crossing-and-bridge-project-memory">معبر الميادين والمشروع الأساسيّ</option><option value="deir-two-1920s-airmail-covers-memory">ظرفان جويّان أحدهما صادر عن الدير والآخر إليه</option><option value="deir-blunt-two-1878-arrivals-memory">لقاء السراي وانتظار البريد في يوميّات بلنت</option><option value="deir-two-unhcr-return-dashboards-memory">خريطتان لفئتَي عودة في تاريخ واحد</option><option value="deir-i37e-two-editions-memory">ورقة دير الزور I-37 E في فهرسين</option><option value="deir-six-minus-quarter-two-names-memory">الميسات وستّة إلّا ربع في خبر وشهادة</option></select>
     <button type="button" class="map-event" id="all-pairs" aria-pressed="false">عرض الكل</button></div>
     <div id="pair-list" aria-live="polite">
     <article class="evidence-pair" id="two-bridge-witnesses">
@@ -201,6 +202,24 @@
           <a href="source-unhcr-deir-external-returns-21may2026.html">بطاقة المصدر</a> · <a href="article-deir-unhcr-internal-and-cross-border-returns-21may2026.html">قراءة الملف</a></div></div>
       <p class="pair-result"><strong>حدود المقارنة</strong> يتّفق تاريخ النسختين ويعرّف عنوان كلّ رسم جمهورَه وكيف تُقرأ دائرته.</p>
       <a href="#deir-two-unhcr-return-dashboards-memory">رابط هذه المقارنة</a>
+    </article><article class="evidence-pair" id="deir-i37e-two-editions-memory">
+      <span class="record-meta">بطاقتا خريطة</span><h3>ورقة دير الزور I-37 E في فهرسين</h3>
+      <div class="compare-grid"><div class="compare-col"><h4>بطاقة ورقة دير الزور I-37E، طبعة كلكتّا</h4><p class="record-meta">British Library، India Office Records · 1941</p>
+          <p>يظهر تاريخ المراجعة في كلكتّا وبيان النشر.</p>
+          <a href="source-british-library-deir-i37e-1941.html">بطاقة المصدر</a> · <a href="article-deir-i37e-calcutta-and-ams-map-editions.html">قراءة الملف</a></div><div class="compare-col"><h4>خريطة دير الزور الأميركيّة في سلسلة K501</h4><p class="record-meta">Army Map Service، محفوظة لدى مكتبات جامعة تكساس · الطبعة المصوّرة في فهرس المجموعة، دون تاريخ في القيد</p>
+          <p>يظهر رقم الورقة والمقياس في فهرس الصورة.</p>
+          <a href="source-texas-deir-map-ams-k501-i37e.html">بطاقة المصدر</a> · <a href="article-deir-i37e-calcutta-and-ams-map-editions.html">قراءة الملف</a></div></div>
+      <p class="pair-result"><strong>حدود المقارنة</strong> تضبط بطاقة كلّ نسخة اسم السلسلة ورقم اللوحة قبل قراءة حاشيتها.</p>
+      <a href="#deir-i37e-two-editions-memory">رابط هذه المقارنة</a>
+    </article><article class="evidence-pair" id="deir-six-minus-quarter-two-names-memory">
+      <span class="record-meta">خبران محليّان</span><h3>الميسات وستّة إلّا ربع في خبر وشهادة</h3>
+      <div class="compare-grid"><div class="compare-col"><h4>تأهيل شارع ستّة إلّا ربع والمحالّ التجاريّة</h4><p class="record-meta">الفرات، نقلًا عن مجلس مدينة دير الزور · 2022، تاريخ النشر المفهرس</p>
+          <p>يسمّي الخبر المحورَ شارع الميسات ويقرنه بالاسم الدارج.</p>
+          <a href="source-furat-six-minus-quarter-market-works-2022.html">بطاقة المصدر</a> · <a href="article-deir-six-minus-quarter-street-name-layers.html">قراءة الملف</a></div><div class="compare-col"><h4>شارع ستّة إلّا ربع في روايات التسمية</h4><p class="record-meta">سانا · 30 تشرين الثاني 2025</p>
+          <p>تذكر الشهادة الاسم الدارج وتسميته بشارع الأتاسي.</p>
+          <a href="source-sana-six-minus-quarter-names-2025.html">بطاقة المصدر</a> · <a href="article-deir-six-minus-quarter-street-name-layers.html">قراءة الملف</a></div></div>
+      <p class="pair-result"><strong>حدود المقارنة</strong> يتداخل اسم الشارع في ذاكرة مستخدميه مع الأسماء التي تَرِد في العمل البلديّ.</p>
+      <a href="#deir-six-minus-quarter-two-names-memory">رابط هذه المقارنة</a>
     </article></div>
   </section>
   <section class="period" id="map-compare">
@@ -272,6 +291,18 @@
 
     <p>يتضح نطاق التقييم من أسماء النواحي ومفتاح الرسم.</p>
     <p><a href="source-reach-deir-shelter-key-informants-aug2018.html">بطاقة المصدر</a> · <a href="place-deir.html">بطاقة المكان</a></p>
+  </article><article class="visual-entry" id="deir-ocha-2017-reference-map-memory">
+    <h3>ورقة أحياء دير الزور بأسمائها المزدوجة</h3>
+    <p class="record-meta">خريطة · 2017</p>
+
+    <p>تربط رمز المدينة ومدخلَي الحسينيّة باسم كلّ موضع في الرسم.</p>
+    <p><a href="source-ocha-deir-city-reference-atlas-2017.html">بطاقة المصدر</a> · <a href="place-deir.html">بطاقة المكان</a></p>
+  </article><article class="visual-entry" id="deir-i37e-texas-map-memory">
+    <h3>ورقة دير الزور I-37 E في مجموعة تكساس</h3>
+    <p class="record-meta">خريطة · طبعة تاريخيّة</p>
+
+    <p>تتبع ورقة دير الزور في فهرس الخرائط الإقليميّة على مستوى رقم اللوحة.</p>
+    <p><a href="source-texas-deir-map-ams-k501-i37e.html">بطاقة المصدر</a> · <a href="place-deir.html">بطاقة المكان</a></p>
   </article></div>
   </section>
   <section class="period" id="photographs">
@@ -471,6 +502,22 @@
 
     <p>تحفظ بطاقة الخبر يوم الانطلاق والوجهة التي أعلنها عنوان المصدر.</p>
     <p><a href="source-sana-sahlet-albanat-deir-370-families-10nov2026.html">بطاقة المصدر</a> · <a href="place-raqqa.html">بطاقة المكان</a></p>
+  </article></div>
+  </section>
+  <section class="period" id="visual-reports">
+    <div class="section-heading"><h2>التقارير المصوّرة</h2></div>
+    <div class="compare-grid"><article class="visual-entry" id="deir-three-landmark-models-report-memory">
+    <h3>أسماء ثلاثة معالم في جولة تصوير سنة 2021</h3>
+    <p class="record-meta">تقرير توثيق مصوّر · 2021</p>
+
+    <p>يُظْهر وصف التقرير الأجزاء التي اختارها فريق التصوير في الدير العتيق.</p>
+    <p><a href="source-habitat-unit-deir-heritage-2025.html">بطاقة المصدر</a> · <a href="place-old-deir.html">بطاقة المكان</a></p>
+  </article><article class="visual-entry" id="deir-port-said-april2026-report-memory">
+    <h3>صيانة مقطع في شارع بورسعيد</h3>
+    <p class="record-meta">وصف تسجيل عامّ · نيسان 2026</p>
+
+    <p>حدّدت متابعة الفرات نيوز المقطع بين الدلّة وهرابش.</p>
+    <p><a href="source-furat-port-said-works-apr2026.html">بطاقة المصدر</a> · <a href="place-port-said-street.html">بطاقة المكان</a></p>
   </article></div>
   </section>
   <section class="period" id="oral-history" >
@@ -714,6 +761,26 @@
         <li><a href="source-snack-syrian-deir-returned-huweiqa-hamidiya-dec2026.html">بطاقة الشهادة وكيفية الرجوع إليها</a></li>
         <li><a href="article-deir-huweiqa-hamidiyya-home-and-shop-returns-dec2026.html">قراءة مادة الشهادة</a></li>
         <li><a href="place-huweiqa.html">المكان المرتبط</a></li>
+      </ul>
+    </article><article class="reading testimony" id="deir-six-minus-quarter-widening-testimony-memory">
+      <h3>ذاكرة توسيع زقاق ستّة إلّا ربع</h3><p>ينسب شاهد التسمية المتداولة إلى عرض الزقاق بعد توسيعه، ويذكر اسم الأتاسي.</p>
+      <dl class="source-facts"><div><dt>تاريخ نشر الشهادة</dt><dd>30 تشرين الثاني 2025</dd></div>
+      <div><dt>زمن الواقعة كما ترويها الشهادة</dt><dd>توسعة 1954 في الشهادة</dd></div></dl>
+      <p>يُقرأ النصّ عند الجهة الناشرة.</p>
+      <ul class="citations">
+        <li><a href="source-sana-six-minus-quarter-names-2025.html">بطاقة الشهادة وكيفية الرجوع إليها</a></li>
+        <li><a href="article-deir-six-minus-quarter-street-name-layers.html">قراءة مادة الشهادة</a></li>
+        <li><a href="place-sitt-illa-rub-street.html">المكان المرتبط</a></li>
+      </ul>
+    </article><article class="reading testimony" id="deir-mazar-alley-public-services-testimony-memory">
+      <h3>معروضا المياه والرصف كما روتهما قاسيون</h3><p>تربط الإفادات بين موضع الزقاق ونوع الطلب والجهة المسؤولة عن الخدمة.</p>
+      <dl class="source-facts"><div><dt>تاريخ نشر الشهادة</dt><dd>26 أيلول 2010</dd></div>
+      <div><dt>زمن الواقعة كما ترويها الشهادة</dt><dd>طلبات أيلول 2009</dd></div></dl>
+      <p>يُقرأ النصّ عند الجهة الناشرة.</p>
+      <ul class="citations">
+        <li><a href="source-kassioun-mazar-alley-2009-2010.html">بطاقة الشهادة وكيفية الرجوع إليها</a></li>
+        <li><a href="article-deir-mazar-alley-water-and-paving-2009-2010.html">قراءة مادة الشهادة</a></li>
+        <li><a href="place-mazar-alley.html">المكان المرتبط</a></li>
       </ul>
     </article>
   </section></main>

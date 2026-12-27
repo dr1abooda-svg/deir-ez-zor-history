@@ -1409,5 +1409,110 @@
     },
     "synthesis": "يرتبط كلّ استنتاج بمعنى المقابلة وحجم العيّنة ونطاقها الجغرافيّ.",
     "followup": "deir-2018-shelter-counting-unit"
+  },
+  {
+    "id": "deir-husainia-city-village-pcode-comparison",
+    "title": "رمز المدينة ورموز الحسينيّة في الأطلس",
+    "question": "كيف تتّسق مستويات المعرّفات في المرجعين؟",
+    "left": {
+      "source": "mapaction-deir-pcode-reference-2013",
+      "finding": "تحمل دير الزور الرمز C5086."
+    },
+    "right": {
+      "source": "ocha-deir-city-reference-atlas-2017",
+      "finding": "تحتفظ المدينة برمزها، وتظهر الحسينيّة في مدخلَين مختلفَين."
+    },
+    "synthesis": "الاتّفاق على رمز المدينة يمهّد لمقابلة هذين المدخلَين بطبقة الحدود الإداريّة.",
+    "followup": "deir-ocha-husainia-municipal-lines"
+  },
+  {
+    "id": "deir-deir1945-and-lyon1962-map-editions",
+    "title": "مقياس وسنة ورقتَي دير الزور",
+    "question": "كيف تختلف بيانات الفهرسة بين الورقتين؟",
+    "left": {
+      "source": "cnrs-deir-ca246-map-1945",
+      "finding": "لوحة 1945 ومقياس 1:200,000."
+    },
+    "right": {
+      "source": "lyon-deir-world-map-edition-1962",
+      "finding": "مقياس 1:500,000 مع سنتَي إنشاء ونشر."
+    },
+    "synthesis": "تفيد بيانات المقياس والتواريخ في تعيين الأوراق التي تستحقّ المعاينة المباشرة.",
+    "followup": "deir-ca246-map-visible-city-fabric"
+  },
+  {
+    "id": "deir-i37e-publishing-comparison",
+    "title": "معرّف I-37 E عبر مجموعتَي خرائط",
+    "question": "أيّ حاشية يمكن أن تربط نسخةً بأخرى؟",
+    "left": {
+      "source": "british-library-deir-i37e-1941",
+      "finding": "سجلّ يميّز التسجيل والنشر الأوّل والمراجعة."
+    },
+    "right": {
+      "source": "texas-deir-map-ams-k501-i37e",
+      "finding": "فهرس الصورة يعيّن اللوحة ويذكر مقياسها."
+    },
+    "synthesis": "تقود المطابقة إلى هامشَي النسختين وأرقام الطبعات.",
+    "followup": "deir-i37e-printing-relationship"
+  },
+  {
+    "id": "deir-ardi-water-sewer-calendar",
+    "title": "إعلانا المياه والصرف في العرضيّ",
+    "question": "ما الذي أنجزته كلّ مرحلة في تاريخ خبرها؟",
+    "left": {
+      "source": "sana-deir-ardi-water-works-aug2026",
+      "finding": "يورد نطاق شبكة مياه الشرب والوصلات."
+    },
+    "right": {
+      "source": "sana-deir-ardi-sewer-works-dec2026",
+      "finding": "يتناول أعمال الصرف الصحيّ في وقت لاحق من السنة."
+    },
+    "synthesis": "يستدعي ضبط اكتمال الخدمة متابعة كلّ مشروع بتاريخ تسليمه.",
+    "followup": "deir-ardi-water-and-sewer-reception"
+  },
+  {
+    "id": "deir-port-said-commencement-coverage",
+    "title": "بدء الطريق ونطاق صيانته في بورسعيد",
+    "question": "أيّ معلومات أضافتها المتابعة إلى خبر البدء؟",
+    "left": {
+      "source": "sana-port-said-road-2026",
+      "finding": "أفاد المجلس بمباشرة التأهيل في نيسان 2026."
+    },
+    "right": {
+      "source": "furat-port-said-works-apr2026",
+      "finding": "عيّنت المتابعة طرفَي المقطع."
+    },
+    "synthesis": "يبقى تاريخ إتمام المقطع نفسه مفتوحًا للتوثيق.",
+    "followup": "deir-port-said-2026-completion-record"
+  },
+  {
+    "id": "deir-deir-plan-1850-and-aloe-references",
+    "title": "قراءتان في أصل خريطة الدير",
+    "question": "أيّ عمل معماريّ أو مساحيّ تعنيه كلّ إحالة؟",
+    "left": {
+      "source": "lemonde-deir-urban-plan-1995-report",
+      "finding": "يَنسب رسم مخطّط إلى معماريّ فرنسيّ سنة 1850."
+    },
+    "right": {
+      "source": "bostan-omer-sevki-1873-report-and-map",
+      "finding": "يذكر خريطة ألويه في عهد عمر شوقي."
+    },
+    "synthesis": "يتحدّد معنى المخطّط أو الخريطة عند رؤية الأصل أو وثيقة التكليف.",
+    "followup": "deir-1850-urban-plan-citation"
+  },
+  {
+    "id": "deir-church-count-by-published-lists",
+    "title": "كنيسة الأرمن في مفتاح الخريطة والقائمة التراثيّة",
+    "question": "ما المبنى الذي يفسّر الفرق العدديّ؟",
+    "left": {
+      "source": "harmoon-deir-churches-map",
+      "finding": "يورد خمسة معالم ويضع علامة لكنيسة الأرمن الكاثوليك."
+    },
+    "right": {
+      "source": "eoh-bukamal-mardin-and-parish",
+      "finding": "يسمّي أربعة معالم في مدينة دير الزور."
+    },
+    "synthesis": "يفتح المدخل الخامس البحث في سجلات الكنيسة وتواريخ استخدام المبنى.",
+    "followup": "deir-armenian-catholic-church-map-entry"
   }
 ]
