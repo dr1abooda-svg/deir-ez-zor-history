@@ -1,5 +1,5 @@
 {
-  "version": "28.0.1",
+  "version": "28.0.2",
   "periods": [
     {
       "id": "ancient",
@@ -43713,7 +43713,7 @@
           "id": "two",
           "title": "زهير في سياقين مختلفين",
           "text": "يذكر حنّا إرسال ثابت ابنه زهير لدراسة الطبّ في فرنسا. ويذكر نبيه جلاحج أنّ زهير عزّاوي الذي أرسل إليه صورةً من مذكرات السجن وُصف بابن شقيق ثابت. تفهرس الإحالتان بعبارة القرابة التي استعملها كلّ مؤلّف.",
-          "grade": "conflicting",
+          "grade": "unresolved",
           "refs": [
             "hanna-deir-thabet-azzawi-memoirs-2018",
             "alnnour-1133-azzawi-handwritten-memoirs"

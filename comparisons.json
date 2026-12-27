@@ -1686,11 +1686,11 @@
     "question": "كيف تعيّن كلّ قراءة موضع اسم زهير من عائلة ثابت؟",
     "left": {
       "source": "hanna-deir-thabet-azzawi-memoirs-2018",
-      "finding": "ترد صلة ابن الأخ في عرض المذكّرات."
+      "finding": "يصف حنّا زهيرًا الذي درس الطبّ في فرنسا بأنه ابن ثابت."
     },
     "right": {
       "source": "alnnour-1133-azzawi-handwritten-memoirs",
-      "finding": "ترد الإحالة إلى الابن في عرض المخطوط."
+      "finding": "يصف جلاحج زهيرًا ناقل نسخة المذكّرات بأنه ابن شقيق ثابت."
     },
     "synthesis": "تحفظ البطاقة الوصفين، وتطلب اسم صاحب كلّ إحالة وقيدها.",
     "followup": "deir-azzawi-zuhair-son-and-nephew-distinction"
