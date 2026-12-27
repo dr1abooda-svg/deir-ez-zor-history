@@ -1,5 +1,5 @@
 {
-  "version": "40.0.1",
+  "version": "41.0.0",
   "periods": [
     {
       "id": "ancient",
@@ -12207,6 +12207,399 @@
       "workTitle": "Lexical Notes on the Dialect of Mayadin",
       "original": "lentin-mayadin-lexical-notes-and-cantineau-fieldnotes-2013",
       "relation": "قراءة موضعيّة من الفصل نفسه بحسب موضع الشاهد الذي تعيّنه البطاقة"
+    },
+    {
+      "id": "unizar-bar-moshe-possessive-exponents-2024",
+      "title": "«گيت» و«تبع» في إسناد الملكيّة بين الدير والبوكمال",
+      "by": "آساف بار موشيه، منشورات جامعة سرقسطة",
+      "year": 2024,
+      "type": "فصل بحثيّ",
+      "locator": "قسم أصناف الكلمات، فقرة علاقة الإضافة والملكيّة",
+      "url": "https://zaguan.unizar.es/record/136035/files/BOOK-2024-163.pdf#page=55",
+      "note": "تتعلّق البطاقة بصيغ دير الزور والبوكمال ومراجعها في فقرة المقارنة.",
+      "workTitle": "The Jewish Arabic Dialect of ʿĀna – an Euphrates Branch Dialect of the qǝltu Family",
+      "original": "unizar-bar-moshe-euphrates-first-person-pronouns-2024",
+      "relation": "موضع آخر من فصل المقارنة الفراتيّة نفسه"
+    },
+    {
+      "id": "unizar-bar-moshe-actual-present-markers-2024",
+      "title": "«قاعد» و«قام» في وصف الحدث الجاري",
+      "by": "آساف بار موشيه، منشورات جامعة سرقسطة",
+      "year": 2024,
+      "type": "فصل بحثيّ",
+      "locator": "قسم الأفعال، الفقرة التي تسبق قسم أصناف الكلمات",
+      "url": "https://zaguan.unizar.es/record/136035/files/BOOK-2024-163.pdf#page=55",
+      "note": "تتعلّق البطاقة بصيغ دير الزور والبوكمال ومراجعها في فقرة المقارنة.",
+      "workTitle": "The Jewish Arabic Dialect of ʿĀna – an Euphrates Branch Dialect of the qǝltu Family",
+      "original": "unizar-bar-moshe-euphrates-first-person-pronouns-2024",
+      "relation": "موضع آخر من فصل المقارنة الفراتيّة نفسه"
+    },
+    {
+      "id": "harrassowitz-hanitsch-deir-aspect-catalogue-2019",
+      "title": "كتاب هانيتش عن معدّلات الفعل ووصف دير الزور",
+      "by": "ميلاني هانيتش، هاراسّوفيتس",
+      "year": 2019,
+      "type": "مقدّمة كتاب مصوّرة وفهرس",
+      "locator": "مقدّمة الكتاب، ص ٣٣–٣٤؛ يحيل بار موشيه إلى ص ٥٤ لشاهد الحال",
+      "url": "https://api.pageplace.de/preview/DT0400.9783447199155_A39062732/preview-9783447199155_A39062732.pdf#page=48",
+      "note": "تُثبت المقدّمة وجود دراسة عن لهجة دير الزور ضمن المقارنة. وتأتي الإحالة إلى شاهد الحال في ص ٥٤ من بار موشيه.",
+      "workTitle": "Verbalmodifikatoren in den arabischen Dialekten"
+    },
+    {
+      "id": "unizar-bar-moshe-now-alhaz-2024",
+      "title": "«ألْحَظ» في شواهد التعبير عن «الآن»",
+      "by": "آساف بار موشيه، منشورات جامعة سرقسطة",
+      "year": 2024,
+      "type": "فصل بحثيّ",
+      "locator": "آخر قسم الضمائر والإشارة، فقرة ظرف «الآن»",
+      "url": "https://zaguan.unizar.es/record/136035/files/BOOK-2024-163.pdf#page=54",
+      "note": "تتعلّق البطاقة بصيغ دير الزور والبوكمال ومراجعها في فقرة المقارنة.",
+      "workTitle": "The Jewish Arabic Dialect of ʿĀna – an Euphrates Branch Dialect of the qǝltu Family",
+      "original": "unizar-bar-moshe-euphrates-first-person-pronouns-2024",
+      "relation": "موضع آخر من فصل المقارنة الفراتيّة نفسه"
+    },
+    {
+      "id": "unizar-bar-moshe-perfect-stem-templates-2024",
+      "title": "حركات جذع الماضي في مقارنة الدير والبوكمال",
+      "by": "آساف بار موشيه، منشورات جامعة سرقسطة",
+      "year": 2024,
+      "type": "فصل بحثيّ",
+      "locator": "قسم الأفعال، فقرة أنماط الجذع في تصريف الماضي",
+      "url": "https://zaguan.unizar.es/record/136035/files/BOOK-2024-163.pdf#page=54",
+      "note": "تتعلّق البطاقة بصيغ دير الزور والبوكمال ومراجعها في فقرة المقارنة.",
+      "workTitle": "The Jewish Arabic Dialect of ʿĀna – an Euphrates Branch Dialect of the qǝltu Family",
+      "original": "unizar-bar-moshe-euphrates-first-person-pronouns-2024",
+      "relation": "موضع آخر من فصل المقارنة الفراتيّة نفسه"
+    },
+    {
+      "id": "syrbook-horaib-proverb-bazoun-name-spelling-issue33",
+      "title": "بزون وبرْزون في صيغتَي مثل ديريّ",
+      "by": "تانيا حريب، مجلّة التراث الشعبيّ",
+      "year": 2024,
+      "type": "مقالة دوريّة مصوّرة",
+      "locator": "ص ٥٨ المطبوعة، صفّ المثل وهامش الجدول",
+      "url": "https://syrbook.gov.sy/wp-content/uploads/2024/11/%D9%85%D8%AC%D9%84%D8%A9-%D8%A7%D9%84%D8%AA%D8%B1%D8%A7%D8%AB-%D8%A7%D9%84%D8%B4%D8%B9%D8%A8%D9%8A-%D8%A7%D9%84%D8%B9%D8%AF%D8%AF-33-1-converted.pdf#page=59",
+      "note": "تعرض الدوريّة المثل مع تفسيره، وتحيل في هامش الجدول إلى المقالة الأسبق.",
+      "workTitle": "الأمثال الشعبية في دير الزور ومعانيها",
+      "original": "syrbook-tania-hreib-deir-proverbs",
+      "relation": "تعيين صفّ المثل في جدول المقالة نفسها"
+    },
+    {
+      "id": "baz-mjissa-proverb-bazoun-name-spelling-2022",
+      "title": "بزون وبرْزون في صيغتَي مثل ديريّ في مقالة باز نيوز",
+      "by": "مروان مجيد الشيخ عيسى، باز نيوز",
+      "year": 2022,
+      "type": "مقالة صحفيّة مؤرّخة",
+      "locator": "٢ أيلول ٢٠٢٢، القائمة التي تعقب مقدّمة الأمثال",
+      "url": "https://baznews.net/%D8%A7%D9%84%D8%A3%D9%85%D8%AB%D8%A7%D9%84-%D8%A7%D9%84%D8%B4%D8%B9%D8%A8%D9%8A%D8%A9-%D9%81%D9%8A-%D9%84%D9%87%D8%AC%D8%A9-%D8%A7%D9%84%D9%81%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D8%AF%D9%8A%D8%B1%D9%8A/",
+      "note": "يثبّت النصّ رسم المثل وشرحه في المقالة التي تحيل إليها الدوريّة.",
+      "workTitle": "الأمثال الشعبية في لهجة الفرات الديرية",
+      "original": "baz-deir-proverbs-2022",
+      "relation": "تعيين لفظ مثل بعينه في المقالة نفسها"
+    },
+    {
+      "id": "syrbook-horaib-proverb-abu-abed-ayed-variant-issue33",
+      "title": "أبو عابد وأبو عايد في قيد «جفانات»",
+      "by": "تانيا حريب، مجلّة التراث الشعبيّ",
+      "year": 2024,
+      "type": "مقالة دوريّة مصوّرة",
+      "locator": "ص ٥٨ المطبوعة، صفّ المثل وهامش الجدول",
+      "url": "https://syrbook.gov.sy/wp-content/uploads/2024/11/%D9%85%D8%AC%D9%84%D8%A9-%D8%A7%D9%84%D8%AA%D8%B1%D8%A7%D8%AB-%D8%A7%D9%84%D8%B4%D8%B9%D8%A8%D9%8A-%D8%A7%D9%84%D8%B9%D8%AF%D8%AF-33-1-converted.pdf#page=59",
+      "note": "تعرض الدوريّة المثل مع تفسيره، وتحيل في هامش الجدول إلى المقالة الأسبق.",
+      "workTitle": "الأمثال الشعبية في دير الزور ومعانيها",
+      "original": "syrbook-tania-hreib-deir-proverbs",
+      "relation": "تعيين صفّ المثل في جدول المقالة نفسها"
+    },
+    {
+      "id": "baz-mjissa-proverb-abu-abed-ayed-variant-2022",
+      "title": "أبو عابد وأبو عايد في قيد «جفانات» في مقالة باز نيوز",
+      "by": "مروان مجيد الشيخ عيسى، باز نيوز",
+      "year": 2022,
+      "type": "مقالة صحفيّة مؤرّخة",
+      "locator": "٢ أيلول ٢٠٢٢، القائمة التي تعقب مقدّمة الأمثال",
+      "url": "https://baznews.net/%D8%A7%D9%84%D8%A3%D9%85%D8%AB%D8%A7%D9%84-%D8%A7%D9%84%D8%B4%D8%B9%D8%A8%D9%8A%D8%A9-%D9%81%D9%8A-%D9%84%D9%87%D8%AC%D8%A9-%D8%A7%D9%84%D9%81%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D8%AF%D9%8A%D8%B1%D9%8A/",
+      "note": "يثبّت النصّ رسم المثل وشرحه في المقالة التي تحيل إليها الدوريّة.",
+      "workTitle": "الأمثال الشعبية في لهجة الفرات الديرية",
+      "original": "baz-deir-proverbs-2022",
+      "relation": "تعيين لفظ مثل بعينه في المقالة نفسها"
+    },
+    {
+      "id": "syrbook-horaib-proverb-khather-yogurt-variant-issue33",
+      "title": "الخاثر والخاطر في مثل عن ثمرة العمل",
+      "by": "تانيا حريب، مجلّة التراث الشعبيّ",
+      "year": 2024,
+      "type": "مقالة دوريّة مصوّرة",
+      "locator": "ص ٥٨ المطبوعة، صفّ المثل وهامش الجدول",
+      "url": "https://syrbook.gov.sy/wp-content/uploads/2024/11/%D9%85%D8%AC%D9%84%D8%A9-%D8%A7%D9%84%D8%AA%D8%B1%D8%A7%D8%AB-%D8%A7%D9%84%D8%B4%D8%B9%D8%A8%D9%8A-%D8%A7%D9%84%D8%B9%D8%AF%D8%AF-33-1-converted.pdf#page=59",
+      "note": "تعرض الدوريّة المثل مع تفسيره، وتحيل في هامش الجدول إلى المقالة الأسبق.",
+      "workTitle": "الأمثال الشعبية في دير الزور ومعانيها",
+      "original": "syrbook-tania-hreib-deir-proverbs",
+      "relation": "تعيين صفّ المثل في جدول المقالة نفسها"
+    },
+    {
+      "id": "baz-mjissa-proverb-khather-yogurt-variant-2022",
+      "title": "الخاثر والخاطر في مثل عن ثمرة العمل في مقالة باز نيوز",
+      "by": "مروان مجيد الشيخ عيسى، باز نيوز",
+      "year": 2022,
+      "type": "مقالة صحفيّة مؤرّخة",
+      "locator": "٢ أيلول ٢٠٢٢، القائمة التي تعقب مقدّمة الأمثال",
+      "url": "https://baznews.net/%D8%A7%D9%84%D8%A3%D9%85%D8%AB%D8%A7%D9%84-%D8%A7%D9%84%D8%B4%D8%B9%D8%A8%D9%8A%D8%A9-%D9%81%D9%8A-%D9%84%D9%87%D8%AC%D8%A9-%D8%A7%D9%84%D9%81%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D8%AF%D9%8A%D8%B1%D9%8A/",
+      "note": "يثبّت النصّ رسم المثل وشرحه في المقالة التي تحيل إليها الدوريّة.",
+      "workTitle": "الأمثال الشعبية في لهجة الفرات الديرية",
+      "original": "baz-deir-proverbs-2022",
+      "relation": "تعيين لفظ مثل بعينه في المقالة نفسها"
+    },
+    {
+      "id": "albayan-hassoun-bow-camel-calf-and-milking-2013",
+      "title": "«البَوْ» في وصف الناقة وولدها",
+      "by": "أنور محمّد، البيان، عرض كتاب زهير حسّون",
+      "year": 2013,
+      "type": "عرض كتاب في صحيفة",
+      "locator": "باب الباء، فقرة البَوْ",
+      "url": "https://www.albayan.ae/paths/books/2013-01-27-1.1810865",
+      "note": "ينقل العرض الشرح من كتاب حسّون، طبعة دمشق سنة ٢٠١٢، وتبقى المراجعة المفصّلة في الكتاب.",
+      "workTitle": "اللهجة الديرية وأصولها",
+      "original": "albayan-hassoun-deir-dialect-2013",
+      "relation": "مدخل لفظيّ محدّد من العرض الصحفيّ نفسه"
+    },
+    {
+      "id": "albayan-hassoun-taadmine-oath-form-2013",
+      "title": "«تعدمني» في صيغة تأكيد الخبر",
+      "by": "أنور محمّد، البيان، عرض كتاب زهير حسّون",
+      "year": 2013,
+      "type": "عرض كتاب في صحيفة",
+      "locator": "باب التاء، قيد تعدمني",
+      "url": "https://www.albayan.ae/paths/books/2013-01-27-1.1810865",
+      "note": "ينقل العرض الشرح من كتاب حسّون، طبعة دمشق سنة ٢٠١٢، وتبقى المراجعة المفصّلة في الكتاب.",
+      "workTitle": "اللهجة الديرية وأصولها",
+      "original": "albayan-hassoun-deir-dialect-2013",
+      "relation": "مدخل لفظيّ محدّد من العرض الصحفيّ نفسه"
+    },
+    {
+      "id": "albayan-hassoun-rujm-route-cairn-2013",
+      "title": "«رجم» في الدلالة على علامة طريق في البرّ",
+      "by": "أنور محمّد، البيان، عرض كتاب زهير حسّون",
+      "year": 2013,
+      "type": "عرض كتاب في صحيفة",
+      "locator": "باب الراء، قيد رجم",
+      "url": "https://www.albayan.ae/paths/books/2013-01-27-1.1810865",
+      "note": "ينقل العرض الشرح من كتاب حسّون، طبعة دمشق سنة ٢٠١٢، وتبقى المراجعة المفصّلة في الكتاب.",
+      "workTitle": "اللهجة الديرية وأصولها",
+      "original": "albayan-hassoun-deir-dialect-2013",
+      "relation": "مدخل لفظيّ محدّد من العرض الصحفيّ نفسه"
+    },
+    {
+      "id": "omran-alkhalf-deir-talila-after-supper-circle",
+      "title": "التعليلة في وصف جلسات الحيّ بعد العشاء",
+      "by": "مسعود أحمد الخلف، مجلّة عمران",
+      "year": 2022,
+      "type": "دراسة لهجيّة محكّمة",
+      "locator": "التعليلة في ص ١٢٤ المطبوعة",
+      "url": "https://ojs.acrps.ai/index.php/omran/ar/article/view/issue041-art04",
+      "note": "يخصّ الخلف الاسم بجماعة من الحيّ تمضي جزءًا من الليل في المؤانسة وتبادل الحديث. تتضمّن صفحة الدوريّة رابط المقال المصوّر.",
+      "workTitle": "اللهجة الفراتية السورية في محافظة دير الزور: دراسة صوتية دلالية",
+      "original": "omran-alkhalf-2022-dialect-method",
+      "relation": "مدخل معجميّ محدّد في الدراسة نفسها"
+    },
+    {
+      "id": "omran-alkhalf-deir-bardaah-and-jahsh-proverb",
+      "title": "البردعة في تعريف الأداة وفي المثل الديريّ",
+      "by": "مسعود أحمد الخلف، مجلّة عمران",
+      "year": 2022,
+      "type": "دراسة لهجيّة محكّمة",
+      "locator": "البردعة في ص ١٢٤ المطبوعة",
+      "url": "https://ojs.acrps.ai/index.php/omran/ar/article/view/issue041-art04",
+      "note": "يصف المصدر أداةً توضع على ظهر الحمار، ويقابل رسم المدخل برسمٍ آخر في نصّ المثل. تتضمّن صفحة الدوريّة رابط المقال المصوّر.",
+      "workTitle": "اللهجة الفراتية السورية في محافظة دير الزور: دراسة صوتية دلالية",
+      "original": "omran-alkhalf-2022-dialect-method",
+      "relation": "مدخل معجميّ محدّد في الدراسة نفسها"
+    },
+    {
+      "id": "omran-alkhalf-deir-tawwa-and-tawwinu-arrival-time",
+      "title": "«توّة» و«توّينو» في قول يصف وصولًا قريبًا",
+      "by": "مسعود أحمد الخلف، مجلّة عمران",
+      "year": 2022,
+      "type": "دراسة لهجيّة محكّمة",
+      "locator": "توّة في ص ١٢٥ المطبوعة",
+      "url": "https://ojs.acrps.ai/index.php/omran/ar/article/view/issue041-art04",
+      "note": "يقابل الباحث صيغة للريف وصيغة للمدينة في وصف مجيء حصل لتوّه. تتضمّن صفحة الدوريّة رابط المقال المصوّر.",
+      "workTitle": "اللهجة الفراتية السورية في محافظة دير الزور: دراسة صوتية دلالية",
+      "original": "omran-alkhalf-2022-dialect-method",
+      "relation": "مدخل معجميّ محدّد في الدراسة نفسها"
+    },
+    {
+      "id": "omran-alkhalf-deir-hajuz-mediator-form",
+      "title": "«حاجوز» في تسمية من يتوسّط بين المتخاصمين",
+      "by": "مسعود أحمد الخلف، مجلّة عمران",
+      "year": 2022,
+      "type": "دراسة لهجيّة محكّمة",
+      "locator": "حاجوز في ص ١٢٥ المطبوعة",
+      "url": "https://ojs.acrps.ai/index.php/omran/ar/article/view/issue041-art04",
+      "note": "يسند القيد إلى اللفظ دور الفصل بين متخاصمين، ويربطه الباحث بفعل الحجز ووزن فاعول. تتضمّن صفحة الدوريّة رابط المقال المصوّر.",
+      "workTitle": "اللهجة الفراتية السورية في محافظة دير الزور: دراسة صوتية دلالية",
+      "original": "omran-alkhalf-2022-dialect-method",
+      "relation": "مدخل معجميّ محدّد في الدراسة نفسها"
+    },
+    {
+      "id": "omran-alkhalf-deir-kaa-sheep-herding",
+      "title": "«كعّ» في وصف ردّ الأغنام إلى المرعى",
+      "by": "مسعود أحمد الخلف، مجلّة عمران",
+      "year": 2022,
+      "type": "دراسة لهجيّة محكّمة",
+      "locator": "كعّ في ص ١٢٧ المطبوعة",
+      "url": "https://ojs.acrps.ai/index.php/omran/ar/article/view/issue041-art04",
+      "note": "يضع الكاتب الفعل في سياق ردّ القطيع إلى المرعى بعد اتّخاذه وجهة أخرى. تتضمّن صفحة الدوريّة رابط المقال المصوّر.",
+      "workTitle": "اللهجة الفراتية السورية في محافظة دير الزور: دراسة صوتية دلالية",
+      "original": "omran-alkhalf-2022-dialect-method",
+      "relation": "مدخل معجميّ محدّد في الدراسة نفسها"
+    },
+    {
+      "id": "omran-alkhalf-deir-hubb-pot-word-return",
+      "title": "«الحُبّ» اسم إناء الماء بين البيت والبرّاد",
+      "by": "مسعود أحمد الخلف، مجلّة عمران",
+      "year": 2022,
+      "type": "دراسة لهجيّة محكّمة",
+      "locator": "الحبّ في ص ١٢٨ المطبوعة",
+      "url": "https://ojs.acrps.ai/index.php/omran/ar/article/view/issue041-art04",
+      "note": "يصف الباحث وظيفة الإناء وينسب تراجع تداول الاسم وعودته إلى تبدّل استعماله. تتضمّن صفحة الدوريّة رابط المقال المصوّر.",
+      "workTitle": "اللهجة الفراتية السورية في محافظة دير الزور: دراسة صوتية دلالية",
+      "original": "omran-alkhalf-2022-dialect-method",
+      "relation": "مدخل معجميّ محدّد في الدراسة نفسها"
+    },
+    {
+      "id": "essex-alftayeh-ma-mu-negative-scope",
+      "title": "وظيفتا «ما» و«مو» في نفي كلام الدير",
+      "by": "محمّد صالح الفتيح، مستودع جامعة إسكس",
+      "year": 2022,
+      "type": "رسالة دكتوراه جامعيّة",
+      "locator": "ص ٦٨–٧٠ و٩٨–١٠٠ المطبوعة، الأمثلة ١٠–١٤ و٧١–٧٥",
+      "url": "https://repository.essex.ac.uk/33452/",
+      "note": "تُراجع المادة في موضعها المعيّن بحسب ترقيم الرسالة أو ملخّص المستودع.",
+      "workTitle": "The syntax of negative polarity items in Syrian Arabic based on the dialect of Deir Ezzor",
+      "original": "essex-alftayeh-deir-negative-polarity-2022",
+      "relation": "أمثلة مرقّمة في فصل النفي من الرسالة نفسها"
+    },
+    {
+      "id": "essex-alftayeh-mani-mali-examples",
+      "title": "«ماني» و«مالي» في نفي الوصف والملكيّة",
+      "by": "محمّد صالح الفتيح، مستودع جامعة إسكس",
+      "year": 2022,
+      "type": "رسالة دكتوراه جامعيّة",
+      "locator": "ص ٧٧–٧٩ المطبوعة، فقرة ضمائر النفي، المثالان ٣٠ و٣١",
+      "url": "https://repository.essex.ac.uk/33452/",
+      "note": "تُراجع المادة في موضعها المعيّن بحسب ترقيم الرسالة أو ملخّص المستودع.",
+      "workTitle": "The syntax of negative polarity items in Syrian Arabic based on the dialect of Deir Ezzor",
+      "original": "essex-alftayeh-deir-negative-polarity-2022",
+      "relation": "أمثلة مرقّمة في فصل النفي من الرسالة نفسها"
+    },
+    {
+      "id": "essex-alftayeh-la-imperative-example",
+      "title": "صيغة النهي بـ«لا» في شاهدين عن فعل النوم",
+      "by": "محمّد صالح الفتيح، مستودع جامعة إسكس",
+      "year": 2022,
+      "type": "رسالة دكتوراه جامعيّة",
+      "locator": "ص ٧٥–٧٦ المطبوعة، القسم ٣٫٣٫٢٫٣ والأمثلة ٢٦–٢٧",
+      "url": "https://repository.essex.ac.uk/33452/",
+      "note": "تُراجع المادة في موضعها المعيّن بحسب ترقيم الرسالة أو ملخّص المستودع.",
+      "workTitle": "The syntax of negative polarity items in Syrian Arabic based on the dialect of Deir Ezzor",
+      "original": "essex-alftayeh-deir-negative-polarity-2022",
+      "relation": "أمثلة مرقّمة في فصل النفي من الرسالة نفسها"
+    },
+    {
+      "id": "essex-alftayeh-mahad-negative-absorption",
+      "title": "«ما حدّ» وترتيب النكرة في نفي الجملة الديريّة",
+      "by": "محمّد صالح الفتيح، مستودع جامعة إسكس",
+      "year": 2022,
+      "type": "رسالة دكتوراه جامعيّة",
+      "locator": "ص ١٠٠–١٠١ المطبوعة، المثالان ٧٦ و٧٧",
+      "url": "https://repository.essex.ac.uk/33452/",
+      "note": "تُراجع المادة في موضعها المعيّن بحسب ترقيم الرسالة أو ملخّص المستودع.",
+      "workTitle": "The syntax of negative polarity items in Syrian Arabic based on the dialect of Deir Ezzor",
+      "original": "essex-alftayeh-deir-negative-polarity-2022",
+      "relation": "أمثلة مرقّمة في فصل النفي من الرسالة نفسها"
+    },
+    {
+      "id": "essex-alhilal-paratactic-conditionals-chapter6",
+      "title": "الشرط بصيغة تشبه الأمر في تصنيف الهلال",
+      "by": "محمّد الهلال، مستودع جامعة إسكس",
+      "year": 2011,
+      "type": "رسالة دكتوراه جامعيّة",
+      "locator": "فقرة ملخّص الفصل السادس في بطاقة الرسالة",
+      "url": "https://repository.essex.ac.uk/41457/",
+      "note": "تُراجع المادة في موضعها المعيّن بحسب ترقيم الرسالة أو ملخّص المستودع.",
+      "workTitle": "The Syntax of Conditional Sentences in Syrian Arabic: A Study Based on the Dialect of Deir Ezour",
+      "original": "essex-al-hilal-deir-conditional-thesis-2011",
+      "relation": "تفصيل موضوع الفصل السادس من ملخّص الرسالة"
+    },
+    {
+      "id": "unizar-bar-moshe-euphrates-first-person-pronouns-2024",
+      "title": "أشكال ضمير المتكلّم المفرد في مقارنة لهجات الفرات",
+      "by": "آساف بار موشيه",
+      "year": "٢٠٢٤",
+      "type": "فصل بحثيّ",
+      "locator": "ص ٥١ المطبوعة، قسم الضمائر والإشارة، فقرة 1S و1P",
+      "url": "https://zaguan.unizar.es/record/136035/files/BOOK-2024-163.pdf#page=53",
+      "note": "تُقارن الفقرة صيغ ضمير المتكلّم، وتعيّن البوكمال في الإحالة إلى صفحة ٤٠ من بِينشتِدت.",
+      "workTitle": "The Jewish Arabic Dialect of ʿĀna – an Euphrates Branch Dialect of the qǝltu Family"
+    },
+    {
+      "id": "acl-nayouf-nabra-deir-corpus-table2-2023",
+      "title": "لهجة دير الزور في جدول مدوّنة نَبْرة",
+      "by": "Amal Nayouf, Tymaa Hammouda, Mustafa Jarrar, Fadi Zaraket and Mohamad-Bassam Kurdy",
+      "year": "٢٠٢٣",
+      "type": "ورقة مؤتمر",
+      "locator": "الفقرتان ٥ و٦ والجدول ٢، ص ١٦–١٧",
+      "url": "https://aclanthology.org/2023.arabicnlp-1.2.pdf#page=6",
+      "note": "يحصي الجدول الجمل والوحدات النصيّة بحسب فئة اللهجة، وتشرح الورقة وحدة الوسم.",
+      "workTitle": "Nâbra: Syrian Arabic Dialects with Morphological Annotations"
+    },
+    {
+      "id": "unizar-bar-moshe-euphrates-feminine-proximal-2024",
+      "title": "إشارة المؤنّث القريب في مقارنة دير الزور والبوكمال وعانة",
+      "by": "آساف بار موشيه",
+      "year": "٢٠٢٤",
+      "type": "فصل بحثيّ",
+      "locator": "ص ٥١ المطبوعة، فقرة اسم الإشارة للقريب المفرد المؤنّث",
+      "url": "https://zaguan.unizar.es/record/136035/files/BOOK-2024-163.pdf#page=53",
+      "note": "ينقل المؤلف صيغ دير الزور والبوكمال من مرجعين، ويصف صيغة عانة في دراسته.",
+      "workTitle": "The Jewish Arabic Dialect of ʿĀna – an Euphrates Branch Dialect of the qǝltu Family",
+      "original": "unizar-bar-moshe-euphrates-first-person-pronouns-2024",
+      "relation": "موضع آخر من فصل المقارنة الفراتيّة نفسه"
+    },
+    {
+      "id": "unizar-bar-moshe-euphrates-distal-locative-2024",
+      "title": "ظرف الإشارة إلى المكان البعيد في مقارنة فراتيّة",
+      "by": "آساف بار موشيه",
+      "year": "٢٠٢٤",
+      "type": "فصل بحثيّ",
+      "locator": "ص ٥١ المطبوعة، الفقرة التي تلي اسم الإشارة للقريب",
+      "url": "https://zaguan.unizar.es/record/136035/files/BOOK-2024-163.pdf#page=53",
+      "note": "يعرض الفصل شكلين للظرف الدالّ على المكان البعيد ويعيّن مراجع المواضع التي نقلهما منها.",
+      "workTitle": "The Jewish Arabic Dialect of ʿĀna – an Euphrates Branch Dialect of the qǝltu Family",
+      "original": "unizar-bar-moshe-euphrates-first-person-pronouns-2024",
+      "relation": "موضع آخر من فصل المقارنة الفراتيّة نفسه"
+    },
+    {
+      "id": "jastrow-qeltu-phonology-morphology-catalogue-1978",
+      "title": "فهرس مجلّد الأصوات والصرف من دراسة جسترو",
+      "by": "أوتو جسترو، فهرس جامعة إرلانغن–نورنبرغ",
+      "year": 1978,
+      "type": "قيد ببليوغرافيّ جامعيّ",
+      "locator": "أعمال جسترو، قسم الكتب، قيد مجلّد الأصوات والصرف",
+      "url": "https://www.orientalistik.phil.fau.de/publikationen/publikationen-jastrow/",
+      "note": "يضبط القيد اسم المجلّد ويُراجع شاهد دير الزور من الصفحتين ١٠٣ و١١٤ اللتين يحيل إليهما بار موشيه.",
+      "workTitle": "Die mesopotamisch-arabischen Qəltu-Dialekte. I: Phonologie und Morphologie"
+    },
+    {
+      "id": "behnstedt-east-syrian-qeltu-paper-catalogue-1992",
+      "title": "فهرس مقالة بِينشتِدت عن لهجات شرقيّ سورية",
+      "by": "بيتر بِينشتِدت، فهرس المجلّة",
+      "year": 1992,
+      "type": "فهرس عدد دوريّة",
+      "locator": "العدد ٢٤، ص ٣٥–٥٩، مع إحالة بار موشيه إلى ص ٤٠",
+      "url": "https://www.jstor.org/stable/i40140010",
+      "note": "يضبط الفهرس بيانات المقالة، وتأتي الإحالة إلى شاهد البوكمال من فصل بار موشيه.",
+      "workTitle": "Qəltu-Dialekte in Ost-Syrien"
     }
   ],
   "questions": [
@@ -23736,6 +24129,447 @@
       ],
       "period": "modern",
       "status": "مفتوح"
+    },
+    {
+      "id": "deir-abu-kamal-possessive-links-git-gayy-taba-next",
+      "title": "كيف يختار المتكلّم بين أدوات الملكيّة الثلاث؟",
+      "summary": "يذكر الفصل ثلاث صيغ في مواضع متقاربة.",
+      "next": "قابل أمثلةً مستقلة بأسماء المملوك وأشكال المالك ومكان كلّ متكلّم.",
+      "refs": [
+        "unizar-bar-moshe-possessive-exponents-2024"
+      ],
+      "works": [
+        "deir-abu-kamal-possessive-links-git-gayy-taba"
+      ],
+      "places": [
+        "deir",
+        "abu-kamal"
+      ],
+      "period": "recent",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-abu-kamal-qayid-qam-aspect-markers-next",
+      "title": "متى تصاحب «قاعد» أو «قام» فعلًا آخر؟",
+      "summary": "يحيل بار موشيه إلى وصف الصيغ في الحدث الجاري.",
+      "next": "راجع أمثلة صفحة ٥٤ عند هانيتش وقابلها بشواهد البوكمال.",
+      "refs": [
+        "unizar-bar-moshe-actual-present-markers-2024",
+        "harrassowitz-hanitsch-deir-aspect-catalogue-2019"
+      ],
+      "works": [
+        "deir-abu-kamal-qayid-qam-aspect-markers"
+      ],
+      "places": [
+        "deir",
+        "abu-kamal"
+      ],
+      "period": "recent",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-abu-kamal-alhaz-temporal-adverb-next",
+      "title": "في أيّ جمل يرد «ألْحَظ» في مادّة فيينا؟",
+      "summary": "ينقل الفصل ورودًا قليلًا لهذا الظرف في وصف دير الزور.",
+      "next": "استخرج الأمثلة من ص ٣٦، وراجع مجال حديث كلّ متكلّم.",
+      "refs": [
+        "unizar-bar-moshe-now-alhaz-2024"
+      ],
+      "works": [
+        "deir-abu-kamal-alhaz-temporal-adverb"
+      ],
+      "places": [
+        "deir",
+        "abu-kamal"
+      ],
+      "period": "recent",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-abu-kamal-perfect-stem-vowel-patterns-next",
+      "title": "أيّ أفعال تبيّن قالبَي الجذع في الماضي؟",
+      "summary": "تُحيل المقارنة إلى قالبين في الدير وقالب شائع في البوكمال.",
+      "next": "قابل أفعالًا مشتركة في إحالتي جسترو وبِينشتِدت بعد تثبيت الضمير.",
+      "refs": [
+        "unizar-bar-moshe-perfect-stem-templates-2024"
+      ],
+      "works": [
+        "deir-abu-kamal-perfect-stem-vowel-patterns"
+      ],
+      "places": [
+        "deir",
+        "abu-kamal"
+      ],
+      "period": "recent",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-proverb-bazoun-barzoun-transmitted-name-next",
+      "title": "بأيّ لفظ يُروى اسم بزون أو برزون؟",
+      "summary": "تختلف كتابة الاسم بين مقالة ٢٠٢٢ وجدول الدوريّة.",
+      "next": "قابل النصّين بشاهد مؤرّخ من قول راوٍ يضرب المثل.",
+      "refs": [
+        "baz-mjissa-proverb-bazoun-name-spelling-2022",
+        "syrbook-horaib-proverb-bazoun-name-spelling-issue33"
+      ],
+      "works": [
+        "deir-proverb-bazoun-barzoun-transmitted-name"
+      ],
+      "places": [
+        "deir"
+      ],
+      "period": "recent",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-proverb-abu-abed-ayed-name-variant-next",
+      "title": "كيف ترد كنية أبي عابد أو أبي عايد في الرواية الشفهيّة؟",
+      "summary": "تتّفق المقالتان على شرح الجفانات وتختلفان في الكنية المكتوبة.",
+      "next": "اعثر على رواية مستقلة تُسمع فيها الكنية مع شرح اللفظ.",
+      "refs": [
+        "baz-mjissa-proverb-abu-abed-ayed-variant-2022",
+        "syrbook-horaib-proverb-abu-abed-ayed-variant-issue33"
+      ],
+      "works": [
+        "deir-proverb-abu-abed-ayed-name-variant"
+      ],
+      "places": [
+        "deir"
+      ],
+      "period": "recent",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-proverb-khather-and-khater-yogurt-variant-next",
+      "title": "ما صوت الحرف الأوسط في اسم اللبن داخل المثل؟",
+      "summary": "يظهر الرسمان «الخاثر» و«الخاطر» مع دلالة واحدة في الشرح.",
+      "next": "اطلب شاهدًا يؤرّخ النطق ويبيّن نصّ المثل كاملًا.",
+      "refs": [
+        "baz-mjissa-proverb-khather-yogurt-variant-2022",
+        "syrbook-horaib-proverb-khather-yogurt-variant-issue33"
+      ],
+      "works": [
+        "deir-proverb-khather-and-khater-yogurt-variant"
+      ],
+      "places": [
+        "deir"
+      ],
+      "period": "recent",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-bow-camel-calf-and-milking-next",
+      "title": "متى يقصد الراعي الولد ومتى يقصد ما يحاكي صورته؟",
+      "summary": "ينقل عرض كتاب حسّون الدلالتين للفظ نفسه.",
+      "next": "قابل سياق الرعي والحلب في شهادتين تؤرّخان اللفظ وتعيّنان مكانه.",
+      "refs": [
+        "albayan-hassoun-bow-camel-calf-and-milking-2013"
+      ],
+      "works": [
+        "deir-bow-camel-calf-and-milking"
+      ],
+      "places": [
+        "deir"
+      ],
+      "period": "recent",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-taadmine-oath-form-next",
+      "title": "ما موقع عبارة «تعدمني» من الأخبار المنفيّة والمثبتة؟",
+      "summary": "ينقل العرض مثالًا يأتي فيه القول قبل نفي المشاهدة.",
+      "next": "اطلب أمثلة كاملة لتقييد ما يسبق الصيغة وما يليها.",
+      "refs": [
+        "albayan-hassoun-taadmine-oath-form-2013"
+      ],
+      "works": [
+        "deir-taadmine-oath-form"
+      ],
+      "places": [
+        "deir"
+      ],
+      "period": "recent",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-rujm-route-cairn-next",
+      "title": "أيّ شواهد طريق تسمّي كومة الأحجار «رجمًا»؟",
+      "summary": "ينقل العرض مثال إرشاد يحدّد انعطافًا قرب الرجم.",
+      "next": "قابل عبارة المسافر بموضع على خريطة وبصورة معرّفة للعلامة.",
+      "refs": [
+        "albayan-hassoun-rujm-route-cairn-2013"
+      ],
+      "works": [
+        "deir-rujm-route-cairn"
+      ],
+      "places": [
+        "deir"
+      ],
+      "period": "recent",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-talila-after-supper-circle-next",
+      "title": "كيف يعيّن أهل الحيّ وقت التعليلة؟",
+      "summary": "يحدّد الخلف التسمية باجتماعٍ بعد العشاء.",
+      "next": "قابل روايات من أحياء معلومة مع مكان الاجتماع والساعة التي جرى فيها.",
+      "refs": [
+        "omran-alkhalf-deir-talila-after-supper-circle"
+      ],
+      "works": [
+        "deir-talila-after-supper-circle"
+      ],
+      "places": [
+        "deir"
+      ],
+      "period": "recent",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-bardaah-and-jahsh-proverb-next",
+      "title": "كيف يكتب الرواة البردعة داخل المثل وخارجه؟",
+      "summary": "يختلف رسم الكلمة في عنوان المدخل وفي عبارة المثل.",
+      "next": "قابل نصّ المثل بتسمية الأداة في بطاقة مقتنى أو تسجيل.",
+      "refs": [
+        "omran-alkhalf-deir-bardaah-and-jahsh-proverb"
+      ],
+      "works": [
+        "deir-bardaah-and-jahsh-proverb"
+      ],
+      "places": [
+        "deir"
+      ],
+      "period": "recent",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-tawwa-and-tawwinu-arrival-time-next",
+      "title": "متى يستعمل الراوي «توّة» أو «توّينو»؟",
+      "summary": "يقيّد الخلف الصيغتين في سياق وصول حصل للتوّ.",
+      "next": "قابل شاهدَي وصول من المدينة والريف واضبط وقت التعبير عن الوصول.",
+      "refs": [
+        "omran-alkhalf-deir-tawwa-and-tawwinu-arrival-time"
+      ],
+      "works": [
+        "deir-tawwa-and-tawwinu-arrival-time"
+      ],
+      "places": [
+        "deir"
+      ],
+      "period": "recent",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-hajuz-mediator-form-next",
+      "title": "متى يصف الراوي شخصًا بأنّه «حاجوز»؟",
+      "summary": "يحلّل الخلف اللفظ اسمًا لمن يتوسّط بين متخاصمين.",
+      "next": "اقرأ جملة التسمية في شاهد كامل مع وصف الدور الذي أدّاه الشخص.",
+      "refs": [
+        "omran-alkhalf-deir-hajuz-mediator-form"
+      ],
+      "works": [
+        "deir-hajuz-mediator-form"
+      ],
+      "places": [
+        "deir"
+      ],
+      "period": "recent",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-kaa-sheep-herding-next",
+      "title": "ما حدود المرعى في قول الراعي «كعّ»؟",
+      "summary": "يخصّص الخلف الفعل بردّ الغنم إلى مكان الرعي.",
+      "next": "اطلب شهادةً تصف وجهة القطيع وموضع الراعي وقت قول اللفظ.",
+      "refs": [
+        "omran-alkhalf-deir-kaa-sheep-herding"
+      ],
+      "works": [
+        "deir-kaa-sheep-herding"
+      ],
+      "places": [
+        "deir"
+      ],
+      "period": "recent",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-hubb-pot-word-return-next",
+      "title": "ما البيوت التي توثّق عودة الحُبّ للتبريد؟",
+      "summary": "يربط الخلف عودة استعماله بتغيّر توافر الكهرباء بعد ٢٠١١.",
+      "next": "قابل شهادات مؤرّخة من أحياء معلومة مع صور أو أوصاف الأواني.",
+      "refs": [
+        "omran-alkhalf-deir-hubb-pot-word-return"
+      ],
+      "works": [
+        "deir-hubb-pot-word-return"
+      ],
+      "places": [
+        "deir"
+      ],
+      "period": "recent",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-ma-mu-negative-scope-next",
+      "title": "ماذا تنفي «مو» إذا انتقلت داخل الجملة؟",
+      "summary": "تقابل الرسالة موضع الأداة قبل عنصر معيّن وموضعها في ذيل سؤال.",
+      "next": "قابل مواضعها في أمثلة الرسالة مع تدوين العنصر الذي يتناوله النفي.",
+      "refs": [
+        "essex-alftayeh-ma-mu-negative-scope"
+      ],
+      "works": [
+        "deir-ma-mu-negative-scope"
+      ],
+      "places": [
+        "deir"
+      ],
+      "period": "recent",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-mani-mali-negated-identity-and-possession-next",
+      "title": "أين يظهر الفرق بين «ماني» و«مالي» مع اسم آخر؟",
+      "summary": "يوحّد المؤلّف الاسم في مثالين ويبدّل صيغة النفي.",
+      "next": "قابل أمثلة بأسماء وأشخاص مختلفين مع ضبط معنى الوصف والحيازة في كلّ جملة.",
+      "refs": [
+        "essex-alftayeh-mani-mali-examples"
+      ],
+      "works": [
+        "deir-mani-mali-negated-identity-and-possession"
+      ],
+      "places": [
+        "deir"
+      ],
+      "period": "recent",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-negative-imperative-la-and-imperfective-next",
+      "title": "كيف يتغيّر الفعل بعد «لا» مع المخاطبة والجمع؟",
+      "summary": "يعرض الفتيّح طلبًا ونهيًا موجّهين إلى مخاطب مفرد.",
+      "next": "قابل الطلب والنهي مع المخاطَبة والجمع باستخدام الفعل ذاته.",
+      "refs": [
+        "essex-alftayeh-la-imperative-example"
+      ],
+      "works": [
+        "deir-negative-imperative-la-and-imperfective"
+      ],
+      "places": [
+        "deir"
+      ],
+      "period": "recent",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-mahad-and-negated-indefinite-word-order-next",
+      "title": "متى يتّصل «ما» بـ«حدّ» في القول؟",
+      "summary": "يعرض المؤلّف ترتيبين تتقدّم فيهما النكرة على الفعل أو تتأخّر عنه.",
+      "next": "قيّد موضع النكرة وتنغيم الجملة في أمثلة متقاربة المعنى.",
+      "refs": [
+        "essex-alftayeh-mahad-negative-absorption"
+      ],
+      "works": [
+        "deir-mahad-and-negated-indefinite-word-order"
+      ],
+      "places": [
+        "deir"
+      ],
+      "period": "recent",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-alhilal-paratactic-conditionals-chapter6-next",
+      "title": "كيف يميّز الفصل السادس الشرط من التحذير؟",
+      "summary": "يفصل ملخّص الرسالة بين نمطين يشبهان الأمر.",
+      "next": "راجع شواهد الفصل وفق رقم المثال، وعيّن فاعل التعبير ووظيفته.",
+      "refs": [
+        "essex-alhilal-paratactic-conditionals-chapter6"
+      ],
+      "works": [
+        "deir-alhilal-paratactic-conditionals-chapter6"
+      ],
+      "places": [
+        "deir"
+      ],
+      "period": "recent",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-abu-kamal-first-person-independent-pronouns-2024-next",
+      "title": "كيف يُنطق ضمير المتكلّم خارج موقعه المنفرد؟",
+      "summary": "تسجّل المقارنة «ana» للدير و«āni» للبوكمال.",
+      "next": "قابل جملًا فيها الضمير قبل الفعل بجواب مقتضب يرد فيه الضمير وحده.",
+      "refs": [
+        "unizar-bar-moshe-euphrates-first-person-pronouns-2024",
+        "behnstedt-east-syrian-qeltu-paper-catalogue-1992"
+      ],
+      "works": [
+        "deir-abu-kamal-first-person-independent-pronouns-2024"
+      ],
+      "places": [
+        "deir",
+        "abu-kamal"
+      ],
+      "period": "recent",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-nabra-corpus-dialect-counts-and-annotation-2023-next",
+      "title": "ما مصادر النصوص الداخلة في عمود الدير؟",
+      "summary": "يحصي الجدول الوحدات والجمل ولا يفصّل كلّ شاهد فيها بحسب منشئه.",
+      "next": "راجع النسخة المتاحة من المدوّنة ودوّن نوع المصدر عند انتقاء أيّ مثال.",
+      "refs": [
+        "acl-nayouf-nabra-deir-corpus-table2-2023"
+      ],
+      "works": [
+        "deir-nabra-corpus-dialect-counts-and-annotation-2023"
+      ],
+      "places": [
+        "deir"
+      ],
+      "period": "recent",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-abu-kamal-proximal-feminine-demonstratives-comparison-2024-next",
+      "title": "ما الأمثلة التي تبيّن حركة آخر اسم الإشارة؟",
+      "summary": "يحيل الفصل إلى رسمين للقريب المؤنّث في الدير والبوكمال.",
+      "next": "قابل صفحتي المصدرين بشاهدَيْ كلام يعيّن كلّ منهما مشارًا مؤنّثًا معلومًا.",
+      "refs": [
+        "unizar-bar-moshe-euphrates-feminine-proximal-2024",
+        "jastrow-qeltu-phonology-morphology-catalogue-1978",
+        "behnstedt-east-syrian-qeltu-paper-catalogue-1992"
+      ],
+      "works": [
+        "deir-abu-kamal-proximal-feminine-demonstratives-comparison-2024"
+      ],
+      "places": [
+        "deir",
+        "abu-kamal"
+      ],
+      "period": "recent",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-abu-kamal-distal-locative-adverbs-comparison-2024-next",
+      "title": "ما المسافة المقصودة بظرف المكان البعيد في الشاهد؟",
+      "summary": "يثبت الفصل لفظين لموضعين مع تعيين المرجعين.",
+      "next": "قابل أمثلة من سفر أو إرشاد تبيّن موضع المتكلّم وموقع المشار إليه.",
+      "refs": [
+        "unizar-bar-moshe-euphrates-distal-locative-2024",
+        "jastrow-qeltu-phonology-morphology-catalogue-1978",
+        "behnstedt-east-syrian-qeltu-paper-catalogue-1992"
+      ],
+      "works": [
+        "deir-abu-kamal-distal-locative-adverbs-comparison-2024"
+      ],
+      "places": [
+        "deir",
+        "abu-kamal"
+      ],
+      "period": "recent",
+      "status": "مفتوح"
     }
   ],
   "articles": [
@@ -32840,7 +33674,11 @@
         "ayyash-folklore-anthology-2007",
         "deir-kaf-qaf-city-countryside",
         "deir-horaib-hassaa-and-ishkon-word-formation-notes",
-        "deir-taltala-imperfect-prefix-vowel-tabbal"
+        "deir-taltala-imperfect-prefix-vowel-tabbal",
+        "deir-bow-camel-calf-and-milking",
+        "deir-taadmine-oath-form",
+        "deir-rujm-route-cairn",
+        "deir-talila-after-supper-circle"
       ],
       "sections": [
         {
@@ -34052,7 +34890,10 @@
       "scope": "أمثال كتبها جامعون في دير الزور وتداولتها مطبوعات حديثة.",
       "related": [
         "deir-hassoun-dialect-dictionary-2012",
-        "deir-okra-thareed-and-household-stores"
+        "deir-okra-thareed-and-household-stores",
+        "deir-proverb-bazoun-barzoun-transmitted-name",
+        "deir-proverb-abu-abed-ayed-name-variant",
+        "deir-proverb-khather-and-khater-yogurt-variant"
       ],
       "sections": [
         {
@@ -68759,7 +69600,10 @@
       "scope": "بيانات عيّنة رسالة جامعة فيينا عن لهجة مدينة دير الزور سنة ٢٠١٩.",
       "related": [
         "deir-dialect-mayadin-and-abu-kamal-scope",
-        "mayadin-lexical-collection-cantineau-1935-and-late1970s"
+        "mayadin-lexical-collection-cantineau-1935-and-late1970s",
+        "deir-nabra-corpus-dialect-counts-and-annotation-2023",
+        "deir-abu-kamal-alhaz-temporal-adverb",
+        "deir-abu-kamal-proximal-feminine-demonstratives-comparison-2024"
       ],
       "sections": [
         {
@@ -68808,7 +69652,8 @@
       "scope": "مادّة دراسة محمّد الهلال عن تركيب الشرط في لهجة دير الزور.",
       "related": [
         "deir-dialect-vienna-speech-sample-collection-2016-2019",
-        "deir-dialect-mayadin-and-abu-kamal-scope"
+        "deir-dialect-mayadin-and-abu-kamal-scope",
+        "deir-alhilal-paratactic-conditionals-chapter6"
       ],
       "sections": [
         {
@@ -68857,7 +69702,11 @@
       "scope": "ملخّص دراسة محمّد صالح الفتيح في لهجة دير الزور، جامعة إسكس ٢٠٢٢.",
       "related": [
         "deir-conditional-sentences-alhilal-thesis-and-digital-deposit",
-        "deir-dialect-vienna-speech-sample-collection-2016-2019"
+        "deir-dialect-vienna-speech-sample-collection-2016-2019",
+        "deir-ma-mu-negative-scope",
+        "deir-mani-mali-negated-identity-and-possession",
+        "deir-negative-imperative-la-and-imperfective",
+        "deir-mahad-and-negated-indefinite-word-order"
       ],
       "sections": [
         {
@@ -69005,7 +69854,9 @@
       "scope": "أمثلة فقرة النحت في بحث تانيا حريب المنشور في العدد ٢٩ من مجلّة التراث الشعبيّ.",
       "related": [
         "deir-hassoun-dialect-dictionary-2012",
-        "deir-dialect-vienna-speech-sample-collection-2016-2019"
+        "deir-dialect-vienna-speech-sample-collection-2016-2019",
+        "deir-abu-kamal-alhaz-temporal-adverb",
+        "deir-tawwa-and-tawwinu-arrival-time"
       ],
       "sections": [
         {
@@ -69054,7 +69905,10 @@
       "scope": "أرقام المواضع المنقولة من أطلس بِينشتِدت في فقرة المقارنة عند لانتان.",
       "related": [
         "mayadin-lexical-collection-cantineau-1935-and-late1970s",
-        "deir-dialect-mayadin-and-abu-kamal-scope"
+        "deir-dialect-mayadin-and-abu-kamal-scope",
+        "deir-abu-kamal-first-person-independent-pronouns-2024",
+        "deir-abu-kamal-proximal-feminine-demonstratives-comparison-2024",
+        "deir-abu-kamal-distal-locative-adverbs-comparison-2024"
       ],
       "sections": [
         {
@@ -69197,6 +70051,1242 @@
         "mayadin"
       ],
       "question": "mayadin-helan-threshing-machine-and-parts-in-fieldnotes-next"
+    },
+    {
+      "id": "deir-abu-kamal-possessive-links-git-gayy-taba",
+      "title": "«گيت» و«تبع» في إسناد الملكيّة بين الدير والبوكمال",
+      "summary": "صيغ لإسناد الملكيّة يميّز الفصل مواضعها وتواريخ المراجع الناقلة لها.",
+      "scope": "قسم أصناف الكلمات، فقرة علاقة الإضافة والملكيّة",
+      "related": [
+        "deir-abu-kamal-and-mid-euphrates-four-linguistic-survey-points",
+        "deir-abu-kamal-first-person-independent-pronouns-2024"
+      ],
+      "sections": [
+        {
+          "id": "git",
+          "title": "صيغة «gīt» في دير الزور",
+          "text": "يحيل بار موشيه إلى الصفحة ١٢٥ من كتاب جسترو الصادر سنة ١٩٧٨ في شاهد «gīt» من دير الزور. ويضعها مع الصيغ التي تصل الاسم بمن يُنسب إليه.",
+          "grade": "single",
+          "refs": [
+            "unizar-bar-moshe-possessive-exponents-2024"
+          ]
+        },
+        {
+          "id": "gayy",
+          "title": "صيغة مشتركة في المقارنة",
+          "text": "يذكر الفصل «gayy» ضمن مادّة الدير، ويحيل كذلك إلى تسجيلها في البوكمال في أطلس بِينشتِدت. ويمكّن ذلك من مقابلة رسم الصيغة في المرجعين.",
+          "grade": "single",
+          "refs": [
+            "unizar-bar-moshe-possessive-exponents-2024"
+          ]
+        },
+        {
+          "id": "taba",
+          "title": "«تبع» في وصف الاستعمال الأحدث",
+          "text": "يذكر بار موشيه «tabaʕ» في وصف الموضعين ويحيل إلى الصفحة ٣٩ من رسالة فيينا. وتتيح مراجعة أمثلة الكتاب والرسالة تأريخ تداخل هذه الصيغ في الكلام.",
+          "grade": "single",
+          "refs": [
+            "unizar-bar-moshe-possessive-exponents-2024"
+          ]
+        }
+      ],
+      "axis": "heritage",
+      "period": "recent",
+      "topic": "أدوات الإضافة والملكيّة",
+      "focus": "اللفظ الدالّ على الصلة بين الشيء وصاحبه",
+      "batch": 18,
+      "edition": 41,
+      "places": [
+        "deir",
+        "abu-kamal"
+      ],
+      "question": "deir-abu-kamal-possessive-links-git-gayy-taba-next"
+    },
+    {
+      "id": "deir-abu-kamal-qayid-qam-aspect-markers",
+      "title": "«قاعد» و«قام» في وصف الحدث الجاري",
+      "summary": "قراءة صيغ قُيّدت مع الفعل للدلالة على حدث جارٍ عند زمن الحديث.",
+      "scope": "قسم الأفعال، الفقرة التي تسبق قسم أصناف الكلمات",
+      "related": [
+        "deir-abu-kamal-and-mid-euphrates-four-linguistic-survey-points",
+        "deir-abu-kamal-first-person-independent-pronouns-2024"
+      ],
+      "sections": [
+        {
+          "id": "deir",
+          "title": "رسم صيغتين في وصف دير الزور",
+          "text": "ينقل الفصل عن ميلاني هانيتش صيغًا من «قاعد» و«قام» في وصف الفعل الجاري في كلام دير الزور. ويورد تهجئةً صوتيّة تتفاوت فيها الحركات وطولها.",
+          "grade": "single",
+          "refs": [
+            "unizar-bar-moshe-actual-present-markers-2024",
+            "harrassowitz-hanitsch-deir-aspect-catalogue-2019"
+          ]
+        },
+        {
+          "id": "abukamal",
+          "title": "شاهد «قاعد» في البوكمال",
+          "text": "يحيل بار موشيه إلى بِينشتِدت سنة ١٩٩٢، ص ٤٠، في تسجيل «qāʕid» مصاحبةً للفعل في البوكمال. وتظهر صلة هذا الشاهد بوصف الزمن الجاري من موضعه في الفقرة.",
+          "grade": "single",
+          "refs": [
+            "unizar-bar-moshe-actual-present-markers-2024"
+          ]
+        },
+        {
+          "id": "test",
+          "title": "الكلمة مع الفعل وفي استعمالها المستقلّ",
+          "text": "تساعد مقارنة الجملة التي فيها «قاعد» مع فعل آخر بجملة تستعمل الكلمة لوصف الجلوس في تعيين الوظيفة من السياق. ويُطلب ضبط الفعل وزمن الحدث في كلّ شاهد.",
+          "grade": "unresolved",
+          "refs": [
+            "unizar-bar-moshe-actual-present-markers-2024"
+          ]
+        }
+      ],
+      "axis": "heritage",
+      "period": "recent",
+      "topic": "ألفاظ الحال مع الفعل",
+      "focus": "مقابلة اللفظ المصاحب للفعل بالحالة التي يدلّ عليها",
+      "batch": 18,
+      "edition": 41,
+      "places": [
+        "deir",
+        "abu-kamal"
+      ],
+      "question": "deir-abu-kamal-qayid-qam-aspect-markers-next"
+    },
+    {
+      "id": "deir-abu-kamal-alhaz-temporal-adverb",
+      "title": "«ألْحَظ» في شواهد التعبير عن «الآن»",
+      "summary": "يسجّل فصل المقارنة لفظًا للبوكمال وإشارةً محدودة إليه في وصف دير الزور.",
+      "scope": "آخر قسم الضمائر والإشارة، فقرة ظرف «الآن»",
+      "related": [
+        "deir-abu-kamal-and-mid-euphrates-four-linguistic-survey-points",
+        "deir-abu-kamal-first-person-independent-pronouns-2024"
+      ],
+      "sections": [
+        {
+          "id": "abukamal",
+          "title": "لفظ الوقت في البوكمال",
+          "text": "يكتب بار موشيه «álħaz» للوقت الحاضر في وصف البوكمال، ويعزو نقله إلى صفحة ٤٠ من بِينشتِدت.",
+          "grade": "single",
+          "refs": [
+            "unizar-bar-moshe-now-alhaz-2024"
+          ]
+        },
+        {
+          "id": "deir",
+          "title": "ورود اللفظ في مادّة دير الزور",
+          "text": "يذكر الباحث أن اللفظ يرد على نحو قليل في مادّة دير الزور، ويحيل إلى صفحة ٣٦ من رسالة فيينا. وتبقى درجة الورود متعلّقة بالمادّة التي قارنها.",
+          "grade": "single",
+          "refs": [
+            "unizar-bar-moshe-now-alhaz-2024"
+          ]
+        },
+        {
+          "id": "context",
+          "title": "زمن الجملة التي يرد فيها الظرف",
+          "text": "تُقابل هذه الصيغة بألفاظ وقت أخرى إذا أمكن الحصول على أمثلة متوازية تصف اللّحظة نفسها. ويُحفظ موضع المتكلّم وطريقة تسجيل اللفظ في كلّ مثال.",
+          "grade": "unresolved",
+          "refs": [
+            "unizar-bar-moshe-now-alhaz-2024"
+          ]
+        }
+      ],
+      "axis": "heritage",
+      "period": "recent",
+      "topic": "ظروف الزمن في الفرات",
+      "focus": "تمييز اللفظ المشترك من مدى وروده في العيّنة",
+      "batch": 18,
+      "edition": 41,
+      "places": [
+        "deir",
+        "abu-kamal"
+      ],
+      "question": "deir-abu-kamal-alhaz-temporal-adverb-next"
+    },
+    {
+      "id": "deir-abu-kamal-perfect-stem-vowel-patterns",
+      "title": "حركات جذع الماضي في مقارنة الدير والبوكمال",
+      "summary": "تُقرأ قوالب الفعل الثلاثيّ في المصادر التي أحال إليها فصل لهجات الفرات.",
+      "scope": "قسم الأفعال، فقرة أنماط الجذع في تصريف الماضي",
+      "related": [
+        "deir-abu-kamal-and-mid-euphrates-four-linguistic-survey-points",
+        "deir-abu-kamal-first-person-independent-pronouns-2024"
+      ],
+      "sections": [
+        {
+          "id": "deir",
+          "title": "قالبان في الوصف المنقول عن جسترو",
+          "text": "يسجّل الفصل قالبَي «CaCaC» و«CəCəC» في وصف دير الزور، ويحيل إلى الصفحة ١٥٢ من كتاب جسترو. وترمز C في القالبين إلى موقع الصامت في الكلمة.",
+          "grade": "single",
+          "refs": [
+            "unizar-bar-moshe-perfect-stem-templates-2024"
+          ]
+        },
+        {
+          "id": "abukamal",
+          "title": "قالب واحد في إحالة البوكمال",
+          "text": "يضع بار موشيه البوكمال مع المواضع التي يذكر لها قالب «CaCaC»، ويحيل إلى بحث بِينشتِدت عن شرقيّ سورية وإلى خرائط الأطلس.",
+          "grade": "single",
+          "refs": [
+            "unizar-bar-moshe-perfect-stem-templates-2024"
+          ]
+        },
+        {
+          "id": "examples",
+          "title": "الأفعال المطلوبة لمقارنة حركة الجذع",
+          "text": "تتطلّب مقابلة القالبين اختيار أفعال متقاربة البنية في الموضعين وتثبيت الضمير وعدد المقاطع. ويُقيّد شكل الكلمة كما سجّله المصدر قبل فصل لواحقها.",
+          "grade": "unresolved",
+          "refs": [
+            "unizar-bar-moshe-perfect-stem-templates-2024"
+          ]
+        }
+      ],
+      "axis": "heritage",
+      "period": "recent",
+      "topic": "جذع الماضي الثلاثيّ",
+      "focus": "تمييز حركة الجذع من حركة لاحقة التصريف",
+      "batch": 18,
+      "edition": 41,
+      "places": [
+        "deir",
+        "abu-kamal"
+      ],
+      "question": "deir-abu-kamal-perfect-stem-vowel-patterns-next"
+    },
+    {
+      "id": "deir-proverb-bazoun-barzoun-transmitted-name",
+      "title": "بزون وبرْزون في صيغتَي مثل ديريّ",
+      "summary": "مقابلة رسم الاسم في مقالة ٢٠٢٢ وإعادة عرضه ضمن جدول أمثال في دوريّة التراث.",
+      "scope": "المثل الذي يضرب في نجاح العلاج أو أثر الردع.",
+      "related": [
+        "deir-proverbs-table-and-place-names",
+        "deir-hassoun-dialect-dictionary-2012"
+      ],
+      "sections": [
+        {
+          "id": "first",
+          "title": "الاسم في مقالة الشيخ عيسى",
+          "text": "ينشر مروان مجيد الشيخ عيسى الاسم برسم «بزون». ويربط شرحُه المثلَ بنجاح علاج في الحكاية التي يرويها، ثمّ يذكر استعماله على معنى الردع.",
+          "grade": "original",
+          "refs": [
+            "baz-mjissa-proverb-bazoun-name-spelling-2022"
+          ]
+        },
+        {
+          "id": "later",
+          "title": "زيادة الراء في جدول الدورية",
+          "text": "يطبع الجدول الاسم بلفظ «برزون» في رأس المثل وفي شرحه. وتحيل صاحبة المقالة في هامش الجدول إلى مقالة الشيخ عيسى.",
+          "grade": "original",
+          "refs": [
+            "syrbook-horaib-proverb-bazoun-name-spelling-issue33"
+          ]
+        },
+        {
+          "id": "independence",
+          "title": "صلة الجدول بما نُشر قبله",
+          "text": "تبيّن إحالة الدوريّة طريق انتقال المثل بين النصّين. ويُطلب تسجيل مستقلّ لمعرفة هل وقع التبدّل في كتابة الاسم أم في رواية شفهية أخرى.",
+          "grade": "unresolved",
+          "refs": [
+            "baz-mjissa-proverb-bazoun-name-spelling-2022",
+            "syrbook-horaib-proverb-bazoun-name-spelling-issue33"
+          ]
+        }
+      ],
+      "axis": "heritage",
+      "period": "recent",
+      "topic": "ألفاظ الأمثال المرويّة",
+      "focus": "اللفظ والسياق وواسطة تدوين المثل",
+      "batch": 18,
+      "edition": 41,
+      "places": [
+        "deir"
+      ],
+      "question": "deir-proverb-bazoun-barzoun-transmitted-name-next"
+    },
+    {
+      "id": "deir-proverb-abu-abed-ayed-name-variant",
+      "title": "أبو عابد وأبو عايد في قيد «جفانات»",
+      "summary": "تفريق وصف اللفظ عن اختلاف كتابة الكنية بين قائمتين مترابطتين للأمثال.",
+      "scope": "المثل الذي يذكر الجفانات في مقالة باز نيوز وفي الجدول المنشور.",
+      "related": [
+        "deir-proverbs-table-and-place-names",
+        "deir-hassoun-dialect-dictionary-2012"
+      ],
+      "sections": [
+        {
+          "id": "first",
+          "title": "شرح الجفانات في مقالة ٢٠٢٢",
+          "text": "يشرح الشيخ عيسى «جفانات» بالأكفان ويكتب الكنية «أبو عابد». ويعرض المثل بوصفه تعريضًا بمن يستحلّ ما لغيره.",
+          "grade": "original",
+          "refs": [
+            "baz-mjissa-proverb-abu-abed-ayed-variant-2022"
+          ]
+        },
+        {
+          "id": "later",
+          "title": "صيغة الكنية في جدول تانيا حريب",
+          "text": "يورد جدول الدوريّة «أبو عايد» مع الشرح المتعلّق بأكفان الموتى. وترد مقالة باز نيوز مرجعًا للجدول في هامش الصفحة.",
+          "grade": "original",
+          "refs": [
+            "syrbook-horaib-proverb-abu-abed-ayed-variant-issue33"
+          ]
+        },
+        {
+          "id": "witness",
+          "title": "الاسم في المثل ومرجع تعيينه",
+          "text": "تُفهرس الكتابتان باسمَي المصدرين لتيسير العثور على كلّ صيغة. ويمكن لشاهد روائي مؤرّخ أو قيد للكنية في سجلّ آخر أن يبيّن طريقة النطق أو تعيين الشخص.",
+          "grade": "unresolved",
+          "refs": [
+            "baz-mjissa-proverb-abu-abed-ayed-variant-2022",
+            "syrbook-horaib-proverb-abu-abed-ayed-variant-issue33"
+          ]
+        }
+      ],
+      "axis": "heritage",
+      "period": "recent",
+      "topic": "ألفاظ الأمثال المرويّة",
+      "focus": "اللفظ والسياق وواسطة تدوين المثل",
+      "batch": 18,
+      "edition": 41,
+      "places": [
+        "deir"
+      ],
+      "question": "deir-proverb-abu-abed-ayed-name-variant-next"
+    },
+    {
+      "id": "deir-proverb-khather-and-khater-yogurt-variant",
+      "title": "الخاثر والخاطر في مثل عن ثمرة العمل",
+      "summary": "يبقى معنى اللبن الرائب في الشرحين، مع اختلاف نصّ الكلمة والاسم الذي يليها.",
+      "scope": "المثل في جدول تانيا حريب وقائمة مروان مجيد الشيخ عيسى.",
+      "related": [
+        "deir-proverbs-table-and-place-names",
+        "deir-hassoun-dialect-dictionary-2012"
+      ],
+      "sections": [
+        {
+          "id": "first",
+          "title": "الخاثر في النصّ الأسبق",
+          "text": "يكتب الشيخ عيسى «الخاثر» ويشرح اللفظ باللبن الرائب. ويذكر في نصّ المثل اسم «مشهور»، ثمّ يرويه في سياق عمل يعود نفعه على غير صاحبه.",
+          "grade": "original",
+          "refs": [
+            "baz-mjissa-proverb-khather-yogurt-variant-2022"
+          ]
+        },
+        {
+          "id": "later",
+          "title": "الخاطر في الجدول المطبوع",
+          "text": "يطبع جدول الدوريّة «الخاطر» في الجملة، ويبقى تفسيره اللبن الرائب. ويذكر شرح الجدول اسم مشهور، مع اختلاف طريقة كتابته في نصّ المثل.",
+          "grade": "original",
+          "refs": [
+            "syrbook-horaib-proverb-khather-yogurt-variant-issue33"
+          ]
+        },
+        {
+          "id": "context",
+          "title": "الشرح قرينة على قراءة الكلمة",
+          "text": "يحفظ الفهرس رسم اللفظ في كلّ متن ويستعمل الشرح للعثور على المثال تحت مادة اللبن. ويُرجع إلى رواية مستقلة إذا أُريد تعيين صوت الثاء أو الطاء في الحديث.",
+          "grade": "unresolved",
+          "refs": [
+            "baz-mjissa-proverb-khather-yogurt-variant-2022",
+            "syrbook-horaib-proverb-khather-yogurt-variant-issue33"
+          ]
+        }
+      ],
+      "axis": "heritage",
+      "period": "recent",
+      "topic": "ألفاظ الأمثال المرويّة",
+      "focus": "اللفظ والسياق وواسطة تدوين المثل",
+      "batch": 18,
+      "edition": 41,
+      "places": [
+        "deir"
+      ],
+      "question": "deir-proverb-khather-and-khater-yogurt-variant-next"
+    },
+    {
+      "id": "deir-bow-camel-calf-and-milking",
+      "title": "«البَوْ» في وصف الناقة وولدها",
+      "summary": "يتناول العرض دلالتَي الاسم في حديث عن الناقة، وما يفعله الرعاة عند الحلب.",
+      "scope": "باب الباء، فقرة البَوْ في عرض كتاب زهير حسّون المنشور سنة ٢٠١٣.",
+      "related": [
+        "deir-hassoun-dialect-dictionary-2012",
+        "deir-dialect-mayadin-and-abu-kamal-scope"
+      ],
+      "sections": [
+        {
+          "id": "name",
+          "title": "الولد وما يحاكي صورته",
+          "text": "ينقل أنور محمّد عن حسّون أن «البَوْ» اسم لولد الناقة، ويُقال كذلك لما يُهيّأ من جلده ليشبه صورته. وتعرض الفقرة الدلالتين في قيد واحد.",
+          "grade": "single",
+          "refs": [
+            "albayan-hassoun-bow-camel-calf-and-milking-2013"
+          ]
+        },
+        {
+          "id": "context",
+          "title": "وظيفة الشيء في رواية القيد",
+          "text": "يربط العرض التسمية بما يُقصد به استئناس الناقة قبل الحلب. ويساعد هذا السياق على فهم انتقال الاسم بين الولد والشيء الذي يقوم مقام صورته.",
+          "grade": "single",
+          "refs": [
+            "albayan-hassoun-bow-camel-calf-and-milking-2013"
+          ]
+        },
+        {
+          "id": "collection",
+          "title": "ما الذي يفصل المعنيين في شهادة الراعي؟",
+          "text": "يفيد شاهد من الرعي يصف الاسم عند الإشارة إلى الولد، ثمّ عند استعماله في وصف ما يُهيّأ قرب الناقة. ويُسند كلّ مثال إلى موضعه وزمانه.",
+          "grade": "unresolved",
+          "refs": [
+            "albayan-hassoun-bow-camel-calf-and-milking-2013"
+          ]
+        }
+      ],
+      "axis": "heritage",
+      "period": "recent",
+      "topic": "ألفاظ الرعي والحلب",
+      "focus": "موضع اللفظ في العبارة ودلالة الاستعمال",
+      "batch": 18,
+      "edition": 41,
+      "places": [
+        "deir"
+      ],
+      "question": "deir-bow-camel-calf-and-milking-next"
+    },
+    {
+      "id": "deir-taadmine-oath-form",
+      "title": "«تعدمني» في صيغة تأكيد الخبر",
+      "summary": "يستشهد عرض كتاب حسّون بقول تُشدّد به المتكلّمة على صدق ما تقوله.",
+      "scope": "باب التاء، قيد تعدمني في عرض كتاب زهير حسّون المنشور سنة ٢٠١٣.",
+      "related": [
+        "deir-hassoun-dialect-dictionary-2012",
+        "deir-dialect-mayadin-and-abu-kamal-scope"
+      ],
+      "sections": [
+        {
+          "id": "speech",
+          "title": "حضور الصيغة قبل الخبر",
+          "text": "يعرض أنور محمّد «تعدمني» بوصفه قولًا يُستعمل في موقع القسم، ويورده قبل نفي مشاهدة أمر في المثال الذي ينقله عن حسّون.",
+          "grade": "single",
+          "refs": [
+            "albayan-hassoun-taadmine-oath-form-2013"
+          ]
+        },
+        {
+          "id": "meaning",
+          "title": "معنى القول بحسب الشرح",
+          "text": "يفسّر العرض العبارة بما تدعو به المتكلّمة على نفسها إن تبيّن خلاف ما قالت. وينقل القيد من معنى العدم إلى بيان وظيفته في تقوية الرواية.",
+          "grade": "single",
+          "refs": [
+            "albayan-hassoun-taadmine-oath-form-2013"
+          ]
+        },
+        {
+          "id": "speaker",
+          "title": "مقام الثقة الذي يطلبه التوثيق",
+          "text": "تحتاج قراءة أثر الصيغة في الحديث إلى مثال يبيّن ما قيل قبلها وكيف ردّ المخاطب. ويُقيّد إن جاءت ردًّا على شكّ أو مبادرةً لتشديد الخبر.",
+          "grade": "unresolved",
+          "refs": [
+            "albayan-hassoun-taadmine-oath-form-2013"
+          ]
+        }
+      ],
+      "axis": "heritage",
+      "period": "recent",
+      "topic": "صيغ التأكيد في الرواية",
+      "focus": "موضع اللفظ في العبارة ودلالة الاستعمال",
+      "batch": 18,
+      "edition": 41,
+      "places": [
+        "deir"
+      ],
+      "question": "deir-taadmine-oath-form-next"
+    },
+    {
+      "id": "deir-rujm-route-cairn",
+      "title": "«رجم» في الدلالة على علامة طريق في البرّ",
+      "summary": "يسجّل عرض كتاب حسّون لفظًا لعلامة حجريّة يسترشد بها المسافر.",
+      "scope": "باب الراء، قيد رجم في عرض كتاب زهير حسّون المنشور سنة ٢٠١٣.",
+      "related": [
+        "deir-hassoun-dialect-dictionary-2012",
+        "deir-dialect-mayadin-and-abu-kamal-scope"
+      ],
+      "sections": [
+        {
+          "id": "direction",
+          "title": "اللفظ في كلام يدلّ على الطريق",
+          "text": "يورد العرض مثالًا يَذكر فيه المتكلّم رجمًا قبل أن يدلّ السامع على جهة الانعطاف. ويشرح العلامة بجمع أحجار فوق بعضها للاستدلال بها في البرّ.",
+          "grade": "single",
+          "refs": [
+            "albayan-hassoun-rujm-route-cairn-2013"
+          ]
+        },
+        {
+          "id": "contrast",
+          "title": "معنى آخر في إحالة العرض",
+          "text": "يذكر العرض أن من معاني الرجم في المعجم القبر أو حجره. ويظهر من المثال المحلّي دور إرشاديّ للأحجار تُفهم دلالته من ذكر الجهة والطريق.",
+          "grade": "single",
+          "refs": [
+            "albayan-hassoun-rujm-route-cairn-2013"
+          ]
+        },
+        {
+          "id": "place",
+          "title": "توثيق علامة طريق بعينها",
+          "text": "يمكن لشهادة مسافر أن تربط اللفظ باسم موضع معروف، ثمّ تُراجع صورة مؤرّخة أو خريطة مسار تثبت علاقتها بالطريق. ويبقى معنى اللفظ ثابتًا في حدود القيد المنقول.",
+          "grade": "unresolved",
+          "refs": [
+            "albayan-hassoun-rujm-route-cairn-2013"
+          ]
+        }
+      ],
+      "axis": "heritage",
+      "period": "recent",
+      "topic": "ألفاظ الاهتداء في الطريق",
+      "focus": "موضع اللفظ في العبارة ودلالة الاستعمال",
+      "batch": 18,
+      "edition": 41,
+      "places": [
+        "deir"
+      ],
+      "question": "deir-rujm-route-cairn-next"
+    },
+    {
+      "id": "deir-talila-after-supper-circle",
+      "title": "التعليلة في وصف جلسات الحيّ بعد العشاء",
+      "summary": "الاسم ووقت الاجتماع في العيّنة، ومقابل معجميّ يقترحه الباحث.",
+      "scope": "التعليلة في ص ١٢٤ المطبوعة من عيّنة مفردات الخلف.",
+      "related": [
+        "deir-dialect-mayadin-and-abu-kamal-scope",
+        "deir-hassoun-dialect-dictionary-2012"
+      ],
+      "sections": [
+        {
+          "id": "occasion",
+          "title": "وقت الاجتماع في التعريف",
+          "text": "يصف الخلف «التعليلة» بأنها اجتماع من أهل الحيّ للحديث والمؤانسة بعد العشاء. ويذكر أن الاجتماع نهارًا لا يُسمّى بهذا الاسم في الوصف الذي سجّله.",
+          "grade": "original",
+          "refs": [
+            "omran-alkhalf-deir-talila-after-supper-circle"
+          ]
+        },
+        {
+          "id": "lexicon",
+          "title": "المقابل الذي يقترحه المؤلّف",
+          "text": "يقابل الباحث الاسم بألفاظ معجميّة ترتبط بالتلهّي، ويرجّح الصلة بطول الحديث في السهرة. وهذه مقابلة يقدّمها في تفسير الاسم ضمن مقاله.",
+          "grade": "single",
+          "refs": [
+            "omran-alkhalf-deir-talila-after-supper-circle"
+          ]
+        },
+        {
+          "id": "context",
+          "title": "شاهد يعيّن الحيّ وزمن اللقاء",
+          "text": "يفيد وصف جلسة بعينها في تعيين من دعا إليها ومتى انعقدت. ويمكن أن تبين رواية مؤرّخة ما إذا كان الاسم خاصًّا بأوقات معيّنة عند أهل الحيّ.",
+          "grade": "unresolved",
+          "refs": [
+            "omran-alkhalf-deir-talila-after-supper-circle"
+          ]
+        }
+      ],
+      "axis": "heritage",
+      "period": "recent",
+      "topic": "الحديث في الحيّ",
+      "focus": "تعيين زمن الجلسة من الاستعمال",
+      "batch": 18,
+      "edition": 41,
+      "places": [
+        "deir"
+      ],
+      "question": "deir-talila-after-supper-circle-next"
+    },
+    {
+      "id": "deir-bardaah-and-jahsh-proverb",
+      "title": "البردعة في تعريف الأداة وفي المثل الديريّ",
+      "summary": "يلتقي تعريف ما يوضع على ظهر الدابّة مع استشهاد بعبارة تقابل الأصل وما يتبعه.",
+      "scope": "البردعة في ص ١٢٤ المطبوعة من عيّنة مفردات الخلف.",
+      "related": [
+        "deir-dialect-mayadin-and-abu-kamal-scope",
+        "deir-hassoun-dialect-dictionary-2012"
+      ],
+      "sections": [
+        {
+          "id": "tool",
+          "title": "الأداة كما عرّفها الباحث",
+          "text": "يشرح الخلف البردعة بما يوضع على ظهر الحمار. ويذكرها في أوّل قائمة مفردات يورد معناها في اللهجة ثم يقابلها بالمعجم.",
+          "grade": "original",
+          "refs": [
+            "omran-alkhalf-deir-bardaah-and-jahsh-proverb"
+          ]
+        },
+        {
+          "id": "proverb",
+          "title": "الشيء وفرعه في المثل",
+          "text": "يورد الشاهد مثلًا فيمن يضيّع الجحش، فيصرف النظر عن البحث عن بَرْذَعته. ويظهر رسم الكلمة بالذال في عبارة المثل، مع رسمها بالدال في رأس المدخل.",
+          "grade": "original",
+          "refs": [
+            "omran-alkhalf-deir-bardaah-and-jahsh-proverb"
+          ]
+        },
+        {
+          "id": "object",
+          "title": "مقابلة اللفظ بصورة أداة معرّفة",
+          "text": "تتيح صورةٌ مع بطاقة مقتنى من دير الزور ربط الاسم بتركيب الأداة وموضعها. ويطلب التحليل سؤال الراوي عن اللفظ الذي كان يستعمله في العمل وصيغة المثل التي يرويها.",
+          "grade": "unresolved",
+          "refs": [
+            "omran-alkhalf-deir-bardaah-and-jahsh-proverb"
+          ]
+        }
+      ],
+      "axis": "heritage",
+      "period": "recent",
+      "topic": "أسماء أدوات الحمل",
+      "focus": "قراءة اسم الأداة من استعمالها الحرفيّ والمجازيّ",
+      "batch": 18,
+      "edition": 41,
+      "places": [
+        "deir"
+      ],
+      "question": "deir-bardaah-and-jahsh-proverb-next"
+    },
+    {
+      "id": "deir-tawwa-and-tawwinu-arrival-time",
+      "title": "«توّة» و«توّينو» في قول يصف وصولًا قريبًا",
+      "summary": "مقابلة شكلَي لفظ الزمن بين الريف والمدينة في مثالٍ يُقال بعد الحضور.",
+      "scope": "توّة في ص ١٢٥ المطبوعة من عيّنة مفردات الخلف.",
+      "related": [
+        "deir-dialect-mayadin-and-abu-kamal-scope",
+        "deir-hassoun-dialect-dictionary-2012"
+      ],
+      "sections": [
+        {
+          "id": "rural",
+          "title": "اللفظ في صيغة الريف",
+          "text": "ينسب الخلف إلى أهل الريف مثال «جا توّة» في وصف وصول حدث في اللحظات القريبة من وقت الكلام.",
+          "grade": "original",
+          "refs": [
+            "omran-alkhalf-deir-tawwa-and-tawwinu-arrival-time"
+          ]
+        },
+        {
+          "id": "town",
+          "title": "صيغة المدينة في القيد نفسه",
+          "text": "يثبت الباحث «توّينو» لأهل المدينة في المعنى نفسه. ثمّ يفرّق في شرحه بين وصف وصول وقع وبين عبارة تقال في انتظار شخص.",
+          "grade": "original",
+          "refs": [
+            "omran-alkhalf-deir-tawwa-and-tawwinu-arrival-time"
+          ]
+        },
+        {
+          "id": "time",
+          "title": "السياق وساعة تسجيله",
+          "text": "تساعد روايةٌ تُسجّل اسم الموضع وتوقيت الوصول في مقارنة الصيغتين داخل كلام كامل. وتوزيع الشاهد على المدينة والريف تابع هنا لتعيين المؤلّف.",
+          "grade": "unresolved",
+          "refs": [
+            "omran-alkhalf-deir-tawwa-and-tawwinu-arrival-time"
+          ]
+        }
+      ],
+      "axis": "heritage",
+      "period": "recent",
+      "topic": "ألفاظ وقت الوصول",
+      "focus": "تمييز الحضور الفعليّ من التوقّع في سياق القول",
+      "batch": 18,
+      "edition": 41,
+      "places": [
+        "deir"
+      ],
+      "question": "deir-tawwa-and-tawwinu-arrival-time-next"
+    },
+    {
+      "id": "deir-hajuz-mediator-form",
+      "title": "«حاجوز» في تسمية من يتوسّط بين المتخاصمين",
+      "summary": "قراءة دلالة الاسم الاجتماعيّ ووزنه في قيد لغويّ واحد.",
+      "scope": "حاجوز في ص ١٢٥ المطبوعة من عيّنة مفردات الخلف.",
+      "related": [
+        "deir-dialect-mayadin-and-abu-kamal-scope",
+        "deir-hassoun-dialect-dictionary-2012"
+      ],
+      "sections": [
+        {
+          "id": "role",
+          "title": "من ينسب إليه الاسم",
+          "text": "يشرح الخلف «حاجوز» بالشخص الذي يتدخّل بين متخاصمين ليفصل بينهما. فموضع التسمية في قيده هو عملٌ يشهده من حضر الخصومة.",
+          "grade": "original",
+          "refs": [
+            "omran-alkhalf-deir-hajuz-mediator-form"
+          ]
+        },
+        {
+          "id": "pattern",
+          "title": "بناء الاسم في التحليل",
+          "text": "ينسب الباحث الاسم إلى الفعل «حجز» ويجعل صيغته على وزن فاعول. ويعقّب بأمثلة لتمييز هذا البناء حين يُستعمل اسمًا أو صفةً.",
+          "grade": "original",
+          "refs": [
+            "omran-alkhalf-deir-hajuz-mediator-form"
+          ]
+        },
+        {
+          "id": "speech",
+          "title": "ما الذي يعيّن المقام الاجتماعيّ؟",
+          "text": "يلزم تسجيل الكلام المحيط باللفظ لمعرفة ما إذا كان الراوي يسمّي دورًا متعارفًا عليه أم يصف تدخّلًا في حادثة محدّدة.",
+          "grade": "unresolved",
+          "refs": [
+            "omran-alkhalf-deir-hajuz-mediator-form"
+          ]
+        }
+      ],
+      "axis": "heritage",
+      "period": "recent",
+      "topic": "أسماء الأدوار في الحديث",
+      "focus": "مقابلة اسم الدور بوزنه وموضع استعماله",
+      "batch": 18,
+      "edition": 41,
+      "places": [
+        "deir"
+      ],
+      "question": "deir-hajuz-mediator-form-next"
+    },
+    {
+      "id": "deir-kaa-sheep-herding",
+      "title": "«كعّ» في وصف ردّ الأغنام إلى المرعى",
+      "summary": "شاهد من لغة الرعي تتّضح دلالته من اتجاه حركة القطيع وحدّ المرعى.",
+      "scope": "كعّ في ص ١٢٧ المطبوعة من عيّنة مفردات الخلف.",
+      "related": [
+        "deir-dialect-mayadin-and-abu-kamal-scope",
+        "deir-hassoun-dialect-dictionary-2012"
+      ],
+      "sections": [
+        {
+          "id": "movement",
+          "title": "الفعل في عمل الراعي",
+          "text": "ينسب الخلف «كعّ» إلى كلام الرعاة، ويستعمله في شرحه لردّ الغنم عن الجهة التي اتّخذتها وإرجاعها إلى مرعاها.",
+          "grade": "original",
+          "refs": [
+            "omran-alkhalf-deir-kaa-sheep-herding"
+          ]
+        },
+        {
+          "id": "noun",
+          "title": "اسم الحدث في قيد الباحث",
+          "text": "يذكر الخلف «الكعّة» في تعريفه ويصلها بحصر الغنم في المرعى المخصّص. ويقابل ذلك بما أورده من معنى الحبس في الإحالة المعجميّة.",
+          "grade": "original",
+          "refs": [
+            "omran-alkhalf-deir-kaa-sheep-herding"
+          ]
+        },
+        {
+          "id": "limits",
+          "title": "حدود استعمال لفظ الرعي",
+          "text": "تساعد شهادة راعٍ تذكر الطريق والمرعى في تعيين الفعل عند نطق الكلمة. ويمكن توثيق صيغة الأمر أو الوصف مع اسم الموضع وزمن الرواية.",
+          "grade": "unresolved",
+          "refs": [
+            "omran-alkhalf-deir-kaa-sheep-herding"
+          ]
+        }
+      ],
+      "axis": "heritage",
+      "period": "recent",
+      "topic": "ألفاظ الرعي",
+      "focus": "تعيين الحدث الذي يُطلق عليه الفعل",
+      "batch": 18,
+      "edition": 41,
+      "places": [
+        "deir"
+      ],
+      "question": "deir-kaa-sheep-herding-next"
+    },
+    {
+      "id": "deir-hubb-pot-word-return",
+      "title": "«الحُبّ» اسم إناء الماء بين البيت والبرّاد",
+      "summary": "يربط الباحث استعمال اسم الإناء الفخّاريّ بالتغيّر في وسائل تبريد الماء.",
+      "scope": "الحبّ في ص ١٢٨ المطبوعة من عيّنة مفردات الخلف.",
+      "related": [
+        "deir-dialect-mayadin-and-abu-kamal-scope",
+        "deir-hassoun-dialect-dictionary-2012"
+      ],
+      "sections": [
+        {
+          "id": "vessel",
+          "title": "الإناء ووظيفته",
+          "text": "يصف الخلف الحُبّ إناءً من فخّار يوضع فيه ماء الشرب ليبرد. ويورده ضمن مفردات خصّها ببحث تاريخ الاستعمال وأصل التسمية.",
+          "grade": "original",
+          "refs": [
+            "omran-alkhalf-deir-hubb-pot-word-return"
+          ]
+        },
+        {
+          "id": "change",
+          "title": "تغيّر استعمال الاسم في رواية الباحث",
+          "text": "يربط الخلف تراجع دور هذا الإناء بانتشار البرّادات، ويروي عودة استعماله عند انقطاع الكهرباء بعد ٢٠١١. ويعرض عودة الاسم في سياق عودة الأداة إلى البيوت.",
+          "grade": "single",
+          "refs": [
+            "omran-alkhalf-deir-hubb-pot-word-return"
+          ]
+        },
+        {
+          "id": "samples",
+          "title": "شهادة بيت تؤرّخ الإناء وتسميته",
+          "text": "يمكن لفهرسة صورة لإناء محفوظ أو شهادة بيت من المدينة أن تبيّن متى استُخدم الحُبّ وما الاسم الذي كان يُنادى به في ذلك البيت.",
+          "grade": "unresolved",
+          "refs": [
+            "omran-alkhalf-deir-hubb-pot-word-return"
+          ]
+        }
+      ],
+      "axis": "heritage",
+      "period": "recent",
+      "topic": "مفردات أواني البيت",
+      "focus": "أثر تبدّل الأداة في تداول الاسم",
+      "batch": 18,
+      "edition": 41,
+      "places": [
+        "deir"
+      ],
+      "question": "deir-hubb-pot-word-return-next"
+    },
+    {
+      "id": "deir-ma-mu-negative-scope",
+      "title": "وظيفتا «ما» و«مو» في نفي كلام الدير",
+      "summary": "تقابل الرسالة أداة نفي الفعل وصيغةً تستعمل لنفي الخبر أو جزء محدّد من الجملة.",
+      "scope": "ص ٦٨–٧٠ و٩٨–١٠٠ المطبوعة، الأمثلة ١٠–١٤ و٧١–٧٥",
+      "related": [
+        "deir-negative-polarity-forms-in-alftayeh-2022"
+      ],
+      "sections": [
+        {
+          "id": "verb",
+          "title": "«ما» في نفي الجملة الفعليّة",
+          "text": "تضع رسالة الفتيح «ما» قبل الفعل في وصف النفي المعتاد للجملة الفعليّة. ويحلّل الباحث موقعها إزاء الفعل وما يتناوله النفي في المثال.",
+          "grade": "original",
+          "refs": [
+            "essex-alftayeh-ma-mu-negative-scope"
+          ]
+        },
+        {
+          "id": "component",
+          "title": "«مو» في نفي خبر أو عنصر محدّد",
+          "text": "يصف البحث «مو» في نفي الخبر غير الفعليّ، ويورد لها شواهد مع عنصر محدّد داخل الجملة. ويتيح موضعها قراءة العنصر الذي يقابله المتكلّم بغيره.",
+          "grade": "original",
+          "refs": [
+            "essex-alftayeh-ma-mu-negative-scope"
+          ]
+        },
+        {
+          "id": "tag",
+          "title": "الموضع الأخير في سؤال التثبّت",
+          "text": "تظهر «مو» أيضًا في ذيل سؤال التثبّت في سياقَيْ الإثبات والنفي. ويذكر الباحث أنّ هذا الاستعمال نفسه يصعّب جعل الذيل وحده علامةً فاصلة بين نوعَي النفي.",
+          "grade": "original",
+          "refs": [
+            "essex-alftayeh-ma-mu-negative-scope"
+          ]
+        }
+      ],
+      "axis": "heritage",
+      "period": "recent",
+      "topic": "نطاق النفي",
+      "focus": "تعيين ما يتناوله النفي عند تبدّل موضع الأداة",
+      "batch": 18,
+      "edition": 41,
+      "places": [
+        "deir"
+      ],
+      "question": "deir-ma-mu-negative-scope-next"
+    },
+    {
+      "id": "deir-mani-mali-negated-identity-and-possession",
+      "title": "«ماني» و«مالي» في نفي الوصف والملكيّة",
+      "summary": "تُقرأ الصيغتان في مثالين من الرسالة يشتركان في اسم ويختلفان في علاقة الاسم بالمتكلّم.",
+      "scope": "ص ٧٧–٧٩ المطبوعة، فقرة ضمائر النفي، المثالان ٣٠ و٣١",
+      "related": [
+        "deir-negative-polarity-forms-in-alftayeh-2022"
+      ],
+      "sections": [
+        {
+          "id": "identity",
+          "title": "«ماني» مع وصف المتكلّم",
+          "text": "ينقل الفتيح مثالًا ينفي فيه المتكلّم أن يتّصف بما سمّاه الاسم التالي. والصيغة في تفريغ الرسالة «mā-ni».",
+          "grade": "original",
+          "refs": [
+            "essex-alftayeh-mani-mali-examples"
+          ]
+        },
+        {
+          "id": "possession",
+          "title": "«مالي» مع نفي الحيازة",
+          "text": "عند إلحاق اللام في المثال المجاور تنتقل الدلالة إلى نفي وجود ذلك الشيء أو الشخص لدى المتكلّم. ويسجّل المؤلّف اللام جزءًا من تحليل تركيب «mā-l-i».",
+          "grade": "original",
+          "refs": [
+            "essex-alftayeh-mani-mali-examples"
+          ]
+        },
+        {
+          "id": "comparison",
+          "title": "خصوصيّة المقابلة في كلام الدير",
+          "text": "يفصل الباحث بين وظيفة الصيغتين عند مقارنتهما بالصيغة الدمشقيّة التي يعرضها. وتبقى قراءة سائر الصيغ والأشخاص مرتبطة بأمثلة الجدول وعبارات المتكلّمين.",
+          "grade": "single",
+          "refs": [
+            "essex-alftayeh-mani-mali-examples"
+          ]
+        }
+      ],
+      "axis": "heritage",
+      "period": "recent",
+      "topic": "النفي والملكيّة",
+      "focus": "تمييز نفي علاقة الملك أو الحيازة من نفي الوصف",
+      "batch": 18,
+      "edition": 41,
+      "places": [
+        "deir"
+      ],
+      "question": "deir-mani-mali-negated-identity-and-possession-next"
+    },
+    {
+      "id": "deir-negative-imperative-la-and-imperfective",
+      "title": "صيغة النهي بـ«لا» في شاهدين عن فعل النوم",
+      "summary": "مقابلة صيغة الطلب المثبت بصيغة النهي في مثال جامعيّ واحد الفعل.",
+      "scope": "ص ٧٥–٧٦ المطبوعة، القسم ٣٫٣٫٢٫٣ والأمثلة ٢٦–٢٧",
+      "related": [
+        "deir-negative-polarity-forms-in-alftayeh-2022"
+      ],
+      "sections": [
+        {
+          "id": "request",
+          "title": "فعل الأمر في الطلب المثبت",
+          "text": "تمثّل الرسالة للأمر بفعل النوم وحده في المثال ٢٦، وتصف بنيته البسيطة عند توجيه الكلام إلى مخاطب مفرد.",
+          "grade": "original",
+          "refs": [
+            "essex-alftayeh-la-imperative-example"
+          ]
+        },
+        {
+          "id": "negative",
+          "title": "صدر صيغة النهي",
+          "text": "يأتي «لا» في المثال التالي، ويتلوها فعلٌ مضارع يضمّ علامةً للمخاطب في أوله. ويدور الأمر والنهي في المثالين حول الفعل نفسه.",
+          "grade": "original",
+          "refs": [
+            "essex-alftayeh-la-imperative-example"
+          ]
+        },
+        {
+          "id": "variants",
+          "title": "السياق والنبرة في الاستعمال",
+          "text": "تفتح المقارنة سؤال اختلاف الصيغة بين شخص وآخر وبين أكثر من فعل. ويوفّر تسجيل مؤرّخ للمقام ما يساعد على تعيين الفرق بين النهي والنصيحة في الحديث.",
+          "grade": "unresolved",
+          "refs": [
+            "essex-alftayeh-la-imperative-example"
+          ]
+        }
+      ],
+      "axis": "heritage",
+      "period": "recent",
+      "topic": "الأمر والنهي",
+      "focus": "تثبيت حركة وبنية بداية الفعل مع اختلاف الطلب",
+      "batch": 18,
+      "edition": 41,
+      "places": [
+        "deir"
+      ],
+      "question": "deir-negative-imperative-la-and-imperfective-next"
+    },
+    {
+      "id": "deir-mahad-and-negated-indefinite-word-order",
+      "title": "«ما حدّ» وترتيب النكرة في نفي الجملة الديريّة",
+      "summary": "يعرض الباحث ترتيبين يؤديان معنى متقاربًا مع تبدّل موضع النكرة من الفعل.",
+      "scope": "ص ١٠٠–١٠١ المطبوعة، المثالان ٧٦ و٧٧",
+      "related": [
+        "deir-negative-polarity-forms-in-alftayeh-2022"
+      ],
+      "sections": [
+        {
+          "id": "before",
+          "title": "النكرة قبل الفعل",
+          "text": "يرسم الفتيح «ma-ḥad» متّصلةً في المثال الذي يأتي فيه الفاعل المبهم قبل الفعل. وتبيّن العلامة في تفريغه تقارُب النطق بين جزأي الصيغة.",
+          "grade": "original",
+          "refs": [
+            "essex-alftayeh-mahad-negative-absorption"
+          ]
+        },
+        {
+          "id": "after",
+          "title": "النكرة بعد الفعل",
+          "text": "يرسم المصدر الأداة في أوّل الجملة ثمّ الفعل ثمّ النكرة في المثال التالي. ويحفظ الضمير المبهم وظيفته بحسب تحليل الباحث مع تغيّر مكانه.",
+          "grade": "original",
+          "refs": [
+            "essex-alftayeh-mahad-negative-absorption"
+          ]
+        },
+        {
+          "id": "range",
+          "title": "اختبار موضع النكرة في جمل أخرى",
+          "text": "يُطلب عند المقابلة تثبيت معنى الجملة، ووضع النكرة قبل الفعل وبعده، وتسجيل ما يقع على طرفَيها. بذلك يمكن اختبار موضع اندماج النفي في شواهد مختلفة.",
+          "grade": "unresolved",
+          "refs": [
+            "essex-alftayeh-mahad-negative-absorption"
+          ]
+        }
+      ],
+      "axis": "heritage",
+      "period": "recent",
+      "topic": "ترتيب عناصر النفي",
+      "focus": "تمييز اتصال الأداة بالنكرة من انفصالها في القراءة",
+      "batch": 18,
+      "edition": 41,
+      "places": [
+        "deir"
+      ],
+      "question": "deir-mahad-and-negated-indefinite-word-order-next"
+    },
+    {
+      "id": "deir-alhilal-paratactic-conditionals-chapter6",
+      "title": "الشرط بصيغة تشبه الأمر في تصنيف الهلال",
+      "summary": "قراءة في تصنيف الفصل السادس لعلاقات شرط تُفهم من تجاور العبارتين وبنيتهما.",
+      "scope": "فقرة ملخّص الفصل السادس في بطاقة الرسالة",
+      "related": [
+        "deir-conditional-sentences-alhilal-thesis-and-digital-deposit"
+      ],
+      "sections": [
+        {
+          "id": "scope",
+          "title": "موضع الصيغة في الرسالة",
+          "text": "يخصّص الهلال الفصل السادس لأنماط يفهم منها الشرط خارج قالب الأداة والجملتين على الصورة التي يدرسها في الفصول الأولى.",
+          "grade": "original",
+          "refs": [
+            "essex-alhilal-paratactic-conditionals-chapter6"
+          ]
+        },
+        {
+          "id": "classes",
+          "title": "نوعان في تعريف الباحث",
+          "text": "يفرّق الملخّص بين تراكيب على هيئة الأمر تحمل معنى الشرط وأخرى تحمل معنى التحذير النهائيّ. ويعرض الفصل بنية النوعين بحسب وصف المؤلّف لمحتواه.",
+          "grade": "original",
+          "refs": [
+            "essex-alhilal-paratactic-conditionals-chapter6"
+          ]
+        },
+        {
+          "id": "person",
+          "title": "الفاعل ودلالة الخطاب",
+          "text": "ينبّه الملخّص إلى مناقشة حالات يكون فيها الفاعل من غير المخاطَب. ويُطلب من نصّ الفصل ضبط أمثلة كلّ نوع والفصل بين موضوع الجملة والمخاطَب بالفعل.",
+          "grade": "single",
+          "refs": [
+            "essex-alhilal-paratactic-conditionals-chapter6"
+          ]
+        }
+      ],
+      "axis": "heritage",
+      "period": "recent",
+      "topic": "تركيب الشرط في الحديث",
+      "focus": "تحديد نوع العلاقة بين العبارتين في الشاهد",
+      "batch": 18,
+      "edition": 41,
+      "places": [
+        "deir"
+      ],
+      "question": "deir-alhilal-paratactic-conditionals-chapter6-next"
+    },
+    {
+      "id": "deir-abu-kamal-first-person-independent-pronouns-2024",
+      "title": "ضمير المتكلّم المفرد بين دير الزور والبوكمال",
+      "summary": "يثبت الفصل صيغة المتكلّم المفرد لكلّ موضع في مقارنة تشمل أكثر من بلدة فراتيّة.",
+      "scope": "قسم الضمائر والإشارة من فصل بار موشيه وحاشية الإحالة إلى بِينشتِدت.",
+      "related": [
+        "deir-abu-kamal-proximal-feminine-demonstratives-comparison-2024",
+        "deir-abu-kamal-distal-locative-adverbs-comparison-2024"
+      ],
+      "sections": [
+        {
+          "id": "deir",
+          "title": "صيغة المتكلّم المفرد في الدير",
+          "text": "يضع الباحث دير الزور مع المواضع التي يسجّل لها «ana» في مقارنة ضمير المتكلّم المفرد. ويُحفظ الضمير في موضعه من تصنيف الدراسة مع كتابة الحركة في طرفه.",
+          "grade": "single",
+          "refs": [
+            "unizar-bar-moshe-euphrates-first-person-pronouns-2024"
+          ]
+        },
+        {
+          "id": "abu",
+          "title": "صيغة البوكمال في المصدر المنقول",
+          "text": "تورد الفقرة «āni» للبوكمال وتحيل إلى الصفحة ٤٠ من دراسة بيتر بِينشتِدت. وتتيح الإحالة فحص طول الحركة الأولى والكسرة الأخيرة في ترميز المصدر الأصليّ.",
+          "grade": "single",
+          "refs": [
+            "unizar-bar-moshe-euphrates-first-person-pronouns-2024",
+            "behnstedt-east-syrian-qeltu-paper-catalogue-1992"
+          ]
+        },
+        {
+          "id": "usage",
+          "title": "موضع الضمير في الجملة",
+          "text": "تُستكمل المقارنة بأمثلة مؤرّخة للضمير المستقلّ في موضعين. ويُقيّد ما إذا سبق الضمير الفعل أو جاء وحده جوابًا، لتُقرأ الحركة كما وردت في مقام الشاهد.",
+          "grade": "unresolved",
+          "refs": [
+            "unizar-bar-moshe-euphrates-first-person-pronouns-2024"
+          ]
+        }
+      ],
+      "axis": "heritage",
+      "period": "recent",
+      "topic": "ضمائر المتكلّم في اللهجات الفراتيّة",
+      "focus": "حركة أول الضمير وآخره وتعيين موضع الشاهد",
+      "batch": 18,
+      "edition": 41,
+      "places": [
+        "deir",
+        "abu-kamal"
+      ],
+      "question": "deir-abu-kamal-first-person-independent-pronouns-2024-next"
+    },
+    {
+      "id": "deir-nabra-corpus-dialect-counts-and-annotation-2023",
+      "title": "عيّنة دير الزور في مدوّنة «نَبْرة» للألفاظ المكتوبة",
+      "summary": "قراءة في جدول حجم العيّنة وأثر طريقة تقسيم الكلمة ووسمها على استخراج الشواهد.",
+      "scope": "الجدول ٢ في ورقة ورشة معالجة اللغة العربيّة، ووصف جمع النصوص ووسمها.",
+      "related": [
+        "deir-dialect-vienna-speech-sample-collection-2016-2019",
+        "deir-hassoun-dialect-dictionary-2012"
+      ],
+      "sections": [
+        {
+          "id": "count",
+          "title": "عدد الجمل والوحدات النصيّة",
+          "text": "يحصي عمود دير الزور ٥١٩ جملة و٤٬٣٢٢ وحدة نصيّة. ويدخل في الجدول عشرة أعمدة للهجات المحلية. ويُحفظ العدّ بوحدته وبالفئة التي وضعها فريق المدوّنة.",
+          "grade": "original",
+          "refs": [
+            "acl-nayouf-nabra-deir-corpus-table2-2023"
+          ]
+        },
+        {
+          "id": "annotation",
+          "title": "طبقات الوسم",
+          "text": "يصف البحث تفكيك الكلمة إلى سوابق وجذع ولواحق بحسب مواضعها، مع تعيين فئتها النحويّة ومقابلها المعجميّ. ويجري هذا الترميز على الكلمة كما استُعملت في جملتها.",
+          "grade": "original",
+          "refs": [
+            "acl-nayouf-nabra-deir-corpus-table2-2023"
+          ]
+        },
+        {
+          "id": "use",
+          "title": "ما تتطلّبه المقابلة مع مادّة مسجّلة",
+          "text": "تضمّ المدوّنة موادّ من وسائط مكتوبة مختلفة. ويتطلّب استعمال جملة منها شاهدًا على النطق تعيين نوع المادّة وموضعها، ثم مقابلتها بمصدر يسجّل النطق أو يصفه.",
+          "grade": "unresolved",
+          "refs": [
+            "acl-nayouf-nabra-deir-corpus-table2-2023"
+          ]
+        }
+      ],
+      "axis": "heritage",
+      "period": "recent",
+      "topic": "المدوّنات اللهجيّة",
+      "focus": "قياس العيّنة المكتوبة وحدود الوسم الجغرافيّ",
+      "batch": 18,
+      "edition": 41,
+      "places": [
+        "deir"
+      ],
+      "question": "deir-nabra-corpus-dialect-counts-and-annotation-2023-next"
+    },
+    {
+      "id": "deir-abu-kamal-proximal-feminine-demonstratives-comparison-2024",
+      "title": "إشارة القريب المؤنّث بين دير الزور والبوكمال في مقارنة فراتيّة",
+      "summary": "يقارن البحث رسم صيغة قريبة مؤنّثة في الموضعين بطريقة كتابتها في عانة.",
+      "scope": "فقرة المقارنة في فصل بار موشيه، بما فيها إحالتا جسترو وبِينشتِدت.",
+      "related": [
+        "deir-demonstrative-hadak-and-hadako-khattat-witness",
+        "deir-abu-kamal-and-mid-euphrates-four-linguistic-survey-points"
+      ],
+      "sections": [
+        {
+          "id": "deir",
+          "title": "رسم صيغة دير الزور",
+          "text": "يسجّل الباحث «hāye» في عمود المقارنة الخاصّ بدير الزور، ويحيل إلى الصفحة ١٠٣ من كتاب أوتو جسترو الصادر سنة ١٩٧٨. وحُفظ الرسم اللاتينيّ لتعيين حركة آخر الصيغة في هذا النقل.",
+          "grade": "single",
+          "refs": [
+            "unizar-bar-moshe-euphrates-feminine-proximal-2024",
+            "jastrow-qeltu-phonology-morphology-catalogue-1978"
+          ]
+        },
+        {
+          "id": "albu",
+          "title": "رسم البوكمال في المرجع الثاني",
+          "text": "يورد الفصل «hāya» للبوكمال، ويحيل إلى الصفحة ٤٠ من عمل بِينشتِدت سنة ١٩٩٢. وتظهر حركة أخيرة مختلفة في الكتابة المنشورة، ويُطلب المرجعان لضبط مقابلة النظامين.",
+          "grade": "single",
+          "refs": [
+            "unizar-bar-moshe-euphrates-feminine-proximal-2024",
+            "behnstedt-east-syrian-qeltu-paper-catalogue-1992"
+          ]
+        },
+        {
+          "id": "ana",
+          "title": "موضع صيغة عانة في المقارنة",
+          "text": "يضيف الباحث «hādi» من مادّة لهجة الجماعة اليهوديّة في عانة التي خصّص لها البحث. وتبيّن الأمثلة وجوه الاختلاف في الحرف والحركة مع ضبط المواضع المدروسة.",
+          "grade": "original",
+          "refs": [
+            "unizar-bar-moshe-euphrates-feminine-proximal-2024"
+          ]
+        }
+      ],
+      "axis": "heritage",
+      "period": "recent",
+      "topic": "أسماء الإشارة المقارنة",
+      "focus": "تعيين القرب والتأنيث وحركة آخر الصيغة",
+      "batch": 18,
+      "edition": 41,
+      "places": [
+        "deir",
+        "abu-kamal"
+      ],
+      "question": "deir-abu-kamal-proximal-feminine-demonstratives-comparison-2024-next"
+    },
+    {
+      "id": "deir-abu-kamal-distal-locative-adverbs-comparison-2024",
+      "title": "الإشارة إلى المكان البعيد بين دير الزور والبوكمال",
+      "summary": "قراءة صيغتَي ظرف المكان في مقارنة على امتداد الفرات، مع إسناد كلّ صيغة إلى مرجعها.",
+      "scope": "فقرة ظروف الإشارة المكانيّة في فصل بار موشيه.",
+      "related": [
+        "deir-abu-kamal-proximal-feminine-demonstratives-comparison-2024",
+        "deir-abu-kamal-and-mid-euphrates-four-linguistic-survey-points"
+      ],
+      "sections": [
+        {
+          "id": "deir",
+          "title": "الظرف المنقول للدير",
+          "text": "يثبت الفصل «ǧādi» للدلالة على مكان بعيد في شاهد دير الزور، وينسبه إلى الصفحة ١١٤ من جسترو. ويساعد رقم الصفحة في تعيين المثال ضمن ظروف المكان.",
+          "grade": "single",
+          "refs": [
+            "unizar-bar-moshe-euphrates-distal-locative-2024",
+            "jastrow-qeltu-phonology-morphology-catalogue-1978"
+          ]
+        },
+        {
+          "id": "abukamal",
+          "title": "الظرف المنقول للبوكمال",
+          "text": "يورد الباحث «hnāk» في خلاصة الشواهد عن البوكمال ويحيل إلى صفحة ٤٠ من بِينشتِدت. ويُسجّل اللفظ ضمن وظائف الإشارة إلى المكان في هذه المقارنة.",
+          "grade": "single",
+          "refs": [
+            "unizar-bar-moshe-euphrates-distal-locative-2024",
+            "behnstedt-east-syrian-qeltu-paper-catalogue-1992"
+          ]
+        },
+        {
+          "id": "context",
+          "title": "الشاهد المطلوب من الكلام",
+          "text": "تُستكمل المقابلة بأمثلة تبيّن المسافة المقصودة وموقع الظرف في الجملة مع بيان موضع المتكلّم وتاريخ العيّنة. وتفيد الأمثلة المتوازية في تفسير تنوّع الاستعمال داخل الموضع الواحد.",
+          "grade": "unresolved",
+          "refs": [
+            "unizar-bar-moshe-euphrates-distal-locative-2024"
+          ]
+        }
+      ],
+      "axis": "heritage",
+      "period": "recent",
+      "topic": "ظروف الإشارة المكانيّة",
+      "focus": "استخراج شاهد الموضع وتمييز وظيفة الظرف في الكلام",
+      "batch": 18,
+      "edition": 41,
+      "places": [
+        "deir",
+        "abu-kamal"
+      ],
+      "question": "deir-abu-kamal-distal-locative-adverbs-comparison-2024-next"
     }
   ],
   "releases": [
@@ -69399,6 +71489,11 @@
       "edition": 40,
       "count": 25,
       "notes": "خمس وعشرون دراسة تفتح دفعة «اللفظ الديري في الشهادات». تقابل مفردات الميادين في دفتر كانتينو ووصف لانتان، وتقرأ من كلام الدير أمثلة الإمالة والاستنطاء والشرط وصيغ الخطاب. وتضيف فهرسًا لأرقام نقاط الأطلس وبطاقات لألفاظٍ تحدّد مصادرها ومواضعها."
+    },
+    {
+      "edition": 41,
+      "count": 25,
+      "notes": "خمس وعشرون دراسة تُتمّ دفعة «اللفظ الديري في الشهادات». تقابل ألفاظًا من المدينة والبوكمال في الضمائر والإشارة والملكيّة، وتقرأ عيّنة الدير في مدوّنة «نَبْرة» وشواهد النفي والشرط، وتُثبت صيغًا للأمثال وألفاظًا من الرعي والحيّ والبيت مع سياق كلّ شاهد."
     }
   ]
 }

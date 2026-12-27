@@ -1746,5 +1746,125 @@
     "example": "يناقش الكاتب تركيبها في الفقرة نفسها التي يعرض فيها «هسّاع».",
     "path": "article-deir-horaib-hassaa-and-ishkon-word-formation-notes.html#section-question",
     "keywords": "اشكون أشكون استفهام"
+  },
+  {
+    "id": "deir-word-alhaz",
+    "category": "اللفظ الديري في الشهادات",
+    "term": "ألْحَظ",
+    "display": "ألْحَظ",
+    "definition": "ظرف يدلّ على الوقت الحاضر في الشاهد المقارن.",
+    "example": "ترد كتابته álħaz في الفصل عند البوكمال، مع إحالة إلى شاهد من الدير.",
+    "path": "article-deir-abu-kamal-alhaz-temporal-adverb.html#section-abukamal",
+    "keywords": "ألحظ الحز الآن álħaz"
+  },
+  {
+    "id": "deir-word-khather",
+    "category": "اللفظ الديري في الشهادات",
+    "term": "الخاثر",
+    "display": "الخاثِر",
+    "definition": "لبن رائب في شرح المثل عند الشيخ عيسى.",
+    "example": "تُقابل كتابته بـ«الخاطر» في جدول الدوريّة.",
+    "path": "article-deir-proverb-khather-and-khater-yogurt-variant.html#section-first",
+    "keywords": "الخاثر الخاطر لبن رائب"
+  },
+  {
+    "id": "deir-word-bow",
+    "category": "اللفظ الديري في الشهادات",
+    "term": "البَوْ",
+    "display": "البَوْ",
+    "definition": "اسم لولد الناقة ولشيء يهيّأ على صورته في الشرح المنقول.",
+    "example": "يقرن عرض حسّون اللفظ بسياق حلب الناقة.",
+    "path": "article-deir-bow-camel-calf-and-milking.html#section-name",
+    "keywords": "البَو البو ولد الناقة حلب"
+  },
+  {
+    "id": "deir-word-taadmine",
+    "category": "اللفظ الديري في الشهادات",
+    "term": "تعدمني",
+    "display": "تَعْدَمِني",
+    "definition": "عبارة تأتي موقع القسم لتأكيد الخبر في شاهد منقول عن حسّون.",
+    "example": "تسبق العبارة نفي مشاهدة أمر في المثال.",
+    "path": "article-deir-taadmine-oath-form.html#section-speech",
+    "keywords": "تعدمني قسم تأكيد"
+  },
+  {
+    "id": "deir-word-rujm",
+    "category": "اللفظ الديري في الشهادات",
+    "term": "رجم",
+    "display": "رَجْم",
+    "definition": "علامة حجريّة للاهتداء في البرّ في المثال المنقول.",
+    "example": "يُذكر الرجم قبل تعيين موضع الانعطاف من الطريق.",
+    "path": "article-deir-rujm-route-cairn.html#section-direction",
+    "keywords": "رجم حجر علامة طريق"
+  },
+  {
+    "id": "deir-word-talila",
+    "category": "اللفظ الديري في الشهادات",
+    "term": "تعليلة",
+    "display": "تَعْلِيلة",
+    "definition": "لقاء للحديث والمؤانسة بعد العشاء في وصف الخلف.",
+    "example": "يقيّد الباحث التسمية بوقت الاجتماع.",
+    "path": "article-deir-talila-after-supper-circle.html#section-occasion",
+    "keywords": "تعليلة سهرة مؤانسة"
+  },
+  {
+    "id": "deir-word-bardaah",
+    "category": "اللفظ الديري في الشهادات",
+    "term": "بردعة",
+    "display": "بَرْدَعَة",
+    "definition": "ما يوضع على ظهر الدابّة في القيد الذي يعرضه الخلف.",
+    "example": "يكتب الخلف الاسم بالذال داخل عبارة المثل.",
+    "path": "article-deir-bardaah-and-jahsh-proverb.html#section-tool",
+    "keywords": "بردعة برذعة حمل"
+  },
+  {
+    "id": "deir-word-tawwinu",
+    "category": "اللفظ الديري في الشهادات",
+    "term": "توّينو",
+    "display": "توّينو",
+    "definition": "صيغة للزمن القريب ترد بعد وصول وقع للتوّ في وصف كلام المدينة.",
+    "example": "يقابلها الخلف بصيغة «توّة» في مثاله من الريف.",
+    "path": "article-deir-tawwa-and-tawwinu-arrival-time.html#section-town",
+    "keywords": "توّينو توينو توّة توا وصول"
+  },
+  {
+    "id": "deir-word-hajuz",
+    "category": "اللفظ الديري في الشهادات",
+    "term": "حاجوز",
+    "display": "حاجُوز",
+    "definition": "من يتوسّط بين متخاصمين ليفصل بينهما في شاهد الخلف.",
+    "example": "يُقرأ اللفظ على وزن فاعول في وصف المقالة.",
+    "path": "article-deir-hajuz-mediator-form.html#section-role",
+    "keywords": "حاجوز حجز وساطة"
+  },
+  {
+    "id": "deir-word-kaa-herding",
+    "category": "اللفظ الديري في الشهادات",
+    "term": "كعّ",
+    "display": "كَعّ",
+    "definition": "لفظ للرعي يصف ردّ الغنم إلى مكان المرعى.",
+    "example": "يربط القيد الفعل بتغيّر وجهة القطيع.",
+    "path": "article-deir-kaa-sheep-herding.html#section-movement",
+    "keywords": "كعّ كعّة الغنم رعي"
+  },
+  {
+    "id": "deir-word-hubb-vessel",
+    "category": "اللفظ الديري في الشهادات",
+    "term": "الحُبّ",
+    "display": "الحُبّ",
+    "definition": "إناء فخّاريّ يوضع فيه ماء الشرب ليبرد في وصف الخلف.",
+    "example": "يربط الباحث عودة التسمية بعودة استعمال الإناء.",
+    "path": "article-deir-hubb-pot-word-return.html#section-vessel",
+    "keywords": "الحب الحُبّ فخار ماء"
+  },
+  {
+    "id": "deir-word-mani",
+    "category": "اللفظ الديري في الشهادات",
+    "term": "ماني",
+    "display": "ماني",
+    "definition": "صيغة نفيٍ يستعملها المتكلّم مع وصفه في مثال الفتيّح.",
+    "example": "تقابلها «مالي» في المثال الذي ينفي الحيازة.",
+    "path": "article-deir-mani-mali-negated-identity-and-possession.html#section-identity",
+    "keywords": "ماني مالي نفي"
   }
 ]

@@ -6870,5 +6870,114 @@
     "topic": "اللفظ الديري في الشهادات",
     "period": "recent",
     "axis": "heritage"
+  },
+  {
+    "id": "jastrow-qeltu-phonology-morphology-volume-1978",
+    "iso": "1978",
+    "date": "١٩٧٨",
+    "title": "صدور مجلّد جسترو في الأصوات والصرف",
+    "where": "فيسبادن",
+    "description": "تظهر بيانات المجلّد في ببليوغرافيا جامعة إرلانغن–نورنبرغ. ويرد شاهد من دير الزور بإحالة إلى هذا العمل في بحث بار موشيه.",
+    "precision": "year",
+    "sort": 1978,
+    "source": "jastrow-qeltu-phonology-morphology-catalogue-1978",
+    "article": "deir-abu-kamal-proximal-feminine-demonstratives-comparison-2024",
+    "places": [
+      "deir"
+    ],
+    "topic": "اللفظ الديري في الشهادات",
+    "period": "modern",
+    "axis": "heritage"
+  },
+  {
+    "id": "behnstedt-eastern-syrian-dialect-paper-1992",
+    "iso": "1992",
+    "date": "١٩٩٢",
+    "title": "نشر دراسة بِينشتِدت عن لهجات شرقيّ سورية",
+    "where": "مجلّة اللسانيّات العربيّة",
+    "description": "يقيّد فهرس الدورية المقالة في العدد ٢٤، ويحيل إليها بار موشيه في عرض شواهد البوكمال.",
+    "precision": "year",
+    "sort": 1992,
+    "source": "behnstedt-east-syrian-qeltu-paper-catalogue-1992",
+    "article": "deir-abu-kamal-first-person-independent-pronouns-2024",
+    "places": [
+      "abu-kamal"
+    ],
+    "topic": "اللفظ الديري في الشهادات",
+    "period": "modern",
+    "axis": "heritage"
+  },
+  {
+    "id": "bayan-hassoun-dialect-book-review-2013",
+    "iso": "2013",
+    "date": "٢٠١٣",
+    "title": "نشر عرض كتاب حسّون عن الألفاظ الديريّة",
+    "where": "البيان",
+    "description": "يعرض أنور محمّد مادّة من عدّة حروف من كتاب حسّون ويفسّر مواضع ألفاظ من الكلام.",
+    "precision": "year",
+    "sort": 2013,
+    "source": "albayan-hassoun-rujm-route-cairn-2013",
+    "article": "deir-rujm-route-cairn",
+    "places": [
+      "deir"
+    ],
+    "topic": "اللفظ الديري في الشهادات",
+    "period": "recent",
+    "axis": "heritage"
+  },
+  {
+    "id": "hanitsch-verbal-modifiers-catalogued-2019",
+    "iso": "2019",
+    "date": "٢٠١٩",
+    "title": "صدور كتاب هانيتش عن معدّلات الفعل",
+    "where": "فيسبادن",
+    "description": "يضع فهرس الناشر لهجة دير الزور ضمن لهجات يقارن فيها الكتاب دلالة حال الفعل والزمن.",
+    "precision": "year",
+    "sort": 2019,
+    "source": "harrassowitz-hanitsch-deir-aspect-catalogue-2019",
+    "article": "deir-abu-kamal-qayid-qam-aspect-markers",
+    "places": [
+      "deir"
+    ],
+    "topic": "اللفظ الديري في الشهادات",
+    "period": "recent",
+    "axis": "heritage"
+  },
+  {
+    "id": "nabra-corpus-paper-published-2023",
+    "iso": "2023",
+    "date": "٢٠٢٣",
+    "title": "نشر ورقة «نَبْرة» وفهرسة عيّنة دير الزور",
+    "where": "وقائع ورشة معالجة اللغة العربيّة",
+    "description": "تصف الورقة مدوّنةً لعدّة لهجات وتفرد لدير الزور عمودًا في جدول الجمل والوحدات النصيّة.",
+    "precision": "year",
+    "sort": 2023,
+    "source": "acl-nayouf-nabra-deir-corpus-table2-2023",
+    "article": "deir-nabra-corpus-dialect-counts-and-annotation-2023",
+    "places": [
+      "deir"
+    ],
+    "topic": "اللفظ الديري في الشهادات",
+    "period": "recent",
+    "axis": "heritage"
+  },
+  {
+    "id": "bar-moshe-euphrates-dialect-comparison-2024",
+    "iso": "2024",
+    "date": "٢٠٢٤",
+    "title": "نشر مقارنة بار موشيه لشواهد على امتداد الفرات",
+    "where": "منشورات جامعة سرقسطة",
+    "description": "يحفظ الفصل إحالات لألفاظ من دير الزور والبوكمال في مجلّد البحوث الصادر سنة ٢٠٢٤.",
+    "precision": "year",
+    "sort": 2024,
+    "source": "unizar-bar-moshe-possessive-exponents-2024",
+    "article": "deir-abu-kamal-possessive-links-git-gayy-taba",
+    "places": [
+      "deir",
+      "abu-kamal"
+    ],
+    "topic": "اللفظ الديري في الشهادات",
+    "period": "recent",
+    "axis": "heritage"
   }
 ]

@@ -1148,6 +1148,28 @@
       "article": "deir-horaib-hassaa-and-ishkon-word-formation-notes",
       "place": "deir",
       "period": "recent"
+    },
+    {
+      "id": "nabra-deir-column-reading-table",
+      "title": "عمود دير الزور في جدول «نَبْرة»",
+      "date": "٢٠٢٣",
+      "source": "acl-nayouf-nabra-deir-corpus-table2-2023",
+      "kind": "جدول في أصل ورقة منشورة",
+      "note": "يتيح الجدول النظر في عدد جمل عيّنة دير الزور والوحدات النصيّة المحصاة فيها.",
+      "article": "deir-nabra-corpus-dialect-counts-and-annotation-2023",
+      "place": "deir",
+      "period": "recent"
+    },
+    {
+      "id": "horaib-proverbs-issue33-variant-table",
+      "title": "جدول تانيا حريب للأمثال وشرحها",
+      "date": "العدد ٣٣ · ٢٠٢٤",
+      "source": "syrbook-horaib-proverb-khather-yogurt-variant-issue33",
+      "kind": "صفحة من دوريّة مصوّرة",
+      "note": "يعرض الجدول نصّ المثل وشرحه في عمودين، ويربطهما بهامش يحيل إلى نشر سابق.",
+      "article": "deir-proverb-khather-and-khater-yogurt-variant",
+      "place": "deir",
+      "period": "recent"
     }
   ],
   "testimonies": [

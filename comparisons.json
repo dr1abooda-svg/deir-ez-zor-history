@@ -3096,5 +3096,75 @@
       "finding": "يناقش حريب تكوّن صيغ معيّنة ضمن وصف لصيغ اللهجة."
     },
     "synthesis": "ترافق مفردات الشاهد بياناتُ مكانها وزمنها حيث يذكرها المصدر."
+  },
+  {
+    "id": "deir-khather-khater-proverb-transmission",
+    "title": "الخاثر والخاطر بين المقالة والجدول",
+    "question": "كيف تبقى الدلالة مع اختلاف رسم الكلمة؟",
+    "left": {
+      "source": "baz-mjissa-proverb-khather-yogurt-variant-2022",
+      "finding": "يكتب الشيخ عيسى «الخاثر» في المثل ويشرحه باللبن الرائب."
+    },
+    "right": {
+      "source": "syrbook-horaib-proverb-khather-yogurt-variant-issue33",
+      "finding": "تكتب حريب «الخاطر» مع بقاء شرح اللبن، وتحيل إلى مقالة الشيخ عيسى."
+    },
+    "synthesis": "تبقى كتابة كلّ شاهد في فهرسه، ويُطلب شاهد نطق مستقلّ."
+  },
+  {
+    "id": "deir-present-time-adverb-vs-actual-present-marker",
+    "title": "زمن الوصول وزمن الحدث الجاري",
+    "question": "ما الذي يعيّنه لفظ الوقت وما الذي تعيّنه الصيغة المصاحبة للفعل؟",
+    "left": {
+      "source": "omran-alkhalf-deir-tawwa-and-tawwinu-arrival-time",
+      "finding": "تُربط «توّة» و«توّينو» بمجيء حدث قبل لحظة القول بقليل."
+    },
+    "right": {
+      "source": "unizar-bar-moshe-actual-present-markers-2024",
+      "finding": "ينقل الفصل ألفاظًا تصاحب الفعل في وصف حدث جارٍ."
+    },
+    "synthesis": "تُقرأ وظيفة كلّ لفظ مع زمن الفعل الذي توضّحه الجملة."
+  },
+  {
+    "id": "deir-written-nabra-and-vienna-speech-collection",
+    "title": "النصّ المكتوب في «نَبْرة» والكلام المجموع في فيينا",
+    "question": "ما حدود الاستشهاد بعينة مكتوبة في مقارنة النطق؟",
+    "left": {
+      "source": "acl-nayouf-nabra-deir-corpus-table2-2023",
+      "finding": "يحصي الفريق جمل الدير ووحداتها المكتوبة ويشرح وسومها."
+    },
+    "right": {
+      "source": "univie-ercegovcevic-deir-dialect-vienna-corpus-2019",
+      "finding": "تشرح الرسالة جمع عيّنة كلام من متكلّمين في فيينا."
+    },
+    "synthesis": "توثَّق وحدة العيّنة ومكان جمعها عند مقابلة كتابة اللفظ بضبطه الصوتيّ."
+  },
+  {
+    "id": "deir-negative-copula-and-imperative-negation",
+    "title": "نفي وصف المتكلّم وصيغة النهي",
+    "question": "أين يظهر الفرق النحويّ بين مثالَي النفي في الرسالة؟",
+    "left": {
+      "source": "essex-alftayeh-mani-mali-examples",
+      "finding": "يقابل الفتيّح «ماني» بـ«مالي» مع بقاء الاسم في المثالين."
+    },
+    "right": {
+      "source": "essex-alftayeh-la-imperative-example",
+      "finding": "تأتي «لا» قبل مضارع المخاطب في المثال الذي يقابله الباحث بالأمر المثبت."
+    },
+    "synthesis": "يُقرأ الضمير مع الاسم في المثال الأوّل، ويُقرأ فعل المضارع مع أداة النهي في الثاني."
+  },
+  {
+    "id": "deir-rural-livestock-bow-and-kaa",
+    "title": "البَوْ وكعّ في أوصاف أعمال الرعاة",
+    "question": "ماذا يسمّي كلّ شاهد في العمل الذي يصفه؟",
+    "left": {
+      "source": "albayan-hassoun-bow-camel-calf-and-milking-2013",
+      "finding": "يشرح عرض حسّون اسمًا يقع على ولد الناقة وما يمثّل صورته عند الحلب."
+    },
+    "right": {
+      "source": "omran-alkhalf-deir-kaa-sheep-herding",
+      "finding": "يعرّف الخلف لفظًا لردّ الغنم إلى مرعاها."
+    },
+    "synthesis": "يتطلّب فهرس الرعي حفظ نوع الحيوان والعمل الذي تعيّنه العبارة."
   }
 ]
