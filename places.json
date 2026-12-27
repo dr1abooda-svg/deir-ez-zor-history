@@ -7430,5 +7430,105 @@
     "questions": [
       "tabni-yellow-maize-drying-capacity-before-market-2023-next"
     ]
+  },
+  {
+    "id": "deir-furat-press-historical-place",
+    "name": "مطبعة الفرات في دير الزور",
+    "aliases": [
+      "مطبعة الفرات",
+      "مكتبة ومطبعة الفرات"
+    ],
+    "kind": "مطبعة تاريخيّة",
+    "description": "تشهد فهرسة «النفحات» وورقة عنوان «الفرات اليوم» لعمل مطبعة تحمل هذا الاسم في المدينة. وتذكر صفحة الشكر أحمد مصطفى بصفته صاحب المكتبة والمطبعة.",
+    "precision": "تعيين وصفيّ بحسب المصدر، ويُطلب رسم أو قيد للعقار لتثبيت موضعه الدقيق.",
+    "area": "city",
+    "lat": null,
+    "lon": null,
+    "reference": null,
+    "sources": [
+      "aco-furati-nafahat-deir-1936",
+      "aco-furat-al-yawm-title-page-1950",
+      "aco-furat-al-yawm-printer-acknowledgement-1950"
+    ],
+    "articles": [
+      "deir-furat-al-yawm-imprint-and-princeton-copy-1950",
+      "deir-kashshaf-bookshop-move-and-register"
+    ],
+    "questions": [
+      "deir-furat-al-yawm-imprint-and-princeton-copy-1950-next",
+      "deir-kashshaf-bookshop-move-and-register-next"
+    ]
+  },
+  {
+    "id": "deir-qiraat-khana-reading-room-site",
+    "name": "موضع القراءة خانة",
+    "aliases": [
+      "القراءة خانه",
+      "دار القراءة العثمانيّة"
+    ],
+    "kind": "موضع مطالعة تاريخيّ",
+    "description": "تصف الرواية المنشورة موضعًا شرقيّ الجامع الحميديّ في نطاق المبنى الذي شغله البريد والهاتف لاحقًا. التعيين وصفيّ في الرواية.",
+    "precision": "تعيين وصفيّ بحسب المصدر، ويُطلب رسم أو قيد للعقار لتثبيت موضعه الدقيق.",
+    "area": "city",
+    "lat": null,
+    "lon": null,
+    "reference": null,
+    "sources": [
+      "khafaji-deir-reading-room-hamidi-post-site-2018"
+    ],
+    "articles": [
+      "deir-qiraat-khana-hamidi-to-post-site"
+    ],
+    "questions": [
+      "deir-qiraat-khana-hamidi-to-post-site-next"
+    ]
+  },
+  {
+    "id": "deir-national-books-house-awqaf-place",
+    "name": "دار الكتب عند مصلحة الأوقاف",
+    "aliases": [
+      "دار الكتب الوطنيّة بدير الزور",
+      "دار الكتب شرق جامع السرايا"
+    ],
+    "kind": "موضع مكتبة تاريخيّة",
+    "description": "تضع الرواية الدار عند دار الإفتاء شرق جامع السرايا وتؤرّخ إحداثها إلى ١٩٤٨. ويرتبط التعيين هنا بموضع الأوقاف المذكور في الرواية.",
+    "precision": "تعيين وصفيّ بحسب المصدر، ويُطلب رسم أو قيد للعقار لتثبيت موضعه الدقيق.",
+    "area": "city",
+    "lat": null,
+    "lon": null,
+    "reference": null,
+    "sources": [
+      "khafaji-deir-national-books-house-awqaf-site-1948"
+    ],
+    "articles": [
+      "deir-national-books-house-awqaf-site-and-appointment-1948-1949"
+    ],
+    "questions": [
+      "deir-national-books-house-awqaf-site-and-appointment-1948-1949-next"
+    ]
+  },
+  {
+    "id": "mayadin-cultural-library-place",
+    "name": "مكتبة المركز الثقافيّ العربيّ في الميادين",
+    "aliases": [
+      "مكتبة ثقافيّ الميادين"
+    ],
+    "kind": "مكتبة ومركز ثقافيّ",
+    "description": "سمّى خبر ٧ أيلول ٢٠٢٦ مكتبة المركز موضعًا لجولة في ورشة قراءة نظّمها المركز ومدرسة خولة بنت الأزور.",
+    "precision": "تعيين وصفيّ بحسب المصدر، ويُطلب رسم أو قيد للعقار لتثبيت موضعه الدقيق.",
+    "area": "far",
+    "lat": null,
+    "lon": null,
+    "reference": null,
+    "sources": [
+      "furat-mayadin-library-selection-workshop-sept2026",
+      "nawafith-syrian-gazette-deir-cultural-centres-1600-2019"
+    ],
+    "articles": [
+      "mayadin-cultural-centre-library-visit-and-reading-selection-2026"
+    ],
+    "questions": [
+      "mayadin-cultural-centre-library-visit-and-reading-selection-2026-next"
+    ]
   }
 ]

@@ -1038,6 +1038,28 @@
       "article": "shumaytiyya-cold-storage-capacity-and-produce-marketing-2026",
       "place": "shumaytiyya-cold-store-place",
       "period": "recent"
+    },
+    {
+      "id": "deir-furat-al-yawm-title-leaf-1950",
+      "title": "ورقة عنوان الطبعة الأولى من «الفرات اليوم»",
+      "date": "١٩٥٠",
+      "source": "aco-furat-al-yawm-title-page-1950",
+      "kind": "ورقة عنوان في مصدرها",
+      "note": "تظهر بيانات مكتب النشر أعلى الورقة واسم مطبعة الفرات والسنة أسفلها. تُراجع صورة النسخة في مجموعة برينستون.",
+      "article": "deir-furat-al-yawm-imprint-and-princeton-copy-1950",
+      "place": "deir",
+      "period": "modern"
+    },
+    {
+      "id": "deir-furati-diwan-back-cover-part-two",
+      "title": "إعلان الجزء الثاني في غلاف ديوان الفراتي",
+      "date": "١٩٥٨–١٩٥٩ بحسب عنوان الجزء الأوّل",
+      "source": "aco-furati-diwan-princeton-back-cover-part-two",
+      "kind": "غلاف كتاب في مصدره",
+      "note": "الإطار المطبوع على الغلاف الخلفيّ يعلن الجزء الثاني ويذكر أوّل عناوينه. يُقرأ الإعلان في رابط النسخة.",
+      "article": "deir-furati-diwan-part-two-announcement-and-contents",
+      "place": "deir",
+      "period": "modern"
     }
   ],
   "testimonies": [

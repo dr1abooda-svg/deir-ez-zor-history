@@ -2774,5 +2774,75 @@
     },
     "synthesis": "يُبحث أثر المطالب في سجلات تنفيذ مستقلّة عن ضبط تاريخ افتتاح المعبر.",
     "followup": "abu-kamal-al-qaim-reopening-and-commodity-categories-2025-next"
+  },
+  {
+    "id": "sharara-abu-kamal-date-repeat-issues-51-and-52",
+    "title": "تاريخ واحد في ترويستَي «الشرارة» ورقمان متتاليان",
+    "question": "ماذا يظهر عندما يُقرأ رقم العدد وتاريخه في النسختين جنبًا إلى جنب؟",
+    "left": {
+      "source": "syrianprints-abukamal-al-sharara-issue-fifty-one-2013",
+      "finding": "تحمل الصفحة العدد ٥١ وتثبت ١٠ تشرين الأوّل."
+    },
+    "right": {
+      "source": "syrianprints-abukamal-al-sharara-issue-fifty-two-2013",
+      "finding": "تحمل الصفحة العدد ٥٢ وتكرّر تاريخ ١٠ تشرين الأوّل."
+    },
+    "synthesis": "يُحفظ تاريخ كلّ فهرسة في حقل مستقلّ من تاريخ الترويسة حتى يظهر دليل على موعد التوزيع."
+  },
+  {
+    "id": "sada-taghyeer-and-zajel-publication-frequency",
+    "title": "بيانات الصدور في «صدى التغيير» و«الزاجل»",
+    "question": "ما الذي تحدّده ترويسة كلّ مطبوع عن الناشر وتواتر الصدور؟",
+    "left": {
+      "source": "syrianprints-ashara-sada-al-taghyeer-issue-five-2013",
+      "finding": "يضع تجمّع شباب التغيير صحيفته في العشارة ويصفها بأنها نصف شهريّة."
+    },
+    "right": {
+      "source": "syrianprints-mayadin-al-zajel-issue-116-may2013",
+      "finding": "يذكر الشريط المركز الإعلاميّ في الميادين ويعرّف الصحيفة بأنها يوميّة."
+    },
+    "synthesis": "تُفهرس الصفة المعلنة من الترويسة ويُستوثق من انتظام الصدور بقائمة الأعداد، لكلّ عنوان على حدة."
+  },
+  {
+    "id": "furat-al-yawm-page-title-and-cataloguing",
+    "title": "جهة إصدار «الفرات اليوم» بين الورقة والفهرس",
+    "question": "كيف تُقرأ الصيغة الأطول لاسم الناشر في صفحة العنوان؟",
+    "left": {
+      "source": "aco-furat-al-yawm-title-page-1950",
+      "finding": "تورد الورقة مكتب الدعاية والنشر وتفرد سطرًا لمطبعة الفرات."
+    },
+    "right": {
+      "source": "aco-furat-al-yawm-princeton-catalogue-1950",
+      "finding": "يختصر الفهرس الناشر باسم مكتبة الدعائية ويفرد خانة لجهة الحفظ."
+    },
+    "synthesis": "يُثبت حقل المطبعة من الورقة وتبقى الصيغتان محفوظتين للبحث عن النسخة."
+  },
+  {
+    "id": "furati-two-holding-marks",
+    "title": "علامات نسختَي ديوان الفراتي في مكتبتين",
+    "question": "ماذا تساعد كلّ علامة في تعيينه؟",
+    "left": {
+      "source": "aco-furati-diwan-princeton-label-and-copy-marks",
+      "finding": "يُعرّف لصيق باطن التجليد مكتبات برينستون."
+    },
+    "right": {
+      "source": "aco-furati-diwan-nyu-title-and-copy-marks",
+      "finding": "تحمل ورقة العنوان في نسخة نيويورك كتابة بالقلم بالحروف اللاتينيّة."
+    },
+    "synthesis": "تُربط كلّ علامة بمعرّف النسخة ويُطلب سجلّ الاقتناء لتأريخ دخولها."
+  },
+  {
+    "id": "deir-culture-library-2021-stock-and-2026-incoming",
+    "title": "رصيد مكتبة المركز والكتب الواردة إلى مديريّة الثقافة",
+    "question": "ما نطاق أرقام الكتب في كلّ تصريح؟",
+    "left": {
+      "source": "binaa-sana-deir-reading-room-mashhour-books-apr2021",
+      "finding": "أورد المدير رقم العناوين والكتب القائمة في مقرّ المركز في خبر ٢٠٢١."
+    },
+    "right": {
+      "source": "sana-deir-cultural-library-walaw-june2026",
+      "finding": "أورد المدير رقم الكتب الواردة من قطر ضمن دفعتين في خبر ٢٠٢٦."
+    },
+    "synthesis": "يُحفظ رقم الرصيد وحده ورقم الدفعتين وحده حتى تتاح قيود تثبت الصلة بين المجموعتين."
   }
 ]

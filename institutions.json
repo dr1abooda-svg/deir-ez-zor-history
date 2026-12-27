@@ -2160,5 +2160,66 @@
       "sana-deir-womens-bazaar-local-crafts-oct2026",
       "alsouriya-deir-market-women-breadwinners-nov2026"
     ]
+  },
+  {
+    "id": "deir-awqaf-national-books-house",
+    "title": "دار الكتب الوطنيّة في مصلحة الأوقاف",
+    "type": "دار كتب",
+    "summary": "تصف رواية محلّيّة موقع الدار شرق جامع السرايا، ويرتبط ذكرها بخدمة الفراتي في مصادر أخرى.",
+    "places": [
+      "deir",
+      "old-deir"
+    ],
+    "articles": [
+      "deir-national-books-house-awqaf-site-and-appointment-1948-1949",
+      "deir-furati-awqaf-library-service-1949"
+    ],
+    "people": [],
+    "events": [
+      "deir-national-books-house-reported-1948"
+    ],
+    "docs": [
+      "khafaji-deir-national-books-house-awqaf-site-1948"
+    ]
+  },
+  {
+    "id": "deir-cultural-centre-reading-room",
+    "title": "مكتبة المركز الثقافيّ في دير الزور",
+    "type": "مكتبة وقاعة مطالعة",
+    "summary": "تصف تغطية نيسان ٢٠٢١ إنشاء المكتبة في المقرّ الجديد وتورد أعداد العناوين والكتب.",
+    "places": [
+      "deir"
+    ],
+    "articles": [
+      "deir-cultural-centre-new-reading-room-2021-counts"
+    ],
+    "people": [],
+    "events": [
+      "deir-cultural-centre-reading-room-report-2021-04-27"
+    ],
+    "docs": [
+      "binaa-sana-deir-reading-room-mashhour-books-apr2021"
+    ]
+  },
+  {
+    "id": "mayadin-cultural-centre-reading-library",
+    "title": "مكتبة المركز الثقافيّ العربيّ في الميادين",
+    "type": "مكتبة مركز ثقافيّ",
+    "summary": "تُقرأ تسمية المركز في قرار ٢٠١٩ واستعمال مكتبته في جولة مدرسيّة وُصفت في ٢٠٢٦.",
+    "places": [
+      "mayadin"
+    ],
+    "articles": [
+      "mayadin-cultural-centre-library-visit-and-reading-selection-2026",
+      "deir-cultural-centres-station-and-centre-gazette-2019"
+    ],
+    "people": [],
+    "events": [
+      "mayadin-library-school-tour-report-2026-09-07"
+    ],
+    "docs": [
+      "furat-mayadin-library-selection-workshop-sept2026",
+      "nawafith-syrian-gazette-deir-cultural-centres-1600-2019"
+    ]
   }
 ]

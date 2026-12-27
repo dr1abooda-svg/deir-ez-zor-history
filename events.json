@@ -6224,5 +6224,117 @@
     "topic": "تمثيل تجّار البوكمال ومجالس أصحاب الأعمال",
     "period": "recent",
     "axis": "institutions"
+  },
+  {
+    "id": "deir-national-books-house-reported-1948",
+    "iso": "",
+    "date": "١٩٤٨، بحسب رواية الخفاجي",
+    "title": "دار الكتب الوطنيّة في رواية محليّة",
+    "where": "شرق جامع السرايا بدير الزور",
+    "description": "تربط الرواية إحداث دار الكتب بموضع مصلحة الأوقاف.",
+    "precision": "year",
+    "sort": 1948,
+    "source": "khafaji-deir-national-books-house-awqaf-site-1948",
+    "article": "deir-national-books-house-awqaf-site-and-appointment-1948-1949",
+    "places": [
+      "deir",
+      "old-deir"
+    ],
+    "topic": "المطبوعات والمكتبات",
+    "period": "modern",
+    "axis": "institutions"
+  },
+  {
+    "id": "deir-furat-al-yawm-first-print-1950",
+    "iso": "",
+    "date": "١٩٥٠",
+    "title": "طبع «الفرات اليوم» في مطبعة الفرات",
+    "where": "دير الزور",
+    "description": "تحفظ صفحة العنوان اسم مكتب النشر وسطر المطبعة وبيان الطبعة الأولى.",
+    "precision": "year",
+    "sort": 1950,
+    "source": "aco-furat-al-yawm-title-page-1950",
+    "article": "deir-furat-al-yawm-imprint-and-princeton-copy-1950",
+    "places": [
+      "deir"
+    ],
+    "topic": "المطبوعات والمكتبات",
+    "period": "modern",
+    "axis": "modern"
+  },
+  {
+    "id": "deir-cultural-centres-names-gazette-2019-09-15",
+    "iso": "2019-09-15",
+    "date": "١٥ أيلول ٢٠١٩",
+    "title": "قرار تصنيف المراكز الثقافيّة القائمة في دير الزور",
+    "where": "محافظة دير الزور",
+    "description": "تقيد المادة الأولى تسميات المراكز والمحطّات في محافظة دير الزور.",
+    "precision": "day",
+    "sort": 2019.704109589041,
+    "source": "nawafith-syrian-gazette-deir-cultural-centres-1600-2019",
+    "article": "deir-cultural-centres-station-and-centre-gazette-2019",
+    "places": [
+      "deir",
+      "mayadin",
+      "abu-kamal",
+      "al-jalaa-nahiya"
+    ],
+    "topic": "المطبوعات والمكتبات",
+    "period": "recent",
+    "axis": "institutions"
+  },
+  {
+    "id": "deir-cultural-centre-reading-room-report-2021-04-27",
+    "iso": "2021-04-27",
+    "date": "٢٧ نيسان ٢٠٢١",
+    "title": "نشر خبر قاعة مطالعة المركز ورصيدها",
+    "where": "المركز الثقافيّ في دير الزور",
+    "description": "يميّز الخبر عدّ العناوين والكتب في مكتبة المركز من عدد الكتب الواردة من مجموعة خاصّة.",
+    "precision": "day",
+    "sort": 2021.317808219178,
+    "source": "binaa-sana-deir-reading-room-mashhour-books-apr2021",
+    "article": "deir-cultural-centre-new-reading-room-2021-counts",
+    "places": [
+      "deir"
+    ],
+    "topic": "المطبوعات والمكتبات",
+    "period": "recent",
+    "axis": "institutions"
+  },
+  {
+    "id": "mayadin-library-school-tour-report-2026-09-07",
+    "iso": "2026-09-07",
+    "date": "٧ أيلول ٢٠٢٦",
+    "title": "نشر خبر جولة اختيار الكتب في مكتبة الميادين",
+    "where": "المركز الثقافيّ العربيّ في الميادين",
+    "description": "تذكر التغطية الجولة في المكتبة ومشاركة مدرسة خولة بنت الأزور.",
+    "precision": "day",
+    "sort": 2026.682191780822,
+    "source": "furat-mayadin-library-selection-workshop-sept2026",
+    "article": "mayadin-cultural-centre-library-visit-and-reading-selection-2026",
+    "places": [
+      "mayadin"
+    ],
+    "topic": "المطبوعات والمكتبات",
+    "period": "recent",
+    "axis": "institutions"
+  },
+  {
+    "id": "abu-kamal-reading-seminar-notice-2026-12-23",
+    "iso": "2026-12-23",
+    "date": "٢٣ كانون الأوّل ٢٠٢٦",
+    "title": "إعلان ندوة قراءة في البوكمال",
+    "where": "مدرسة زينب ومكتبة المركز كما تردان في الإعلان",
+    "description": "تُفهرس الدعوة بتاريخ نشرها. حدّدت موعد النشاط في ٢٤ كانون الأوّل.",
+    "precision": "day",
+    "sort": 2026.9753424657533,
+    "source": "furat-abu-kamal-reading-seminar-venue-dec2026",
+    "article": "abu-kamal-cultural-centre-library-and-zaynab-school-notice-2026",
+    "places": [
+      "abu-kamal"
+    ],
+    "topic": "المطبوعات والمكتبات",
+    "period": "recent",
+    "axis": "institutions"
   }
 ]
