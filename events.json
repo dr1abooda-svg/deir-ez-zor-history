@@ -2882,5 +2882,271 @@
     "topic": "المعابر والبريد والطرق",
     "period": "recent",
     "axis": "geography"
+  },
+  {
+    "id": "deir-anne-blunt-in-deyr-jan1878-event",
+    "title": "وصول ركب آن بلنت إلى الدير",
+    "date": "١٨ كانون الثاني ١٨٧٨",
+    "iso": "1878-01-18",
+    "sort": 1878.0465753424658,
+    "precision": "day",
+    "source": "anne-blunt-approach-deyr-january-1878",
+    "article": "deir-anne-blunt-approach-and-serai-jan1878",
+    "places": [
+      "deir",
+      "deir-serai-in-blunt-1878"
+    ],
+    "where": "دير الزور",
+    "description": "تصف اليوميّة رؤية المئذنة ولقاء الركب واستقباله في السراي.",
+    "topic": "الرحلات",
+    "period": "ottoman",
+    "axis": "geography"
+  },
+  {
+    "id": "deir-anne-blunt-leaving-deyr-march1878-event",
+    "title": "انتظار البريد ثمّ مغادرة ركب بلنت الدير",
+    "date": "٢٤ آذار ١٨٧٨",
+    "iso": "1878-03-24",
+    "sort": 1878.2246575342465,
+    "precision": "day",
+    "source": "anne-blunt-deyr-sarai-letter-march-1878",
+    "article": "deir-anne-blunt-mariam-letter-and-return-march1878",
+    "places": [
+      "deir",
+      "aleppo-city"
+    ],
+    "where": "دير الزور",
+    "description": "تذكر الرحّالة انتظار خبر من حلب قبل متابعة الرحلة.",
+    "topic": "الرحلات",
+    "period": "ottoman",
+    "axis": "geography"
+  },
+  {
+    "id": "odian-jamanak-1919-serial-begins",
+    "title": "بدء نشر شهادة أوديان في صحيفة «زماناك»",
+    "date": "٦ شباط ١٩١٩",
+    "iso": "1919-02-06",
+    "sort": 1919.0986301369862,
+    "precision": "day",
+    "source": "parentheses-odian-jamanak-bibliographic-note-1919",
+    "article": "deir-odian-deportation-memory-jamanak-1919",
+    "places": [
+      "deir"
+    ],
+    "where": "الدير في الشهادة",
+    "description": "هذا تاريخ بدء النشر وفق التقويم الوارد في مقدّمة الطبعة الحديثة.",
+    "topic": "التهجير والذاكرة",
+    "period": "modern",
+    "axis": "migration"
+  },
+  {
+    "id": "aleppo-gazette-no273-population-jan1923",
+    "title": "نشر إحصاء ١٩٢٢ في جريدة حلب الرسميّة",
+    "date": "١١ كانون الثاني ١٩٢٣",
+    "iso": "1923-01-11",
+    "sort": 1923.027397260274,
+    "precision": "day",
+    "source": "syrmh-deir-population-1922-register-2023",
+    "article": "deir-1922-population-count-aleppo-gazette-scope",
+    "places": [
+      "deir",
+      "aleppo-city"
+    ],
+    "where": "حلب ودير الزور",
+    "description": "تعيّن الإحالة العدد ٢٧٣ من الجريدة، ويظلّ نطاق سطر الدير بحاجة إلى معاينة الأصل.",
+    "topic": "تعداد السكان",
+    "period": "modern",
+    "axis": "migration"
+  },
+  {
+    "id": "deir-1925-irrigation-memoir-aug1926",
+    "title": "تقرير مستقبل الريّ المشار إليه في ملفّ نانت ٥٠٦",
+    "date": "١٠ آب ١٩٢٦",
+    "iso": "1926-08-10",
+    "sort": 1926.6054794520549,
+    "precision": "day",
+    "source": "abrahamyan-deir-agricultural-survey-1925-1926",
+    "article": "deir-population-and-farmers-irrigation-survey-1925",
+    "places": [
+      "deir"
+    ],
+    "where": "دير الزور كما ترد في الدراسة",
+    "description": "تربط أطروحة أبراهاميان بين التقرير ومسح سبق تحريره بسنة.",
+    "topic": "السكان والريّ",
+    "period": "modern",
+    "axis": "economy"
+  },
+  {
+    "id": "chouchan-aleppo-register-june1927-event",
+    "title": "قيد استقبال شوشان في حلب",
+    "date": "١٣ حزيران ١٩٢٧",
+    "iso": "1927-06-13",
+    "sort": 1927.4465753424658,
+    "precision": "day",
+    "source": "nerhs-chouchan-aleppo-intake-register-1927",
+    "article": "deir-chouchan-kharpout-aleppo-intake-june1927",
+    "places": [
+      "deir",
+      "aleppo-city",
+      "kharpout-historic-town"
+    ],
+    "where": "حلب",
+    "description": "تؤرّخ البطاقة قبولها وتروي سنتين من الإقامة في الدير في سياق التهجير.",
+    "topic": "التهجير والإغاثة",
+    "period": "modern",
+    "axis": "migration"
+  },
+  {
+    "id": "deir-census-sept1960-table28-event",
+    "title": "تعداد أيلول ١٩٦٠ في جدول الخطة",
+    "date": "أيلول ١٩٦٠",
+    "iso": "1960-09",
+    "sort": 1960.6666666666667,
+    "precision": "month",
+    "source": "princeton-syria-plan-table28-population-sept1960",
+    "article": "deir-1960-census-disagreement-first-plan-statistical-abstract",
+    "places": [
+      "deir"
+    ],
+    "where": "محافظة دير الزور",
+    "description": "يحمل رأس الجدول شهر التعداد، ويختلف عدد المحافظة في ملحق إحصائيّ لاحق.",
+    "topic": "تعداد السكان",
+    "period": "modern",
+    "axis": "migration"
+  },
+  {
+    "id": "deir-1970-preliminary-census-table-event",
+    "title": "الحضر والريف في النتائج الأوليّة لتعداد ١٩٧٠",
+    "date": "١٩٧٠",
+    "iso": "1970",
+    "sort": 1970,
+    "precision": "year",
+    "source": "ibrd-syria-table12-1970-deir-rural-urban",
+    "article": "deir-1970-preliminary-census-settlement-size",
+    "places": [
+      "deir"
+    ],
+    "where": "محافظة دير الزور",
+    "description": "تذكر الحاشية مصدر الأرقام والعتبة السكانيّة المستعملة لتعريف الحضر.",
+    "topic": "تعداد السكان",
+    "period": "modern",
+    "axis": "migration"
+  },
+  {
+    "id": "deir-raqqa-june2017-displacement-event",
+    "title": "رصد حركة النزوح في تقرير الرقة رقم ١١",
+    "date": "حزيران ٢٠١٧",
+    "iso": "2017-06",
+    "sort": 2017.4166666666667,
+    "precision": "month",
+    "source": "ocha-raqqa-deir-two-direction-displacement-june2017",
+    "article": "deir-raqqa-arrivals-and-departures-june-2017",
+    "places": [
+      "raqqa",
+      "deir",
+      "ain-issa-town"
+    ],
+    "where": "الرقة ودير الزور",
+    "description": "يفصّل التقرير مسارات مغادرة من الرقة وجهات قدوم إلى عين عيسى.",
+    "topic": "حركة السكان",
+    "period": "recent",
+    "axis": "migration"
+  },
+  {
+    "id": "deir-unicef-may2018-programme-story-event",
+    "title": "نشر خبر اليونيسف عن الحماية والإيواء في دير الزور",
+    "date": "٢٤ أيّار ٢٠١٨",
+    "iso": "2018-05-24",
+    "sort": 2018.3917808219178,
+    "precision": "day",
+    "source": "unicef-deir-child-protection-may2018",
+    "article": "deir-collective-shelter-child-support-may2018",
+    "places": [
+      "deir",
+      "qusoor",
+      "joura"
+    ],
+    "where": "دير الزور",
+    "description": "يضع المنشور حصيلة آذار ونيسان في إطار برنامج دعم للأطفال والقائمين على رعايتهم.",
+    "topic": "العودة والإيواء",
+    "period": "recent",
+    "axis": "migration"
+  },
+  {
+    "id": "deir-student-exam-june2020-event",
+    "title": "رحلة طالب من الرقة إلى امتحان الصف التاسع في الدير",
+    "date": "حزيران ٢٠٢٠",
+    "iso": "2020-06",
+    "sort": 2020.4166666666667,
+    "precision": "month",
+    "source": "unicef-raqqa-deir-grade9-exam-sept2020",
+    "article": "deir-raqqa-student-national-exams-2020",
+    "places": [
+      "deir",
+      "raqqa"
+    ],
+    "where": "دير الزور والرقة",
+    "description": "يذكر خبر أيلول رحلة حزيران ضمن متابعة طلاب واصلوا الدراسة بعد انقطاع.",
+    "topic": "التعليم والتنقّل",
+    "period": "recent",
+    "axis": "people"
+  },
+  {
+    "id": "deir-unhcr-map-03apr2025-event",
+    "title": "تاريخ خريطة المفوضية لمقاصد العودة بحسب المحافظة",
+    "date": "٣ نيسان ٢٠٢٥",
+    "iso": "2025-04-03",
+    "sort": 2025.2520547945205,
+    "precision": "day",
+    "source": "unhcr-syria-intended-return-map-03april2025",
+    "article": "deir-unhcr-intended-destinations-april2025",
+    "places": [
+      "deir",
+      "raqqa"
+    ],
+    "where": "محافظات سوريا",
+    "description": "التاريخ ظاهر في النسخة نفسها إلى جانب عنوان خريطة الوجهات المقصودة.",
+    "topic": "العودة من الخارج",
+    "period": "recent",
+    "axis": "migration"
+  },
+  {
+    "id": "deir-raqqa-first-nov2026-convoy-event",
+    "title": "انطلاق دفعة من مخيم سهلة البنات بحسب التسجيل المصوّر",
+    "date": "١٠ تشرين الثاني ٢٠٢٦",
+    "iso": "2026-11-10",
+    "sort": 2026.8575342465754,
+    "precision": "day",
+    "source": "sana-sahlet-albanat-deir-370-families-10nov2026",
+    "article": "deir-raqqa-camp-convoys-november-2026",
+    "places": [
+      "deir",
+      "raqqa"
+    ],
+    "where": "الرقة ودير الزور",
+    "description": "يذكر العنوان ٣٧٠ عائلة وجهتها مناطقها في دير الزور بحسب المنشور.",
+    "topic": "العودة من المخيمات",
+    "period": "recent",
+    "axis": "migration"
+  },
+  {
+    "id": "deir-raqqa-second-nov2026-convoy-event",
+    "title": "وصول دفعة ثانية من مخيمات الرقة بحسب خبر الوكالة",
+    "date": "١١ تشرين الثاني ٢٠٢٦",
+    "iso": "2026-11-11",
+    "sort": 2026.8602739726027,
+    "precision": "day",
+    "source": "sana-raqqa-convoys-250-families-11nov2026",
+    "article": "deir-raqqa-camp-convoys-november-2026",
+    "places": [
+      "deir",
+      "raqqa",
+      "maadan-town"
+    ],
+    "where": "الرقة ودير الزور ومقاصد أخرى",
+    "description": "ترد حصيلة ٢٥٠ عائلة وعدّة مقاصد في متن الخبر.",
+    "topic": "العودة من المخيمات",
+    "period": "recent",
+    "axis": "migration"
   }
 ]

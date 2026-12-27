@@ -1767,5 +1767,174 @@
     "links": [],
     "period": "recent",
     "type": "شخص"
+  },
+  {
+    "id": "anne-blunt-deyr-traveller",
+    "name": "آن بلنت",
+    "aliases": [
+      "آن بلنت",
+      "Anne Blunt",
+      "Anne Isabella Blunt"
+    ],
+    "summary": "رحّالة دوّنت الوصول إلى دير الزور والعودة إليها في يوميّات ١٨٧٨.",
+    "relation": "تفيد يوميّاتها في وصف الاقتراب من البلدة والسراي والبريد.",
+    "refs": [
+      "anne-blunt-approach-deyr-january-1878",
+      "anne-blunt-deyr-residents-serai-1878",
+      "anne-blunt-deyr-sarai-letter-march-1878"
+    ],
+    "places": [
+      "deir",
+      "deir-serai-in-blunt-1878"
+    ],
+    "articles": [
+      "deir-anne-blunt-approach-and-serai-jan1878",
+      "deir-anne-blunt-serai-visitors-and-christian-count-1878",
+      "deir-anne-blunt-mariam-letter-and-return-march1878"
+    ],
+    "events": [
+      "deir-anne-blunt-in-deyr-jan1878-event",
+      "deir-anne-blunt-leaving-deyr-march1878-event"
+    ],
+    "roles": [
+      {
+        "label": "تدوين الرحلة",
+        "detail": "تفيد يوميّاتها في وصف الاقتراب من البلدة والسراي والبريد.",
+        "source": "anne-blunt-approach-deyr-january-1878"
+      }
+    ],
+    "links": [],
+    "period": "ottoman",
+    "type": "شخص"
+  },
+  {
+    "id": "yervant-odian-deir-testimony",
+    "name": "يرفانت أوديان",
+    "aliases": [
+      "يرفانت أوديان",
+      "Yervant Odian",
+      "Yervant Odyan"
+    ],
+    "summary": "كاتب أرمنيّ نُشرت شهادته عن التهجير في صحيفة «زماناك» سنة ١٩١٩.",
+    "relation": "يقع الدير ضمن تجربة التهجير التي أعاد الكاتب روايتها بعد عودته.",
+    "refs": [
+      "parentheses-odian-jamanak-bibliographic-note-1919",
+      "gomidas-odian-deir-exile-return-edition-2009"
+    ],
+    "places": [
+      "deir"
+    ],
+    "articles": [
+      "deir-odian-deportation-memory-jamanak-1919"
+    ],
+    "events": [
+      "odian-jamanak-1919-serial-begins"
+    ],
+    "roles": [
+      {
+        "label": "تدوين الشهادة",
+        "detail": "يقع الدير ضمن تجربة التهجير التي أعاد الكاتب روايتها بعد عودته.",
+        "source": "parentheses-odian-jamanak-bibliographic-note-1919"
+      }
+    ],
+    "links": [],
+    "period": "modern",
+    "type": "شخص"
+  },
+  {
+    "id": "ali-tantawi-deir-traveller",
+    "name": "علي الطنطاوي",
+    "aliases": [
+      "علي الطنطاوي",
+      "Ali al-Tantawi"
+    ],
+    "summary": "كاتب ومدرّس وصف ركوب السيّارة إلى الدير وصورة الفرات عند الوصول.",
+    "relation": "يربط مقال مؤرّخ في ١٩٣٩ بين سفره للتدريس ومشهد مدينة الدير.",
+    "refs": [
+      "tantawi-baghdad-damascus-to-deir-coach-1939",
+      "tantawi-baghdad-deir-river-city-portrayal-1939"
+    ],
+    "places": [
+      "deir",
+      "damascus-city",
+      "baghdad-city"
+    ],
+    "articles": [
+      "deir-tantawi-passenger-coach-and-winter-departure-1939",
+      "deir-tantawi-euphrates-and-iraq-literary-memory-1939"
+    ],
+    "events": [],
+    "roles": [
+      {
+        "label": "كتابة الرحلة",
+        "detail": "يربط مقال مؤرّخ في ١٩٣٩ بين سفره للتدريس ومشهد مدينة الدير.",
+        "source": "tantawi-baghdad-damascus-to-deir-coach-1939"
+      }
+    ],
+    "links": [],
+    "period": "modern",
+    "type": "شخص"
+  },
+  {
+    "id": "grigor-haykian-rescue-deir",
+    "name": "غريغور هاكيان",
+    "aliases": [
+      "غريغور هاكيان",
+      "Grigor Haykian"
+    ],
+    "summary": "تضعه أطروحة أبراهاميان في الدير ضمن وكلاء بعثة كارين يبّه.",
+    "relation": "تظهر صلته بإغاثة النساء والأطفال في الدير، وتذكر الأطروحة عمل زوجته ساتينيك بعده.",
+    "refs": [
+      "abrahamyan-rescue-agents-deir-1924"
+    ],
+    "places": [
+      "deir",
+      "aleppo-city"
+    ],
+    "articles": [
+      "deir-jeppe-rescue-agents-haykian-satenik-1924"
+    ],
+    "events": [],
+    "roles": [
+      {
+        "label": "عمل إغاثيّ",
+        "detail": "تظهر صلته بإغاثة النساء والأطفال في الدير، وتذكر الأطروحة عمل زوجته ساتينيك بعده.",
+        "source": "abrahamyan-rescue-agents-deir-1924"
+      }
+    ],
+    "links": [],
+    "period": "modern",
+    "type": "شخص"
+  },
+  {
+    "id": "satenik-haykian-rescue-deir",
+    "name": "ساتينيك",
+    "aliases": [
+      "ساتينيك",
+      "Satenik"
+    ],
+    "summary": "تذكرها أطروحة أبراهاميان باسمها وتصفها زوجةً لغريغور هاكيان.",
+    "relation": "تورد الأطروحة انتقال العمل في دير الزور إليها بعد زوجها.",
+    "refs": [
+      "abrahamyan-rescue-agents-deir-1924"
+    ],
+    "places": [
+      "deir",
+      "aleppo-city"
+    ],
+    "articles": [
+      "deir-jeppe-rescue-agents-haykian-satenik-1924"
+    ],
+    "events": [],
+    "roles": [
+      {
+        "label": "عمل إغاثيّ",
+        "detail": "تورد الأطروحة انتقال العمل في دير الزور إليها بعد زوجها.",
+        "source": "abrahamyan-rescue-agents-deir-1924"
+      }
+    ],
+    "links": [],
+    "period": "modern",
+    "type": "شخص"
   }
 ]

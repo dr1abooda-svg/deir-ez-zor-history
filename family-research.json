@@ -1879,5 +1879,93 @@
         "question": "sukhna-fodda-sagra-original-name-forms"
       }
     }
+  ],
+  "family-mariam-1878-sarai-letter-name": [
+    {
+      "id": "mariam-name",
+      "section": "people",
+      "text": "يَظهر اسم مريم في خبر ترك رسالة للقنصل قبل مغادرة الدير.",
+      "refs": [
+        "anne-blunt-deyr-sarai-letter-march-1878"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "anne-blunt-deyr-sarai-letter-march-1878",
+            "type": "original",
+            "locator": "المجلد الثاني، ص ١٤–١٨"
+          }
+        ],
+        "gap": "يُطلب شاهد آخر على الاسم الكامل ومصير الرسالة.",
+        "question": "deir-blunt-mariam-consul-letter"
+      }
+    }
+  ],
+  "family-chouchan-yeghia-1927-record": [
+    {
+      "id": "father-in-index",
+      "section": "people",
+      "text": "تُثبت بطاقة سجلّ الاستقبال علاقة الأبوة في تعريف شوشان كما نُقلت في الفهرس.",
+      "refs": [
+        "nerhs-chouchan-aleppo-intake-register-1927"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "nerhs-chouchan-aleppo-intake-register-1927",
+            "type": "excerpt",
+            "locator": "C1603، القيد ١٣٠١"
+          }
+        ],
+        "gap": "يُطلب أصل الصفحة لضبط الأسماء وأسماء الأختين.",
+        "question": "deir-chouchan-1927-register-original"
+      }
+    }
+  ],
+  "family-haykian-and-satenik-rescue-record": [
+    {
+      "id": "grigor-in-study",
+      "section": "people",
+      "text": "تورِد أطروحة أبراهاميان الاسم Grigor Haykian في سياق وكلاء الإغاثة في الدير.",
+      "refs": [
+        "abrahamyan-rescue-agents-deir-1924"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "abrahamyan-rescue-agents-deir-1924",
+            "type": "excerpt",
+            "locator": "ص ١٢٩، الحاشيتان ٥٣٠–٥٣١"
+          }
+        ],
+        "gap": "يُطلب شرح وظيفة الوكيل من المراسلات المعاصرة.",
+        "question": "deir-haykian-satenik-agency-correspondence"
+      },
+      "profile": "grigor-haykian-rescue-deir"
+    },
+    {
+      "id": "satenik-in-study",
+      "section": "people",
+      "text": "تذكر الأطروحة ساتينيك زوجةً لغريغور هاكيان، وتورد عملها الإغاثيّ بعده.",
+      "refs": [
+        "abrahamyan-rescue-agents-deir-1924"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "abrahamyan-rescue-agents-deir-1924",
+            "type": "excerpt",
+            "locator": "ص ١٢٩، فقرة وكلاء الدير"
+          }
+        ],
+        "gap": "يُطلب ضبط صيغة الاسم والفترة المحددة للعمل في المراسلات.",
+        "question": "deir-haykian-satenik-agency-correspondence"
+      },
+      "profile": "satenik-haykian-rescue-deir"
+    }
   ]
 }

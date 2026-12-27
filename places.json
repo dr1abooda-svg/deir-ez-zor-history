@@ -419,7 +419,32 @@
       "deir-abu-kamal-shared-car-tawfiq-jana-1928",
       "sukhna-khans-garages-road-services-1937",
       "deir-raqqa-culvert-inspection-and-khneifis-2026",
-      "deir-transport-directorate-civil-reopening-july-2026"
+      "deir-transport-directorate-civil-reopening-july-2026",
+      "deir-core-city-1960-1970-and-1975-estimate",
+      "deir-net-interprovincial-migration-1960-1970",
+      "deir-urban-dwelling-services-housing-census-1970",
+      "deir-governorate-three-censuses-jica-1981-2004",
+      "deir-raqqa-arrivals-and-departures-june-2017",
+      "deir-collective-shelter-child-support-may2018",
+      "deir-raqqa-student-national-exams-2020",
+      "deir-central-eastern-cantons-displacement-method-2021",
+      "deir-unhcr-intended-destinations-april2025",
+      "deir-raqqa-camp-convoys-november-2026",
+      "deir-batra-remembered-arrivals-testimony-306",
+      "deir-odian-deportation-memory-jamanak-1919",
+      "deir-chouchan-kharpout-aleppo-intake-june1927",
+      "deir-aleppo-refugee-movements-at-end-of-war-1918-1919",
+      "deir-jeppe-rescue-agents-haykian-satenik-1924",
+      "deir-population-and-farmers-irrigation-survey-1925",
+      "deir-chesney-houses-count-and-canal-1850",
+      "deir-anne-blunt-approach-and-serai-jan1878",
+      "deir-anne-blunt-serai-visitors-and-christian-count-1878",
+      "deir-anne-blunt-mariam-letter-and-return-march1878",
+      "deir-tantawi-passenger-coach-and-winter-departure-1939",
+      "deir-tantawi-euphrates-and-iraq-literary-memory-1939",
+      "deir-1960-census-disagreement-first-plan-statistical-abstract",
+      "deir-1970-preliminary-census-settlement-size",
+      "deir-1922-population-count-aleppo-gazette-scope"
     ],
     "questions": [
       "identify-crossings",
@@ -614,7 +639,23 @@
       "deir-major-station-dry-port-land-plan",
       "deir-tabiya-bukamal-rail-segment-acceptance",
       "deir-raqqa-culvert-maintenance-follow-up",
-      "deir-transport-directorate-local-service-statistics"
+      "deir-transport-directorate-local-service-statistics",
+      "deir-gazette-273-1922-areal-scope",
+      "deir-1960-249-221-original-series",
+      "deir-1970-urban-threshold-register",
+      "deir-chesney-houses-count-register",
+      "deir-blunt-serai-location-1878",
+      "deir-blunt-mariam-consul-letter",
+      "deir-batra-306-recording-and-bridge",
+      "deir-odian-jamanak-episode-index",
+      "deir-chouchan-1927-register-original",
+      "deir-haykian-satenik-agency-correspondence",
+      "deir-1925-irrigation-area-population-unit",
+      "deir-raqqa-2017-movement-serial-records",
+      "deir-2018-return-rolls-qusoor-joura",
+      "deir-2021-immap-canton-boundary-lookup",
+      "deir-2025-arrival-intention-and-settlement",
+      "deir-raqqa-2026-convoys-by-destination"
     ],
     "area": "city",
     "lat": 35.33117867,
@@ -663,7 +704,8 @@
       "deir-wool-bedding-layyan-buqja-objects",
       "amsha-dadouni-rudaysat-old-deir-trade",
       "deir-balangi-mosul-saddles-silver-tradition",
-      "old-deir-abu-shayma-noodle-pantry"
+      "old-deir-abu-shayma-noodle-pantry",
+      "deir-chesney-houses-count-and-canal-1850"
     ],
     "questions": [
       "old-city-boundaries",
@@ -675,7 +717,8 @@
       "deir-house-door-lock-and-opening-inventory",
       "deir-bedding-original-object-labels",
       "amsha-dadouni-dwelling-and-witness",
-      "balangi-mosul-trade-records"
+      "balangi-mosul-trade-records",
+      "deir-chesney-houses-count-register"
     ],
     "area": "city",
     "lat": null,
@@ -1100,7 +1143,9 @@
       "deir-rail-tadmor-and-bukamal-escwa-1987",
       "deir-tabiya-rail-section-and-bukamal-work-2010",
       "deir-archer-winter-drive-euphrates-1921",
-      "deir-abu-kamal-shared-car-tawfiq-jana-1928"
+      "deir-abu-kamal-shared-car-tawfiq-jana-1928",
+      "deir-governorate-three-censuses-jica-1981-2004",
+      "deir-central-eastern-cantons-displacement-method-2021"
     ],
     "questions": [
       "deir-electricity-original-register",
@@ -1121,7 +1166,8 @@
       "boukamal-wooden-and-1987-bridge-registers",
       "deir-khaled-ali-transport-name-distinction",
       "deir-jana-al-shaab-issue-and-signature",
-      "deir-tabiya-bukamal-rail-segment-acceptance"
+      "deir-tabiya-bukamal-rail-segment-acceptance",
+      "deir-2021-immap-canton-boundary-lookup"
     ]
   },
   {
@@ -1239,7 +1285,12 @@
       "deir-raqqa-culverts-inspection-october-2026",
       "deir-rakka-green-airmail-cover-july-1925",
       "deir-rail-sixth-directorate-decision-788-1983",
-      "deir-raqqa-culvert-inspection-and-khneifis-2026"
+      "deir-raqqa-culvert-inspection-and-khneifis-2026",
+      "deir-net-interprovincial-migration-1960-1970",
+      "deir-raqqa-arrivals-and-departures-june-2017",
+      "deir-raqqa-student-national-exams-2020",
+      "deir-unhcr-intended-destinations-april2025",
+      "deir-raqqa-camp-convoys-november-2026"
     ],
     "questions": [
       "raqqa-allegiance-order",
@@ -1250,7 +1301,9 @@
       "deir-nahiya-decree-237-original",
       "deir-court-clerks-nominal-1941",
       "deir-rakka-damascus-airmail-receipt-stamps",
-      "deir-raqqa-culvert-maintenance-follow-up"
+      "deir-raqqa-culvert-maintenance-follow-up",
+      "deir-raqqa-2017-movement-serial-records",
+      "deir-raqqa-2026-convoys-by-destination"
     ]
   },
   {
@@ -1351,11 +1404,13 @@
       "deir-habitat-displacement-2015",
       "deir-klash-family-and-neighborhood-workshops",
       "deir-habiyya-and-eid-courtyards",
-      "deir-return-busayrah-qusoor-november-2017"
+      "deir-return-busayrah-qusoor-november-2017",
+      "deir-collective-shelter-child-support-may2018"
     ],
     "questions": [
       "qusoor-first-zoning",
-      "old-deir-housing-allocation"
+      "old-deir-housing-allocation",
+      "deir-2018-return-rolls-qusoor-joura"
     ],
     "area": "city",
     "lat": 35.33533,
@@ -1382,10 +1437,12 @@
       "deir-joura-thawra-western-growth",
       "deir-city-bus-lines-2026",
       "deir-klash-family-and-neighborhood-workshops",
-      "deir-return-busayrah-qusoor-november-2017"
+      "deir-return-busayrah-qusoor-november-2017",
+      "deir-collective-shelter-child-support-may2018"
     ],
     "questions": [
-      "deir-city-bus-court-route-2026"
+      "deir-city-bus-court-route-2026",
+      "deir-2018-return-rolls-qusoor-joura"
     ],
     "area": "city",
     "lat": null,
@@ -1733,7 +1790,9 @@
       "deir-palmyra-rutbah-rerouting-press-1935",
       "mayadin-crossings-temporary-and-main-project-2026",
       "mayadin-post-office-2021-proposal-2022-service",
-      "deir-tabiya-rail-section-and-bukamal-work-2010"
+      "deir-tabiya-rail-section-and-bukamal-work-2010",
+      "deir-governorate-three-censuses-jica-1981-2004",
+      "deir-central-eastern-cantons-displacement-method-2021"
     ],
     "questions": [
       "deir-electricity-original-register",
@@ -1750,7 +1809,8 @@
       "amsha-dadouni-dwelling-and-witness",
       "mayadin-asaya-dress-piece-photo",
       "mayadin-post-office-opening-and-first-quarter-count",
-      "deir-tabiya-bukamal-rail-segment-acceptance"
+      "deir-tabiya-bukamal-rail-segment-acceptance",
+      "deir-2021-immap-canton-boundary-lookup"
     ],
     "area": "near",
     "lat": 35.0191,
@@ -2306,7 +2366,9 @@
       "makram-atassi-deir-governor-dating",
       "deir-euphrates-two-channels-bridges-finne-1951",
       "deir-khabur-bridges-fiveyear-plan-1960",
-      "deir-hasakeh-highway-ramco-scope-100-and-95"
+      "deir-hasakeh-highway-ramco-scope-100-and-95",
+      "deir-net-interprovincial-migration-1960-1970",
+      "deir-jeppe-rescue-agents-haykian-satenik-1924"
     ],
     "questions": [
       "deir-hasakeh-1926-bridge-record",
@@ -3004,7 +3066,10 @@
       "damascus-deir-relief-airmail-cover-sept-1926",
       "deir-badiya-road-kurd-ali-1927",
       "deir-damascus-civil-air-service-2008-2011",
-      "deir-airport-civil-reopening-damascus-kuwait-2026"
+      "deir-airport-civil-reopening-damascus-kuwait-2026",
+      "deir-aleppo-refugee-movements-at-end-of-war-1918-1919",
+      "deir-tantawi-passenger-coach-and-winter-departure-1939",
+      "deir-tantawi-euphrates-and-iraq-literary-memory-1939"
     ],
     "questions": [
       "mazen-aani-damascus-nisba-witness",
@@ -3082,7 +3147,8 @@
     ],
     "articles": [
       "deir-balangi-mosul-saddles-silver-tradition",
-      "deir-hattab-mosul-road-motor-garage-1922"
+      "deir-hattab-mosul-road-motor-garage-1922",
+      "deir-anne-blunt-serai-visitors-and-christian-count-1878"
     ],
     "questions": [
       "balangi-mosul-trade-records",
@@ -3115,13 +3181,21 @@
       "deir-ash-sabkha-tabni-euphrates-road-1949",
       "deir-aleppo-airmail-and-surface-1922-1925",
       "deir-hattab-mosul-road-motor-garage-1922",
-      "deir-archer-winter-drive-euphrates-1921"
+      "deir-archer-winter-drive-euphrates-1921",
+      "deir-chouchan-kharpout-aleppo-intake-june1927",
+      "deir-aleppo-refugee-movements-at-end-of-war-1918-1919",
+      "deir-jeppe-rescue-agents-haykian-satenik-1924",
+      "deir-anne-blunt-mariam-letter-and-return-march1878",
+      "deir-1922-population-count-aleppo-gazette-scope"
     ],
     "questions": [
       "sawwas-aleppo-deir-arrival-registers",
       "farhan-abaya-issue-38-original",
       "deir-1896-1909-postal-cover-fronts-and-backs",
-      "deir-airmail-opening-first-dispatch"
+      "deir-airmail-opening-first-dispatch",
+      "deir-blunt-mariam-consul-letter",
+      "deir-chouchan-1927-register-original",
+      "deir-haykian-satenik-agency-correspondence"
     ]
   },
   {
@@ -3146,7 +3220,8 @@
       "deir-niello-silver-makers-and-regional-trade",
       "deir-palmyra-rutbah-rerouting-press-1935",
       "deir-archer-winter-drive-euphrates-1921",
-      "deir-abu-kamal-shared-car-tawfiq-jana-1928"
+      "deir-abu-kamal-shared-car-tawfiq-jana-1928",
+      "deir-tantawi-euphrates-and-iraq-literary-memory-1939"
     ],
     "questions": [
       "deir-niello-silver-makers-marks",
@@ -3562,10 +3637,12 @@
       "ultrasyria-raqqa-deir-flood-khneifis-nov2026"
     ],
     "articles": [
-      "deir-raqqa-culvert-inspection-and-khneifis-2026"
+      "deir-raqqa-culvert-inspection-and-khneifis-2026",
+      "deir-raqqa-camp-convoys-november-2026"
     ],
     "questions": [
-      "deir-raqqa-culvert-maintenance-follow-up"
+      "deir-raqqa-culvert-maintenance-follow-up",
+      "deir-raqqa-2026-convoys-by-destination"
     ]
   },
   {
@@ -3638,5 +3715,81 @@
       "deir-tabiya-rail-section-and-bukamal-work-2010"
     ],
     "questions": []
+  },
+  {
+    "id": "ain-issa-town",
+    "name": "عين عيسى",
+    "aliases": [
+      "عين عيسي",
+      "Ain Issa"
+    ],
+    "kind": "بلدة في الرقة",
+    "description": "تذكرها نشرة حزيران ٢٠١٧ موضعًا لوصول أشخاص من الرقة وشرق حلب وغرب دير الزور.",
+    "precision": "التعيين على مستوى البلدة بحسب التقرير.",
+    "area": "regional",
+    "lat": null,
+    "lon": null,
+    "reference": null,
+    "sources": [
+      "ocha-raqqa-deir-two-direction-displacement-june2017"
+    ],
+    "articles": [
+      "deir-raqqa-arrivals-and-departures-june-2017"
+    ],
+    "questions": [
+      "deir-raqqa-2017-movement-serial-records"
+    ]
+  },
+  {
+    "id": "kharpout-historic-town",
+    "name": "خربوط",
+    "aliases": [
+      "خربوت",
+      "هاربوت",
+      "Kharpout",
+      "Harput"
+    ],
+    "kind": "بلدة تاريخيّة",
+    "description": "يرد اسم خربوط موطنًا لشوشان في قيد استقبالها بحلب، مع رواية عن الإقامة في دير الزور في سياق التهجير.",
+    "precision": "تعيين البلدة كما سمّاها القيد. تبقى تفاصيل المساكن والطريق بحاجة إلى شواهد.",
+    "area": "regional",
+    "lat": null,
+    "lon": null,
+    "reference": null,
+    "sources": [
+      "nerhs-chouchan-aleppo-intake-register-1927"
+    ],
+    "articles": [
+      "deir-chouchan-kharpout-aleppo-intake-june1927"
+    ],
+    "questions": [
+      "deir-chouchan-1927-register-original"
+    ]
+  },
+  {
+    "id": "deir-serai-in-blunt-1878",
+    "name": "سراي الدير في يوميّات سنة ١٨٧٨",
+    "aliases": [
+      "السراي في رحلة بلنت",
+      "Serai at Deyr"
+    ],
+    "kind": "مبنى إداريّ في رواية رحليّة",
+    "description": "تصف بلنت استقبال الركب في السراي في كانون الثاني وتذكره في وصف أبنية البلدة.",
+    "precision": "تعيين على مستوى وصف البلدة. يُطلب سجلّ أبنية لتعيين موضع السراي بدقّة.",
+    "area": "city",
+    "lat": null,
+    "lon": null,
+    "reference": null,
+    "sources": [
+      "anne-blunt-approach-deyr-january-1878",
+      "anne-blunt-deyr-residents-serai-1878"
+    ],
+    "articles": [
+      "deir-anne-blunt-approach-and-serai-jan1878",
+      "deir-anne-blunt-serai-visitors-and-christian-count-1878"
+    ],
+    "questions": [
+      "deir-blunt-serai-location-1878"
+    ]
   }
 ]

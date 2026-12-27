@@ -1241,5 +1241,84 @@
         "place": "sukhna-road-town"
       }
     ]
+  },
+  {
+    "id": "family-mariam-1878-sarai-letter-name",
+    "name": "مريم في يوميّة بلنت",
+    "variants": [
+      "مريم",
+      "Mariam"
+    ],
+    "lookupForms": [
+      "رسالة الدير",
+      "اسم في يوميّة ١٨٧٨"
+    ],
+    "entryType": "recordedName",
+    "articles": [
+      "deir-anne-blunt-mariam-letter-and-return-march1878"
+    ],
+    "evidence": [
+      {
+        "kind": "record",
+        "source": "anne-blunt-deyr-sarai-letter-march-1878",
+        "info": "وردت مريم زوجة الطاهي في خبر ترك رسالة للقنصل.",
+        "place": "deir"
+      }
+    ],
+    "see": []
+  },
+  {
+    "id": "family-chouchan-yeghia-1927-record",
+    "name": "شوشان بنت يِغيا في قيد ١٩٢٧",
+    "variants": [
+      "شوشان",
+      "Chouchan",
+      "يِغيا",
+      "Yeghia"
+    ],
+    "lookupForms": [
+      "خربوط",
+      "سجلّ حلب ١٣٠١"
+    ],
+    "entryType": "recordedName",
+    "articles": [
+      "deir-chouchan-kharpout-aleppo-intake-june1927"
+    ],
+    "evidence": [
+      {
+        "kind": "record",
+        "source": "nerhs-chouchan-aleppo-intake-register-1927",
+        "info": "تعرّف بطاقة السجلّ شوشان بأبيها يِغيا وتذكر موطنها خربوط وإقامتها في الدير.",
+        "place": "aleppo-city"
+      }
+    ],
+    "see": []
+  },
+  {
+    "id": "family-haykian-and-satenik-rescue-record",
+    "name": "هاكيان في قيد غريغور وساتينيك",
+    "variants": [
+      "غريغور هاكيان",
+      "Grigor Haykian",
+      "ساتينيك",
+      "Satenik"
+    ],
+    "lookupForms": [
+      "كارين يبّه",
+      "وكلاء الإغاثة سنة ١٩٢٤"
+    ],
+    "entryType": "recordedName",
+    "articles": [
+      "deir-jeppe-rescue-agents-haykian-satenik-1924"
+    ],
+    "evidence": [
+      {
+        "kind": "record",
+        "source": "abrahamyan-rescue-agents-deir-1924",
+        "info": "تذكر الأطروحة ساتينيك زوجةً لغريغور هاكيان في وصف العمل الإغاثيّ في الدير.",
+        "place": "deir"
+      }
+    ],
+    "see": []
   }
 ]

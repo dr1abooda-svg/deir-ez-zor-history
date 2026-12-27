@@ -1214,5 +1214,95 @@
     },
     "synthesis": "المحور مشترك، ولكلّ قيد مواضعُه والعملُ الذي يؤرّخه.",
     "followup": "deir-raqqa-culvert-maintenance-follow-up"
+  },
+  {
+    "id": "deir-1960-two-province-totals",
+    "title": "صورتا عدد دير الزور في تعداد ١٩٦٠",
+    "question": "أين يقع اختلاف عدد المحافظة في جدولَي المصدر؟",
+    "left": {
+      "source": "princeton-syria-plan-table28-population-sept1960",
+      "finding": "يعرض جدول الخطة ٢٤٩ ألفًا في مجموع سطر دير الزور."
+    },
+    "right": {
+      "source": "ibrd-syria-water-survey-province-populations-1977",
+      "finding": "يورد ملحق الدراسة المائيّة ٢٢١ ألفًا اعتمادًا على المجموعة الإحصائيّة لسنة ١٩٧٦."
+    },
+    "synthesis": "تفيد مقابلة طبعات التعداد وحدود المحافظة في تعيين موضع اختلاف الرقمين.",
+    "followup": "deir-1960-249-221-original-series"
+  },
+  {
+    "id": "deir-1970-city-and-province-urban-comparison",
+    "title": "مدينة دير الزور وحضر المحافظة في تعداد ١٩٧٠",
+    "question": "ما النطاق الجغرافيّ وراء كل عدد؟",
+    "left": {
+      "source": "ibrd-syria-city-series-deir-1960-2000",
+      "finding": "يضع جدول المدن الكبرى مدينة دير الزور عند ٦٦ ألفًا."
+    },
+    "right": {
+      "source": "ibrd-syria-table12-1970-deir-rural-urban",
+      "finding": "يضع جدول الحضر والريف مجموع التجمعات الحضريّة في المحافظة عند ٨٩ ألفًا."
+    },
+    "synthesis": "يعود كلّ رقم إلى وحدة عدّ مختلفة داخل تعداد السنة نفسها.",
+    "followup": "deir-1970-urban-threshold-register"
+  },
+  {
+    "id": "deir-travel-households-and-confessional-estimate",
+    "title": "بيوت تشِسني ووفد بلنت",
+    "question": "ما الذي عدّه كلّ رحّالة في وصف الدير؟",
+    "left": {
+      "source": "chesney-deir-houses-and-river-channel-1850",
+      "finding": "يقدّر نحو ألف بيت ضمن وصف البلدة والمجرى."
+    },
+    "right": {
+      "source": "anne-blunt-deyr-residents-serai-1878",
+      "finding": "تقدّر نحو مئة مسيحيّ في سياق وصف استقبال أحد الوفود."
+    },
+    "synthesis": "يختلف المعدود والسياق بين الروايتين، ويحتاج وصف سكان البلدة إلى شاهد يبيّن نطاق العدّ.",
+    "followup": "deir-chesney-houses-count-register"
+  },
+  {
+    "id": "deir-aleppo-displacement-count-vs-intake-register",
+    "title": "حصائل إغاثة حلب والقيد الفرديّ لشوشان",
+    "question": "كيف يظهر الدير في وصف الحركة العامة وفي سجلّ استقبال شخص؟",
+    "left": {
+      "source": "abrahamyan-deir-aleppo-displaced-movements-1918-1919",
+      "finding": "تذكر القراءة الدير ضمن عدة مواضع قدوم إلى حلب في ختام الحرب."
+    },
+    "right": {
+      "source": "nerhs-chouchan-aleppo-intake-register-1927",
+      "finding": "يعيّن سجلّ الاستقبال سنة القبول وموطن شوشان ويصف الإقامة في الدير."
+    },
+    "synthesis": "يُحفظ القيد الفرديّ بمساره وتواريخه، وتحتاج حصة الدير من الأرقام المجمعة إلى كشف منشأ.",
+    "followup": "deir-chouchan-1927-register-original"
+  },
+  {
+    "id": "deir-raqqa-2017-and-2026-movement-units",
+    "title": "أشخاص في رصد ٢٠١٧ وعائلات في خبر ٢٠٢٦",
+    "question": "ما وحدة سجلّ الحركة في كل وثيقة؟",
+    "left": {
+      "source": "ocha-raqqa-deir-two-direction-displacement-june2017",
+      "finding": "يرصد التقرير أشخاصًا ضمن مسارات نزوح وينبّه إلى احتمال تكرار الحركة."
+    },
+    "right": {
+      "source": "sana-raqqa-convoys-250-families-11nov2026",
+      "finding": "يحصي الخبر عائلات ضمن دفعتين ويذكر عدة وجهات في الثانية."
+    },
+    "synthesis": "تُقرأ كل سلسلة بوحدتها وفترتها ووجهاتها قبل أي مقارنة عدديّة.",
+    "followup": "deir-raqqa-2026-convoys-by-destination"
+  },
+  {
+    "id": "deir-intended-destinations-vs-programme-reach",
+    "title": "مقاصد العودة وحصيلة خدمات الحماية",
+    "question": "ما الحدّ الجغرافيّ أو البرنامجيّ الذي يعرّف العدد؟",
+    "left": {
+      "source": "unhcr-syria-intended-return-map-03april2025",
+      "finding": "تضع الخريطة رقمًا تقديريًّا لمن سمّوا محافظة دير الزور مقصدًا."
+    },
+    "right": {
+      "source": "unicef-deir-child-protection-may2018",
+      "finding": "يذكر الخبر من وصلتهم خدمات الحماية في المدينة والريف خلال آذار ونيسان ٢٠١٨."
+    },
+    "synthesis": "يُقرأ رقم كلّ وثيقة مع فئتها المشمولة، سواء أكانت مقصدًا أو خدمة وصلت إلى مستفيدين.",
+    "followup": "deir-2025-arrival-intention-and-settlement"
   }
 ]

@@ -1417,5 +1417,56 @@
       "sana-deir-transport-directorate-reopening-july2026",
       "sana-transport-offices-national-transactions-2026"
     ]
+  },
+  {
+    "id": "deir-jeppe-rescue-station",
+    "title": "بعثة كارين يبّه ووكلاؤها في الدير",
+    "type": "بعثة إغاثيّة تاريخيّة",
+    "summary": "تتبع بطاقتها وكلاء الدير وتنظيم الإغاثة كما عرضته أطروحة أبراهاميان.",
+    "places": [
+      "deir",
+      "aleppo-city",
+      "hasakeh-city"
+    ],
+    "articles": [
+      "deir-jeppe-rescue-agents-haykian-satenik-1924",
+      "deir-chouchan-kharpout-aleppo-intake-june1927"
+    ],
+    "people": [
+      "grigor-haykian-rescue-deir",
+      "satenik-haykian-rescue-deir"
+    ],
+    "events": [
+      "chouchan-aleppo-register-june1927-event"
+    ],
+    "docs": [
+      "abrahamyan-rescue-agents-deir-1924",
+      "nerhs-chouchan-aleppo-intake-register-1927"
+    ]
+  },
+  {
+    "id": "deir-unicef-education-protection-programmes",
+    "title": "اليونيسف وبرامج التعليم والحماية في دير الزور",
+    "type": "جهة أمميّة عاملة في التعليم والحماية",
+    "summary": "تربط البطاقة خبر الحماية والإيواء سنة ٢٠١٨ برواية الدعم للطلاب في رحلة امتحان سنة ٢٠٢٠.",
+    "places": [
+      "deir",
+      "raqqa",
+      "qusoor",
+      "joura"
+    ],
+    "articles": [
+      "deir-collective-shelter-child-support-may2018",
+      "deir-raqqa-student-national-exams-2020"
+    ],
+    "people": [],
+    "events": [
+      "deir-unicef-may2018-programme-story-event",
+      "deir-student-exam-june2020-event"
+    ],
+    "docs": [
+      "unicef-deir-child-protection-may2018",
+      "unicef-raqqa-deir-grade9-exam-sept2020"
+    ]
   }
 ]

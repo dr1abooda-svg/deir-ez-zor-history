@@ -828,5 +828,65 @@
     "path": "article-deir-egypt-air-traffic-rights-december-2026.html",
     "keywords": "الطيران مذكرة تفاهم القاهرة اتفاق ترخيص رحلات",
     "category": "ألفاظ الطرق والمواصلات"
+  },
+  {
+    "id": "deir-census-urban-threshold",
+    "term": "عتبة الحضر",
+    "display": "عتبة الحضر",
+    "definition": "حدّ لعدد سكان التجمّع تُستخدم قيمته لفرز التجمّعات في جدول محدّد.",
+    "example": "تجعل حاشية الجدول الأوليّ لسنة ١٩٧٠ الألف نسمة حدًّا لتجمّعات الحضر.",
+    "path": "article-deir-1970-preliminary-census-settlement-size.html",
+    "keywords": "حضر ريف تعداد حدّ سكان تجمع",
+    "category": "ألفاظ السكان والرحلات"
+  },
+  {
+    "id": "deir-interprovincial-net-migration",
+    "term": "صافي الهجرة الداخليّة",
+    "display": "صافي الهجرة الداخليّة",
+    "definition": "الفرق بين من انتقلوا إلى وحدة إداريّة ومن غادروها وفق تعريف الإقامة والفترة في المصدر.",
+    "example": "وردت لدير الزور قيمة سالبة في حساب انتقال الإقامة بين المحافظات من ١٩٦٠ إلى ١٩٧٠.",
+    "path": "article-deir-net-interprovincial-migration-1960-1970.html",
+    "keywords": "وافد مغادر صافي هجرة أساس المحافظة",
+    "category": "ألفاظ السكان والرحلات"
+  },
+  {
+    "id": "deir-census-population-projection",
+    "term": "الإسقاط السكانيّ",
+    "display": "الإسقاط السكانيّ",
+    "definition": "نتيجة حساب مستقبليّ يقوم على عدد أساس ومعدّل أو فروض محدّدة للنموّ.",
+    "example": "ورد إسقاط للمدينة لسنة ٢٠٠٠ في دراسة تخطيطيّة أُعدّت في زمن سابق.",
+    "path": "article-deir-core-city-1960-1970-and-1975-estimate.html",
+    "keywords": "تقدير إسقاط سكان تعداد أساس",
+    "category": "ألفاظ السكان والرحلات"
+  },
+  {
+    "id": "deir-intended-location-of-return",
+    "term": "مقصد العودة",
+    "display": "مقصد العودة",
+    "definition": "الجهة التي يصرّح الشخص بأنه ينوي التوجّه إليها بحسب استمارة أو رصد للحركة.",
+    "example": "تعرض خريطة المفوضية مقاصد على مستوى المحافظات حتى ٣ نيسان ٢٠٢٥.",
+    "path": "article-deir-unhcr-intended-destinations-april2025.html",
+    "keywords": "عودة وجهة نيّة إقامة متابعة",
+    "category": "ألفاظ السكان والرحلات"
+  },
+  {
+    "id": "deir-family-movements-counting-unit",
+    "term": "وحدة العائلة في سجلّ الحركة",
+    "display": "وحدة العائلة في سجلّ الحركة",
+    "definition": "وحدة عدّ تجعل كلّ عائلة قيدًا في الحصيلة، ويحدد المصدر طريقة تمييز العائلات.",
+    "example": "يتحدث خبر تشرين الثاني ٢٠٢٦ عن مجموع للعائلات في كل دفعة.",
+    "path": "article-deir-raqqa-camp-convoys-november-2026.html",
+    "keywords": "أسر عائلات شخص أفراد أفواج حركة",
+    "category": "ألفاظ السكان والرحلات"
+  },
+  {
+    "id": "deir-collective-shelter-annotation",
+    "term": "مركز إيواء جماعيّ",
+    "display": "مركز إيواء جماعيّ",
+    "definition": "مبنى أو مرفق تُؤوى فيه أسر أو أفراد معًا خلال النزوح أو التعافي.",
+    "example": "ظهر أحد مراكز الإيواء في خبر عن برامج حماية الأطفال في الدير.",
+    "path": "article-deir-collective-shelter-child-support-may2018.html",
+    "keywords": "مأوى إيواء لاجئون حماية خدمات",
+    "category": "ألفاظ السكان والرحلات"
   }
 ]

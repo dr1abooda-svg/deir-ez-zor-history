@@ -433,6 +433,28 @@
       "article": "damascus-deir-relief-airmail-cover-sept-1926",
       "place": "deir",
       "period": "modern"
+    },
+    {
+      "id": "deir-unhcr-april2025-intended-return-map-memory",
+      "title": "خريطة المقاصد المبلّغ عنها في نيسان ٢٠٢٥",
+      "date": "٣ نيسان ٢٠٢٥",
+      "source": "unhcr-syria-intended-return-map-03april2025",
+      "kind": "خريطة",
+      "note": "دائرة دير الزور وتاريخ النسخة ظاهران في رابط المفوضية. تُقرأ الأعداد مع عنوان المقاصد وملاحظات الخريطة.",
+      "article": "deir-unhcr-intended-destinations-april2025",
+      "place": "deir",
+      "period": "recent"
+    },
+    {
+      "id": "deir-raqqa-nov2026-convoy-photo-memory",
+      "title": "بطاقة خبر مصوّر عن دفعة سهلة البنات",
+      "date": "١٠ تشرين الثاني ٢٠٢٦",
+      "source": "sana-sahlet-albanat-deir-370-families-10nov2026",
+      "kind": "صورة فوتوغرافية",
+      "note": "تحفظ بطاقة الخبر يوم الانطلاق والوجهة التي أعلنها عنوان المصدر.",
+      "article": "deir-raqqa-camp-convoys-november-2026",
+      "place": "raqqa",
+      "period": "recent"
     }
   ],
   "testimonies": [
@@ -590,6 +612,66 @@
       "article": "deir-archer-winter-drive-euphrates-1921",
       "place": "deir",
       "period": "modern"
+    },
+    {
+      "id": "deir-batra-testimony306-memory",
+      "title": "باترا وذاكرة وصول المهجّرين قرب المعبر",
+      "published": "مجموعة سفازليان المنشورة سنة ٢٠١١، شهادة ٣٠٦",
+      "recalled": "سنة ١٩١٥",
+      "source": "agmi-batra-deir-1915-testimony-306",
+      "access": "تُقرأ الشهادة في صفحة المعهد مع الإحالة إلى المجموعة.",
+      "summary": "تذكر باترا ما رأته قرب المعبر في طفولتها. وتبقى خريطة الموضع وتاريخ التسجيل بحاجة إلى مقابلتهما بالأصل.",
+      "article": "deir-batra-remembered-arrivals-testimony-306",
+      "place": "deir",
+      "period": "ottoman"
+    },
+    {
+      "id": "deir-odian-jamanak-memory",
+      "title": "يرفانت أوديان وذاكرة التهجير إلى الدير",
+      "published": "حلقات «زماناك» سنة ١٩١٩ وفق مقدّمة الطبعة الفرنسية",
+      "recalled": "رحلة التهجير في الحرب العالميّة الأولى",
+      "source": "parentheses-odian-jamanak-bibliographic-note-1919",
+      "access": "تُقرأ فهرسة النشر في مقدّمة الطبعة الفرنسيّة.",
+      "summary": "يُؤرَّخ نشر الحلقات عقب العودة ويُطلب ضبط موضع كل مقطع من أعداد الصحيفة.",
+      "article": "deir-odian-deportation-memory-jamanak-1919",
+      "place": "deir",
+      "period": "modern"
+    },
+    {
+      "id": "deir-blunt-january1878-travel-memory",
+      "title": "اقتراب ركب بلنت من مدينة الدير",
+      "published": "طبعة الرحلة سنة ١٨٧٩",
+      "recalled": "١٨ كانون الثاني ١٨٧٨",
+      "source": "anne-blunt-approach-deyr-january-1878",
+      "access": "تُقرأ صفحات اليوميّة في النسخة المصوّرة.",
+      "summary": "تجمع اليوميّة البرد وأول رؤية للمئذنة واستقبال السراي ضمن قيد يوم واحد.",
+      "article": "deir-anne-blunt-approach-and-serai-jan1878",
+      "place": "deir",
+      "period": "ottoman"
+    },
+    {
+      "id": "deir-tantawi-1939-journey-memory",
+      "title": "ذكرى الرحلة إلى الدير في كتاب «بغداد»",
+      "published": "المقال مؤرّخ في ١٩٣٩ بحسب مقدّمته",
+      "recalled": "مسير دمشق إلى دير الزور",
+      "source": "tantawi-baghdad-damascus-to-deir-coach-1939",
+      "access": "يظهر المقال في صورة الكتاب لدى المجموعات العربيّة على الإنترنت.",
+      "summary": "تصف بدايته انتظار ركّاب السيّارة والخروج من دمشق باتجاه الدير.",
+      "article": "deir-tantawi-passenger-coach-and-winter-departure-1939",
+      "place": "deir",
+      "period": "modern"
+    },
+    {
+      "id": "deir-raqqa-2020-exam-trip-memory",
+      "title": "رحلة طالب إلى امتحانه في دير الزور",
+      "published": "١٣ أيلول ٢٠٢٠",
+      "recalled": "حزيران ٢٠٢٠",
+      "source": "unicef-raqqa-deir-grade9-exam-sept2020",
+      "access": "تُقرأ قصة الرحلة في موقع اليونيسف.",
+      "summary": "يروي الخبر عودة طالب إلى التعلّم ورحلته من الرقة إلى دير الزور لأداء امتحان الصف التاسع.",
+      "article": "deir-raqqa-student-national-exams-2020",
+      "place": "deir",
+      "period": "recent"
     }
   ],
   "pairs": [
@@ -880,6 +962,24 @@
         }
       ],
       "conclusion": "يظهر اختلاف اتجاه الظرف وغرض الطبعة وتاريخ الاستعمال من بطاقة كلّ قطعة."
+    },
+    {
+      "id": "deir-blunt-two-1878-arrivals-memory",
+      "title": "لقاء السراي وانتظار البريد في يوميّات بلنت",
+      "type": "شهادتان",
+      "items": [
+        {
+          "source": "anne-blunt-approach-deyr-january-1878",
+          "article": "deir-anne-blunt-approach-and-serai-jan1878",
+          "detail": "وصول كانون الثاني ولقاء المضيف عند أوّل البلدة."
+        },
+        {
+          "source": "anne-blunt-deyr-sarai-letter-march-1878",
+          "article": "deir-anne-blunt-mariam-letter-and-return-march1878",
+          "detail": "مغادرة آذار بعد انتظار خبر من حلب."
+        }
+      ],
+      "conclusion": "تحفظ اليوميّتان الدير في موضعين مختلفين من خطّ سير الرحلة."
     }
   ]
 }
