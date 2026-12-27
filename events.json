@@ -2649,5 +2649,238 @@
     "topic": "المعابر والبريد والطرق",
     "period": "recent",
     "axis": "recent"
+  },
+  {
+    "id": "deir-robini-bridge-photograph-march1922-event",
+    "title": "تصوير جسر القوارب في الدير بحسب قيد روبيني",
+    "date": "٢٠ آذار ١٩٢٢",
+    "iso": "1922-03-20",
+    "sort": 1922.213698630137,
+    "precision": "day",
+    "source": "fr-diplomatic-robini-deir-boat-bridge-march1922",
+    "article": "deir-robini-boat-bridge-photo-1922",
+    "places": [
+      "deir",
+      "boat-bridge-deir-1922"
+    ],
+    "where": "دير الزور",
+    "description": "هذا تاريخ الالتقاط كما في بطاقة مجموعة غورو.",
+    "topic": "المعابر والبريد والطرق",
+    "period": "modern",
+    "axis": "geography"
+  },
+  {
+    "id": "deir-rakka-airmail-cover-july1925-event",
+    "title": "تأريخ ظرف البريد الجوّي من الدير إلى الرقة",
+    "date": "٢ تمّوز ١٩٢٥",
+    "iso": "1925-07-02",
+    "sort": 1925.4986301369863,
+    "precision": "day",
+    "source": "kugel-deir-rakka-green-avion-cover-july-1925",
+    "article": "deir-rakka-green-airmail-cover-july-1925",
+    "places": [
+      "deir",
+      "raqqa"
+    ],
+    "where": "دير الزور والرقة",
+    "description": "تاريخ البطاقة المرافقة للظرف ذي الطبعات الخضراء.",
+    "topic": "المعابر والبريد والطرق",
+    "period": "modern",
+    "axis": "heritage"
+  },
+  {
+    "id": "damascus-deir-post-relief-cover-sept1926-event",
+    "title": "ظرف من دمشق إلى الدير يحمل طبعات الإعانة",
+    "date": "٧ أيلول ١٩٢٦",
+    "iso": "1926-09-07",
+    "sort": 1926.682191780822,
+    "precision": "day",
+    "source": "kugel-damascus-deir-relief-airmail-september-1926",
+    "article": "damascus-deir-relief-airmail-cover-sept-1926",
+    "places": [
+      "damascus-city",
+      "deir"
+    ],
+    "where": "دمشق والدير",
+    "description": "تاريخ الاستعمال في بطاقة المعرض.",
+    "topic": "المعابر والبريد والطرق",
+    "period": "modern",
+    "axis": "heritage"
+  },
+  {
+    "id": "deir-jana-al-shaab-journey-1928-event",
+    "title": "نشر حلقة رحلة توفيق جنا إلى العراق بحسب إحالة «الشعب»",
+    "date": "١١ كانون الأوّل ١٩٢٨",
+    "iso": "1928-12-11",
+    "sort": 1928.9426229508197,
+    "precision": "day",
+    "source": "jaquier-sukhna-and-jana-road-travel-2024",
+    "article": "deir-abu-kamal-shared-car-tawfiq-jana-1928",
+    "places": [
+      "deir",
+      "abu-kamal",
+      "anah-town",
+      "ramadi-city",
+      "baghdad-city"
+    ],
+    "where": "طريق دير الزور وبغداد",
+    "description": "تاريخ النشر كما في الإحالة الأكاديميّة، والمنازل من نصّ الرحلة المنقول.",
+    "topic": "المعابر والبريد والطرق",
+    "period": "modern",
+    "axis": "economy"
+  },
+  {
+    "id": "deir-sixth-rail-directorate-1983-event",
+    "title": "تسمية دير الزور مركزًا للمديريّة السادسة لاستثمار السكك",
+    "date": "١٣ تشرين الأوّل ١٩٨٣",
+    "iso": "1983-10-13",
+    "sort": 1983.7808219178082,
+    "precision": "day",
+    "source": "syrmh-syrian-rail-directorates-decision-788-1983",
+    "article": "deir-rail-sixth-directorate-decision-788-1983",
+    "places": [
+      "deir",
+      "raqqa",
+      "abu-kamal"
+    ],
+    "where": "دير الزور",
+    "description": "قيد اختصاص من القرار ٧٨٨.",
+    "topic": "المعابر والبريد والطرق",
+    "period": "modern",
+    "axis": "institutions"
+  },
+  {
+    "id": "deir-rail-passengers-memo-2008-event",
+    "title": "مذكّرة نقابة السكك عن وصول المسافرين إلى القطار",
+    "date": "٦ آب ٢٠٠٨",
+    "iso": "2008-08-06",
+    "sort": 2008.5956284153006,
+    "precision": "day",
+    "source": "kassioun-deir-passenger-freight-station-memo-2008",
+    "article": "deir-passengers-freight-station-and-union-memo-2008",
+    "places": [
+      "deir"
+    ],
+    "where": "دير الزور",
+    "description": "رقم المذكّرة ٨٤/ص في تقرير قاسيون.",
+    "topic": "المعابر والبريد والطرق",
+    "period": "recent",
+    "axis": "institutions"
+  },
+  {
+    "id": "deir-tabiya-rail-status-march2010-event",
+    "title": "ذكر تشغيل مقطع سكة الطابية في تصريح مدير المشروع",
+    "date": "١٠ آذار ٢٠١٠",
+    "iso": "2010-03-10",
+    "sort": 2010.186301369863,
+    "precision": "day",
+    "source": "syrianmasah-deir-boukamal-rail-work-march2010",
+    "article": "deir-tabiya-rail-section-and-bukamal-work-2010",
+    "places": [
+      "deir",
+      "tabiya-rail-station",
+      "abu-kamal"
+    ],
+    "where": "الدير والطابية",
+    "description": "يؤرّخ الخبر التصريح، ويتحدّث عن استثمار المحطّة في ذلك الوقت.",
+    "topic": "المعابر والبريد والطرق",
+    "period": "recent",
+    "axis": "economy"
+  },
+  {
+    "id": "deir-transport-directorate-return-july2026-event",
+    "title": "افتتاح مديريّة النقل بعد إعادة تأهيلها",
+    "date": "١٤ تمّوز ٢٠٢٦",
+    "iso": "2026-07-14",
+    "sort": 2026.531506849315,
+    "precision": "day",
+    "source": "sana-deir-transport-directorate-reopening-july2026",
+    "article": "deir-transport-directorate-civil-reopening-july-2026",
+    "places": [
+      "deir"
+    ],
+    "where": "دير الزور",
+    "description": "يثبت الخبر عودة الدوائر الخدميّة ويصف تنظيم الصالة.",
+    "topic": "المعابر والبريد والطرق",
+    "period": "recent",
+    "axis": "institutions"
+  },
+  {
+    "id": "deir-airport-readiness-july2026-event",
+    "title": "إعلان إنجاز مراحل تأهيل المطار الرئيسيّة",
+    "date": "١٥ تمّوز ٢٠٢٦",
+    "iso": "2026-07-15",
+    "sort": 2026.5342465753424,
+    "precision": "day",
+    "source": "sana-deir-airport-readiness-july2026",
+    "article": "deir-airport-civil-rehabilitation-2025-2026",
+    "places": [
+      "deir",
+      "deir-international-civil-airport"
+    ],
+    "where": "مطار دير الزور",
+    "description": "قيد جاهزيّة يسبق فتح المطار أمام رحلات الركّاب.",
+    "topic": "المعابر والبريد والطرق",
+    "period": "recent",
+    "axis": "institutions"
+  },
+  {
+    "id": "deir-airport-civil-flights-august2026-event",
+    "title": "استقبال رحلتَي دمشق والكويت عند استئناف الطيران المدنيّ",
+    "date": "٥ آب ٢٠٢٦",
+    "iso": "2026-08-05",
+    "sort": 2026.5917808219178,
+    "precision": "day",
+    "source": "sana-deir-airport-first-reopened-flights-aug2026",
+    "article": "deir-airport-civil-reopening-damascus-kuwait-2026",
+    "places": [
+      "deir",
+      "deir-international-civil-airport",
+      "damascus-city"
+    ],
+    "where": "مطار دير الزور",
+    "description": "ينسب التقرير الرحلتين إلى الخطوط الجويّة السوريّة.",
+    "topic": "المعابر والبريد والطرق",
+    "period": "recent",
+    "axis": "institutions"
+  },
+  {
+    "id": "deir-airport-jazeera-kuwait-august2026-event",
+    "title": "تسيير أوّل رحلة للجزيرة إلى الدير في دورة العودة",
+    "date": "٨ آب ٢٠٢٦",
+    "iso": "2026-08-08",
+    "sort": 2026.6,
+    "precision": "day",
+    "source": "jazeera-deir-kuwait-first-company-flight-aug2026",
+    "article": "deir-kuwait-jazeera-announcement-2009-return-2026",
+    "places": [
+      "deir",
+      "deir-international-civil-airport"
+    ],
+    "where": "الكويت ومطار دير الزور",
+    "description": "قيد مستقلّ لناقل مختلف عن رحلة ٥ آب.",
+    "topic": "المعابر والبريد والطرق",
+    "period": "recent",
+    "axis": "institutions"
+  },
+  {
+    "id": "deir-khneifis-crossing-returns-nov2026-event",
+    "title": "عودة الحركة على طريق الرقة والدير عند خنيفيس",
+    "date": "٣ تشرين الثاني ٢٠٢٦",
+    "iso": "2026-11-03",
+    "sort": 2026.8383561643836,
+    "precision": "day",
+    "source": "furat-khneifis-culvert-raqqa-deir-nov2026",
+    "article": "deir-raqqa-culvert-inspection-and-khneifis-2026",
+    "places": [
+      "deir",
+      "raqqa",
+      "maadan-town"
+    ],
+    "where": "معدان، على الطريق بين الرقّة والدير",
+    "description": "يأتي الإعلان بعد إنشاء العبّارة وتجهيز الممرّ المجاور.",
+    "topic": "المعابر والبريد والطرق",
+    "period": "recent",
+    "axis": "geography"
   }
 ]

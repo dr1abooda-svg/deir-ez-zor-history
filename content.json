@@ -1,5 +1,5 @@
 {
-  "version": "22.0.0",
+  "version": "23.0.0",
   "periods": [
     {
       "id": "ancient",
@@ -6021,6 +6021,437 @@
       "locator": "تاريخ الافتتاح وتصريح مدير مؤسّسة نقل الركاب بشأن الاتصال المباشر",
       "url": "https://sana.sy/locals/2266217/",
       "note": "يؤرّخ الخبر عودة محطة الركاب ويذكر دمشق وبعض المحافظات ضمن السفر المباشر دون تعدادها."
+    },
+    {
+      "id": "levant-syria-liban-postal-offices-1925",
+      "title": "مكاتب البريد وحمل الرسائل في دليل «سورية ولبنان» سنة ١٩٢٥",
+      "by": "اللجنة الفرنسيّة السوريّة لمعرض الفنون الزخرفيّة، برعاية المفوّضيّة العليا",
+      "year": "١٩٢٥",
+      "type": "دليل إداريّ معاصر مصوّر",
+      "locator": "ص ٧٤، بند البريد والبرق، جدول المكاتب وفقرة وسائل النقل",
+      "url": "https://tpsalomonreinach.mom.fr/files/original/24be6f724219d6937c5bf5e195a26e1b4b79ae28.pdf#page=46",
+      "note": "يضع الدير في عمود حلب، ويورد الشاحنة الصغيرة والبغال والبريد الجوّي للرسائل في فقرة المسارين.",
+      "workTitle": "Syrie et Liban. Renseignements divers"
+    },
+    {
+      "id": "parenti-aleppo-deir-airmail-line-1922",
+      "title": "ذكر خطّ حلب–دير الزور في دراسة وصل البريد الجوّي",
+      "by": "جان برنار بارنتي، ترجمة إ. إ. فريكس وس. ي. لوفت",
+      "year": "كانون الثاني ١٩٩٩؛ الأصل الفرنسيّ ١٩٩٧",
+      "type": "دراسة في تاريخ البريد",
+      "locator": "ص ٢٥–٢٦، العدد ٢٥٥، خاتمة فقرة تشغيل البريد الجوّي",
+      "url": "https://www.franceandcolonies.org/philatelist/255.pdf#page=34",
+      "note": "يؤرّخ الباحث خطّ الدير بسنة ١٩٢٢ في إحالة تلي شرحه المفصّل لخدمة حلب والإسكندرونة.",
+      "workTitle": "The Aerial Connection Aleppo–Alexandrette"
+    },
+    {
+      "id": "kugel-deir-rakka-green-avion-cover-july-1925",
+      "title": "ظرف الدير إلى الرقة وعليه طبعات البريد الجوّي الخضراء",
+      "by": "ألفرد ف. كوغِل، معرض تاريخ البريد في المشرق",
+      "year": "٢ تمّوز ١٩٢٥؛ عرض لاحق",
+      "type": "ظرف مصوّر وقراءة عرض",
+      "locator": "اللوح السابع، صفحة الملفّ ١٢، وجه الظرف وتعليق الإصدار",
+      "url": "https://militaryphs.org/KUGEL/exhibits/FrLev/frame07.pdf#page=12",
+      "note": "يُظهر أختام الدير والرقة وأربعة طوابع عليها طبعة «Avion» خضراء.",
+      "workTitle": "The French in the Levant 1915–1944"
+    },
+    {
+      "id": "kugel-damascus-deir-relief-airmail-september-1926",
+      "title": "ظرف دمشق إلى الدير بطوابع إعانة اللاجئين",
+      "by": "ألفرد ف. كوغِل، معرض تاريخ البريد في المشرق",
+      "year": "٧ أيلول ١٩٢٦؛ عرض لاحق",
+      "type": "ظرف مصوّر وقراءة عرض",
+      "locator": "اللوح السابع، صفحة الملفّ ١٤، وجه الظرف والختم والطبعة الحمراء",
+      "url": "https://militaryphs.org/KUGEL/exhibits/FrLev/frame07.pdf#page=14",
+      "note": "يحمل أربعة طوابع بعبارة الإعانة الحمراء ويعيّن تعليق المعرض الدير جهةً للظرف.",
+      "workTitle": "The French in the Levant 1915–1944"
+    },
+    {
+      "id": "syrmh-deir-telephone-early-history-2022",
+      "title": "رواية عن بدايات الهاتف في دير الزور",
+      "by": "التاريخ السوريّ المعاصر",
+      "year": "٢٢ تشرين الأوّل ٢٠٢٢",
+      "type": "رواية محليّة موجزة",
+      "locator": "فقرتا الحامية والمقسم النصف آليّ واتّساع الخدمة",
+      "url": "https://syrmh.com/2022/10/22/%D8%A7%D9%84%D9%87%D8%A7%D8%AA%D9%81-%D9%81%D9%8A-%D9%85%D8%AD%D8%A7%D9%81%D8%B8%D8%A9-%D8%AF%D9%8A%D8%B1-%D8%A7%D9%84%D8%B2%D9%88%D8%B1/",
+      "note": "تسوق المادّة مراحل على مستوى العقد وتذكر فئات من المستعملين دون إحالة إلى كشف محليّ."
+    },
+    {
+      "id": "syria-planning-fiveyear-telephone-lines-1960",
+      "title": "الخطوط الهاتفيّة الآليّة في خطة السنوات الخمس",
+      "by": "مجلس التخطيط الأعلى، الإقليم السوريّ",
+      "year": "١٩٦٠",
+      "type": "خطة حكوميّة مصوّرة",
+      "locator": "ص ١٦٢، جدول الخطوط الهاتفيّة الآليّة وفقرة الشبكات الريفيّة",
+      "url": "https://mc.dlib.nyu.edu/files/books/princeton_aco001999/princeton_aco001999_hi.pdf#page=174",
+      "note": "تسمّي الخطة ستّ مدن وتجمع سواها في سطر واحد، وتخصّص للشبكات الريفيّة فقرة مستقلّة.",
+      "workTitle": "خطة التنمية الاقتصاديّة والاجتماعيّة للإقليم السوريّ"
+    },
+    {
+      "id": "nawafith-fixed-line-numbering-decree26-2022",
+      "title": "تعديل خطة الترقيم الوطنيّة للهاتف الثابت في ٢٠٢٢",
+      "by": "الهيئة الناظمة للاتصالات والبريد، نسخة نوافذ",
+      "year": "٣٠ حزيران ٢٠٢٢",
+      "type": "قرار تنظيميّ ومرفقه",
+      "locator": "القرار ٢٦، المادّة الثانية من الخطة، جدول رموز المحافظات، وبنية ترقيم الشبكة الثابتة",
+      "url": "https://gov.nawafith.net/ar/decrees/2022-32-26",
+      "note": "يُقرأ رمز المحافظة في جدول الرموز مع صفّ صيغته الداخليّة في الجدول الجامع."
+    },
+    {
+      "id": "sana-deir-fixed-line-area-code-october-2025",
+      "title": "إعلان موعد تبديل النداء القطريّ لدير الزور",
+      "by": "سانا، نقلًا عن الشركة السوريّة للاتصالات",
+      "year": "٩ تشرين الأوّل ٢٠٢٥",
+      "type": "خبر رسميّ مؤرّخ",
+      "locator": "فقرتا تاريخ التبديل والرقمان القديم والجديد",
+      "url": "https://sana.sy/locals/2303456/",
+      "note": "تذكر الوكالة موعد دير الزور ضمن جدول معلن لخمس محافظات."
+    },
+    {
+      "id": "syriatv-area-code-transition-completion-november-2025",
+      "title": "إعلان إتمام مرحلة تبديل النداءات القطريّة في خمس محافظات",
+      "by": "تلفزيون سوريا، نقلًا عن الشركة السوريّة للاتصالات",
+      "year": "٣٠ تشرين الثاني ٢٠٢٥",
+      "type": "خبر متابعة مؤرّخ",
+      "locator": "فقرتا إتمام المرحلة والرموز التي شملها التبديل",
+      "url": "https://www.syria.tv/%D8%A7%D9%84%D8%B3%D9%88%D8%B1%D9%8A%D8%A9-%D9%84%D9%84%D8%A7%D8%AA%D8%B5%D8%A7%D9%84%D8%A7%D8%AA-%D8%AA%D9%86%D9%87%D9%8A-%D8%AA%D8%B9%D8%AF%D9%8A%D9%84-%D8%A7%D9%84%D9%86%D8%AF%D8%A7%D8%A1%D8%A7%D8%AA-%D8%A7%D9%84%D9%82%D8%B7%D8%B1%D9%8A%D8%A9-%D9%81%D9%8A-%D8%AE%D9%85%D8%B3-%D9%85%D8%AD%D8%A7%D9%81%D8%B8%D8%A7%D8%AA",
+      "note": "ينسب الموقع إعلان الإتمام إلى الجهة التي أعلنت جدول التبديل."
+    },
+    {
+      "id": "kurd-ali-khitat-sham-volume5-road-1927",
+      "title": "الطريق الطوليّ الخامس في الصفحتين ٢٢٧ و٢٢٨ من خطط الشام",
+      "by": "محمّد كرد علي، مطبعة الترقّي في دمشق",
+      "year": "١٩٢٧",
+      "type": "كتاب تاريخيّ مصوّر",
+      "locator": "ج ٥، ص ٢٢٧–٢٢٨، وصف الطريق الطوليّ الخامس؛ صورتا الملفّ ٢٣١ و٢٣٢",
+      "url": "https://mc.dlib.nyu.edu/files/books/columbia_aco001801/columbia_aco001801_lo.pdf#page=231",
+      "note": "قوبلت صورة الطبعة، وفيها مسافات المقاطع ومجموعها، وخبر أعمال الجسرين في الصور ودير الزور.",
+      "workTitle": "خطط الشام"
+    },
+    {
+      "id": "columbia-khitat-sham-volume5-1927-title",
+      "title": "صفحة عنوان الجزء الخامس من خطط الشام",
+      "by": "محمّد كرد علي، مكتبة جامعة كولومبيا",
+      "year": "١٩٢٧",
+      "type": "صفحة عنوان مصوّرة",
+      "locator": "صورة ٥ من ملفّ الجزء الخامس، بيانات المؤلّف والطبع",
+      "url": "https://mc.dlib.nyu.edu/files/books/columbia_aco001801/columbia_aco001801_hi.pdf#page=5",
+      "note": "تثبّت صورة العنوان نسبة الجزء وتاريخ طبعة مطبعة الترقي بدمشق.",
+      "workTitle": "خطط الشام"
+    },
+    {
+      "id": "syrmh-syrian-rail-directorates-decision-788-1983",
+      "title": "قرار تنظيم مديريّات استثمار السكك وتعيين دير الزور مركزًا للمديريّة السادسة",
+      "by": "وزير النقل السوريّ، نقل التاريخ السوريّ المعاصر",
+      "year": "١٣ تشرين الأوّل ١٩٨٣؛ تفريغ ٢٠٢٣",
+      "type": "قرار منقول عن الجريدة الرسميّة",
+      "locator": "القرار ٧٨٨، المادّة الأولى فقرات أ و و و ز، الجريدة الرسميّة ج ١ ع ٤٤ ص ٢٢٥٧",
+      "url": "https://syrmh.com/2023/02/19/%D9%82%D8%B1%D8%A7%D8%B1-%D8%A5%D8%AD%D8%AF%D8%A7%D8%AB-%D9%85%D8%AF%D9%8A%D8%B1%D9%8A%D8%A7%D8%AA-%D8%A7%D8%B3%D8%AA%D8%AB%D9%85%D8%A7%D8%B1%D9%8A%D8%A9-%D9%81%D9%8A-%D9%85%D8%A4%D8%B3%D8%B3%D8%A9/",
+      "note": "يعيّن القرار مراكز المديريات السبع وأجزاء الخطوط التابعة لكلّ منها."
+    },
+    {
+      "id": "escwa-railways-links-deir-plan-1987",
+      "title": "مشروعا البوكمال وتدمر في شبكات السكك الحديدية لغرب آسيا",
+      "by": "الإسكوا، شعبة النقل والاتصالات",
+      "year": "١٩٨٧",
+      "type": "تقرير أمميّ مصوّر",
+      "locator": "E/ESCWA/TCD/87/7، ص ٢٩ وجدول ٥٫١ ص ٥٢",
+      "url": "https://digitallibrary.un.org/record/157385/files/E_ESCWA_TCD_87_7-EN.pdf#page=35",
+      "note": "يعرض التقرير المشروعين ضمن الخطة السوريّة ثمّ يسجّلهما خطَّين جديدين في قائمة أوليّة.",
+      "workTitle": "Railway Links in Western Asia"
+    },
+    {
+      "id": "kassioun-deir-passenger-freight-station-memo-2008",
+      "title": "انتقال المسافرين إلى محطة البضائع ومذكّرة نقابة السكك",
+      "by": "قاسيون، نقلًا عن سليمان العجيل",
+      "year": "مذكّرة ٦ آب ٢٠٠٨؛ إتاحة لاحقة",
+      "type": "تقرير صحفيّ يحيل إلى وثيقة نقابيّة",
+      "locator": "فقرة المسافرين ورقم المذكّرة ٨٤/ص",
+      "url": "https://kassioun.org/syria/item/46903%3A20647",
+      "note": "يسمّي التقرير وجهات القطار ويصف وصول الركاب إلى محطة البضائع والمسافة إليها."
+    },
+    {
+      "id": "kassioun-deir-major-station-reservation-memo-2008",
+      "title": "حرم المحطّة الكبرى في مذكّرة نقابة السكك سنة ٢٠٠٨",
+      "by": "قاسيون، عن مكتب نقابة عمّال السكك الحديديّة",
+      "year": "٢٩ نيسان ٢٠٠٨؛ إتاحة لاحقة",
+      "type": "تقرير يورد مقتطفًا من مذكّرة",
+      "locator": "الكتاب ٥١/ص إلى المدير العام، والفقرات المتعلّقة بأرض المحطّة",
+      "url": "https://kassioun.org/unions-and-workers/item/45786%3A19467",
+      "note": "يسجّل كتاب النقابة المطالبة بحفظ حرم المشروع ووصل دير الزور بدمشق."
+    },
+    {
+      "id": "kassioun-deir-union-railway-conference-2009",
+      "title": "محطّتا الركاب والبضائع ومطالب مؤتمر اتحاد عمّال دير الزور",
+      "by": "قاسيون، تقرير عن مؤتمر اتّحاد العمّال",
+      "year": "٢٠٠٩ وفق تأريخ المتحدّث داخل التقرير؛ إتاحة لاحقة",
+      "type": "تقرير صحفيّ عن مؤتمر",
+      "locator": "فقرة السكك الحديديّة والمرفأ الجافّ ومطلب استخدام محطّة الركّاب",
+      "url": "https://www.kassioun.org/unions-and-workers/item/45413%3A19094",
+      "note": "يُسمّي التقرير مشروع المحطّة الكبرى، ويعيد ذكر مطلب إنزال الركّاب في محطّتهم."
+    },
+    {
+      "id": "syrianmasah-deir-boukamal-rail-work-march2010",
+      "title": "حالة مشروع سكة البوكمال وتقرير تشغيل مقطع الطابية في آذار ٢٠١٠",
+      "by": "الماسة السوريّة، عن مدير المشروع جابر الصالح",
+      "year": "١٠ آذار ٢٠١٠",
+      "type": "تصريح صحفيّ مؤرّخ",
+      "locator": "فقرتا أطوال المسار والمحطّات ونسب الإنجاز والعمل المتبقّي",
+      "url": "https://syrianmasah.net/Topic/496",
+      "note": "يبيّن التصريح ما عدّه المدير مستثمرًا في مقطع الطابية وما ظلّ في جدول الإنشاء."
+    },
+    {
+      "id": "sydialogue-rail-transport-deir-boukamal-rehab",
+      "title": "خطّ البوكمال والدير في دراسة بنية النقل بعد ٢٠٢٤",
+      "by": "مركز الحوار السوريّ",
+      "year": "٢٠٢٥",
+      "type": "دراسة حديثة مفتوحة",
+      "locator": "فقرة السكك الحديديّة والربط الإقليميّ وأعمال تأهيل قسم من سكة البوكمال",
+      "url": "https://sydialogue.org/%D8%A5%D8%B5%D9%84%D8%A7%D8%AD-%D8%A7%D9%84%D8%A8%D9%86%D9%8A%D8%A9-%D8%A7%D9%84%D8%AA%D8%AD%D8%AA%D9%8A%D8%A9-%D9%84%D9%82%D8%B7%D8%A7%D8%B9-%D8%A7%D9%84%D9%86%D9%82%D9%84-%D9%81%D9%8A-%D8%B3%D9%88/",
+      "note": "تصف الدراسة محاولات متأخّرة لإعادة تأهيل أجزاء من الوصلة وتربطها بحالة البنية المتضرّرة."
+    },
+    {
+      "id": "recouly-deir-airfield-1922",
+      "title": "وصول ريمون روكولي إلى حقل الطيران عند الدير",
+      "by": "ريمون روكولي، مجلة سكربنرز",
+      "year": "تشرين الأوّل ١٩٢٢",
+      "type": "شهادة سفر معاصرة مصوّرة",
+      "locator": "المجلّد ٧٢، العدد ٤، ص ٣٩٠ و٣٩٢ ومطلع ص ٣٩٤",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Scribner%27s_Magazine%2C_Volume_72%2C_Issue_4.pdf#page=62",
+      "note": "يصف الكاتب رحلته من حلب ثمّ نزوله قرب آخر بيوت الدير؛ يوم الرحلة غير مسمّى في موضع القراءة.",
+      "workTitle": "Across the Syrian Deserts by Airplane"
+    },
+    {
+      "id": "zaman-deir-airport-domestic-return-feb2008",
+      "title": "إعلان استئناف رحلة دمشق–دير الزور بعد صيانة المطار",
+      "by": "زمان الوصل، نقلًا عن مدير فرع الطيران",
+      "year": "٦ شباط ٢٠٠٨",
+      "type": "خبر صحفيّ مؤرّخ",
+      "locator": "إعلان اليوم المعيّن لاستئناف الطيران وفقرة أعمال الصيانة",
+      "url": "https://www.zamanalwsl.net/news/article/3363",
+      "note": "يميّز الخبر بين جاهزيّة الخدمة النهاريّة وأعمال الإضاءة الجاري استكمالها."
+    },
+    {
+      "id": "shamfm-damascus-deir-airfare-may2011",
+      "title": "تعديل أجرة السفر الداخليّ من دمشق إلى الدير",
+      "by": "شام إف إم، نقلًا عن صحيفة البعث ومؤسّسة الطيران",
+      "year": "٨ أيّار ٢٠١١",
+      "type": "خبر صحفيّ مؤرّخ",
+      "locator": "تاريخ تطبيق التعرفة وأجرة المقطع والرسوم الداخلة فيها",
+      "url": "https://www.sham.fm/article/%D8%AA%D8%AE%D9%81%D9%8A%D8%B6_%D8%B3%D8%B9%D8%B1_%D8%AA%D8%B0%D9%83%D8%B1%D8%A9_%D8%A7%D9%84%D8%B3%D9%81%D8%B1_%D8%A8%D9%8A%D9%86_%D8%AF%D9%85%D8%B4%D9%82_%D9%88%D8%AF%D9%8A%D8%B1_%D8%A7%D9%84%D8%B2%D9%88%D8%B1_1304833108",
+      "note": "تُستفاد منه تعرفة منشورة تاريخيًّا على خطّ الداخل، ويفصل قيمة المقطع عن أسعار الأطفال."
+    },
+    {
+      "id": "alanba-jazeera-deir-kuwait-launch-jan2009",
+      "title": "إعلان طيران الجزيرة خطّ الكويت–دير الزور سنة ٢٠٠٩",
+      "by": "الأنباء الكويتيّة، عن بيان طيران الجزيرة",
+      "year": "١٥ كانون الثاني ٢٠٠٩",
+      "type": "خبر ناقل لبيان شركة",
+      "locator": "بيان إطلاق الرحلات المباشرة المنتظمة وعدد الرحلات المعلن",
+      "url": "https://www.alanba.com.kw/ar/economy-news/41784/15-01-2009-",
+      "note": "يسند الخبر إعلان الجدول إلى الناقل، وهو شاهد معاصر على الإعلان."
+    },
+    {
+      "id": "jazeera-deir-kuwait-first-company-flight-aug2026",
+      "title": "بيان طيران الجزيرة عن وصول أولى رحلاتها إلى دير الزور في آب ٢٠٢٦",
+      "by": "طيران الجزيرة",
+      "year": "٨ آب ٢٠٢٦",
+      "type": "بيان الناقل الجوّي",
+      "locator": "تاريخ تسيير الرحلة الأولى في الدورة الجديدة وفقرة استقبال المسافرين",
+      "url": "https://meta.jazeeraairways.com/ar-in/media/latest-news/jazeera-airways-deir-ezzor-inaugural-flight",
+      "note": "تذكر الشركة تنفيذ الرحلة، وتخصّ خبرها بخطّها هي."
+    },
+    {
+      "id": "sana-deir-airport-visit-sept2025",
+      "title": "زيارة وفد الطيران المدنيّ إلى مطار الدير في أيلول ٢٠٢٥",
+      "by": "سانا",
+      "year": "٢٩ أيلول ٢٠٢٥",
+      "type": "خبر مؤرّخ",
+      "locator": "غاية الزيارة وموضعها في بدء مسار التأهيل",
+      "url": "https://sana.sy/locals/2295844/",
+      "note": "يصف خبر وصول الوفد الغاية من الزيارة في صيغة البدء بإعادة التأهيل."
+    },
+    {
+      "id": "sana-deir-airport-civil-rehab-june2026",
+      "title": "اجتماع استكمال تأهيل مطار دير الزور وبداية الأعمال المعلنة",
+      "by": "سانا، عن الهيئة العامّة للطيران المدنيّ",
+      "year": "٢ حزيران ٢٠٢٦",
+      "type": "خبر مؤرّخ",
+      "locator": "فقرتا المرحلة النهائيّة وتاريخ مباشرة الأعمال في شباط",
+      "url": "https://sana.sy/locals/2491365/",
+      "note": "يسترجع خبر اجتماع حزيران تاريخ بدء أعمال التأهيل في الرابع من شباط."
+    },
+    {
+      "id": "sana-deir-airport-readiness-july2026",
+      "title": "إعلان إنجاز مراحل تأهيل المطار الأساسيّة في تمّوز ٢٠٢٦",
+      "by": "سانا، عن إدارة مطار دير الزور",
+      "year": "١٥ تمّوز ٢٠٢٦",
+      "type": "إعلان إداري منقول",
+      "locator": "جاهزيّة استقبال الرحلات واستمرار الإجراءات النهائيّة",
+      "url": "https://sana.sy/locals/2528459/",
+      "note": "يَرِد الإنجاز الأساسيّ إلى جانب استمرار الإجراءات التمهيديّة للافتتاح."
+    },
+    {
+      "id": "sana-deir-airport-first-reopened-flights-aug2026",
+      "title": "استقبال رحلة دمشق ورحلة الكويت عند عودة مطار دير الزور",
+      "by": "سانا، عن الهيئة العامّة للطيران المدنيّ",
+      "year": "٥ آب ٢٠٢٦",
+      "type": "خبر تشغيل مؤرّخ",
+      "locator": "وصول الرحلة الداخليّة من دمشق والرحلة الدوليّة من الكويت في اليوم نفسه",
+      "url": "https://sana.sy/governorates/2545803/",
+      "note": "يصف الخبر رحلتَي الخطوط الجويّة السوريّة في يوم استئناف الخدمة المدنيّة."
+    },
+    {
+      "id": "gaca-dez-civil-reopening-overview",
+      "title": "مطار دير الزور في دليل الهيئة العامّة للطيران المدنيّ",
+      "by": "الهيئة العامّة للطيران المدنيّ والنقل الجوّي",
+      "year": "إتاحة كانون الأوّل ٢٠٢٦",
+      "type": "دليل مؤسّسيّ",
+      "locator": "فقرة تاريخ استئناف الحركة المدنيّة وتعداد نوعَي الرحلات",
+      "url": "https://www.gaca.gov.sy/ar/airports/dez",
+      "note": "يفيد في تثبيت شهر عودة الحركة المدنيّة وصفة الخطّين الداخليّ والدوليّ كما تعرضهما الهيئة."
+    },
+    {
+      "id": "egypt-civil-aviation-syria-mou-dec2026",
+      "title": "بيان التوقيع على مذكرة التعاون الجوّي بين مصر وسوريا",
+      "by": "وزارة الطيران المدنيّ المصريّة",
+      "year": "١٥ كانون الأوّل ٢٠٢٦",
+      "type": "بيان حكوميّ",
+      "locator": "مكان التوقيع والجهتان ونطاق إتاحة الوجهات",
+      "url": "https://www.civilaviation.gov.eg/Media/NewsDetails?NewsID=1811",
+      "note": "يثبت مراسم إبرام المذكرة ويذكر الوجهات العامة دون تفصيل بند دير الزور."
+    },
+    {
+      "id": "jamahir-air-rights-egypt-deir-dec2026",
+      "title": "دير الزور ضمن حقوق الوجهات في مذكرة النقل الجوّي مع مصر",
+      "by": "صحيفة الجماهير",
+      "year": "١٤ كانون الأوّل ٢٠٢٦",
+      "type": "تقرير مؤرّخ عن مذكرة تفاهم",
+      "locator": "بند الرحلات من المطارات المصريّة إلى دير الزور والقامشلي",
+      "url": "https://jamahir.alwehda.gov.sy/?p=161008",
+      "note": "يسمّي المدينتين في خبر تلخيص بنود المذكرة."
+    },
+    {
+      "id": "syriatv-deir-egypt-air-rights-dec2026",
+      "title": "موضع الخطوط المصريّة المسموح بها في رصد الرحلات في كانون الأوّل",
+      "by": "تلفزيون سوريا",
+      "year": "كانون الأوّل ٢٠٢٦",
+      "type": "رصد صحفيّ مؤرّخ",
+      "locator": "قيد دير الزور والقاهرة والغردقة وشرم الشيخ، وحقوق النقل",
+      "url": "https://www.syria.tv/%D9%85%D9%86-%D8%A3%D9%88%D8%B1%D9%88%D8%A8%D8%A7-%D8%A5%D9%84%D9%89-%D9%85%D8%B5%D8%B1-%D8%AE%D8%B1%D9%8A%D8%B7%D8%A9-%D8%A7%D9%84%D8%B1%D8%AD%D9%84%D8%A7%D8%AA-%D8%A7%D9%84%D8%AC%D9%88%D9%8A%D8%A9-%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9-%D9%85%D9%86-%D9%85%D8%B7%D8%A7%D8%B1%D8%A7%D8%AA-%D8%B3%D9%88%D8%B1%D9%8A%D8%A7",
+      "note": "يقيّد الرصد بند الوجهات المصريّة بحقوق النقل في تاريخ نشره، ويعرض الخطوط العاملة على حدة."
+    },
+    {
+      "id": "fr-diplomatic-robini-deir-boat-bridge-march1922",
+      "title": "قيد صورة روبيني لجسر القوارب في دير الزور",
+      "by": "روبيني، مجموعة أوراق هنري غورو، الأرشيف الدبلوماسيّ الفرنسيّ",
+      "year": "٢٠ آذار ١٩٢٢",
+      "type": "بطاقة صورة جوّيّة أرشيفيّة",
+      "locator": "A004293، الألبوم ٢٠ المكرّر الثالث، اللوح ٢٧",
+      "url": "https://basedoc.diplomatie.gouv.fr/pages/details-images/?refine.doc_ref=PHO00010641",
+      "note": "يجمع القيد الاسم الأرشيفيّ والتاريخ ورقم اللوح لِما وُصف بعبارة جسر قوارب على الفرات."
+    },
+    {
+      "id": "recouly-deir-euphrates-bridge-views-1922",
+      "title": "صور جسر الفرات في مقال رحلة روكولي",
+      "by": "ريمون روكولي، مجلة سكربنرز",
+      "year": "تشرين الأوّل ١٩٢٢",
+      "type": "مقال سفر وصور مطبوعة",
+      "locator": "مجلّد ٧٢ عدد ٤، الصورتان وتعليقاهما ص ٣٩٤",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Scribner%27s_Magazine%2C_Volume_72%2C_Issue_4.pdf#page=64",
+      "note": "تقرن الصفحة درجتَي تقريب للمشهد وتصف المعبر بوصفه الجسر القديم من غير رقم أرشيف."
+    },
+    {
+      "id": "tokyo-cinii-deir-maunsell-sheet44-1915",
+      "title": "ورقة دير الزور رقم ٤٤ في فهرس جامعة طوكيو",
+      "by": "فردريك ريتشارد مونسِل، قسم الجغرافيا في هيئة الأركان البريطانيّة؛ فهرسة CiNii",
+      "year": "آذار ١٩١٥",
+      "type": "فهرس خريطة تاريخيّة",
+      "locator": "BB12594592، GSGS 1522a، ورقة ٤٤ ومقياسها والمنظر المُلحق",
+      "url": "https://ci.nii.ac.jp/ncid/BB12594592",
+      "note": "يثبت الفهرس رقم الورقة ومقياسها ويصف منظر وادي الفرات من آثار الحلبيّة شمالًا."
+    },
+    {
+      "id": "bsa-deir-maunsell-sheet44-geographic-sources",
+      "title": "مصادر ورقة دير الزور في فهرس المدرسة البريطانيّة بأثينا",
+      "by": "المدرسة البريطانيّة بأثينا، مجموعة الخرائط",
+      "year": "ورقة ١٩١٥؛ قيد فهرسة حديث",
+      "type": "فهرس خريطة ومصادرها",
+      "locator": "قيد ١٦٠٦٦١، بيانات الورقة ومراجع جمعها",
+      "url": "https://digital.bsa.ac.uk/results.php?collection=Map+Collection&irn=160661&start=1251",
+      "note": "يسمّي القيد مراجع متباعدة التواريخ استُخدمت في جمع الورقة، منها بعثة تشِسني وورقة نصيبين."
+    },
+    {
+      "id": "jaquier-thesis-mosul-and-euphrates-motor-travel-2022",
+      "title": "رحلة آرتشر وخدمة كراج الحطّاب في دراسة طرق السفر بالسيّارات",
+      "by": "سيزار جاكييه، جامعتا نوشاتيل وليون ٢",
+      "year": "رسالة ٢٠٢٢ عن وقائع ١٩٢١–١٩٢٢",
+      "type": "أطروحة تاريخيّة مفتوحة",
+      "locator": "ص ٥٥–٥٦، الحواشي ٩٦–٩٩؛ مذكّرة آرتشر وإعلان «صحيفة بغداد»",
+      "url": "https://libra.unine.ch/server/api/core/bitstreams/82e85a6f-1537-433e-b3ac-50bb46ff5fc0/content#page=71",
+      "note": "تميّز الأطروحة مذكّرة رحلة آرتشر (NARA RG 59، ملف 891.00/1235) من خبر كراج الحطّاب وإحالة صحيفة بغداد.",
+      "workTitle": "Connective Mobility, Contentious Crossings"
+    },
+    {
+      "id": "jaquier-sukhna-and-jana-road-travel-2024",
+      "title": "كراجات السخنة ومنازل توفيق جنا في دراسة السفر بالسيّارات المشتركة",
+      "by": "سيزار جاكييه، عن ألبير دو بوشمان وتوفيق جنا",
+      "year": "مقال ٢٠٢٤ عن وقائع العشرينيّات والثلاثينيّات",
+      "type": "دراسة أكاديميّة عن مادة صحفيّة",
+      "locator": "ص ٨ من نسخة المؤلّف، فقرتا كراجات السخنة ورحلة «الشعب»، والمرجعان في آخر الدراسة",
+      "url": "https://libra.unine.ch/server/api/core/bitstreams/dc9914b5-6898-4c1d-a347-b62c5b284560/content#page=9",
+      "note": "تفصل الدراسة بين وصف دو بوشمان لكراجات السخنة وخبر توفيق جنا في «الشعب» ص ٢، عدد ١١ كانون الأول ١٩٢٨."
+    },
+    {
+      "id": "boucheman-sukhna-caravan-town-bibliographic-1937",
+      "title": "قيد كتاب «السخنة، بلدة قوافل صغيرة»",
+      "by": "ألبير دو بوشمان، المعهد الفرنسيّ بدمشق",
+      "year": "١٩٣٧",
+      "type": "فهرس مطبوع تاريخيّ",
+      "locator": "قيد كتاب السخنة، اسم المؤلّف والناشر وعدد الصفحات",
+      "url": "https://books.google.com/books?id=mh8UAQAAMAAJ",
+      "note": "يُعيّن الكتاب الذي ينقل عنه جاكييه، ويُستخدم للضبط الببليوغرافيّ.",
+      "workTitle": "Une petite cité caravanière, Suḫné"
+    },
+    {
+      "id": "ultrasyria-raqqa-deir-flood-khneifis-nov2026",
+      "title": "تأريخ انقطاع طريق الرقة والدير وعودة المرور عند خنيفيس",
+      "by": "ألترا سوريا، عن مديرية إعلام الرقّة",
+      "year": "٣ تشرين الثاني ٢٠٢٦",
+      "type": "خبر متابعة مؤرّخ",
+      "locator": "ذكر الانقطاع في ٢٩ تشرين الأوّل والعمل قرب جسر خنيفيس",
+      "url": "https://ultrasyria.ultrasawt.com/%D8%B9%D9%88%D8%AF%D8%A9-%D8%AD%D8%B1%D9%83%D8%A9-%D8%A7%D9%84%D9%85%D8%B1%D9%88%D8%B1-%D8%A8%D8%B4%D9%83%D9%84-%D8%B7%D8%A8%D9%8A%D8%B9%D9%8A-%D8%B9%D9%84%D9%89-%D8%B7%D8%B1%D9%8A%D9%82-%D8%A7%D9%84%D8%B1%D9%82%D8%A9-%D9%80-%D8%AF%D9%8A%D8%B1-%D8%A7%D9%84%D8%B2%D9%88%D8%B1/%D9%81%D8%B1%D9%8A%D9%82-%D8%A7%D9%84%D8%AA%D8%AD%D8%B1%D9%8A%D8%B1/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1",
+      "note": "يعطي التقرير موضع الانقطاع قرب معدان وتواريخ القيد، وينسب الخبر إلى الجهة الإعلاميّة في الرقّة."
+    },
+    {
+      "id": "furat-khneifis-culvert-raqqa-deir-nov2026",
+      "title": "إنجاز عبّارة مائيّة وممرّ قرب جسر خنيفيس",
+      "by": "صحيفة الفرات",
+      "year": "٣ تشرين الثاني ٢٠٢٦",
+      "type": "خبر صحفيّ مؤرّخ",
+      "locator": "الفقرتان عن العبّارة والممرّ وعودة المرور",
+      "url": "https://furat.alwehda.gov.sy/?p=205610",
+      "note": "ينسب التقرير الإنشاء إلى المؤسّسة السوريّة للبناء والتشييد ويثبت يوم إعلان عودة الحركة."
+    },
+    {
+      "id": "sana-deir-transport-directorate-reopening-july2026",
+      "title": "افتتاح مديريّة النقل في الدير بعد إعادة تأهيلها",
+      "by": "سانا، عن وزارة النقل ومديريّة النقل بدير الزور",
+      "year": "١٤ تمّوز ٢٠٢٦",
+      "type": "خبر مدنيّ مؤرّخ",
+      "locator": "إعادة الافتتاح، تصريح نجدت الصالح، قائمة الدوائر والخدمات",
+      "url": "https://sana.sy/locals/2527242/",
+      "note": "يؤرّخ الخبر افتتاح المبنى ويعرض آليّة العمل كما وصفها مدير النقل."
+    },
+    {
+      "id": "sana-transport-offices-national-transactions-2026",
+      "title": "مديريّة نقل دير الزور في عرض تطوير خدمات النقل على مستوى سوريا",
+      "by": "سانا، عن مسؤولي وزارة النقل",
+      "year": "تمّوز ٢٠٢٦",
+      "type": "تقرير إداريّ مؤرّخ",
+      "locator": "فقرتا أعداد المعاملات عبر ثلاث فترات وافتتاح المديريات",
+      "url": "https://sana.sy/locals/2538691/",
+      "note": "ترد المديريّة في قائمة المؤسّسات المفتتحة وتُعرض الأعداد لإجماليّ المديريات."
     }
   ],
   "questions": [
@@ -6431,13 +6862,15 @@
       "refs": [
         "fr-mae-deir-airfield-inventory",
         "harmoon-deir-river-and-jbeila",
-        "un-deir-neighborhood-map1"
+        "un-deir-neighborhood-map1",
+        "recouly-deir-airfield-1922"
       ],
       "places": [
         "old-airport"
       ],
       "works": [
-        "deir-old-airfield-hittin-name"
+        "deir-old-airfield-hittin-name",
+        "deir-old-airfield-recouly-journey-1922"
       ]
     },
     {
@@ -9786,14 +10219,16 @@
     {
       "id": "deir-two-channel-bridge-dimensions-compared",
       "title": "إلى أيّ منشأة يرجع طول ٧٢٠ قدمًا في جرد طريق الحسكة؟",
-      "summary": "يقرأ مسح ١٩٤٩ طولًا بالقدم وثلاثة أقسام، فيما تقرأ نشرة ١٩٣١ ٤٠٦ أمتار وخمس فتحات.",
-      "next": "مقابلة قياسات مصدرين برسمَي وضع عام من زمنهما وتعيين اسم كلّ جسر وفرع النهر ونطاق القياس.",
+      "summary": "يقرأ مسح ١٩٤٩ طولًا مقداره ٧٢٠ قدمًا وثلاثة أقسام، فيما تقرأ نشرة ١٩٣١ طول ٤٠٦ أمتار وخمس فتحات. وفي «خطط الشام» سنة ١٩٢٧ ورد ٢٥٠ مترًا لوصف جسر معلّق كان قيد العمل.",
+      "next": "مقابلة القياسات الثلاثة برسوم الوضع العامّ وملفّ التصميم، وتعيين المنشأة والفرع النهريّ ونطاق القياس في كلّ وثيقة.",
       "refs": [
         "ibrd-finne-syrian-roads-1949-inventory-1951",
-        "pcm-deir-suspension-bridge-inauguration-1931"
+        "pcm-deir-suspension-bridge-inauguration-1931",
+        "kurd-ali-khitat-sham-volume5-road-1927"
       ],
       "works": [
-        "deir-euphrates-two-channels-bridges-finne-1951"
+        "deir-euphrates-two-channels-bridges-finne-1951",
+        "deir-badiya-road-kurd-ali-1927"
       ],
       "places": [
         "deir",
@@ -9935,6 +10370,252 @@
         "abu-kamal",
         "deir",
         "tabqa-city"
+      ],
+      "period": "recent",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-airmail-opening-first-dispatch",
+      "title": "ما تاريخ أول إرسال مدنيّ على خطّ حلب والدير؟",
+      "summary": "يضع بارنتي الخطّ في سنة ١٩٢٢، ويذكر دليل ١٩٢٥ نقل الرسائل جوًّا إلى جانب الطرق البرّيّة.",
+      "next": "مقابلة تعليمات الإنشاء بسجلّ الإرسال إلى دير الزور، وتعيين أول يوم حمل فيه الخطّ رسالة مدنيّة.",
+      "refs": [
+        "parenti-aleppo-deir-airmail-line-1922",
+        "levant-syria-liban-postal-offices-1925"
+      ],
+      "works": [
+        "deir-aleppo-airmail-and-surface-1922-1925"
+      ],
+      "places": [
+        "deir",
+        "aleppo-city"
+      ],
+      "period": "modern",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-rakka-damascus-airmail-receipt-stamps",
+      "title": "ماذا يظهر على ظهر ظرفَي الرقة ودمشق؟",
+      "summary": "تُظهر بطاقتا العرض وجهَي ظرفَين وتعينان تاريخَيْن، فيما ترتبط مراحل التسليم بعلامات إضافيّة.",
+      "next": "مقابلة صورة الظهر لكلّ قطعة بأختام الوجه قبل تثبيت يوم الوصول ومسار التبادل بين المكاتب.",
+      "refs": [
+        "kugel-deir-rakka-green-avion-cover-july-1925",
+        "kugel-damascus-deir-relief-airmail-september-1926"
+      ],
+      "works": [
+        "deir-rakka-green-airmail-cover-july-1925",
+        "damascus-deir-relief-airmail-cover-sept-1926"
+      ],
+      "places": [
+        "deir",
+        "raqqa",
+        "damascus-city"
+      ],
+      "period": "modern",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-first-civil-telephone-exchange-ledger",
+      "title": "هل يعيّن سجلّ المقسم أوّل تاريخ لتشغيله؟",
+      "summary": "تصف رواية محليّة مقسمًا نصف آليّ واتّساع الاستعمال في الخمسينيّات. ويجمع جدول ١٩٦٠ عدة مدن في سطر واحد.",
+      "next": "العثور على سجلّ تشغيل أو كشف اشتراكات من الدير يبيّن افتتاح المقسم وعدد الخطوط حسب السنة.",
+      "refs": [
+        "syrmh-deir-telephone-early-history-2022",
+        "syria-planning-fiveyear-telephone-lines-1960"
+      ],
+      "works": [
+        "deir-early-telephone-and-fiveyear-lines-table"
+      ],
+      "places": [
+        "deir"
+      ],
+      "period": "modern",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-robini-boat-bridge-plate-alignment",
+      "title": "هل يمثّل لوح روبيني الجسر الظاهر في صور سكربنرز؟",
+      "summary": "تتزامن صورة روبيني مع نشر صور معبر قديم في الصحافة خلال سنة ١٩٢٢، وتختلف تسمية المعبر في القيدين.",
+      "next": "مقابلة اللوح ٢٧ من الألبوم مع الصورتين المطبوعتين من حيث اتجاه الضفّتين وهيئة المعبر.",
+      "refs": [
+        "fr-diplomatic-robini-deir-boat-bridge-march1922",
+        "recouly-deir-euphrates-bridge-views-1922"
+      ],
+      "works": [
+        "deir-robini-boat-bridge-photo-1922"
+      ],
+      "places": [
+        "deir",
+        "boat-bridge-deir-1922"
+      ],
+      "period": "modern",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-maunsell-map-sheet44-legend",
+      "title": "هل تتاح صورة الورقة ٤٤ مع مفتاح الرسم؟",
+      "summary": "تؤرّخ نسختان مفهرستان الخريطة من ١٩١٥ وتبيّنان مصادر جمعها والمنظر الملحق.",
+      "next": "معاينة صورة الورقة ومفتاحها ثمّ تدوين الطرق والمعابر وفق اصطلاحات الرسم وتوقيت المصادر التي جمعها.",
+      "refs": [
+        "tokyo-cinii-deir-maunsell-sheet44-1915",
+        "bsa-deir-maunsell-sheet44-geographic-sources"
+      ],
+      "works": [
+        "deir-maunsell-sheet44-map-catalogues-1915"
+      ],
+      "places": [
+        "deir",
+        "halabiya-zenobia"
+      ],
+      "period": "ottoman",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-hattab-1922-trade-advert-name",
+      "title": "كيف طُبع اسم رؤوف الحطّاب وشركاه في إعلان سنة ١٩٢٢؟",
+      "summary": "يرد اسم المنشأة في قراءة جاكييه بالحروف اللاتينيّة وترد إحالة إلى إعلان معاصر.",
+      "next": "مقابلة إعلان صحيفة بغداد في ٢٥ آب ١٩٢٢ بنصّ خبر تشرين الثاني بحثًا عن ضبط اسم الشركة وعنوانها وبرنامجها.",
+      "refs": [
+        "jaquier-thesis-mosul-and-euphrates-motor-travel-2022"
+      ],
+      "works": [
+        "deir-hattab-mosul-road-motor-garage-1922"
+      ],
+      "places": [
+        "deir",
+        "mosul-city",
+        "sharqat-town"
+      ],
+      "period": "modern",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-jana-al-shaab-issue-and-signature",
+      "title": "كيف ظهرت صيغة اسم توفيق جنا في صفحة «الشعب»؟",
+      "summary": "تنسب القراءة المنشورة إليه حلقة عن قطع الطريق من الدير إلى بغداد، وتحيل إلى العدد والصفحة.",
+      "next": "معاينة صفحة ١١ كانون الأوّل ١٩٢٨ ومقابلة التوقيع بترويسة الجريدة ومادّة صحفيّة معاصرة لضبط رسم الاسم.",
+      "refs": [
+        "jaquier-sukhna-and-jana-road-travel-2024"
+      ],
+      "works": [
+        "deir-abu-kamal-shared-car-tawfiq-jana-1928"
+      ],
+      "places": [
+        "deir",
+        "abu-kamal",
+        "ramadi-city"
+      ],
+      "period": "modern",
+      "status": "مفتوح"
+    },
+    {
+      "id": "sukhna-fodda-sagra-original-name-forms",
+      "title": "ما ضبط اسمَي فُهرسا بالحروف اللاتينيّة في وصف كراجات السخنة؟",
+      "summary": "ينقل جاكييه رسمَي Fodda bent Mezyed وSagra bent Barakat عن دو بوشمان.",
+      "next": "معاينة الصفحات ذات الصلة في كتاب السخنة ومقابلة الاسمين بوثيقة محليّة مؤرّخة قبل تثبيت طريقة كتابتهما.",
+      "refs": [
+        "jaquier-sukhna-and-jana-road-travel-2024",
+        "boucheman-sukhna-caravan-town-bibliographic-1937"
+      ],
+      "works": [
+        "sukhna-khans-garages-road-services-1937"
+      ],
+      "places": [
+        "sukhna-road-town"
+      ],
+      "period": "modern",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-rail-passenger-station-service-register",
+      "title": "في أيّ الفترات خرج الركّاب من محطّة البضائع؟",
+      "summary": "تحيل قاسيون إلى مذكّرة ٨٤/ص، ويعود مطلب الاعتماد على محطّة الركّاب في تقرير المؤتمر.",
+      "next": "العثور على مذكّرة النقابة وجدول المحطّة والفروع التي كانت تتعامل مع الركّاب لتثبيت مدد التغيير.",
+      "refs": [
+        "kassioun-deir-passenger-freight-station-memo-2008",
+        "kassioun-deir-union-railway-conference-2009"
+      ],
+      "works": [
+        "deir-passengers-freight-station-and-union-memo-2008"
+      ],
+      "places": [
+        "deir"
+      ],
+      "period": "recent",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-major-station-dry-port-land-plan",
+      "title": "ما حدود أرض المحطّة الكبرى والمرفأ الجافّ في وثيقة التخصيص؟",
+      "summary": "يذكر كتاب ٥١/ص حرم المحطة، ويربط تقرير المؤتمر الأرض بمشروع المحطّة الكبرى والمرفأ الجافّ.",
+      "next": "مقابلة كتاب مكتب النقابة بمخطّط استملاك مؤرّخ يعيّن أقسام المشروع وحدودها.",
+      "refs": [
+        "kassioun-deir-major-station-reservation-memo-2008",
+        "kassioun-deir-union-railway-conference-2009"
+      ],
+      "works": [
+        "deir-major-station-land-and-dry-port-memos"
+      ],
+      "places": [
+        "deir"
+      ],
+      "period": "recent",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-tabiya-bukamal-rail-segment-acceptance",
+      "title": "أين محاضر استلام مقاطع سكة البوكمال بعد الطابية؟",
+      "summary": "يصف تصريح ٢٠١٠ مقطع الطابية بالمستثمر ويبيّن أنّ بقيّة المشروع في مراحل مختلفة.",
+      "next": "الجمع بين محاضر الاستلام وجداول التسيير المدنى والخرائط المؤرّخة لتعيين الامتداد الفعليّ للسكة.",
+      "refs": [
+        "syrianmasah-deir-boukamal-rail-work-march2010",
+        "sydialogue-rail-transport-deir-boukamal-rehab"
+      ],
+      "works": [
+        "deir-tabiya-rail-section-and-bukamal-work-2010"
+      ],
+      "places": [
+        "deir",
+        "mayadin",
+        "abu-kamal"
+      ],
+      "period": "recent",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-raqqa-culvert-maintenance-follow-up",
+      "title": "ما نتيجة كشف الطريف والقصبي بعد تشرين الأوّل ٢٠٢٦؟",
+      "summary": "سمّى بيان الكشف موضعين في نطاق المحافظة، ثمّ أفادت الصحافة بعودة المرور عند خنيفيس على المحور نفسه.",
+      "next": "مقابلة أوامر العمل ومحاضر استلام الصيانة في الطريف والقصبي، وحفظ قيد خنيفيس مستقلًّا عنها.",
+      "refs": [
+        "sana-deir-raqqa-culvert-survey-october-2026",
+        "furat-khneifis-culvert-raqqa-deir-nov2026"
+      ],
+      "works": [
+        "deir-raqqa-culvert-inspection-and-khneifis-2026"
+      ],
+      "places": [
+        "deir",
+        "raqqa",
+        "maadan-town"
+      ],
+      "period": "recent",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-transport-directorate-local-service-statistics",
+      "title": "هل يصدر كشف شهريّ لمعاملات مديريّة النقل بعد إعادة افتتاحها؟",
+      "summary": "تعيّن سانا تاريخ العودة وآليّة تلقّي المعاملات، فيما تجمع وزارة النقل الأعداد على المستوى الوطنيّ.",
+      "next": "مقابلة سجلات المديريّة قبل الافتتاح وبعده على مستوى الخدمة والشهر والجهة التي أدخلت المعاملة.",
+      "refs": [
+        "sana-deir-transport-directorate-reopening-july2026",
+        "sana-transport-offices-national-transactions-2026"
+      ],
+      "works": [
+        "deir-transport-directorate-civil-reopening-july-2026"
+      ],
+      "places": [
+        "deir"
       ],
       "period": "recent",
       "status": "مفتوح"
@@ -14083,7 +14764,8 @@
       "scope": "حيّ المطار القديم ومراجع منشأة الطيران التاريخيّة",
       "related": [
         "deir-eastward-khsarat-sinaa-harabish",
-        "deir-city-views-photo-series"
+        "deir-city-views-photo-series",
+        "deir-old-airfield-recouly-journey-1922"
       ],
       "sections": [
         {
@@ -31744,7 +32426,8 @@
       "scope": "محور دير الزور–الرقة في تصريح مؤرّخ سنة ٢٠٢٦.",
       "related": [
         "deir-ash-sabkha-tabni-euphrates-road-1949",
-        "deir-may-2026-flood-local-riverbanks"
+        "deir-may-2026-flood-local-riverbanks",
+        "deir-raqqa-culvert-inspection-and-khneifis-2026"
       ],
       "sections": [
         {
@@ -32203,6 +32886,1312 @@
         "damascus-city"
       ],
       "question": "deir-khaled-ali-transport-name-distinction"
+    },
+    {
+      "id": "deir-aleppo-airmail-and-surface-1922-1925",
+      "title": "بريد حلب والدير بين الخطّ الجوّي والنقل البريّ في عشرينيّات القرن العشرين",
+      "summary": "يقابل تاريخ الخطّ الجوّي في دراسة بريدية بدليل معاصر يُسمّي مكتب الدير ووسائل حمل الرسائل.",
+      "scope": "دير الزور وحلب بين ١٩٢٢ و١٩٢٥.",
+      "related": [
+        "bell-telegraph",
+        "deir-postal-covers-aleppo-london-tiflis-1892-1909"
+      ],
+      "sections": [
+        {
+          "id": "air-date",
+          "title": "سنة ١٩٢٢ في تاريخ البريد",
+          "text": "يضع بارنتي خطّ حلب–دير الزور الجوّي في سنة ١٩٢٢، في آخر دراسة يفصّل فيها وصل البريد بين حلب والإسكندرونة. ويُستفاد من عبارته تاريخ سنة إنشاء خطّ الدير، فيما تظلّ إجراءات رحلاته التفصيليّة محتاجة إلى سجلّ خاصّ به.",
+          "grade": "single",
+          "refs": [
+            "parenti-aleppo-deir-airmail-line-1922"
+          ]
+        },
+        {
+          "id": "office-and-modes",
+          "title": "مكتب الدير والرسائل في دليل ١٩٢٥",
+          "text": "يورد الدليل اسم الدير في عمود حلب بجدول أهمّ المكاتب. ويذكر فقرة تجمع طريقَي الدير والإسكندرونة، وفيها حمل البريد بسيّارة صغيرة وعلى ظهور البغال وإحداث خدمة جوّيّة للرسائل. تصف الفقرة نوع الخدمة زمن الدليل.",
+          "grade": "original",
+          "refs": [
+            "levant-syria-liban-postal-offices-1925"
+          ]
+        },
+        {
+          "id": "schedule",
+          "title": "سجلّ الرحلات المطلوب",
+          "text": "يساعد سجلّ الإرسال من حلب أو الدير في معرفة أوّل رحلة حملت بريدًا مدنيًّا ومواعيد إرسال الرسائل والانتقال بين وسائل النقل. يثبت دليل ١٩٢٥ قيام الخدمة، وتثبت الدراسة اللاحقة سنةً من تاريخها.",
+          "grade": "unresolved",
+          "refs": [
+            "levant-syria-liban-postal-offices-1925",
+            "parenti-aleppo-deir-airmail-line-1922"
+          ]
+        }
+      ],
+      "also": [],
+      "axis": "institutions",
+      "period": "modern",
+      "topic": "وسائط نقل البريد في مطلع الانتداب",
+      "focus": "تمييز تاريخ إنشاء الخطّ من تفاصيل الخدمة في الدليل",
+      "batch": 9,
+      "edition": 23,
+      "places": [
+        "deir",
+        "aleppo-city"
+      ],
+      "question": "deir-airmail-opening-first-dispatch"
+    },
+    {
+      "id": "deir-rakka-green-airmail-cover-july-1925",
+      "title": "ظرف من الدير إلى الرقة في ٢ تمّوز ١٩٢٥",
+      "summary": "تقرأ الدراسة ختْمَي الموضعين على ظرف يحمل أربعة طوابع للبريد الجوّي بطبعة خضراء.",
+      "scope": "دير الزور والرقة في وجه ظرف واحد ضمن معرض تاريخ البريد.",
+      "related": [
+        "deir-aleppo-airmail-and-surface-1922-1925",
+        "deir-bridge-airmail-1940-design-and-registered-cover"
+      ],
+      "sections": [
+        {
+          "id": "front",
+          "title": "أختام المدينتين على الوجه",
+          "text": "تظهر على وجه الظرف أختام دائريّة باسم دير الزور على الجهة اليسرى وختم للرقة أعلى اليمين. يضع المعرض الظرف تحت تاريخ ٢ تمّوز ١٩٢٥ ويعرّفه برسالة من الدير إلى الرقّة.",
+          "grade": "original",
+          "refs": [
+            "kugel-deir-rakka-green-avion-cover-july-1925"
+          ]
+        },
+        {
+          "id": "overprint",
+          "title": "طبعة «Avion» الخضراء",
+          "text": "يُظهر الوجه أربعة طوابع مصوّرة على يسار الظرف، تعلوها طبعة «Avion» الخضراء. ويؤرّخ تعليق المعرض صدور القيم الأربع في مطلع آذار ١٩٢٥. تاريخ الإصدار يسبق التاريخ المدون على بطاقة تداول هذا الظرف.",
+          "grade": "single",
+          "refs": [
+            "kugel-deir-rakka-green-avion-cover-july-1925"
+          ]
+        },
+        {
+          "id": "flight-record",
+          "title": "مسار الحمولة",
+          "text": "تكفي صورة الوجه لربط موضعَي الختم بهوية القطعة. وتفيد صورة الظهر أو سجلّ حمل الرسائل في تعيين يوم الوصول والطريق الذي سلكه البريد، ولا سيّما مع تعدّد وسائط النقل التي يسمّيها دليل الفترة.",
+          "grade": "unresolved",
+          "refs": [
+            "kugel-deir-rakka-green-avion-cover-july-1925",
+            "levant-syria-liban-postal-offices-1925"
+          ]
+        }
+      ],
+      "also": [],
+      "axis": "heritage",
+      "period": "modern",
+      "topic": "أختام ظرف البريد الجوّي",
+      "focus": "تمييز الأثر المصوّر من التعريف البريديّ المرافق",
+      "batch": 9,
+      "edition": 23,
+      "places": [
+        "deir",
+        "raqqa"
+      ],
+      "question": "deir-rakka-damascus-airmail-receipt-stamps"
+    },
+    {
+      "id": "damascus-deir-relief-airmail-cover-sept-1926",
+      "title": "طوابع الإعانة على ظرف من دمشق إلى الدير سنة ١٩٢٦",
+      "summary": "تشرح بطاقة الظرف وظيفة الطبعة الحمراء وتضبط الفرق بين تاريخ الإصدار وتاريخ الاستعمال.",
+      "scope": "دمشق ودير الزور، من إصدار نيسان إلى ظرف أيلول ١٩٢٦.",
+      "related": [
+        "deir-rakka-green-airmail-cover-july-1925",
+        "deir-bridge-airmail-1940-design-and-registered-cover"
+      ],
+      "sections": [
+        {
+          "id": "visual",
+          "title": "أربعة طوابع على وجه الظرف",
+          "text": "تعرض الصفحة أربعة طوابع عليها طبعة حمراء لإعانة اللاجئين. تظهر ثلاثة في أعلى الوجه ورابع أسفلها، وفي الختم اسم دمشق. ويضع المعرض ظرف دمشق إلى دير الزور تحت تاريخ ٧ أيلول ١٩٢٦.",
+          "grade": "original",
+          "refs": [
+            "kugel-damascus-deir-relief-airmail-september-1926"
+          ]
+        },
+        {
+          "id": "issue",
+          "title": "بيان غرض الطبعة وتاريخها",
+          "text": "يؤرّخ المعرض إصدار الطبعة الحمراء في ١ نيسان ١٩٢٦، ويشرح أنّ زيادة مقدارها ٢٥ بارة على قيمة كلّ طابع خُصّصت للإعانة. ويُنسب وصف غرضها إلى التعليق البريديّ المرافق للصورة.",
+          "grade": "single",
+          "refs": [
+            "kugel-damascus-deir-relief-airmail-september-1926"
+          ]
+        },
+        {
+          "id": "transit",
+          "title": "تاريخ المعاملة ورحلة الرسالة",
+          "text": "يفصل القيد بين إصدار الطبعة في نيسان والتداول المؤرّخ في أيلول. ويمكن ضبط يوم وصول الرسالة إلى الدير بما يظهر على ظهر الظرف أو بما يحفظه سجلّ البريد إذا أُتيح.",
+          "grade": "unresolved",
+          "refs": [
+            "kugel-damascus-deir-relief-airmail-september-1926"
+          ]
+        }
+      ],
+      "also": [],
+      "axis": "heritage",
+      "period": "modern",
+      "topic": "طبعة الإعانة واستعمال البريد الجوّي",
+      "focus": "فصل بيانات الطابع عن بيانات القطعة المتداولة",
+      "batch": 9,
+      "edition": 23,
+      "places": [
+        "damascus-city",
+        "deir"
+      ],
+      "question": "deir-rakka-damascus-airmail-receipt-stamps"
+    },
+    {
+      "id": "deir-early-telephone-and-fiveyear-lines-table",
+      "title": "الهاتف في الدير بين رواية المقسم الأوّل وجدول خطوط ١٩٦٠",
+      "summary": "تقابل الدراسة رواية دخول الهاتف إلى الدير بجدول إقليميّ يساعد في تمييز مراحل الخدمة من أعداد الخطوط.",
+      "scope": "مدينة دير الزور من أربعينيّات القرن العشرين إلى مطلع خطّة ١٩٦٠.",
+      "related": [
+        "bell-telegraph",
+        "deir-jbeila-workers-landline-recovery-2026"
+      ],
+      "sections": [
+        {
+          "id": "local-sequence",
+          "title": "الحامية ثمّ المقسم المدنيّ",
+          "text": "يضع موقع «التاريخ السوريّ المعاصر» هاتف الحامية في الأربعينيّات، ثمّ يذكر مقسمًا نصف آليّ للمدينة. ويورد دورًا رسميّة وبعض بيوت الوجهاء ضمن مستعملي الهاتف في البداية، قبل اتّساع استعماله في الخمسينيّات.",
+          "grade": "single",
+          "refs": [
+            "syrmh-deir-telephone-early-history-2022"
+          ]
+        },
+        {
+          "id": "plan-table",
+          "title": "مدن مسمّاة وصفّ جامع",
+          "text": "يسمّي جدول الخطوط الآليّة ستّ مدن في خطة ١٩٦٠، ويُبقي ٦٬٠٥٠ خطًّا في صفّ «مدن أخرى» في عمودَي البدء والنهاية. وترد في فقرة الريف نحو خمسة آلاف وصلة نصف آليّة ويدويّة مقرّرة على مستوى الإقليم.",
+          "grade": "original",
+          "refs": [
+            "syria-planning-fiveyear-telephone-lines-1960"
+          ]
+        },
+        {
+          "id": "local-register",
+          "title": "ما يُطلب من سجلّ المقسم",
+          "text": "يفيد كشف اشتراكات المقسم الأوّل في تعيين تاريخ افتتاحه وعدد خطوطه وما إذا كانت دوائر الحامية داخلة في العدّ المدنيّ. وتبقى رواية الاتّساع في الخمسينيّات مؤشّرًا زمنيًّا إلى حين العثور على كشف يبيّن حجم الاتّساع.",
+          "grade": "unresolved",
+          "refs": [
+            "syrmh-deir-telephone-early-history-2022",
+            "syria-planning-fiveyear-telephone-lines-1960"
+          ]
+        }
+      ],
+      "also": [],
+      "axis": "institutions",
+      "period": "modern",
+      "topic": "تطوّر المقاسم الهاتفيّة",
+      "focus": "حدود تعيين أوّل مقسم وقراءة المجاميع الإقليميّة",
+      "batch": 9,
+      "edition": 23,
+      "places": [
+        "deir"
+      ],
+      "question": "deir-first-civil-telephone-exchange-ledger"
+    },
+    {
+      "id": "deir-fixed-line-area-code-051-to-024-2025",
+      "title": "النداء القطريّ لدير الزور من ٠٥١ إلى ٠٢٤",
+      "summary": "تقرأ الدراسة قرار تعديل الترقيم لعام ٢٠٢٢ مع إعلاني الموعد والإتمام سنة ٢٠٢٥.",
+      "scope": "الهاتف الثابت في محافظة دير الزور بين حزيران ٢٠٢٢ وتشرين الثاني ٢٠٢٥.",
+      "related": [
+        "deir-jbeila-workers-landline-recovery-2026",
+        "deir-early-telephone-and-fiveyear-lines-table"
+      ],
+      "sections": [
+        {
+          "id": "regulation",
+          "title": "الجداول التي دوّنت الرمز السابق",
+          "text": "يظهر رمز دير الزور في جدول المحافظات في لائحة ٢٠٢٢ على هيئة ٥١. ويبيّن جدول الصيغ أنّ الصفر يسبق الرمز داخليًّا. وتضع اللائحة الانتقال إلى مجموعتَي الرموز ٠١ و٠٢ ضمن عمل تدريجيّ.",
+          "grade": "original",
+          "refs": [
+            "nawafith-fixed-line-numbering-decree26-2022"
+          ]
+        },
+        {
+          "id": "announced-date",
+          "title": "موعد التغيير المعلن",
+          "text": "نشرت سانا في ٩ تشرين الأوّل ٢٠٢٥ أنّ الشركة عيّنت الثاني عشر من الشهر نفسه موعدًا لتبديل نداء دير الزور إلى ٠٢٤. ووردت للمدن الأربع الأخرى في الخبر مواعيد متعاقبة.",
+          "grade": "single",
+          "refs": [
+            "sana-deir-fixed-line-area-code-october-2025"
+          ]
+        },
+        {
+          "id": "completion-report",
+          "title": "إعلان إتمام المرحلة",
+          "text": "في ٣٠ تشرين الثاني ٢٠٢٥ نقل تلفزيون سوريا عن الشركة انتهاء مرحلة التبديل في المحافظات الخمس، وفي قائمته الانتقال من ٠٥١ إلى ٠٢٤ في دير الزور. يثبّت هذا القيد تاريخ إعلان الإتمام على مستوى المرحلة.",
+          "grade": "single",
+          "refs": [
+            "syriatv-area-code-transition-completion-november-2025"
+          ]
+        }
+      ],
+      "also": [],
+      "axis": "institutions",
+      "period": "recent",
+      "topic": "تعديل رمز الهاتف الثابت",
+      "focus": "تمييز وثيقة التنظيم من تاريخ الإعلان والتنفيذ",
+      "batch": 9,
+      "edition": 23,
+      "places": [
+        "deir"
+      ]
+    },
+    {
+      "id": "deir-badiya-road-kurd-ali-1927",
+      "title": "مقاطع طريق البادية إلى الدير في «خطط الشام» سنة ١٩٢٧",
+      "summary": "تقرأ الدراسة المسافات وحال التعبيد في وصف محمد كرد علي للطريق الطوليّ الخامس.",
+      "scope": "طريق دمشق وتدمر ودير الزور والبيضاء كما ورد في الجزء الخامس من «خطط الشام».",
+      "related": [
+        "deir-palmyra-rutbah-rerouting-press-1935",
+        "deir-bassam-caravan-and-car-1923",
+        "deir-euphrates-two-channels-bridges-finne-1951"
+      ],
+      "sections": [
+        {
+          "id": "edition",
+          "title": "تأريخ الوصف",
+          "text": "تُثبت صفحة عنوان الجزء الخامس اسم محمّد كرد علي وصدور الجزء عن مطبعة الترقّي بدمشق سنة ١٩٢٧. وفي الفصل المتعلّق بالطرق يرد طريق البادية في ترتيب الطرق الطوليّة خامسًا.",
+          "grade": "original",
+          "refs": [
+            "columbia-khitat-sham-volume5-1927-title",
+            "kurd-ali-khitat-sham-volume5-road-1927",
+            "kurd-ali-khitat-sham-volume5-road-1927"
+          ]
+        },
+        {
+          "id": "segments",
+          "title": "ثلاث مسافات وموضع نهاية",
+          "text": "يقسّم المؤلّف المسافة إلى ٢٥٠ كيلومترًا من دمشق إلى تدمر، و٢٢٠ من تدمر إلى دير الزور، و١٥٠ من الدير إلى البيضاء التي يضعها عند حدود الموصل. يبلغ المجموع ٦٢٠ كيلومترًا في حساب الكتاب.",
+          "grade": "original",
+          "refs": [
+            "kurd-ali-khitat-sham-volume5-road-1927"
+          ]
+        },
+        {
+          "id": "surface",
+          "title": "مواضع التعبيد والتسوية",
+          "text": "في وصف المؤلّف يظهر المقطع إلى القطيفة معبّدًا، ويُذكر افتتاح الطريق من القطيفة إلى جيرود وتسويته. وفي الصفحة التالية يذكر جسر الصور القائم، وجسرًا معلّقًا في الدير قيد العمل يورد طوله ٢٥٠ مترًا. تُحفظ هذه القيمة مع وصف المشروع في طبعة ١٩٢٧.",
+          "grade": "original",
+          "refs": [
+            "kurd-ali-khitat-sham-volume5-road-1927"
+          ]
+        }
+      ],
+      "also": [],
+      "axis": "economy",
+      "period": "modern",
+      "topic": "وصف الطريق البرّيّ في عشرينيّات القرن العشرين",
+      "focus": "تعيين المقاطع التاريخيّة والفصل بين الذرع وحال التعبيد",
+      "batch": 9,
+      "edition": 23,
+      "places": [
+        "damascus-city",
+        "palmyra-town",
+        "deir"
+      ],
+      "question": "deir-two-channel-bridge-dimensions-compared"
+    },
+    {
+      "id": "deir-rail-sixth-directorate-decision-788-1983",
+      "title": "المديريّة السادسة للسكك الحديديّة في دير الزور سنة ١٩٨٣",
+      "summary": "تقرأ الدراسة حدود مسؤولية المديريّة في قرار وزير النقل وموقعها بين حلب والقامشلي.",
+      "scope": "دير الزور والرقة والبوكمال والقامشلي في القرار ٧٨٨ بتاريخ ١٣ تشرين الأوّل ١٩٨٣.",
+      "related": [
+        "deir-rail-escwa-1974",
+        "deir-rail-tadmor-and-bukamal-escwa-1987"
+      ],
+      "sections": [
+        {
+          "id": "sixth",
+          "title": "مركز المديريّة السادسة",
+          "text": "تسمّي المادّة الأولى دير الزور مركزًا للمديريّة السادسة. وتُسند إليها الوصلة من الدير إلى حدّ محطّة الرقة باتجاه دير الزور، وتدرج خطّ البوكمال في الفقرة نفسها.",
+          "grade": "single",
+          "refs": [
+            "syrmh-syrian-rail-directorates-decision-788-1983"
+          ]
+        },
+        {
+          "id": "adjacent",
+          "title": "اختصاصا حلب والقامشلي المجاوران",
+          "text": "يُدرج القرار في مديريّة حلب الخطّ الذي ينتهي عند حدود محطّة الرقة باتجاه الدير. ويضع في مديريّة القامشلي الوصلة إلى حدود دير الزور باتجاه القامشلي. تؤرّخ هذه الصياغة توزيع العمل بين ثلاثة مراكز.",
+          "grade": "single",
+          "refs": [
+            "syrmh-syrian-rail-directorates-decision-788-1983"
+          ]
+        },
+        {
+          "id": "commissioning",
+          "title": "القرار وقرينة وضع السكة في الخدمة",
+          "text": "تعيين الاختصاص في ١٩٨٣ دليل إداريّ. ويورد تقرير الإسكوا اللاحق خطّ البوكمال في مشروعات التطوير. يظلّ تنفيذ كلّ مقطع محتاجًا إلى شاهد مستقلّ يضبط تاريخ إتمامه وتشغيله.",
+          "grade": "single",
+          "refs": [
+            "syrmh-syrian-rail-directorates-decision-788-1983",
+            "escwa-railways-links-deir-plan-1987"
+          ]
+        }
+      ],
+      "also": [],
+      "axis": "institutions",
+      "period": "modern",
+      "topic": "تنظيم إدارة السكك الحديديّة",
+      "focus": "تمييز الاختصاص الإداري من حالة تنفيذ الخط",
+      "batch": 9,
+      "edition": 23,
+      "places": [
+        "deir",
+        "raqqa",
+        "abu-kamal"
+      ]
+    },
+    {
+      "id": "deir-rail-tadmor-and-bukamal-escwa-1987",
+      "title": "وصلتا تدمر والبوكمال في جدول تخطيط السكك سنة ١٩٨٧",
+      "summary": "تقرأ الدراسة موقع الدير بين وصلتين في تقرير واحد ودرجة إعداد المشروعات فيه.",
+      "scope": "دير الزور وتدمر والبوكمال في تقرير الإسكوا عن سكك غرب آسيا سنة ١٩٨٧.",
+      "related": [
+        "deir-baghdad-rail-prospect",
+        "deir-rail-sixth-directorate-decision-788-1983"
+      ],
+      "sections": [
+        {
+          "id": "national-list",
+          "title": "وصلتان في قائمة التطوير",
+          "text": "تذكر فقرة سوريا خطًّا من دير الزور إلى البوكمال فالحدود العراقيّة، وخطًّا آخر من تدمر إلى دير الزور. تبدأ الأولى من الدير شرقًا، فيما تصل الثانية المدينة بامتداد من جهة تدمر في منطق الجدول.",
+          "grade": "original",
+          "refs": [
+            "escwa-railways-links-deir-plan-1987"
+          ]
+        },
+        {
+          "id": "regional-table",
+          "title": "تعيين دور كلّ وصلة",
+          "text": "يصف الجدول ٥٫١ وصلة البوكمال بأنها جزء من الحزام الرابع شرقًا وغربًا. ويعطي وصلة تدمر وظيفة ربط الحزامين الثالث والرابع. ويحمل السطران تصنيف الخطّ الجديد في عمود نوع المشروع.",
+          "grade": "original",
+          "refs": [
+            "escwa-railways-links-deir-plan-1987"
+          ]
+        },
+        {
+          "id": "later-records",
+          "title": "تبعات التصنيف عند القراءة",
+          "text": "يقدّم التقرير جدولًا أوليًّا لمشروعات تُدرس جدواها. ولأنّ خبر سنة ٢٠١٠ يميّز في وصلة البوكمال بين مقطع الطابية الجاري استثماره حينها ومقاطع لا تزال قيد العمل، تبقى قراءة ١٩٨٧ قيدًا تخطيطيًّا في تسلسل المشروع.",
+          "grade": "single",
+          "refs": [
+            "escwa-railways-links-deir-plan-1987",
+            "syrianmasah-deir-boukamal-rail-work-march2010"
+          ]
+        }
+      ],
+      "also": [],
+      "axis": "economy",
+      "period": "modern",
+      "topic": "إدراج الدير في أحزمة وصل السكك",
+      "focus": "تمييز خطّ داخليّ مقترح من وصلة حدودية والوقوف عند مرتبة الجدول",
+      "batch": 9,
+      "edition": 23,
+      "places": [
+        "deir",
+        "abu-kamal",
+        "palmyra-town"
+      ]
+    },
+    {
+      "id": "deir-passengers-freight-station-and-union-memo-2008",
+      "title": "من أين ركب المسافرون قطار دير الزور في خبر ٢٠٠٨؟",
+      "summary": "تقرأ الدراسة خبر صعود المسافرين في محطة البضائع ومطلب النقابة بتشغيل محطّة الركاب.",
+      "scope": "محطّتا البضائع والركّاب في الدير ومذكّرة نقابيّة مؤرّخة في آب ٢٠٠٨.",
+      "related": [
+        "deir-rail-escwa-1974",
+        "deir-major-station-land-and-dry-port-memos"
+      ],
+      "sections": [
+        {
+          "id": "departure",
+          "title": "محطّة المغادرة كما في الشكوى",
+          "text": "أورد تقرير قاسيون أنّ المغادرين إلى الحسكة أو القامشلي أو حلب كانوا يتوجّهون إلى محطّة البضائع. وقدّر بُعدها عن المدينة بخمسة عشر كيلومترًا، وذكر وسيلة نقل محليّة تسع أربعة وعشرين راكبًا.",
+          "grade": "single",
+          "refs": [
+            "kassioun-deir-passenger-freight-station-memo-2008"
+          ]
+        },
+        {
+          "id": "memo",
+          "title": "المذكّرة النقابيّة",
+          "text": "نسب التقرير إلى رئيس مكتب النقابة سليمان العجيل ذكر المذكّرة رقم ٨٤/ص بتاريخ ٦ آب ٢٠٠٨ إلى اتحاد عمّال المحافظة. وطالبت النقابة بتيسير الوصول واستعمال محطة المسافرين وزيادة عدد العربات.",
+          "grade": "single",
+          "refs": [
+            "kassioun-deir-passenger-freight-station-memo-2008"
+          ]
+        },
+        {
+          "id": "follow-up",
+          "title": "استمرار المطلب في المؤتمر",
+          "text": "يتكرّر مطلب إنزال الركّاب في محطّتهم في تقرير عن اتّحاد العمّال يؤرّخ كلامه بسنة ٢٠٠٩. وتفيد جداول السفر أو مراسلات الفرع في تعيين الفترات التي استُخدمت خلالها محطّة البضائع لنقل المسافرين.",
+          "grade": "unresolved",
+          "refs": [
+            "kassioun-deir-passenger-freight-station-memo-2008",
+            "kassioun-deir-union-railway-conference-2009"
+          ]
+        }
+      ],
+      "also": [],
+      "axis": "institutions",
+      "period": "recent",
+      "topic": "الوصول المدنيّ إلى القطار",
+      "focus": "تمييز المحطّة المستخدمة فعليًّا من المحطّة المخصّصة للركّاب",
+      "batch": 9,
+      "edition": 23,
+      "places": [
+        "deir"
+      ],
+      "question": "deir-rail-passenger-station-service-register"
+    },
+    {
+      "id": "deir-major-station-land-and-dry-port-memos",
+      "title": "أرض المحطّة الكبرى والمرفأ الجافّ في مطالب نقابة السكك بدير الزور",
+      "summary": "تربط الدراسة كتاب النقابة عن حرم المحطّة بمطالب مؤتمر العمّال حول المشروع في سنة ٢٠٠٩.",
+      "scope": "أرض مشروع المحطّة الكبرى في دير الزور، ٢٠٠٨–٢٠٠٩.",
+      "related": [
+        "deir-passengers-freight-station-and-union-memo-2008",
+        "deir-rail-tadmor-and-bukamal-escwa-1987"
+      ],
+      "sections": [
+        {
+          "id": "reserve",
+          "title": "المذكّرة عن الحرم",
+          "text": "تورد قاسيون كتاب النقابة رقم ٥١/ص في ٢٩ نيسان ٢٠٠٨ بشأن أرض المحطة الكبرى وحرم الخطّ. وحملت المراسلة كذلك طلب إعطاء الأولويّة لدراسة الوصل بين دير الزور ودمشق.",
+          "grade": "single",
+          "refs": [
+            "kassioun-deir-major-station-reservation-memo-2008"
+          ]
+        },
+        {
+          "id": "conference",
+          "title": "المرفأ الجافّ في المطالب",
+          "text": "ذكر تقرير المؤتمر المحطّة الكبرى والمرفأ الجافّ في سياق الاعتراض على استعمال أرض المشروع. وتظهر محطة الركّاب ومحطة البضائع في التقرير نفسه بصفتهما منشأتين خُصّتا بمشكلة نقل من نوع آخر.",
+          "grade": "single",
+          "refs": [
+            "kassioun-deir-union-railway-conference-2009"
+          ]
+        },
+        {
+          "id": "cadastral",
+          "title": "موضع التحقّق العقاريّ",
+          "text": "تعيّن المذكّرات الجهة التي طالبت بالمحافظة على الأرض. ويبقى مخطّط الاستملاك وما قُيّد فيه من حدود المحطّة والمرفأ أساسًا لتعيين العلاقة بين المشروع واستعمال العقار.",
+          "grade": "unresolved",
+          "refs": [
+            "kassioun-deir-major-station-reservation-memo-2008",
+            "kassioun-deir-union-railway-conference-2009"
+          ]
+        }
+      ],
+      "also": [],
+      "axis": "institutions",
+      "period": "recent",
+      "topic": "حفظ أرض مشروع السكك",
+      "focus": "تعيين موضوع المذكّرة وتمييز المرفأ الجافّ من محطّة الركّاب القائمة",
+      "batch": 9,
+      "edition": 23,
+      "places": [
+        "deir"
+      ],
+      "question": "deir-major-station-dry-port-land-plan"
+    },
+    {
+      "id": "deir-tabiya-rail-section-and-bukamal-work-2010",
+      "title": "محطّة الطابية والعمل على سكة البوكمال في آذار ٢٠١٠",
+      "summary": "تُقابل الدراسة حالَ مقطع الطابية في تصريح مدير المشروع بتاريخ الهدف الكامل للسكة وأخبار تأهيلها اللاحق.",
+      "scope": "مقطع دير الزور–الطابية–البوكمال في تصريح سنة ٢٠١٠ وقراءة منشورة في ٢٠٢٥.",
+      "related": [
+        "deir-rail-tadmor-and-bukamal-escwa-1987",
+        "deir-baghdad-rail-prospect"
+      ],
+      "sections": [
+        {
+          "id": "phase",
+          "title": "القسم العلويّ المنفّذ حتى الطابية",
+          "text": "ذكر مدير المشروع جابر الصالح في آذار ٢٠١٠ تنفيذ القسم العلويّ من محطّة الدير إلى الطابية وتفريعة مرتبطة بتحميل الغاز. وذكر استثمار محطة الطابية يومها، مع أعمال جارية أو متوقّعة في المحطّات الواقعة بعدها.",
+          "grade": "single",
+          "refs": [
+            "syrianmasah-deir-boukamal-rail-work-march2010"
+          ]
+        },
+        {
+          "id": "goals",
+          "title": "مواعيد المشروع ونطاق نسب الإنجاز",
+          "text": "وضع التصريح نهاية ٢٠١١ أفقًا للانتهاء من السكة كاملة، وفرّق بين نسبة التنفيذ الإجماليّة البالغة ٨١٪، ونسبة تقارب ٩٤٪ لأعمال قسم بعينه. تبقى القيم منسوبة إلى نطاقاتها في تصريح آذار.",
+          "grade": "single",
+          "refs": [
+            "syrianmasah-deir-boukamal-rail-work-march2010"
+          ]
+        },
+        {
+          "id": "later-rehab",
+          "title": "وصلة البوكمال في قراءة لاحقة",
+          "text": "وصفت دراسة منشورة بعد ٢٠٢٤ محاولات إعادة تأهيل قسم من خطّ البوكمال–الدير وتعثر المشروع الأوسع. وتدلّ المقابلة على ضرورة العثور على محاضر استلام المقاطع التي تجاوزت الطابية لتعيين مواضع تنفيذها وسنواتها.",
+          "grade": "unresolved",
+          "refs": [
+            "syrianmasah-deir-boukamal-rail-work-march2010",
+            "sydialogue-rail-transport-deir-boukamal-rehab"
+          ]
+        }
+      ],
+      "also": [],
+      "axis": "economy",
+      "period": "recent",
+      "topic": "مراحل تنفيذ خطّ البوكمال",
+      "focus": "تمييز مقطع مستثمر عن الوصلة الحدوديّة الكاملة",
+      "batch": 9,
+      "edition": 23,
+      "places": [
+        "deir",
+        "abu-kamal",
+        "mayadin",
+        "tabiya-rail-station"
+      ],
+      "question": "deir-tabiya-bukamal-rail-segment-acceptance"
+    },
+    {
+      "id": "deir-old-airfield-recouly-journey-1922",
+      "title": "حقل الطيران عند آخر بيوت الدير في رحلة ريمون روكولي",
+      "summary": "تتتبّع الدراسة موضع النزول في شهادة منشورة سنة ١٩٢٢ وتربطه بملفّ المطار القديم.",
+      "scope": "رحلة حلب إلى دير الزور كما نُشرت في تشرين الأوّل ١٩٢٢.",
+      "related": [
+        "deir-old-airfield-hittin-name",
+        "deir-aleppo-airmail-and-surface-1922-1925"
+      ],
+      "sections": [
+        {
+          "id": "flight",
+          "title": "حلب ومنظر اقتراب الطائرة",
+          "text": "بدأ روكولي هذا المقطع من الرحلة من حقل طيران حلب، ووصف انكشاف المدينة والنهر والجزيرة عند الاقتراب. تنتظم هذه المعالم في وصف متتابع يبدأ في ص ٣٩٠ ويصل إلى نزوله في الدير في ص ٣٩٢.",
+          "grade": "original",
+          "refs": [
+            "recouly-deir-airfield-1922"
+          ]
+        },
+        {
+          "id": "landfall",
+          "title": "المهبط عند طرف البناء",
+          "text": "يضع الكاتب المهبط عند طرف المدينة بمحاذاة آخر بيوتها كما رآها. وهذه قرينة مبكّرة على جوار المهبط للبناء في زمن الرحلة. ويُحفظ في الفهرس تعبيره المكانيّ بجوار أخبار حيّ المطار القديم.",
+          "grade": "original",
+          "refs": [
+            "recouly-deir-airfield-1922"
+          ]
+        },
+        {
+          "id": "dating",
+          "title": "تأريخ الشهادة وتعيين الموضع",
+          "text": "تاريخ المجلة هو تشرين الأوّل ١٩٢٢، ووصف الكاتب الجوّ على أنّه في الربيع. يفيد جمع الشهادة مع مخطّط معاصر أو سجلّ هبوط في تعيين تاريخ الرحلة ومكان الحقل بالنسبة إلى حدود حيّ حطّين لاحقًا.",
+          "grade": "unresolved",
+          "refs": [
+            "recouly-deir-airfield-1922"
+          ]
+        }
+      ],
+      "also": [],
+      "axis": "geography",
+      "period": "modern",
+      "topic": "شهادة عن مهبط الدير المبكّر",
+      "focus": "مدى دقّة وصف الموقع وقرينة تاريخ النشر",
+      "batch": 9,
+      "edition": 23,
+      "places": [
+        "deir",
+        "old-airport"
+      ],
+      "question": "old-airfield-hittin-perimeter"
+    },
+    {
+      "id": "deir-damascus-civil-air-service-2008-2011",
+      "title": "خطّ دمشق–دير الزور في خبرَي استئناف ٢٠٠٨ وتعرفة ٢٠١١",
+      "summary": "تجمع الدراسة خبر العودة بعد الصيانة وقرينة على تعرفة الخطّ الداخلي بعد ثلاث سنوات.",
+      "scope": "مطار دير الزور وخطّ دمشق في شباط ٢٠٠٨ وأيّار ٢٠١١.",
+      "related": [
+        "deir-old-airfield-recouly-journey-1922",
+        "deir-airport-civil-reopening-damascus-kuwait-2026"
+      ],
+      "sections": [
+        {
+          "id": "resumption",
+          "title": "موعد العودة بعد الصيانة",
+          "text": "نقل تقرير ٦ شباط ٢٠٠٨ عن فرع الطيران أنّ المطار أصبح جاهزًا للعمل النهاريّ بعد إغلاق للصيانة. وعيّن مدير الفرع اليوم التالي موعدًا لأوّل رحلة من دمشق في برنامج معلن للذهاب والإياب.",
+          "grade": "single",
+          "refs": [
+            "zaman-deir-airport-domestic-return-feb2008"
+          ]
+        },
+        {
+          "id": "fare",
+          "title": "تعرفة المقطع سنة ٢٠١١",
+          "text": "أعلن الناقل تخفيض أجرة المقطع الواحد بين دمشق ودير الزور اعتبارًا من ٥ أيّار ٢٠١١. ويذكر الخبر أنّها صارت ١٬٢٥٠ ليرة سوريّة متضمّنة الرسوم والضرائب، مقابل ألفَي ليرة قبل التعديل.",
+          "grade": "single",
+          "refs": [
+            "shamfm-damascus-deir-airfare-may2011"
+          ]
+        },
+        {
+          "id": "continuity",
+          "title": "علامتان في تاريخ خدمة واحدة",
+          "text": "يعطي الإعلانان قيدَين يفصل بينهما نحو ثلاث سنوات. وتبقى وتيرة التشغيل خلال المدة معلّقة بجداول الشهور وسجلّ الرحلات، لأنّ الخبر الأوّل يؤرّخ بدء برنامج والثاني يؤرّخ تغيير سعره.",
+          "grade": "unresolved",
+          "refs": [
+            "zaman-deir-airport-domestic-return-feb2008",
+            "shamfm-damascus-deir-airfare-may2011"
+          ]
+        }
+      ],
+      "also": [],
+      "axis": "institutions",
+      "period": "recent",
+      "topic": "الطيران الداخليّ قبل توقّف الخدمة المدنيّة",
+      "focus": "تمييز موعد الاستئناف من دليل استمرار تسعير الخدمة",
+      "batch": 9,
+      "edition": 23,
+      "places": [
+        "deir",
+        "damascus-city",
+        "deir-international-civil-airport"
+      ]
+    },
+    {
+      "id": "deir-kuwait-jazeera-announcement-2009-return-2026",
+      "title": "خطّ الجزيرة بين الكويت ودير الزور في إعلان ٢٠٠٩ ورحلة ٢٠٢٦",
+      "summary": "تقابل الدراسة بيان إطلاق الوجهة في مطلع ٢٠٠٩ ببيان تنفيذ رحلة الشركة في آب ٢٠٢٦.",
+      "scope": "الكويت ودير الزور في خبرين عن الناقل نفسه، تفصل بينهما سبعة عشر عامًا.",
+      "related": [
+        "deir-airport-civil-reopening-damascus-kuwait-2026",
+        "deir-damascus-civil-air-service-2008-2011"
+      ],
+      "sections": [
+        {
+          "id": "old-launch",
+          "title": "الخطّ في الأنباء الكويتيّة",
+          "text": "نقلت الصحيفة في ١٥ كانون الثاني ٢٠٠٩ عن طيران الجزيرة إعلان رحلتين أسبوعيًّا من الكويت إلى الدير. وسمّى البيان يومَي الثلاثاء والجمعة للجدول الذي أُعلن وقتها.",
+          "grade": "single",
+          "refs": [
+            "alanba-jazeera-deir-kuwait-launch-jan2009"
+          ]
+        },
+        {
+          "id": "new-flight",
+          "title": "تسيير رحلة الشركة في آب ٢٠٢٦",
+          "text": "أرّخت طيران الجزيرة في ٨ آب ٢٠٢٦ تسيير أولى رحلاتها في الدورة الجديدة. وتتعلّق الأوليّة في بيانها بتشغيل الناقل رحلته إلى الدير، ضمن شبكته الكويتيّة.",
+          "grade": "original",
+          "refs": [
+            "jazeera-deir-kuwait-first-company-flight-aug2026"
+          ]
+        },
+        {
+          "id": "date-distinction",
+          "title": "خطّ الكويت في خبرَي الخامس والثامن",
+          "text": "وثّقت سانا رحلة من الكويت للخطوط الجويّة السوريّة في ٥ آب. ويضيف بيان ٨ آب رحلة طيران الجزيرة. يتيح ذكر الناقل والتاريخ تعيين كلّ واقعة عند قراءة أخبار بدء خدمة الكويت.",
+          "grade": "single",
+          "refs": [
+            "sana-deir-airport-first-reopened-flights-aug2026",
+            "jazeera-deir-kuwait-first-company-flight-aug2026"
+          ]
+        }
+      ],
+      "also": [],
+      "axis": "institutions",
+      "period": "recent",
+      "topic": "تاريخ خطّ الكويت الخاصّ بطيران الجزيرة",
+      "focus": "فصل إطلاق الجدول السابق عن بدء الدورة اللاحقة",
+      "batch": 9,
+      "edition": 23,
+      "places": [
+        "deir",
+        "deir-international-civil-airport"
+      ]
+    },
+    {
+      "id": "deir-airport-civil-rehabilitation-2025-2026",
+      "title": "مراحل تأهيل مطار الدير المدنيّ من أيلول ٢٠٢٥ إلى تمّوز ٢٠٢٦",
+      "summary": "تؤرّخ ثلاثة أخبار متتابعة زيارة التهيئة وبداية العمل ثمّ إعلان إنجاز مراحله الأساسيّة.",
+      "scope": "مطار دير الزور، من زيارة وفد الطيران المدنيّ إلى إعلان جاهزيّة الاستقبال.",
+      "related": [
+        "deir-damascus-civil-air-service-2008-2011",
+        "deir-airport-civil-reopening-damascus-kuwait-2026"
+      ],
+      "sections": [
+        {
+          "id": "visit",
+          "title": "زيارة التهيئة",
+          "text": "أرّخ خبر ٢٩ أيلول ٢٠٢٥ وصول وفد من هيئة الطيران المدنيّ إلى المطار لبدء مسار إعادة التأهيل. يثبت خبر اليوم وجود زيارة عمل للمنشأة.",
+          "grade": "single",
+          "refs": [
+            "sana-deir-airport-visit-sept2025"
+          ]
+        },
+        {
+          "id": "works",
+          "title": "موعد بدء العمل في خبر حزيران",
+          "text": "أعاد خبر اجتماع ٢ حزيران ٢٠٢٦ تاريخ بدء الأعمال إلى ٤ شباط من العام نفسه. واستعرض الاجتماع إجراءات المرحلة النهائيّة، فصار لبداية الأعمال في هذا التسلسل تاريخ مذكور إلى جانب تاريخ الزيارة السابقة.",
+          "grade": "single",
+          "refs": [
+            "sana-deir-airport-civil-rehab-june2026"
+          ]
+        },
+        {
+          "id": "readiness",
+          "title": "إنجاز المرحلة الأساسيّة",
+          "text": "صرّحت إدارة المطار في ١٥ تمّوز بإنجاز مراحل التأهيل الأساسيّة، مع استمرار إجراءات التشغيل والتنظيم قبل الافتتاح. وتُحفظ هذه الجاهزيّة بقيد يسبق خبر استقبال الطائرات في آب.",
+          "grade": "single",
+          "refs": [
+            "sana-deir-airport-readiness-july2026",
+            "sana-deir-airport-first-reopened-flights-aug2026"
+          ]
+        }
+      ],
+      "also": [],
+      "axis": "institutions",
+      "period": "recent",
+      "topic": "تأهيل منشأة النقل الجوّي المدنيّ",
+      "focus": "تمييز زيارة البدء والإنجاز الأساسيّ ووضع المطار في الخدمة",
+      "batch": 9,
+      "edition": 23,
+      "places": [
+        "deir",
+        "deir-international-civil-airport"
+      ]
+    },
+    {
+      "id": "deir-airport-civil-reopening-damascus-kuwait-2026",
+      "title": "رحلتا دمشق والكويت عند استئناف مطار دير الزور في ٥ آب ٢٠٢٦",
+      "summary": "تحفظ الدراسة واقعتَي الاستقبال في يوم واحد وتربطهما بتوصيف العودة المدنيّة في دليل الهيئة.",
+      "scope": "مطار دير الزور، رحلتا الخطوط الجويّة السوريّة في ٥ آب ٢٠٢٦.",
+      "related": [
+        "deir-airport-civil-rehabilitation-2025-2026",
+        "deir-kuwait-jazeera-announcement-2009-return-2026"
+      ],
+      "sections": [
+        {
+          "id": "damascus",
+          "title": "استقبال رحلة الداخل",
+          "text": "بحسب خبر الاستئناف، وصلت رحلة الخطوط الجويّة السوريّة من دمشق في وقت مبكّر من يوم ٥ آب ٢٠٢٦. وهي الرحلة الداخليّة الأولى في برنامج العودة الذي يصفه الخبر.",
+          "grade": "single",
+          "refs": [
+            "sana-deir-airport-first-reopened-flights-aug2026"
+          ]
+        },
+        {
+          "id": "kuwait",
+          "title": "وصول الرحلة الدوليّة",
+          "text": "استقبل المطار في اليوم نفسه رحلة قادمة من الكويت للناقل السوريّ. وفي بطاقة الرحلة يحفظ الأرشيف الناقل والوجهة إلى جانب التاريخ، لأنّ أخبار الأيام التالية تتعلّق بناقل آخر على الخطّ نفسه.",
+          "grade": "single",
+          "refs": [
+            "sana-deir-airport-first-reopened-flights-aug2026",
+            "jazeera-deir-kuwait-first-company-flight-aug2026"
+          ]
+        },
+        {
+          "id": "directory",
+          "title": "الاستئناف في دليل الهيئة",
+          "text": "يعتمد دليل الهيئة آب ٢٠٢٦ شهرًا لعودة الحركة المدنيّة، ويعرض الرحلات الداخليّة إلى دمشق والدوليّة المنتظمة. يثبّت خبر يوم الافتتاح التاريخ الأدقّ والرحلتين، ويُعنى الدليل بالتعريف بالخدمة بعد عودتها.",
+          "grade": "corroborated",
+          "refs": [
+            "gaca-dez-civil-reopening-overview",
+            "sana-deir-airport-first-reopened-flights-aug2026"
+          ]
+        }
+      ],
+      "also": [],
+      "axis": "institutions",
+      "period": "recent",
+      "topic": "استئناف الرحلات المدنيّة في الدير",
+      "focus": "الفصل بين الرحلة الداخليّة والدوليّة وفق الناقل واليوم",
+      "batch": 9,
+      "edition": 23,
+      "places": [
+        "deir",
+        "damascus-city",
+        "deir-international-civil-airport"
+      ]
+    },
+    {
+      "id": "deir-egypt-air-traffic-rights-december-2026",
+      "title": "دير الزور في مذكّرة النقل الجوّي بين سوريا ومصر سنة ٢٠٢٦",
+      "summary": "تجمع الدراسة بيان توقيع المذكرة وموضع الدير في البنود المنشورة وشكل التغطية بعد الإعلان.",
+      "scope": "دير الزور ومذكّرة القاهرة في كانون الأوّل ٢٠٢٦.",
+      "related": [
+        "deir-airport-civil-reopening-damascus-kuwait-2026"
+      ],
+      "sections": [
+        {
+          "id": "signature",
+          "title": "التوقيع في القاهرة",
+          "text": "أعلنت وزارة الطيران المدنيّ المصريّة توقيع سلطتَي الطيران مذكرة لتوسعة التعاون والسعة وفتح وجهات. ونشرت الوزارة بيانها في ١٥ كانون الأوّل في سياق المنتدى الخامس للسماوات الآمنة.",
+          "grade": "original",
+          "refs": [
+            "egypt-civil-aviation-syria-mou-dec2026"
+          ]
+        },
+        {
+          "id": "deir-clause",
+          "title": "اسم الدير في البنود المنشورة",
+          "text": "أوردت صحيفة الجماهير دير الزور مع القامشلي في بند السماح برحلات من المطارات المصريّة دون قيد عدديّ. وتتيح المقابلة مع البيان المصريّ تثبيت أصل الاتفاق، فيما يتعيّن البند المتعلّق بالدير في التقرير الذي فصّل الوجهات.",
+          "grade": "single",
+          "refs": [
+            "jamahir-air-rights-egypt-deir-dec2026",
+            "egypt-civil-aviation-syria-mou-dec2026"
+          ]
+        },
+        {
+          "id": "operation",
+          "title": "قيد حقوق النقل",
+          "text": "قيّد الرصد المنشور في كانون الأوّل الوجهات المصريّة المتّصلة بالدير على أنها حقوق نقل، وبقي موعد البدء والناقل في ذلك الرصد غير معيّنين. تحفظ الدراسة الحالة التي وصفتها وثائق الشهر.",
+          "grade": "single",
+          "refs": [
+            "syriatv-deir-egypt-air-rights-dec2026"
+          ]
+        }
+      ],
+      "also": [],
+      "axis": "institutions",
+      "period": "recent",
+      "topic": "حقوق نقل الركاب بعد استئناف المطار",
+      "focus": "تمييز الإذن التنظيميّ من تسمية ناقل أو إعلان تشغيل",
+      "batch": 9,
+      "edition": 23,
+      "places": [
+        "deir",
+        "deir-international-civil-airport"
+      ]
+    },
+    {
+      "id": "deir-robini-boat-bridge-photo-1922",
+      "title": "جسر القوارب على الفرات في قيد صورة ٢٠ آذار ١٩٢٢",
+      "summary": "تقابل الدراسة بطاقة صورة روبيني بصور معبر الدير في صحافة العام نفسه وخبر الجسر المعلّق اللاحق.",
+      "scope": "مدينة دير الزور على الفرات، قيد صورة من آذار ١٩٢٢.",
+      "related": [
+        "deir-old-airfield-recouly-journey-1922",
+        "deir-suspension-bridge-inauguration-23-may-1931"
+      ],
+      "sections": [
+        {
+          "id": "archive",
+          "title": "رقم الحفظ وتاريخ الالتقاط",
+          "text": "تفهرس لا كورنوف صورة جوّيّة التقطها روبيني في ٢٠ آذار ١٩٢٢، في مجموعة أوراق هنري غورو. ويعيّن قيد الصورة موضعها في الدير ورقمها A004293، وفي الألبوم تقع عند اللوح ٢٧.",
+          "grade": "single",
+          "refs": [
+            "fr-diplomatic-robini-deir-boat-bridge-march1922"
+          ]
+        },
+        {
+          "id": "names",
+          "title": "تسميتان في مصدرين",
+          "text": "يسمّي قيد روبيني جسر قوارب على الفرات. وفي ص ٣٩٤ من مجلة سكربنرز صورتان توضيحيّتان لجسر الدير، يصف تعليق إحداهما المعبر بالقديم. يظلّ وصف كلّ لقطة مقترنًا بتسميتها في مصدرها.",
+          "grade": "single",
+          "refs": [
+            "fr-diplomatic-robini-deir-boat-bridge-march1922",
+            "recouly-deir-euphrates-bridge-views-1922"
+          ]
+        },
+        {
+          "id": "span",
+          "title": "الصورة ومطلع الثلاثينيّات",
+          "text": "يؤرّخ قيد القوارب معبرًا قبل افتتاح الجسر المعلّق في أيّار ١٩٣١. وتفيد مقابلة اللوح الأرشيفيّ بالصور المنشورة ورسم ضفّتَي النهر في ضبط علاقة المعبرين وموقع كلّ منهما.",
+          "grade": "unresolved",
+          "refs": [
+            "fr-diplomatic-robini-deir-boat-bridge-march1922",
+            "recouly-deir-euphrates-bridge-views-1922",
+            "pcm-deir-suspension-bridge-inauguration-1931"
+          ]
+        }
+      ],
+      "also": [],
+      "axis": "geography",
+      "period": "modern",
+      "topic": "تعيين معبر تاريخيّ في سجلّ صورة",
+      "focus": "تمييز اسم المعبر في القيد من موضعه وعلاقته بصور أخرى",
+      "batch": 9,
+      "edition": 23,
+      "places": [
+        "deir",
+        "suspension-bridge",
+        "boat-bridge-deir-1922"
+      ],
+      "question": "deir-robini-boat-bridge-plate-alignment"
+    },
+    {
+      "id": "deir-maunsell-sheet44-map-catalogues-1915",
+      "title": "ورقة دير الزور رقم ٤٤ في فهرسَي طوكيو وأثينا",
+      "summary": "تقابل الدراسة بيانات ورقة مونسِل ومقياسها ومصادر تركيبها قبل نسخ أيّ مسار منها.",
+      "scope": "دير الزور والحلبيّة في ورقة خرائط رُسمت وطُبعت في آذار ١٩١٥.",
+      "related": [
+        "deir-bell-map-jerablus-hit-1910",
+        "deir-robini-boat-bridge-photo-1922"
+      ],
+      "sections": [
+        {
+          "id": "identifier",
+          "title": "رقم الورقة ومقياسها",
+          "text": "يضع فهرس طوكيو الورقة في سلسلة خرائط شرق تركيا الآسيويّة تحت الرقم ٤٤، ضمن مجموعة GSGS 1522a. ويذكر مقياس ١ إلى ٢٥٠ ألفًا، واسم مونسِل وتاريخ الرسم والطباعة في آذار ١٩١٥.",
+          "grade": "single",
+          "refs": [
+            "tokyo-cinii-deir-maunsell-sheet44-1915"
+          ]
+        },
+        {
+          "id": "inset",
+          "title": "الحلبيّة في المنظر الملحق",
+          "text": "يتضمّن الوصف منظرًا إلى الشمال من آثار الحلبيّة، وهو ملحق بالورقة. وتذكر بطاقة أثينا في مراجع الإعداد بعثة تشِسني وتقارير ملاحة الفرات من البيرة إلى الفلوجة وورقة نصيبين.",
+          "grade": "single",
+          "refs": [
+            "tokyo-cinii-deir-maunsell-sheet44-1915",
+            "bsa-deir-maunsell-sheet44-geographic-sources"
+          ]
+        },
+        {
+          "id": "digitization",
+          "title": "حدود الرسم من القيد",
+          "text": "يسمح رقم الورقة والفهرسان بتتبّع نسختها، وتبقى قراءة الطريق والرموز مرتبطة بصورة الأصل ومفتاحه. تاريخ الطبع يؤرّخ صدور الورقة، بينما تنتمي مراجع تركيبها إلى سنوات متعدّدة.",
+          "grade": "unresolved",
+          "refs": [
+            "tokyo-cinii-deir-maunsell-sheet44-1915",
+            "bsa-deir-maunsell-sheet44-geographic-sources"
+          ]
+        }
+      ],
+      "also": [],
+      "axis": "geography",
+      "period": "ottoman",
+      "topic": "تعيين خريطة تاريخية ومصادر إعدادها",
+      "focus": "مطابقة هوية الورقة وحدود الاستدلال بالفهرس",
+      "batch": 9,
+      "edition": 23,
+      "places": [
+        "deir",
+        "halabiya-zenobia"
+      ],
+      "question": "deir-maunsell-map-sheet44-legend"
+    },
+    {
+      "id": "deir-hattab-mosul-road-motor-garage-1922",
+      "title": "كراج رؤوف الحطّاب وطريق الموصل–دير الزور سنة ١٩٢٢",
+      "summary": "تقرأ الدراسة خبر خدمة نقل تجاريّة تربط محطة الشرقاط والموصل بالدير وحلب.",
+      "scope": "الشرقاط والموصل ودير الزور وحلب في بحثين عن النقل في سنة ١٩٢٢.",
+      "related": [
+        "deir-bassam-caravan-and-car-1923",
+        "deir-archer-winter-drive-euphrates-1921"
+      ],
+      "sections": [
+        {
+          "id": "operator",
+          "title": "جهة النقل في الموصل",
+          "text": "يضع جاكييه كراج رؤوف الحطّاب وشركاه في الموصل، ويذكر أن الشركة عرضت النقل بالسيّارات إلى الدير وحلب في سنة ١٩٢٢. ترد هذه الخبرة في مطلع ظهور مركبات على مسار القوافل القديم.",
+          "grade": "single",
+          "refs": [
+            "jaquier-thesis-mosul-and-euphrates-motor-travel-2022",
+            "jaquier-syria-iraq-garages-routes-2024"
+          ]
+        },
+        {
+          "id": "transfer",
+          "title": "نقطة التحويل في الشرقاط",
+          "text": "تزيد الأطروحة ذكر الشرقاط بوصفها محطّة حديديّة في جانب العراق، وتصف خدمة الكراج من هذه الناحية إلى الموصل والدير وحلب. ويظهر في عرضها استعمال مركبات فورد وسيّارات تالبوت.",
+          "grade": "single",
+          "refs": [
+            "jaquier-thesis-mosul-and-euphrates-motor-travel-2022"
+          ]
+        },
+        {
+          "id": "advert",
+          "title": "الشاهد الصحفيّ المطلوب",
+          "text": "تحيل الأطروحة إلى إعلان في صحيفة بغداد في ٢٥ آب ١٩٢٢ وإلى خبر رحلة في عدد ١١ تشرين الثاني. وبمقابلة الإعلان مع خبر المتن يمكن تعيين أسعار الخدمة ومواعيدها كما طبعتها الصحيفة.",
+          "grade": "unresolved",
+          "refs": [
+            "jaquier-thesis-mosul-and-euphrates-motor-travel-2022"
+          ]
+        }
+      ],
+      "also": [],
+      "axis": "economy",
+      "period": "modern",
+      "topic": "شركات النقل على طريق القوافل",
+      "focus": "تمييز موضع تبديل القطار والسيّارة ومجال خدمة الشركة",
+      "batch": 9,
+      "edition": 23,
+      "places": [
+        "deir",
+        "mosul-city",
+        "aleppo-city",
+        "sharqat-town"
+      ],
+      "question": "deir-hattab-1922-trade-advert-name"
+    },
+    {
+      "id": "deir-archer-winter-drive-euphrates-1921",
+      "title": "رحلة شتويّة إلى الدير بالسيّارة في رواية ليرد آرتشر",
+      "summary": "تحفظ الدراسة تاريخ مذكرة آرتشر وتسلسل طريق الفرات وفرق المدّة الذي نسبه إلى حال الطريق.",
+      "scope": "الفرات من العراق إلى دير الزور وحلب في أواخر ١٩٢١ ومذكّرة كانون الثاني ١٩٢٢.",
+      "related": [
+        "deir-rawi-ibn-aqab-caravan-1921-stages",
+        "deir-hattab-mosul-road-motor-garage-1922"
+      ],
+      "sections": [
+        {
+          "id": "source",
+          "title": "المذكّرة والقادمون من بغداد",
+          "text": "يحيل جاكييه إلى مذكرة ليرد آرتشر المرفوعة إلى هيئة إغاثة الشرق الأدنى في ٨ كانون الثاني ١٩٢٢. ويؤرّخ السفر من بغداد إلى حلب في أواخر ١٩٢١، ويذكر زوجته ومصوّرًا ضمن جماعة السفر.",
+          "grade": "single",
+          "refs": [
+            "jaquier-thesis-mosul-and-euphrates-motor-travel-2022"
+          ]
+        },
+        {
+          "id": "winter",
+          "title": "السيّارتان ومدّة الشتاء",
+          "text": "يذكر العرض أنّ الرحلة جرت في سيّارتَي فورد لسائقين قادمين من حلب. ويورد ستة أيّام مدّة للسفر في الطقس الذي واجه الجماعة، ويقابلها بتقدير ثلاثة أيّام في الموسم الجافّ.",
+          "grade": "single",
+          "refs": [
+            "jaquier-thesis-mosul-and-euphrates-motor-travel-2022"
+          ]
+        },
+        {
+          "id": "deir",
+          "title": "الاجتماع في الدير",
+          "text": "يلتقي المسافرون في الدير ركبًا من السيّارات ويواصلون معه إلى حلب، بحسب مادة المذكرة. ويظلّ يوم الدخول إلى الدير ووقت مغادرته من التفاصيل التي يمكن تثبيتها عند مقابلة النصّ المحفوظ.",
+          "grade": "unresolved",
+          "refs": [
+            "jaquier-thesis-mosul-and-euphrates-motor-travel-2022"
+          ]
+        }
+      ],
+      "also": [],
+      "axis": "economy",
+      "period": "modern",
+      "topic": "السفر بالسيّارة في موسم المطر",
+      "focus": "تمييز مقدار السفر المشهود من تقدير مدته في الموسم الجافّ",
+      "batch": 9,
+      "edition": 23,
+      "places": [
+        "deir",
+        "abu-kamal",
+        "aleppo-city",
+        "baghdad-city",
+        "ramadi-city"
+      ]
+    },
+    {
+      "id": "deir-abu-kamal-shared-car-tawfiq-jana-1928",
+      "title": "من الدير إلى البوكمال وعانة في رحلة توفيق جنا سنة ١٩٢٨",
+      "summary": "تقرأ الدراسة خبر السفر على مراحل ومواضع المبيت وانتظار سيارة مشتركة.",
+      "scope": "دير الزور والبوكمال وعانة والرمادي وبغداد، كما وردت في رواية صحفيّة من ١٩٢٨.",
+      "related": [
+        "deir-hattab-mosul-road-motor-garage-1922",
+        "deir-archer-winter-drive-euphrates-1921"
+      ],
+      "sections": [
+        {
+          "id": "newspaper",
+          "title": "نسبة الرحلة إلى «الشعب»",
+          "text": "يعزو جاكييه رواية السفر إلى توفيق جنا صاحب صحيفة «الشعب»، ويُحيل إلى حلقة من رحلته إلى العراق طُبعت في ١١ كانون الأوّل ١٩٢٨، في الصفحة الثانية. تقوم قراءة الأرشيف هنا على وصف الباحث وإحالته إلى الصحيفة.",
+          "grade": "single",
+          "refs": [
+            "jaquier-sukhna-and-jana-road-travel-2024"
+          ]
+        },
+        {
+          "id": "stages",
+          "title": "منازل الطريق شرق الدير",
+          "text": "يضع العرض البوكمال عند المبيت الأوّل بعد الدير، ثمّ عانة والرمادي. ويذكر في عانة كراجًا تتاح فيه أسرّة، وأنّ المسافر بات بدعوة من رجل شرطة. وتُقرأ هذه المنازل على أنّها ترتيب التجربة التي رواها جنا.",
+          "grade": "single",
+          "refs": [
+            "jaquier-sukhna-and-jana-road-travel-2024"
+          ]
+        },
+        {
+          "id": "waiting",
+          "title": "الانتظار قبل الركوب من الرمادي",
+          "text": "يروي العرض أنّ جنا أمضى وقتًا في سوق الرمادي بسبب غياب سيّارة مغادرة صباحًا. ووجد في اليوم التالي وسيلةً إلى بغداد بعد انتظار في كراج. يوضح هذا التفصيل أثر انتظار الركّاب والسيّارات في طول رحلة متعدّدة المقاطع.",
+          "grade": "single",
+          "refs": [
+            "jaquier-sukhna-and-jana-road-travel-2024"
+          ]
+        }
+      ],
+      "also": [],
+      "axis": "economy",
+      "period": "modern",
+      "topic": "مراحل رحلة السيّارات المشتركة",
+      "focus": "تمييز محطة الطريق من مدّة الانتظار والمبيت",
+      "batch": 9,
+      "edition": 23,
+      "places": [
+        "deir",
+        "abu-kamal",
+        "anah-town",
+        "baghdad-city",
+        "ramadi-city"
+      ],
+      "question": "deir-jana-al-shaab-issue-and-signature"
+    },
+    {
+      "id": "sukhna-khans-garages-road-services-1937",
+      "title": "كراجات السخنة وخدمات السائقين على طريق البادية في الثلاثينيّات",
+      "summary": "تقابل الدراسة قيد كتاب دو بوشمان بقراءة ما حفظه عن ثلاثة كراجات بين تدمر والدير.",
+      "scope": "السخنة على طريق تدمر–دير الزور في دراسة مطبوعة سنة ١٩٣٧ وقراءة لاحقة.",
+      "related": [
+        "deir-qutayfa-sukhna-palmyra-road-seasonality-1949",
+        "deir-badiya-road-kurd-ali-1927"
+      ],
+      "sections": [
+        {
+          "id": "book",
+          "title": "قيد الدراسة القديمة",
+          "text": "تثبت فهرسة كتاب ألبير دو بوشمان صدوره عن المعهد الفرنسيّ بدمشق في ١٩٣٧. ويفيد ضبط الكتاب في ردّ خبر الكراجات إلى الدراسة الموضعيّة التي سمّت السخنة بلدة قوافل صغيرة.",
+          "grade": "single",
+          "refs": [
+            "boucheman-sukhna-caravan-town-bibliographic-1937",
+            "jaquier-sukhna-and-jana-road-travel-2024"
+          ]
+        },
+        {
+          "id": "services",
+          "title": "الخان والكراج في وصف الخدمة",
+          "text": "ينقل جاكييه عن الدراسة وجود ثلاثة كراجات في السخنة في مطلع الثلاثينيّات. احتفظت ببنية الخان في وصفه، وأضافت إلى المبيت والطعام تزويد السائقين بالوقود، فصارت محطّة خدمة على السفر بالسيّارة.",
+          "grade": "single",
+          "refs": [
+            "jaquier-sukhna-and-jana-road-travel-2024"
+          ]
+        },
+        {
+          "id": "names",
+          "title": "اسمَا امرأتين في قيد النقل",
+          "text": "يحفظ البحث الصيغتين اللاتينيّتين Fodda bent Mezyed وSagra bent Barakat لامرأتين ارتبط اسماهما بهذه الخدمة. وتقتضي قراءة الرسم العربيّ وسياقه مقابلة النصّ المطبوع بمادّة محليّة قبل اعتماد لقب أسريّ أو نسبة.",
+          "grade": "unresolved",
+          "refs": [
+            "jaquier-sukhna-and-jana-road-travel-2024",
+            "boucheman-sukhna-caravan-town-bibliographic-1937"
+          ]
+        }
+      ],
+      "also": [],
+      "axis": "economy",
+      "period": "modern",
+      "topic": "أدوار كراجات البادية قبل الورش الحديثة",
+      "focus": "تعيين وظائف المحطّة وأسماء من خدموا المسافرين في حدود المصدر",
+      "batch": 9,
+      "edition": 23,
+      "places": [
+        "deir",
+        "sukhna-road-town",
+        "palmyra-town"
+      ],
+      "question": "sukhna-fodda-sagra-original-name-forms"
+    },
+    {
+      "id": "deir-raqqa-culvert-inspection-and-khneifis-2026",
+      "title": "عبّارة خنيفيس وعودة المرور بين الرقة والدير في تشرين الثاني ٢٠٢٦",
+      "summary": "تؤرّخ الدراسة انقطاع الطريق عند تحويلة خنيفيس، ثمّ إنجاز العبّارة والممرّ وإعلان استئناف المرور.",
+      "scope": "معدان على طريق الرقة ودير الزور، من ٢٩ تشرين الأوّل إلى ٣ تشرين الثاني ٢٠٢٦.",
+      "related": [
+        "deir-raqqa-culverts-inspection-october-2026",
+        "suwaiya-wadi-ali-bridge-and-detour-2026"
+      ],
+      "sections": [
+        {
+          "id": "survey",
+          "title": "خنيفيس ومواضع الكشف السابقة",
+          "text": "يضع خبر المتابعة تحويلة خنيفيس في معدان. أمّا كشفُ الثامن من تشرين الأوّل فقد سمّى الطريف والقصبي ضمن تقدير حاجات الطريق. يربط الأرشيف القيدين بمحور الرقة والدير، ويحفظ مؤشّر الموضع والعمل لكلّ حدث.",
+          "grade": "single",
+          "refs": [
+            "sana-deir-raqqa-culvert-survey-october-2026",
+            "ultrasyria-raqqa-deir-flood-khneifis-nov2026"
+          ]
+        },
+        {
+          "id": "flood",
+          "title": "الانقطاع عند تحويلة خنيفيس",
+          "text": "يرجع تقرير المتابعة تاريخ انقطاع الطريق عند تحويلة جسر خنيفيس في معدان إلى ٢٩ تشرين الأوّل، عقب السيول والأمطار. يعيّن هذا المصدر موضع الانقطاع داخل محور الرقّة والدير.",
+          "grade": "single",
+          "refs": [
+            "ultrasyria-raqqa-deir-flood-khneifis-nov2026"
+          ]
+        },
+        {
+          "id": "reopening",
+          "title": "العبّارة المجاورة والممرّ",
+          "text": "في ٣ تشرين الثاني أُعلن استئناف الحركة بعد إنشاء عبّارة مائيّة وتجهيز ممرّ للمركبات بجوار الجسر. يتّفق التقريران في وصف الأعمال المرافقة للعبور؛ وتبقى محاضر الكشف أساسًا لتتبّع ما أُنجز في الطريف والقصبي في وقت لاحق.",
+          "grade": "corroborated",
+          "refs": [
+            "ultrasyria-raqqa-deir-flood-khneifis-nov2026",
+            "furat-khneifis-culvert-raqqa-deir-nov2026"
+          ]
+        }
+      ],
+      "also": [],
+      "axis": "geography",
+      "period": "recent",
+      "topic": "صيانة العبارات بعد جريان السيول",
+      "focus": "فصل مواقع الكشف من موقع المشكلة اللاحقة ومن الأعمال المنجزة",
+      "batch": 9,
+      "edition": 23,
+      "places": [
+        "deir",
+        "raqqa",
+        "tabni-town",
+        "maadan-town"
+      ],
+      "question": "deir-raqqa-culvert-maintenance-follow-up"
+    },
+    {
+      "id": "deir-transport-directorate-civil-reopening-july-2026",
+      "title": "عودة مديريّة النقل بدير الزور بعد تأهيل صالة المعاملات",
+      "summary": "توثّق الدراسة افتتاح المبنى وطريقة استقبال المراجعين ونطاق الأرقام الوزاريّة اللاحقة.",
+      "scope": "مدينة دير الزور في ١٤ تمّوز ٢٠٢٦ ومراجعة نشاط المديريات في الشهر نفسه.",
+      "related": [
+        "deir-city-bus-lines-2026",
+        "deir-airport-civil-rehabilitation-2025-2026"
+      ],
+      "sections": [
+        {
+          "id": "opening",
+          "title": "يوم افتتاح المديريّة",
+          "text": "يؤرّخ تقرير ١٤ تمّوز افتتاح معاون وزير النقل محمّد رحّال للمبنى بعد إعادة تأهيله. ويذكر التقرير خدمات منها تسجيل سيّارات التجربة ونقل الملكيّة وتجديد الرخص.",
+          "grade": "single",
+          "refs": [
+            "sana-deir-transport-directorate-reopening-july2026"
+          ]
+        },
+        {
+          "id": "workflow",
+          "title": "وصف العمل في الصالة",
+          "text": "ذكر مدير النقل نجدت الصالح دور مشرف الصالة في تلقّي المستندات وتوزيعها، وسمّى الدوائر الفنيّة والقانونيّة ورخص السير والمعلوماتيّة والديوان ضمن المديريّة. يقدّم الوصف صورة آليّة العمل التي أُعلنت عند العودة.",
+          "grade": "single",
+          "refs": [
+            "sana-deir-transport-directorate-reopening-july2026"
+          ]
+        },
+        {
+          "id": "national-count",
+          "title": "المعاملات في الأرقام الإجماليّة",
+          "text": "يسمّي عرض الوزارة اللاحق مديريّة الدير في قائمة المراكز التي فُتحت. ويجمع أعداد المعاملات على مستوى المديريات في سوريا عبر فترات متعاقبة. وتبقى حصيلة الدير الشهريّة بحاجة إلى كشف خاصّ من المديريّة.",
+          "grade": "unresolved",
+          "refs": [
+            "sana-transport-offices-national-transactions-2026"
+          ]
+        }
+      ],
+      "also": [],
+      "axis": "institutions",
+      "period": "recent",
+      "topic": "تاريخ خدمات الترخيص والتسجيل",
+      "focus": "الفصل بين وصف العمل في المديريّة ومجموع المعاملات في سوريا",
+      "batch": 9,
+      "edition": 23,
+      "places": [
+        "deir"
+      ],
+      "question": "deir-transport-directorate-local-service-statistics"
     }
   ],
   "releases": [
@@ -32315,6 +34304,11 @@
       "edition": 22,
       "count": 25,
       "notes": "خمس وعشرون دراسة تبدأ دفعة «المعابر والبريد والطرق». قوبل يوم افتتاح الجسر المعلّق في نشرة الأشغال المعاصرة، وفُصلت مقترحات الجسور عن سجلات تنفيذها. توثّق الدفعة الأختام ومسارات السفر وعودة مكاتب البريد، وتضيف جداول القراءات إلى صفحات فهرس العائلات."
+    },
+    {
+      "edition": 23,
+      "count": 25,
+      "notes": "خمس وعشرون دراسة تُتمّ دفعة «المعابر والبريد والطرق». تُقرأ أظرف العشرينيّات وصور المعابر وطبعة «خطط الشام» مع نشرات السكك والطيران، ويُؤرّخ كلّ قيد بحسب ما يثبته من قرار أو إنشاء أو تشغيل. وتضاف إلى الأطلس بطاقات للمحطّات والمعابر ترتبط بوثائقها وأسئلتها المفتوحة."
     }
   ]
 }

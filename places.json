@@ -394,7 +394,32 @@
       "asharah-post-reopening-and-fibre-september-2026",
       "deir-hamidiyya-post-offices-damage-survey-jan-2026",
       "boukamal-phone-and-post-building-services-2022-2026",
-      "boukamal-bus-station-reopening-august-2025"
+      "boukamal-bus-station-reopening-august-2025",
+      "deir-aleppo-airmail-and-surface-1922-1925",
+      "deir-rakka-green-airmail-cover-july-1925",
+      "damascus-deir-relief-airmail-cover-sept-1926",
+      "deir-early-telephone-and-fiveyear-lines-table",
+      "deir-fixed-line-area-code-051-to-024-2025",
+      "deir-badiya-road-kurd-ali-1927",
+      "deir-rail-sixth-directorate-decision-788-1983",
+      "deir-rail-tadmor-and-bukamal-escwa-1987",
+      "deir-passengers-freight-station-and-union-memo-2008",
+      "deir-major-station-land-and-dry-port-memos",
+      "deir-tabiya-rail-section-and-bukamal-work-2010",
+      "deir-old-airfield-recouly-journey-1922",
+      "deir-damascus-civil-air-service-2008-2011",
+      "deir-kuwait-jazeera-announcement-2009-return-2026",
+      "deir-airport-civil-rehabilitation-2025-2026",
+      "deir-airport-civil-reopening-damascus-kuwait-2026",
+      "deir-egypt-air-traffic-rights-december-2026",
+      "deir-robini-boat-bridge-photo-1922",
+      "deir-maunsell-sheet44-map-catalogues-1915",
+      "deir-hattab-mosul-road-motor-garage-1922",
+      "deir-archer-winter-drive-euphrates-1921",
+      "deir-abu-kamal-shared-car-tawfiq-jana-1928",
+      "sukhna-khans-garages-road-services-1937",
+      "deir-raqqa-culvert-inspection-and-khneifis-2026",
+      "deir-transport-directorate-civil-reopening-july-2026"
     ],
     "questions": [
       "identify-crossings",
@@ -577,7 +602,19 @@
       "ramco-deir-hasakeh-100-95-km-contract",
       "mayadin-post-office-opening-and-first-quarter-count",
       "boukamal-wooden-and-1987-bridge-registers",
-      "deir-khaled-ali-transport-name-distinction"
+      "deir-khaled-ali-transport-name-distinction",
+      "deir-airmail-opening-first-dispatch",
+      "deir-rakka-damascus-airmail-receipt-stamps",
+      "deir-first-civil-telephone-exchange-ledger",
+      "deir-robini-boat-bridge-plate-alignment",
+      "deir-maunsell-map-sheet44-legend",
+      "deir-hattab-1922-trade-advert-name",
+      "deir-jana-al-shaab-issue-and-signature",
+      "deir-rail-passenger-station-service-register",
+      "deir-major-station-dry-port-land-plan",
+      "deir-tabiya-bukamal-rail-segment-acceptance",
+      "deir-raqqa-culvert-maintenance-follow-up",
+      "deir-transport-directorate-local-service-statistics"
     ],
     "area": "city",
     "lat": 35.33117867,
@@ -708,7 +745,8 @@
       "deir-suspension-bridge-inauguration-23-may-1931",
       "deir-bridge-materials-jerablus-rail-and-river-1931",
       "deir-euphrates-two-channels-bridges-finne-1951",
-      "deir-bridge-airmail-1940-design-and-registered-cover"
+      "deir-bridge-airmail-1940-design-and-registered-cover",
+      "deir-robini-boat-bridge-photo-1922"
     ],
     "questions": [
       "identify-crossings",
@@ -944,11 +982,13 @@
     "articles": [
       "halabiya-textiles",
       "halabiya-fieldwork",
-      "deir-halabiya-zalabiya-bell-photo-sequence"
+      "deir-halabiya-zalabiya-bell-photo-sequence",
+      "deir-maunsell-sheet44-map-catalogues-1915"
     ],
     "questions": [
       "halabiya-fabrics-catalogue",
-      "deir-zalabiya-march1909-photo-order"
+      "deir-zalabiya-march1909-photo-order",
+      "deir-maunsell-map-sheet44-legend"
     ]
   },
   {
@@ -1055,7 +1095,12 @@
       "boukamal-1987-bridge-and-susa-wooden-crossing",
       "suwaiya-wadi-ali-bridge-and-detour-2026",
       "boukamal-phone-and-post-building-services-2022-2026",
-      "boukamal-bus-station-reopening-august-2025"
+      "boukamal-bus-station-reopening-august-2025",
+      "deir-rail-sixth-directorate-decision-788-1983",
+      "deir-rail-tadmor-and-bukamal-escwa-1987",
+      "deir-tabiya-rail-section-and-bukamal-work-2010",
+      "deir-archer-winter-drive-euphrates-1921",
+      "deir-abu-kamal-shared-car-tawfiq-jana-1928"
     ],
     "questions": [
       "deir-electricity-original-register",
@@ -1074,7 +1119,9 @@
       "deir-post-judicial-record-first-issues-2026",
       "hari-shatti-tannur-family-orders",
       "boukamal-wooden-and-1987-bridge-registers",
-      "deir-khaled-ali-transport-name-distinction"
+      "deir-khaled-ali-transport-name-distinction",
+      "deir-jana-al-shaab-issue-and-signature",
+      "deir-tabiya-bukamal-rail-segment-acceptance"
     ]
   },
   {
@@ -1189,7 +1236,10 @@
       "mutassarifs-appointment-classes-245-1926",
       "deir-tabqa-ali-shoemaking-three-generations",
       "deir-ash-sabkha-tabni-euphrates-road-1949",
-      "deir-raqqa-culverts-inspection-october-2026"
+      "deir-raqqa-culverts-inspection-october-2026",
+      "deir-rakka-green-airmail-cover-july-1925",
+      "deir-rail-sixth-directorate-decision-788-1983",
+      "deir-raqqa-culvert-inspection-and-khneifis-2026"
     ],
     "questions": [
       "raqqa-allegiance-order",
@@ -1198,7 +1248,9 @@
       "deir-kaza-border-marker-1909",
       "deir-flood-household-scope-2026",
       "deir-nahiya-decree-237-original",
-      "deir-court-clerks-nominal-1941"
+      "deir-court-clerks-nominal-1941",
+      "deir-rakka-damascus-airmail-receipt-stamps",
+      "deir-raqqa-culvert-maintenance-follow-up"
     ]
   },
   {
@@ -1506,7 +1558,8 @@
       "fr-mae-deir-airfield-inventory"
     ],
     "articles": [
-      "deir-old-airfield-hittin-name"
+      "deir-old-airfield-hittin-name",
+      "deir-old-airfield-recouly-journey-1922"
     ],
     "questions": [
       "old-airfield-hittin-perimeter"
@@ -1679,7 +1732,8 @@
       "deir-ash-sabkha-tabni-euphrates-road-1949",
       "deir-palmyra-rutbah-rerouting-press-1935",
       "mayadin-crossings-temporary-and-main-project-2026",
-      "mayadin-post-office-2021-proposal-2022-service"
+      "mayadin-post-office-2021-proposal-2022-service",
+      "deir-tabiya-rail-section-and-bukamal-work-2010"
     ],
     "questions": [
       "deir-electricity-original-register",
@@ -1695,7 +1749,8 @@
       "deir-post-judicial-record-first-issues-2026",
       "amsha-dadouni-dwelling-and-witness",
       "mayadin-asaya-dress-piece-photo",
-      "mayadin-post-office-opening-and-first-quarter-count"
+      "mayadin-post-office-opening-and-first-quarter-count",
+      "deir-tabiya-bukamal-rail-segment-acceptance"
     ],
     "area": "near",
     "lat": 35.0191,
@@ -2320,7 +2375,8 @@
       "furat-suwar-tabna-kasra-revision-1933",
       "deir-courts-service-resumption-june-2025",
       "deir-ash-sabkha-tabni-euphrates-road-1949",
-      "deir-western-post-offices-and-counters-2026"
+      "deir-western-post-offices-and-counters-2026",
+      "deir-raqqa-culvert-inspection-and-khneifis-2026"
     ],
     "questions": [
       "deir-western-road-khan-inventory",
@@ -2944,12 +3000,17 @@
       "deir-qutayfa-sukhna-palmyra-road-seasonality-1949",
       "deir-bridge-airmail-1940-design-and-registered-cover",
       "deir-palmyra-rutbah-rerouting-press-1935",
-      "boukamal-bus-station-reopening-august-2025"
+      "boukamal-bus-station-reopening-august-2025",
+      "damascus-deir-relief-airmail-cover-sept-1926",
+      "deir-badiya-road-kurd-ali-1927",
+      "deir-damascus-civil-air-service-2008-2011",
+      "deir-airport-civil-reopening-damascus-kuwait-2026"
     ],
     "questions": [
       "mazen-aani-damascus-nisba-witness",
       "deir-rawi-caravan-ibn-aqab-rabah-records",
-      "deir-palmyra-rutbah-press-original-pages"
+      "deir-palmyra-rutbah-press-original-pages",
+      "deir-rakka-damascus-airmail-receipt-stamps"
     ]
   },
   {
@@ -3020,10 +3081,12 @@
       "khafaji-deir-gold-silver-makers-2020"
     ],
     "articles": [
-      "deir-balangi-mosul-saddles-silver-tradition"
+      "deir-balangi-mosul-saddles-silver-tradition",
+      "deir-hattab-mosul-road-motor-garage-1922"
     ],
     "questions": [
-      "balangi-mosul-trade-records"
+      "balangi-mosul-trade-records",
+      "deir-hattab-1922-trade-advert-name"
     ]
   },
   {
@@ -3049,12 +3112,16 @@
       "deir-niello-silver-makers-and-regional-trade",
       "deir-postal-covers-aleppo-london-tiflis-1892-1909",
       "deir-bridge-materials-jerablus-rail-and-river-1931",
-      "deir-ash-sabkha-tabni-euphrates-road-1949"
+      "deir-ash-sabkha-tabni-euphrates-road-1949",
+      "deir-aleppo-airmail-and-surface-1922-1925",
+      "deir-hattab-mosul-road-motor-garage-1922",
+      "deir-archer-winter-drive-euphrates-1921"
     ],
     "questions": [
       "sawwas-aleppo-deir-arrival-registers",
       "farhan-abaya-issue-38-original",
-      "deir-1896-1909-postal-cover-fronts-and-backs"
+      "deir-1896-1909-postal-cover-fronts-and-backs",
+      "deir-airmail-opening-first-dispatch"
     ]
   },
   {
@@ -3077,7 +3144,9 @@
     ],
     "articles": [
       "deir-niello-silver-makers-and-regional-trade",
-      "deir-palmyra-rutbah-rerouting-press-1935"
+      "deir-palmyra-rutbah-rerouting-press-1935",
+      "deir-archer-winter-drive-euphrates-1921",
+      "deir-abu-kamal-shared-car-tawfiq-jana-1928"
     ],
     "questions": [
       "deir-niello-silver-makers-marks",
@@ -3127,7 +3196,10 @@
     "articles": [
       "deir-rawi-ibn-aqab-caravan-1921-stages",
       "deir-qutayfa-sukhna-palmyra-road-seasonality-1949",
-      "deir-palmyra-rutbah-rerouting-press-1935"
+      "deir-palmyra-rutbah-rerouting-press-1935",
+      "deir-badiya-road-kurd-ali-1927",
+      "deir-rail-tadmor-and-bukamal-escwa-1987",
+      "sukhna-khans-garages-road-services-1937"
     ],
     "questions": [
       "deir-rawi-caravan-ibn-aqab-rabah-records",
@@ -3155,9 +3227,12 @@
     "articles": [
       "deir-rawi-ibn-aqab-caravan-1921-stages",
       "deir-qutayfa-sukhna-palmyra-road-seasonality-1949",
-      "deir-palmyra-rutbah-rerouting-press-1935"
+      "deir-palmyra-rutbah-rerouting-press-1935",
+      "sukhna-khans-garages-road-services-1937"
     ],
-    "questions": []
+    "questions": [
+      "sukhna-fodda-sagra-original-name-forms"
+    ]
   },
   {
     "id": "susah-abu-kamal",
@@ -3364,7 +3439,8 @@
       "jaquier-syria-iraq-garages-routes-2024"
     ],
     "articles": [
-      "deir-palmyra-rutbah-rerouting-press-1935"
+      "deir-palmyra-rutbah-rerouting-press-1935",
+      "deir-abu-kamal-shared-car-tawfiq-jana-1928"
     ],
     "questions": [
       "deir-palmyra-rutbah-press-original-pages"
@@ -3415,5 +3491,152 @@
     "questions": [
       "deir-1896-1909-postal-cover-fronts-and-backs"
     ]
+  },
+  {
+    "id": "boat-bridge-deir-1922",
+    "name": "جسر القوارب في قيد ١٩٢٢",
+    "aliases": [
+      "معبر القوارب على الفرات",
+      "Pont de bateaux"
+    ],
+    "kind": "معبر تاريخيّ",
+    "description": "يحفظ قيد أوراق غورو صورة لروبيني عن الجسر في دير الزور مؤرّخة في ٢٠ آذار ١٩٢٢.",
+    "precision": "تعيين على مستوى المدينة، ويُطلب اللوح ومخطّط الضفّتين لتعيين الموضع.",
+    "area": "city",
+    "lat": null,
+    "lon": null,
+    "reference": null,
+    "sources": [
+      "fr-diplomatic-robini-deir-boat-bridge-march1922"
+    ],
+    "articles": [
+      "deir-robini-boat-bridge-photo-1922"
+    ],
+    "questions": [
+      "deir-robini-boat-bridge-plate-alignment"
+    ]
+  },
+  {
+    "id": "deir-international-civil-airport",
+    "name": "مطار دير الزور الدوليّ",
+    "aliases": [
+      "مطار الدير المدنيّ",
+      "Deir ez-Zor International Airport",
+      "DEZ"
+    ],
+    "kind": "مطار ركّاب",
+    "description": "تتابع أخبار الآثار الخدميّة للمطار مراحل تأهيله وعودة الرحلات المدنيّة في آب ٢٠٢٦.",
+    "precision": "نقطة مرجعيّة للمطار المدنيّ في الفهرس الجغرافيّ.",
+    "area": "near",
+    "lat": 35.28537,
+    "lon": 40.17596,
+    "reference": "https://mapcarta.com/ar/24945936",
+    "sources": [
+      "gaca-dez-civil-reopening-overview",
+      "sana-deir-airport-first-reopened-flights-aug2026"
+    ],
+    "articles": [
+      "deir-damascus-civil-air-service-2008-2011",
+      "deir-kuwait-jazeera-announcement-2009-return-2026",
+      "deir-airport-civil-rehabilitation-2025-2026",
+      "deir-airport-civil-reopening-damascus-kuwait-2026",
+      "deir-egypt-air-traffic-rights-december-2026"
+    ],
+    "questions": []
+  },
+  {
+    "id": "maadan-town",
+    "name": "معدان",
+    "aliases": [
+      "معدان الرقّة",
+      "Maadan"
+    ],
+    "kind": "بلدة على الفرات",
+    "description": "تظهر في خبر انقطاع طريق الرقة ودير الزور عند تحويلة جسر خنيفيس.",
+    "precision": "نقطة مرجعيّة للبلدة، وموضع التحويلة في خبر مستقلّ.",
+    "area": "far",
+    "lat": 35.75518,
+    "lon": 39.6102,
+    "reference": "https://mapcarta.com/ar/N248158405",
+    "sources": [
+      "ultrasyria-raqqa-deir-flood-khneifis-nov2026"
+    ],
+    "articles": [
+      "deir-raqqa-culvert-inspection-and-khneifis-2026"
+    ],
+    "questions": [
+      "deir-raqqa-culvert-maintenance-follow-up"
+    ]
+  },
+  {
+    "id": "sharqat-town",
+    "name": "الشرقاط",
+    "aliases": [
+      "Al-Shirqat",
+      "Shergat"
+    ],
+    "kind": "بلدة واسم محطّة في الرواية",
+    "description": "تذكر الأطروحة محطة حديدية في الشرقاط في مطلع الطريق كما خدمه كراج الموصل.",
+    "precision": "نقطة تقريبيّة للبلدة الحديثة، وموضع المحطّة التاريخيّة قيد التعيين.",
+    "area": "far",
+    "lat": 35.51831,
+    "lon": 43.23383,
+    "reference": "https://mapcarta.com/12542926",
+    "sources": [
+      "jaquier-thesis-mosul-and-euphrates-motor-travel-2022"
+    ],
+    "articles": [
+      "deir-hattab-mosul-road-motor-garage-1922"
+    ],
+    "questions": [
+      "deir-hattab-1922-trade-advert-name"
+    ]
+  },
+  {
+    "id": "ramadi-city",
+    "name": "الرمادي",
+    "aliases": [
+      "الرماديّ",
+      "Ramadi"
+    ],
+    "kind": "مدينة على الفرات",
+    "description": "ترد موضعًا للانتظار والمبيت في رواية توفيق جنا عن السفر من الدير إلى بغداد.",
+    "precision": "نقطة مرجعيّة للمدينة في الفهرس الجغرافيّ.",
+    "area": "far",
+    "lat": 33.426,
+    "lon": 43.2999,
+    "reference": "https://mapcarta.com/Ramadi",
+    "sources": [
+      "jaquier-sukhna-and-jana-road-travel-2024"
+    ],
+    "articles": [
+      "deir-archer-winter-drive-euphrates-1921",
+      "deir-abu-kamal-shared-car-tawfiq-jana-1928"
+    ],
+    "questions": [
+      "deir-jana-al-shaab-issue-and-signature"
+    ]
+  },
+  {
+    "id": "tabiya-rail-station",
+    "name": "محطّة الطابية الحديديّة",
+    "aliases": [
+      "محطة قطار الطابية",
+      "محطة الطابية"
+    ],
+    "kind": "محطّة سكّة حديديّة",
+    "description": "ذكر مدير مشروع سكة الدير–البوكمال في آذار ٢٠١٠ اكتمال بناء هذه المحطّة واستثمار المقطع الواصل إليها.",
+    "precision": "نطاق اسميّ من التصريح، وتُطلب خريطة المحطّات لتعيين الموضع بدقّة.",
+    "area": "near",
+    "lat": null,
+    "lon": null,
+    "reference": null,
+    "sources": [
+      "syrianmasah-deir-boukamal-rail-work-march2010"
+    ],
+    "articles": [
+      "deir-tabiya-rail-section-and-bukamal-work-2010"
+    ],
+    "questions": []
   }
 ]

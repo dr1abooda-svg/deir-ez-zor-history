@@ -389,6 +389,50 @@
       "article": "deir-hamidiyya-post-offices-damage-survey-jan-2026",
       "period": "recent",
       "place": "hamidiyya-deir-city"
+    },
+    {
+      "id": "deir-robini-boat-bridge-1922-memory",
+      "title": "جسر القوارب في قيد مصوّرة روبيني",
+      "date": "٢٠ آذار ١٩٢٢",
+      "source": "fr-diplomatic-robini-deir-boat-bridge-march1922",
+      "kind": "صورة فوتوغرافية",
+      "note": "بطاقة الصورة في مجموعة غورو، وموضع المعبر مسألة تحقيق.",
+      "article": "deir-robini-boat-bridge-photo-1922",
+      "place": "boat-bridge-deir-1922",
+      "period": "modern"
+    },
+    {
+      "id": "deir-maunsell-map-sheet44-memory",
+      "title": "ورقة خريطة الدير رقم ٤٤",
+      "date": "آذار ١٩١٥",
+      "source": "tokyo-cinii-deir-maunsell-sheet44-1915",
+      "kind": "خريطة",
+      "note": "قيد فهرسة الورقة ومقياسها ومنظر الحلبيّة الملحق بها.",
+      "article": "deir-maunsell-sheet44-map-catalogues-1915",
+      "place": "deir",
+      "period": "ottoman"
+    },
+    {
+      "id": "deir-rakka-airmail-cover-1925-memory",
+      "title": "وجه ظرف من الدير إلى الرقة",
+      "date": "٢ تمّوز ١٩٢٥",
+      "source": "kugel-deir-rakka-green-avion-cover-july-1925",
+      "kind": "صورة فوتوغرافية",
+      "note": "صفحة العرض التي يظهر فيها الظرف بطبعات البريد الجوّي الخضراء.",
+      "article": "deir-rakka-green-airmail-cover-july-1925",
+      "place": "deir",
+      "period": "modern"
+    },
+    {
+      "id": "damascus-deir-relief-airmail-cover-1926-memory",
+      "title": "وجه ظرف الإعانة من دمشق إلى الدير",
+      "date": "٧ أيلول ١٩٢٦",
+      "source": "kugel-damascus-deir-relief-airmail-september-1926",
+      "kind": "صورة فوتوغرافية",
+      "note": "صفحة العرض التي يظهر فيها الظرف وأربعة طوابع بطبعة حمراء.",
+      "article": "damascus-deir-relief-airmail-cover-sept-1926",
+      "place": "deir",
+      "period": "modern"
     }
   ],
   "testimonies": [
@@ -534,6 +578,18 @@
       "place": "deir-metal-bridge",
       "article": "deir-metal-bridge-december-2026-daily-crossing",
       "period": "recent"
+    },
+    {
+      "id": "deir-archer-winter-euphrates-drive-memory",
+      "title": "ذاكرة السفر الشتويّ بالسيّارة إلى الدير",
+      "published": "أطروحة ٢٠٢٢ عن مذكّرة مؤرّخة في ٨ كانون الثاني ١٩٢٢",
+      "recalled": "رحلة على الفرات أواخر ١٩٢١",
+      "source": "jaquier-thesis-mosul-and-euphrates-motor-travel-2022",
+      "access": "تُقرأ الرواية في الدراسة التي تحيل إلى المذكّرة.",
+      "summary": "يصف البحث مذكرة آرتشر واجتماع المسافرين في الدير قبل استكمال الطريق.",
+      "article": "deir-archer-winter-drive-euphrates-1921",
+      "place": "deir",
+      "period": "modern"
     }
   ],
   "pairs": [
@@ -806,6 +862,24 @@
         }
       ],
       "conclusion": "تُفهرَس صورة الافتتاح وخبر الأشغال في سجلّين لأنّهما يصفان عملين متوازيين."
+    },
+    {
+      "id": "deir-two-1920s-airmail-covers-memory",
+      "title": "ظرفان جويّان أحدهما صادر عن الدير والآخر إليه",
+      "type": "صورتان",
+      "items": [
+        {
+          "source": "kugel-deir-rakka-green-avion-cover-july-1925",
+          "article": "deir-rakka-green-airmail-cover-july-1925",
+          "detail": "الدير إلى الرقة، طبعات البريد الجوّي الخضراء، ١٩٢٥."
+        },
+        {
+          "source": "kugel-damascus-deir-relief-airmail-september-1926",
+          "article": "damascus-deir-relief-airmail-cover-sept-1926",
+          "detail": "دمشق إلى الدير، طبعات الإعانة الحمراء، ١٩٢٦."
+        }
+      ],
+      "conclusion": "يظهر اختلاف اتجاه الظرف وغرض الطبعة وتاريخ الاستعمال من بطاقة كلّ قطعة."
     }
   ]
 }

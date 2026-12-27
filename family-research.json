@@ -1789,5 +1789,95 @@
       },
       "relatedFamily": "family-al-ali-tabqa-shoemaking"
     }
+  ],
+  "family-hattab-1922-transport-name": [
+    {
+      "id": "source-name",
+      "section": "people",
+      "text": "يرد «Rauf Hattab & Co» اسمًا للكراج في قراءة جاكييه، ويُفهرس مع الموصل وخطّ الدير.",
+      "refs": [
+        "jaquier-thesis-mosul-and-euphrates-motor-travel-2022"
+      ],
+      "profile": "rauf-hattab-mosul-car-service",
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "jaquier-thesis-mosul-and-euphrates-motor-travel-2022",
+            "type": "excerpt",
+            "locator": "ص ٥٥–٥٦، تسمية الكراج والحاشية ٩٩"
+          }
+        ],
+        "gap": "تثبيت رسم الاسم في النسخة الأصليّة من الإعلان يحتاج إلى صورة الصفحة.",
+        "question": "deir-hattab-1922-trade-advert-name"
+      }
+    }
+  ],
+  "family-jana-tawfiq-travel-1928-name": [
+    {
+      "id": "source-name",
+      "section": "people",
+      "text": "ينسب جاكييه الرحلة المنشورة إلى صاحب جريدة «الشعب» توفيق جنا، ويحفظ البحث رسم الاسم اللاتينيّ.",
+      "refs": [
+        "jaquier-sukhna-and-jana-road-travel-2024"
+      ],
+      "profile": "tawfiq-jana-al-shaab-traveller",
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "jaquier-sukhna-and-jana-road-travel-2024",
+            "type": "excerpt",
+            "locator": "فقرة رحلة ١٩٢٨ وقائمة المراجع، الشعب ص ٢"
+          }
+        ],
+        "gap": "تعيين الرسم العربيّ على الصفحة يحتاج إلى صورة الأصل.",
+        "question": "deir-jana-al-shaab-issue-and-signature"
+      }
+    }
+  ],
+  "family-sukhna-fodda-recorded-name": [
+    {
+      "id": "source-name",
+      "section": "people",
+      "text": "تحفظ قراءة جاكييه هذا الرسم لامرأة تظهر ضمن وصف كراجات السخنة. تُستخدم الكتابة العربيّة التقريبيّة لتيسير العثور على القيد.",
+      "refs": [
+        "jaquier-sukhna-and-jana-road-travel-2024"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "jaquier-sukhna-and-jana-road-travel-2024",
+            "type": "excerpt",
+            "locator": "فقرة الكراجات في ص ٨ من نسخة المقال"
+          }
+        ],
+        "gap": "يُطلب الشاهد العربيّ لضبط الاسم وتعيين ما تدلّ عليه صيغة الأبويّة في النقل.",
+        "question": "sukhna-fodda-sagra-original-name-forms"
+      }
+    }
+  ],
+  "family-sukhna-sagra-recorded-name": [
+    {
+      "id": "source-name",
+      "section": "people",
+      "text": "تحفظ قراءة جاكييه هذا الرسم لاسم ثانٍ في وصف كراجات السخنة. تُستخدم الكتابة العربيّة التقريبيّة لتيسير العثور على القيد.",
+      "refs": [
+        "jaquier-sukhna-and-jana-road-travel-2024"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "jaquier-sukhna-and-jana-road-travel-2024",
+            "type": "excerpt",
+            "locator": "فقرة الكراجات في ص ٨ من نسخة المقال"
+          }
+        ],
+        "gap": "يُطلب شاهد محليّ على الرسم والوصف اللذين يخصّان صاحبة الاسم.",
+        "question": "sukhna-fodda-sagra-original-name-forms"
+      }
+    }
   ]
 }

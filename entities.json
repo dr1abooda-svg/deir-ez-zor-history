@@ -1638,5 +1638,134 @@
     "links": [],
     "period": "recent",
     "type": "شخص"
+  },
+  {
+    "id": "rauf-hattab-mosul-car-service",
+    "name": "رؤوف الحطّاب",
+    "aliases": [
+      "رؤوف الحطاب",
+      "Ra’uf Hattab",
+      "Rauf Hattab"
+    ],
+    "summary": "يرد اسمه على منشأة للنقل بالسيّارات في الموصل في قراءة جاكييه لأخبار سنة ١٩٢٢.",
+    "relation": "يظهر في تاريخ خطّ يربط الشرقاط والموصل ودير الزور وحلب.",
+    "refs": [
+      "jaquier-thesis-mosul-and-euphrates-motor-travel-2022"
+    ],
+    "places": [
+      "mosul-city",
+      "deir",
+      "sharqat-town"
+    ],
+    "articles": [
+      "deir-hattab-mosul-road-motor-garage-1922"
+    ],
+    "events": [],
+    "roles": [
+      {
+        "label": "نقل الركّاب",
+        "detail": "يظهر في تاريخ خطّ يربط الشرقاط والموصل ودير الزور وحلب.",
+        "source": "jaquier-thesis-mosul-and-euphrates-motor-travel-2022"
+      }
+    ],
+    "links": [],
+    "period": "modern",
+    "type": "شخص"
+  },
+  {
+    "id": "tawfiq-jana-al-shaab-traveller",
+    "name": "توفيق جنا",
+    "aliases": [
+      "Tawfiq Jana",
+      "T. Jana"
+    ],
+    "summary": "صاحب صحيفة «الشعب» في قراءة رحلة منشورة إلى العراق سنة ١٩٢٨.",
+    "relation": "ينقل جاكييه مراحل مروره من الدير إلى البوكمال وعانة والرمادي.",
+    "refs": [
+      "jaquier-sukhna-and-jana-road-travel-2024"
+    ],
+    "places": [
+      "deir",
+      "abu-kamal",
+      "anah-town",
+      "ramadi-city"
+    ],
+    "articles": [
+      "deir-abu-kamal-shared-car-tawfiq-jana-1928"
+    ],
+    "events": [
+      "deir-jana-al-shaab-journey-1928-event"
+    ],
+    "roles": [
+      {
+        "label": "صحافة الرحلات",
+        "detail": "ينقل جاكييه مراحل مروره من الدير إلى البوكمال وعانة والرمادي.",
+        "source": "jaquier-sukhna-and-jana-road-travel-2024"
+      }
+    ],
+    "links": [],
+    "period": "modern",
+    "type": "شخص"
+  },
+  {
+    "id": "amir-ismail-civil-air-service-deir",
+    "name": "أمير إسماعيل",
+    "aliases": [
+      "امير اسماعيل"
+    ],
+    "summary": "مدير فرع مؤسّسة الطيران السوريّ في الدير بحسب خبر سنة ٢٠٠٨.",
+    "relation": "نُقل عنه تحديد موعد استئناف الرحلة إلى دمشق بعد أعمال الصيانة.",
+    "refs": [
+      "zaman-deir-airport-domestic-return-feb2008"
+    ],
+    "places": [
+      "deir",
+      "deir-international-civil-airport"
+    ],
+    "articles": [
+      "deir-damascus-civil-air-service-2008-2011"
+    ],
+    "events": [],
+    "roles": [
+      {
+        "label": "إدارة فرع الطيران",
+        "detail": "نُقل عنه تحديد موعد استئناف الرحلة إلى دمشق بعد أعمال الصيانة.",
+        "source": "zaman-deir-airport-domestic-return-feb2008"
+      }
+    ],
+    "links": [],
+    "period": "recent",
+    "type": "شخص"
+  },
+  {
+    "id": "najdat-al-saleh-transport-deir",
+    "name": "نجدت الصالح",
+    "aliases": [
+      "نجدت صالح"
+    ],
+    "summary": "مدير النقل بدير الزور في خبر افتتاح المديريّة بعد إعادة تأهيلها.",
+    "relation": "يصف تنظيم استقبال المراجعين والأقسام العاملة في المديريّة يوم افتتاحها.",
+    "refs": [
+      "sana-deir-transport-directorate-reopening-july2026"
+    ],
+    "places": [
+      "deir"
+    ],
+    "articles": [
+      "deir-transport-directorate-civil-reopening-july-2026"
+    ],
+    "events": [
+      "deir-transport-directorate-return-july2026-event"
+    ],
+    "roles": [
+      {
+        "label": "إدارة النقل",
+        "detail": "يصف تنظيم استقبال المراجعين والأقسام العاملة في المديريّة يوم افتتاحها.",
+        "source": "sana-deir-transport-directorate-reopening-july2026"
+      }
+    ],
+    "links": [],
+    "period": "recent",
+    "type": "شخص"
   }
 ]

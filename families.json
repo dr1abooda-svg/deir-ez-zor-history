@@ -1147,5 +1147,99 @@
         "place": "abu-kamal"
       }
     ]
+  },
+  {
+    "id": "family-hattab-1922-transport-name",
+    "name": "الحطّاب في اسم شركة رؤوف",
+    "variants": [
+      "رؤوف الحطاب",
+      "Ra’uf Hattab"
+    ],
+    "lookupForms": [
+      "كراج الموصل سنة ١٩٢٢"
+    ],
+    "entryType": "recordedName",
+    "articles": [
+      "deir-hattab-mosul-road-motor-garage-1922"
+    ],
+    "see": [],
+    "evidence": [
+      {
+        "kind": "record",
+        "source": "jaquier-thesis-mosul-and-euphrates-motor-travel-2022",
+        "info": "يرد «Rauf Hattab & Co» اسمًا للكراج في قراءة جاكييه، ويُفهرس مع الموصل وخطّ الدير.",
+        "place": "mosul-city"
+      }
+    ]
+  },
+  {
+    "id": "family-jana-tawfiq-travel-1928-name",
+    "name": "جنا في رحلة توفيق المنشورة",
+    "variants": [
+      "توفيق جنا",
+      "Tawfiq Jana"
+    ],
+    "lookupForms": [
+      "رحلة صحيفة الشعب إلى العراق"
+    ],
+    "entryType": "recordedName",
+    "articles": [
+      "deir-abu-kamal-shared-car-tawfiq-jana-1928"
+    ],
+    "see": [],
+    "evidence": [
+      {
+        "kind": "record",
+        "source": "jaquier-sukhna-and-jana-road-travel-2024",
+        "info": "ينسب جاكييه الرحلة المنشورة إلى صاحب جريدة «الشعب» توفيق جنا، ويحفظ البحث رسم الاسم اللاتينيّ.",
+        "place": "deir"
+      }
+    ]
+  },
+  {
+    "id": "family-sukhna-fodda-recorded-name",
+    "name": "Fodda bent Mezyed في كراجات السخنة",
+    "variants": [
+      "Fodda bent Mezyed"
+    ],
+    "lookupForms": [
+      "فضة بنت مزيد"
+    ],
+    "entryType": "recordedName",
+    "articles": [
+      "sukhna-khans-garages-road-services-1937"
+    ],
+    "see": [],
+    "evidence": [
+      {
+        "kind": "record",
+        "source": "jaquier-sukhna-and-jana-road-travel-2024",
+        "info": "تحفظ قراءة جاكييه هذا الرسم لامرأة تظهر ضمن وصف كراجات السخنة. تُستخدم الكتابة العربيّة التقريبيّة لتيسير العثور على القيد.",
+        "place": "sukhna-road-town"
+      }
+    ]
+  },
+  {
+    "id": "family-sukhna-sagra-recorded-name",
+    "name": "Sagra bent Barakat في كراجات السخنة",
+    "variants": [
+      "Sagra bent Barakat"
+    ],
+    "lookupForms": [
+      "صقرة بنت بركات"
+    ],
+    "entryType": "recordedName",
+    "articles": [
+      "sukhna-khans-garages-road-services-1937"
+    ],
+    "see": [],
+    "evidence": [
+      {
+        "kind": "record",
+        "source": "jaquier-sukhna-and-jana-road-travel-2024",
+        "info": "تحفظ قراءة جاكييه هذا الرسم لاسم ثانٍ في وصف كراجات السخنة. تُستخدم الكتابة العربيّة التقريبيّة لتيسير العثور على القيد.",
+        "place": "sukhna-road-town"
+      }
+    ]
   }
 ]

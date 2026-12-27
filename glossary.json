@@ -798,5 +798,35 @@
     "path": "article-deir-western-post-offices-and-counters-2026.html",
     "keywords": "كوة كُوى بريد مكتب",
     "category": "ألفاظ الطرق والمواصلات"
+  },
+  {
+    "id": "deir-telephone-area-code",
+    "term": "النداء القطريّ للهاتف",
+    "display": "النداء القطريّ للهاتف",
+    "definition": "الرمز الذي يعيّن وجهة الاتصال إلى المحافظة قبل رقم المشترك.",
+    "example": "تورد خطة ٢٠٢٢ رمز دير الزور ٥١، ويضاف الصفر قبله في الاتصال الداخليّ.",
+    "path": "article-deir-fixed-line-area-code-051-to-024-2025.html",
+    "keywords": "٠٥١ ٠٢٤ رمز ترقيم محافظة هاتف ثابت",
+    "category": "ألفاظ الطرق والمواصلات"
+  },
+  {
+    "id": "deir-rail-dry-port",
+    "term": "المرفأ الجافّ",
+    "display": "المرفأ الجافّ",
+    "definition": "مرفق داخليّ لتجميع الشحن ومناولته في شبكة النقل.",
+    "example": "ورد المرفأ الجافّ مع مشروع المحطّة الكبرى في تقرير مؤتمر عمّال دير الزور.",
+    "path": "article-deir-major-station-land-and-dry-port-memos.html",
+    "keywords": "محطة كبرى سكك بضائع مرفأ جاف",
+    "category": "ألفاظ الطرق والمواصلات"
+  },
+  {
+    "id": "deir-traffic-rights-air",
+    "term": "حقوق النقل الجوّي",
+    "display": "حقوق النقل الجوّي",
+    "definition": "أذونات يحدّدها اتفاق تشغيل بين سلطات الطيران المدنيّ للناقلات والوجهات المشمولة به.",
+    "example": "ورد الدير ضمن بنود مذكرة الطيران مع مصر في كانون الأوّل ٢٠٢٦.",
+    "path": "article-deir-egypt-air-traffic-rights-december-2026.html",
+    "keywords": "الطيران مذكرة تفاهم القاهرة اتفاق ترخيص رحلات",
+    "category": "ألفاظ الطرق والمواصلات"
   }
 ]

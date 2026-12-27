@@ -1343,5 +1343,79 @@
     "docs": [
       "sana-boukamal-bus-station-reopen-2025"
     ]
+  },
+  {
+    "id": "deir-international-airport-operator",
+    "title": "مطار دير الزور الدوليّ",
+    "type": "مؤسّسة طيران مدنيّ",
+    "summary": "يُفهرس هنا تأهيل المطار واستئناف الرحلات المدنيّة في آب ٢٠٢٦، مع وثائق الخطّ الداخليّ والدوليّ.",
+    "places": [
+      "deir",
+      "deir-international-civil-airport"
+    ],
+    "articles": [
+      "deir-damascus-civil-air-service-2008-2011",
+      "deir-airport-civil-rehabilitation-2025-2026",
+      "deir-airport-civil-reopening-damascus-kuwait-2026",
+      "deir-kuwait-jazeera-announcement-2009-return-2026"
+    ],
+    "people": [
+      "amir-ismail-civil-air-service-deir"
+    ],
+    "events": [
+      "deir-airport-readiness-july2026-event",
+      "deir-airport-civil-flights-august2026-event",
+      "deir-airport-jazeera-kuwait-august2026-event"
+    ],
+    "docs": [
+      "gaca-dez-civil-reopening-overview",
+      "sana-deir-airport-first-reopened-flights-aug2026",
+      "jazeera-deir-kuwait-first-company-flight-aug2026"
+    ]
+  },
+  {
+    "id": "deir-sixth-railway-directorate",
+    "title": "المديريّة السادسة لاستثمار السكك الحديديّة",
+    "type": "مديريّة نقل حديديّ",
+    "summary": "عيّن قرار ٧٨٨ سنة ١٩٨٣ مركزها في مدينة دير الزور وذكر المقاطع التابعة لها.",
+    "places": [
+      "deir",
+      "raqqa",
+      "abu-kamal"
+    ],
+    "articles": [
+      "deir-rail-sixth-directorate-decision-788-1983",
+      "deir-rail-tadmor-and-bukamal-escwa-1987"
+    ],
+    "people": [],
+    "events": [
+      "deir-sixth-rail-directorate-1983-event"
+    ],
+    "docs": [
+      "syrmh-syrian-rail-directorates-decision-788-1983",
+      "escwa-railways-links-deir-plan-1987"
+    ]
+  },
+  {
+    "id": "deir-transport-directorate",
+    "title": "مديريّة النقل بدير الزور",
+    "type": "مديريّة خدميّة",
+    "summary": "تتولّى خدمات تخصّ المركبات والرخص، وتوثّق لها أخبار إعادة افتتاح مديريّة النقل في تمّوز ٢٠٢٦.",
+    "places": [
+      "deir"
+    ],
+    "articles": [
+      "deir-transport-directorate-civil-reopening-july-2026"
+    ],
+    "people": [
+      "najdat-al-saleh-transport-deir"
+    ],
+    "events": [
+      "deir-transport-directorate-return-july2026-event"
+    ],
+    "docs": [
+      "sana-deir-transport-directorate-reopening-july2026",
+      "sana-transport-offices-national-transactions-2026"
+    ]
   }
 ]

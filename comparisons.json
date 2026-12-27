@@ -1140,5 +1140,79 @@
       "finding": "يقيّد الطول والسطح في وصف الطريق سنة ١٩٤٩."
     },
     "synthesis": "تُسند رحلة القافلة إلى شاهدها، ووصف السطح إلى زمن المسح."
+  },
+  {
+    "id": "deir-1922-crossing-image-records-comparison",
+    "title": "قيد جسر القوارب وصور سكربنرز",
+    "question": "كيف يُعرّف كلّ مصدر المعبر؟",
+    "left": {
+      "source": "fr-diplomatic-robini-deir-boat-bridge-march1922",
+      "finding": "يسمّي جسر قوارب ويورد يوم الالتقاط ورقم اللوح."
+    },
+    "right": {
+      "source": "recouly-deir-euphrates-bridge-views-1922",
+      "finding": "يقرن صورتين بجسر الدير ويصف إحداهما بالقديم."
+    },
+    "synthesis": "يُطلب تطابق المعالم في المشهدين قبل اعتماد اسم واحد للمعبر.",
+    "followup": "deir-robini-boat-bridge-plate-alignment"
+  },
+  {
+    "id": "deir-telephone-plan-and-local-account-comparison",
+    "title": "مقسم الدير وصفّ المدن الأخرى",
+    "question": "ماذا نعرف عن العدد المحليّ للخطوط؟",
+    "left": {
+      "source": "syrmh-deir-telephone-early-history-2022",
+      "finding": "تسلسل تقريبيّ من الحامية إلى المقسم المدنيّ."
+    },
+    "right": {
+      "source": "syria-planning-fiveyear-telephone-lines-1960",
+      "finding": "أرقام مجمعة للمدن الأخرى وبرنامج مستقلّ للريف."
+    },
+    "synthesis": "يعطي المثال المحليّ ترتيبًا، ويتيح جدول الخطة فهم نطاق العدّ.",
+    "followup": "deir-first-civil-telephone-exchange-ledger"
+  },
+  {
+    "id": "deir-kuwait-first-flights-different-airlines-comparison",
+    "title": "رحلتا الكويت بعد عودة الطيران في آب ٢٠٢٦",
+    "question": "إلى أيّ ناقل يرجع تاريخ كلّ قيد؟",
+    "left": {
+      "source": "sana-deir-airport-first-reopened-flights-aug2026",
+      "finding": "الخطوط الجويّة السوريّة في الخامس من آب."
+    },
+    "right": {
+      "source": "jazeera-deir-kuwait-first-company-flight-aug2026",
+      "finding": "طيران الجزيرة في الثامن من آب."
+    },
+    "synthesis": "تحفظ بطاقتا التشغيل التاريخ والناقل معًا عند عرض الرحلتين."
+  },
+  {
+    "id": "deir-rail-responsibility-and-planning-comparison",
+    "title": "اختصاص سكّة البوكمال في القرار وخطة الإسكوا",
+    "question": "ما الذي توثّقه الإدارة وما الذي يثبته جدول المشروع؟",
+    "left": {
+      "source": "syrmh-syrian-rail-directorates-decision-788-1983",
+      "finding": "تبعيّة خطّ البوكمال للمديريّة السادسة في توزيع الاختصاص."
+    },
+    "right": {
+      "source": "escwa-railways-links-deir-plan-1987",
+      "finding": "يدرج الوصلة خطًّا جديدًا في جدول التطوير."
+    },
+    "synthesis": "يؤرّخ كلّ منهما مرحلة من تاريخ المشروع؛ وتُطلب سجلات وضع المقاطع في الخدمة.",
+    "followup": "deir-tabiya-bukamal-rail-segment-acceptance"
+  },
+  {
+    "id": "deir-road-culvert-khneifis-and-surveys-comparison",
+    "title": "أعمال خنيفيس وكشف العبارات على محور الرقة",
+    "question": "أيّ موضع شمله الكشف وأين استؤنف العبور؟",
+    "left": {
+      "source": "sana-deir-raqqa-culvert-survey-october-2026",
+      "finding": "كشف جسر الطريف وعبّارة القصبي في تشرين الأوّل."
+    },
+    "right": {
+      "source": "furat-khneifis-culvert-raqqa-deir-nov2026",
+      "finding": "إنشاء عبّارة وممرّ عند خنيفيس قبل إعلان عودة السير."
+    },
+    "synthesis": "المحور مشترك، ولكلّ قيد مواضعُه والعملُ الذي يؤرّخه.",
+    "followup": "deir-raqqa-culvert-maintenance-follow-up"
   }
 ]
