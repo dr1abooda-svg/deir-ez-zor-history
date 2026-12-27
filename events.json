@@ -6594,5 +6594,153 @@
     "topic": "البلديّة ونشأة المرافق",
     "period": "recent",
     "axis": "institutions"
+  },
+  {
+    "id": "deir-municipal-police-appointment-1937-09-22",
+    "iso": "1937-09-22",
+    "date": "٢٢ أيلول ١٩٣٧",
+    "title": "قرار تعيين رئيس كتيبة الشرطة البلديّة في دير الزور",
+    "where": "دير الزور",
+    "description": "يعيّن القرار رئيس الكتيبة ويحيل إلى مرسوم نيسان بشأن تبعيّة شرطة البلديّات.",
+    "precision": "day",
+    "sort": 1937.7232876712328,
+    "source": "syrian-documents-deir-municipal-police-appointment-427-1937",
+    "article": "deir-municipal-police-administrative-transfer-and-appointment-1937",
+    "places": [
+      "deir"
+    ],
+    "topic": "البلديّة ونشأة المرافق",
+    "period": "modern",
+    "axis": "institutions"
+  },
+  {
+    "id": "deir-old-city-waqf-decree-1971-09-18",
+    "iso": "1971-09-18",
+    "date": "١٨ أيلول ١٩٧١",
+    "title": "مرسوم عقارات الوقف في الدير العتيق",
+    "where": "الدير العتيق، المنطقة العقاريّة الأولى",
+    "description": "يحيل المرسوم إلى مرسوم ١٩٤٦ ويذكر البلديّة في مادّة صرف البدلات.",
+    "precision": "day",
+    "sort": 1971.7123287671234,
+    "source": "nawafith-deir-old-city-waqf-expropriation-decree-51-1971",
+    "article": "deir-old-city-waqf-parcels-decrees-1946-and-1971",
+    "places": [
+      "deir",
+      "old-deir"
+    ],
+    "topic": "البلديّة ونشأة المرافق",
+    "period": "modern",
+    "axis": "institutions"
+  },
+  {
+    "id": "deir-phase-two-waste-public-completion-2021-09-29",
+    "iso": "2021-09-29",
+    "date": "٢٩ أيلول ٢٠٢١",
+    "title": "إعلان ختام المرحلة الثانية لخدمات النفايات بدير الزور",
+    "where": "محافظة دير الزور",
+    "description": "تحصي النشرة الختامية تسعين موقعًا، وتذكر تجهيزات لخدمة تسع قرى.",
+    "precision": "day",
+    "sort": 2021.7424657534248,
+    "source": "srtf-deir-solid-waste-phase2-completion-sept2021",
+    "article": "deir-solid-waste-service-phase-two-sites-and-schools-2020-2021",
+    "places": [
+      "deir"
+    ],
+    "topic": "البلديّة ونشأة المرافق",
+    "period": "recent",
+    "axis": "institutions"
+  },
+  {
+    "id": "deir-fajr-euphrates-recovery-launch-2026-09-10",
+    "iso": "2026-09-10",
+    "date": "١٠ أيلول ٢٠٢٦",
+    "title": "إطلاق مشروع فجر الفرات من الرشديّة",
+    "where": "حيّ الرشديّة، دير الزور",
+    "description": "تؤرّخ التغطية أولى أعمال المشروع من حيّ الرشديّة وتسمّي الجهات المشاركة.",
+    "precision": "day",
+    "sort": 2026.690410958904,
+    "source": "sana-deir-fajr-euphrates-debris-project-launch-sept10-2026",
+    "article": "deir-fajr-euphrates-debris-public-service-announcements-2026",
+    "places": [
+      "deir",
+      "rashdiyah"
+    ],
+    "topic": "البلديّة ونشأة المرافق",
+    "period": "recent",
+    "axis": "institutions"
+  },
+  {
+    "id": "mayadin-municipal-bus-service-launch-2026-10-17",
+    "iso": "2026-10-17",
+    "date": "١٧ تشرين الأول ٢٠٢٦",
+    "title": "أولى رحلات النقل الداخليّ في الميادين",
+    "where": "مدينة الميادين وساحة الجرداق",
+    "description": "ذكر الخبر تخصيص ثلاثة باصات لخطوط داخل المدينة.",
+    "precision": "day",
+    "sort": 2026.7917808219179,
+    "source": "furat-mayadin-local-bus-lines-launch-oct17-2026",
+    "article": "mayadin-three-local-bus-lines-and-market-stops-oct2026",
+    "places": [
+      "mayadin",
+      "mayadin-jardaq-square-bus-place"
+    ],
+    "topic": "البلديّة ونشأة المرافق",
+    "period": "recent",
+    "axis": "institutions"
+  },
+  {
+    "id": "ayyash-municipal-water-line-letter-2026-07-29",
+    "iso": "2026-07-29",
+    "date": "٢٩ تمّوز ٢٠٢٦",
+    "title": "كتاب مجلس عيّاش عن خطّ للمياه",
+    "where": "بلدة عيّاش",
+    "description": "يُسند تاريخ المخاطبة إلى التحقيق اللاحق الذي ذكر طول الخطّ المقترح.",
+    "precision": "day",
+    "sort": 2026.572602739726,
+    "source": "furat-ayyash-municipal-project-letters-dec16-2026",
+    "article": "ayyash-municipal-project-letters-water-line-and-office-expansion-2026",
+    "places": [
+      "ayyash-western-town-municipal-place"
+    ],
+    "topic": "البلديّة ونشأة المرافق",
+    "period": "recent",
+    "axis": "institutions"
+  },
+  {
+    "id": "ramadi-municipal-office-renovation-report-2026-12-19",
+    "iso": "2026-12-19",
+    "date": "١٩ كانون الأول ٢٠٢٦",
+    "title": "خبر بدء صيانة مبنى بلديّة الرمادي",
+    "where": "بلديّة الرمادي",
+    "description": "تذكر التغطية أعمال المبنى وتصريح استمرار استقبال المواطنين.",
+    "precision": "day",
+    "sort": 2026.964383561644,
+    "source": "furat-ramadi-municipal-building-renovation-dec19-2026",
+    "article": "ramadi-municipal-office-renovation-with-continued-service-dec2026",
+    "places": [
+      "ramadi-city",
+      "ramadi-municipal-office-place"
+    ],
+    "topic": "البلديّة ونشأة المرافق",
+    "period": "recent",
+    "axis": "institutions"
+  },
+  {
+    "id": "subaykhan-water-station-dedication-2026-12-22",
+    "iso": "2026-12-22",
+    "date": "٢٢ كانون الأول ٢٠٢٦",
+    "title": "تدشين محطّة مياه صبيخان",
+    "where": "مدينة صبيخان",
+    "description": "تؤرّخ التغطية التدشين بعد أعمال بدأت في حزيران.",
+    "precision": "day",
+    "sort": 2026.972602739726,
+    "source": "sana-subaykhan-expansion-water-station-dedication-dec22-2026",
+    "article": "subaykhan-water-station-dedication-and-service-coverage-dec2026",
+    "places": [
+      "subaykhan-town-irrigation-place"
+    ],
+    "topic": "البلديّة ونشأة المرافق",
+    "period": "recent",
+    "axis": "institutions"
   }
 ]

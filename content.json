@@ -1,5 +1,5 @@
 {
-  "version": "38.0.0",
+  "version": "39.0.0",
   "periods": [
     {
       "id": "ancient",
@@ -11480,6 +11480,395 @@
       "url": "https://mc.dlib.nyu.edu/files/books/aub_aco003973/aub_aco003973_lo.pdf#page=35",
       "note": "يذكر القرار مجلس البلديّة والمجلس الإداريّ المحلّيّ ومتصرّف لواء دير الزور في إجراء تعيين النطاق وتصديقه.",
       "workTitle": "المجموعة القانونية"
+    },
+    {
+      "id": "cuinet-deir-municipal-pharmacy-and-hospital-pages-296-298",
+      "title": "صيدليّة بلديّة ومستشفى في وصف مرافق الدير عند كوينه",
+      "by": "فيتال كوينه، La Turquie d’Asie",
+      "year": "١٨٩٢",
+      "type": "جغرافيا إداريّة مطبوعة",
+      "locator": "ص ٢٩٦ و٢٩٨ المطبوعة؛ الصورتان ٣٠٤ و٣٠٦",
+      "url": "https://bnk.institutkurde.org/images/pdf/5SKVRX2YHW.pdf#page=306",
+      "note": "تورد ص ٢٩٨ عبارة «pharmacie municipale» في مرافق الدير، وتذكر ص ٢٩٦ المستشفى ضمن وصف مباني مركز القضاء.",
+      "workTitle": "La Turquie d’Asie",
+      "original": "cuinet-deir-bazaars-and-waqf",
+      "relation": "قراءة للمرافق الصحيّة من صفحةٍ أخرى وللصيدليّة من الفقرة نفسها التي يوردها"
+    },
+    {
+      "id": "cuinet-deir-government-serai-in-municipal-garden-page298",
+      "title": "موضع سراي الحكومة في الحديقة البلديّة عند كوينه",
+      "by": "فيتال كوينه، La Turquie d’Asie",
+      "year": "١٨٩٢",
+      "type": "وصف عمرانيّ مطبوع",
+      "locator": "ص ٢٩٨ المطبوعة، الصورة ٣٠٦، وصف السراي والجامع بعد جدول المدارس",
+      "url": "https://bnk.institutkurde.org/images/pdf/5SKVRX2YHW.pdf#page=306",
+      "note": "يضع المؤلّف سراي الحكومة في وسط حديقة بلديّة على الفرات ويذكر الجامع المجاور.",
+      "workTitle": "La Turquie d’Asie",
+      "original": "cuinet-deir-bazaars-and-waqf",
+      "relation": "قراءة لفقرة السراي والحديقة في الصفحة التي يوردها"
+    },
+    {
+      "id": "sana-deir-water-annual-report-network-and-stations-dec2026",
+      "title": "حصيلة محطّات المياه والشبكات بدير الزور خلال ٢٠٢٦",
+      "by": "الوكالة العربيّة السوريّة للأنباء",
+      "year": "٢٤ كانون الأول ٢٠٢٦",
+      "type": "تغطية حصيلة مؤسسيّة",
+      "locator": "تصريح مدير الشركة عن المحطّات والشبكات والتجمّعات",
+      "url": "https://sana.sy/governorates/dayer-al-zoor/2673960/",
+      "note": "تنقل التغطية مؤشّرات منفصلة للمحطّات، ولشبكات المياه والصرف، وللتجمّعات السكنيّة.",
+      "workTitle": "تأهيل ٨٨ محطة مياه وتنفيذ ٩٨ كم من الشبكات في دير الزور خلال ٢٠٢٦"
+    },
+    {
+      "id": "sana-subaykhan-expansion-water-station-dedication-dec22-2026",
+      "title": "تدشين محطّة مياه صبيخان بعد إعادة التأهيل",
+      "by": "الوكالة العربيّة السوريّة للأنباء",
+      "year": "٢٢ كانون الأول ٢٠٢٦",
+      "type": "تغطية تدشين",
+      "locator": "مطلع الخبر، تصريح الشركة، وموعد بدء التأهيل في الفقرة الختاميّة",
+      "url": "https://sana.sy/locals/2672532/",
+      "note": "يذكر الخبر بدء التأهيل في حزيران وطاقة خدمة نحو ٤٥ ألف نسمة عند التدشين.",
+      "workTitle": "تدشين محطة مياه صبيخان بريف دير الزور بطاقة إنتاجية تغذي ٤٥ ألف نسمة"
+    },
+    {
+      "id": "furat-subaykhan-service-demands-water-network-2026",
+      "title": "مطالب صبيخان بشأن شبكة المياه والصرف والطرق",
+      "by": "صحيفة الفرات",
+      "year": 2026,
+      "type": "تحقيق عن خدمات المدينة",
+      "locator": "الفقرات عن تقدير السكان وواقع الشبكتين",
+      "url": "https://furat.alwehda.gov.sy/?p=209109",
+      "note": "يتناول التحقيق نطاقًا سكّانيًّا وخدميًّا أوسع من القدرة المنسوبة إلى محطة المياه في خبر التدشين.",
+      "workTitle": "صبيخان.. أكثر من ٨٠ ألف نسمة في مواجهة أزمات خدمية متراكمة"
+    },
+    {
+      "id": "sana-deir-fajr-euphrates-debris-project-launch-sept10-2026",
+      "title": "إطلاق مشروع «فجر الفرات» لأعمال الأنقاض",
+      "by": "الوكالة العربيّة السوريّة للأنباء",
+      "year": "١٠ أيلول ٢٠٢٦",
+      "type": "خبر مباشرة مشروع خدميّ",
+      "locator": "إعلان الإطلاق وتعيين الرشديّة موضعًا لبداية العمل",
+      "url": "https://sana.sy/video/2577476/",
+      "note": "يذكر نشاط إطلاق أعمال ترحيل الأنقاض في الرشديّة، والجهات المشرفة والمتعاونة.",
+      "workTitle": "دير الزور.. إطلاق مشروع فجر الفرات لإزالة الأنقاض من أحياء المدينة وتدويرها"
+    },
+    {
+      "id": "sana-deir-fajr-euphrates-debris-target-sept21-2026",
+      "title": "تقدير نطاق مشروع فجر الفرات في متابعة أيلول",
+      "by": "الوكالة العربيّة السوريّة للأنباء",
+      "year": "٢١ أيلول ٢٠٢٦",
+      "type": "متابعة مشروع خدميّ",
+      "locator": "الرقم المستهدف وحجم التجربة في تصريح عضو المكتب التنفيذيّ",
+      "url": "https://sana.sy/locals/2585703/",
+      "note": "تميّز المتابعة بين الحجم المستهدف، والتقدير الأشمل للركام، والأداء اليوميّ الموصوف في الفترة التجريبيّة.",
+      "workTitle": "مشروع فجر الفرات يستهدف ترحيل ٨ ملايين متر مكعب من أنقاض دير الزور"
+    },
+    {
+      "id": "deir-media-fajr-euphrates-public-briefing-dec26-2026",
+      "title": "لقاء مديرية الإعلام عن أعمال فجر الفرات",
+      "by": "مديريّة إعلام دير الزور، في خلاصة أخبار سوريا",
+      "year": "٢٦ كانون الأول ٢٠٢٦",
+      "type": "خبر مؤتمر صحفيّ",
+      "locator": "تاريخ لقاء الإعلاميين والحديث عن مطالب الأهالي",
+      "url": "https://news.jard.chat/item/44433",
+      "note": "يؤرّخ اللقاء الصحفيّ ويذكر مناقشة مطالب الأهالي مع القائمين على المشروع.",
+      "workTitle": "مؤتمر صحفي في مديرية إعلام دير الزور يناقش مشروع فجر الفرات لإزالة الأنقاض"
+    },
+    {
+      "id": "furat-kasra-municipalities-service-priorities-meeting-nov18-2026",
+      "title": "اجتماع إدارة الكسرة مع رؤساء البلديّات",
+      "by": "صحيفة الفرات",
+      "year": "١٨ تشرين الثاني ٢٠٢٦",
+      "type": "خبر اجتماع محلّيّ",
+      "locator": "فقرة الأولويّات، الطرق ومباني البلديّات ومرافق المدارس",
+      "url": "https://furat.alwehda.gov.sy/?p=208465",
+      "note": "يتتبّع اجتماعًا إقليميًّا لفرز أولويّات الأشغال وتقديم الخدمة.",
+      "workTitle": "إدارة منطقة الكسرة تبحث الواقع الخدمي مع رؤساء البلديات"
+    },
+    {
+      "id": "furat-hawayij-dhiyab-roadworks-after-kasra-meeting-nov21-2026",
+      "title": "بدء أعمال الطرق في حوايج ذياب",
+      "by": "صحيفة الفرات",
+      "year": "٢١ تشرين الثاني ٢٠٢٦",
+      "type": "خبر مباشرة أشغال",
+      "locator": "عبارتا البدء وربط العمل باجتماع رؤساء البلديّات",
+      "url": "https://furat.alwehda.gov.sy/?p=209008",
+      "note": "ينسب خبر المباشرة أعمال البلدة إلى متابعة الاجتماع السابق ويصف نطاق الخطّة داخل المخطّط.",
+      "workTitle": "استمرار حملة تأهيل الطرقات في منطقة الكسرة"
+    },
+    {
+      "id": "furat-zghair-jazira-branch-roads-maintenance-dec25-2026",
+      "title": "أعمال الطرقات الفرعيّة في زغير جزيرة",
+      "by": "صحيفة الفرات",
+      "year": "٢٥ كانون الأول ٢٠٢٦",
+      "type": "متابعة أشغال محلّيّة",
+      "locator": "سطر تحديد البلديّة ووصف الطرق الفرعيّة",
+      "url": "https://furat.alwehda.gov.sy/?p=214418",
+      "note": "يثبت عملًا جاريًا في نطاق بلديّة ثانية من منطقة الكسرة، كما وصفه الخبر.",
+      "workTitle": "استمرار أعمال تأهيل الطرقات الفرعية في بلدية زغير جزيرة"
+    },
+    {
+      "id": "furat-east-deir-nine-town-road-contract-progress-oct22-2026",
+      "title": "مقاطع من مشروع طرق تسع بلدات في الريف الشرقي",
+      "by": "محمّد الطراد، صحيفة الفرات",
+      "year": "٢٢ تشرين الأول ٢٠٢٦",
+      "type": "تغطية تقدّم الأشغال",
+      "locator": "فقرة المنجز والجاري، الطيبة والعشارة ومحكان والقورية وصبيخان وبقيّة البلدات",
+      "url": "https://furat.alwehda.gov.sy/?p=203562",
+      "note": "يحصر الخبر المشروع في تسع بلدات ويبيّن تفاوت مراحل العمل والمقاطع المتعدّدة ضمن البلديّة الواحدة.",
+      "workTitle": "تزفيت الطرق يتواصل في تسع بلدات بريف دير الزور الشرقي"
+    },
+    {
+      "id": "srtf-deir-solid-waste-phase2-start-april2020",
+      "title": "بدء أعمال المرحلة الثانية لخدمات النفايات في دير الزور",
+      "by": "صندوق الائتمان لإعادة إعمار سوريا",
+      "year": "٢٦ نيسان ٢٠٢٠",
+      "type": "إعلان بدء مرحلة مشروع خدميّ",
+      "locator": "قائمة المواقع المعتمدة وتصنيف المرافق والمدارس",
+      "url": "https://www.srtfund.org/news/393-the-srtf-announces-the-launch-of-solid-waste-and-rubble-removal-activities-in-deir-ez-zor-governorate-phase-ii",
+      "note": "يعلن بدء العمل في نطاق تسعين موقعًا معتمدًا ويعدّ ٦٥ مدرسة بينها عند الإعلان.",
+      "workTitle": "انطلاق أعمال المرحلة الثانية لخدمات إدارة النفايات الصلبة في دير الزور"
+    },
+    {
+      "id": "srtf-deir-solid-waste-phase2-completion-sept2021",
+      "title": "إعلان إنجاز المرحلة الثانية لأعمال النفايات بدير الزور",
+      "by": "صندوق الائتمان لإعادة إعمار سوريا",
+      "year": "٢٩ أيلول ٢٠٢١",
+      "type": "كشف ختاميّ منشور",
+      "locator": "فقرة مجموع المواقع والمدارس المستفيدة وحصيلة الحاويات",
+      "url": "https://www.srtfund.org/news/557-the-srtf-successfully-completes-a-waste-removal-intervention-in-deir-ez-zor-governorate",
+      "note": "يثبت إعلان ختام العمل تسعين موقعًا و٦٩ مدرسة بينها، ويذكر تزويد تسع قرى بحاويات.",
+      "workTitle": "انتهاء المرحلة الثانية لخدمات إدارة النفايات الصلبة في دير الزور"
+    },
+    {
+      "id": "sana-mayadin-four-neighbourhoods-cleaning-campaign-sept2026",
+      "title": "أعمال مجلس الميادين في أربعة أحياء خلال حملة النظافة",
+      "by": "الوكالة العربيّة السوريّة للأنباء",
+      "year": "٢٢ أيلول ٢٠٢٦",
+      "type": "تغطية ميدانيّة",
+      "locator": "أسماء الأحياء وتقدير مدّة الحملة في تصريح رئيس المجلس",
+      "url": "https://sana.sy/locals/2587227/",
+      "note": "يذكر الخبر إنجاز أعمال معلنة في الرشادة والصناعة والبلعوم وحيّ ١٦ البلعوم، ويمتدّ وصف الحملة إلى الشوارع الفرعيّة.",
+      "workTitle": "مجلس مدينة الميادين ينجز ضمن حملة بأيدينا نخليها أجمل أعمال النظافة"
+    },
+    {
+      "id": "nawafith-deir-old-city-waqf-expropriation-decree-51-1971",
+      "title": "جدول عقارات الوقف في مرسوم دير العتيق",
+      "by": "الجريدة الرسميّة السوريّة، فهرسة نوافذ",
+      "year": "١٨ أيلول ١٩٧١؛ نشر في ٢٩ منه",
+      "type": "نصّ مُفهرس عن مسح الجريدة الرسميّة",
+      "locator": "العدد ٣٩، صفحات المسح ٨–٩، المادّتان الأولى والثانية",
+      "url": "https://gov.nawafith.net/ar/decrees/1971-39-51",
+      "note": "يحيل المرسوم ٥١ إلى المرسوم ٧١٨ لسنة ١٩٤٦، ويضمّ جدول عقارات في المنطقة الأولى ويذكر دور البلديّة في البدلات.",
+      "workTitle": "اعتبار استملاك العقارات الوقفية المحددة في بلدة دير الزور نافذ المفعول"
+    },
+    {
+      "id": "syrian-documents-deir-municipal-police-appointment-427-1937",
+      "title": "قرار ٤٢٧ وإحالته إلى مرسوم دمج شرطة البلديّات",
+      "by": "الوثائق السورية، المراسيم والقرارات الصادرة في عام ١٩٣٧",
+      "year": "٢٢ أيلول ١٩٣٧",
+      "type": "وثيقة منشورة في مجموعة قرارات",
+      "locator": "ص ١٦٧، الصورة ١٧٠، قرار ٤٢٧ والإحالة إلى الجريدة الرسميّة، العدد ٤١، ص ٩١٥",
+      "url": "https://democraticac.de/wp-content/uploads/2021/06/%D8%A7%D9%84%D9%88%D8%AB%D8%A7%D8%A6%D9%82-%D8%A7%D9%84%D8%B3%D9%88%D8%B1%D9%8A%D8%A9-%D8%A7%D9%84%D9%85%D8%B1%D8%A7%D8%B3%D9%8A%D9%85-%D9%88%D8%A7%D9%84%D9%82%D8%B1%D8%A7%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D8%B5%D8%A7%D8%AF%D8%B1%D8%A9-%D9%81%D9%8A-%D8%B9%D8%A7%D9%85-1937.pdf#page=170",
+      "note": "يُحيل القرار الإداريّ إلى مرسوم ٩ نيسان ويُسنِد رئاسة كتيبة الشرطة البلديّة في دير الزور إلى سعيد شاويش.",
+      "workTitle": "الوثائق السورية، المراسيم والقرارات الصادرة في عام ١٩٣٧"
+    },
+    {
+      "id": "sana-water-establishment-decree-46-deir-successor-2026",
+      "title": "مرسوم ٤٦ وإحداث شركة مياه دير الزور",
+      "by": "الوكالة العربيّة السوريّة للأنباء، نصّ المرسوم",
+      "year": "نيسان ٢٠٢٦",
+      "type": "نصّ مرسوم منشور",
+      "locator": "المادّتان ٣ و٨، سطر دير الزور ونقل الأصول",
+      "url": "https://sana.sy/presidency/2443742/",
+      "note": "يورد المرسوم اسم شركة دير الزور المحدثة ويحدّد حلولها محلّ المؤسّسة والشركات التابعة لها.",
+      "workTitle": "إحداث المؤسسة العامة لمياه الشرب والصرف الصحي"
+    },
+    {
+      "id": "sana-water-reorganisation-decree-46-followup-apr23-2026",
+      "title": "إيضاح مؤسّسة المياه بعد نشر المرسوم ٤٦",
+      "by": "الوكالة العربيّة السوريّة للأنباء",
+      "year": "٢٣ نيسان ٢٠٢٦",
+      "type": "تغطية مؤسسيّة",
+      "locator": "التصريح عن إعادة الهيكلة والإشراف وإدارة الأصول",
+      "url": "https://sana.sy/locals/2458172/",
+      "note": "يشرح الخبر نطاق إعادة الهيكلة على مستوى الشركات في المحافظات ومقصود تحسين إدارة المرافق.",
+      "workTitle": "المؤسسة العامة للمياه: المرسوم ٤٦ يعيد هيكلة قطاع المياه"
+    },
+    {
+      "id": "furat-ramadi-municipal-building-renovation-dec19-2026",
+      "title": "مباشرة صيانة مبنى بلديّة الرمادي",
+      "by": "محمّد الطرّاد، صحيفة الفرات",
+      "year": "١٩ كانون الأول ٢٠٢٦",
+      "type": "خبر مباشرة صيانة",
+      "locator": "فقرتا أعمال المبنى وتصريح استمرار استقبال المراجعين",
+      "url": "https://furat.alwehda.gov.sy/?p=213461",
+      "note": "تذكر التغطية أعمال صيانة المبنى والتجهيزات وتورد تصريحًا باستمرار المعاملات أثناء تنفيذها.",
+      "workTitle": "انطلاق أعمال تأهيل وصيانة مبنى بلدية الرمادي بريف دير الزور"
+    },
+    {
+      "id": "sana-deir-public-offices-free-internet-pilot-march17-2026",
+      "title": "اتصال مجانيّ عامّ في عدّة مراكز خدميّة بدير الزور",
+      "by": "الوكالة العربيّة السوريّة للأنباء",
+      "year": "١٧ آذار ٢٠٢٦",
+      "type": "خبر مباشرة خدمة تجريبيّة",
+      "locator": "أسماء المراكز في تصريح مديرية الاتصالات ومدّة التجربة",
+      "url": "https://sana.sy/locals/2428691/",
+      "note": "يذكر الخبر إتاحة الإنترنت مجانًا في مراكزٍ حكوميّة، ويسمّي أربعة مراكز ومدّة تجربة قابلة للتمديد.",
+      "workTitle": "اتصالات دير الزور تزود عدداً من المراكز الحكومية بإنترنت مجاني خدمة للمواطنين"
+    },
+    {
+      "id": "sana-deir-water-sanitation-coordination-meeting-sept27-2026",
+      "title": "اجتماع تنسيق مشاريع المياه والنظافة واحتياجات ٢٠٢٧",
+      "by": "الوكالة العربيّة السوريّة للأنباء",
+      "year": "٢٧ أيلول ٢٠٢٦",
+      "type": "خبر اجتماع مؤسسيّ",
+      "locator": "فقرات المشاركين واستعراض مشاريع ٢٠٢٦ وأولويّات ٢٠٢٧",
+      "url": "https://sana.sy/governorates/dayer-al-zoor/2591125/",
+      "note": "تذكر التغطية اجتماعًا في دير الزور لمراجعة مشاريع منجزة وأخرى قيد التنفيذ والاحتياجات المستقبلية.",
+      "workTitle": "دير الزور: اجتماع موسع لمناقشة تحديات قطاع المياه والنظافة واحتياجات ٢٠٢٧"
+    },
+    {
+      "id": "sana-mahkan-hawi-household-water-request-dec25-2026",
+      "title": "مطلب ربط منازل مجمّع الحاوي بشبكة المياه",
+      "by": "الوكالة العربيّة السوريّة للأنباء",
+      "year": "٢٥ كانون الأول ٢٠٢٦",
+      "type": "تغطية ميدانيّة مع تصريح خدميّ",
+      "locator": "فقرة تحديد المجمّع وتقدير المنازل وتصريح شركة المياه عن خطّة ٢٠٢٧",
+      "url": "https://sana.sy/locals/2675082/",
+      "note": "يعيّن الخبر المجمّع في مُحكان ويحدّد نطاق الشكوى، ويصف جوابًا عن خطّة الريف على مستوى المحافظة.",
+      "workTitle": "أهالي مجمع الحاوي بريف دير الزور يطالبون بإيصال مياه الشرب لمنازلهم"
+    },
+    {
+      "id": "sana-quriya-mahkan-sewer-project-may1-2026",
+      "title": "تأهيل الصرف الصحّيّ في القوريّة ومُحكان",
+      "by": "الوكالة العربيّة السوريّة للأنباء",
+      "year": "١ أيّار ٢٠٢٦",
+      "type": "خبر أعمال مرافق",
+      "locator": "أسماء البلدتين وفئات الأشغال وعدد المستفيدين المستهدف",
+      "url": "https://sana.sy/governorates/dayer-al-zoor/2464782/",
+      "note": "تضع التغطية أعمال البلدتين في مشروع واحد وتورد تقديرًا لمجموع المستفيدين.",
+      "workTitle": "ضمن حملة ربيع دير الزور، تأهيل شبكات الصرف الصحي في القورية ومحكان"
+    },
+    {
+      "id": "sana-tabiya-water-station-rehabilitation-launch-july9-2026",
+      "title": "بدء تأهيل محطّة مياه الشرب في الطابية",
+      "by": "الوكالة العربيّة السوريّة للأنباء",
+      "year": "٩ تمّوز ٢٠٢٦",
+      "type": "خبر مباشرة مرفق",
+      "locator": "مطلع الإعلان، الموقع في منطقة الجزيرة، والمدّة وعدد المستفيدين المستهدفين",
+      "url": "https://sana.sy/governorates/dayer-al-zoor/2522985/",
+      "note": "يثبت الخبر بدء تأهيل محطة الطابية ويذكر تقدير عشرين ألف مستفيد ومدّة ستة أشهر.",
+      "workTitle": "مياه دير الزور تباشر تأهيل محطة الطابية بالتعاون مع اليونيسف"
+    },
+    {
+      "id": "sana-shaafa-kashma-water-system-works-july5-2026",
+      "title": "تأهيل منظومة مياه حيّ الكشمة في الشعفة",
+      "by": "الوكالة العربيّة السوريّة للأنباء",
+      "year": "٥ تمّوز ٢٠٢٦",
+      "type": "متابعة أعمال منظومة مياه",
+      "locator": "موقع الكشمة وطول خطوط مواصلة العمل والمدّة وعدد المستفيدين",
+      "url": "https://sana.sy/governorates/2519707/",
+      "note": "تعيّن المتابعة حيّ الكشمة وتذكر نحو ثلاثة آلاف متر من الخطوط وتقدير خدمة خمسة وعشرين ألف نسمة.",
+      "workTitle": "استمرار تأهيل منظومة مياه الشرب في الشعفة بريف البوكمال"
+    },
+    {
+      "id": "furat-ayyash-municipal-project-letters-dec16-2026",
+      "title": "مراسلات مجلس بلدة عيّاش عن مشروعات المرافق",
+      "by": "صحيفة الفرات",
+      "year": "١٦ كانون الأول ٢٠٢٦",
+      "type": "تحقيق ينقل كتبًا بلديّة",
+      "locator": "كتاب ٢٩ تمّوز وفقرتا خطّ المياه وتوسعة مبنى المجلس",
+      "url": "https://furat.alwehda.gov.sy/?p=213101",
+      "note": "ينقل التحقيق عن كتب البلديّة مواضع المشروعات المقترحة وبعض قياساتها، ويميّز بين المخاطبات والمباشرة.",
+      "workTitle": "عيّاش بريف دير الزور: ستّة مشاريع خدمية تنتظر التنفيذ"
+    },
+    {
+      "id": "sana-deir-national-hospital-burn-ward-thawra-dahiya-openings-2025",
+      "title": "افتتاح قسم في المشفى الوطنيّ ومركزَي الثورة والضاحية",
+      "by": "الوكالة العربيّة السوريّة للأنباء",
+      "year": "أيلول ٢٠٢٥",
+      "type": "خبر افتتاح مرافق صحّيّة",
+      "locator": "صدر الخبر، تعيين قسم الحروق والمركزين الصحيّين",
+      "url": "https://sana.sy/governorates/2285200/",
+      "note": "يحصي الخبر افتتاح قسم الحروق والعمليات الترميميّة وافتتاح مركزَي الثورة والضاحية.",
+      "workTitle": "افتتاح قسم للحروق والعمليات الترميمية ومراكز صحية جديدة بدير الزور"
+    },
+    {
+      "id": "nabdsham-deir-hospital-and-health-centres-visit-sept2025",
+      "title": "مراكز دير الزور في تغطية لزيارة وزارة الصحّة",
+      "by": "نبض الشام",
+      "year": "أيلول ٢٠٢٥",
+      "type": "تغطية افتتاح وزيارات مرافق",
+      "locator": "فقرة الافتتاح وذكر الزيارة لمراكز في الريف الغربيّ",
+      "url": "https://nabdsham.com/2025/09/%D9%86%D9%87%D8%B6%D8%A9-%D8%B5%D8%AD%D9%8A%D8%A9-%D9%81%D9%8A-%D8%AF%D9%8A%D8%B1-%D8%A7%D9%84%D8%B2%D9%88%D8%B1/",
+      "note": "تورد التغطية افتتاح القسم والمركزين، وتصف زيارة الشميطيّة والخريطة في إطار متابعة تأهيل مرافقهما.",
+      "workTitle": "نهضة صحية في دير الزور"
+    },
+    {
+      "id": "furat-mayadin-local-bus-lines-launch-oct17-2026",
+      "title": "بدء ثلاثة خطوط للنقل الداخلي في الميادين",
+      "by": "صحيفة الفرات",
+      "year": "١٧ تشرين الأول ٢٠٢٦",
+      "type": "خبر مباشرة خدمة",
+      "locator": "فقرة الباصات الثلاثة ومساراتها ومواعيد الخطّ الأوّل",
+      "url": "https://furat.alwehda.gov.sy/?p=202833",
+      "note": "يصف الخبر أوّل رحلات النقل الداخليّ ومسارات تبدأ من كوع ابن أسود وساحة الجرداق.",
+      "workTitle": "البدء بتفعيل خطوط النقل الداخلي في مدينة الميادين"
+    },
+    {
+      "id": "furat-mayadin-council-2025-annual-service-report-jan2026",
+      "title": "حصيلة الأعمال البلديّة في الميادين خلال ٢٠٢٥",
+      "by": "مجلس مدينة الميادين، نقلت عنه صحيفة الفرات",
+      "year": "١ كانون الثاني ٢٠٢٦",
+      "type": "خبر حصيلة مؤسسيّة",
+      "locator": "فقرات المكتب الفنيّ والنظافة والصرف وتقدير المجلس حجم المنجز",
+      "url": "https://furat.alwehda.gov.sy/?p=182567",
+      "note": "تورد الحصيلة اختصاصات المكتب الفنيّ وخدمة النظافة والصرف وتقديرًا عامًّا لما أُنجز من احتياجات المدينة.",
+      "workTitle": "مجلس مدينة الميادين يستعرض حصاد ٢٠٢٥"
+    },
+    {
+      "id": "furat-mayadin-anas-street-power-pole-relocation-nov6-2026",
+      "title": "نقل أعمدة شارع أنس بن مالك في الميادين",
+      "by": "صحيفة الفرات",
+      "year": "٦ تشرين الثاني ٢٠٢٦",
+      "type": "متابعة أشغال مرفق",
+      "locator": "عدد الأعمدة ومخطّط المكتب الفنّيّ والجهة المنفّذة",
+      "url": "https://furat.alwehda.gov.sy/?p=206158",
+      "note": "يوثّق الخبر نقل وتنصيب ٢٧ عمودًا وفق خطّ حدّده المكتب الفنّيّ في المجلس.",
+      "workTitle": "تنصيب ونقل ٢٧ عمودًا كهربائيًّا في شارع أنس بن مالك بمدينة الميادين"
+    },
+    {
+      "id": "furat-mayadin-three-streets-water-sewer-rehabilitation-nov18-2026",
+      "title": "تأهيل المياه والصرف في محاور من الميادين",
+      "by": "صحيفة الفرات",
+      "year": "١٨ تشرين الثاني ٢٠٢٦",
+      "type": "تغطية أعمال خدميّة",
+      "locator": "المحاور الثلاثة المسمّاة ومطالب الأحياء الفرعيّة",
+      "url": "https://furat.alwehda.gov.sy/?p=208488",
+      "note": "يذكر شارع أنس بن مالك ودوّار النادي وخطّ الجسر والبلعوم ضمن محاور التأهيل الخدميّ.",
+      "workTitle": "الميادين: أعمال تأهيل في الشوارع الرئيسية وأحياء تنتظر دورها"
+    },
+    {
+      "id": "furat-mayadin-rashada-behind-school-sewer-complaint-dec3-2026",
+      "title": "مناشدة حول شبكة الصرف خلف مدرسة الرشادة",
+      "by": "صحيفة الفرات",
+      "year": "٣ كانون الأول ٢٠٢٦",
+      "type": "تغطية مناشدة محلّيّة",
+      "locator": "الموضع خلف المدرسة، وصف الأهالي، وطلب الكشف على الشبكة",
+      "url": "https://furat.alwehda.gov.sy/?p=211163",
+      "note": "يعيّن الخبر موضع الشكوى ويذكر طلب السكان كشف خطّ الصرف وصيانته.",
+      "workTitle": "مناشدة عاجلة من أهالي حي الرشادة في الميادين"
+    },
+    {
+      "id": "furat-mayadin-municipal-bakery-repair-meeting-nov28-2026",
+      "title": "اجتماع مجلس الميادين عن عمل الأفران وصيانة فرن البلديّة",
+      "by": "محمّد الطراد، صحيفة الفرات",
+      "year": "٢٨ تشرين الثاني ٢٠٢٦",
+      "type": "خبر اجتماع بلديّ",
+      "locator": "فقرة قرار الإغلاق المؤقّت وأسماء الجهات المشاركة",
+      "url": "https://furat.alwehda.gov.sy/?p=210099",
+      "note": "يذكر الخبر اجتماعًا بشأن الأفران وقرار إغلاق فرن البلديّة مؤقّتًا لإجراء الصيانة.",
+      "workTitle": "مجلس مدينة الميادين يناقش واقع الأفران وخطّة تطوير العمل"
     }
   ],
   "questions": [
@@ -22125,6 +22514,458 @@
       ],
       "period": "modern",
       "status": "مفتوح"
+    },
+    {
+      "id": "deir-municipal-pharmacy-and-ottoman-hospital-at-cuinet-next",
+      "title": "أين كانت صيدليّة البلديّة في زمن كوينه؟",
+      "summary": "يسمّيها وصف المدينة صيدليّة بلديّة من غير تعيين شارعها.",
+      "next": "ابحث عن سجلّ للنفقات أو ترخيص يعيّن موضع الصيدليّة والقائم عليها.",
+      "refs": [
+        "cuinet-deir-municipal-pharmacy-and-hospital-pages-296-298"
+      ],
+      "works": [
+        "deir-municipal-pharmacy-and-ottoman-hospital-at-cuinet"
+      ],
+      "places": [
+        "deir"
+      ],
+      "period": "ottoman",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-municipal-garden-and-government-serai-at-cuinet-next",
+      "title": "أين يظهر حدّ الحديقة البلديّة في مخطّط السراي؟",
+      "summary": "يذكر كوينه موقع السراي في وسط الحديقة على الفرات.",
+      "next": "قابل الوصف بخريطة مصوّرة تحدّد الحديقة والجامع والسراي.",
+      "refs": [
+        "cuinet-deir-government-serai-in-municipal-garden-page298",
+        "bostan-omer-sevki-1873-report-and-map"
+      ],
+      "works": [
+        "deir-municipal-garden-and-government-serai-at-cuinet"
+      ],
+      "places": [
+        "deir",
+        "bousaraya-street"
+      ],
+      "period": "ottoman",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-water-services-year-end-balance-2026-next",
+      "title": "كيف تُقرأ مجموعات المحطّات في حصيلة ٢٠٢٦؟",
+      "summary": "تذكر الحصيلة أعدادًا للتأهيل والطاقة الشمسيّة والإجماليّ.",
+      "next": "اطلب قائمة المحطّات لتعيين ما يرد في أكثر من مجموعة.",
+      "refs": [
+        "sana-deir-water-annual-report-network-and-stations-dec2026"
+      ],
+      "works": [
+        "deir-water-services-year-end-balance-2026"
+      ],
+      "places": [
+        "deir"
+      ],
+      "period": "recent",
+      "status": "مفتوح"
+    },
+    {
+      "id": "subaykhan-water-station-dedication-and-service-coverage-dec2026-next",
+      "title": "ما الأحياء التي تصلها مياه محطّة صبيخان بعد التأهيل؟",
+      "summary": "يذكر الخبر القدرة المستهدفة وتقييمًا من بعض الأهالي لنطاق الخدمة.",
+      "next": "قابل يوم التدشين بجدول الضخّ وسجلّ المشتركين حسب الأحياء.",
+      "refs": [
+        "sana-subaykhan-expansion-water-station-dedication-dec22-2026",
+        "furat-subaykhan-service-demands-water-network-2026"
+      ],
+      "works": [
+        "subaykhan-water-station-dedication-and-service-coverage-dec2026"
+      ],
+      "places": [
+        "subaykhan-town-irrigation-place"
+      ],
+      "period": "recent",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-fajr-euphrates-debris-public-service-announcements-2026-next",
+      "title": "أين توجد كشوف الأعمال المنجزة في «فجر الفرات»؟",
+      "summary": "تؤرّخ المصادر الإطلاق وتورد رقمًا مستهدفًا ولقاء متابعة.",
+      "next": "اطلب حصيلة مؤرّخة حسب الحيّ لتوثيق ما أُنجز في كلّ تاريخ.",
+      "refs": [
+        "sana-deir-fajr-euphrates-debris-project-launch-sept10-2026",
+        "sana-deir-fajr-euphrates-debris-target-sept21-2026",
+        "deir-media-fajr-euphrates-public-briefing-dec26-2026"
+      ],
+      "works": [
+        "deir-fajr-euphrates-debris-public-service-announcements-2026"
+      ],
+      "places": [
+        "deir",
+        "rashdiyah"
+      ],
+      "period": "recent",
+      "status": "مفتوح"
+    },
+    {
+      "id": "kasra-municipal-meeting-and-dhiyab-zghair-roadworks-2026-next",
+      "title": "ما مقاطع الطرق التي شملتها أعمال بلدتي الكسرة؟",
+      "summary": "تثبت تغطيتان أعمالًا في حوايج ذياب وزغير جزيرة.",
+      "next": "اطلب كشف المقاطع وأطوالها وتواريخ تسلّمها من كلّ بلديّة.",
+      "refs": [
+        "furat-kasra-municipalities-service-priorities-meeting-nov18-2026",
+        "furat-hawayij-dhiyab-roadworks-after-kasra-meeting-nov21-2026",
+        "furat-zghair-jazira-branch-roads-maintenance-dec25-2026"
+      ],
+      "works": [
+        "kasra-municipal-meeting-and-dhiyab-zghair-roadworks-2026"
+      ],
+      "places": [
+        "al-kasra-nahiya-deir"
+      ],
+      "period": "recent",
+      "status": "مفتوح"
+    },
+    {
+      "id": "east-deir-nine-town-roads-contract-works-stages-oct2026-next",
+      "title": "ما تاريخ تسلّم كلّ مقطع من مشروع تسع بلدات؟",
+      "summary": "يفصل التقرير بين قشط الطرق والسفلتة وبين مقطعين في العشارة.",
+      "next": "قابل أسماء المقاطع وأطوالها بمحاضر الاستلام المتاحة.",
+      "refs": [
+        "furat-east-deir-nine-town-road-contract-progress-oct22-2026"
+      ],
+      "works": [
+        "east-deir-nine-town-roads-contract-works-stages-oct2026"
+      ],
+      "places": [
+        "ashara-terqa",
+        "mahkan-town",
+        "subaykhan-town-irrigation-place",
+        "dablan",
+        "duwair-town",
+        "quriya-sewer-project-town-place"
+      ],
+      "period": "recent",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-solid-waste-service-phase-two-sites-and-schools-2020-2021-next",
+      "title": "ما المدارس المضافة إلى نطاق العمل بين الإعلان والختام؟",
+      "summary": "يتساوى إجماليّ المواقع وتتغيّر حصّة المدارس في الخبرين.",
+      "next": "قابل قائمة المواقع المعتمدة بكشف ما أُنجز في نهاية المرحلة.",
+      "refs": [
+        "srtf-deir-solid-waste-phase2-start-april2020",
+        "srtf-deir-solid-waste-phase2-completion-sept2021"
+      ],
+      "works": [
+        "deir-solid-waste-service-phase-two-sites-and-schools-2020-2021"
+      ],
+      "places": [
+        "deir"
+      ],
+      "period": "recent",
+      "status": "مفتوح"
+    },
+    {
+      "id": "mayadin-four-neighbourhoods-cleaning-campaign-sept2026-next",
+      "title": "كيف وُزّعت جولات النظافة بعد حملة أيلول؟",
+      "summary": "يسمّي خبر الحملة أربعة أحياء في الميادين.",
+      "next": "اطلب دفتر الجولات لمقابلة نطاق الحملة بجدول النظافة الدوريّة.",
+      "refs": [
+        "sana-mayadin-four-neighbourhoods-cleaning-campaign-sept2026"
+      ],
+      "works": [
+        "mayadin-four-neighbourhoods-cleaning-campaign-sept2026"
+      ],
+      "places": [
+        "mayadin"
+      ],
+      "period": "recent",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-old-city-waqf-parcels-decrees-1946-and-1971-next",
+      "title": "أيْن تُقابل عقارات مرسوم الوقف مع الخرائط؟",
+      "summary": "يذكر النصّ أرقام عقارات في المنطقة الأولى ويحيل إلى مرسوم سنة ١٩٤٦.",
+      "next": "راجع الصفحتين المصوّرتين من العدد ٣٩ وقابل الجدول برسم المنطقة.",
+      "refs": [
+        "nawafith-deir-old-city-waqf-expropriation-decree-51-1971"
+      ],
+      "works": [
+        "deir-old-city-waqf-parcels-decrees-1946-and-1971"
+      ],
+      "places": [
+        "deir",
+        "old-deir"
+      ],
+      "period": "modern",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-municipal-police-administrative-transfer-and-appointment-1937-next",
+      "title": "أين نُشر مرسوم ٩ نيسان ١٩٣٧ الذي أحال إليه قرار أيلول؟",
+      "summary": "يحيل قرار التعيين إلى مرسوم يخصّ ثلاث بلديّات.",
+      "next": "ابحث عن أصل المرسوم وقابل تاريخه بنشر القرار ٤٢٧ ومباشرة التعيين.",
+      "refs": [
+        "syrian-documents-deir-municipal-police-appointment-427-1937"
+      ],
+      "works": [
+        "deir-municipal-police-administrative-transfer-and-appointment-1937"
+      ],
+      "places": [
+        "deir"
+      ],
+      "period": "modern",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-water-company-successor-under-decree-46-2026-next",
+      "title": "ما المرافق التي قُيّدت باسم شركة المياه بعد المرسوم؟",
+      "summary": "تذكر المادتان ٣ و٨ الاسم الجديد وانتقال الأصول.",
+      "next": "اطلب محاضر تسلّم المحطّات والشبكات، وقابل تواريخها بجرد الشركة.",
+      "refs": [
+        "sana-water-establishment-decree-46-deir-successor-2026",
+        "sana-water-reorganisation-decree-46-followup-apr23-2026",
+        "sana-deir-sewer-administration-transfer-and-jbeila-march2026"
+      ],
+      "works": [
+        "deir-water-company-successor-under-decree-46-2026"
+      ],
+      "places": [
+        "deir"
+      ],
+      "period": "recent",
+      "status": "مفتوح"
+    },
+    {
+      "id": "ramadi-municipal-office-renovation-with-continued-service-dec2026-next",
+      "title": "متى سُلّمت صيانة مبنى بلديّة الرمادي؟",
+      "summary": "يذكر خبر البدء استمرار معاملات المراجعين أثناء العمل.",
+      "next": "اطلب محضر استلام وكشف معاملات إجماليًّا مؤرّخًا لفترة الصيانة.",
+      "refs": [
+        "furat-ramadi-municipal-building-renovation-dec19-2026"
+      ],
+      "works": [
+        "ramadi-municipal-office-renovation-with-continued-service-dec2026"
+      ],
+      "places": [
+        "ramadi-city",
+        "ramadi-municipal-office-place"
+      ],
+      "period": "recent",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-public-office-free-internet-pilot-and-service-centres-2026-next",
+      "title": "هل امتدّت تجربة الاتصال في مراكز دير الزور؟",
+      "summary": "يؤرّخ الإعلان تجربة قابلة للتمديد لمدة ثلاثة أشهر.",
+      "next": "ابحث عن تحديث لكلّ مركز يثبت تمديد الخدمة أو استكمال التجربة.",
+      "refs": [
+        "sana-deir-public-offices-free-internet-pilot-march17-2026"
+      ],
+      "works": [
+        "deir-public-office-free-internet-pilot-and-service-centres-2026"
+      ],
+      "places": [
+        "deir"
+      ],
+      "period": "recent",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-water-sanitation-coordination-and-2027-priorities-sept2026-next",
+      "title": "أيّ المشاريع أُقرّت بعد اجتماع التنسيق؟",
+      "summary": "تناول الاجتماع أعمال ٢٠٢٦ وأولويّات ٢٠٢٧.",
+      "next": "قابل المحضر بخطّة ٢٠٢٧ المؤرّخة وبيانات بدء المشاريع.",
+      "refs": [
+        "sana-deir-water-sanitation-coordination-meeting-sept27-2026"
+      ],
+      "works": [
+        "deir-water-sanitation-coordination-and-2027-priorities-sept2026"
+      ],
+      "places": [
+        "deir"
+      ],
+      "period": "recent",
+      "status": "مفتوح"
+    },
+    {
+      "id": "mahkan-hawi-compound-water-network-request-and-provincial-plan-2026-next",
+      "title": "هل أُدرج الحاوي في قائمة التجمعات التي سَتُربط؟",
+      "summary": "يصف أهالي الحاوي الحاجة إلى الربط، وتعرض الشركة برنامجًا على مستوى المحافظة.",
+      "next": "اعثر على قائمة التجمّعات المعتمدة وقيد بدء العمل في المجمّع إن أُدرج.",
+      "refs": [
+        "sana-mahkan-hawi-household-water-request-dec25-2026"
+      ],
+      "works": [
+        "mahkan-hawi-compound-water-network-request-and-provincial-plan-2026"
+      ],
+      "places": [
+        "mahkan-town",
+        "mahkan-hawi-water-request-place"
+      ],
+      "period": "recent",
+      "status": "مفتوح"
+    },
+    {
+      "id": "quriya-mahkan-sewer-rehabilitation-and-shared-scope-may2026-next",
+      "title": "أيّ أعمال من مشروع الصرف تخصّ القوريّة وأيّها تخصّ مُحكان؟",
+      "summary": "يصف الخبر مجموعة أعمال في البلدتين من غير جدول مفصّل للتوزيع.",
+      "next": "قابل مخطط التنفيذ وكشف أعمال كلّ بلدة بمحاضر الاستلام.",
+      "refs": [
+        "sana-quriya-mahkan-sewer-project-may1-2026"
+      ],
+      "works": [
+        "quriya-mahkan-sewer-rehabilitation-and-shared-scope-may2026"
+      ],
+      "places": [
+        "mahkan-town",
+        "quriya-sewer-project-town-place"
+      ],
+      "period": "recent",
+      "status": "مفتوح"
+    },
+    {
+      "id": "tabiya-and-shaafa-kashma-water-project-scopes-july2026-next",
+      "title": "ما تاريخ تسليم مشروعَي الطابية والكشمة؟",
+      "summary": "يصف الإعلانان مرحلتين مختلفتين من العمل في تمّوز.",
+      "next": "ابحث عن محضر تسليم مستقلّ لكلّ مرفق وبيان مناطق خدمته.",
+      "refs": [
+        "sana-tabiya-water-station-rehabilitation-launch-july9-2026",
+        "sana-shaafa-kashma-water-system-works-july5-2026"
+      ],
+      "works": [
+        "tabiya-and-shaafa-kashma-water-project-scopes-july2026"
+      ],
+      "places": [
+        "deir",
+        "shaafa-kashma-water-system-place"
+      ],
+      "period": "recent",
+      "status": "مفتوح"
+    },
+    {
+      "id": "ayyash-municipal-project-letters-water-line-and-office-expansion-2026-next",
+      "title": "أيّ كتب عيّاش تحوّلت إلى أعمال؟",
+      "summary": "ينقل التحقيق كتاب مياه ومطالب للمدرسة والبلديّة.",
+      "next": "اطلب أرقام الكتب ومراسلات إقرارها، ثم قابل مراحلها بإشعارات المباشرة.",
+      "refs": [
+        "furat-ayyash-municipal-project-letters-dec16-2026"
+      ],
+      "works": [
+        "ayyash-municipal-project-letters-water-line-and-office-expansion-2026"
+      ],
+      "places": [
+        "deir",
+        "ayyash-western-town-municipal-place"
+      ],
+      "period": "recent",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-national-hospital-ward-and-two-health-centres-openings-2025-next",
+      "title": "كيف تُعيّن عناوين مركزَي الثورة والضاحية في سنة الافتتاح؟",
+      "summary": "تثبت التغطيات اسمي المركزين في خبر افتتاحهما.",
+      "next": "قابل خبر الافتتاح ببطاقتي العنوان الرسميتين أو سجلّ مرافق الصحّة.",
+      "refs": [
+        "sana-deir-national-hospital-burn-ward-thawra-dahiya-openings-2025",
+        "nabdsham-deir-hospital-and-health-centres-visit-sept2025"
+      ],
+      "works": [
+        "deir-national-hospital-ward-and-two-health-centres-openings-2025"
+      ],
+      "places": [
+        "deir"
+      ],
+      "period": "recent",
+      "status": "مفتوح"
+    },
+    {
+      "id": "mayadin-three-local-bus-lines-and-market-stops-oct2026-next",
+      "title": "ما المواقيت التي استقرّت عليها خطوط الميادين؟",
+      "summary": "يعيّن الخبر ثلاثة خطوط خدمة ويذكر توقيت الخطّ الأول.",
+      "next": "اطلب برنامج النقل اللاحق وتواريخ أيّ تعديل للمسارات أو الرحلات.",
+      "refs": [
+        "furat-mayadin-local-bus-lines-launch-oct17-2026"
+      ],
+      "works": [
+        "mayadin-three-local-bus-lines-and-market-stops-oct2026"
+      ],
+      "places": [
+        "mayadin",
+        "mayadin-jardaq-square-bus-place"
+      ],
+      "period": "recent",
+      "status": "مفتوح"
+    },
+    {
+      "id": "mayadin-council-service-functions-and-2025-year-end-balance-next",
+      "title": "كيف احتسب مجلس الميادين حصيلة احتياجات سنة ٢٠٢٥؟",
+      "summary": "تذكر الحصيلة تقديرًا إجماليًّا لحجم المنجز.",
+      "next": "قابل التقدير بقائمة الأعمال والمشاريع التي استند إليها المجلس.",
+      "refs": [
+        "furat-mayadin-council-2025-annual-service-report-jan2026"
+      ],
+      "works": [
+        "mayadin-council-service-functions-and-2025-year-end-balance"
+      ],
+      "places": [
+        "mayadin"
+      ],
+      "period": "recent",
+      "status": "مفتوح"
+    },
+    {
+      "id": "mayadin-anas-street-pole-relocation-and-service-corridor-nov2026-next",
+      "title": "ما موضع الأعمال المنجزة في شارع أنس بن مالك؟",
+      "summary": "تصف تغطيتان أعمالًا في الكهرباء وفي الشبكات الخدميّة.",
+      "next": "اطلب مخطّط المجلس وجدول تنفيذ كلّ شبكة في مقطع الشارع.",
+      "refs": [
+        "furat-mayadin-anas-street-power-pole-relocation-nov6-2026",
+        "furat-mayadin-three-streets-water-sewer-rehabilitation-nov18-2026"
+      ],
+      "works": [
+        "mayadin-anas-street-pole-relocation-and-service-corridor-nov2026"
+      ],
+      "places": [
+        "mayadin"
+      ],
+      "period": "recent",
+      "status": "مفتوح"
+    },
+    {
+      "id": "mayadin-rashada-school-sewer-request-vs-main-corridors-2026-next",
+      "title": "متى جرى كشف خطّ الصرف خلف مدرسة الرشادة؟",
+      "summary": "نشرت الفرات مناشدة مرتبطة بموقع محدّد في الميادين.",
+      "next": "ابحث عن سجلّ كشف أو خبر متابعة يعيّن صيانة الخطّ وموعدها.",
+      "refs": [
+        "furat-mayadin-rashada-behind-school-sewer-complaint-dec3-2026",
+        "furat-mayadin-three-streets-water-sewer-rehabilitation-nov18-2026"
+      ],
+      "works": [
+        "mayadin-rashada-school-sewer-request-vs-main-corridors-2026"
+      ],
+      "places": [
+        "mayadin"
+      ],
+      "period": "recent",
+      "status": "مفتوح"
+    },
+    {
+      "id": "mayadin-municipal-bakery-temporary-closure-meeting-nov2026-next",
+      "title": "متى استأنف فرن البلديّة العمل بعد قرار الصيانة؟",
+      "summary": "وثّقت التغطية قرار الإغلاق المؤقّت.",
+      "next": "قابل محضر استلام الصيانة بإعلان استئناف الإنتاج وخدمة التوزيع.",
+      "refs": [
+        "furat-mayadin-municipal-bakery-repair-meeting-nov28-2026"
+      ],
+      "works": [
+        "mayadin-municipal-bakery-temporary-closure-meeting-nov2026"
+      ],
+      "places": [
+        "mayadin"
+      ],
+      "period": "recent",
+      "status": "مفتوح"
     }
   ],
   "articles": [
@@ -26697,7 +27538,9 @@
       "scope": "مرافق السوق في مدينة الدير أواخر القرن التاسع عشر",
       "related": [
         "covered-souk",
-        "deir-main-street-heritage-survey"
+        "deir-main-street-heritage-survey",
+        "deir-municipal-pharmacy-and-ottoman-hospital-at-cuinet",
+        "deir-old-city-waqf-parcels-decrees-1946-and-1971"
       ],
       "sections": [
         {
@@ -38856,7 +39699,8 @@
       "scope": "مدينة الدير في عهد عمر شوقي باشا، ص165 من تحقيق بستان.",
       "related": [
         "deyr-zor-mutassarifs-1288-1290",
-        "old-deir-triangle-ayyash"
+        "old-deir-triangle-ayyash",
+        "deir-municipal-garden-and-government-serai-at-cuinet"
       ],
       "sections": [
         {
@@ -64441,7 +65285,8 @@
       "summary": "خبر عن استيعاب مرفقَي الخبز وتوزّع الخدمة في الميادين، يتضمّن موقعًا طلب السكان تقريبه إلى أحيائهم.",
       "scope": "المناشدة الخدميّة في مدينة الميادين سنة ٢٠٢٦ وموقع دوّار الطيبة كما تصفه.",
       "related": [
-        "deir-municipal-sidewalk-clearance-notice-and-market-alternatives-dec2026"
+        "deir-municipal-sidewalk-clearance-notice-and-market-alternatives-dec2026",
+        "mayadin-municipal-bakery-temporary-closure-meeting-nov2026"
       ],
       "sections": [
         {
@@ -64490,7 +65335,9 @@
       "scope": "انتقال الملفّ مطلع ٢٠٢٦ ومقطع استبدال القساطل في الجبيلة كما يصفهما الخبر.",
       "related": [
         "deir-light-industry-sewer-and-streets-2024",
-        "deir-ardi-water-and-sewer-stages-2026"
+        "deir-ardi-water-and-sewer-stages-2026",
+        "mayadin-council-service-functions-and-2025-year-end-balance",
+        "deir-water-company-successor-under-decree-46-2026"
       ],
       "sections": [
         {
@@ -64845,7 +65692,9 @@
       "scope": "خبر البناء في فترة تقرير الحكومة ١٩٢٨–١٩٣١ وموضع المشفى كما يورده الوصف المحلّيّ.",
       "related": [
         "deir-national-hospital-services-august-2026",
-        "rashdiyah-upper-and-lower"
+        "rashdiyah-upper-and-lower",
+        "deir-municipal-pharmacy-and-ottoman-hospital-at-cuinet",
+        "deir-national-hospital-ward-and-two-health-centres-openings-2025"
       ],
       "sections": [
         {
@@ -65089,6 +65938,1258 @@
         "hasakeh-city"
       ],
       "question": "zor-mutassarif-hasakah-municipal-area-approval-1926-next"
+    },
+    {
+      "id": "deir-municipal-pharmacy-and-ottoman-hospital-at-cuinet",
+      "title": "الصيدليّة البلديّة وذكر المستشفى في وصف كوينه للدير",
+      "summary": "قراءتان في وصف مرافق البلدة في طبعة ١٨٩٢، تميّزان الصيدليّة التي سمّاها كوينه بلديّة عن قيد مبنى المستشفى.",
+      "scope": "المرفقان الصحيّان المذكوران في الصفحتين ٢٩٦ و٢٩٨ من وصف الدير عند كوينه.",
+      "related": [
+        "deir-national-hospital-first-floor-and-rashdiyah-site-1928-1931",
+        "cuinet-deir-markets-and-waqf"
+      ],
+      "sections": [
+        {
+          "id": "pharmacy",
+          "title": "قيد لصيدليّة بلديّة",
+          "text": "يعدّ كوينه في وصف مرافق الدير صيدليّة واحدة يسمّيها بلديّة. ويظهر القيد في الصفحة ٢٩٨ المطبوعة ضمن بيان مرافق البلدة، فيدلّ على وظيفة وصفتها الجغرافيا المنشورة سنة ١٨٩٢ وعلى الجهة التي نُسب إليها المرفق في ذلك الوصف.",
+          "grade": "original",
+          "refs": [
+            "cuinet-deir-municipal-pharmacy-and-hospital-pages-296-298"
+          ]
+        },
+        {
+          "id": "hospital",
+          "title": "المستشفى في قائمة مباني المدينة",
+          "text": "تذكر الصفحة ٢٩٦ المستشفى في جملة تعدّ مباني الدير العامّة ومنشآته، وتضعه في موضع من القائمة يجاور الثكنة ومخبز الجند. ويُسجّل المستشفى بحسب هذا القيد، ويُبحث عن سجلّ المرفق لتحديد إدارته وما كان يقدّمه من خدمة.",
+          "grade": "original",
+          "refs": [
+            "cuinet-deir-municipal-pharmacy-and-hospital-pages-296-298"
+          ]
+        },
+        {
+          "id": "location",
+          "title": "القيد الذي يمكن أن يحدّد موضع الصيدليّة",
+          "text": "يمكن لسجلّ البلدية أو دفتر نفقاتها أن يعيّن مقرّ الصيدليّة واسم من تولّى عملها، وأن يوضح صلتها بالمرافق الصحيّة في المدينة. ويُربط موضعها بصفحة خريطة أو وصف عقاريّ معاصر عند العثور عليه.",
+          "grade": "unresolved",
+          "refs": [
+            "cuinet-deir-municipal-pharmacy-and-hospital-pages-296-298"
+          ]
+        }
+      ],
+      "axis": "institutions",
+      "period": "ottoman",
+      "topic": "مرافق الصحّة في الدير العثمانيّ",
+      "focus": "صيغة نسبة الصيدليّة إلى البلديّة والبحث عن موضعها",
+      "batch": 17,
+      "edition": 39,
+      "places": [
+        "deir"
+      ],
+      "question": "deir-municipal-pharmacy-and-ottoman-hospital-at-cuinet-next"
+    },
+    {
+      "id": "deir-municipal-garden-and-government-serai-at-cuinet",
+      "title": "الحديقة البلديّة وموضع سراي الحكومة على الفرات عند كوينه",
+      "summary": "وصف مطبوع يضع السراي في وسط الحديقة، ويتيح مقابلة علاقة المبنى بالجامع والنهر على الخرائط.",
+      "scope": "السراي العثمانيّة في وصف كوينه وعلاقتها بالحديقة البلديّة والجامع القريب.",
+      "related": [
+        "deir-omer-sevki-aloe-map-and-works-1873",
+        "deir-anne-blunt-approach-and-serai-jan1878",
+        "deir-saray-photo-1930-and-souk-gate-recovered-fragments"
+      ],
+      "sections": [
+        {
+          "id": "position",
+          "title": "السراي وسط الحديقة",
+          "text": "يذكر كوينه أن سراي الحكومة شُيّدت في وسط الحديقة البلديّة على شاطئ الفرات. ويتيح هذا الوصف تعيين علاقات مكانيّة بين المرفقين والنهر في وصف مطبوع سنة ١٨٩٢، قبل إسناد موضع السراي إلى رسم بعينه.",
+          "grade": "original",
+          "refs": [
+            "cuinet-deir-government-serai-in-municipal-garden-page298"
+          ]
+        },
+        {
+          "id": "nearby",
+          "title": "الجامع المجاور في الوصف",
+          "text": "يذكر المؤلّف جامعًا قريبًا من السراي في الفقرة ذاتها، ويصف أعمدته الرخاميّة. وتُسجّل هذه القربى شاهدًا على اجتماع المرفق الإداريّ والحديقة والجامع على جانب من المجال العمرانيّ النهريّ.",
+          "grade": "original",
+          "refs": [
+            "cuinet-deir-government-serai-in-municipal-garden-page298"
+          ]
+        },
+        {
+          "id": "plan",
+          "title": "مقابلة الوصف بالرسم والمراحل اللاحقة",
+          "text": "يذكر بستان حديقةً ضمن أعمال تُنسب إلى عهد عمر شوقي باشا. ويحتاج ربطها بحديقة كوينه إلى رسم أو وثيقة تسمّي الموضع وتبيّن حدوده. وتفيد خرائط السراي وصور محيطها في ضبط بقاء عناصر الجوار عبر الزمن.",
+          "grade": "unresolved",
+          "refs": [
+            "cuinet-deir-government-serai-in-municipal-garden-page298",
+            "bostan-omer-sevki-1873-report-and-map"
+          ]
+        }
+      ],
+      "axis": "geography",
+      "period": "ottoman",
+      "topic": "إدارة المجال العامّ ومواقع السراي",
+      "focus": "الموقع النسبي للحديقة والمبنى والجامع",
+      "batch": 17,
+      "edition": 39,
+      "places": [
+        "deir",
+        "bousaraya-street"
+      ],
+      "question": "deir-municipal-garden-and-government-serai-at-cuinet-next"
+    },
+    {
+      "id": "deir-water-services-year-end-balance-2026",
+      "title": "حصيلة محطّات المياه والشبكات في تصريح ختام سنة ٢٠٢٦",
+      "summary": "تصريح شركة المياه يقدّم أرقامًا للمحطّات وأطوالًا للشبكات ومراحل وصول الخدمة إلى تجمّعات سكّانيّة.",
+      "scope": "محافظة دير الزور في حصيلة الشركة المنشورة في ٢٤ كانون الأول ٢٠٢٦.",
+      "related": [
+        "ashara-sewer-renewal-two-stages-and-cleaning-length-2026",
+        "abu-kamal-sukkariyya-water-station-completion-and-main-station-2026"
+      ],
+      "sections": [
+        {
+          "id": "stations",
+          "title": "أعداد المحطّات في تصريح الشركة",
+          "text": "ذكر مدير شركة المياه تأهيل ٨٨ محطّة وإعادتها إلى الخدمة، وتأهيل ٤٨ بالطاقة الشمسيّة. كما أورد ١٦٧ محطّة بوصفها إجماليّ المحطّات في المحافظة. ويحتاج تحديد التداخل بين المجموعات إلى قائمة بأسماء المحطّات ورقم كلّ مرفق.",
+          "grade": "single",
+          "refs": [
+            "sana-deir-water-annual-report-network-and-stations-dec2026"
+          ]
+        },
+        {
+          "id": "network",
+          "title": "أطوال الشبكتين في التقرير",
+          "text": "ورد ٩٨ كيلومترًا لشبكات المياه التي وُصفت في حصيلة العمل في المدينة والريف. وذكر التصريح ١٦ كيلومترًا لأعمال الصرف الصحيّ بأقطار متعدّدة. ويثبت كلّ طول في حقل الشبكة التي خصّه بها المصدر.",
+          "grade": "original",
+          "refs": [
+            "sana-deir-water-annual-report-network-and-stations-dec2026"
+          ]
+        },
+        {
+          "id": "coverage",
+          "title": "التجمّعات بين مرحلتَي إيصال المياه",
+          "text": "تذكر الحصيلة إيصال المياه إلى ١٨ تجمّعًا في المرحلة الأولى والاستعداد لإيصالها إلى ٢٠ تجمّعًا إضافيًّا في المرحلة الثانية. ويمكن لكشف التجمعات مع تواريخ البدء والتشغيل ضبط مدى تحقق كلّ مرحلة على خريطة المحافظة.",
+          "grade": "unresolved",
+          "refs": [
+            "sana-deir-water-annual-report-network-and-stations-dec2026"
+          ]
+        }
+      ],
+      "axis": "institutions",
+      "period": "recent",
+      "topic": "حصائل المرافق وشبكات الخدمة",
+      "focus": "تحديد وحدة العدّ ومجال كلّ رقم",
+      "batch": 17,
+      "edition": 39,
+      "places": [
+        "deir"
+      ],
+      "question": "deir-water-services-year-end-balance-2026-next"
+    },
+    {
+      "id": "subaykhan-water-station-dedication-and-service-coverage-dec2026",
+      "title": "تدشين محطّة صبيخان وطاقة الخدمة في خبر كانون الأوّل",
+      "summary": "خبر تدشين يصف أعمال التأهيل وقدرة الخدمة، وتحقيق يتناول السكان وامتداد شبكتَي المياه والصرف في المدينة.",
+      "scope": "محطّة مياه صبيخان في خبر ٢٢ كانون الأول ٢٠٢٦، ونطاق تقدير التغطية في المصدرين.",
+      "related": [
+        "subaykhan-badriyah-ahwash-irrigation-power-december-2026",
+        "abu-kamal-sukkariyya-water-station-completion-and-main-station-2026"
+      ],
+      "sections": [
+        {
+          "id": "period",
+          "title": "من بدء التأهيل إلى التدشين",
+          "text": "أرّخ خبر سانا بدء إعادة التأهيل إلى حزيران ٢٠٢٦، والتدشين إلى ٢٢ كانون الأوّل من العام نفسه. ويصف التصريح أعمالًا تناولت محطّتَي المياه الخام والصافية وتجهيزات الخدمة، ما يسمح بتعيين أجزاء المشروع داخل المرفق.",
+          "grade": "original",
+          "refs": [
+            "sana-subaykhan-expansion-water-station-dedication-dec22-2026"
+          ]
+        },
+        {
+          "id": "capacity",
+          "title": "قدرة الخدمة وتقدير السكان",
+          "text": "أورد خبر التدشين طاقة خدمة لنحو ٤٥ ألف نسمة. ويتناول تحقيق الفرات عدد سكان المدينة واحتياجاتها في نطاق أوسع. وتُحفظ طاقة المحطّة وتقدير السكان في حقول مستقلة حتى يبيّن سجلّ الشبكة مساحة الخدمة وعدد المشتركين.",
+          "grade": "single",
+          "refs": [
+            "sana-subaykhan-expansion-water-station-dedication-dec22-2026",
+            "furat-subaykhan-service-demands-water-network-2026"
+          ]
+        },
+        {
+          "id": "distribution",
+          "title": "التشغيل وتوزّع الخدمة بين الأحياء",
+          "text": "تتضمّن تغطية التدشين إفادةً محلّية عن تغيّر فترات الانقطاع بعد التأهيل ومطلبًا بتوسعة شبكة التوزيع. ويتيح سجلّ الضخّ والمشتركين مقابلة تلك الشهادة مع ما يصل إلى الأحياء من خدمة على مدار الشهر.",
+          "grade": "unresolved",
+          "refs": [
+            "sana-subaykhan-expansion-water-station-dedication-dec22-2026"
+          ]
+        }
+      ],
+      "axis": "institutions",
+      "period": "recent",
+      "topic": "مرافق مياه الشرب في الريف الشرقيّ",
+      "focus": "التأهيل وطاقة الخدمة وحدود تقدير التغطية",
+      "batch": 17,
+      "edition": 39,
+      "places": [
+        "subaykhan-town-irrigation-place"
+      ],
+      "question": "subaykhan-water-station-dedication-and-service-coverage-dec2026-next"
+    },
+    {
+      "id": "deir-fajr-euphrates-debris-public-service-announcements-2026",
+      "title": "مشروع «فجر الفرات» من إطلاق الرشديّة إلى متابعة كانون الأوّل",
+      "summary": "ثلاث تغطيات توثّق بدء المشروع وحجمه المستهدف ولقاء متابعة لمطالب الأهالي.",
+      "scope": "مراحل الإعلان والمتابعة الخدميّة عن أعمال إزالة الأنقاض في مدينة دير الزور سنة ٢٠٢٦.",
+      "related": [
+        "deir-municipal-household-rubble-removal-notice-aug2018",
+        "deir-waste-container-provision-and-handover-oct2025"
+      ],
+      "sections": [
+        {
+          "id": "launch",
+          "title": "الرشديّة في خبر الإطلاق",
+          "text": "يذكر خبر ١٠ أيلول ٢٠٢٦ بدء عمل مشروع «فجر الفرات» في حيّ الرشديّة. وتضع التغطية المشروع تحت إشراف المحافظة وبالتعاون بين مجلس المدينة والجهة القائمة بالعمل. ويثبت هذا الشاهد موضع البداية كما أُعلن للمدينة.",
+          "grade": "original",
+          "refs": [
+            "sana-deir-fajr-euphrates-debris-project-launch-sept10-2026"
+          ]
+        },
+        {
+          "id": "quantity",
+          "title": "الحجم المستهدف في خبر المتابعة",
+          "text": "قدّرت متابعة ٢١ أيلول هدف المشروع بترحيل ثمانية ملايين متر مكعّب من الأنقاض. ويسجّل الرقم بوصفه حجمًا مستهدفًا للمشروع. وتُطلب كشوف مدرّجة بحسب الحيّ والتاريخ لمعرفة ما تحقّق من هذا الهدف.",
+          "grade": "single",
+          "refs": [
+            "sana-deir-fajr-euphrates-debris-target-sept21-2026"
+          ]
+        },
+        {
+          "id": "briefing",
+          "title": "متابعة مطالب الأهالي في كانون الأوّل",
+          "text": "ذكر خبر مديريّة الإعلام أنّها عقدت لقاء في ٢٦ كانون الأوّل لمناقشة مطالب الأهالي مع ممثلي الجهة العاملة. وتضيف التغطية تاريخًا لمتابعة المشروع، ويمكن أن توثّق سجلات الأعمال اللاحقة نطاق الخدمة عند هذا الموعد.",
+          "grade": "unresolved",
+          "refs": [
+            "deir-media-fajr-euphrates-public-briefing-dec26-2026"
+          ]
+        }
+      ],
+      "axis": "institutions",
+      "period": "recent",
+      "topic": "سجلّ أعمال التعافي البلديّ",
+      "focus": "موضع البداية وحجم البرنامج وموعد المتابعة",
+      "batch": 17,
+      "edition": 39,
+      "places": [
+        "deir",
+        "rashdiyah"
+      ],
+      "question": "deir-fajr-euphrates-debris-public-service-announcements-2026-next"
+    },
+    {
+      "id": "kasra-municipal-meeting-and-dhiyab-zghair-roadworks-2026",
+      "title": "من اجتماع بلديّات الكسرة إلى أعمال الطرق في بلدتَين",
+      "summary": "اجتماع يحدّد أولويّات منطقة الكسرة، وخبران عن عمل طرق في حوايج ذياب وزغير جزيرة.",
+      "scope": "أولويّات تشرين الثاني، ومتابعات طرق بلدتين في الريف الغربيّ خلال تشرين الثاني وكانون الأول ٢٠٢٦.",
+      "related": [
+        "kasra-cultural-centre-book-collection-sept2024",
+        "deir-western-post-offices-and-counters-2026"
+      ],
+      "sections": [
+        {
+          "id": "priorities",
+          "title": "الطرقات ومباني البلديّات والمدارس",
+          "text": "يذكر خبر ١٨ تشرين الثاني أنّ إدارة الكسرة اجتمعت برؤساء البلديّات لمناقشة حاجات المنطقة. وتورد التغطية الطرق وترميم مباني البلديّات وتحسين المرافق الصحيّة في المدارس ضمن الأولويّات التي نوقشت.",
+          "grade": "original",
+          "refs": [
+            "furat-kasra-municipalities-service-priorities-meeting-nov18-2026"
+          ]
+        },
+        {
+          "id": "start",
+          "title": "أعمال حوايج ذياب بعد الاجتماع",
+          "text": "ينسب خبر ٢١ تشرين الثاني بدء صيانة وتعبيد طرق في حوايج ذياب إلى توجيهات أعقبت اجتماع رؤساء البلديّات. ويذكر استمرار العمل على طرق المخطّط التنظيميّ في الخطّة التالية، وهو نطاق يحتاج إلى كشف بالمقاطع التي شملتها المباشرة.",
+          "grade": "single",
+          "refs": [
+            "furat-kasra-municipalities-service-priorities-meeting-nov18-2026",
+            "furat-hawayij-dhiyab-roadworks-after-kasra-meeting-nov21-2026"
+          ]
+        },
+        {
+          "id": "western",
+          "title": "قيد آخر للطرقات الفرعيّة في زغير جزيرة",
+          "text": "تَصف تغطية ٢٥ كانون الأوّل صيانة طرق فرعيّة في زغير جزيرة بمنطقة الكسرة. ويُدرج خبرها على حدة بحسب اسم البلديّة، ويمكن لجدول الأشغال الإقليميّ أن يحدّد التقاء المشروعين ضمن برنامج مؤرّخ.",
+          "grade": "unresolved",
+          "refs": [
+            "furat-zghair-jazira-branch-roads-maintenance-dec25-2026"
+          ]
+        }
+      ],
+      "axis": "institutions",
+      "period": "recent",
+      "topic": "تنسيق الأشغال بين البلديّات",
+      "focus": "توثيق الاجتماع وأثره المباشر وحدود المتابعات",
+      "batch": 17,
+      "edition": 39,
+      "places": [
+        "al-kasra-nahiya-deir"
+      ],
+      "question": "kasra-municipal-meeting-and-dhiyab-zghair-roadworks-2026-next"
+    },
+    {
+      "id": "east-deir-nine-town-roads-contract-works-stages-oct2026",
+      "title": "مقاطع الطرق في مشروع تسع بلدات شرقي دير الزور",
+      "summary": "تقرير يعيّن المقاطع المسفلتة والمقاطع التي أُعدّت للسفلتة، ويذكر طريقَين مختلفَي المرحلة في العشارة.",
+      "scope": "أعمال الطرق كما وُصفت في خبر ٢٢ تشرين الأول ٢٠٢٦، مع متابعة كلّ مقطع ضمن بلديّته.",
+      "related": [
+        "asharah-bridge-three-reports-2026",
+        "deir-nabd-roadworks-first-and-second-corridors-sept2026"
+      ],
+      "sections": [
+        {
+          "id": "done",
+          "title": "مقاطع وصل العمل فيها إلى السفلتة",
+          "text": "يورد التقرير نحو ١٬٧٠٠ متر في الطيبة و١٬٣٠٠ متر للطريق العامّ في العشارة وألف متر في محكان ضمن الأعمال التي وصلت إلى مدّ المجبول الإسفلتي. وتُضبط الأرقام بحسب المقطع الذي عيّنه الخبر لكلّ بلدة.",
+          "grade": "original",
+          "refs": [
+            "furat-east-deir-nine-town-road-contract-progress-oct22-2026"
+          ]
+        },
+        {
+          "id": "grading",
+          "title": "أعمال تجهيز الطريق في القورية وصبيخان",
+          "text": "وصف التقرير اكتمال قشط ١٬٩٠٠ متر في القورية و٢٬٤٠٠ متر في صبيخان، في مرحلة تمهّد للسفلتة. ويسمح قيد طول المقطع إلى جانب مرحلته بمقارنة الإنجاز الفعليّ عند ظهور خبر متابعة أو استلام.",
+          "grade": "original",
+          "refs": [
+            "furat-east-deir-nine-town-road-contract-progress-oct22-2026"
+          ]
+        },
+        {
+          "id": "ashara",
+          "title": "الطريق العامّ وطريق البريد في العشارة",
+          "text": "في خبر البلدات نفسه يرد الطريق العامّ في العشارة ضمن المنجز، بينما يرد طريق البريد في فقرة معالجة هبوطات وأعطال مرتبطة بالشبكات قبل استكمال التزفيت. ولهذا يحمل كلّ مقطع اسمه وتاريخ وصف مرحلته في سجلّ الطرق.",
+          "grade": "single",
+          "refs": [
+            "furat-east-deir-nine-town-road-contract-progress-oct22-2026"
+          ]
+        }
+      ],
+      "axis": "geography",
+      "period": "recent",
+      "topic": "طرق الربط والمقاطع البلديّة",
+      "focus": "تعيين البلدات وطول كلّ مقطع ومرحلة الإنجاز",
+      "batch": 17,
+      "edition": 39,
+      "places": [
+        "ashara-terqa",
+        "mahkan-town",
+        "subaykhan-town-irrigation-place",
+        "dablan",
+        "duwair-town",
+        "quriya-sewer-project-town-place"
+      ],
+      "question": "east-deir-nine-town-roads-contract-works-stages-oct2026-next"
+    },
+    {
+      "id": "deir-solid-waste-service-phase-two-sites-and-schools-2020-2021",
+      "title": "تسعون موقعًا في مرحلة لخدمة النظافة بين ٢٠٢٠ و٢٠٢١",
+      "summary": "نشرة البدء ونشرة الختام تسميان عددًا واحدًا للمواقع، وتظهران اختلاف تصنيف المدارس داخل المجموع.",
+      "scope": "المرحلة الثانية من برنامج خدمات النفايات الصلبة في محافظة دير الزور، وبياناتها المعلنة.",
+      "related": [
+        "deir-municipal-household-rubble-removal-notice-aug2018",
+        "deir-waste-container-provision-and-handover-oct2025"
+      ],
+      "sections": [
+        {
+          "id": "approved",
+          "title": "المواقع المعتمدة عند بدء المرحلة",
+          "text": "أعلن الصندوق في ٢٦ نيسان ٢٠٢٠ بدء العمل في نطاق تسعين موقعًا معتمدًا، منها ٦٥ مدرسة، وذكر خزّاناتٍ ومرافق صحّيّة وأبنية عامّة. وتخصّ هذه الأرقام التصنيف الذي نُشر عند انطلاق تلك المرحلة.",
+          "grade": "original",
+          "refs": [
+            "srtf-deir-solid-waste-phase2-start-april2020"
+          ]
+        },
+        {
+          "id": "finished",
+          "title": "المواقع والمدارس في نشرة الختام",
+          "text": "ذكر الإعلان الختاميّ في ٢٩ أيلول ٢٠٢١ تنفيذ العمل في تسعين موقعًا أيضًا، وعدّ ٦٩ مدرسة بينها. ويُطلب كشف المواقع المعتمدة وآخرَ للأعمال التي أُنجزت لتفسير تغيّر عدد المدارس داخل المجموع الثابت.",
+          "grade": "unresolved",
+          "refs": [
+            "srtf-deir-solid-waste-phase2-start-april2020",
+            "srtf-deir-solid-waste-phase2-completion-sept2021"
+          ]
+        },
+        {
+          "id": "bins",
+          "title": "دفعة الحاويات للقرى",
+          "text": "يضيف تقرير الختام أن تسع قرى استفادت من توريد ٨٠٠ حاوية ومن خدمة جمع خلال مدّة يحدّدها التقرير. وتبقى حصيلة الحاويات في خانة التجهيزات، إلى جانب أعداد المواقع والمدارس التي تُحصى في بنود مستقلّة.",
+          "grade": "single",
+          "refs": [
+            "srtf-deir-solid-waste-phase2-completion-sept2021"
+          ]
+        }
+      ],
+      "axis": "institutions",
+      "period": "recent",
+      "topic": "سجلات صيانة محيط المرافق",
+      "focus": "مطابقة نطاق العمل عند الاعتماد والختام",
+      "batch": 17,
+      "edition": 39,
+      "places": [
+        "deir"
+      ],
+      "question": "deir-solid-waste-service-phase-two-sites-and-schools-2020-2021-next"
+    },
+    {
+      "id": "mayadin-four-neighbourhoods-cleaning-campaign-sept2026",
+      "title": "أربعة أحياء في خبر حملة النظافة بالميادين",
+      "summary": "تغطية تورد أسماء الأحياء ووقت العمل ومدّة الحملة التي وصفها رئيس مجلس المدينة.",
+      "scope": "أعمال النظافة التي أوردتها سانا في ٢٢ أيلول ٢٠٢٦ في الرشادة والصناعة ومنطقتَي البلعوم.",
+      "related": [
+        "mayadin-council-service-functions-and-2025-year-end-balance",
+        "mayadin-rashada-school-sewer-request-vs-main-corridors-2026"
+      ],
+      "sections": [
+        {
+          "id": "areas",
+          "title": "أحياء يعيّنها خبر أيلول",
+          "text": "وردت الرشادة والصناعة والبلعوم وحيّ ١٦ البلعوم في أسماء مواضع العمل في خبر ٢٢ أيلول. ويحفظ الخبر الاسمين اللذين يتكرّر فيهما اسم البلعوم بإحالتين في وصف الأشغال.",
+          "grade": "original",
+          "refs": [
+            "sana-mayadin-four-neighbourhoods-cleaning-campaign-sept2026"
+          ]
+        },
+        {
+          "id": "period",
+          "title": "موعد الحملة ومدّتها",
+          "text": "ذكر رئيس المجلس في حديثه أنّ المرحلة التي يصفها الخبر كانت في يومها الثالث، وذكر مدّة عشرة أيّام قابلة للتمديد. ويخصّ التصريح العمل المؤقّت في نطاق حملة أوسع على مستوى المحافظة.",
+          "grade": "single",
+          "refs": [
+            "sana-mayadin-four-neighbourhoods-cleaning-campaign-sept2026"
+          ]
+        },
+        {
+          "id": "routine",
+          "title": "متابعة الخدمة بعد انتهاء الحملة",
+          "text": "تورد التغطية مطلبًا محلّيًّا بتحسين عمل النظافة بصورة دائمة. ويتيح دفتر أعمال المجلس أو كشف الجولات معرفة مواعيد خدمة الأحياء الأربعة في الأسابيع التي تلت الحملة.",
+          "grade": "unresolved",
+          "refs": [
+            "sana-mayadin-four-neighbourhoods-cleaning-campaign-sept2026"
+          ]
+        }
+      ],
+      "axis": "institutions",
+      "period": "recent",
+      "topic": "دوريّة خدمة النظافة البلديّة",
+      "focus": "ضبط أسماء الأحياء ومدّة الحملة ومتابعة الخدمة",
+      "batch": 17,
+      "edition": 39,
+      "places": [
+        "mayadin"
+      ],
+      "question": "mayadin-four-neighbourhoods-cleaning-campaign-sept2026-next"
+    },
+    {
+      "id": "deir-old-city-waqf-parcels-decrees-1946-and-1971",
+      "title": "عقارات وقف الدير العتيق بين مرسومَي ١٩٤٦ و١٩٧١",
+      "summary": "قيد منشور يعيّن ستة عشر عقارًا في المنطقة العقاريّة الأولى ويحيل إلى مرسوم أسبق ويذكر دور البلديّة في صرف البدلات.",
+      "scope": "المادّتان الأولى والثانية من المرسوم التشريعيّ ٥١ والمرجع المؤرّخ في ١٧ تمّوز ١٩٤٦.",
+      "related": [
+        "cuinet-deir-markets-and-waqf",
+        "deir-saray-photo-1930-and-souk-gate-recovered-fragments"
+      ],
+      "sections": [
+        {
+          "id": "dates",
+          "title": "الإحالة إلى المرسوم الأسبق",
+          "text": "يؤرّخ قيد الجريدة الرسميّة المرسوم التشريعيّ ٥١ إلى ١٨ أيلول ١٩٧١، ويذكر نشره في العدد ٣٩ في ٢٩ أيلول. وتحيل المادّة الأولى إلى المرسوم ٧١٨ المؤرّخ في ١٧ تمّوز ١٩٤٦، وتؤكّد نفاذ الاستملاك وإجراءات تخمين القيمة للعقارات المحدّدة في الجدول.",
+          "grade": "original",
+          "refs": [
+            "nawafith-deir-old-city-waqf-expropriation-decree-51-1971"
+          ]
+        },
+        {
+          "id": "parcels",
+          "title": "وحدة العدّ في جدول الدير العتيق",
+          "text": "يحوي الجدول في النصّ المفهرس شقّين متقابلين، في كلّ واحد ثمانية أرقام عقاريّة. ويجمع بين تسمية الدير العتيق والمنطقة العقاريّة الأولى في خانتين. وتسمح مطابقة الأرقام بالرسم العقاريّ بالتعرّف على مواضع هذه العقارات ضمن الحيّ.",
+          "grade": "single",
+          "refs": [
+            "nawafith-deir-old-city-waqf-expropriation-decree-51-1971"
+          ]
+        },
+        {
+          "id": "municipality",
+          "title": "دور البلديّة في إجراء البدلات",
+          "text": "تسند المادّة الثانية إلى بلديّة دير الزور صرف البدلات المخمّنة وفق ترتيبٍ يُتّفق عليه بين الوزيرين المعنيّين بالشؤون البلديّة والأوقاف. ويمكن أن توثّق كشوف البدلات أو قيود التسليم ما جرى لكلّ عقار بعد صدور المرسوم.",
+          "grade": "original",
+          "refs": [
+            "nawafith-deir-old-city-waqf-expropriation-decree-51-1971"
+          ]
+        }
+      ],
+      "axis": "modern",
+      "period": "modern",
+      "topic": "قيود الوقف والملك البلديّ",
+      "focus": "تأريخ القيد وحدود الجدول والجهة التي أُسند إليها صرف البدل",
+      "batch": 17,
+      "edition": 39,
+      "places": [
+        "deir",
+        "old-deir"
+      ],
+      "question": "deir-old-city-waqf-parcels-decrees-1946-and-1971-next"
+    },
+    {
+      "id": "deir-municipal-police-administrative-transfer-and-appointment-1937",
+      "title": "شرطة بلديّة دير الزور في قرار تعيين سنة ١٩٣٧",
+      "summary": "قرار لوزارة الداخليّة يعيّن مسؤولًا في دير الزور ويحيل إلى مرسوم يبيّن تغيّر التبعيّة الإداريّة.",
+      "scope": "قرار ٤٢٧ الصادر في أيلول ١٩٣٧ وإحالته إلى مرسوم الدمج السابق.",
+      "related": [
+        "deir-municipal-committee-decree-26-january1939",
+        "deir-municipal-minute-records-under-160-bis-and-loan-1927"
+      ],
+      "sections": [
+        {
+          "id": "decree",
+          "title": "مرسوم نيسان في أسباب القرار",
+          "text": "يذكر قرار أيلول ١٩٣٧ المرسوم رقم ١١ المؤرّخ في ٩ نيسان، ويصف موضوعه بدمج شرطة بلديّات حمص وحماة ودير الزور بشرطة الدولة. وتعيّن هذه الإحالة المدن المشمولة في مطلع قرارٍ إداريّ لاحق.",
+          "grade": "original",
+          "refs": [
+            "syrian-documents-deir-municipal-police-appointment-427-1937"
+          ]
+        },
+        {
+          "id": "appointment",
+          "title": "تعيين سعيد شاويش في دير الزور",
+          "text": "يضع القرار ٤٢٧ تاريخ صدوره في ٢٢ أيلول ١٩٣٧، ويذكر سعيد شاويش لرئاسة كتيبة الشرطة البلديّة في دير الزور. ويظهر إلى جانب ذلك تعيينٌ في حمص في المادة نفسها، ما يقتضي مقابلة كلّ اسم بالمدينة التي يعيّنها ترتيب النصّ.",
+          "grade": "original",
+          "refs": [
+            "syrian-documents-deir-municipal-police-appointment-427-1937"
+          ]
+        },
+        {
+          "id": "gazette",
+          "title": "قيد النشر ومباشرة الوظيفة",
+          "text": "تحيل مجموعة القرارات إلى الصفحة ٩١٥ من العدد ٤١ للجريدة الرسميّة، المؤرّخ في ٢٨ تشرين الأول ١٩٣٧. ويمكن لنسخة المرسوم الأسبق أو سجلّ المباشرة أن يوضّح وقت انتقال الاختصاص وكيف حُفظت قيود الوظيفة.",
+          "grade": "unresolved",
+          "refs": [
+            "syrian-documents-deir-municipal-police-appointment-427-1937"
+          ]
+        }
+      ],
+      "axis": "modern",
+      "period": "modern",
+      "topic": "تغيّر اختصاصات البلديّة",
+      "focus": "التبعيّة الإداريّة وتاريخ قرار التعيين في وثيقة منشورة",
+      "batch": 17,
+      "edition": 39,
+      "places": [
+        "deir"
+      ],
+      "question": "deir-municipal-police-administrative-transfer-and-appointment-1937-next"
+    },
+    {
+      "id": "deir-water-company-successor-under-decree-46-2026",
+      "title": "إحداث شركة مياه دير الزور وحلولها محلّ المؤسّسة في مرسوم ٤٦",
+      "summary": "نصّ المرسوم يعيّن صفة شركة المحافظة الجديدة وصِلتها بالأصول والالتزامات السابقة.",
+      "scope": "سطر دير الزور في المادّة الثالثة والموادّ التي تشرح نقل المرافق والأصول في نيسان ٢٠٢٦.",
+      "related": [
+        "deir-municipal-sewer-function-transfer-and-jbeila-line-2026",
+        "deir-water-services-year-end-balance-2026"
+      ],
+      "sections": [
+        {
+          "id": "company",
+          "title": "اسم شركة المحافظة في النصّ",
+          "text": "يذكر المرسوم ٤٦ في المادّة الثالثة شركة عامّة لمياه الشرب والصرف الصحيّ في دير الزور، وينصّ على حلولها محلّ مؤسّسة المحافظة والشركات التابعة لها. ويفيد هذا السطر في فهرسة الاسم القانونيّ للجهة عند قراءة كتبها ومشروعاتها المؤرّخة بعد صدوره.",
+          "grade": "original",
+          "refs": [
+            "sana-water-establishment-decree-46-deir-successor-2026"
+          ]
+        },
+        {
+          "id": "assets",
+          "title": "المرافق والأصول التي يشملها النقل",
+          "text": "تضع المادّة الثامنة الأصول والحقوق والالتزامات في قيود الجهات المحدثة. ويشرح تصريح ٢٣ نيسان إعادة الهيكلة من زاوية إدارة المحطّات والشبكات. ويُحفظ النصّ الذي يحدّد انتقال الأصول إلى جانب كلام الإدارة عن غرضه.",
+          "grade": "corroborated",
+          "refs": [
+            "sana-water-establishment-decree-46-deir-successor-2026",
+            "sana-water-reorganisation-decree-46-followup-apr23-2026"
+          ]
+        },
+        {
+          "id": "records",
+          "title": "كيف تُؤرّخ استمراريّة الخدمة؟",
+          "text": "يبيّن إعلان آذار عن نقل ملفّ الصرف من مجلس المدينة إلى مؤسّسة المياه مسارًا إداريًّا داخل المحافظة. ويوضّح مرسوم نيسان تسمية جهة المياه اللاحقة على مستوى المحافظات. وتُبحث محاضر تسلّم المحطّات والشبكات لتعيين تاريخ انتقال كلّ أصل في ظلّ الترتيبين.",
+          "grade": "unresolved",
+          "refs": [
+            "sana-water-establishment-decree-46-deir-successor-2026",
+            "sana-deir-sewer-administration-transfer-and-jbeila-march2026"
+          ]
+        }
+      ],
+      "axis": "institutions",
+      "period": "recent",
+      "topic": "تسمية مؤسسات المياه وتبعيّتها",
+      "focus": "توثيق انتقال المؤسّسة إلى شركة ومتابعة قيود التسليم",
+      "batch": 17,
+      "edition": 39,
+      "places": [
+        "deir"
+      ],
+      "question": "deir-water-company-successor-under-decree-46-2026-next"
+    },
+    {
+      "id": "ramadi-municipal-office-renovation-with-continued-service-dec2026",
+      "title": "صيانة مبنى بلديّة الرمادي واستمرار استقبال المراجعين",
+      "summary": "خبر مباشرة عمل في مبنى البلديّة، وتصريح عن انتظام المعاملات أثناء الصيانة.",
+      "scope": "مبنى بلديّة الرمادي في تغطية ١٩ كانون الأول ٢٠٢٦ والعمل الإداريّ خلال مرحلتها.",
+      "related": [
+        "kasra-municipal-meeting-and-dhiyab-zghair-roadworks-2026",
+        "abu-kamal-ashara-civil-registry-offices-opening-dec2026"
+      ],
+      "sections": [
+        {
+          "id": "start",
+          "title": "بدء صيانة المبنى",
+          "text": "تذكر الفرات في ١٩ كانون الأول ٢٠٢٦ مباشرة بلديّة الرمادي تأهيل مبناها. وتؤرّخ التغطية ظهور العمل في مرفق بلديّ قائم، ما يتيح ربط المبنى بمرحلة صيانة محدّدة في سجلّ الخدمة العامّة.",
+          "grade": "original",
+          "refs": [
+            "furat-ramadi-municipal-building-renovation-dec19-2026"
+          ]
+        },
+        {
+          "id": "components",
+          "title": "الأقسام التي تناولها برنامج الصيانة",
+          "text": "تذكر التغطية التمديدات الكهربائيّة والصحّيّة والأبواب والنوافذ، وأجزاءً إنشائيّة متضرّرة. ويمكن لجدول الأشغال أن يبيّن حجم التدخّل في كلّ جزء وتاريخ تسلّمه.",
+          "grade": "original",
+          "refs": [
+            "furat-ramadi-municipal-building-renovation-dec19-2026"
+          ]
+        },
+        {
+          "id": "continuity",
+          "title": "استقبال المراجعين أثناء العمل",
+          "text": "قال رئيس المجلس إنّ استقبال المراجعين ومعاملاتهم مستمرّ خلال الصيانة. ويُسجّل استمرار الخدمة بوصفه إجراءً معلنًا في وقت المباشرة، ويمكن لكشف المعاملات المؤرّخ أو بيان انتهاء العمل أن يبيّن استمراريّتها حتى تسلّم الأشغال.",
+          "grade": "single",
+          "refs": [
+            "furat-ramadi-municipal-building-renovation-dec19-2026"
+          ]
+        }
+      ],
+      "axis": "institutions",
+      "period": "recent",
+      "topic": "مباني البلديّات واستمرار العمل فيها",
+      "focus": "تثبيت نطاق الصيانة وكيف نُظّمت الخدمة أثناءها",
+      "batch": 17,
+      "edition": 39,
+      "places": [
+        "ramadi-city",
+        "ramadi-municipal-office-place"
+      ],
+      "question": "ramadi-municipal-office-renovation-with-continued-service-dec2026-next"
+    },
+    {
+      "id": "deir-public-office-free-internet-pilot-and-service-centres-2026",
+      "title": "تجربة الاتصال المجانيّ في مراكز الخدمة بدير الزور",
+      "summary": "خبر عن إتاحة اتصال مجانيّ للمراجعين يعيّن المواضع ومدّة التجربة في آذار ٢٠٢٦.",
+      "scope": "المراكز التي ذكرتها مديريّة الاتصالات في خبر إتاحة خدمة مساندة لمراجعي الدوائر العامّة.",
+      "related": [
+        "deir-electricity-window-city-opening-and-satellite-plan-dec2026",
+        "deir-national-hospital-services-august-2026"
+      ],
+      "sections": [
+        {
+          "id": "programme",
+          "title": "اتصال في مكان مراجعة الدائرة",
+          "text": "تؤرّخ سانا في ١٧ آذار ٢٠٢٦ خبر توفير مديريّة الاتصالات اتصالًا مجانيًّا في مراكز حكوميّة. وتصف التغطية الخدمة بوصفها تسهيلًا في مكان مراجعة المواطنين للدوائر خلال إنجاز المعاملات.",
+          "grade": "original",
+          "refs": [
+            "sana-deir-public-offices-free-internet-pilot-march17-2026"
+          ]
+        },
+        {
+          "id": "sites",
+          "title": "أربعة مرافق في تصريح الاتصالات",
+          "text": "سمّى التصريح مديريّة النقل ومركز السجلّ المدنيّ والمشفى الوطنيّ ومركز هاتف دير الزور الثاني في تعداد المراكز المقصودة. ويُقيّد لكلّ واحدة منها موضع استقبال الجمهور في ذلك التاريخ بقدر ما يبيّنه الخبر.",
+          "grade": "original",
+          "refs": [
+            "sana-deir-public-offices-free-internet-pilot-march17-2026"
+          ]
+        },
+        {
+          "id": "term",
+          "title": "فترة تجريبيّة قابلة للتمديد",
+          "text": "يورد الخبر ثلاثة أشهر للتجربة ويذكر إمكان تمديدها. ويعين إعلان لاحق أو بيان تشغيل من كلّ مركز على معرفة نهاية التجربة وما إذا تحوّلت إلى خدمة دائمة.",
+          "grade": "unresolved",
+          "refs": [
+            "sana-deir-public-offices-free-internet-pilot-march17-2026"
+          ]
+        }
+      ],
+      "axis": "institutions",
+      "period": "recent",
+      "topic": "خدمات مساندة في المقرّات الحكوميّة",
+      "focus": "أسماء المراكز ومدة التجربة وخبر تمديدها",
+      "batch": 17,
+      "edition": 39,
+      "places": [
+        "deir"
+      ],
+      "question": "deir-public-office-free-internet-pilot-and-service-centres-2026-next"
+    },
+    {
+      "id": "deir-water-sanitation-coordination-and-2027-priorities-sept2026",
+      "title": "اجتماع مشاريع المياه والنظافة وتحضير أولويّات ٢٠٢٧",
+      "summary": "خبر اجتماع دوريّ يجمع الجهات الحكوميّة مع الجهات العاملة، ويبيّن كيف طُرحت الأعمال الجارية والاحتياجات.",
+      "scope": "اجتماع التنسيق في دير الزور في ٢٧ أيلول ٢٠٢٦ ومجال الأولويّات التي طُرحت فيه.",
+      "related": [
+        "deir-water-services-year-end-balance-2026",
+        "deir-water-company-successor-under-decree-46-2026"
+      ],
+      "sections": [
+        {
+          "id": "meeting",
+          "title": "اجتماع دوريّ في مقرّ معلوم",
+          "text": "أرّخت سانا اجتماع قطاع المياه والإصحاح والنظافة إلى ٢٧ أيلول ٢٠٢٦، وذكرت تنسيقه مع مديريّة التعاون الدوليّ. وعقد اللقاء في فندق بادية الشام بحضور ممثلي مؤسّسات حكوميّة وجهات عاملة في القطاع.",
+          "grade": "original",
+          "refs": [
+            "sana-deir-water-sanitation-coordination-meeting-sept27-2026"
+          ]
+        },
+        {
+          "id": "agenda",
+          "title": "مشاريع قائمة وأولويّات السنة التالية",
+          "text": "تذكر التغطية عرض أعمال نُفّذت خلال ٢٠٢٦ ومراجعة نسبة الإنجاز في غيرها، ثمّ مناقشة احتياجات ٢٠٢٧. ووردت أضرار ارتفاع منسوب الفرات على بعض الجسور ومحطّات المياه في مناقشة الأولويّات الطارئة.",
+          "grade": "single",
+          "refs": [
+            "sana-deir-water-sanitation-coordination-meeting-sept27-2026"
+          ]
+        },
+        {
+          "id": "records",
+          "title": "أين تُراجع نتائج الاجتماع؟",
+          "text": "ورد الحديث عن منصّة رقميّة لتنسيق الطلبات ضمن ما كان مرتقبًا وقت الاجتماع. وتساعد محاضر الاجتماع وقائمة المشاريع وأيّ إعلان تشغيل للمنصّة في معرفة ما اعتمد ومتى أُدرج في سجلّ متابعة القطاع.",
+          "grade": "unresolved",
+          "refs": [
+            "sana-deir-water-sanitation-coordination-meeting-sept27-2026"
+          ]
+        }
+      ],
+      "axis": "institutions",
+      "period": "recent",
+      "topic": "تنسيق تنفيذ مرافق المياه والنظافة",
+      "focus": "ضبط مرتبة المشروع في جدول الاجتماع إلى حين اعتماد خطّته",
+      "batch": 17,
+      "edition": 39,
+      "places": [
+        "deir"
+      ],
+      "question": "deir-water-sanitation-coordination-and-2027-priorities-sept2026-next"
+    },
+    {
+      "id": "mahkan-hawi-compound-water-network-request-and-provincial-plan-2026",
+      "title": "مجمّع الحاوي في مُحكان وطلب ربط المنازل بشبكة المياه",
+      "summary": "تغطية تذكر أكثر من ١٥٠ منزلًا في المجمّع، وتورد ردّ الجهة الخدميّة عن خطة التجمعات غير المخدّمة.",
+      "scope": "مجمّع الحاوي في مُحكان كما ورد في خبر ٢٥ كانون الأول ٢٠٢٦ والتمييز بين مستوى الشكوى ومجال جواب الشركة.",
+      "related": [
+        "deir-water-services-year-end-balance-2026",
+        "ashara-sewer-renewal-two-stages-and-cleaning-length-2026"
+      ],
+      "sections": [
+        {
+          "id": "compound",
+          "title": "اسم المجمّع وموضعه في مُحكان",
+          "text": "تضع التغطية مجمّع الحاوي في مُحكان بريف دير الزور الشرقيّ، وتقدّر المنازل التي تواجه المشكلة بأكثر من ١٥٠ منزلًا. ويورد الأهالي في حديثهم للوكالة امتدادها نحو خمسة عشر عامًا.",
+          "grade": "single",
+          "refs": [
+            "sana-mahkan-hawi-household-water-request-dec25-2026"
+          ]
+        },
+        {
+          "id": "request",
+          "title": "طلب إيصال الشبكة إلى المنازل",
+          "text": "يطلب الأهالي إيصال شبكة مياه الشرب أو إدراج المجمّع ضمن مشاريع التوسعة والتأهيل. ويفيد هذا النصّ في تعيين نوع الخدمة التي طلبوها وموضعها في كشف احتياجات المحافظة.",
+          "grade": "original",
+          "refs": [
+            "sana-mahkan-hawi-household-water-request-dec25-2026"
+          ]
+        },
+        {
+          "id": "plan",
+          "title": "حدود جواب الشركة عن برنامج الربط",
+          "text": "قال مدير الشركة إنّ العمل جارٍ على إدراج تجمعات غير مخدّمة ضمن خطة ٢٠٢٧، وذكر مشروعًا لإيصال المياه إلى عشرين تجمّعًا. ويُطلب جدول المجمّعات المعتمدة لتحديد ما إذا كان الحاوي في تلك الدفعة وتاريخ تنفيذه.",
+          "grade": "unresolved",
+          "refs": [
+            "sana-mahkan-hawi-household-water-request-dec25-2026"
+          ]
+        }
+      ],
+      "axis": "institutions",
+      "period": "recent",
+      "topic": "المناطق خارج شبكة مياه الشرب",
+      "focus": "تعيين نطاق المناشدة وتحديد وثيقة اعتماد الربط",
+      "batch": 17,
+      "edition": 39,
+      "places": [
+        "mahkan-town",
+        "mahkan-hawi-water-request-place"
+      ],
+      "question": "mahkan-hawi-compound-water-network-request-and-provincial-plan-2026-next"
+    },
+    {
+      "id": "quriya-mahkan-sewer-rehabilitation-and-shared-scope-may2026",
+      "title": "أعمال الصرف الصحيّ في القوريّة ومُحكان ضمن مشروع واحد",
+      "summary": "خبر أيّار ٢٠٢٦ يصف أعمال الشبكات والرفع والمطريّات في بلدتين ويورد عدد المستفيدين المستهدف للمشروع.",
+      "scope": "القوريّة ومُحكان ونطاق مشروع شبكة الصرف الصحّيّ الذي تذكره تغطية ١ أيّار ٢٠٢٦.",
+      "related": [
+        "ashara-sewer-renewal-two-stages-and-cleaning-length-2026",
+        "mahkan-hawi-compound-water-network-request-and-provincial-plan-2026"
+      ],
+      "sections": [
+        {
+          "id": "program",
+          "title": "بلدتان في نطاق المشروع",
+          "text": "تضع سانا أعمال تأهيل الصرف الصحيّ في القوريّة ومُحكان ضمن مشروع واحد في خبر ١ أيّار ٢٠٢٦. وتربطه بمؤسّسة المياه وجهة متعاونة وبسياق حملة ربيع دير الزور، ما يتيح تعيين مرحلة العمل في البلدتين عند الرجوع إلى البرنامج.",
+          "grade": "original",
+          "refs": [
+            "sana-quriya-mahkan-sewer-project-may1-2026"
+          ]
+        },
+        {
+          "id": "works",
+          "title": "أنواع الأشغال المدوّنة",
+          "text": "تتضمّن التغطية تسليك الشبكات وإصلاح مواضع منها، وتركيب أنابيب جديدة ومطريّات وأعمالًا تخصّ محطّات الرفع. ويمكن للمخطّط ومقايسة الأعمال تعيين القسم الذي خُصّص لكلّ بلدة من هذه البنود.",
+          "grade": "single",
+          "refs": [
+            "sana-quriya-mahkan-sewer-project-may1-2026"
+          ]
+        },
+        {
+          "id": "coverage",
+          "title": "العدد المستهدف ونطاق التسليم",
+          "text": "يقدّر الخبر عدد المستفيدين المستهدفين بنحو ١٢ ألفًا في نطاق الأعمال الموصوفة. ويُبحث عن محاضر تسليم الشبكة وقائمة المناطق المخدّمة إذا أريد ضبط حصّة كلّ بلدة من الخدمات بعد التنفيذ.",
+          "grade": "unresolved",
+          "refs": [
+            "sana-quriya-mahkan-sewer-project-may1-2026"
+          ]
+        }
+      ],
+      "axis": "institutions",
+      "period": "recent",
+      "topic": "مشروعات الصرف في البلدات الشرقيّة",
+      "focus": "فحص نطاق المشروع وتوزيع الأعمال بين البلدتين",
+      "batch": 17,
+      "edition": 39,
+      "places": [
+        "mahkan-town",
+        "quriya-sewer-project-town-place"
+      ],
+      "question": "quriya-mahkan-sewer-rehabilitation-and-shared-scope-may2026-next"
+    },
+    {
+      "id": "tabiya-and-shaafa-kashma-water-project-scopes-july2026",
+      "title": "مرافق مياه الطابية وكشمة الشعفة في إعلانَي تمّوز",
+      "summary": "تغطية مباشرة لمحطّة الطابية وأخرى لاستمرار عمل المنظومة في الكشمة، مع اختلاف حدود الخدمة بين المشروعين.",
+      "scope": "محطّة الطابية في منطقة الجزيرة ومنظومة حيّ الكشمة في الشعفة في ٥ و٩ تمّوز ٢٠٢٦.",
+      "related": [
+        "subaykhan-water-station-dedication-and-service-coverage-dec2026",
+        "deir-tabiya-rail-section-and-bukamal-work-2010"
+      ],
+      "sections": [
+        {
+          "id": "tabiya",
+          "title": "المباشرة في محطّة الطابية",
+          "text": "أعلن خبر ٩ تمّوز بدء العمل في محطّة مياه الطابية بمنطقة الجزيرة. وذكر ضمن البرنامج تجهيزات الضخّ وتأهيل الخزّان، وقدّر نطاق المشروع بنحو عشرين ألف نسمة ومدّة العمل بستّة أشهر.",
+          "grade": "original",
+          "refs": [
+            "sana-tabiya-water-station-rehabilitation-launch-july9-2026"
+          ]
+        },
+        {
+          "id": "kashma",
+          "title": "خبر متابعة منظومة حيّ الكشمة",
+          "text": "في ٥ تمّوز ورد استمرار أعمال حيّ الكشمة بمدينة الشعفة، مع تقدير نحو خمسة وعشرين ألف مستفيد وستّة أشهر للعمل. وذكر الخبر تنفيذ خطوط مياه بطول يقارب ثلاثة آلاف متر ضمن المنظومة.",
+          "grade": "original",
+          "refs": [
+            "sana-shaafa-kashma-water-system-works-july5-2026"
+          ]
+        },
+        {
+          "id": "handover",
+          "title": "متابعة الوظيفة الخدميّة بعد أعمال التهيئة",
+          "text": "يعرض الخبران برنامجين يشتركان في مدّة العمل التي يذكرانها، ولكلّ منهما موضعٌ وعدد مستهدف. ويُطلب محضر تسليم للمحطّة وقيد استلام خطوط الكشمة لتعيين بدء الخدمة في كلّ موقع.",
+          "grade": "unresolved",
+          "refs": [
+            "sana-tabiya-water-station-rehabilitation-launch-july9-2026",
+            "sana-shaafa-kashma-water-system-works-july5-2026"
+          ]
+        }
+      ],
+      "axis": "institutions",
+      "period": "recent",
+      "topic": "تأهيل محطّات مياه الشرب وخطوطها",
+      "focus": "قراءة مرحلة العمل ومدة المشروع والسكان المستهدفين",
+      "batch": 17,
+      "edition": 39,
+      "places": [
+        "deir",
+        "shaafa-kashma-water-system-place"
+      ],
+      "question": "tabiya-and-shaafa-kashma-water-project-scopes-july2026-next"
+    },
+    {
+      "id": "ayyash-municipal-project-letters-water-line-and-office-expansion-2026",
+      "title": "كتاب مياه عيّاش وتوسعة مبنى البلديّة في تحقيق كانون الأوّل",
+      "summary": "تحقيق يورد تاريخ كتاب لخطّ المياه ويصف طلب مرافق لمدرسة السور وتوسعة مبنى مجلس البلدة.",
+      "scope": "بلدة عيّاش في الريف الغربيّ كما تظهر طلباتها ومرحلة دراستها في خبر كانون الأوّل ٢٠٢٦.",
+      "related": [
+        "ramadi-municipal-office-renovation-with-continued-service-dec2026",
+        "kasra-municipal-meeting-and-dhiyab-zghair-roadworks-2026"
+      ],
+      "sections": [
+        {
+          "id": "letter",
+          "title": "خطّ المياه في كتاب تمّوز",
+          "text": "أورد تحقيق الفرات كتاب مجلس بلدة عيّاش إلى المحافظة في ٢٩ تمّوز ٢٠٢٦ بشأن مدّ خطّ مياه من محطّة الفرات إلى البلدة بطول ١٬٥٠٠ متر. ويثبت الخبر رقم الطول في وصف المشروع الذي رفع المجلس طلبه في ذلك الوقت.",
+          "grade": "single",
+          "refs": [
+            "furat-ayyash-municipal-project-letters-dec16-2026"
+          ]
+        },
+        {
+          "id": "school",
+          "title": "مرفق مياه خاصّ بمدرسة السور",
+          "text": "يذكر التحقيق طلبَ خطّ إلى مدرسة السور بطول ٧٠٠ متر وإنشاء خزان ومرافق للمدرسة. ويُقيّد هذا الطلب تحت المدرسة بوصفه احتياجًا له نطاقه المحدّد، وهو قيد تتيحه مقارنة كتاب المشروع بمخطّط المدرسة.",
+          "grade": "single",
+          "refs": [
+            "furat-ayyash-municipal-project-letters-dec16-2026"
+          ]
+        },
+        {
+          "id": "office",
+          "title": "مشروع توسعة مبنى المجلس",
+          "text": "من المشروعات المذكورة إضافة ثلاث غرف إلى مبنى مجلس عيّاش وجعلها جزءًا من توسعة مقرّه. ويمكن لكتاب اعتماد المشروع ومحضر المباشرة أن يؤرّخا الانتقال من طلب التوسعة إلى تنفيذها.",
+          "grade": "unresolved",
+          "refs": [
+            "furat-ayyash-municipal-project-letters-dec16-2026"
+          ]
+        }
+      ],
+      "axis": "institutions",
+      "period": "recent",
+      "topic": "مخاطبات البلديّات لتجهيز المرافق",
+      "focus": "ضبط موقع الطلب ومرحلة اعتماد الأعمال في مراسلات المجلس",
+      "batch": 17,
+      "edition": 39,
+      "places": [
+        "deir",
+        "ayyash-western-town-municipal-place"
+      ],
+      "question": "ayyash-municipal-project-letters-water-line-and-office-expansion-2026-next"
+    },
+    {
+      "id": "deir-national-hospital-ward-and-two-health-centres-openings-2025",
+      "title": "افتتاح قسم ومركزين صحّيّين في دير الزور في أيلول ٢٠٢٥",
+      "summary": "تغطيتان تعيّنان قسم الحروق في المشفى الوطنيّ ومركزَي الثورة والضاحية، وتبيّنان مواقع زِيرت لمتابعة أعمال تأهيل أخرى.",
+      "scope": "المرافق التي ذكرها برنامجا افتتاح ومتابعة في أيلول ٢٠٢٥، من أجل سجلّ تاريخ المنشآت فقط.",
+      "related": [
+        "deir-national-hospital-services-august-2026",
+        "deir-national-hospital-first-floor-and-rashdiyah-site-1928-1931",
+        "deir-herams-health-services-2018-and-2024"
+      ],
+      "sections": [
+        {
+          "id": "ward",
+          "title": "قسم في المشفى الوطنيّ",
+          "text": "تورد سانا في خبر أيلول ٢٠٢٥ افتتاح قسم الحروق والعمليّات الترميميّة في المشفى الوطنيّ. وتذكر نبض الشام القسم في متابعة الجولة. ويُدرج الخبر في سجلّ تطوّر المشفى على مستوى القسم الذي افتُتح.",
+          "grade": "corroborated",
+          "refs": [
+            "sana-deir-national-hospital-burn-ward-thawra-dahiya-openings-2025",
+            "nabdsham-deir-hospital-and-health-centres-visit-sept2025"
+          ]
+        },
+        {
+          "id": "centres",
+          "title": "مركزا الثورة والضاحية",
+          "text": "تسمّي التغطيتان مركزَي الثورة والضاحية ضمن المرافق التي افتُتحت في الجولة. ويُحفظ المركزان بالاسمين اللذين وردا ثم تُطلب بطاقة كلّ مركز لتعيين موضعه ونطاق العمل في سجلّ العناوين.",
+          "grade": "corroborated",
+          "refs": [
+            "sana-deir-national-hospital-burn-ward-thawra-dahiya-openings-2025",
+            "nabdsham-deir-hospital-and-health-centres-visit-sept2025"
+          ]
+        },
+        {
+          "id": "western",
+          "title": "زيارة مراكز في الريف الغربيّ",
+          "text": "تذكر نبض الشام زيارة الشميطيّة والخريطة لمتابعة أعمال التأهيل والإصلاح فيهما. وتُثبت الزيارة في سجلّ المرفقين بصفتها متابعة، ويُطلب خبرٌ مستقلّ لمعرفة متى انتهى العمل ومتى بدأت الخدمة في كلّ واحد منهما.",
+          "grade": "unresolved",
+          "refs": [
+            "nabdsham-deir-hospital-and-health-centres-visit-sept2025"
+          ]
+        }
+      ],
+      "axis": "institutions",
+      "period": "recent",
+      "topic": "افتتاح وتأهيل مبانٍ ومراكز صحيّة",
+      "focus": "تمييز افتتاح القسم عن افتتاح المراكز وزيارات المتابعة",
+      "batch": 17,
+      "edition": 39,
+      "places": [
+        "deir"
+      ],
+      "question": "deir-national-hospital-ward-and-two-health-centres-openings-2025-next"
+    },
+    {
+      "id": "mayadin-three-local-bus-lines-and-market-stops-oct2026",
+      "title": "خطوط النقل الداخليّ الثلاثة في الميادين",
+      "summary": "إعلان عن أوّل الرحلات يحدّد نقاط انطلاق ومسارات تربط السوق ومرافق المدينة في تشرين الأوّل ٢٠٢٦.",
+      "scope": "خدمة النقل داخل الميادين كما وصف خبر البدء مساراتها وتواتر رحلاتها.",
+      "related": [
+        "deir-city-bus-lines-2026",
+        "boukamal-bus-station-reopening-august-2025"
+      ],
+      "sections": [
+        {
+          "id": "start",
+          "title": "إطلاق أوّل الرحلات",
+          "text": "تفيد الفرات بأنّ مجلس مدينة الميادين بدأ أولى رحلات النقل الداخليّ في ١٧ تشرين الأوّل ٢٠٢٦، بتخصيص ثلاثة باصات تعمل على مسارات مختلفة. ويقيّد هذا التاريخ بدء الخدمة كما ظهر في تقريرها الميدانيّ.",
+          "grade": "original",
+          "refs": [
+            "furat-mayadin-local-bus-lines-launch-oct17-2026"
+          ]
+        },
+        {
+          "id": "lines",
+          "title": "خطٌّ من كوع ابن أسود وخطّان من الجرداق",
+          "text": "ينطلق الخطّ الأوّل من كوع ابن أسود ويمرّ بدوّار الطيبة وساحة الجرداق حتى منطقة البلعوم. ويبدأ الثاني والثالث من الجرداق، فيربط أحدهما المنطقة الصناعيّة وسوق المواشي بالخدمة، ويمرّ الآخر بتقاطُع سوق الهال في مساره.",
+          "grade": "original",
+          "refs": [
+            "furat-mayadin-local-bus-lines-launch-oct17-2026"
+          ]
+        },
+        {
+          "id": "frequency",
+          "title": "مواعيد الخطّ الأوّل ومتابعة انتظام الرحلات",
+          "text": "أورد الخبر الساعة السابعة صباحًا لبداية الخطّ الأوّل ومواعيد متتالية كلّ نصف ساعة في اتّجاهين. ويتيح كشفٌ صادر عن مجلس المدينة معرفة مدى استمرار هذه المواعيد وجدول الخطّين الآخرين.",
+          "grade": "unresolved",
+          "refs": [
+            "furat-mayadin-local-bus-lines-launch-oct17-2026"
+          ]
+        }
+      ],
+      "axis": "institutions",
+      "period": "recent",
+      "topic": "النقل البلديّ والوصول إلى المرافق",
+      "focus": "تعيين خطّ المدينة وأسماء مواقف الخدمة",
+      "batch": 17,
+      "edition": 39,
+      "places": [
+        "mayadin",
+        "mayadin-jardaq-square-bus-place"
+      ],
+      "question": "mayadin-three-local-bus-lines-and-market-stops-oct2026-next"
+    },
+    {
+      "id": "mayadin-council-service-functions-and-2025-year-end-balance",
+      "title": "حصيلة مجلس الميادين لسنة ٢٠٢٥ وملفّ الصرف الصحّيّ",
+      "summary": "عرض بلديّ يصف عمل المكتب الفنّيّ والنظافة والصرف، ويورد نسبة عامّة لتغطية الاحتياجات.",
+      "scope": "هيئات العمل الخدميّ في الميادين سنة ٢٠٢٥، في عرض نُشر مطلع ٢٠٢٦.",
+      "related": [
+        "deir-municipal-sewer-function-transfer-and-jbeila-line-2026",
+        "deir-water-services-year-end-balance-2026"
+      ],
+      "sections": [
+        {
+          "id": "technical",
+          "title": "مواضع العمل في حصيلة المكتب الفنّيّ",
+          "text": "أدرج المجلس في حصيلته إعداد دراسات لمشاريع الصرف والجزر الوسطية والدوّارات والحدائق والطرق. وذكر إصدار تراخيص بناء وخدمات نظافة يوميّة في مواضع أخرى من العرض. وتساعد صيغة الفقرات في معرفة مرحلة العمل التي نسبها المجلس إلى كلّ قسم.",
+          "grade": "original",
+          "refs": [
+            "furat-mayadin-council-2025-annual-service-report-jan2026"
+          ]
+        },
+        {
+          "id": "sewer",
+          "title": "ملفّ الصرف في وصف مجلس الميادين",
+          "text": "يذكر العرض نقل ملفّ الصرف إلى مجلس المدينة ويصف أعمال تسليك الشبكات وإصلاح نقاط متضرّرة وتركيب مطريّات. ويُحفظ القيد في نطاق الميادين، ويُطلب كتاب نقل الملفّ لتعيين الجهة التي سُلّم منها وتاريخ المباشرة.",
+          "grade": "single",
+          "refs": [
+            "furat-mayadin-council-2025-annual-service-report-jan2026"
+          ]
+        },
+        {
+          "id": "estimate",
+          "title": "نسبة احتياجات قال المجلس إنّه غطّاها",
+          "text": "قدّر المجلس ما أنجزه بما لا يجاوز خمس احتياجات المدينة. ويصِف التقرير هذا التقدير إلى جانب نقص الكوادر والآليّات. ويُبحث عن قائمة المشاريع والأعمال التي جُمعت تحت تقدير الاحتياجات حتى يمكن قراءة النسبة على أساسٍ معلوم.",
+          "grade": "unresolved",
+          "refs": [
+            "furat-mayadin-council-2025-annual-service-report-jan2026"
+          ]
+        }
+      ],
+      "axis": "institutions",
+      "period": "recent",
+      "topic": "حصائل الأعمال البلديّة",
+      "focus": "مطابقة قسم الخدمة بنوع العمل ونطاق المؤشّر",
+      "batch": 17,
+      "edition": 39,
+      "places": [
+        "mayadin"
+      ],
+      "question": "mayadin-council-service-functions-and-2025-year-end-balance-next"
+    },
+    {
+      "id": "mayadin-anas-street-pole-relocation-and-service-corridor-nov2026",
+      "title": "تنظيم مرافق شارع أنس بن مالك في خبرَي تشرين الثاني",
+      "summary": "تغطية لنقل أعمدة الكهرباء وفق مخطّط البلدية، وخبر يضع الشارع في نطاق أعمال المياه والصرف.",
+      "scope": "شارع أنس بن مالك في الميادين وموقعه من الأشغال المعلنة في تشرين الثاني ٢٠٢٦.",
+      "related": [
+        "mayadin-council-service-functions-and-2025-year-end-balance",
+        "deir-joura-popular-market-street-drainage-counts-2026"
+      ],
+      "sections": [
+        {
+          "id": "poles",
+          "title": "تنصيب ونقل ٢٧ عمودًا",
+          "text": "خصّ خبر ٦ تشرين الثاني شارع أنس بن مالك بالذكر، وأورد نقل وتنصيب ٢٧ عمودًا على يد ورشات قسم الكهرباء في الميادين. ويفيد وصف الفعاليّة في تثبيت وحدة العدّ بوصفها أعمدة على محور محدّد.",
+          "grade": "original",
+          "refs": [
+            "furat-mayadin-anas-street-power-pole-relocation-nov6-2026"
+          ]
+        },
+        {
+          "id": "plan",
+          "title": "دور مخطّط المجلس",
+          "text": "ذكر الخبر أنّ مسار الأعمدة الجديد يوافق مخطّط المكتب الفنّيّ في مجلس المدينة، ووصف إزالة الأعمدة المكسورة من موقع العمل. ويُبحث عن الرسم المعتمد لتثبيت حدّ المقطع وتعيين موضع كلّ تغيير.",
+          "grade": "original",
+          "refs": [
+            "furat-mayadin-anas-street-power-pole-relocation-nov6-2026"
+          ]
+        },
+        {
+          "id": "other-services",
+          "title": "المياه والصرف على المحور نفسه",
+          "text": "يضع خبر ١٨ تشرين الثاني الشارع ضمن ثلاثة محاور شهدت صيانة أو تأهيل شبكات المياه والصرف. ويُسجّل ورود الشارع في خبرين عن أعمال مختلفة، ويُمكن لجدول الأشغال بيان كيف تتابعت أعمال المرافق على أرض الطريق.",
+          "grade": "single",
+          "refs": [
+            "furat-mayadin-anas-street-power-pole-relocation-nov6-2026",
+            "furat-mayadin-three-streets-water-sewer-rehabilitation-nov18-2026"
+          ]
+        }
+      ],
+      "axis": "institutions",
+      "period": "recent",
+      "topic": "علاقة الأشغال بالشوارع العامّة",
+      "focus": "اختصاص الجهة وأثر المخطّط المشترك في توجيه الخدمة",
+      "batch": 17,
+      "edition": 39,
+      "places": [
+        "mayadin"
+      ],
+      "question": "mayadin-anas-street-pole-relocation-and-service-corridor-nov2026-next"
+    },
+    {
+      "id": "mayadin-rashada-school-sewer-request-vs-main-corridors-2026",
+      "title": "خطّ الصرف خلف مدرسة الرشادة في شكوى من الميادين",
+      "summary": "شاهد على موضع شكوى في حيّ فرعيّ، تتضح حدوده بمقابلته بالمحاور المذكورة في خبر عمل سابق.",
+      "scope": "حيّ الرشادة خلف المدرسة في مطلع كانون الأول ٢٠٢٦، وخبر أعمال تشرين الثاني في المحاور الرئيسة.",
+      "related": [
+        "mayadin-council-service-functions-and-2025-year-end-balance",
+        "mayadin-anas-street-pole-relocation-and-service-corridor-nov2026"
+      ],
+      "sections": [
+        {
+          "id": "place",
+          "title": "تعيين موضع الشكوى",
+          "text": "تحدّد تغطية ٣ كانون الأوّل حيّ الرشادة خلف مدرسة الرشادة في الميادين. وتنقل عن أهله استمرار مشكلة التصريف وطلبهم كشف الشبكة. وتُثبت بطاقة الموضع تاريخ نشر الشكوى والمعلم الذي يمكّن من تعيينها ميدانيًّا.",
+          "grade": "original",
+          "refs": [
+            "furat-mayadin-rashada-behind-school-sewer-complaint-dec3-2026"
+          ]
+        },
+        {
+          "id": "comparison",
+          "title": "محاور وردت في خبر عمل سابق",
+          "text": "سَمّى خبر ١٨ تشرين الثاني شارع أنس بن مالك ومحيط دوّار النادي وخطّ الجسر والبلعوم في وصف أعمال المياه والصرف. وتقرأ مناشدة الرشادة إلى جانب ذلك الخبر بوصفها شهادة عن احتياج حيّ محدّد في الفترة التالية.",
+          "grade": "single",
+          "refs": [
+            "furat-mayadin-rashada-behind-school-sewer-complaint-dec3-2026",
+            "furat-mayadin-three-streets-water-sewer-rehabilitation-nov18-2026"
+          ]
+        },
+        {
+          "id": "survey",
+          "title": "الاستجابة التي تُثبت في سجلّ الشبكة",
+          "text": "يمكن لكشفٍ من الجهة الخدميّة تعيين المقطع الذي خضع للفحص وموعد الصيانة ونتيجتها. ويساعد سجلّ الطلبات في ربط البلاغ بالخدمة اللاحقة من خلال اسم الحيّ والمعلم الذي ورد فيه.",
+          "grade": "unresolved",
+          "refs": [
+            "furat-mayadin-rashada-behind-school-sewer-complaint-dec3-2026"
+          ]
+        }
+      ],
+      "axis": "institutions",
+      "period": "recent",
+      "topic": "توزّع صيانة المرافق بين الأحياء",
+      "focus": "توثيق موضع الشكوى ومراحل الكشف والاستجابة",
+      "batch": 17,
+      "edition": 39,
+      "places": [
+        "mayadin"
+      ],
+      "question": "mayadin-rashada-school-sewer-request-vs-main-corridors-2026-next"
+    },
+    {
+      "id": "mayadin-municipal-bakery-temporary-closure-meeting-nov2026",
+      "title": "صيانة فرن بلديّة الميادين في خبر اجتماع تشرين الثاني",
+      "summary": "خبر اجتماع يميّز قرار صيانة فرن البلديّة من مطالب إضافة فرن آخر لخدمة الأحياء.",
+      "scope": "الفرن البلديّ في اجتماع ٢٨ تشرين الثاني ٢٠٢٦ وخطّة مناقشة تشغيل الأفران.",
+      "related": [
+        "mayadin-bakery-service-and-tayba-roundabout-request-2026",
+        "mayadin-red-crescent-emergency-hub-construction-oct2026"
+      ],
+      "sections": [
+        {
+          "id": "meeting",
+          "title": "مَن شارك في متابعة عمل الأفران؟",
+          "text": "نشرت الفرات في ٢٨ تشرين الثاني خبر اجتماعٍ لمجلس الميادين عن واقع الأفران. وذكرت مشاركة ممثلين عن قطاع التجارة والصناعة والتموين إلى جانب رؤساء لجان الأحياء والمخاتير. ويفيد ذلك في معرفة الجهات التي يُبحث في محفوظاتها عن محضر الاجتماع.",
+          "grade": "original",
+          "refs": [
+            "furat-mayadin-municipal-bakery-repair-meeting-nov28-2026"
+          ]
+        },
+        {
+          "id": "maintain",
+          "title": "فرن البلديّة في قرار الصيانة",
+          "text": "أوردت التغطية أن المجتمعين قرّروا إغلاق فرن البلديّة مؤقّتًا لإجراء الصيانة. وفي خبر آخر ظهرت مناشدة الأهالي بشأن موقع إضافيّ قرب دوّار الطيبة. ويُقيّد لكلّ مرفق ما ورد في وثيقة تخصّه، ويتبع الإغلاقَ المؤقّت خبرٌ مستقلّ عند ظهور مباشرته.",
+          "grade": "single",
+          "refs": [
+            "furat-mayadin-municipal-bakery-repair-meeting-nov28-2026"
+          ]
+        },
+        {
+          "id": "resume",
+          "title": "أين يظهر تاريخ استئناف الإنتاج؟",
+          "text": "يفيد محضر استلام أعمال الصيانة أو خبر إعادة التشغيل في تحديد يوم استئناف الفرن العمل ونطاق التوزيع أثناء توقّفه. ويمكن أن يبيّن محضر الاجتماع نفسه هل قُرّرت إجراءات مؤقّتة لخدمة الأحياء.",
+          "grade": "unresolved",
+          "refs": [
+            "furat-mayadin-municipal-bakery-repair-meeting-nov28-2026"
+          ]
+        }
+      ],
+      "axis": "institutions",
+      "period": "recent",
+      "topic": "مرافق تجهيز الخبز",
+      "focus": "قرار الإغلاق المؤقّت واستمرار الخدمة",
+      "batch": 17,
+      "edition": 39,
+      "places": [
+        "mayadin"
+      ],
+      "question": "mayadin-municipal-bakery-temporary-closure-meeting-nov2026-next"
     }
   ],
   "releases": [
@@ -65281,6 +67382,11 @@
       "edition": 38,
       "count": 25,
       "notes": "خمس وعشرون دراسة تفتتح دفعة «البلديّة ونشأة المرافق». تقرأ قرارات تأليف المجالس ومحاضرها وتوحيد قرضَي دير الزور وتوزيع نفقات المصلحة الفنيّة. وتتابع ساحة الفيحاء ومرافق البوكمال والعشارة والميادين، وتأهيل شبكات المياه والصرف والأسواق في المدينة والريف."
+    },
+    {
+      "edition": 39,
+      "count": 25,
+      "notes": "خمس وعشرون دراسة تُتمّ دفعة «البلديّة ونشأة المرافق». تجمع شواهد الصيدليّة البلديّة وحديقة السراي وعقارات وقف الدير العتيق، وتتتبّع أعمال الطرق والنقل الداخليّ في الميادين والكسرة، وتجهيزات مرافق المياه والصرف والنظافة والصحّة في المدينة والريف."
     }
   ]
 }

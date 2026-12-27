@@ -7652,5 +7652,147 @@
     "questions": [
       "mayadin-red-crescent-emergency-hub-construction-oct2026-next"
     ]
+  },
+  {
+    "id": "ayyash-western-town-municipal-place",
+    "name": "بلدة عيّاش",
+    "aliases": [
+      "عيّاش الفوقاني والتحتاني"
+    ],
+    "kind": "بلدة ومقرّ مجلس محلّيّ",
+    "description": "يورد تحقيق الفرات كتب مجلس البلدة بشأن خطّ مياه ومرافق مدرسة السور وتوسعة مبنى البلديّة.",
+    "precision": "تعيين بحسب اسم البلدة وموقعها في الريف الغربي.",
+    "area": "far",
+    "lat": null,
+    "lon": null,
+    "reference": null,
+    "sources": [
+      "furat-ayyash-municipal-project-letters-dec16-2026"
+    ],
+    "articles": [
+      "ayyash-municipal-project-letters-water-line-and-office-expansion-2026"
+    ],
+    "questions": [
+      "ayyash-municipal-project-letters-water-line-and-office-expansion-2026-next"
+    ]
+  },
+  {
+    "id": "ramadi-municipal-office-place",
+    "name": "مبنى بلديّة الرمادي",
+    "aliases": [
+      "مقرّ مجلس بلديّة الرمادي"
+    ],
+    "kind": "مرفق إداريّ بلديّ",
+    "description": "ذكر خبر كانون الأول ٢٠٢٦ بدء صيانة المبنى واستمرار استقبال المراجعين خلال الأشغال.",
+    "precision": "تعيين وصفيّ داخل البلدة بحسب خبر الصيانة.",
+    "area": "far",
+    "lat": null,
+    "lon": null,
+    "reference": null,
+    "sources": [
+      "furat-ramadi-municipal-building-renovation-dec19-2026"
+    ],
+    "articles": [
+      "ramadi-municipal-office-renovation-with-continued-service-dec2026"
+    ],
+    "questions": [
+      "ramadi-municipal-office-renovation-with-continued-service-dec2026-next"
+    ]
+  },
+  {
+    "id": "mahkan-hawi-water-request-place",
+    "name": "مجمّع الحاوي في مُحكان",
+    "aliases": [
+      "الحاوي في مُحكان"
+    ],
+    "kind": "تجمّع سكنيّ في خبر ربط المياه",
+    "description": "وضعت تغطية ٢٥ كانون الأوّل المجمّع في مُحكان وأوردت مطلب ربطه بشبكة مياه الشرب.",
+    "precision": "تعيين بحسب الانتماء إلى مُحكان في خبر المجمّع.",
+    "area": "far",
+    "lat": null,
+    "lon": null,
+    "reference": null,
+    "sources": [
+      "sana-mahkan-hawi-household-water-request-dec25-2026"
+    ],
+    "articles": [
+      "mahkan-hawi-compound-water-network-request-and-provincial-plan-2026"
+    ],
+    "questions": [
+      "mahkan-hawi-compound-water-network-request-and-provincial-plan-2026-next"
+    ]
+  },
+  {
+    "id": "shaafa-kashma-water-system-place",
+    "name": "منظومة مياه حيّ الكشمة في الشعفة",
+    "aliases": [
+      "منظومة مياه الكشمة"
+    ],
+    "kind": "مرفق مياه شرب",
+    "description": "ذكر خبر ٥ تمّوز استمرار الأعمال في المنظومة مع تأهيل معدات الضخّ وخطوط المياه.",
+    "precision": "تعيين وصفيّ بحسب موقع الكشمة في الشعفة.",
+    "area": "far",
+    "lat": null,
+    "lon": null,
+    "reference": null,
+    "sources": [
+      "sana-shaafa-kashma-water-system-works-july5-2026"
+    ],
+    "articles": [
+      "tabiya-and-shaafa-kashma-water-project-scopes-july2026"
+    ],
+    "questions": [
+      "tabiya-and-shaafa-kashma-water-project-scopes-july2026-next"
+    ]
+  },
+  {
+    "id": "mayadin-jardaq-square-bus-place",
+    "name": "ساحة الجرداق في الميادين",
+    "aliases": [
+      "الجرداق"
+    ],
+    "kind": "ساحة انطلاق في خبر النقل الداخليّ",
+    "description": "ترد الساحة موضع مرور للخطّ الأوّل ومنطلقًا للخطّين الثاني والثالث في خبر النقل الداخليّ.",
+    "precision": "تعيين بحسب موضع الساحة في مسارات النقل المنشورة.",
+    "area": "far",
+    "lat": null,
+    "lon": null,
+    "reference": null,
+    "sources": [
+      "furat-mayadin-local-bus-lines-launch-oct17-2026"
+    ],
+    "articles": [
+      "mayadin-three-local-bus-lines-and-market-stops-oct2026"
+    ],
+    "questions": [
+      "mayadin-three-local-bus-lines-and-market-stops-oct2026-next"
+    ]
+  },
+  {
+    "id": "quriya-sewer-project-town-place",
+    "name": "القوريّة في مشروع تأهيل الصرف",
+    "aliases": [
+      "بلدة القورية",
+      "القوريّة"
+    ],
+    "kind": "بلدة في نطاق عمل خدميّ",
+    "description": "يضمّ خبر ١ أيّار ٢٠٢٦ القوريّة إلى مُحكان في مشروع تأهيل شبكات الصرف الصحيّ.",
+    "precision": "تعيين بحسب البلدة في خبر أعمال الشبكة.",
+    "area": "far",
+    "lat": null,
+    "lon": null,
+    "reference": null,
+    "sources": [
+      "sana-quriya-mahkan-sewer-project-may1-2026",
+      "furat-east-deir-nine-town-road-contract-progress-oct22-2026"
+    ],
+    "articles": [
+      "quriya-mahkan-sewer-rehabilitation-and-shared-scope-may2026",
+      "east-deir-nine-town-roads-contract-works-stages-oct2026"
+    ],
+    "questions": [
+      "quriya-mahkan-sewer-rehabilitation-and-shared-scope-may2026-next",
+      "east-deir-nine-town-roads-contract-works-stages-oct2026-next"
+    ]
   }
 ]

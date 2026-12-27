@@ -1104,6 +1104,28 @@
       "article": "deir-municipal-debt-consolidation-decision-3969-1932",
       "place": "deir",
       "period": "modern"
+    },
+    {
+      "id": "deir-cuinet-public-facilities-and-serai-printed-page",
+      "title": "صفحة كوينه عن الحديقة البلديّة ومرافق الدير",
+      "date": "طبعة ١٨٩٢",
+      "source": "cuinet-deir-government-serai-in-municipal-garden-page298",
+      "kind": "صفحة جغرافيا مطبوعة في أصلها المصوّر",
+      "note": "يظهر وصف السراي في وسط الحديقة على الفرات في الفقرة التالية لجدول مدارس المدينة.",
+      "article": "deir-municipal-garden-and-government-serai-at-cuinet",
+      "place": "deir",
+      "period": "ottoman"
+    },
+    {
+      "id": "deir-old-city-waqf-parcels-register-1971",
+      "title": "جدول عقارات الوقف في مرسوم الدير العتيق",
+      "date": "١٩٧١، يحيل إلى مرسوم ١٩٤٦",
+      "source": "nawafith-deir-old-city-waqf-expropriation-decree-51-1971",
+      "kind": "جدول في سجلّ جريدة رسميّة",
+      "note": "تُقرأ أرقام العقارات بحسب خانة الموقع والمنطقة مع الرجوع إلى الصفحتين المصوّرتين في العدد.",
+      "article": "deir-old-city-waqf-parcels-decrees-1946-and-1971",
+      "place": "old-deir",
+      "period": "modern"
     }
   ],
   "testimonies": [

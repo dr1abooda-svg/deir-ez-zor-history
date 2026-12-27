@@ -2970,5 +2970,75 @@
       "finding": "ذكرت التغطية بدء عمل المحطّة الرئيسة في تشرين الثاني."
     },
     "synthesis": "تعيّن أسماء المحطّات وتواريخها قيد العمل الذي يُبحث له عن محضر تسلّم أو بداية تشغيل."
+  },
+  {
+    "id": "deir-water-administration-file-transfer-and-successor-company",
+    "title": "ملفّ الصرف وشركة مياه المحافظة",
+    "question": "ما نطاق كلّ انتقال إداريّ؟",
+    "left": {
+      "source": "sana-deir-sewer-administration-transfer-and-jbeila-march2026",
+      "finding": "يذكر خبر آذار انتقال ملفّ الصرف من مجلس المدينة إلى مؤسّسة المياه."
+    },
+    "right": {
+      "source": "sana-water-establishment-decree-46-deir-successor-2026",
+      "finding": "يعيّن المرسوم شركةً تحلّ محلّ مؤسّسة مياه المحافظة والجهات التابعة."
+    },
+    "synthesis": "يُطلب محضر لنقل الملفّ ودفتر لاستلام أصول الشركة لتأريخ أثر كلّ قرار."
+  },
+  {
+    "id": "deir-solid-waste-phase2-approved-and-completed-schools",
+    "title": "المدارس في مرحلتَي البدء والختام لخدمة النظافة",
+    "question": "كيف تغيّر عدد المدارس ضمن المواقع التسعين؟",
+    "left": {
+      "source": "srtf-deir-solid-waste-phase2-start-april2020",
+      "finding": "يذكر الإعلان الأول ٦٥ مدرسة في المواقع المعتمدة."
+    },
+    "right": {
+      "source": "srtf-deir-solid-waste-phase2-completion-sept2021",
+      "finding": "يذكر التقرير الختاميّ ٦٩ مدرسة ضمن المواقع التي شملها العمل."
+    },
+    "synthesis": "تُقابل قائمتا المواقع لتفسير تغيّر عدد المدارس ضمن الإجماليّ الثابت."
+  },
+  {
+    "id": "mahkan-hawi-request-and-deir-water-program-scope",
+    "title": "مطلب الحاوي وبرنامج التجمّعات في حصيلة المياه",
+    "question": "كيف نحدّد ما إذا كان الحاوي ضمن خطة الربط؟",
+    "left": {
+      "source": "sana-mahkan-hawi-household-water-request-dec25-2026",
+      "finding": "يُعيّن الخبر مجمّع الحاوي موضعًا لمطلب مدّ الشبكة."
+    },
+    "right": {
+      "source": "sana-deir-water-annual-report-network-and-stations-dec2026",
+      "finding": "تذكر الحصيلة استعداد الشركة لربط عشرين تجمّعًا إضافيًّا."
+    },
+    "synthesis": "تعيّن قائمة المواقع المعتمدة صلة مطلب الحاوي بالبرنامج العامّ."
+  },
+  {
+    "id": "tabiya-kashma-water-works-announcements-july2026",
+    "title": "الطابية والكشمة في خبرَي عمل من تمّوز",
+    "question": "أيّ مرحلة يصفها كلّ خبر؟",
+    "left": {
+      "source": "sana-tabiya-water-station-rehabilitation-launch-july9-2026",
+      "finding": "يعلن خبر الطابية مباشرة التأهيل، بتقدير خدمة نحو عشرين ألف نسمة."
+    },
+    "right": {
+      "source": "sana-shaafa-kashma-water-system-works-july5-2026",
+      "finding": "يصف خبر الكشمة استمرار العمل، ويقدّر نطاق الخدمة بنحو خمسة وعشرين ألف نسمة."
+    },
+    "synthesis": "تُحفظ المرحلة والمدة والنطاق لكلّ مرفق، ويُطلب تاريخ التشغيل من وثيقة تسلّمه."
+  },
+  {
+    "id": "deir-fajr-project-launch-and-quantity-announced",
+    "title": "إطلاق فجر الفرات والكمّية المستهدفة",
+    "question": "ماذا أضافت متابعة أيلول إلى قيد الإطلاق؟",
+    "left": {
+      "source": "sana-deir-fajr-euphrates-debris-project-launch-sept10-2026",
+      "finding": "يذكر خبر البدء حيّ الرشديّة موضعًا لإطلاق الأعمال."
+    },
+    "right": {
+      "source": "sana-deir-fajr-euphrates-debris-target-sept21-2026",
+      "finding": "تورد المتابعة هدف ترحيل ثمانية ملايين متر مكعّب."
+    },
+    "synthesis": "يوثّق قيد الحيّ بدء العمل، ويُراجع مقدار الإنجاز في كشف لاحق."
   }
 ]

@@ -2302,5 +2302,64 @@
     "docs": [
       "furat-mayadin-crescent-emergency-hub-start-oct19-2026"
     ]
+  },
+  {
+    "id": "ramadi-municipal-service-office",
+    "title": "مقرّ بلديّة الرمادي",
+    "type": "بلديّة ومقرّ إداريّ",
+    "summary": "يُقرأ في خبر بدء صيانة المبنى ووصف استمرار استقبال المراجعين خلال الأشغال.",
+    "places": [
+      "ramadi-city",
+      "ramadi-municipal-office-place"
+    ],
+    "articles": [
+      "ramadi-municipal-office-renovation-with-continued-service-dec2026"
+    ],
+    "people": [],
+    "events": [
+      "ramadi-municipal-office-renovation-report-2026-12-19"
+    ],
+    "docs": [
+      "furat-ramadi-municipal-building-renovation-dec19-2026"
+    ]
+  },
+  {
+    "id": "deir-water-company-decree46",
+    "title": "شركة مياه الشرب والصرف الصحيّ في دير الزور",
+    "type": "شركة خدميّة عامّة",
+    "summary": "سمّاها المرسوم ٤٦ في إطار إعادة تنظيم جهات المياه والصرف في المحافظات.",
+    "places": [
+      "deir"
+    ],
+    "articles": [
+      "deir-water-company-successor-under-decree-46-2026",
+      "deir-water-services-year-end-balance-2026"
+    ],
+    "people": [],
+    "events": [],
+    "docs": [
+      "sana-water-establishment-decree-46-deir-successor-2026",
+      "sana-deir-water-annual-report-network-and-stations-dec2026"
+    ]
+  },
+  {
+    "id": "mayadin-municipal-internal-bus-service",
+    "title": "خدمة النقل الداخليّ في الميادين",
+    "type": "خدمة نقل بلديّة",
+    "summary": "يؤرّخ خبر تشرين الأوّل ٢٠٢٦ بدء رحلاتها ويعيّن مسارات حول الجرداق ومرافق المدينة.",
+    "places": [
+      "mayadin",
+      "mayadin-jardaq-square-bus-place"
+    ],
+    "articles": [
+      "mayadin-three-local-bus-lines-and-market-stops-oct2026"
+    ],
+    "people": [],
+    "events": [
+      "mayadin-municipal-bus-service-launch-2026-10-17"
+    ],
+    "docs": [
+      "furat-mayadin-local-bus-lines-launch-oct17-2026"
+    ]
   }
 ]
