@@ -988,5 +988,65 @@
     "path": "article-deir-mazar-alley-water-and-paving-2009-2010.html",
     "keywords": "معروض طلب شكوى شارع بلدية",
     "category": "الشوارع والخدمات"
+  },
+  {
+    "id": "deir-manakha-town-trade",
+    "term": "المناخة",
+    "display": "المناخة",
+    "definition": "موضع نزول وتجمّع للتبادل يُعرف محليًّا بهذا الاسم.",
+    "example": "يذكر الجرد مناخة عند جامع أبي عابد ومناخة في موضع مقرّ اليقظة.",
+    "path": "article-deir-abu-abed-livestock-trade-and-manakha.html",
+    "keywords": "مناخة نزول مبادلة بادية سوق",
+    "category": "الحارات والأسواق"
+  },
+  {
+    "id": "deir-makif-livestock-trade",
+    "term": "الماكف",
+    "display": "الماكف",
+    "definition": "اسم سوق للأغنام في رواية معالم دير الزور.",
+    "example": "من مواضع الماكف القديمة حيّ أبي عابد بحسب جرد الخفاجي.",
+    "path": "article-deir-abu-abed-livestock-trade-and-manakha.html",
+    "keywords": "ماكف موقف مواشي غنم سوق",
+    "category": "الحارات والأسواق"
+  },
+  {
+    "id": "deir-roofed-arch-passage",
+    "term": "العقد في اسم الممرّ",
+    "display": "العقد في اسم الممرّ",
+    "definition": "إحالة محليّة إلى معلم مرتبط بممرّ أو باب، وقد يضمّ ما حول المعلم من الأرض.",
+    "example": "يضع الخفاجي عقد حسن الطه في مسار قرنة جعفر.",
+    "path": "article-deir-hassan-taha-arch-outside-old-core.html",
+    "keywords": "عقد سقف بوابة ممر معماري",
+    "category": "الحارات والأسواق"
+  },
+  {
+    "id": "deir-street-network-disconnectedness-index",
+    "term": "مؤشّر ضعف ترابط الشوارع",
+    "display": "مؤشّر ضعف ترابط الشوارع",
+    "definition": "مقياس من سمات شبكة الطرق، وتدلّ القيم الأعلى فيه على ضعف الاتصال النسبيّ.",
+    "example": "تختلف قيمة إضافات 1991–2005 عن قيمة شبكة دير الزور كلّها حتى 2020.",
+    "path": "article-deir-street-network-connectivity-1975-2020.html",
+    "keywords": "SNDi شبكة شوارع ترابط تقاطع",
+    "category": "الخرائط والأحياء"
+  },
+  {
+    "id": "deir-public-notice-of-plan",
+    "term": "إعلان المخطّط التنظيميّ",
+    "display": "إعلان المخطّط التنظيميّ",
+    "definition": "خطوة يُعرض فيها الرسم التنظيميّ للعموم لإبداء الاعتراضات قبل اعتماد التعديل.",
+    "example": "ظهر فتح باب الاعتراض في خبر المخطّط بعد الإعلان عن مرحلتَي الدراسة.",
+    "path": "article-deir-master-plan-public-stages-2019-2024.html",
+    "keywords": "مخطط اعتراض مجلس رقمنة تخصيص",
+    "category": "البلديّة والطرق"
+  },
+  {
+    "id": "deir-corniche-riverfront",
+    "term": "الكورنيش",
+    "display": "الكورنيش",
+    "definition": "طريق محاذٍ للواجهة النهريّة يرتبط بالتنقّل والتنزه في المدينة.",
+    "example": "تصف متابعة 2025 مقاهي الكورنيش قرب الجسر المعلّق.",
+    "path": "article-deir-corniche-recreation-and-maintenance-2025-2026.html",
+    "keywords": "كورنيش ضفة واجهة فرات شارع",
+    "category": "البلديّة والطرق"
   }
 ]

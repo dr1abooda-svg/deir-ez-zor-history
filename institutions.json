@@ -1586,5 +1586,43 @@
     "docs": [
       "habitat-unit-deir-heritage-2025"
     ]
+  },
+  {
+    "id": "princeton-deir-maunsell-map-custodian",
+    "title": "مكتبة برنستون، مجموعة الخرائط",
+    "type": "جهة حفظ وإتاحة",
+    "summary": "تحتفظ بالورقة رقم ٤٤ التي تحمل اسم دير الزور وتوفر صورتها المفتوحة.",
+    "places": [
+      "deir"
+    ],
+    "articles": [
+      "deir-maunsell-1915-printed-city-signs",
+      "deir-rashdiyah-riverfront-map-and-photo-1915-1920"
+    ],
+    "people": [],
+    "events": [
+      "deir-maunsell-print-march1915-event"
+    ],
+    "docs": [
+      "princeton-deir-maunsell-orig-sheet44-1915"
+    ]
+  },
+  {
+    "id": "urban-connectivity-deir-curves",
+    "title": "مشروع Urban Connectivity",
+    "type": "مشروع بحث جغرافيّ",
+    "summary": "يعرض أطوال شبكة شوارع دير الزور ودرجات اتصالها عبر مراحل التوسّع.",
+    "places": [
+      "deir"
+    ],
+    "articles": [
+      "deir-street-network-connectivity-1975-2020"
+    ],
+    "people": [],
+    "events": [],
+    "docs": [
+      "sprawlmap-deir-street-connectivity-series",
+      "pnas-street-network-sprawl-method-2020"
+    ]
   }
 ]

@@ -1,5 +1,5 @@
 {
-  "version": "26.0.0",
+  "version": "27.0.0",
   "periods": [
     {
       "id": "ancient",
@@ -7424,6 +7424,276 @@
       "locator": "وصف النشر: من دوّار الدلّة إلى دوّار هرابش",
       "url": "https://www.youtube.com/watch?v=57lzCYbM9Pk",
       "note": "وصف منشور يعيّن طرفَي المقطع الذي شملته المتابعة."
+    },
+    {
+      "id": "khafaji-deir-old-urban-landmarks-2020",
+      "title": "المعالم القديمة في دير الزور",
+      "by": "غسان الشيخ الخفاجي، حضارة وتراث دير الزور",
+      "year": "25 كانون الثاني 2020",
+      "type": "جرد محلّي للمعالم",
+      "locator": "بنود العرصة والماكف والنوامير والمساطيح والبركة والمناخة والحرش",
+      "url": "https://www.deirez-zor.com/2020/01/25/%D8%A7%D9%84%D9%85%D8%B9%D8%A7%D9%84%D9%85-%D8%A7%D9%84%D9%82%D8%AF%D9%8A%D9%85%D8%A9-%D9%81%D9%8A-%D8%AF%D9%8A%D8%B1-%D8%A7%D9%84%D8%B2%D9%88%D8%B1/",
+      "note": "يربط كلّ موقع تاريخيّ بقرينة موضعيّة في زمن الوصف، وبعضها يحتاج أصلًا إضافيًّا لتعيين تاريخ التحوّل."
+    },
+    {
+      "id": "khafaji-deir-local-lane-names-may2020",
+      "title": "معالم وتسميات مدينيّة في دير الزور",
+      "by": "غسان الشيخ الخفاجي، حضارة وتراث دير الزور",
+      "year": "1 أيّار 2020",
+      "type": "وصف تراثيّ للتسميات",
+      "locator": "فقرات أسماء الحارات والأسواق والدوّارات ومواضع بساتين الرشديّة",
+      "url": "https://www.deirez-zor.com/2020/05/01/%D9%85%D8%B9%D8%A7%D9%84%D9%85-%D8%AA%D8%B3%D9%85%D9%8A%D8%A7%D8%AA-%D8%AF%D9%8A%D8%B1%D8%A7%D9%84%D8%B2%D9%88%D8%B1/",
+      "note": "يعيّن أسماءً عرفيّة وأسبابًا منسوبة إلى الذاكرة المحليّة ويربطها بأحياء وطرق معروفة."
+    },
+    {
+      "id": "khafaji-deir-hassan-taha-covered-passage-2018",
+      "title": "عقد السيّد حسن الطه قرب قرنة جعفر",
+      "by": "غسان الشيخ الخفاجي، حضارة وتراث دير الزور",
+      "year": "3 كانون الأوّل 2018",
+      "type": "وصف معماريّ محلّي",
+      "locator": "فقرتا معنى العقد وموضعه من بوّابة ستّة إلّا ربع إلى القرنة",
+      "url": "https://www.deirez-zor.com/2018/12/03/%D8%B9%D9%82%D8%AF-%D8%A7%D9%84%D8%B3%D9%8A%D8%AF-%D8%AD%D8%B3%D9%86-%D8%A7%D9%84%D8%B7%D9%87-%D8%A8%D8%AF%D9%8A%D8%B1-%D8%A7%D9%84%D8%B2%D9%88%D8%B1-%D9%86%D9%87%D8%A7%D9%8A%D8%A9-%D8%A7%D9%84/",
+      "note": "يصف معلمًا مسقوفًا خارج نواة الدير العتيق ويقترح زمنه بالرواية المحليّة."
+    },
+    {
+      "id": "sprawlmap-deir-street-connectivity-series",
+      "title": "السلسلة الزمنيّة لترابط شبكة الشوارع في دير الزور",
+      "by": "مشروع Urban Connectivity، كريستوفر بارنغتون-لي وآدم ميلارد-بول",
+      "year": "شبكة 2020 ومراحل أسبق",
+      "type": "رسم وجدول تفاعليّان",
+      "locator": "رسم الإضافات حسب الفترة، والرسم التراكميّ، وفترة الأساس 1975",
+      "url": "https://sprawlmap.org/trends/syria/dayrazzawr/deirezzor/trends.html",
+      "note": "يفصل الأطوال الإجماليّة وأطوال إضافات الفترات عن مؤشر ضعف ترابط الشبكة."
+    },
+    {
+      "id": "pnas-street-network-sprawl-method-2020",
+      "title": "منهج تحليل تغيّر ترابط شبكات الشوارع عالميًّا",
+      "by": "كريستوفر بارنغتون-لي وآدم ميلارد-بول",
+      "year": "2020",
+      "type": "بحث علميّ محكّم",
+      "locator": "Methods، قياس الترابط من سمات الشبكة ومضاهاة مراحل الإضافة",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6994978/",
+      "note": "يصف طريقة بناء مؤشّر SNDi ويضع سياقًا لمقارنة شبكة قديمة بإضافات حديثة."
+    },
+    {
+      "id": "syria-tv-deir-kokh-cafe-and-market",
+      "title": "من مقهى الكوخ إلى سوق حيّ الجبيلة",
+      "by": "تلفزيون سوريا",
+      "year": "2026",
+      "type": "تقرير صحفيّ بشهادات",
+      "locator": "صدر التقرير ووصف موقع المقهى قبل 2011، وفقرات تحوّل المكان إلى سوق",
+      "url": "https://www.syria.tv/%D8%A7%D9%84%D9%83%D9%88%D8%AE-%D8%A7%D9%84%D8%B0%D9%8A-%D8%B5%D8%A7%D8%B1-%D8%B3%D9%88%D9%82%D8%A7%D9%8B%E2%80%A6-%D9%82%D8%B5%D8%A9-%D8%AD%D9%8A-%D9%81%D9%8A-%D8%AF%D9%8A%D8%B1-%D8%A7%D9%84%D8%B2%D9%88%D8%B1-%D8%A8%D9%8A%D9%86-%D8%A7%D9%84%D9%81%D9%88%D8%B6%D9%89-%D9%88%D8%A7%D9%84%D8%AA%D9%86%D8%B8%D9%8A%D9%85",
+      "note": "يروي أصل الاسم في معلم تجاريّ وانتقاله إلى محيطه، مع شهادات عن البيع في الشوارع."
+    },
+    {
+      "id": "sana-deir-al-kokh-market-opening-apr2026",
+      "title": "إنشاء سوق الكوخ بموقع منظّم في دير الزور",
+      "by": "سانا، نقلًا عن محافظة دير الزور ومتحدّثين في السوق",
+      "year": "10 نيسان 2026",
+      "type": "خبر رسميّ مؤرّخ",
+      "locator": "فقرات النقل وقوائم المجلس ووصف السقف والإنارة",
+      "url": "https://sana.sy/locals/2447413/",
+      "note": "يُثبت إعلان بدء استخدام السوق ويعرض موقف باعة وموظف رسمي بشأن تنظيمه."
+    },
+    {
+      "id": "furat-deir-kokh-surroundings-nov2026",
+      "title": "رصد إشغال محيط سوق الكوخ بعد افتتاحه",
+      "by": "الفرات",
+      "year": "22 تشرين الثاني 2026",
+      "type": "متابعة ميدانيّة مؤرّخة",
+      "locator": "فقرات عودة العربات إلى محيط السوق وشكاوى الإشغال",
+      "url": "https://furat.alwehda.gov.sy/?p=209131",
+      "note": "ينقل شهادات عن حركة المرور والمداخل في محيط السوق بعد أشهر من افتتاحه."
+    },
+    {
+      "id": "alkhabar-deir-wholesale-and-butchers-markets-jun2018",
+      "title": "أعمال تنظيف سوق الهال وسوق الجزّارين في دير الزور",
+      "by": "تلفزيون الخبر، نقلًا عن المحافظة وغرفة التجارة",
+      "year": "7 حزيران 2018",
+      "type": "خبر إداريّ معاصر",
+      "locator": "ذكر مباشرة 2 حزيران، وخطة إعادة المحالّ من سوق الوادي",
+      "url": "https://alkhabar-sy.com/archives/36337",
+      "note": "يميّز بدء أعمال التنظيف عن توقّعات تأهيل المحالّ ونقل التجارة."
+    },
+    {
+      "id": "orient-deir-jaafar-junction-2021",
+      "title": "قرنة جعفر وصلاتها بأحياء دير الزور",
+      "by": "سامر العاني، أورينت نت",
+      "year": "23 تشرين الثاني 2021",
+      "type": "تقرير صحفيّ عن ذاكرة الموضع",
+      "locator": "فقرة اتجاهات الشوارع الأربعة في وسط المدينة",
+      "url": "https://orient-news.net/ar/news_show/194125",
+      "note": "يتتبّع ذاكرة مفترق قديم عبر الأسواق والأحياء والمعالم التي تصل إليها طرقه."
+    },
+    {
+      "id": "sana-deir-main-street-apr16-2026",
+      "title": "بدء تأهيل الشارع العامّ بين السبع بحرات وساحة الحرّيّة",
+      "by": "سانا، نقلًا عن مجلس المدينة",
+      "year": "16 نيسان 2026",
+      "type": "خبر رسميّ مؤرّخ",
+      "locator": "إعلان المقطع الذي يقارب كيلومترًا وبداية العمل المتعدد القطاعات",
+      "url": "https://sana.sy/governorates/dayer-al-zoor/2452489/",
+      "note": "يحدّد طرفَي المقطع وحالة المباشرة في وقت الخبر."
+    },
+    {
+      "id": "sana-deir-main-street-apr27-2026",
+      "title": "إطلاق تأهيل شبكات الشارع العامّ وشوارعه الفرعيّة",
+      "by": "سانا، نقلًا عن مؤسسة مياه دير الزور",
+      "year": "27 نيسان 2026",
+      "type": "خبر رسميّ مؤرّخ",
+      "locator": "تصريح المقطع الأوّل والإشارة إلى امتداد المشروع نحو الصناعة",
+      "url": "https://sana.sy/locals/2461299/",
+      "note": "يصف نطاقًا موسّعًا لأعمال الشارع ويورد مجموع الشبكات حسب الفئة."
+    },
+    {
+      "id": "sana-deir-southern-urban-streets-sep2026",
+      "title": "إطلاق مشروع تأهيل شوارع رئيسيّة وفرعيّة في دير الزور",
+      "by": "سانا، نقلًا عن مجلس المدينة",
+      "year": "5 أيلول 2026",
+      "type": "خبر عن إعلان أعمال مدنيّة",
+      "locator": "تعداد المحور من دوّار الكرة الأرضيّة إلى الجورة وتعليلة والسبع بحرات والدلّة",
+      "url": "https://sana.sy/locals/2572982/",
+      "note": "يوثّق نطاق العمل المعلن ومبدأ الانتقال إلى سائر الأحياء بحسب الأولويّات."
+    },
+    {
+      "id": "furat-deir-qusoor-paving-dec2026",
+      "title": "متابعة صحفيّة لرصف شارع في حيّ القصور",
+      "by": "الفرات",
+      "year": "3 كانون الأوّل 2026",
+      "type": "متابعة ميدانيّة مؤرّخة",
+      "locator": "فقرات تضرّر رصف حديث ومطالب الكشف الفنّي",
+      "url": "https://furat.alwehda.gov.sy/?p=211122",
+      "note": "يرصد حالة شارع من دون محضر استلام أو اختبار يرسم سبب التلف."
+    },
+    {
+      "id": "sana-deir-university-nasr-garden-dec2026",
+      "title": "افتتاح حديقة النصر في كلية الزراعة بدير الزور",
+      "by": "سانا، نقلًا عن جامعة الفرات",
+      "year": "5 كانون الأوّل 2026",
+      "type": "خبر افتتاح رسميّ",
+      "locator": "حرم كلّيّة الزراعة، وصف غراس الزيتون والنخيل وحملة التشجير",
+      "url": "https://sana.sy/governorates/dayer-al-zoor/2654708/",
+      "note": "يحدّد موضع الحديقة الجامعيّة والجهة والإجراء المؤرّخ."
+    },
+    {
+      "id": "furat-deir-public-nasr-garden-reopened-dec2026",
+      "title": "إعادة افتتاح حديقة النصر بعد تأهيلها",
+      "by": "الفرات، نقلًا عن مديريّة السياحة",
+      "year": "8 كانون الأوّل 2026",
+      "type": "خبر افتتاح مؤرّخ",
+      "locator": "جهات التأهيل وإعادة إتاحة المكان للأهالي",
+      "url": "https://furat.alwehda.gov.sy/?p=212074",
+      "note": "خبر إعادة فتح متنفس عامّ، مع اختلاف الجهة وصيغة العمل عن خبر كلّيّة الزراعة."
+    },
+    {
+      "id": "deir24-corniche-cafes-jul2025",
+      "title": "عودة نشاط المقاهي والاستراحات على كورنيش دير الزور",
+      "by": "دير الزور 24",
+      "year": "20 تمّوز 2025",
+      "type": "تقرير عن مشهد حضريّ",
+      "locator": "فقرات الموضع على ضفّة الفرات وقرب الجسر المعلّق",
+      "url": "https://deirezzor24.net/en/deir-ezzor-corniche-comes-back-to-life-after-years-of-abandonment/",
+      "note": "يصف استخدامات الواجهة النهريّة بعد أعمال سابقة ويذكر أنواع النشاط التجاريّ."
+    },
+    {
+      "id": "furat-deir-corniche-public-maintenance-dec2026",
+      "title": "أعمال خدميّة على محور كورنيش دير الزور",
+      "by": "الفرات",
+      "year": "3 كانون الأوّل 2026",
+      "type": "متابعة مدنيّة مؤرّخة",
+      "locator": "فقرة تنظيف الشارع وتقليم الأشجار في محور الكورنيش",
+      "url": "https://furat.alwehda.gov.sy/?p=211313",
+      "note": "يسجّل متابعة للصيانة الدوريّة في الواجهة النهريّة."
+    },
+    {
+      "id": "furat-deir-jbeila-commercial-recovery-nov2026",
+      "title": "عودة الحركة التجاريّة إلى سوق الجبيلة",
+      "by": "الفرات",
+      "year": "18 تشرين الثاني 2026",
+      "type": "تقرير ميدانيّ محلّي",
+      "locator": "فقرة تجدّد تجارة الشارع وسوقَي الكوخ والهال",
+      "url": "https://furat.alwehda.gov.sy/?p=208414",
+      "note": "يصف عودة خدمات وأسواق من منظور صحفيّ محليّ."
+    },
+    {
+      "id": "worklink-deir-jbeila-paving-corridor",
+      "title": "تأهيل طريق سوق الجبيلة بين دوّاري المدلجي والماليّة",
+      "by": "WorkLink، نشر إعلان مدّ الإسفلت",
+      "year": "12 أيلول 2026، تاريخ نشر الإعلان",
+      "type": "قيد إعلان أعمال",
+      "locator": "عنوان العمل المعلن من دوّار الملجي إلى دوّار الماليّة",
+      "url": "https://worklink.sy/tenders/md_mgbol_asflty_lsharaa_sok_algbyl_mn_doar_almlgy_oht_doar_almaly_sok_alhal_476368?page=1",
+      "note": "يحفظ نصّ عنوان العمل ونقطتَي نهايته، وتظلّ معاينة أصل الإعلان البلديّ مطلوبة."
+    },
+    {
+      "id": "alwatan-deir-planning-first-two-stages-2019",
+      "title": "انتهاء المرحلتين الأولى والثانية من إعداد مخطّط دير الزور",
+      "by": "الوطن، نقلًا عن سانا ورئيس مجلس المدينة",
+      "year": "14 أيلول 2019",
+      "type": "خبر إداريّ مؤرّخ",
+      "locator": "فقرات انتهاء إعداد المرحلتين وتوقّع رقمنة المخطّط",
+      "url": "https://alwatan.sy/%D8%A7%D9%86%D8%AA%D9%87%D8%A7%D8%A1-%D8%A7%D9%84%D9%85%D8%B1%D8%AD%D9%84%D8%AA%D9%8A%D9%86-%D8%A7%D9%84%D8%A3%D9%88%D9%84%D9%89-%D9%88%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A%D8%A9-%D9%85%D9%86-%D8%AF/",
+      "note": "يُوصف التوسّع جنوب المدينة بصفته ضمن الدراسة، وتُذكر الرقمنة بوصفها مرحلة تالية."
+    },
+    {
+      "id": "thawra-deir-planning-public-objections-2022",
+      "title": "استقبال الاعتراضات على المخطّط التنظيميّ لمدينة دير الزور",
+      "by": "الثورة، نقلًا عن مجلس المدينة",
+      "year": "1 آب 2022، تاريخ خبر إتاحة الاعتراض",
+      "type": "خبر مدنيّ معاصر",
+      "locator": "فقرتا المساحة المدروسة والاتّجاهين الجنوبيّ والجنوبيّ الغربيّ",
+      "url": "https://archive.thawra.sy/?p=391058",
+      "note": "نقل معاصر لإتاحة الاعتراضات ونطاق التوسّع، ويذكر طبّ الجورة وطبّ هرابش ضمنه."
+    },
+    {
+      "id": "thawra-deir-planning-ministry-decision-2024",
+      "title": "تعديل المخطّط التنظيميّ العامّ لمدينة دير الزور",
+      "by": "الثورة، نقلًا عن وزارة الأشغال العامّة والإسكان",
+      "year": "الخبر 27 آب 2024؛ القرار المنقول 26 آب 2024",
+      "type": "خبر يحيل إلى قرار تنظيميّ",
+      "locator": "فقرة القرار ومسار موافقة مجلس المدينة واللجان",
+      "url": "https://archive.thawra.sy/?p=584727",
+      "note": "يلخّص صدور التعديل وإجراءات إعلانه، وتبقى نصوص القرار وملاحق الرسم مطلوبة للمقابلة."
+    },
+    {
+      "id": "sana-deir-tab-joura-harabish-works-sep2026",
+      "title": "بدء تأهيل شبكات الصرف في طبّ الجورة وهرابش",
+      "by": "سانا، نقلًا عن الشركة العامّة لمياه الشرب والصرف الصحّيّ في المحافظة",
+      "year": "7 أيلول 2026",
+      "type": "خبر رسميّ مؤرّخ",
+      "locator": "فقرة توزيع نطاق العمل بين حيَّي طبّ الجورة وهرابش",
+      "url": "https://sana.sy/governorates/dayer-al-zoor/2574913/",
+      "note": "يتناول بدء أعمال بلديّة في أجزاءٍ من حيَّين، ويذكر حجم التدخّل لكل حيّ."
+    },
+    {
+      "id": "princeton-deir-maunsell-orig-sheet44-1915",
+      "title": "صورة ورقة دير الزور ٤٤ بطبعتها الصادرة سنة 1915",
+      "by": "فردريك ريتشارد مونسِل، مكتب الحرب البريطانيّ؛ نسخة مكتبة برنستون",
+      "year": "آذار 1915، تاريخ الرسم والطباعة",
+      "type": "صورة خريطة تاريخيّة",
+      "locator": "ARK h128ng272، اسم المدينة والرسم ومفتاح Reference أسفل الإطار",
+      "url": "https://geodiscovery.uwm.edu/catalog/princeton-h128ng272",
+      "note": "نسخة مفتوحة تُظهر الكتابة الأصلية ورسم الكتلة الحضريّة ومصطلحات المفتاح."
+    },
+    {
+      "id": "snack-deir-roundabouts-civic-names-2020",
+      "title": "دوّارات دير الزور في رواية صبحي الفرج",
+      "by": "سناك سوري، مقابلة صبحي الفرج",
+      "year": "12 كانون الثاني 2021",
+      "type": "تقرير محلّي بأسماء معالم",
+      "locator": "فقرات الدلّة والحلوين وبحرة عفرة والموظّفين",
+      "url": "https://snacksyrian.com/%D8%AF%D9%88%D8%A7%D8%B1-%D9%84%D9%84%D8%AD%D9%84%D9%88%D9%8A%D9%86-%D9%88%D8%A2%D8%AE%D8%B1-%D9%84%D8%AC%D8%B9%D9%81%D8%B1-%D9%85%D8%A7-%D9%84%D8%A7-%D8%AA%D8%B9%D8%B1%D9%81%D9%87-%D8%B9%D9%86/",
+      "note": "يروي أسماء الدوّارات من معالم أو دكاكين، ويذكر موضع انتظار وسائط النقل."
+    },
+    {
+      "id": "furat-deir-neighbourhood-committees-dec2026",
+      "title": "مجلس المدينة يناقش المطالب الخدميّة مع مخاتير الأحياء",
+      "by": "الفرات",
+      "year": "13 كانون الأوّل 2026",
+      "type": "خبر بلديّ مؤرّخ",
+      "locator": "فقرة حضور المخاتير ولجان الأحياء ودورهم في متابعة طلبات الخدمة",
+      "url": "https://furat.alwehda.gov.sy/?p=212740",
+      "note": "يعرض اجتماعًا تنسيقيًّا عامًا، من دون سرد محضر المطالب بحسب الحيّ."
     }
   ],
   "questions": [
@@ -11425,15 +11695,17 @@
     },
     {
       "id": "deir-maunsell-map-sheet44-legend",
-      "title": "هل تتاح صورة الورقة ٤٤ مع مفتاح الرسم؟",
-      "summary": "تؤرّخ نسختان مفهرستان الخريطة من ١٩١٥ وتبيّنان مصادر جمعها والمنظر الملحق.",
-      "next": "معاينة صورة الورقة ومفتاحها ثمّ تدوين الطرق والمعابر وفق اصطلاحات الرسم وتوقيت المصادر التي جمعها.",
+      "title": "ما تواريخ الطرق والمعابر التي جُمعت في الورقة ٤٤؟",
+      "summary": "تُتاح صورة ورقة 1915 مع مفتاحها في فهرس برنستون. أمكن قراءة رمز مكتب التلغراف وتسطير مرتبة السنجق، وتبقى تواريخ الأصول التي جُمعت منها تفاصيل الطرق والمعابر قيد التحقيق.",
+      "next": "ابدأ من قراءة الورقة المنشورة في الإصدار ٢٧. قابل رموز الطرق ومواضع المعابر بنسخ المعاينات النهريّة ومراجع الورقة لتعيين زمن كلّ رسم.",
       "refs": [
         "tokyo-cinii-deir-maunsell-sheet44-1915",
-        "bsa-deir-maunsell-sheet44-geographic-sources"
+        "bsa-deir-maunsell-sheet44-geographic-sources",
+        "princeton-deir-maunsell-orig-sheet44-1915"
       ],
       "works": [
-        "deir-maunsell-sheet44-map-catalogues-1915"
+        "deir-maunsell-sheet44-map-catalogues-1915",
+        "deir-maunsell-1915-printed-city-signs"
       ],
       "places": [
         "deir",
@@ -12600,6 +12872,345 @@
         "armenian-holy-martyrs-place"
       ],
       "period": "modern",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-master-plan-adoption-plans-2024",
+      "title": "أين تُقرأ لوحات المخطّط التنظيميّ المصادق عليها سنة 2024؟",
+      "summary": "تُوثّق الأخبار الدراسة والاعتراضات والقرار في مراحل متتابعة.",
+      "next": "استعادة القرار ونسخ لوحات الجنوب والجنوب الغربيّ مع تواريخ اعتمادها.",
+      "refs": [
+        "alwatan-deir-planning-first-two-stages-2019",
+        "thawra-deir-planning-public-objections-2022",
+        "thawra-deir-planning-ministry-decision-2024"
+      ],
+      "works": [
+        "deir-master-plan-public-stages-2019-2024"
+      ],
+      "places": [
+        "deir"
+      ],
+      "period": "recent",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-tab-joura-boundary-on-record",
+      "title": "ما نطاق «طبّ الجورة» في سجلات المدينة؟",
+      "summary": "يذكر خبر المخطّط الاسم في 2022، ويتّخذه خبر الصرف في 2026 عنوانًا لأحد المقطعَين.",
+      "next": "البحث عن لوحة أحياء مؤرّخة تُسمّي الجزء وتبيّن حدوده داخل الجورة.",
+      "refs": [
+        "sana-deir-tab-joura-harabish-works-sep2026",
+        "thawra-deir-planning-public-objections-2022",
+        "ocha-deir-city-reference-atlas-2017"
+      ],
+      "works": [
+        "deir-tab-joura-and-harabish-sewer-september-2026"
+      ],
+      "places": [
+        "tab-al-joura-neighborhood",
+        "joura"
+      ],
+      "period": "recent",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-street-network-growth-intersections-by-neighbourhood",
+      "title": "أيّ شوارع الأحياء تفسّر تغيّر ترابط الشبكة بين 1991 و2005؟",
+      "summary": "تظهر الفترة ذروة ضعف ترابط الإضافات بحسب المقياس المنشور للمدينة.",
+      "next": "مقابلة إضافات الطرق المدينيّة بخرائط الأحياء وتصاريح شقّ الشوارع في تلك الفترة.",
+      "refs": [
+        "sprawlmap-deir-street-connectivity-series",
+        "pnas-street-network-sprawl-method-2020"
+      ],
+      "works": [
+        "deir-street-network-connectivity-1975-2020"
+      ],
+      "places": [
+        "deir"
+      ],
+      "period": "recent",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-shahabat-husainia-municipal-register",
+      "title": "ما موضع الشهابات في خرائط الضاحية البلدية؟",
+      "summary": "يسمّيه تحقيق 2010 في ضاحية الحسينيّة ويورد شكوى عن توصيل الماء.",
+      "next": "معاينة قرار البلدية أو مخطّط خدمة تاريخيّ يسمّي الشهابات وتبعيّتها.",
+      "refs": [
+        "kassioun-mazar-alley-2009-2010",
+        "ocha-deir-city-reference-atlas-2017"
+      ],
+      "works": [
+        "deir-shahabat-husainia-water-petition-2010"
+      ],
+      "places": [
+        "shahabat-husainia"
+      ],
+      "period": "modern",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-kokh-cafe-first-record",
+      "title": "ما أقدم شاهد مؤرّخ لاسم مقهى الكوخ في الجبيلة؟",
+      "summary": "ينسب تقرير محليّ الاسم إلى مقهى قرب مسجد عبد الله بن عبّاس قبل 2011.",
+      "next": "العثور على إعلان أو صورة مؤرّخة أو رخصة مهنيّة تحسم زمن استعمال الاسم.",
+      "refs": [
+        "syria-tv-deir-kokh-cafe-and-market",
+        "sana-deir-al-kokh-market-opening-apr2026"
+      ],
+      "works": [
+        "deir-kokh-cafe-to-jbeila-place-name"
+      ],
+      "places": [
+        "deir-kokh-market",
+        "jbeila"
+      ],
+      "period": "recent",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-kokh-market-allocation-and-sidewalk-use",
+      "title": "كيف توزّعت مواقع البيع داخل الكوخ ومحيطه بعد افتتاحه؟",
+      "summary": "تذكر مادّتان قوائم نقل الباعة وشكاوى لاحقة من إشغال الأرصفة.",
+      "next": "البحث عن إحصاء للمواقع المشغولة عند الافتتاح وفي تشرين الثاني لكلّ قطاع.",
+      "refs": [
+        "sana-deir-al-kokh-market-opening-apr2026",
+        "furat-deir-kokh-surroundings-nov2026"
+      ],
+      "works": [
+        "deir-kokh-market-opening-and-street-trading-2026"
+      ],
+      "places": [
+        "deir-kokh-market"
+      ],
+      "period": "recent",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-jbeila-markets-work-delivery-2018",
+      "title": "ما مواعيد تسليم المحالّ وتشغيل سوقَي الهال والجزّارين سنة 2018؟",
+      "summary": "يثبت الخبر يوم بدء التنظيف ويورد إجراءات متوقّعة لتجهيز المحالّ ونقل البضائع.",
+      "next": "معاينة محضر تسليم أعمال التنظيف أو إعلان فتح كلّ سوق بصفة مؤرّخة.",
+      "refs": [
+        "alkhabar-deir-wholesale-and-butchers-markets-jun2018"
+      ],
+      "works": [
+        "deir-jbeila-wholesale-and-butchers-markets-2018"
+      ],
+      "places": [
+        "deir-hal-market",
+        "deir-butchers-market"
+      ],
+      "period": "recent",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-baraka-tulaytila-land-conversion",
+      "title": "متى تحوّل موضع البَرْكة إلى حديقة طليطلة ومرافقها؟",
+      "summary": "يصف الجرد وظيفتين للمكان عبر زمنين دون تاريخ لإعادة التخصيص.",
+      "next": "طلب مخطّط الجهة الغربيّة أو قرار تخصيص الأرض للحديقة والنقابة.",
+      "refs": [
+        "khafaji-deir-old-urban-landmarks-2020",
+        "khafaji-deir-modern-neighbourhoods"
+      ],
+      "works": [
+        "deir-al-baraka-rural-trade-and-tulaytila"
+      ],
+      "places": [
+        "baraka-tulaytila-place",
+        "qusoor"
+      ],
+      "period": "modern",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-plaster-work-sites-past-footprint",
+      "title": "ما حدود النوامير والمساطيح وأقدم تاريخ لإنتاج الجصّ فيهما؟",
+      "summary": "ينسب الجرد صنعتين إلى موضعين تغير استعمال أرضيهما.",
+      "next": "مقابلة الوضع قبل التعمير بخريطة عقاريّة وصورٍ لورش البناء أو شهودها.",
+      "refs": [
+        "khafaji-deir-old-urban-landmarks-2020"
+      ],
+      "works": [
+        "deir-old-plaster-production-site-names"
+      ],
+      "places": [
+        "namawir-deir",
+        "bir-maajoun"
+      ],
+      "period": "modern",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-women-market-jbeila-named-lanes-evidence",
+      "title": "أين كانت ممرّات سوق النسوان والحارتان المسمّاتان في الجبيلة؟",
+      "summary": "يحفظ المصدر الأسماء ونسبتها إلى الشيخ ياسين والجبيلة.",
+      "next": "العثور على صورة أو مخطّط سوق أو قائمة محالّ تعيّن الأسماء في فترة محدّدة.",
+      "refs": [
+        "khafaji-deir-local-lane-names-may2020",
+        "harmoon-deir-central-west"
+      ],
+      "works": [
+        "deir-women-market-and-commercial-lanes"
+      ],
+      "places": [
+        "women-market-sheikh-yasin",
+        "jbeila"
+      ],
+      "period": "modern",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-manakha-and-makif-market-registers",
+      "title": "هل بقيت قيود نقل الماكف أو تخصيص المناخة عند أبي عابد؟",
+      "summary": "تتعدّد المواضع المشار إليها في جرد المعالم.",
+      "next": "استعادة قيد نقل سوق الأغنام وخرائط الموضعين المعروفين باسم المناخة.",
+      "refs": [
+        "khafaji-deir-old-urban-landmarks-2020",
+        "harmoon-deir-central-west"
+      ],
+      "works": [
+        "deir-abu-abed-livestock-trade-and-manakha"
+      ],
+      "places": [
+        "manakha-abu-abed",
+        "abu-abed-ocha"
+      ],
+      "period": "modern",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-rashdiyah-urban-edge-before-park",
+      "title": "أيّ خريطة تفصّل بناء الرشديّة في الفترة السابقة للمنتزه؟",
+      "summary": "تحدّد صورة مبكّرة جهة النظر، وترد زاوية شارع حمّود شباط في وصف الممرّ.",
+      "next": "مقابلة ضفّة الرشديّة في صورة 1920 بمخطّط سابق للمنتزه يُظهر الشوارع والحدود.",
+      "refs": [
+        "princeton-deir-maunsell-orig-sheet44-1915",
+        "wca-rashdiyah-old-deir-west-bank",
+        "khafaji-deir-old-urban-landmarks-2020"
+      ],
+      "works": [
+        "deir-rashdiyah-riverfront-map-and-photo-1915-1920"
+      ],
+      "places": [
+        "rashdiyah",
+        "rashdiyah-old-promenade"
+      ],
+      "period": "modern",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-harsh-cadastral-villas-expansion",
+      "title": "متى خُصّص الحرش السابق للفيلات والمرافق؟",
+      "summary": "تنسب رواية معاصرة جانبًا من توسّع المدينة إلى الموضع الحراجيّ السابق.",
+      "next": "معاينة مخطّط الحرش قبل تغيير الاستعمال وتواريخ تسوية مقاسم الفيلات والمرافق.",
+      "refs": [
+        "khafaji-deir-old-urban-landmarks-2020",
+        "khafaji-deir-modern-neighbourhoods"
+      ],
+      "works": [
+        "deir-harsh-to-villas-and-services-west"
+      ],
+      "places": [
+        "deir-old-harsh-villas",
+        "qusoor",
+        "joura"
+      ],
+      "period": "modern",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-covered-hassan-taha-arch-built-date",
+      "title": "متى شُيّد عقد حسن الطه وما هي حدوده؟",
+      "summary": "يضعه الوصف خارج التلّ في امتداد قرنة جعفر وستّة إلّا ربع.",
+      "next": "العثور على صورة مؤرّخة أو قيد بناء يحدّد مسار الممرّ ومقدار التغطية.",
+      "refs": [
+        "khafaji-deir-hassan-taha-covered-passage-2018",
+        "orient-deir-jaafar-junction-2021"
+      ],
+      "works": [
+        "deir-hassan-taha-arch-outside-old-core"
+      ],
+      "places": [
+        "hassan-taha-street",
+        "jaafar-junction"
+      ],
+      "period": "ottoman",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-main-street-april-project-delivery",
+      "title": "أيّ مقاطع من أعمال الشارع العامّ سُلّمت في 2026؟",
+      "summary": "تميّز المتابعة بين نحو كيلومتر عند الإطلاق وبعض الحارات الفرعيّة وامتداد الصناعة.",
+      "next": "البحث عن تاريخ التسليم حسب كلّ مقطع وعن خريطة الأعمال النهائيّة.",
+      "refs": [
+        "sana-deir-main-street-apr16-2026",
+        "sana-deir-main-street-apr27-2026"
+      ],
+      "works": [
+        "deir-main-street-saba-baharat-hurriya-april2026"
+      ],
+      "places": [
+        "deir-main-street",
+        "saba-baharat-roundabout"
+      ],
+      "period": "recent",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-garden-nasr-public-location",
+      "title": "أين تقع الحديقة التي أعادت مديريّة السياحة تأهيلها؟",
+      "summary": "يتطابق اسم النصر في خبرَين مختلفَي الجهة والتاريخ، ويحتوي أحدهما على عنوان الكلّيّة.",
+      "next": "العثور على خريطة مرافق تُعرّف عنوان الحديقة في خبر السياحة على مستوى الحيّ.",
+      "refs": [
+        "sana-deir-university-nasr-garden-dec2026",
+        "furat-deir-public-nasr-garden-reopened-dec2026"
+      ],
+      "works": [
+        "deir-nasr-garden-civic-and-university-dec2026"
+      ],
+      "places": [
+        "deir",
+        "furat-university-seat-place"
+      ],
+      "period": "recent",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-jbeila-market-road-paving-and-occupation",
+      "title": "متى سُلّم الطريق بين المدلجي والماليّة وكيف عاد إشغال السوق؟",
+      "summary": "يُعلن نطاق رصف الطريق، ثمّ ترد متابعة صحفيّة بعودة المحالّ إلى الجبيلة.",
+      "next": "تعيين محضر استلام الرصف وعدد المحالّ المفتوحة على المقطع في متابعة مؤرّخة.",
+      "refs": [
+        "worklink-deir-jbeila-paving-corridor",
+        "furat-deir-jbeila-commercial-recovery-nov2026"
+      ],
+      "works": [
+        "deir-jbeila-market-road-revival-nov2026"
+      ],
+      "places": [
+        "jbeila",
+        "deir-hal-market",
+        "deir-kokh-market"
+      ],
+      "period": "recent",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-neighbourhood-committees-service-minutes",
+      "title": "أيّ مطالب أُحيلت إلى الجهات من اجتماع لجان الأحياء؟",
+      "summary": "يثبت الخبر حضور المخاتير واللجان وموضوع الاجتماع الخدميّ.",
+      "next": "البحث عن محضر اجتماع 13 كانون الأوّل 2026 أو متابعات تبين المطالب وتوزّعها بحسب الأحياء.",
+      "refs": [
+        "furat-deir-neighbourhood-committees-dec2026"
+      ],
+      "works": [
+        "deir-mukhtars-and-neighbourhood-service-coordination-2026"
+      ],
+      "places": [
+        "deir"
+      ],
+      "period": "recent",
       "status": "مفتوح"
     }
   ],
@@ -40094,6 +40705,1340 @@
         "deir"
       ],
       "question": "deir-port-said-2026-completion-record"
+    },
+    {
+      "id": "deir-al-baraka-rural-trade-and-tulaytila",
+      "title": "البَرْكة من موضع مبادلة إلى علامة للحيّ الغربيّ",
+      "summary": "يعيّن جرد الخفاجي موضع البَرْكة عند حديقة طليطلة ومقرّ نقابة المهندسين الزراعيّين في وصفه للمدينة.",
+      "scope": "قراءة التحوّل الوظيفيّ لمكان مفتوح في الجهة الغربيّة في سياق نشأة الأحياء.",
+      "related": [
+        "qusoor-neighborhood-formation",
+        "deir-wadi-street-joura-workshops-and-road-use-2011"
+      ],
+      "sections": [
+        {
+          "id": "trade",
+          "title": "موضع التعامل مع القادمين من الريف",
+          "text": "يصف الخفاجي البَرْكة مكانًا للبيع والشراء وتبادل السلع مع سكان الأرياف، ويستعمل الاسم عنوانًا لبند مستقلّ في جرد المدينة. تلخّص الإفادة وظيفة المكان التجاريّة وتبقي نوع السلع ومواعيد اللقاء مفتوحَين لدليل مفصّل.",
+          "grade": "single",
+          "refs": [
+            "khafaji-deir-old-urban-landmarks-2020"
+          ]
+        },
+        {
+          "id": "garden",
+          "title": "الحديقة والنقابة معلمان للإحالة",
+          "text": "يضع الجردُ البَرْكة في موضع حديقة طليطلة ومقرّ نقابة المهندسين الزراعيّين في زمن النصّ. وفي مقال آخر للمؤلّف تدخل الحديقة في وصف طريق يتّصل بحيّ القصور. يلتقي الوصفان عند معلمٍ يُستدلّ به على توسّع الجهة الغربيّة.",
+          "grade": "single",
+          "refs": [
+            "khafaji-deir-old-urban-landmarks-2020",
+            "khafaji-deir-modern-neighbourhoods"
+          ]
+        },
+        {
+          "id": "records",
+          "title": "موضع التبادل في المخطّطات والوثائق",
+          "text": "تصلح أسماء البَرْكة والحديقة والنقابة مداخل للبحث عن مخطّطات السوق والحيّ. ويبقى تعيين سنة انتقال الوظيفة وحدود الأرض التي شغلها البيع بحاجة إلى مخطّط مؤرّخ أو قيد تخصيص.",
+          "grade": "unresolved",
+          "refs": [
+            "khafaji-deir-old-urban-landmarks-2020"
+          ]
+        }
+      ],
+      "also": [],
+      "axis": "economy",
+      "period": "modern",
+      "topic": "الأسواق وبدايات الاتّساع",
+      "focus": "موضع البَرْكة وحديقة طليطلة",
+      "batch": 11,
+      "edition": 27,
+      "places": [
+        "deir",
+        "qusoor",
+        "baraka-tulaytila-place"
+      ],
+      "question": "deir-baraka-tulaytila-land-conversion"
+    },
+    {
+      "id": "deir-old-plaster-production-site-names",
+      "title": "النوامير والمساطيح في ذاكرة مواقع الجصّ",
+      "summary": "يربط الخفاجي موضعيْ إنتاج الجصّ في الدير بقطاع المقبرة وبير معجون والقصور.",
+      "scope": "قراءة آثار صناعة البناء في أسماء أماكن تغيّر استعمالها مع اتّساع العمران.",
+      "related": [
+        "qusoor-neighborhood-formation",
+        "deir-euphrates-sibat-housing-type"
+      ],
+      "sections": [
+        {
+          "id": "namawir",
+          "title": "النوامير وذكر الجصّ الأبيض",
+          "text": "يضع جرد المعالم النوامير في الموقع الذي شغلته مقبرة دير الزور زمن الوصف، ويسمّي الجصّ الأبيض في بيان وظيفتها. تفيد الإحالة في تمييز الاسم كأثر لاستعمال صناعيّ سابق لأرض تبدّلت وظيفتها.",
+          "grade": "single",
+          "refs": [
+            "khafaji-deir-old-urban-landmarks-2020"
+          ]
+        },
+        {
+          "id": "masatih",
+          "title": "المساطيح وبير معجون",
+          "text": "يسمّي المصدر المساطيح مكانًا للجصّ الأسود، ويقرنه بجزء من القصور وبير معجون. ويسمّي معجون ضمن أحياء القصور في بند تالٍ، في حين يستعمله في وصف أحياء المدينة علامةً على امتداد القصور.",
+          "grade": "single",
+          "refs": [
+            "khafaji-deir-old-urban-landmarks-2020",
+            "khafaji-deir-modern-neighbourhoods"
+          ]
+        },
+        {
+          "id": "dating",
+          "title": "ما الذي يؤرّخ تبدّل الاستعمال؟",
+          "text": "تثبت الإحالتان مادة الاستعمال الذي يتذكّره الباحث، بينما يحتاج حصر مواقع الإنتاج والعاملين فيه إلى خرائط أو صور قديمة. ويضيف سجلّ التخصيص البلديّ تاريخًا لانتقال أجزاء من المساطيح إلى عمران القصور عند العثور عليه.",
+          "grade": "unresolved",
+          "refs": [
+            "khafaji-deir-old-urban-landmarks-2020"
+          ]
+        }
+      ],
+      "also": [],
+      "axis": "economy",
+      "period": "modern",
+      "topic": "الحرفة والمكان",
+      "focus": "الجصّ في النوامير والمساطيح",
+      "batch": 11,
+      "edition": 27,
+      "places": [
+        "deir",
+        "qusoor",
+        "bir-maajoun",
+        "namawir-deir"
+      ],
+      "question": "deir-plaster-work-sites-past-footprint"
+    },
+    {
+      "id": "deir-women-market-and-commercial-lanes",
+      "title": "سوق النسوان وأسماء بائعات الجبيلة في الذاكرة العمرانيّة",
+      "summary": "يروي الخفاجي موضع سوق النسوان في الشيخ ياسين، ويذكر ممرّين في الجبيلة حملا اسمَي بائعتَين.",
+      "scope": "فهرسة أسماء تجاريّة مدينيّة ارتبطت بعمل النساء في حارات مختلفة.",
+      "related": [
+        "deir-jbeila-wholesale-and-butchers-markets-2018",
+        "deir-kokh-cafe-to-jbeila-place-name",
+        "deir-hassan-taha-street-urban-link"
+      ],
+      "sections": [
+        {
+          "id": "market",
+          "title": "السوق في الشيخ ياسين",
+          "text": "يضع الخفاجي سوق النسوان في حيّ الشيخ ياسين، ويذكر مشاركة بائعات من الريف وكثرة زبوناته من النساء. يُفهرس وصفه على مستوى الحيّ، ويُطلب سجلّ السوق لتحديد الوقت والممرّات التي كانت تشغلها البسطات.",
+          "grade": "single",
+          "refs": [
+            "khafaji-deir-local-lane-names-may2020"
+          ]
+        },
+        {
+          "id": "alleys",
+          "title": "اسمان لحارتَين في الجبيلة",
+          "text": "يورد المقال حارة خيورة البلوص وحارة خاتون في الجبيلة، ويَنسب تسميتهما إلى امرأتين عُرفتا بالتجارة. وتفيد الإحالة في حفظ وجود الاسمين التجاريّين وسياقهما قبل تثبيت موقع أيّ منهما أو مدّة تداوله.",
+          "grade": "single",
+          "refs": [
+            "khafaji-deir-local-lane-names-may2020"
+          ]
+        },
+        {
+          "id": "scope",
+          "title": "قراءة التسمية في سجلّات السوق",
+          "text": "تقدّم هذه الأسماء أمثلة على أثر البيع في تسمية الحارات. ويُبحث في صور الشوارع وسجلّات المحالّ عن شواهد تعيّن السوق وممرّاته، أو تسميات الحارتَين في زمن مستقلّ من حياة الجبيلة.",
+          "grade": "unresolved",
+          "refs": [
+            "khafaji-deir-local-lane-names-may2020",
+            "harmoon-deir-central-west"
+          ]
+        }
+      ],
+      "also": [],
+      "axis": "economy",
+      "period": "modern",
+      "topic": "الأسواق وأسماء الحارات",
+      "focus": "سوق النسوان والممرّات المنسوبة إلى البائعات",
+      "batch": 11,
+      "edition": 27,
+      "places": [
+        "sheikh-yasin",
+        "jbeila",
+        "women-market-sheikh-yasin"
+      ],
+      "question": "deir-women-market-jbeila-named-lanes-evidence"
+    },
+    {
+      "id": "deir-abu-abed-livestock-trade-and-manakha",
+      "title": "الماكف والمناخة عند أبي عابد في جرد الأسواق",
+      "summary": "يسمّي جرد المعالم سوق الأغنام والمناخة في صلة مع حيّ أبي عابد، ويذكر للمناخة موضعًا ثانيًا.",
+      "scope": "تتبّع مواضع اللقاء التجاريّ التي ربطت الدير بباديتها وريفها.",
+      "related": [
+        "deir-ocha-2017-central-neighbourhood-codes",
+        "deir-mazar-alley-water-and-paving-2009-2010"
+      ],
+      "sections": [
+        {
+          "id": "makif",
+          "title": "سوق الأغنام الذي تغيّر موضعه",
+          "text": "يعرّف جرد الخفاجي الماكف سوقًا للأغنام ويذكر تغيّر موقعه أكثر من مرّة، ويضع واحدًا من أقدم مواضعه في حيّ أبي عابد. تبيّن الصياغة أنّ اسم السوق يمكن أن يظهر في وصف زمنَين لموضعَين متباينَين.",
+          "grade": "single",
+          "refs": [
+            "khafaji-deir-old-urban-landmarks-2020"
+          ]
+        },
+        {
+          "id": "manakha",
+          "title": "مناختان في الجرد",
+          "text": "يربط البند الخاصّ بالمناخة موضعًا بالقرب من جامع أبي عابد بتجمّع القادمين من البادية والريف للتبادل. ويسمّي مقرّ نادي اليقظة قرينة على موضع مناخة أخرى في زمن الوصف. يفيد تمييز الموضعَين عند قراءة أيّ إحالة تجاريّة قديمة.",
+          "grade": "single",
+          "refs": [
+            "khafaji-deir-old-urban-landmarks-2020"
+          ]
+        },
+        {
+          "id": "where",
+          "title": "اسم الحيّ وعلامات موضع السوق",
+          "text": "تضع خريطة 2017 أبا عابد تحت الرمز N0422. وتوضح دراسة حرمون وجود الجامع المعروف بالاسم في الحيّ. ويبقى تأريخ مواضع الماكف والمناخة وامتدادهما موضوعًا لخريطة أسواق سابقة أو قرار نقل للسوق.",
+          "grade": "unresolved",
+          "refs": [
+            "ocha-deir-city-reference-atlas-2017",
+            "harmoon-deir-central-west",
+            "khafaji-deir-old-urban-landmarks-2020"
+          ]
+        }
+      ],
+      "also": [],
+      "axis": "economy",
+      "period": "modern",
+      "topic": "أسواق المدينة القديمة",
+      "focus": "الماكف والمناخة قرب أبي عابد",
+      "batch": 11,
+      "edition": 27,
+      "places": [
+        "abu-abed-ocha",
+        "manakha-abu-abed",
+        "deir"
+      ],
+      "question": "deir-manakha-and-makif-market-registers"
+    },
+    {
+      "id": "deir-rashdiyah-bank-promenade-old-lane",
+      "title": "الممرّ أسفل جرف الرشديّة قبل إنشاء المنتزه",
+      "summary": "يربط جرد المعالم اسمَ ممرّ قديم تحت المنتزه بقرائن من أسماء الزوايا والبساتين في الرشديّة.",
+      "scope": "قراءة موضعيّة لسفح الرشديّة قبل تخصيص قسم منه للمنتزه.",
+      "related": [
+        "rashdiyah-upper-and-lower",
+        "rashdiyah-river-landing-local-witness"
+      ],
+      "sections": [
+        {
+          "id": "lower",
+          "title": "أسفل جرف الرشديّة",
+          "text": "يوضع الممرّ المسمّى «وادي الموت» في جرد الخفاجي أسفل جرف المنتزه قبل إنشائه. وتعيّن الرواية نطاقه ابتداءً من زاوية شارع حمّود شباط غربًا. يقرأ الأرشيف التسمية بوصفها علامة في ذاكرة الحيّ.",
+          "grade": "single",
+          "refs": [
+            "khafaji-deir-old-urban-landmarks-2020"
+          ]
+        },
+        {
+          "id": "gardens",
+          "title": "أسماء البساتين في قراءة الحارة",
+          "text": "يورد توثيق التسميات حمّود شباط والشيخ موسى في الحديث عن بساتين الرشديّة وما حولها. تساعد القراءة المشتركة على فهم انتقال اسم مالك بستان إلى التداول في الحارة والطريق، وفق الرواية المحليّة.",
+          "grade": "single",
+          "refs": [
+            "khafaji-deir-local-lane-names-may2020",
+            "khafaji-deir-old-urban-landmarks-2020"
+          ]
+        },
+        {
+          "id": "transformation",
+          "title": "معالم المشي في مرحلة المنتزه",
+          "text": "يضيف وصف الفوقانيّ والتحتانيّ ممرّات تمتدّ بين البساتين ومقرّات المدينة القديمة. ويمكن اختبار موضع الممرّ أمام خرائط البلدية أو الصور المؤرّخة التي تظهر الجرف قبل نصب مرافق المنتزه وبعدها.",
+          "grade": "unresolved",
+          "refs": [
+            "khafaji-rashdiyah-accounts",
+            "khafaji-deir-old-urban-landmarks-2020"
+          ]
+        }
+      ],
+      "also": [],
+      "axis": "geography",
+      "period": "modern",
+      "topic": "الرشديّة على ضفّة الفرات",
+      "focus": "ممرّ الرشديّة وبساتينها",
+      "batch": 11,
+      "edition": 27,
+      "places": [
+        "rashdiyah",
+        "rashdiyah-riverbank-place",
+        "rashdiyah-old-promenade"
+      ]
+    },
+    {
+      "id": "deir-harsh-to-villas-and-services-west",
+      "title": "الحرش السابق بين وادي الجورة والقصور",
+      "summary": "تسند ذاكرة المعالم إلى الحرش السابق موضعًا تطوّر فيه سكن ومستوصف ومدارس ومقارّ مدنيّة.",
+      "scope": "تتبّع تغيّر استعمال الأرض في صلة بين غرب الدير ووادي الجورة.",
+      "related": [
+        "qusoor-neighborhood-formation",
+        "deir-joura-thawra-two-names-and-city-maps"
+      ],
+      "sections": [
+        {
+          "id": "trees",
+          "title": "وصف موضع الأشجار",
+          "text": "يضع الخفاجي موضع الحرش بين حيّ القصور ووادي الجورة، ويصفه بأنّه أرض أشجار حراجيّة زالت في زمن الجرد. وتُربط الإحالة بالمستوى العام للجهة الغربيّة من المدينة كما يسميها النصّ.",
+          "grade": "single",
+          "refs": [
+            "khafaji-deir-old-urban-landmarks-2020"
+          ]
+        },
+        {
+          "id": "use",
+          "title": "السكن والمرافق التي تعاقبت على الموضع",
+          "text": "يعدّد الجرد حيّ الفيلات ومدارس ومستوصفًا ومقارّ عمّاليّة ضمن العمران الذي يربطه بأرض الحرش السابقة. يفيد التعداد في فهرسة وظائف عمران الغرب التي صارت متجاورة في رواية معمار المدينة.",
+          "grade": "single",
+          "refs": [
+            "khafaji-deir-old-urban-landmarks-2020"
+          ]
+        },
+        {
+          "id": "stages",
+          "title": "زمن القطع الأولى وزمن تشييد المرافق",
+          "text": "يذكر وصف القصور بدء تشييد بيوت وفيلات نحو ستينيّات القرن العشرين. ويحتاج تعيين مقدار ما تداخل منها مع أرض الحرش إلى خريطة تخصيص أو صور جوّيّة لأزمنة متتابعة، لأن رواية النشأة تصف قطاعًا أوسع من رقعة الحرش.",
+          "grade": "unresolved",
+          "refs": [
+            "khafaji-deir-modern-neighbourhoods",
+            "khafaji-deir-old-urban-landmarks-2020"
+          ]
+        }
+      ],
+      "also": [],
+      "axis": "geography",
+      "period": "modern",
+      "topic": "بدايات الاتّساع",
+      "focus": "الحرش وعمران حيّ الفيلات",
+      "batch": 11,
+      "edition": 27,
+      "places": [
+        "qusoor",
+        "joura",
+        "deir-old-harsh-villas"
+      ],
+      "question": "deir-harsh-cadastral-villas-expansion"
+    },
+    {
+      "id": "deir-hassan-taha-arch-outside-old-core",
+      "title": "عقد حسن الطه خارج تلّ الدير العتيق",
+      "summary": "يجعل الوصف المعماريّ عقد حسن الطه معلمًا لعبور الشارع في طور توسّع الدير خارج التلّ.",
+      "scope": "تتبّع وصف معلم مسقوف ونسبته المكانيّة إلى قرنة جعفر وبوّابة ستّة إلّا ربع.",
+      "related": [
+        "deir-hassan-taha-street-urban-link",
+        "deir-jaafar-junction-four-city-directions-2021",
+        "old-deir-gates"
+      ],
+      "sections": [
+        {
+          "id": "location",
+          "title": "خارج النواة القديمة",
+          "text": "يضع الخفاجي العقد خارج تلّ الدير العتيق، في سياق شارع يمتدّ بين ناحية ستّة إلّا ربع وقرنة جعفر. وترد هذه الإحالة بوصفها تحديدًا معماريًّا للقطاع الذي نُسب إليه المعلم، مع احتفاظه باسم الشارع في التوثيق اللاحق.",
+          "grade": "single",
+          "refs": [
+            "khafaji-deir-hassan-taha-covered-passage-2018"
+          ]
+        },
+        {
+          "id": "morphology",
+          "title": "عقد وبوّابة وممرّ مسقوف",
+          "text": "يصف المقال شكلًا معماريًّا مسقوفًا يصل شوارع خارج تلّ الدير، ويقارنه بأزقّة دمشق القديمة وبوّاباتها. وتساعد الصور التي تنشرها مكتبة التراث على فحص شكل الممرّ إذا أمكن تعيين الوجهة في بطاقاتها، مع إبقاء المقارنة المعماريّة منسوبة إلى صاحب الوصف.",
+          "grade": "single",
+          "refs": [
+            "khafaji-deir-hassan-taha-covered-passage-2018",
+            "archdaily-deir-heritage"
+          ]
+        },
+        {
+          "id": "dates",
+          "title": "زمن المعلم وزمن ظهور اسمه",
+          "text": "ينسب عنوان المقال العقد إلى أواخر القرن التاسع عشر وتستعيد تغطية 2021 معلم القرنة في خريطة الحركة بالمدينة. ويظلّ تأريخ بناء العقد أو تغيّر وضعه عند توسعة الشارع مرتبطًا بدليل بصريّ مؤرّخ أو وثيقة بناء.",
+          "grade": "unresolved",
+          "refs": [
+            "khafaji-deir-hassan-taha-covered-passage-2018",
+            "orient-deir-jaafar-junction-2021"
+          ]
+        }
+      ],
+      "also": [],
+      "axis": "heritage",
+      "period": "ottoman",
+      "topic": "عمران الممرّات",
+      "focus": "العقد بوصفه معلمًا معماريًّا",
+      "batch": 11,
+      "edition": 27,
+      "places": [
+        "old-deir",
+        "hassan-taha-street",
+        "jaafar-junction",
+        "sitt-illa-rub-street"
+      ],
+      "question": "deir-covered-hassan-taha-arch-built-date"
+    },
+    {
+      "id": "deir-street-network-connectivity-1975-2020",
+      "title": "كيف تبدّل ترابط شوارع دير الزور بين 1975 و2020؟",
+      "summary": "تميّز السلسلة بين ترابط الشبكة الموروثة وترابط الشوارع التي أضيفت خلال مراحل الاتّساع.",
+      "scope": "قراءة مقاييس الباحثَين لأطوال الشوارع واتصالها، على مستوى مدينة دير الزور.",
+      "related": [
+        "deir-habitat-municipal-boundary-2006",
+        "deir-master-plan-public-stages-2019-2024"
+      ],
+      "sections": [
+        {
+          "id": "stock",
+          "title": "شبكة الأساس في الرسم",
+          "text": "تسند السلسلة نحو 250 كيلومترًا من الشوارع إلى طور الأساس حتى 1975، في مقابل نحو 340 كيلومترًا للشبكة المجمّعة حتى 2020. وتصف مستوى ترابط شبكة الأساس بالمؤشر 1.67. يشرح البحث بناء المقياس من سمات الشبكة، ويقتضي تأريخ كلّ شارع الرجوع إلى مصادر موضعيّة.",
+          "grade": "original",
+          "refs": [
+            "sprawlmap-deir-street-connectivity-series",
+            "pnas-street-network-sprawl-method-2020"
+          ]
+        },
+        {
+          "id": "new",
+          "title": "إضافات الشوارع في ثلاث فترات",
+          "text": "ارتفع مؤشّر ضعف الترابط في الإضافات الجديدة إلى 2.39 خلال 1976–1990 ثم إلى 2.91 خلال 1991–2005، وتراجع إلى 2.63 في إضافات 2006–2020. تضع هذه القيم الفترة الوسطى عند أعلى مستوى من ضعف الاتصال بين الإضافات التي يعرضها المصدر.",
+          "grade": "original",
+          "refs": [
+            "sprawlmap-deir-street-connectivity-series"
+          ]
+        },
+        {
+          "id": "aggregate",
+          "title": "المقياس التراكميّ عبر الزمن",
+          "text": "تغيّر مؤشر الشبكة الكلّيّة من 1.67 إلى 1.73 ثم 1.89 ثم 1.90. يقلّ تغيّره عن تغيّر الإضافات في كلّ مرحلة لأن الشبكة الأسبق تظلّ جزءًا من الحساب. وتفيد السلسلة في تحديد فترة تستحقّ مقابلة مخطّطات الأحياء ومعابر المشاة على مستوى أدقّ.",
+          "grade": "corroborated",
+          "refs": [
+            "sprawlmap-deir-street-connectivity-series",
+            "pnas-street-network-sprawl-method-2020"
+          ]
+        }
+      ],
+      "also": [],
+      "axis": "geography",
+      "period": "recent",
+      "topic": "طبقات العمران",
+      "focus": "ترابط الشوارع في سلسلة SNDi",
+      "batch": 11,
+      "edition": 27,
+      "places": [
+        "deir"
+      ],
+      "question": "deir-street-network-growth-intersections-by-neighbourhood"
+    },
+    {
+      "id": "deir-shahabat-husainia-water-petition-2010",
+      "title": "الشهابات في ضاحية الحسينيّة وشكوى مياه 2010",
+      "summary": "وصف تحقيق صحفيّ اعتماد أسر ومدرسة على شراء المياه بالصهاريج في تجمّع الشهابات.",
+      "scope": "توثيق وضع خدميّ محليّ سنة 2010 والتحقّق من مستوى المكان في الفهرسة.",
+      "related": [
+        "deir-ocha-2017-husainia-city-village",
+        "deir-mazar-alley-water-and-paving-2009-2010"
+      ],
+      "sections": [
+        {
+          "id": "place",
+          "title": "الشهابات في اسم الضاحية",
+          "text": "في قسم مستقلّ من تحقيق قاسيون عن الخدمات، ورد اسم تجمّع الشهابات ضمن ضاحية الحسينيّة التي يصفها التقرير بتبعيتها للمدينة. ويصف الخبر تجمّعًا يُقدّر سكانه بنحو ألف نسمة. يُحفظ العدد بوصفه تقديرًا صحفيًّا معاصرًا.",
+          "grade": "single",
+          "refs": [
+            "kassioun-mazar-alley-2009-2010"
+          ]
+        },
+        {
+          "id": "water",
+          "title": "الصهاريج ومدرسة التجمّع",
+          "text": "نقل التحقيق إفادات عن شراء مياه بالصهاريج، وذكر أنّ المدرسة تواجه الحاجة نفسها. وأشار إلى وجود خزان وتمديدات في الموقع. تسجّل هذه الشهادة حالة التوصيل الفعليّ للمياه كما عاشها الأهالي في ذلك الوقت.",
+          "grade": "single",
+          "refs": [
+            "kassioun-mazar-alley-2009-2010"
+          ]
+        },
+        {
+          "id": "index",
+          "title": "تعيين الضاحية والفرع في سجلّ المكان",
+          "text": "يظهر للحسينيّة مدخلان في ورقة أطلس 2017، بينما يسمّي تحقيق 2010 الشهابات فرعًا من الضاحية. لذلك يحتاج ربطه برمز أحد المدخلَين إلى خريطة عقاريّة أو بيان خدمة يحدّد علاقة التجمّع بكلّ اسم.",
+          "grade": "unresolved",
+          "refs": [
+            "kassioun-mazar-alley-2009-2010",
+            "ocha-deir-city-reference-atlas-2017"
+          ]
+        }
+      ],
+      "also": [],
+      "axis": "geography",
+      "period": "modern",
+      "topic": "خدمات الأطراف",
+      "focus": "الشهابات ومياه ضاحية الحسينيّة",
+      "batch": 11,
+      "edition": 27,
+      "places": [
+        "deir",
+        "shahabat-husainia"
+      ],
+      "question": "deir-shahabat-husainia-municipal-register"
+    },
+    {
+      "id": "deir-kokh-cafe-to-jbeila-place-name",
+      "title": "الكوخ من اسم مقهى إلى اسم موضع في الجبيلة",
+      "summary": "يربط تقرير محلّي اسم الكوخ بمقهى سبق 2011، وتستعمله النشرات البلديّة لاحقًا اسمًا للسوق.",
+      "scope": "تتبّع انتقال اسم معلم تجاريّ إلى التداول على مستوى محيط وشوارع.",
+      "related": [
+        "deir-hassan-taha-street-urban-link",
+        "deir-friday-market-from-thawra-to-port-said-july2022"
+      ],
+      "sections": [
+        {
+          "id": "cafe",
+          "title": "المقهى في الرواية المحليّة",
+          "text": "يستعيد تلفزيون سوريا افتتاح مقهى باسم الكوخ قرب مسجد عبد الله بن عبّاس في حيّ الجبيلة قبل 2011. وتَلحق الإحالة بالمعلم المجاور للاسم كما تنقله الرواية، مع إبقاء تاريخ افتتاح المقهى مفتوحًا للوثائق التجاريّة أو لإعلان قديم.",
+          "grade": "single",
+          "refs": [
+            "syria-tv-deir-kokh-cafe-and-market"
+          ]
+        },
+        {
+          "id": "usage",
+          "title": "اتّساع مدلول الاسم",
+          "text": "تذكر التغطية أنّ اسم المقهى غدا وصفًا لمحيطه، وبين أيدي الباعة استُعمل في الحديث عن موضع بيع الخضار. ويستعمل خبر سانا الاسم نفسه لسوق شمل باعة نُقلوا من شوارع المنطقة. للمدخل، بذلك، أكثر من مستوى يستدلّ عليه من سياق المصدر.",
+          "grade": "corroborated",
+          "refs": [
+            "syria-tv-deir-kokh-cafe-and-market",
+            "sana-deir-al-kokh-market-opening-apr2026"
+          ]
+        },
+        {
+          "id": "limits",
+          "title": "موضع معروف وحدود تحتاج أصلًا",
+          "text": "يعيّن الخبر الأقدم الحيّ ومعلمه المرجعيّ، ويعيّن الخبر اللاحق السوق الجديد وظيفيًّا. وتبقى حدود المنطقة التي يقول أهل الدير عنها «الكوخ» موضوعًا للمقابلة مع مخطّطات القطع ومسح أوسع لأسماء الممرّات المجاورة.",
+          "grade": "unresolved",
+          "refs": [
+            "syria-tv-deir-kokh-cafe-and-market",
+            "sana-deir-al-kokh-market-opening-apr2026"
+          ]
+        }
+      ],
+      "also": [],
+      "axis": "heritage",
+      "period": "recent",
+      "topic": "أسماء الحارات",
+      "focus": "الكوخ في حيّ الجبيلة",
+      "batch": 11,
+      "edition": 27,
+      "places": [
+        "jbeila",
+        "deir-kokh-market"
+      ],
+      "question": "deir-kokh-cafe-first-record"
+    },
+    {
+      "id": "deir-kokh-market-opening-and-street-trading-2026",
+      "title": "تنظيم سوق الكوخ ومراجعة إشغال شوارعه سنة 2026",
+      "summary": "يحدّد خبر نيسان آليّة نقل الباعة إلى سوق مجهّز، وتوثّق متابعة تشرين الثاني شكاوى تخص الشوارع المحيطة.",
+      "scope": "مقابلة حالة تجهيز السوق بمتابعة لاحقة لحركة الأرصفة والمداخل السكنيّة.",
+      "related": [
+        "deir-kokh-cafe-to-jbeila-place-name",
+        "deir-friday-market-from-thawra-to-port-said-july2022"
+      ],
+      "sections": [
+        {
+          "id": "registration",
+          "title": "التجهيز وقوائم الباعة",
+          "text": "في 10 نيسان 2026 أعلنت سانا تجهيز أرضيّة وسقف وإنارة لسوق الكوخ، ونقلت عن المحافظة نقل الباعة المسجّلين لدى مجلس المدينة. وذكر أحد الباعة رقم 120 في وصف المشاركين، مع استمرار تسجيل من فاتهم موقع في السوق بحسب الخبر نفسه.",
+          "grade": "original",
+          "refs": [
+            "sana-deir-al-kokh-market-opening-apr2026"
+          ]
+        },
+        {
+          "id": "sidewalk",
+          "title": "متابعة حول الأرصفة والمداخل",
+          "text": "في 22 تشرين الثاني رصدت الفرات شكاوى من عودة عربات الخضار والبسطات إلى محيط السوق. تناولت الشكاوى المرور أمام البيوت وإشغال الأرصفة، وطالبت بمتابعة توزيع مواقع البيع التي يحتاجها الباعة والسكان.",
+          "grade": "single",
+          "refs": [
+            "furat-deir-kokh-surroundings-nov2026"
+          ]
+        },
+        {
+          "id": "outcomes",
+          "title": "المقابلة مع سجلّ الإشغال",
+          "text": "يساعد تتبّع خبر الافتتاح ورصد تشرين الثاني على قراءة مرحلتَي التجربة. وتحتاج نسبة المشغول من أماكن السوق إلى جدول توزيع مؤرّخ وعدّ في الشوارع القريبة لحظة الرصد، حتى تُعرف صلة العربات بالمواقع المسجّلة ضمن السوق.",
+          "grade": "unresolved",
+          "refs": [
+            "sana-deir-al-kokh-market-opening-apr2026",
+            "furat-deir-kokh-surroundings-nov2026"
+          ]
+        }
+      ],
+      "also": [],
+      "axis": "economy",
+      "period": "recent",
+      "topic": "الأسواق والشارع",
+      "focus": "سوق الكوخ في نيسان وتشرين الثاني",
+      "batch": 11,
+      "edition": 27,
+      "places": [
+        "jbeila",
+        "deir-kokh-market"
+      ],
+      "question": "deir-kokh-market-allocation-and-sidewalk-use"
+    },
+    {
+      "id": "deir-jbeila-wholesale-and-butchers-markets-2018",
+      "title": "سوق الهال وسوق الجزّارين في خطة فتح الجبيلة سنة 2018",
+      "summary": "يربط خبر حزيران إعادة فتح سوقَين متجاورَين بإزالة الأنقاض وخطّة نقل تجارة من سوق الوادي.",
+      "scope": "قراءة السجلّ المعاصر للأعمال التجاريّة والعمرانيّة في الجبيلة سنة 2018.",
+      "related": [
+        "deir-wadi-street-joura-workshops-and-road-use-2011",
+        "deir-kokh-cafe-to-jbeila-place-name"
+      ],
+      "sections": [
+        {
+          "id": "two",
+          "title": "سوقان في موضعين متقاربين",
+          "text": "يفيد خبر 7 حزيران 2018 ببدء التنظيف في 2 حزيران في سوق الهال في حيّ الجبيلة وسوق الجزّارين القريب منه. ويذكر إمكان فتح الشوارع التجاريّة في نطاق العمل وتحضير المحالّ بعد إزالة الأنقاض.",
+          "grade": "original",
+          "refs": [
+            "alkhabar-deir-wholesale-and-butchers-markets-jun2018"
+          ]
+        },
+        {
+          "id": "transfer",
+          "title": "حركة التجارة من سوق الوادي",
+          "text": "يتضمّن الخبر خطّة لنقل بضائع التجار من سوق الوادي إلى سوق الهال، بمهلة مرتبطة بانتهاء التنظيف. وتَرِد في التصريح خطّة تجهيز نحو 70 محلًّا في سوق الهال ومحيطه وتجهيز مبنى الخزن والتسويق خلفه.",
+          "grade": "original",
+          "refs": [
+            "alkhabar-deir-wholesale-and-butchers-markets-jun2018"
+          ]
+        },
+        {
+          "id": "hand-over",
+          "title": "متى حُقّقت الخطة في السوقَين؟",
+          "text": "تعود ورش التنظيف إلى تاريخ محدّد في التصريح، بينما ترد إعادة إشغال المحالّ والانتقال التجاريّ على هيئة توقّع. تُطلب متابعة تسليم المحالّ وقيد استئناف السوقين عملهما لتثبيت مراحل تشغيل ذلك العامّ.",
+          "grade": "unresolved",
+          "refs": [
+            "alkhabar-deir-wholesale-and-butchers-markets-jun2018"
+          ]
+        }
+      ],
+      "also": [],
+      "axis": "economy",
+      "period": "recent",
+      "topic": "الأسواق واتّساع المدينة",
+      "focus": "إعادة فتح سوق الهال وسوق الجزّارين",
+      "batch": 11,
+      "edition": 27,
+      "places": [
+        "jbeila",
+        "deir-hal-market",
+        "deir-butchers-market",
+        "joura"
+      ],
+      "question": "deir-jbeila-markets-work-delivery-2018"
+    },
+    {
+      "id": "deir-jaafar-junction-four-city-directions-2021",
+      "title": "قرنة جعفر ومداخل الأحياء في وصف 2021",
+      "summary": "تُعيّن ذاكرة قرنة جعفر وجهات أربعة ممرّات نحو أسواق دير الزور وأحيائها.",
+      "scope": "قراءة الاتجاهات وروابط المشي في سرد صحفيّ وتأكيد موقع التلاقي من تقرير لاحق.",
+      "related": [
+        "deir-hassan-taha-street-urban-link",
+        "deir-jbeila-wholesale-and-butchers-markets-2018"
+      ],
+      "sections": [
+        {
+          "id": "east-west",
+          "title": "مسار شرقيّ ومسار نحو الجبيلة",
+          "text": "يصف سامر العاني اتّجاهًا إلى الشيخ ياسين والكنامات والخسارات والصناعة، وآخر نحو سوق الهال وسوق الجبيلة ودوّار المدلجي. تحفظ القائمة ترتيب المعالم العامّة كما تستعاد في ذكرى المفترق سنة 2021.",
+          "grade": "single",
+          "refs": [
+            "orient-deir-jaafar-junction-2021"
+          ]
+        },
+        {
+          "id": "north-south",
+          "title": "محورا الشمال والجنوب",
+          "text": "يذكر التقرير شارع حسن الطه وساحة الحرّيّة والحويقة شمالًا، وكلية العلوم والعرفيّ والعمّال في الاتّجاه الجنوبيّ. ويثبّت خبر سانا في 2025 صلة حسن الطه بساحة الحرّيّة وبالتكايا عند القرنة، فتقوم إحالة مشتركة للمفترق.",
+          "grade": "corroborated",
+          "refs": [
+            "orient-deir-jaafar-junction-2021",
+            "sana-hassan-taha-dec2025"
+          ]
+        },
+        {
+          "id": "shape",
+          "title": "معلم التقاء في وصف السوق والشارع",
+          "text": "يقدّم وصف الاتجاهات شبكة علاقات بين أسماء مواضع تفيد باحث الأحياء. ويمكن وصلها بخريطة أقدم مؤرّخة لتتبّع خطوط الشوارع وأسماء الدوّارات وتحوّل شكل المفترق عبر الزمن.",
+          "grade": "unresolved",
+          "refs": [
+            "orient-deir-jaafar-junction-2021",
+            "sana-hassan-taha-dec2025"
+          ]
+        }
+      ],
+      "also": [],
+      "axis": "geography",
+      "period": "recent",
+      "topic": "مفترقات المدينة",
+      "focus": "قرنة جعفر وأربعة محاور",
+      "batch": 11,
+      "edition": 27,
+      "places": [
+        "jaafar-junction",
+        "hassan-taha-street",
+        "sheikh-yasin",
+        "jbeila",
+        "al-arfi-neighborhood",
+        "workers-neighborhood"
+      ]
+    },
+    {
+      "id": "deir-main-street-saba-baharat-hurriya-april2026",
+      "title": "الشارع العام بين السبع بحرات وساحة الحرّيّة في مشروع نيسان",
+      "summary": "يعيّن خبرا نيسان مقطع الشارع العامّ والشوارع المتفرّعة في مسارٍ مرحليّ لتأهيل الماء والصرف والخدمات.",
+      "scope": "مقابلة نطاقَي إعلان بدء العمل على المحور التجاريّ الذي يصل أحياء الوسط.",
+      "related": [
+        "deir-main-street-heritage-survey",
+        "deir-port-said-road-rehabilitation-2026"
+      ],
+      "sections": [
+        {
+          "id": "first",
+          "title": "مقطع البدء في 16 نيسان",
+          "text": "أعلنت سانا تأهيل نحو كيلومتر من الشارع العامّ بين دوّار السبع بحرات وساحة الحرّيّة. وتسمّي البلدية ومؤسّسات المياه والكهرباء والاتّصالات جهات تعمل على المحور، وتحدّد المياه والصرف عملًا أوّليًّا.",
+          "grade": "original",
+          "refs": [
+            "sana-deir-main-street-apr16-2026"
+          ]
+        },
+        {
+          "id": "next",
+          "title": "خطوط جانبيّة وامتداد نحو الصناعة",
+          "text": "تحدّث خبر 27 نيسان عن شبكات تشمل الشارع العامّ وبعض الحارات المقاطعة، وعن استمرار العمل باتّجاه دوّار الصناعة. وفصّل أطوالًا مخطّطة رئيسيّة وفرعيّة منفصلة، فصار نطاق الأعمال الخدميّة أوسع من مقطع البدء المباشر في الخبر الأوّل.",
+          "grade": "corroborated",
+          "refs": [
+            "sana-deir-main-street-apr16-2026",
+            "sana-deir-main-street-apr27-2026"
+          ]
+        },
+        {
+          "id": "effects",
+          "title": "إحالات النقل والخدمات في حارات الوسط",
+          "text": "يُستفاد من الأطراف المسمّاة في تتبّع الحركة وتنظيم تتابع الأشغال، مع ربط كلّ خبر بمرحلة الإعلان التي يصفها. ويمكن مطابقة نطاق الخدمة لاحقًا بتاريخ فتح المقاطع وتسليم شبكات الحارات الفرعيّة.",
+          "grade": "unresolved",
+          "refs": [
+            "sana-deir-main-street-apr16-2026",
+            "sana-deir-main-street-apr27-2026"
+          ]
+        }
+      ],
+      "also": [],
+      "axis": "recent",
+      "period": "recent",
+      "topic": "أعمال الشوارع",
+      "focus": "الشارع العامّ من السبع بحرات",
+      "batch": 11,
+      "edition": 27,
+      "places": [
+        "deir",
+        "deir-main-street",
+        "saba-baharat-roundabout"
+      ],
+      "question": "deir-main-street-april-project-delivery"
+    },
+    {
+      "id": "deir-roundabout-street-axis-september-2026",
+      "title": "محور دوّارات دير الزور في مشروع شوارع أيلول 2026",
+      "summary": "يصل تعداد الأشغال المعلنة دوّار الكرة الأرضيّة بمداخل الجورة وتعليلة والسبع بحرات والدلّة.",
+      "scope": "توثيق شبكة معالم ملاحيّة حضريّة على مستوى الأحياء في إعلان مشروع طرق عامّ.",
+      "related": [
+        "deir-main-street-saba-baharat-hurriya-april2026",
+        "deir-port-said-road-rehabilitation-2026"
+      ],
+      "sections": [
+        {
+          "id": "axis",
+          "title": "تعداد المحور في إعلان 5 أيلول",
+          "text": "يضع مجلس المدينة دوّار الكرة الأرضيّة بدايةً للتعداد، ثمّ يذكر جسر الجورة ومفرق تعليلة ودوّارَي السبع بحرات والدلّة. يتيح هذا الترتيب تعيين المعالم التي وجدها البيان صالحة لوصف محور الأعمال.",
+          "grade": "original",
+          "refs": [
+            "sana-deir-southern-urban-streets-sep2026"
+          ]
+        },
+        {
+          "id": "links",
+          "title": "تقاطعات مع أعمال أسبق",
+          "text": "ظهر دوّار الدلّة طرفًا لمقطع تأهيل بورسعيد في نيسان مثلما ظهرت السبع بحرات طرفًا لمقطع الشارع العامّ. تجمع إحالات الأشهر الثلاثة معالمَ التقاطع، ويظلّ لكلّ بيان نطاقه الزمنيّ المعلن.",
+          "grade": "corroborated",
+          "refs": [
+            "sana-deir-southern-urban-streets-sep2026",
+            "sana-deir-main-street-apr16-2026",
+            "furat-port-said-works-apr2026"
+          ]
+        },
+        {
+          "id": "priority",
+          "title": "الشوارع الحيويّة والانتقال إلى الأحياء",
+          "text": "يوضّح التصريح أن الأعمال بدأت بشوارع رئيسيّة وثانويّة ذات أولويّة سعياً لتسهيل الحركة. ويذكر انتقال العمل إلى أحياء أخرى بحسب الخطط الزمنيّة؛ ويفيد سجلّ الأعمال المتعاقبة في متابعة الرصف أو إتاحة المرور في كلّ دفعة.",
+          "grade": "original",
+          "refs": [
+            "sana-deir-southern-urban-streets-sep2026"
+          ]
+        }
+      ],
+      "also": [],
+      "axis": "geography",
+      "period": "recent",
+      "topic": "الطرق ومداخل الأحياء",
+      "focus": "محور الدوّارات في أيلول",
+      "batch": 11,
+      "edition": 27,
+      "places": [
+        "deir",
+        "joura",
+        "saba-baharat-roundabout",
+        "dallah-roundabout"
+      ]
+    },
+    {
+      "id": "deir-qusoor-paving-after-rain-december-2026",
+      "title": "رصف شارع في القصور ومطالب الكشف الفنّي في كانون الأوّل",
+      "summary": "تعرض الفرات حالة تلف سريع في رصف حديث بحيّ القصور، وتنقل طلب الأهالي تحديد السبب.",
+      "scope": "قراءة متابعة صحفيّة لسلامة سطح طريق فرعيّ بعد أشغال معلنة في المدينة.",
+      "related": [
+        "qusoor-neighborhood-formation",
+        "deir-roundabout-street-axis-september-2026"
+      ],
+      "sections": [
+        {
+          "id": "case",
+          "title": "معاينة الطريق بعد الرصف",
+          "text": "نشرت الفرات في 3 كانون الأوّل 2026 وصفًا لشارع في القصور تضرّر سطحه بعد وقت قصير من الرصف. وتُرفق الخبر بإفادة محليّة تشير إلى أن الرصف وقع قبل يومين، وهو تأريخ من التغطية يجوز مقابلته بسجلّ الأشغال.",
+          "grade": "single",
+          "refs": [
+            "furat-deir-qusoor-paving-dec2026"
+          ]
+        },
+        {
+          "id": "complaint",
+          "title": "شكل طلب الكشف الفنّي",
+          "text": "تذكر الصحيفة طلبًا للكشف عن سبب التضرّر والتحقّق من جودة الأعمال. وتفيد هذه الإفادة في فهرسة صلة الشكوى بصيانة الشارع، ويبقى تعيين ما إذا كان للتصريف أو لحالة الرصف أثر في الضرر مهمة تقرير فحص ميدانيّ.",
+          "grade": "unresolved",
+          "refs": [
+            "furat-deir-qusoor-paving-dec2026"
+          ]
+        },
+        {
+          "id": "boundary",
+          "title": "حالة شارع في برنامج أوسع",
+          "text": "تحدّث إعلان أيلول عن شوارع رئيسيّة وفرعيّة يجري اختيارها بحسب الأولويّة. ويُطلب بيان تنفيذ يحدّد مكان هذا الشارع والجهة التي تولّت أعماله وسجلّ استلامه، حتى يمكن ربط الحدث بمرحلة معيّنة من برنامج الطرق.",
+          "grade": "unresolved",
+          "refs": [
+            "furat-deir-qusoor-paving-dec2026",
+            "sana-deir-southern-urban-streets-sep2026"
+          ]
+        }
+      ],
+      "also": [],
+      "axis": "recent",
+      "period": "recent",
+      "topic": "الطرق والخدمات",
+      "focus": "حالة الرصف في حيّ القصور",
+      "batch": 11,
+      "edition": 27,
+      "places": [
+        "qusoor",
+        "deir"
+      ]
+    },
+    {
+      "id": "deir-nasr-garden-civic-and-university-dec2026",
+      "title": "اسم حديقة النصر في خبرَين خلال كانون الأوّل 2026",
+      "summary": "يحمل الخبران اسم حديقة النصر، مع تعيين أحدهما حرم كلّيّة الزراعة وتوثيق الآخر تأهيل مرفق عامّ بإشراف السياحة.",
+      "scope": "تمييز بطاقات الحدائق من خلال الجهة والموضع وتاريخ الإتاحة.",
+      "related": [
+        "mashtal-park-memory-and-use",
+        "deir-city-public-spaces-schools-plan-2022"
+      ],
+      "sections": [
+        {
+          "id": "campus",
+          "title": "حديقة داخل حرم كلّيّة الزراعة",
+          "text": "تؤرّخ سانا افتتاح موقع التشجير في الحرم الجامعيّ في 5 كانون الأوّل. ويذكر الخبر عمل الجامعة وطلّابها، ويورد غراس زيتون ونخيل في المكان. تُحفظ صفة الحرم الجامعيّ في تعريف البطاقة واسمها.",
+          "grade": "original",
+          "refs": [
+            "sana-deir-university-nasr-garden-dec2026"
+          ]
+        },
+        {
+          "id": "tourism",
+          "title": "إعادة فتح حديقة ضمن أعمال السياحة",
+          "text": "تؤرّخ الفرات في 8 كانون الأوّل إعادة فتح حديقة النصر بعد أعمال تأهيل تولّتها السياحة مع مجلس المدينة وجهاتٍ محليّة. يصف الخبر الغاية باعتبار المكان متنفسًا عامًّا، ويشرح الاشتراك في إنجاز أعماله.",
+          "grade": "original",
+          "refs": [
+            "furat-deir-public-nasr-garden-reopened-dec2026"
+          ]
+        },
+        {
+          "id": "identity",
+          "title": "حفظ تفاصيل الخبرَين في الفهرس",
+          "text": "يتيح الاحتفاظ بتواريخ الخبرين والجهة المنفّذة في كلّ منهما تعيين المناسبة عند رجوع القارئ إلى المصدر. ويحتاج تثبيت علاقة المكانَين إلى عنوان منشور للحديقة التي أعادت السياحة تأهيلها أو إلى خريطة مرافق تعيّنها بالاسم.",
+          "grade": "unresolved",
+          "refs": [
+            "sana-deir-university-nasr-garden-dec2026",
+            "furat-deir-public-nasr-garden-reopened-dec2026"
+          ]
+        }
+      ],
+      "also": [],
+      "axis": "institutions",
+      "period": "recent",
+      "topic": "المرافق والحدائق",
+      "focus": "حديقة النصر في سجلي الجامعة والسياحة",
+      "batch": 11,
+      "edition": 27,
+      "places": [
+        "deir",
+        "furat-university-seat-place"
+      ],
+      "question": "deir-garden-nasr-public-location"
+    },
+    {
+      "id": "deir-corniche-recreation-and-maintenance-2025-2026",
+      "title": "كورنيش دير الزور بين العودة إلى التنزّه والصيانة البلديّة",
+      "summary": "يمكن تتبّع استخدام الواجهة النهريّة من متابعة افتتاح المقاهي في 2025 إلى أعمال تنظيف الطريق وتقليم أشجاره في 2026.",
+      "scope": "قراءة وظيفة محور الكورنيش كطريق عامّ ومتنفّس في موضع التقاء الدير بالفرات.",
+      "related": [
+        "deir-old-airport-workers-baladi-ahla-june2025",
+        "deir-may-2026-flood-local-riverbanks"
+      ],
+      "sections": [
+        {
+          "id": "uses",
+          "title": "عودة الاستراحات قرب الجسر المعلّق",
+          "text": "ترصد دير الزور 24 في تمّوز 2025 افتتاح استراحات ومقاهٍ ومطاعم على الواجهة النهريّة، وتضعها في محور الكورنيش وقرب الجسر المعلّق. وتنقل إفادات عن تزايد إقبال السكان على الطريق في المساء.",
+          "grade": "single",
+          "refs": [
+            "deir24-corniche-cafes-jul2025"
+          ]
+        },
+        {
+          "id": "care",
+          "title": "صيانة محور الكورنيش في كانون الأوّل",
+          "text": "تصف الفرات في أواخر 2026 تنظيف الطريق وتقليم الأشجار ضمن أعمال خدمة محور الكورنيش. ويسجّل الخبر في تاريخ محدّد وظيفة الجهات البلديّة في صيانة المسار والمساحات المجاورة له.",
+          "grade": "original",
+          "refs": [
+            "furat-deir-corniche-public-maintenance-dec2026"
+          ]
+        },
+        {
+          "id": "segments",
+          "title": "قراءة مرافقة المكان على مراحل",
+          "text": "تؤرّخ متابعتا تمّوز وكانون الأوّل جانبين من تغيّر استعمال الواجهة النهريّة. يُقرأ كلّ بيان بتاريخ عمله ونطاقه، وتبقى مساحات الإتاحة العامّة المتّصلة واستمرار فتحها بحاجة إلى متابعة موضعيّة.",
+          "grade": "corroborated",
+          "refs": [
+            "deir24-corniche-cafes-jul2025",
+            "furat-deir-corniche-public-maintenance-dec2026"
+          ]
+        }
+      ],
+      "also": [],
+      "axis": "geography",
+      "period": "recent",
+      "topic": "الواجهات النهريّة",
+      "focus": "محور الكورنيش بعد 2025",
+      "batch": 11,
+      "edition": 27,
+      "places": [
+        "deir",
+        "deir-corniche",
+        "suspension-bridge"
+      ]
+    },
+    {
+      "id": "deir-jbeila-market-road-revival-nov2026",
+      "title": "شارع سوق الجبيلة بين الماليّة والمدلجي في سجلّ العودة",
+      "summary": "تقابل عودة محلّات الجبيلة وخدماتها في تقرير تشرين الثاني إعلانَ تأهيل لمحور الشارع التجاريّ.",
+      "scope": "ربط نطاق الشارع الممتدّ بين دوّارين بإفادة عن فتح المحالّ في نطاق الجبيلة.",
+      "related": [
+        "deir-jbeila-wholesale-and-butchers-markets-2018",
+        "deir-kokh-market-opening-and-street-trading-2026"
+      ],
+      "sections": [
+        {
+          "id": "retail",
+          "title": "الشوارع التجاريّة في متابعة تشرين الثاني",
+          "text": "وصفت الفرات في 18 تشرين الثاني 2026 عودة حركة التسوّق في الجبيلة، وأشارت إلى تجهيز سوق الكوخ وإلى عمل سوق الهال. وتضبط هذه المتابعة نطاق الأسواق العامّة التي تداخل عملها وسط الحيّ.",
+          "grade": "single",
+          "refs": [
+            "furat-deir-jbeila-commercial-recovery-nov2026"
+          ]
+        },
+        {
+          "id": "route",
+          "title": "طرفا المحور في عنوان أعمال الرصف",
+          "text": "يحفظ قيد إعلان الرصف امتداد شارع سوق الجبيلة من الدوّار الذي يكتبه «الملجي» إلى دوّار الماليّة عند سوق الهال. ويَرِد اسم المدلجي في وصف قرنة جعفر وامتداد سوق الجبيلة غربًا؛ تُسجّل الصيغتان إلى أن يظهر أصل المخطّط أو بطاقة الدوّار.",
+          "grade": "corroborated",
+          "refs": [
+            "worklink-deir-jbeila-paving-corridor",
+            "orient-deir-jaafar-junction-2021"
+          ]
+        },
+        {
+          "id": "scope",
+          "title": "العودة في محور متصل بأسواق عدّة",
+          "text": "يوفّر الشارع إطارًا للمحالّ التي تربط سوق الهال والجبيلة بالشوارع المحيطة بالكوخ. وتتطلّب معرفة مستوى إشغال المحالّ في كلّ طرف عدًّا مؤرّخًا على المحور بعد استكمال الأعمال.",
+          "grade": "unresolved",
+          "refs": [
+            "furat-deir-jbeila-commercial-recovery-nov2026",
+            "worklink-deir-jbeila-paving-corridor"
+          ]
+        }
+      ],
+      "also": [],
+      "axis": "economy",
+      "period": "recent",
+      "topic": "شوارع الأسواق",
+      "focus": "سوق الجبيلة ومحوره التجاريّ",
+      "batch": 11,
+      "edition": 27,
+      "places": [
+        "jbeila",
+        "deir-kokh-market",
+        "deir-hal-market"
+      ],
+      "question": "deir-jbeila-market-road-paving-and-occupation"
+    },
+    {
+      "id": "deir-master-plan-public-stages-2019-2024",
+      "title": "المخطّط التنظيميّ لدير الزور من الدراسة إلى قرار التعديل",
+      "summary": "تُظهر أخبار 2019 و2022 و2024 الانتقال بين إعداد المخطّط واستقبال الاعتراضات وصدور قرار التعديل.",
+      "scope": "تتبّع إجراءات علنيّة منشورة للمخطّط التنظيميّ، وقراءة مستوى الدليل لكلّ مرحلة.",
+      "related": [
+        "deir-habitat-municipal-boundary-2006",
+        "deir-1850-plan-claim-and-aloe-1873"
+      ],
+      "sections": [
+        {
+          "id": "engineering",
+          "title": "الدراسة الهندسيّة سنة 2019",
+          "text": "نقلت الوطن في 14 أيلول 2019 خبر انتهاء المرحلتَين الأولى والثانية من عمل الشركة العامّة للدراسات الهندسيّة والاستشارات الفنيّة. وتذكر تغطيتها مراجعة المشكلات في المخطّط السابق، ومقترحات على مستوى الأحياء، والرقمنة بوصفها العمل التقنيّ التالي.",
+          "grade": "original",
+          "refs": [
+            "alwatan-deir-planning-first-two-stages-2019"
+          ]
+        },
+        {
+          "id": "objections",
+          "title": "المساحة المدروسة وإتاحة الاعتراض",
+          "text": "أوردت الثورة في 1 آب 2022 فتح باب الاعتراض على المخطّط، ونقلت عن المجلس دراسة 600 هكتار في المرحلتَين الأولى والثانية. وتذكر امتداد المقترحات من ضفّة الفرات عند العثمانيّة نحو الجنوب والجنوب الغربيّ، وتسمّي طبّ الجورة وطبّ هرابش ضمن النطاق. وتظلّ مساحة كلّ جزء وحدوده مرتبطة بلوحات المخطّط.",
+          "grade": "corroborated",
+          "refs": [
+            "alwatan-deir-planning-first-two-stages-2019",
+            "thawra-deir-planning-public-objections-2022"
+          ]
+        },
+        {
+          "id": "decision",
+          "title": "تاريخ قرار التعديل وسنده المنشور",
+          "text": "تنقل الثورة صدور قرار الوزارة في 26 آب 2024 بإصدار المخطّط العامّ وتعديله، وتذكر إعلان المخطّط وموافقات المجلس واللجان. تُحفظ هذه المراحل في فهرس القرارات، ويُطلب أصل القرار ولوحاته لقراءة الحدود التنظيميّة التي أقرّها.",
+          "grade": "single",
+          "refs": [
+            "thawra-deir-planning-ministry-decision-2024"
+          ]
+        }
+      ],
+      "also": [],
+      "axis": "institutions",
+      "period": "recent",
+      "topic": "التخطيط البلديّ",
+      "focus": "مراحل تعديل المخطّط التنظيميّ",
+      "batch": 11,
+      "edition": 27,
+      "places": [
+        "deir"
+      ],
+      "question": "deir-master-plan-adoption-plans-2024"
+    },
+    {
+      "id": "deir-tab-joura-and-harabish-sewer-september-2026",
+      "title": "طبّ الجورة وهرابش في سجلّ تأهيل الصرف",
+      "summary": "ذكر خبر بدء الأشغال في أيلول 2026 مقطعَين خدمِيَّين في جزأين من حيَّي طبّ الجورة وهرابش.",
+      "scope": "ربط تسميتين معاصرتين بمقياس المشروع الخدميّ وموضع كلّ اسم في مصادر المدينة.",
+      "related": [
+        "deir-2015-sanitation-and-waste-neighbourhood-map",
+        "deir-joura-thawra-two-names-and-city-maps"
+      ],
+      "sections": [
+        {
+          "id": "announcement",
+          "title": "بدء العمل في حيَّين",
+          "text": "نقلت سانا في 7 أيلول 2026 بدء تأهيل أجزاء من شبكات الصرف في طبّ الجورة وهرابش. وذكرت إفادة الجهة المنفّذة أنّ العمل استند إلى كشف فنّي وإلى شكاوى تناولت انسداد الشبكات وتهالكها.",
+          "grade": "original",
+          "refs": [
+            "sana-deir-tab-joura-harabish-works-sep2026"
+          ]
+        },
+        {
+          "id": "scope",
+          "title": "المقطعان بحسب خبر المباشرة",
+          "text": "يذكر الخبر 300 متر في طبّ الجورة و200 متر في هرابش، أي 500 متر في العمليّة المعلنة. تُحفظ الأطوال بوصفها نطاقًا مستهدفًا من عمل واحد في موضعين، مع تاريخ التسليم الفعليّ عندما تتوافر له وثيقة.",
+          "grade": "original",
+          "refs": [
+            "sana-deir-tab-joura-harabish-works-sep2026"
+          ]
+        },
+        {
+          "id": "names",
+          "title": "طبّ الجورة اسم فرعيّ في خطاب الخدمة",
+          "text": "تستخدم خريطة 2017 تسميتَي الثورة والجورة معًا، وتظهر فيها تسمية تشرين مع هرابش. ويذكر خبر المخطّط سنة 2022 طبّ الجورة وطبّ هرابش ضمن التوسّع، ويعود خبر 2026 إلى اسم طبّ الجورة واسم هرابش عند تحديد مواضع الأشغال. وتبقى حدود الجزء المذكور في كلّ وثيقة مرتبطة بلوحاتها.",
+          "grade": "corroborated",
+          "refs": [
+            "ocha-deir-city-reference-atlas-2017",
+            "thawra-deir-planning-public-objections-2022",
+            "sana-deir-tab-joura-harabish-works-sep2026"
+          ]
+        }
+      ],
+      "also": [],
+      "axis": "recent",
+      "period": "recent",
+      "topic": "خدمات الحارات",
+      "focus": "أعمال الصرف في طبّ الجورة وهرابش",
+      "batch": 11,
+      "edition": 27,
+      "places": [
+        "joura",
+        "harabish",
+        "tab-al-joura-neighborhood"
+      ],
+      "question": "deir-tab-joura-boundary-on-record"
+    },
+    {
+      "id": "deir-maunsell-1915-printed-city-signs",
+      "title": "اسم الدير ورمز مكتب التلغراف في خريطة 1915",
+      "summary": "تتيح نسخة برنستون قراءة علامة الدير في الورقة الأصلية وربطها بمفتاح التلغراف والمراتب الإداريّة.",
+      "scope": "تحقيق في صورة ورقة مونسِل المفتوحة، بعد تعيينها في فهارس طوكيو وأثينا.",
+      "related": [
+        "deir-maunsell-sheet44-map-catalogues-1915",
+        "deir-ocha-2017-central-neighbourhood-codes"
+      ],
+      "sections": [
+        {
+          "id": "print",
+          "title": "قراءة اسم الدير من صورة الطبعة",
+          "text": "يحمل أصل الورقة عنوان دير الزور ورقم ٤٤، ويؤرّخ هامشها الرسم والطباعة بآذار 1915. يظهر اسم المدينة على الضفّة الشاميّة مجاورًا للكتلة المظلّلة، في صيغة تتيح التمييز بين عنوان اللوحة وموضع المسمّى داخلها.",
+          "grade": "corroborated",
+          "refs": [
+            "princeton-deir-maunsell-orig-sheet44-1915",
+            "tokyo-cinii-deir-maunsell-sheet44-1915"
+          ]
+        },
+        {
+          "id": "office",
+          "title": "علامة مكتب التلغراف",
+          "text": "يتكرّر الرمز T.O. تحت اسم الدير وفي مفتاح الرسم، الذي يفسّره بمكتب التلغراف. وتصف خطوط المفتاح درجات طرق متباينة، منها الطرق المعبّدة والطرق الصالحة للمركبات ذات العجلات. تُقرأ الرموز بقيمها الاصطلاحيّة وقت جمع الورقة.",
+          "grade": "original",
+          "refs": [
+            "princeton-deir-maunsell-orig-sheet44-1915"
+          ]
+        },
+        {
+          "id": "administration",
+          "title": "الاسم والمرتبة الإداريّة",
+          "text": "يستعمل مفتاح الورقة صورًا مختلفة لتسطير المراكز الإداريّة. ويطابق الخطّان أسفل اسم الدير صيغة مركز السنجق في الرسم الإرشاديّ. وتساعد قراءة الرمز بجانب مراجع الورقة على فصل وصف المركز في 1915 عن أزمنة الموادّ التي استند إليها المسّاح.",
+          "grade": "original",
+          "refs": [
+            "princeton-deir-maunsell-orig-sheet44-1915",
+            "bsa-deir-maunsell-sheet44-geographic-sources"
+          ]
+        }
+      ],
+      "also": [],
+      "axis": "geography",
+      "period": "ottoman",
+      "topic": "الخرائط التاريخيّة",
+      "focus": "علامات دير الزور في الورقة ٤٤",
+      "batch": 11,
+      "edition": 27,
+      "places": [
+        "deir",
+        "halabiya-zenobia"
+      ],
+      "question": "deir-maunsell-map-sheet44-legend"
+    },
+    {
+      "id": "deir-rashdiyah-riverfront-map-and-photo-1915-1920",
+      "title": "النواة على الفرات بين ورقة 1915 وصورة ضفّة الرشديّة",
+      "summary": "تُظهر الورقة كتلة الدير قبالة الجزر النهرية، وتتيح بطاقة صورة مؤرّخة بسنة 1920 تسمية الضفّة الرشديّة في منظر من الغرب.",
+      "scope": "مقابلة مقياس رسم إقليميّ وشاهد بصريّ محليّ على امتداد النواة نحو الرشديّة.",
+      "related": [
+        "rashdiyah-upper-and-lower",
+        "deir-rashdiyah-water-fetching-photographs",
+        "deir-maunsell-1915-printed-city-signs"
+      ],
+      "sections": [
+        {
+          "id": "shore",
+          "title": "واجهة الدير في الورقة الإقليميّة",
+          "text": "تظهر الخريطة المدينة على شاطئ الفرات بعلامة كتلة مبنيّة، وتُظهر أمامها جزرًا وامتداد بساتين مسمّاة في الرسم. وفي الجزء المقابل يظهر اسم الحسينيّة، فتُقرأ مواضع الضفّة والكتلة المدينيّة على مقياس الورقة الإقليميّة.",
+          "grade": "original",
+          "refs": [
+            "princeton-deir-maunsell-orig-sheet44-1915"
+          ]
+        },
+        {
+          "id": "view",
+          "title": "تعيين الغرب في صورة الرشديّة",
+          "text": "تؤرّخ بطاقة أرشيف مشاعات المياه منظرًا إلى الدير العتيق بسنة 1920، وتعرّف الضفة بالرشديّة واتجاه المشاهدة من الغرب. يتيح عنوانها توثيق اسم الضفّة عند قراءة منظر محليّ أقرب من المقياس الإقليميّ لورقة 1915.",
+          "grade": "original",
+          "refs": [
+            "wca-rashdiyah-old-deir-west-bank"
+          ]
+        },
+        {
+          "id": "limits",
+          "title": "من علامة النواة إلى وحدة الحيّ",
+          "text": "يحمل أطلس 2017 الرشديّة تحت الرمز N0418، وتذكر رواية الأحياء الرشديّة الفوقانيّة والتحتانيّة في سياقات أضيق. تَجمع المقابلة إشارات بصرية ونصّيّة عبر الزمن، ويحتاج إثبات خطّ الامتداد داخل الحيّ إلى رسم مدينيّ تفصيليّ من مرحلة أسبق.",
+          "grade": "unresolved",
+          "refs": [
+            "ocha-deir-city-reference-atlas-2017",
+            "khafaji-rashdiyah-accounts",
+            "princeton-deir-maunsell-orig-sheet44-1915"
+          ]
+        }
+      ],
+      "also": [],
+      "axis": "geography",
+      "period": "modern",
+      "topic": "تاريخ الواجهة النهريّة",
+      "focus": "ضفّة الرشديّة في الخريطة والصورة",
+      "batch": 11,
+      "edition": 27,
+      "places": [
+        "rashdiyah",
+        "rashdiyah-riverbank-place",
+        "old-deir",
+        "deir"
+      ],
+      "question": "deir-rashdiyah-urban-edge-before-park"
+    },
+    {
+      "id": "deir-dallah-hilween-employee-roundabout-names",
+      "title": "الدلّة والحلوين والموظّفون في أسماء دوّارات الدير",
+      "summary": "تعكس أسماء الدوّارات معالم مرئيّة ومحالّ تجاريّة ونقاط انتظار، وتستعملها نشرات الأشغال في تعيين مسارات الطرق.",
+      "scope": "قراءة أسماء دوّارات متفاوتة المنشأ على مسار الدخول والامتداد نحو القصور والموظّفين.",
+      "related": [
+        "deir-roundabout-street-axis-september-2026",
+        "qusoor-neighborhood-formation"
+      ],
+      "sections": [
+        {
+          "id": "dallah",
+          "title": "الدلّة علامة عند مدخل المدينة",
+          "text": "يربط الباحث صبحي الفرج الاسم بمجسّم دلّة القهوة، ويضع الدوّار على مسار الدخول من البانوراما جنوب المدينة. يظهر اسم الدلّة نفسه في إعلان مشروع طرق سنة 2026 بصفته طرفًا في مسار الأعمال، فيستمرّ استعمال العلامة في موادّ التوجيه المنشورة.",
+          "grade": "corroborated",
+          "refs": [
+            "snack-deir-roundabouts-civic-names-2020",
+            "sana-deir-southern-urban-streets-sep2026"
+          ]
+        },
+        {
+          "id": "sweets",
+          "title": "اسم محلّ عند منعطف القصور",
+          "text": "يروي الفرج أنّ لقب الحلوين جاء من تسمية بائعٍ محلّه، ويفهرس الخفاجي الاسم في حيّ القصور ويذكر معه اسمًا عرفيًّا آخر هو أبو يحيى. يسمح الربط بقراءة اللقب في كلّ مصدر كما استُعمل دون افتراض أنه اسم إداريّ.",
+          "grade": "corroborated",
+          "refs": [
+            "snack-deir-roundabouts-civic-names-2020",
+            "khafaji-deir-local-lane-names-may2020"
+          ]
+        },
+        {
+          "id": "commute",
+          "title": "دوّار الموظّفين وأماكن الانتظار",
+          "text": "يعزو الفرج الاسم إلى اجتماع موظّفين عند الموضع لانتظار وسائط النقل. ويسرد ملحق حرمون نشأة حيّ الموظّفين ضمن توزيع المقاسم في الستينيّات، فيتيح تمييز اسم دوّار وظيفيّ في حركة يوميّة من اسم حيّ له سياقه السكنيّ.",
+          "grade": "corroborated",
+          "refs": [
+            "snack-deir-roundabouts-civic-names-2020",
+            "harmoon-deir-central-west"
+          ]
+        }
+      ],
+      "also": [],
+      "axis": "geography",
+      "period": "modern",
+      "topic": "أسماء الشوارع والدوّارات",
+      "focus": "الدلّة والحلوين ودوّار الموظّفين",
+      "batch": 11,
+      "edition": 27,
+      "places": [
+        "qusoor",
+        "employees-neighborhood",
+        "dallah-roundabout",
+        "hilween-roundabout"
+      ]
+    },
+    {
+      "id": "deir-mukhtars-and-neighbourhood-service-coordination-2026",
+      "title": "المخاتير ولجان الأحياء في سجلّ الخدمات البلديّة",
+      "summary": "يبيّن اجتماع في كانون الأوّل 2026 مسار نقل المطالب من الأحياء إلى مجلس المدينة والجهات المنفّذة.",
+      "scope": "توثيق دور ممثّلي الأحياء في صياغة مطالب الخدمات ومتابعتها.",
+      "related": [
+        "deir-master-plan-public-stages-2019-2024",
+        "deir-qusoor-paving-after-rain-december-2026",
+        "deir-mazar-alley-water-and-paving-2009-2010"
+      ],
+      "sections": [
+        {
+          "id": "meeting",
+          "title": "اجتماع ممثّلي الحارات مع المجلس",
+          "text": "أرّخت الفرات اجتماع مجلس المدينة في 13 كانون الأوّل 2026، وذكرت فيه مخاتير المدينة ولجان الأحياء ومدير المنطقة. وعيّن الخبر مناقشة الاقتراحات الواردة من ممثّلي الأحياء موضوعًا للاجتماع مع الجهات المعنيّة.",
+          "grade": "original",
+          "refs": [
+            "furat-deir-neighbourhood-committees-dec2026"
+          ]
+        },
+        {
+          "id": "forms",
+          "title": "أثر قناة الطلب في نوع السجلّ",
+          "text": "يعرض تقرير القصور في الشهر نفسه شكوى موضعيّة منشورة عن رصف شارع. ويقدّم اجتماع المجلس مثالًا على طرح مطالب أحياء عدّة في إطار مشترك. وتكشف المقابلة مكانين يمكن أن يظهر فيهما طلب واحد، هما متابعة الخبر ومحضر الاجتماع عند إتاحته.",
+          "grade": "corroborated",
+          "refs": [
+            "furat-deir-neighbourhood-committees-dec2026",
+            "furat-deir-qusoor-paving-dec2026"
+          ]
+        },
+        {
+          "id": "tracking",
+          "title": "تعيين القرار والجهة وموعد الاستجابة",
+          "text": "يفيد خبر الاجتماع في تثبيت تمثيل الأحياء وإحالة الطلبات إلى الجهات المختصّة. ويحتاج تتبّع استجابة المجلس إلى محاضر أو سجلات تنشر مواقع الطلبات وما تقرّر لكلّ حيّ ومواعيد المتابعة.",
+          "grade": "unresolved",
+          "refs": [
+            "furat-deir-neighbourhood-committees-dec2026"
+          ]
+        }
+      ],
+      "also": [],
+      "axis": "institutions",
+      "period": "recent",
+      "topic": "المدينة والمجلس المحلّي",
+      "focus": "ممثّلو الأحياء وطلبات الخدمات",
+      "batch": 11,
+      "edition": 27,
+      "places": [
+        "deir",
+        "qusoor"
+      ],
+      "question": "deir-neighbourhood-committees-service-minutes"
     }
   ],
   "releases": [
@@ -40226,6 +42171,11 @@
       "edition": 26,
       "count": 25,
       "notes": "خمس وعشرون دراسة تفتتح دفعة «الحارات وبدايات الاتّساع»، وتقرأ الأحياء من خلال رموز الخرائط وسجلّات الأسواق والخدمات. يتتبّع الإصدار تسميات الجورة والثورة والحسينيّة والجفرة، ويفهرس خرائط إقليميّة وسجلّات انتداب مع توثيق شوارع الدير ومعالمه العامّة."
+    },
+    {
+      "edition": 27,
+      "count": 25,
+      "notes": "خمس وعشرون دراسة تُتمّ دفعة «الحارات وبدايات الاتّساع». عُوينت ورقة دير الزور المطبوعة عام ١٩١٥ وقوبلت بصورة لضفّة الرشديّة، واستُكمل فهرس أسواق الجبيلة وتسميات الحارات والدوّارات. تُقرأ كذلك مراحل تعديل المخطّط ومشروعات الشوارع في تواريخها المنشورة."
     }
   ]
 }

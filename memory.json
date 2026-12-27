@@ -532,6 +532,28 @@
       "article": "deir-port-said-road-rehabilitation-2026",
       "place": "port-said-street",
       "period": "recent"
+    },
+    {
+      "id": "deir-sheet44-princeton-open-map-memory",
+      "title": "ورقة دير الزور ٤٤ في مجموعة برنستون",
+      "date": "آذار 1915",
+      "source": "princeton-deir-maunsell-orig-sheet44-1915",
+      "kind": "خريطة",
+      "note": "تتيح حاشيتها قراءة رمز مكتب التلغراف وعلامات المراتب الإداريّة.",
+      "article": "deir-maunsell-1915-printed-city-signs",
+      "place": "deir",
+      "period": "ottoman"
+    },
+    {
+      "id": "deir-streets-connectivity-urban-series-memory",
+      "title": "رسم ترابط شبكة شوارع دير الزور",
+      "date": "من 1975 إلى 2020",
+      "source": "sprawlmap-deir-street-connectivity-series",
+      "kind": "رسم بيانيّ",
+      "note": "تبيّن الرسوم الفرق بين اتصال الطرق المضافة والشبكة في مجموعها.",
+      "article": "deir-street-network-connectivity-1975-2020",
+      "place": "deir",
+      "period": "recent"
     }
   ],
   "testimonies": [
@@ -844,6 +866,30 @@
       "summary": "تربط الإفادات بين موضع الزقاق ونوع الطلب والجهة المسؤولة عن الخدمة.",
       "article": "deir-mazar-alley-water-and-paving-2009-2010",
       "place": "mazar-alley",
+      "period": "modern"
+    },
+    {
+      "id": "deir-kokh-cafe-and-market-name-memory",
+      "title": "اسم الكوخ في ذاكرة الجبيلة",
+      "published": "2026",
+      "recalled": "قبل 2011 وما بعده",
+      "source": "syria-tv-deir-kokh-cafe-and-market",
+      "access": "يُقرأ النصّ عند الجهة الناشرة.",
+      "summary": "يربط التقرير الاسم أولًا بمقهى في الجبيلة، ثمّ باستعمال السكان والباعة لاسم المنطقة.",
+      "article": "deir-kokh-cafe-to-jbeila-place-name",
+      "place": "deir-kokh-market",
+      "period": "recent"
+    },
+    {
+      "id": "deir-dallah-hilween-names-interview-memory",
+      "title": "ذاكرة تسمية دوّارَي الدلّة والحلوين",
+      "published": "12 كانون الثاني 2021",
+      "recalled": "فترة تداول الأسماء قبل المقابلة",
+      "source": "snack-deir-roundabouts-civic-names-2020",
+      "access": "يُقرأ النصّ عند الجهة الناشرة.",
+      "summary": "يعزو صبحي الفرج اسمًا إلى مجسّم الدلّة والآخر إلى محلّ عرفه السكان.",
+      "article": "deir-dallah-hilween-employee-roundabout-names",
+      "place": "dallah-roundabout",
       "period": "modern"
     }
   ],
@@ -1207,6 +1253,42 @@
         }
       ],
       "conclusion": "يتداخل اسم الشارع في ذاكرة مستخدميه مع الأسماء التي تَرِد في العمل البلديّ."
+    },
+    {
+      "id": "deir-maunsell-rashdiyah-two-views-memory",
+      "title": "خريطة وصورة لواجهة الدير على الفرات",
+      "type": "خريطة وصورة",
+      "items": [
+        {
+          "source": "princeton-deir-maunsell-orig-sheet44-1915",
+          "article": "deir-rashdiyah-riverfront-map-and-photo-1915-1920",
+          "detail": "تظهر كتلة الدير ومعالم النهر عند مقياس إقليميّ."
+        },
+        {
+          "source": "wca-rashdiyah-old-deir-west-bank",
+          "article": "deir-rashdiyah-riverfront-map-and-photo-1915-1920",
+          "detail": "تعرّف بطاقة الصورة ضفّة الرشديّة وجهة النظر من الغرب."
+        }
+      ],
+      "conclusion": "تربط المقابلة المشهد المحليّ بالاتّجاه العامّ للواجهة النهريّة."
+    },
+    {
+      "id": "deir-kokh-opening-and-followup-memory",
+      "title": "سوق الكوخ في رصد الافتتاح والأرصفة",
+      "type": "خبران معاصران",
+      "items": [
+        {
+          "source": "sana-deir-al-kokh-market-opening-apr2026",
+          "article": "deir-kokh-market-opening-and-street-trading-2026",
+          "detail": "خبر يصف تجهيز السوق وقوائم الباعة."
+        },
+        {
+          "source": "furat-deir-kokh-surroundings-nov2026",
+          "article": "deir-kokh-market-opening-and-street-trading-2026",
+          "detail": "متابعة لإشغال بعض الشوارع المحيطة بعد الافتتاح."
+        }
+      ],
+      "conclusion": "يقتضي رصد نتيجة التنظيم فحص السوق والأرصفة المحيطة به في الوقت نفسه."
     }
   ]
 }

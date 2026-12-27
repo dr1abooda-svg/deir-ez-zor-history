@@ -1514,5 +1514,110 @@
     },
     "synthesis": "يفتح المدخل الخامس البحث في سجلات الكنيسة وتواريخ استخدام المبنى.",
     "followup": "deir-armenian-catholic-church-map-entry"
+  },
+  {
+    "id": "deir-maunsell-catalogue-original-comparison",
+    "title": "المفتاح والإحالة الفهرسيّة لورقة ١٩١٥",
+    "question": "كيف يفسّر المفتاح الكتابة عند اسم المدينة؟",
+    "left": {
+      "source": "tokyo-cinii-deir-maunsell-sheet44-1915",
+      "finding": "يعيّن العنوان ورقم الورقة وتاريخ طباعتها."
+    },
+    "right": {
+      "source": "princeton-deir-maunsell-orig-sheet44-1915",
+      "finding": "يفسّر الرمز T.O. وتسطير الاسم ويبيّن موضعهما على النسخة."
+    },
+    "synthesis": "يتّفق التعريف الفهرسيّ مع عنوان النسخة، ويُرجع تفسير الاسم والرمز إلى المفتاح الأصليّ.",
+    "followup": "deir-maunsell-map-sheet44-legend"
+  },
+  {
+    "id": "deir-rashdiyah-image-and-1915-outline",
+    "title": "خريطة وصورة لضفّة الدير العتيق",
+    "question": "كيف تُذكر الرشديّة عند اختلاف مقياس الشاهد؟",
+    "left": {
+      "source": "princeton-deir-maunsell-orig-sheet44-1915",
+      "finding": "كتلة الدير مرسومة على ضفّة الفرات في خريطة إقليميّة."
+    },
+    "right": {
+      "source": "wca-rashdiyah-old-deir-west-bank",
+      "finding": "تعرف البطاقة الضفّة بالرشديّة وتذكر منظر الدير العتيق من الغرب."
+    },
+    "synthesis": "يتّسع سياق الخريطة للإقليم، وتعطي بطاقة الصورة اسم الضفّة واتّجاه المشاهدة.",
+    "followup": "deir-rashdiyah-urban-edge-before-park"
+  },
+  {
+    "id": "deir-master-plan-draft-and-ministry-decision",
+    "title": "إعداد مخطّط دير الزور وإصدار تعديله",
+    "question": "ما صفة العمل في الخبرين؟",
+    "left": {
+      "source": "alwatan-deir-planning-first-two-stages-2019",
+      "finding": "اكتمال مرحلتين من الدراسة والرقمنة في مرحلة تالية."
+    },
+    "right": {
+      "source": "thawra-deir-planning-ministry-decision-2024",
+      "finding": "يذكر تاريخ صدور قرار الوزارة ويصف إجراءات الموافقة."
+    },
+    "synthesis": "يُستدلّ بالتاريخَين لتعيين ملفّ إعداد الرسم وقرار اعتماده.",
+    "followup": "deir-master-plan-adoption-plans-2024"
+  },
+  {
+    "id": "deir-kokh-opening-and-sidewalks-evidence",
+    "title": "سوق الكوخ بين تجهيز المكان واستعمال محيطه",
+    "question": "ما الذي سجّلته المتابعة بعد الافتتاح؟",
+    "left": {
+      "source": "sana-deir-al-kokh-market-opening-apr2026",
+      "finding": "تجهيز السوق وقوائم نقل الباعة."
+    },
+    "right": {
+      "source": "furat-deir-kokh-surroundings-nov2026",
+      "finding": "شكاوى من عودة البيع إلى الشوارع المحيطة."
+    },
+    "synthesis": "يحتاج فهم إشغال السوق والأرصفة إلى قوائم متتابعة تربط كلّ موضع بتاريخ رصده.",
+    "followup": "deir-kokh-market-allocation-and-sidewalk-use"
+  },
+  {
+    "id": "deir-main-street-start-and-lateral-services",
+    "title": "بدء الأعمال في الشارع العامّ وتفرّعاته",
+    "question": "كيف يتّسع وصف نطاق الأعمال بين خبرَي نيسان؟",
+    "left": {
+      "source": "sana-deir-main-street-apr16-2026",
+      "finding": "يعيّن بداية المقطع ونهايته عند ساحة الحرّيّة."
+    },
+    "right": {
+      "source": "sana-deir-main-street-apr27-2026",
+      "finding": "يذكر الشوارع المقاطعة والامتداد المخطّط نحو الصناعة."
+    },
+    "synthesis": "تسمح إحالتا الخبرين بالبحث عن تسليم مرحلة الشارع الرئيسي والمرحلة الفرعيّة كلًّا بتاريخها.",
+    "followup": "deir-main-street-april-project-delivery"
+  },
+  {
+    "id": "deir-nasr-garden-public-location-comparison",
+    "title": "حديقة النصر في خبرَي الجامعة والسياحة",
+    "question": "ما المكان الذي يعيّنه كلّ خبر؟",
+    "left": {
+      "source": "sana-deir-university-nasr-garden-dec2026",
+      "finding": "يدلّ النصّ على حرم كلّيّة الزراعة."
+    },
+    "right": {
+      "source": "furat-deir-public-nasr-garden-reopened-dec2026",
+      "finding": "يذكر مرفقًا عامًّا أعيد تأهيله وهو يحمل الاسم نفسه."
+    },
+    "synthesis": "يُطلب عنوان المكان في خبر السياحة لضبط العلاقة بين الموضعَين.",
+    "followup": "deir-garden-nasr-public-location"
+  },
+  {
+    "id": "deir-jbeila-road-and-market-reuse",
+    "title": "مشروع رصف الجبيلة وعودة المحالّ",
+    "question": "ما حدود شارع السوق في كلّ مصدر؟",
+    "left": {
+      "source": "worklink-deir-jbeila-paving-corridor",
+      "finding": "يحفظ عنوان الإعلان طرفَي المقطع بين دوّارين."
+    },
+    "right": {
+      "source": "furat-deir-jbeila-commercial-recovery-nov2026",
+      "finding": "يصف نشاط السوق وعودة مرافق تخدم الشارع."
+    },
+    "synthesis": "تفيد المقابلة في طلب محضر الاستلام وجرد المحالّ عند محور العودة.",
+    "followup": "deir-jbeila-market-road-paving-and-occupation"
   }
 ]

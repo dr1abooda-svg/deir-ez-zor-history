@@ -3721,5 +3721,327 @@
     "topic": "خدمات الأحياء",
     "period": "recent",
     "axis": "recent"
+  },
+  {
+    "id": "deir-maunsell-print-march1915-event",
+    "title": "طباعة ورقة دير الزور ٤٤",
+    "date": "آذار 1915",
+    "iso": "1915-03",
+    "sort": 1915.1666666666667,
+    "precision": "month",
+    "source": "princeton-deir-maunsell-orig-sheet44-1915",
+    "article": "deir-maunsell-1915-printed-city-signs",
+    "places": [
+      "deir",
+      "halabiya-zenobia"
+    ],
+    "where": "دير الزور ووادي الفرات",
+    "description": "تذكر حاشية الورقة زمن الطباعة، وتعرض صورتها مفتاحًا للتلغراف ومراتب المراكز الإداريّة.",
+    "topic": "سجلّ الخرائط",
+    "period": "ottoman",
+    "axis": "geography"
+  },
+  {
+    "id": "deir-rashdiyah-west-bank-photo-1920-record",
+    "title": "التاريخ المنسوب إلى منظر الرشديّة في بطاقة الصورة",
+    "date": "1920، بحسب البطاقة",
+    "iso": "1920",
+    "sort": 1920,
+    "precision": "approx",
+    "source": "wca-rashdiyah-old-deir-west-bank",
+    "article": "deir-rashdiyah-riverfront-map-and-photo-1915-1920",
+    "places": [
+      "rashdiyah",
+      "old-deir",
+      "rashdiyah-riverbank-place"
+    ],
+    "where": "ضفّة الرشديّة",
+    "description": "تصف البطاقة المنظر من الغرب وتربطه بالفرات والدير العتيق.",
+    "topic": "ذاكرة العمران",
+    "period": "modern",
+    "axis": "heritage"
+  },
+  {
+    "id": "deir-shahabat-water-report-sept2010-event",
+    "title": "إفادة منشورة عن تزويد الشهابات بالمياه",
+    "date": "أيلول 2010",
+    "iso": "2010-09",
+    "sort": 2010.6666666666667,
+    "precision": "month",
+    "source": "kassioun-mazar-alley-2009-2010",
+    "article": "deir-shahabat-husainia-water-petition-2010",
+    "places": [
+      "shahabat-husainia"
+    ],
+    "where": "ضاحية الحسينيّة",
+    "description": "يذكر التحقيق اعتماد السكان ومدرستهم على شراء الماء بالصهاريج.",
+    "topic": "خدمات الأطراف",
+    "period": "modern",
+    "axis": "modern"
+  },
+  {
+    "id": "deir-jbeila-markets-cleanup-start-june2018-event",
+    "title": "مباشرة التنظيف في سوقَي الهال والجزّارين",
+    "date": "2 حزيران 2018",
+    "iso": "2018-06-02",
+    "sort": 2018.4164383561645,
+    "precision": "day",
+    "source": "alkhabar-deir-wholesale-and-butchers-markets-jun2018",
+    "article": "deir-jbeila-wholesale-and-butchers-markets-2018",
+    "places": [
+      "jbeila",
+      "deir-hal-market",
+      "deir-butchers-market"
+    ],
+    "where": "حيّ الجبيلة",
+    "description": "تاريخ المباشرة من إفادة نشرت بعد خمسة أيام وذكرت خطة تجهيز المحالّ.",
+    "topic": "أسواق الجبيلة",
+    "period": "recent",
+    "axis": "economy"
+  },
+  {
+    "id": "deir-master-plan-first-two-september2019-event",
+    "title": "نشر خبر انتهاء المرحلتين الأوليين للمخطّط",
+    "date": "14 أيلول 2019",
+    "iso": "2019-09-14",
+    "sort": 2019.7013698630137,
+    "precision": "day",
+    "source": "alwatan-deir-planning-first-two-stages-2019",
+    "article": "deir-master-plan-public-stages-2019-2024",
+    "places": [
+      "deir"
+    ],
+    "where": "مجلس مدينة دير الزور",
+    "description": "يذكر الخبر دراسة مشكلات أحياء المدينة ويقدّم الرقمنة مرحلةً تاليةً.",
+    "topic": "التخطيط البلديّ",
+    "period": "recent",
+    "axis": "institutions"
+  },
+  {
+    "id": "deir-roundabouts-names-interview-jan2021-event",
+    "title": "نشر مقابلة عن أسماء دوّارات المدينة",
+    "date": "12 كانون الثاني 2021",
+    "iso": "2021-01-12",
+    "sort": 2021.0301369863014,
+    "precision": "day",
+    "source": "snack-deir-roundabouts-civic-names-2020",
+    "article": "deir-dallah-hilween-employee-roundabout-names",
+    "places": [
+      "qusoor",
+      "dallah-roundabout",
+      "hilween-roundabout"
+    ],
+    "where": "جنوب دير الزور والقصور",
+    "description": "تروي المقابلة أصولًا محليّة للأسماء ومواقعها على مسار التنقّل.",
+    "topic": "أسماء الشوارع",
+    "period": "recent",
+    "axis": "heritage"
+  },
+  {
+    "id": "deir-master-plan-ministry-decision-aug2024-event",
+    "title": "تاريخ قرار تعديل المخطّط التنظيميّ العام بحسب الخبر",
+    "date": "26 آب 2024",
+    "iso": "2024-08-26",
+    "sort": 2024.6502732240438,
+    "precision": "day",
+    "source": "thawra-deir-planning-ministry-decision-2024",
+    "article": "deir-master-plan-public-stages-2019-2024",
+    "places": [
+      "deir"
+    ],
+    "where": "دير الزور",
+    "description": "تنسب الثورة إلى الوزارة قرار التعديل في هذا التاريخ، وتعرض مسار الموافقات.",
+    "topic": "التخطيط البلديّ",
+    "period": "recent",
+    "axis": "institutions"
+  },
+  {
+    "id": "deir-corniche-retail-july2025-event",
+    "title": "نشر متابعة عن عودة الاستراحات إلى الكورنيش",
+    "date": "20 تمّوز 2025",
+    "iso": "2025-07-20",
+    "sort": 2025.5479452054794,
+    "precision": "day",
+    "source": "deir24-corniche-cafes-jul2025",
+    "article": "deir-corniche-recreation-and-maintenance-2025-2026",
+    "places": [
+      "deir-corniche",
+      "suspension-bridge"
+    ],
+    "where": "كورنيش دير الزور",
+    "description": "يربط الخبر عودة الاستراحات والمقاهي بمحور الكورنيش وقرب الجسر.",
+    "topic": "الواجهة النهريّة",
+    "period": "recent",
+    "axis": "economy"
+  },
+  {
+    "id": "deir-kokh-market-opening-april2026-event",
+    "title": "إعلان تجهيز سوق الكوخ ونقل باعة إليه",
+    "date": "10 نيسان 2026",
+    "iso": "2026-04-10",
+    "sort": 2026.2712328767122,
+    "precision": "day",
+    "source": "sana-deir-al-kokh-market-opening-apr2026",
+    "article": "deir-kokh-market-opening-and-street-trading-2026",
+    "places": [
+      "jbeila",
+      "deir-kokh-market"
+    ],
+    "where": "سوق الكوخ",
+    "description": "يذكر الخبر قوائم الباعة وتجهيز أرضيّة وسقف وإنارة للسوق.",
+    "topic": "الأسواق",
+    "period": "recent",
+    "axis": "economy"
+  },
+  {
+    "id": "deir-main-street-start-april2026-event",
+    "title": "بدء الأعمال في مقطع الشارع العامّ",
+    "date": "16 نيسان 2026",
+    "iso": "2026-04-16",
+    "sort": 2026.2876712328766,
+    "precision": "day",
+    "source": "sana-deir-main-street-apr16-2026",
+    "article": "deir-main-street-saba-baharat-hurriya-april2026",
+    "places": [
+      "deir-main-street",
+      "saba-baharat-roundabout"
+    ],
+    "where": "من السبع بحرات إلى ساحة الحرّيّة",
+    "description": "عيّن الخبر طرفي المقطع الأوّل وأعمال الخدمة المقرّرة له.",
+    "topic": "أعمال الطرق",
+    "period": "recent",
+    "axis": "recent"
+  },
+  {
+    "id": "deir-main-street-network-launch-april2026-event",
+    "title": "متابعة توسيع نطاق تأهيل شبكات الشارع العامّ",
+    "date": "27 نيسان 2026",
+    "iso": "2026-04-27",
+    "sort": 2026.317808219178,
+    "precision": "day",
+    "source": "sana-deir-main-street-apr27-2026",
+    "article": "deir-main-street-saba-baharat-hurriya-april2026",
+    "places": [
+      "deir-main-street"
+    ],
+    "where": "الشارع العامّ والحارات المقاطعة",
+    "description": "تذكر النشرة أعمال شبكات مرتبطة بمسار الشارع وامتدادها نحو الصناعة.",
+    "topic": "أعمال الطرق",
+    "period": "recent",
+    "axis": "recent"
+  },
+  {
+    "id": "deir-roundabout-road-project-sep2026-event",
+    "title": "إطلاق مشروع شوارع بمحور الدوّارات",
+    "date": "5 أيلول 2026",
+    "iso": "2026-09-05",
+    "sort": 2026.676712328767,
+    "precision": "day",
+    "source": "sana-deir-southern-urban-streets-sep2026",
+    "article": "deir-roundabout-street-axis-september-2026",
+    "places": [
+      "joura",
+      "saba-baharat-roundabout",
+      "dallah-roundabout"
+    ],
+    "where": "محور الجورة والدلّة",
+    "description": "عدّد البيان نقاط تسلسل الأشغال ومبدأ الانتقال إلى أحياء أخرى بحسب الأولويّات.",
+    "topic": "أعمال الطرق",
+    "period": "recent",
+    "axis": "geography"
+  },
+  {
+    "id": "deir-tab-joura-harabish-sep2026-sewer-event",
+    "title": "بدء تأهيل جزء من الصرف في طبّ الجورة وهرابش",
+    "date": "7 أيلول 2026",
+    "iso": "2026-09-07",
+    "sort": 2026.682191780822,
+    "precision": "day",
+    "source": "sana-deir-tab-joura-harabish-works-sep2026",
+    "article": "deir-tab-joura-and-harabish-sewer-september-2026",
+    "places": [
+      "tab-al-joura-neighborhood",
+      "harabish"
+    ],
+    "where": "طبّ الجورة وهرابش",
+    "description": "يحدّد خبر البدء المقطعَين منفصلَين في خبر خَدميّ واحد.",
+    "topic": "خدمات الأحياء",
+    "period": "recent",
+    "axis": "recent"
+  },
+  {
+    "id": "deir-jbeila-trade-returns-nov2026-event",
+    "title": "متابعة عودة الحركة التجاريّة في سوق الجبيلة",
+    "date": "18 تشرين الثاني 2026",
+    "iso": "2026-11-18",
+    "sort": 2026.8794520547945,
+    "precision": "day",
+    "source": "furat-deir-jbeila-commercial-recovery-nov2026",
+    "article": "deir-jbeila-market-road-revival-nov2026",
+    "places": [
+      "jbeila",
+      "deir-kokh-market",
+      "deir-hal-market"
+    ],
+    "where": "حيّ الجبيلة",
+    "description": "يصف التقرير نشاط المحالّ وعودة أعمال سوقَي الكوخ والهال.",
+    "topic": "أسواق الجبيلة",
+    "period": "recent",
+    "axis": "economy"
+  },
+  {
+    "id": "deir-university-nasr-garden-dec5-2026-event",
+    "title": "افتتاح حديقة النصر في حرم كلّيّة الزراعة",
+    "date": "5 كانون الأوّل 2026",
+    "iso": "2026-12-05",
+    "sort": 2026.9260273972602,
+    "precision": "day",
+    "source": "sana-deir-university-nasr-garden-dec2026",
+    "article": "deir-nasr-garden-civic-and-university-dec2026",
+    "places": [
+      "furat-university-seat-place",
+      "deir"
+    ],
+    "where": "كلّيّة الزراعة، جامعة الفرات",
+    "description": "يثبّت الخبر موضع الحرم ويذكر اشتراك الطلاب في التشجير.",
+    "topic": "الحدائق",
+    "period": "recent",
+    "axis": "institutions"
+  },
+  {
+    "id": "deir-tourism-nasr-garden-dec8-2026-event",
+    "title": "إعادة إتاحة حديقة النصر في خبر مديريّة السياحة",
+    "date": "8 كانون الأوّل 2026",
+    "iso": "2026-12-08",
+    "sort": 2026.9342465753425,
+    "precision": "day",
+    "source": "furat-deir-public-nasr-garden-reopened-dec2026",
+    "article": "deir-nasr-garden-civic-and-university-dec2026",
+    "places": [
+      "deir"
+    ],
+    "where": "مدينة دير الزور",
+    "description": "يؤرّخ الخبر افتتاح مرفق عامّ بعد التأهيل بالتنسيق مع مجلس المدينة وشركاء محليين.",
+    "topic": "الحدائق",
+    "period": "recent",
+    "axis": "institutions"
+  },
+  {
+    "id": "deir-neighbourhood-committees-dec2026-event",
+    "title": "اجتماع المجلس مع المخاتير ولجان الأحياء",
+    "date": "13 كانون الأوّل 2026",
+    "iso": "2026-12-13",
+    "sort": 2026.9479452054795,
+    "precision": "day",
+    "source": "furat-deir-neighbourhood-committees-dec2026",
+    "article": "deir-mukhtars-and-neighbourhood-service-coordination-2026",
+    "places": [
+      "deir"
+    ],
+    "where": "مجلس مدينة دير الزور",
+    "description": "تبحث الإفادة المنشورة الطلبات الخدميّة واتّصال ممثلي الأحياء بالجهات المعنيّة.",
+    "topic": "مجالس الأحياء",
+    "period": "recent",
+    "axis": "institutions"
   }
 ]

@@ -2160,5 +2160,40 @@
     "links": [],
     "period": "ottoman",
     "type": "شخص"
+  },
+  {
+    "id": "fred-richard-maunsell-deir-cartographer",
+    "name": "فردريك ريتشارد مونسِل",
+    "aliases": [
+      "F. R. Maunsell",
+      "مونسيل"
+    ],
+    "summary": "أعدّ الورقة الإقليميّة باسم دير الزور التي طُبعت في آذار 1915.",
+    "relation": "يحمل هامش الورقة نسبة الإعداد إليه ويسمّي الموادّ التي استُعملت في جمعها.",
+    "refs": [
+      "princeton-deir-maunsell-orig-sheet44-1915",
+      "bsa-deir-maunsell-sheet44-geographic-sources"
+    ],
+    "places": [
+      "deir",
+      "halabiya-zenobia"
+    ],
+    "articles": [
+      "deir-maunsell-1915-printed-city-signs",
+      "deir-maunsell-sheet44-map-catalogues-1915"
+    ],
+    "events": [
+      "deir-maunsell-print-march1915-event"
+    ],
+    "roles": [
+      {
+        "label": "إعداد خريطة",
+        "detail": "وقّع بيان الإعداد باسم F. R. Maunsell في حاشية الورقة رقم ٤٤.",
+        "source": "princeton-deir-maunsell-orig-sheet44-1915"
+      }
+    ],
+    "links": [],
+    "period": "ottoman",
+    "type": "شخص"
   }
 ]

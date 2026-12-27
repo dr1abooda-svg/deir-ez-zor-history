@@ -487,7 +487,21 @@
       "deir-2015-water-supply-neighbourhood-chart",
       "deir-2015-sanitation-and-waste-neighbourhood-map",
       "deir-old-airport-workers-baladi-ahla-june2025",
-      "deir-port-said-road-rehabilitation-2026"
+      "deir-port-said-road-rehabilitation-2026",
+      "deir-al-baraka-rural-trade-and-tulaytila",
+      "deir-old-plaster-production-site-names",
+      "deir-abu-abed-livestock-trade-and-manakha",
+      "deir-street-network-connectivity-1975-2020",
+      "deir-shahabat-husainia-water-petition-2010",
+      "deir-main-street-saba-baharat-hurriya-april2026",
+      "deir-roundabout-street-axis-september-2026",
+      "deir-qusoor-paving-after-rain-december-2026",
+      "deir-nasr-garden-civic-and-university-dec2026",
+      "deir-corniche-recreation-and-maintenance-2025-2026",
+      "deir-master-plan-public-stages-2019-2024",
+      "deir-maunsell-1915-printed-city-signs",
+      "deir-rashdiyah-riverfront-map-and-photo-1915-1920",
+      "deir-mukhtars-and-neighbourhood-service-coordination-2026"
     ],
     "questions": [
       "identify-crossings",
@@ -724,7 +738,11 @@
       "deir-i37e-printing-relationship",
       "deir-nantes-1593h9-map-image",
       "deir-nantes-annual-reports-civil-streets",
-      "deir-1850-urban-plan-citation"
+      "deir-1850-urban-plan-citation",
+      "deir-master-plan-adoption-plans-2024",
+      "deir-street-network-growth-intersections-by-neighbourhood",
+      "deir-garden-nasr-public-location",
+      "deir-neighbourhood-committees-service-minutes"
     ],
     "area": "city",
     "lat": 35.33117867,
@@ -780,7 +798,9 @@
       "deir-bell-qadi-debt-hearing-march1909",
       "deir-1850-plan-claim-and-aloe-1873",
       "deir-ocha-2017-central-neighbourhood-codes",
-      "deir-2021-photogrammetry-three-public-landmarks"
+      "deir-2021-photogrammetry-three-public-landmarks",
+      "deir-hassan-taha-arch-outside-old-core",
+      "deir-rashdiyah-riverfront-map-and-photo-1915-1920"
     ],
     "questions": [
       "old-city-boundaries",
@@ -867,7 +887,8 @@
       "deir-bridge-materials-jerablus-rail-and-river-1931",
       "deir-euphrates-two-channels-bridges-finne-1951",
       "deir-bridge-airmail-1940-design-and-registered-cover",
-      "deir-robini-boat-bridge-photo-1922"
+      "deir-robini-boat-bridge-photo-1922",
+      "deir-corniche-recreation-and-maintenance-2025-2026"
     ],
     "questions": [
       "identify-crossings",
@@ -1105,7 +1126,8 @@
       "halabiya-textiles",
       "halabiya-fieldwork",
       "deir-halabiya-zalabiya-bell-photo-sequence",
-      "deir-maunsell-sheet44-map-catalogues-1915"
+      "deir-maunsell-sheet44-map-catalogues-1915",
+      "deir-maunsell-1915-printed-city-signs"
     ],
     "questions": [
       "halabiya-fabrics-catalogue",
@@ -1461,7 +1483,9 @@
       "deir-huweiqa-hamidiyya-home-and-shop-returns-dec2026",
       "deir-tally-of-church-buildings-two-surveys",
       "deir-2015-water-supply-neighbourhood-chart",
-      "deir-2015-sanitation-and-waste-neighbourhood-map"
+      "deir-2015-sanitation-and-waste-neighbourhood-map",
+      "deir-rashdiyah-bank-promenade-old-lane",
+      "deir-rashdiyah-riverfront-map-and-photo-1915-1920"
     ],
     "questions": [
       "old-deir-landing-coordinate",
@@ -1475,7 +1499,8 @@
       "amsha-dadouni-dwelling-and-witness",
       "deir-musil-serai-and-mahalls-map-key",
       "deir-huweiqa-hamidiyya-reoccupation-service-ledger",
-      "deir-armenian-catholic-church-map-entry"
+      "deir-armenian-catholic-church-map-entry",
+      "deir-rashdiyah-urban-edge-before-park"
     ],
     "area": "city",
     "lat": 35.33728,
@@ -1507,12 +1532,20 @@
       "deir-return-busayrah-qusoor-november-2017",
       "deir-collective-shelter-child-support-may2018",
       "deir-qusoor-joura-other-district-rent-offers-may2021",
-      "deir-2015-water-supply-neighbourhood-chart"
+      "deir-2015-water-supply-neighbourhood-chart",
+      "deir-al-baraka-rural-trade-and-tulaytila",
+      "deir-old-plaster-production-site-names",
+      "deir-harsh-to-villas-and-services-west",
+      "deir-qusoor-paving-after-rain-december-2026",
+      "deir-dallah-hilween-employee-roundabout-names",
+      "deir-mukhtars-and-neighbourhood-service-coordination-2026"
     ],
     "questions": [
       "qusoor-first-zoning",
       "old-deir-housing-allocation",
-      "deir-2018-return-rolls-qusoor-joura"
+      "deir-2018-return-rolls-qusoor-joura",
+      "deir-baraka-tulaytila-land-conversion",
+      "deir-harsh-cadastral-villas-expansion"
     ],
     "area": "city",
     "lat": 35.33533,
@@ -1545,12 +1578,18 @@
       "deir-wadi-street-joura-workshops-and-road-use-2011",
       "deir-friday-market-from-thawra-to-port-said-july2022",
       "deir-qusoor-joura-other-district-rent-offers-may2021",
-      "deir-ardi-return-services-two-reports-2025"
+      "deir-ardi-return-services-two-reports-2025",
+      "deir-harsh-to-villas-and-services-west",
+      "deir-jbeila-wholesale-and-butchers-markets-2018",
+      "deir-roundabout-street-axis-september-2026",
+      "deir-tab-joura-and-harabish-sewer-september-2026"
     ],
     "questions": [
       "deir-city-bus-court-route-2026",
       "deir-2018-return-rolls-qusoor-joura",
-      "deir-joura-thawra-naming-decree"
+      "deir-joura-thawra-naming-decree",
+      "deir-tab-joura-boundary-on-record",
+      "deir-harsh-cadastral-villas-expansion"
     ],
     "area": "city",
     "lat": null,
@@ -1683,11 +1722,20 @@
       "deir-klash-family-and-neighborhood-workshops",
       "deir-jbeila-ramadan-drink-stalls-2025",
       "deir-qusoor-joura-other-district-rent-offers-may2021",
-      "deir-ardi-return-services-two-reports-2025"
+      "deir-ardi-return-services-two-reports-2025",
+      "deir-women-market-and-commercial-lanes",
+      "deir-kokh-cafe-to-jbeila-place-name",
+      "deir-kokh-market-opening-and-street-trading-2026",
+      "deir-jbeila-wholesale-and-butchers-markets-2018",
+      "deir-jaafar-junction-four-city-directions-2021",
+      "deir-jbeila-market-road-revival-nov2026"
     ],
     "questions": [
       "deir-city-bus-court-route-2026",
-      "sulayman-chair-workshop-evidence"
+      "sulayman-chair-workshop-evidence",
+      "deir-kokh-cafe-first-record",
+      "deir-women-market-jbeila-named-lanes-evidence",
+      "deir-jbeila-market-road-paving-and-occupation"
     ],
     "area": "city",
     "lat": null,
@@ -1715,7 +1763,8 @@
       "deir-western-post-offices-and-counters-2026",
       "deir-ocha-eastern-neighbourhood-terminology",
       "deir-2015-water-supply-neighbourhood-chart",
-      "deir-port-said-road-rehabilitation-2026"
+      "deir-port-said-road-rehabilitation-2026",
+      "deir-tab-joura-and-harabish-sewer-september-2026"
     ],
     "questions": [
       "deir-eastern-atlas-settlement-designation",
@@ -1980,7 +2029,8 @@
       "deir-city-bus-lines-2026",
       "deir-jbeila-workers-landline-recovery-2026",
       "deir-qusoor-joura-other-district-rent-offers-may2021",
-      "deir-old-airport-workers-baladi-ahla-june2025"
+      "deir-old-airport-workers-baladi-ahla-june2025",
+      "deir-jaafar-junction-four-city-directions-2021"
     ],
     "questions": [],
     "area": "city",
@@ -2034,7 +2084,9 @@
       "deir-tea-coffeehouses-damascus-and-deir",
       "deir-mahalls-in-musil-arrival-april1912",
       "deir-huweiqa-hamidiyya-home-and-shop-returns-dec2026",
-      "deir-hassan-taha-street-urban-link"
+      "deir-hassan-taha-street-urban-link",
+      "deir-women-market-and-commercial-lanes",
+      "deir-jaafar-junction-four-city-directions-2021"
     ],
     "questions": [
       "almahmoud-shoemakers-workshop-record",
@@ -2325,10 +2377,12 @@
     "articles": [
       "deir-furat-university-law-2006",
       "deir-furat-university-regional-colleges-2025",
-      "deir-book-fair-faculty-of-arts-december-2026"
+      "deir-book-fair-faculty-of-arts-december-2026",
+      "deir-nasr-garden-civic-and-university-dec2026"
     ],
     "questions": [
-      "deir-book-fair-publishers-register-2026"
+      "deir-book-fair-publishers-register-2026",
+      "deir-garden-nasr-public-location"
     ]
   },
   {
@@ -2427,7 +2481,9 @@
       "wca-rashdiyah-old-deir-west-bank"
     ],
     "articles": [
-      "deir-rashdiyah-water-fetching-photographs"
+      "deir-rashdiyah-water-fetching-photographs",
+      "deir-rashdiyah-bank-promenade-old-lane",
+      "deir-rashdiyah-riverfront-map-and-photo-1915-1920"
     ],
     "questions": [
       "deir-rashdiyah-photo-caption"
@@ -4162,7 +4218,8 @@
     ],
     "articles": [
       "deir-arfi-bousaraya-connections-2018-2025",
-      "deir-qusoor-joura-other-district-rent-offers-may2021"
+      "deir-qusoor-joura-other-district-rent-offers-may2021",
+      "deir-jaafar-junction-four-city-directions-2021"
     ],
     "questions": [
       "deir-arfi-street-opening-record"
@@ -4212,7 +4269,8 @@
       "almashhad-deir-ghazi-ayyash-and-bousaraya-dec2025"
     ],
     "articles": [
-      "deir-arfi-bousaraya-connections-2018-2025"
+      "deir-arfi-bousaraya-connections-2018-2025",
+      "deir-dallah-hilween-employee-roundabout-names"
     ],
     "questions": []
   },
@@ -4357,11 +4415,13 @@
     "articles": [
       "deir-ocha-2017-central-neighbourhood-codes",
       "deir-six-minus-quarter-street-name-layers",
-      "deir-mazar-alley-water-and-paving-2009-2010"
+      "deir-mazar-alley-water-and-paving-2009-2010",
+      "deir-abu-abed-livestock-trade-and-manakha"
     ],
     "questions": [
       "deir-2017-center-codes-map-origin",
-      "deir-mazar-alley-work-orders"
+      "deir-mazar-alley-work-orders",
+      "deir-manakha-and-makif-market-registers"
     ]
   },
   {
@@ -4460,10 +4520,13 @@
     ],
     "articles": [
       "deir-hassan-taha-street-urban-link",
-      "deir-six-minus-quarter-street-name-layers"
+      "deir-six-minus-quarter-street-name-layers",
+      "deir-hassan-taha-arch-outside-old-core",
+      "deir-jaafar-junction-four-city-directions-2021"
     ],
     "questions": [
-      "deir-hassan-taha-street-naming-and-segments"
+      "deir-hassan-taha-street-naming-and-segments",
+      "deir-covered-hassan-taha-arch-built-date"
     ]
   },
   {
@@ -4489,7 +4552,8 @@
       "deir-six-minus-quarter-street-name-layers",
       "deir-hassan-taha-street-urban-link",
       "deir-maysat-street-municipal-works-2022",
-      "deir-mazar-alley-water-and-paving-2009-2010"
+      "deir-mazar-alley-water-and-paving-2009-2010",
+      "deir-hassan-taha-arch-outside-old-core"
     ],
     "questions": [
       "deir-sitt-illa-rub-width-and-maysat-name"
@@ -4518,5 +4582,463 @@
     "questions": [
       "deir-mazar-alley-work-orders"
     ]
+  },
+  {
+    "id": "baraka-tulaytila-place",
+    "name": "البَرْكة وموضع حديقة طليطلة",
+    "aliases": [
+      "البركة",
+      "طليلة",
+      "طليطلة"
+    ],
+    "kind": "موضع تبادل تجاريّ قديم",
+    "description": "يربط جرد المعالم موضع التبادل القديم بحديقة طليطلة ومقرّ نقابة المهندسين الزراعيّين.",
+    "precision": "تعيين وصفيّ من المصدر المسمّى.",
+    "area": "city",
+    "lat": null,
+    "lon": null,
+    "reference": null,
+    "sources": [
+      "khafaji-deir-old-urban-landmarks-2020",
+      "khafaji-deir-modern-neighbourhoods"
+    ],
+    "articles": [
+      "deir-al-baraka-rural-trade-and-tulaytila"
+    ],
+    "questions": [
+      "deir-baraka-tulaytila-land-conversion"
+    ]
+  },
+  {
+    "id": "bir-maajoun",
+    "name": "بير معجون",
+    "aliases": [
+      "بئر معجون",
+      "حي معجون",
+      "بير معجون بالقصور"
+    ],
+    "kind": "موضع داخل نطاق القصور",
+    "description": "يذكر الخفاجي بير معجون في صلة بمساطيح الجصّ وأحياء القصور.",
+    "precision": "تعيين وصفيّ من المصدر المسمّى.",
+    "area": "city",
+    "lat": null,
+    "lon": null,
+    "reference": null,
+    "sources": [
+      "khafaji-deir-old-urban-landmarks-2020",
+      "khafaji-deir-modern-neighbourhoods"
+    ],
+    "articles": [
+      "deir-old-plaster-production-site-names"
+    ],
+    "questions": [
+      "deir-plaster-work-sites-past-footprint"
+    ]
+  },
+  {
+    "id": "namawir-deir",
+    "name": "النوامير",
+    "aliases": [
+      "النوامير قرب المقبرة",
+      "الجص الأبيض",
+      "موقع النوامير"
+    ],
+    "kind": "موضع إنتاج سابق",
+    "description": "يضع الجرد النوامير بموقع مقبرة المدينة في زمن روايته، ويذكر تصنيع الجصّ الأبيض.",
+    "precision": "تعيين وصفيّ من المصدر المسمّى.",
+    "area": "city",
+    "lat": null,
+    "lon": null,
+    "reference": null,
+    "sources": [
+      "khafaji-deir-old-urban-landmarks-2020"
+    ],
+    "articles": [
+      "deir-old-plaster-production-site-names"
+    ],
+    "questions": [
+      "deir-plaster-work-sites-past-footprint"
+    ]
+  },
+  {
+    "id": "women-market-sheikh-yasin",
+    "name": "سوق النسوان في الشيخ ياسين",
+    "aliases": [
+      "سوق النساء",
+      "سوق النسوان"
+    ],
+    "kind": "سوق في الرواية المحليّة",
+    "description": "يضع الخفاجي السوق في حيّ الشيخ ياسين، ويصف بائعاته وزبوناته.",
+    "precision": "تعيين وصفيّ من المصدر المسمّى.",
+    "area": "city",
+    "lat": null,
+    "lon": null,
+    "reference": null,
+    "sources": [
+      "khafaji-deir-local-lane-names-may2020"
+    ],
+    "articles": [
+      "deir-women-market-and-commercial-lanes"
+    ],
+    "questions": [
+      "deir-women-market-jbeila-named-lanes-evidence"
+    ]
+  },
+  {
+    "id": "manakha-abu-abed",
+    "name": "المناخة عند أبي عابد",
+    "aliases": [
+      "المناخة",
+      "مناخة أبي عابد"
+    ],
+    "kind": "موضع تجاريّ قديم",
+    "description": "يذكر الخفاجي موضع تجمّع وتبادل قرب جامع أبي عابد، ويميّزه من موضع ثانٍ حمل الاسم نفسه.",
+    "precision": "تعيين وصفيّ من المصدر المسمّى.",
+    "area": "city",
+    "lat": null,
+    "lon": null,
+    "reference": null,
+    "sources": [
+      "khafaji-deir-old-urban-landmarks-2020"
+    ],
+    "articles": [
+      "deir-abu-abed-livestock-trade-and-manakha"
+    ],
+    "questions": [
+      "deir-manakha-and-makif-market-registers"
+    ]
+  },
+  {
+    "id": "rashdiyah-old-promenade",
+    "name": "الممرّ القديم أسفل منتزه الرشديّة",
+    "aliases": [
+      "جرف منتزه الرشدية",
+      "وادي الموت",
+      "ممر الرشدية"
+    ],
+    "kind": "ممرّ قديم في ذاكرة الحيّ",
+    "description": "يصفه الجرد تحت الجرف قبل إنشاء المنتزه، ويربطه بزاوية شارع حمّود شباط.",
+    "precision": "تعيين وصفيّ من المصدر المسمّى.",
+    "area": "city",
+    "lat": null,
+    "lon": null,
+    "reference": null,
+    "sources": [
+      "khafaji-deir-old-urban-landmarks-2020",
+      "khafaji-deir-local-lane-names-may2020"
+    ],
+    "articles": [
+      "deir-rashdiyah-bank-promenade-old-lane"
+    ],
+    "questions": [
+      "deir-rashdiyah-urban-edge-before-park"
+    ]
+  },
+  {
+    "id": "deir-old-harsh-villas",
+    "name": "الحرش السابق وحيّ الفيلات",
+    "aliases": [
+      "الحرش",
+      "حي الفيلات",
+      "الفيلات غرب الدير"
+    ],
+    "kind": "موضع تغيّر استعماله",
+    "description": "يضع الخفاجي الحرش في الجهة التي توسّع فيها حيّ الفيلات ومرافق غرب المدينة.",
+    "precision": "تعيين وصفيّ من المصدر المسمّى.",
+    "area": "city",
+    "lat": null,
+    "lon": null,
+    "reference": null,
+    "sources": [
+      "khafaji-deir-old-urban-landmarks-2020"
+    ],
+    "articles": [
+      "deir-harsh-to-villas-and-services-west"
+    ],
+    "questions": [
+      "deir-harsh-cadastral-villas-expansion"
+    ]
+  },
+  {
+    "id": "jaafar-junction",
+    "name": "قرنة جعفر",
+    "aliases": [
+      "دوّار جعفر",
+      "قرنة",
+      "قرنة التكايا"
+    ],
+    "kind": "مفترق شوارع",
+    "description": "تربط الرواية المفترق بأحياء الوسط والشرق وسوق الجبيلة، ويصل خبر معاصر بينه وبين شارع حسن الطه.",
+    "precision": "تعيين وصفيّ من المصدر المسمّى.",
+    "area": "city",
+    "lat": null,
+    "lon": null,
+    "reference": null,
+    "sources": [
+      "orient-deir-jaafar-junction-2021",
+      "sana-hassan-taha-dec2025"
+    ],
+    "articles": [
+      "deir-jaafar-junction-four-city-directions-2021",
+      "deir-hassan-taha-arch-outside-old-core"
+    ],
+    "questions": [
+      "deir-covered-hassan-taha-arch-built-date"
+    ]
+  },
+  {
+    "id": "shahabat-husainia",
+    "name": "تجمّع الشهابات في الحسينيّة",
+    "aliases": [
+      "الشهابات",
+      "الشهابات ضاحية الحسينية"
+    ],
+    "kind": "تجمّع سكنيّ في رواية معاصرة",
+    "description": "يذكره تحقيق قاسيون في وصف شكاوى مياه في ضاحية الحسينيّة سنة 2010.",
+    "precision": "تعيين وصفيّ من المصدر المسمّى.",
+    "area": "near",
+    "lat": null,
+    "lon": null,
+    "reference": null,
+    "sources": [
+      "kassioun-mazar-alley-2009-2010"
+    ],
+    "articles": [
+      "deir-shahabat-husainia-water-petition-2010"
+    ],
+    "questions": [
+      "deir-shahabat-husainia-municipal-register"
+    ]
+  },
+  {
+    "id": "deir-kokh-market",
+    "name": "سوق الكوخ في الجبيلة",
+    "aliases": [
+      "سوق الكوخ",
+      "مقهى الكوخ",
+      "الكوخ"
+    ],
+    "kind": "سوق واسم موضعيّ",
+    "description": "يصل الاسم إلى السوق البلديّ في خبر نيسان 2026، وتربطه رواية محليّة بمقهى معروف في الجبيلة.",
+    "precision": "تعيين وصفيّ من المصدر المسمّى.",
+    "area": "city",
+    "lat": null,
+    "lon": null,
+    "reference": null,
+    "sources": [
+      "syria-tv-deir-kokh-cafe-and-market",
+      "sana-deir-al-kokh-market-opening-apr2026"
+    ],
+    "articles": [
+      "deir-kokh-market-opening-and-street-trading-2026",
+      "deir-kokh-cafe-to-jbeila-place-name",
+      "deir-jbeila-market-road-revival-nov2026"
+    ],
+    "questions": [
+      "deir-kokh-cafe-first-record",
+      "deir-kokh-market-allocation-and-sidewalk-use",
+      "deir-jbeila-market-road-paving-and-occupation"
+    ]
+  },
+  {
+    "id": "deir-hal-market",
+    "name": "سوق الهال في الجبيلة",
+    "aliases": [
+      "سوق الهال",
+      "سوق الخضرة",
+      "سوق الجملة"
+    ],
+    "kind": "سوق تجاريّ",
+    "description": "يعيّن خبر 2018 موضعه في الجبيلة، وتذكر متابعة تشرين الثاني 2026 عودته إلى العمل.",
+    "precision": "تعيين وصفيّ من المصدر المسمّى.",
+    "area": "city",
+    "lat": null,
+    "lon": null,
+    "reference": null,
+    "sources": [
+      "alkhabar-deir-wholesale-and-butchers-markets-jun2018",
+      "furat-deir-jbeila-commercial-recovery-nov2026"
+    ],
+    "articles": [
+      "deir-jbeila-wholesale-and-butchers-markets-2018",
+      "deir-jbeila-market-road-revival-nov2026"
+    ],
+    "questions": [
+      "deir-jbeila-markets-work-delivery-2018",
+      "deir-jbeila-market-road-paving-and-occupation"
+    ]
+  },
+  {
+    "id": "deir-butchers-market",
+    "name": "سوق الجزّارين",
+    "aliases": [
+      "سوق الجزارين",
+      "سوق اللحوم قرب سوق الهال"
+    ],
+    "kind": "سوق مجاور للجبيلة",
+    "description": "يسمّيه خبر التنظيف في 2018 إلى جانب سوق الهال بوصفه موضعًا قريبًا.",
+    "precision": "تعيين وصفيّ من المصدر المسمّى.",
+    "area": "city",
+    "lat": null,
+    "lon": null,
+    "reference": null,
+    "sources": [
+      "alkhabar-deir-wholesale-and-butchers-markets-jun2018"
+    ],
+    "articles": [
+      "deir-jbeila-wholesale-and-butchers-markets-2018"
+    ],
+    "questions": [
+      "deir-jbeila-markets-work-delivery-2018"
+    ]
+  },
+  {
+    "id": "deir-main-street",
+    "name": "الشارع العامّ في دير الزور",
+    "aliases": [
+      "الشارع العام",
+      "Main Street"
+    ],
+    "kind": "محور أحياء المدينة",
+    "description": "تحفظ مكتبة التراث أبنيته ضمن مشروع توثيق، وتعيّن أخبار 2026 مقاطع من محور التأهيل.",
+    "precision": "تعيين وصفيّ من المصدر المسمّى.",
+    "area": "city",
+    "lat": null,
+    "lon": null,
+    "reference": null,
+    "sources": [
+      "archdaily-deir-heritage",
+      "sana-deir-main-street-apr16-2026",
+      "sana-deir-main-street-apr27-2026"
+    ],
+    "articles": [
+      "deir-main-street-saba-baharat-hurriya-april2026"
+    ],
+    "questions": [
+      "deir-main-street-april-project-delivery"
+    ]
+  },
+  {
+    "id": "saba-baharat-roundabout",
+    "name": "دوّار السبع بحرات",
+    "aliases": [
+      "السبع بحرات",
+      "الدخوليّة",
+      "دوار سبع بحرات"
+    ],
+    "kind": "دوّار في محور الشارع العامّ",
+    "description": "يسمّيه خبر 2026 في بداية مقطع التأهيل، ويربطه الجرد بموضع الدخوليّة.",
+    "precision": "تعيين وصفيّ من المصدر المسمّى.",
+    "area": "city",
+    "lat": null,
+    "lon": null,
+    "reference": null,
+    "sources": [
+      "sana-deir-main-street-apr16-2026",
+      "khafaji-deir-old-urban-landmarks-2020"
+    ],
+    "articles": [
+      "deir-main-street-saba-baharat-hurriya-april2026",
+      "deir-roundabout-street-axis-september-2026"
+    ],
+    "questions": [
+      "deir-main-street-april-project-delivery"
+    ]
+  },
+  {
+    "id": "dallah-roundabout",
+    "name": "دوّار الدلّة",
+    "aliases": [
+      "دوار الدلة",
+      "الدلّة"
+    ],
+    "kind": "دوّار عند مسار الدخول",
+    "description": "ترجع الرواية الاسم إلى مجسّم دلّة ويتكرّر الاسم في مواضع الأعمال البلديّة.",
+    "precision": "تعيين وصفيّ من المصدر المسمّى.",
+    "area": "city",
+    "lat": null,
+    "lon": null,
+    "reference": null,
+    "sources": [
+      "snack-deir-roundabouts-civic-names-2020",
+      "sana-deir-southern-urban-streets-sep2026",
+      "furat-port-said-works-apr2026"
+    ],
+    "articles": [
+      "deir-dallah-hilween-employee-roundabout-names",
+      "deir-roundabout-street-axis-september-2026"
+    ],
+    "questions": []
+  },
+  {
+    "id": "deir-corniche",
+    "name": "كورنيش دير الزور",
+    "aliases": [
+      "الكورنيش",
+      "شارع الكورنيش",
+      "Deir Ezzor Corniche"
+    ],
+    "kind": "شارع وواجهة نهريّة",
+    "description": "تقع على محوره أماكن استراحة قرب الجسر المعلّق وتظهر في متابعات الصيانة العامّة.",
+    "precision": "تعيين وصفيّ من المصدر المسمّى.",
+    "area": "city",
+    "lat": null,
+    "lon": null,
+    "reference": null,
+    "sources": [
+      "deir24-corniche-cafes-jul2025",
+      "furat-deir-corniche-public-maintenance-dec2026"
+    ],
+    "articles": [
+      "deir-corniche-recreation-and-maintenance-2025-2026"
+    ],
+    "questions": []
+  },
+  {
+    "id": "tab-al-joura-neighborhood",
+    "name": "طبّ الجورة",
+    "aliases": [
+      "طب الجورة",
+      "حي طبّ الجورة"
+    ],
+    "kind": "منطقة داخل نطاق الجورة",
+    "description": "يظهر الاسم في خبر مؤرّخ عن أعمال الصرف سنة 2026. ويتطلّب تعيين حدوده من مخطّط الأحياء.",
+    "precision": "تعيين وصفيّ من المصدر المسمّى.",
+    "area": "city",
+    "lat": null,
+    "lon": null,
+    "reference": null,
+    "sources": [
+      "sana-deir-tab-joura-harabish-works-sep2026"
+    ],
+    "articles": [
+      "deir-tab-joura-and-harabish-sewer-september-2026"
+    ],
+    "questions": [
+      "deir-tab-joura-boundary-on-record"
+    ]
+  },
+  {
+    "id": "hilween-roundabout",
+    "name": "دوّار الحلوين في القصور",
+    "aliases": [
+      "دوار الحلوين",
+      "دوار أبو يحيى"
+    ],
+    "kind": "دوّار في حيّ القصور",
+    "description": "تنسب الرواية الاسم إلى محلّ، وتحفظ قائمة التسميات الصيغة العرفيّة أبو يحيى.",
+    "precision": "تعيين وصفيّ من المصدر المسمّى.",
+    "area": "city",
+    "lat": null,
+    "lon": null,
+    "reference": null,
+    "sources": [
+      "snack-deir-roundabouts-civic-names-2020",
+      "khafaji-deir-local-lane-names-may2020"
+    ],
+    "articles": [
+      "deir-dallah-hilween-employee-roundabout-names"
+    ],
+    "questions": []
   }
 ]
