@@ -1379,6 +1379,72 @@
       "note": "يورد الفهرس اسم Clovis Thevenet ومقاس البطاقة ٩ × ١٤ سم.",
       "kind": "صورة فوتوغرافية",
       "period": "modern"
+    },
+    {
+      "id": "deir-levant-3-k421-map-card",
+      "title": "لوحة دير الزور على الفرات في سلسلة K421",
+      "date": "١٩٤٣",
+      "article": "deir-k421-1943-sheet-margins-and-chart-footprint",
+      "source": "ams-levant-k421-deir-sheet3-1943-margins",
+      "place": "deir",
+      "note": "تحتفظ الصورة بهامش إعدادها ومفتاح الوصل إلى لوحة البوكمال.",
+      "kind": "خريطة",
+      "period": "modern"
+    },
+    {
+      "id": "league-1932-annex2-border-map-card",
+      "title": "الملحق الخرائطيّ الثاني لتقرير حدود البوكمال",
+      "date": "١٩٣٢",
+      "article": "abu-kamal-scale-and-purpose-league-boundary-map-annexes-1932",
+      "source": "loc-lon-syria-iraq-frontier-annex-map2",
+      "place": "abu-kamal",
+      "note": "يُقرأ مقياس النسخة من رقم ملحقها في معرّف مكتبة الكونغرس.",
+      "kind": "خريطة",
+      "period": "modern"
+    },
+    {
+      "id": "jica-deir-sewerage-2006-2025-maps-card",
+      "title": "خريطتا الصرف الصحيّ الأساس والأفق",
+      "date": "آذار ٢٠٠٨",
+      "article": "jica-deir-sewerage-baseline-2006-horizon-2025-map",
+      "source": "jica-deir-sewerage-maps-2006-2025-appendix9",
+      "place": "deir",
+      "note": "تعرض لوحتا الملحق أساس ٢٠٠٦ وأفق ٢٠٢٥.",
+      "kind": "خريطة",
+      "period": "modern"
+    },
+    {
+      "id": "deir-mapaction-2016-governorate-card",
+      "title": "دير الزور في خريطة المناطق والنواحي",
+      "date": "٢٩ تمّوز ٢٠١٦",
+      "article": "deir-governorate-two-reference-maps-logcluster-mapaction",
+      "source": "mapaction-deir-governorate-pcoded-districts-2016",
+      "place": "deir",
+      "note": "تظهر أسماء الوحدات ورموزها في ورقة المحافظة.",
+      "kind": "خريطة",
+      "period": "recent"
+    },
+    {
+      "id": "deir-2017-unosat-study-footprint-map-card",
+      "title": "نطاق معاينة الطرق في دير الزور",
+      "date": "١١ كانون الأوّل ٢٠١٧",
+      "article": "deir-2015-city-boundary-and-2017-urban-map-analysis-extent",
+      "source": "unosat-deir-road-assessment-analysis-extent-2017",
+      "place": "deir",
+      "note": "تحدّد ورقة الإتاحة تاريخ التحليل وحدّ النطاق الذي خضع للمعاينة.",
+      "kind": "خريطة",
+      "period": "recent"
+    },
+    {
+      "id": "susah-abukamal-pcode-reference-card",
+      "title": "علامات السوسة والبوكمال في لوحات الترميز",
+      "date": "النسخة الثانية من المرجع",
+      "article": "deir-mapaction-pcodes-town-district-and-subdistrict-names",
+      "source": "mapaction-pcode-deir-border-settlements-reference-p67",
+      "place": "susah-abu-kamal",
+      "note": "تظهر علامة تجمّع السوسة إلى جوار رمز الناحية في صفحة البوكمال.",
+      "kind": "خريطة",
+      "period": "recent"
     }
   ],
   "testimonies": [

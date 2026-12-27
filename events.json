@@ -7683,5 +7683,217 @@
     "topic": "ألبومات الأسر والمصوّرون",
     "period": "recent",
     "axis": "heritage"
+  },
+  {
+    "id": "plans46-abu-kamal-paris-boundary-1920-crossing-and-1932-interpretation",
+    "iso": "1920-12-23",
+    "date": "٢٣ كانون الأوّل ١٩٢٠",
+    "title": "اتفاق باريس وعبور الفرات عند البوكمال",
+    "where": "البوكمال",
+    "description": "يذكر النصّ باريس موضعًا للتوقيع، ويُفصل تاريخ التسجيل في صدر النشر.",
+    "precision": "day",
+    "sort": 1920.9754098360656,
+    "source": "league-treaty564-paris-euphrates-crossing-1920",
+    "article": "abu-kamal-paris-boundary-1920-crossing-and-1932-interpretation",
+    "places": [
+      "abu-kamal"
+    ],
+    "topic": "المخطّطات وضمّ الأطراف",
+    "period": "modern",
+    "axis": "modern"
+  },
+  {
+    "id": "plans46-deir-mayadin-boukamal-shared-qada-line-decree236-1925",
+    "iso": "1925-07-21",
+    "date": "٢١ تمّوز ١٩٢٥",
+    "title": "تعيين حدود أقضية لواء الزور في القرار ٢٣٦",
+    "where": "دير الزور",
+    "description": "يقابل النصّ حدود الميادين بحدّ الدير ثم يحيل الحدّ الغربيّ للبوكمال إلى مادّة الميادين.",
+    "precision": "day",
+    "sort": 1925.5506849315068,
+    "source": "sader-zor-decree236-1925-qada-boundaries-articles2-7",
+    "article": "deir-mayadin-boukamal-shared-qada-line-decree236-1925",
+    "places": [
+      "deir",
+      "mayadin",
+      "abu-kamal"
+    ],
+    "topic": "المخطّطات وضمّ الأطراف",
+    "period": "modern",
+    "axis": "modern"
+  },
+  {
+    "id": "plans46-abu-kamal-deir-field-hearings-1932-frontier-commission",
+    "iso": "",
+    "date": "نيسان ١٩٣٢",
+    "title": "مقابلات لجنة الحدود في البوكمال ودير الزور",
+    "where": "البوكمال",
+    "description": "يربط التقرير الانتقال إلى البوكمال بمقابلات عن السوق والقرى والتوزّع على الضفّتين.",
+    "precision": "month",
+    "sort": 1932.2486338797814,
+    "source": "lon-c578-albu-kemal-april-1932-field-hearings",
+    "article": "abu-kamal-deir-field-hearings-1932-frontier-commission",
+    "places": [
+      "deir",
+      "abu-kamal"
+    ],
+    "topic": "المخطّطات وضمّ الأطراف",
+    "period": "modern",
+    "axis": "modern"
+  },
+  {
+    "id": "plans46-deir-k421-1943-sheet-margins-and-chart-footprint",
+    "iso": "",
+    "date": "١٩٤٣",
+    "title": "طبعة لوحة دير الزور رقم ٣",
+    "where": "دير الزور",
+    "description": "يصرّح الهامش بأنّ إعادة الإنتاج في ١٩٤٢ اعتمدت أصلًا فرنسيًّا ورافقتها مراجعة تهجئة الأسماء.",
+    "precision": "year",
+    "sort": 1943,
+    "source": "ams-levant-k421-deir-sheet3-1943-margins",
+    "article": "deir-k421-1943-sheet-margins-and-chart-footprint",
+    "places": [
+      "deir",
+      "mayadin",
+      "busayrah",
+      "abu-kamal"
+    ],
+    "topic": "المخطّطات وضمّ الأطراف",
+    "period": "modern",
+    "axis": "geography"
+  },
+  {
+    "id": "plans46-suwar-village-and-nahiya-municipality-in-1971-register",
+    "iso": "",
+    "date": "١٩٧١",
+    "title": "قيد إنشاء بلديّة الصُّوَر في فهرس الجريدة",
+    "where": "الصور",
+    "description": "يفصل عنوان الفهرس بين القرية والبلديّة والناحية، ويحتاج يوم القرار إلى مقابلة الصفحة.",
+    "precision": "year",
+    "sort": 1971,
+    "source": "gazette-suwar-municipality-establishment-decision-2704-1971",
+    "article": "suwar-village-and-nahiya-municipality-in-1971-register",
+    "places": [
+      "al-suwar-town"
+    ],
+    "topic": "المخطّطات وضمّ الأطراف",
+    "period": "modern",
+    "axis": "geography"
+  },
+  {
+    "id": "plans46-thiban-municipality-and-nahiya-decision2538-1971",
+    "iso": "",
+    "date": "١٩٧١",
+    "title": "قيد إحداث بلديّة ذيبان في فهرس الجريدة",
+    "where": "ناحية ذيبان",
+    "description": "تعامل القرية والناحية في العنوان على مستويين إداريّين.",
+    "precision": "year",
+    "sort": 1971,
+    "source": "gazette-thiban-municipality-decision-2538-1971",
+    "article": "thiban-municipality-and-nahiya-decision2538-1971",
+    "places": [
+      "thiban-nahiya",
+      "mayadin"
+    ],
+    "topic": "المخطّطات وضمّ الأطراف",
+    "period": "modern",
+    "axis": "geography"
+  },
+  {
+    "id": "plans46-jica-deir-sewerage-baseline-2006-horizon-2025-map",
+    "iso": "",
+    "date": "آذار ٢٠٠٨",
+    "title": "صدور تقرير جايكا النهائيّ ودليل خرائط الصرف",
+    "where": "دير الزور",
+    "description": "عنوان اللوحة الثانية ٢٠٢٥، بينما تحتها رقم مبتور إلى 205. مفتاح اللوحتين يفرّق بين المنطقة والناحية والنسبة.",
+    "precision": "month",
+    "sort": 2008.1639344262296,
+    "source": "jica-deir-sewerage-maps-2006-2025-appendix9",
+    "article": "jica-deir-sewerage-baseline-2006-horizon-2025-map",
+    "places": [
+      "deir",
+      "mayadin",
+      "abu-kamal",
+      "tabni-town",
+      "al-kasra-nahiya-deir"
+    ],
+    "topic": "المخطّطات وضمّ الأطراف",
+    "period": "modern",
+    "axis": "geography"
+  },
+  {
+    "id": "plans46-siyal-east-municipality-decision-and-2010-local-petition",
+    "iso": "2009-11-19",
+    "date": "١٩ تشرين الثاني ٢٠٠٩",
+    "title": "قيد قرار إحداث بلديّة السيّال الشرقيّ",
+    "where": "السيّال الشرقيّ في سجلّ البلديّات",
+    "description": "يثبت قيد الإحداث اسم البلديّة وتبعيّتها لمنطقة البوكمال، وتُطلب الصفحة لضبط نطاقها.",
+    "precision": "day",
+    "sort": 2009.8821917808218,
+    "source": "syria-gazette-siyal-east-municipality-decision30-2009",
+    "article": "siyal-east-municipality-decision-and-2010-local-petition",
+    "places": [
+      "abu-kamal",
+      "al-siyal-sharqi-municipality-place"
+    ],
+    "topic": "المخطّطات وضمّ الأطراف",
+    "period": "modern",
+    "axis": "geography"
+  },
+  {
+    "id": "plans46-deir-temporary-register-and-building-lots-decrees-2011",
+    "iso": "2011-01-26",
+    "date": "٢٦ كانون الثاني ٢٠١١",
+    "title": "قيدا دائرتَي السجلّ العقاريّ المؤقّت في دير الزور",
+    "where": "دير الزور",
+    "description": "يثبت الفهرس إحداث دائرتين واختصاص عنوان كلّ واحدة منهما.",
+    "precision": "day",
+    "sort": 2011.0684931506848,
+    "source": "syria-gazette-deir-temporary-registry-and-building-lots-2011",
+    "article": "deir-temporary-register-and-building-lots-decrees-2011",
+    "places": [
+      "deir"
+    ],
+    "topic": "المخطّطات وضمّ الأطراف",
+    "period": "recent",
+    "axis": "geography"
+  },
+  {
+    "id": "plans46-deir-governorate-two-reference-maps-logcluster-mapaction",
+    "iso": "2016-07-29",
+    "date": "٢٩ تمّوز ٢٠١٦",
+    "title": "نشر مرجع MapAction لنواحي دير الزور",
+    "where": "دير الزور",
+    "description": "يعرّف الناشر الورقة بوصفها مرجعًا لحدود النواحي وأسمائها ورموزها.",
+    "precision": "day",
+    "sort": 2016.5737704918033,
+    "source": "mapaction-deir-governorate-pcoded-districts-2016",
+    "article": "deir-governorate-two-reference-maps-logcluster-mapaction",
+    "places": [
+      "deir",
+      "mayadin",
+      "abu-kamal"
+    ],
+    "topic": "المخطّطات وضمّ الأطراف",
+    "period": "recent",
+    "axis": "geography"
+  },
+  {
+    "id": "plans46-deir-2015-city-boundary-and-2017-urban-map-analysis-extent",
+    "iso": "2017-12-11",
+    "date": "١١ كانون الأوّل ٢٠١٧",
+    "title": "نشر ورقة معاينة الطرق في جزء من دير الزور",
+    "where": "دير الزور",
+    "description": "يصرّح النصّ بأن اللوحة تخصّ جزءًا من المدينة؛ ويبيّن المفتاح حدود نطاق المعاينة.",
+    "precision": "day",
+    "sort": 2017.9424657534246,
+    "source": "unosat-deir-road-assessment-analysis-extent-2017",
+    "article": "deir-2015-city-boundary-and-2017-urban-map-analysis-extent",
+    "places": [
+      "deir"
+    ],
+    "topic": "المخطّطات وضمّ الأطراف",
+    "period": "recent",
+    "axis": "geography"
   }
 ]

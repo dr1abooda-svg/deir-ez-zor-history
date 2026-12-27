@@ -3515,5 +3515,125 @@
     },
     "synthesis": "لا يقدم الفهرسان حصرًا مستقلًّا لصور دير الزور ضمن مجموع كلّ ألبوم.",
     "followup": "deir-two-levant-travel-albums-commercial-catalogue-1930s-next"
+  },
+  {
+    "id": "deir-1925-decree-shared-qada-line",
+    "title": "خطّ دير الزور والميادين في النصّ والشرح",
+    "question": "كيف تُقرأ الإحالة على المادّة السابقة؟",
+    "left": {
+      "source": "sader-zor-decree236-1925-qada-boundaries-articles2-7",
+      "finding": "يتعيّن الخطّ بوصفه ضمن مواد الحدود والإحالات."
+    },
+    "right": {
+      "source": "syrmh-zor-decree-236-1925",
+      "finding": "يقدّم الموقع وثيقة القرار وتقسيماته في باب الإدارة."
+    },
+    "synthesis": "تُراجع ألفاظ الوصف في صورة الموادّ وتُربط بالقسمة التي يؤرّخها الشرح.",
+    "followup": "deir-mayadin-boukamal-shared-qada-line-decree236-1925-next"
+  },
+  {
+    "id": "siyal-institution-and-petition-2009-2010",
+    "title": "إحداث بلديّة السيّال الشرقيّ والاعتراض عليه",
+    "question": "كيف وصل قرار الإحداث إلى الخبر المحلّيّ؟",
+    "left": {
+      "source": "syria-gazette-siyal-east-municipality-decision30-2009",
+      "finding": "تفهرس الجريدة الرسميّة قرار إنشاء بلديّة السيّال الشرقيّ في منطقة البوكمال."
+    },
+    "right": {
+      "source": "alanba-siyal-municipal-division-appeal-january-2010",
+      "finding": "يعرض الخبر طلب الدمج من أصحاب المناشدة."
+    },
+    "synthesis": "يسجّل القيد فعل الإحداث ويسجّل الخبر عرض وجهة نظر أصحاب المناشدة في مطلع ٢٠١٠.",
+    "followup": "siyal-east-municipality-decision-and-2010-local-petition-next"
+  },
+  {
+    "id": "abu-kamal-crossing-wording-and-line-1920-1932",
+    "title": "عبور الفرات في الاتفاق وفي تقرير اللجنة",
+    "question": "ما موقع عبارة العبور في كلّ وثيقة؟",
+    "left": {
+      "source": "league-treaty564-paris-euphrates-crossing-1920",
+      "finding": "يورد النصّ عبور الفرات عند البوكمال."
+    },
+    "right": {
+      "source": "lon-c578-albu-kemal-1932-frontier-article-interpretations",
+      "finding": "يعرض التقرير قراءتين للمسافة من الضفّة في تعيين المقطع."
+    },
+    "synthesis": "تُحفظ مسافات التقرير منسوبة إلى قراءاتها، وتُراجع العبارة بحسب موضعها في الاتّفاق.",
+    "followup": "abu-kamal-paris-boundary-1920-crossing-and-1932-interpretation-next"
+  },
+  {
+    "id": "abu-kamal-report-and-annex-map2",
+    "title": "مقاييس ملاحق لجنة الحدود في السجلّ والصورة",
+    "question": "كيف يُعرف مقياس الملحق من رقم لوحته؟",
+    "left": {
+      "source": "lon-c578-boundary-maps-1-2-3a-3b-scales-1932",
+      "finding": "يسرد تقرير اللجنة أربع لوحات مرقّمة."
+    },
+    "right": {
+      "source": "loc-lon-syria-iraq-frontier-annex-map2",
+      "finding": "تُراجع اللوحة الثانية وعنوانها ومقياسها في بطاقة مكتبة الكونغرس."
+    },
+    "synthesis": "رقم اللوحة هو مفتاح مقابلة المقياس والموضوع بين التقرير والصورة.",
+    "followup": "abu-kamal-scale-and-purpose-league-boundary-map-annexes-1932-next"
+  },
+  {
+    "id": "khabur-muqaddasi-and-ibn-shaddad-centres",
+    "title": "قرقيسيا وعرابان في الناحية والكورة",
+    "question": "أيّ مدينة تتصدّر قائمة الخابور؟",
+    "left": {
+      "source": "muqaddasi-aqalim-furat-and-khabur-nawahi-p56",
+      "finding": "عرابان مدينة ناحية الخابور وقرقيسيا مدينة ناحية الفرات."
+    },
+    "right": {
+      "source": "ibn-shaddad-qirqisiya-khabur-kura-p138",
+      "finding": "قرقيسيا قصبة كورة الخابور، وعربان من بلادها."
+    },
+    "synthesis": "يُحفظ وصف المكان مع مصطلح المؤلّف وزمنه قبل رسم أيّ حدود مشتركة.",
+    "followup": "muqaddasi-furat-khabur-subregions-qirqisiya-araban-next"
+  },
+  {
+    "id": "maksin-qirqisiya-historical-road-units",
+    "title": "المسير بين سنجار وماكسين وقرقيسيا",
+    "question": "أين يتّفق الرقمان؟",
+    "left": {
+      "source": "qudama-kharaj-maksin-qirqisiya-seven-farsakhs",
+      "finding": "خمسة وعشرون فرسخًا من سنجار إلى ماكسين بجمع المنازل، وسبعة بعدها إلى قرقيسيا."
+    },
+    "right": {
+      "source": "qalqashandi-maksin-qirqisiya-and-sinjar-distances",
+      "finding": "اثنان وعشرون فرسخًا من سنجار إلى ماكسين، وسبعة إلى قرقيسيا."
+    },
+    "synthesis": "اتّفق المقطع الأخير، ويحتاج اختلاف المقطع الأول إلى مقابلة الطريق وطريقة القياس.",
+    "followup": "qudama-maksin-qirqisiya-route-stage-distances-next"
+  },
+  {
+    "id": "deir-1943-map-and-map-series-list",
+    "title": "صفحة الخريطة وفهرس لوحات الفرات",
+    "question": "كيف توصل اللوحة إلى جارَتها؟",
+    "left": {
+      "source": "ams-levant-k421-deir-sheet3-1943-margins",
+      "finding": "يبيّن مفتاح مجاورة اللوحات رقمَي دير الزور والبوكمال."
+    },
+    "right": {
+      "source": "pcl-levant-k421-sheet-index-deir-and-abukamal",
+      "finding": "يعرض فهرس تكساس كلّ لوحة تحت عنوانها ورقمها."
+    },
+    "synthesis": "تتيح المقابلة تتبّع النهر بعد انتهاء إطار خريطة الدير.",
+    "followup": "deir-k421-1943-sheet-margins-and-chart-footprint-next"
+  },
+  {
+    "id": "deir-governorate-map-legends-two-issues",
+    "title": "حدود المحافظة في لوحتَي ٢٠١٤ و٢٠١٦",
+    "question": "ما الرموز التي يقدّمها كلّ مفتاح؟",
+    "left": {
+      "source": "logcluster-deir-governorate-2014-map-levels",
+      "finding": "تُقرأ المراكز ومستويات التسمية وفق دليل لوحة المجموعة اللوجستيّة."
+    },
+    "right": {
+      "source": "mapaction-deir-governorate-pcoded-districts-2016",
+      "finding": "يربط مرجع MapAction أسماء المناطق والنواحي برموزها."
+    },
+    "synthesis": "يُعيّن غرض اللوحة مستوى قراءة حدودها وأسماء وحداتها.",
+    "followup": "deir-governorate-two-reference-maps-logcluster-mapaction-next"
   }
 ]

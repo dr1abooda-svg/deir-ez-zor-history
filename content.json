@@ -1,5 +1,5 @@
 {
-  "version": "45.0.0",
+  "version": "46.0.0",
   "periods": [
     {
       "id": "ancient",
@@ -13945,6 +13945,382 @@
       "note": "يحمل عنوانًا قريبًا من قيد ٢٠١٢٤ ومعرّفًا رقميًّا مختلفًا.",
       "type": "قيد صورة أو تعليق ألبوم",
       "url": "https://commons.wikimedia.org/wiki/File%3AIfpo_20125_Syrie%2C_gouvernorat_de_Deir_ez-Zor%2C_District_de_Boukamal%2C_Doura_Europos%2C_vue_a%C3%A9rienne_oblique.jpg"
+    },
+    {
+      "id": "syria-gazette-siyal-east-municipality-decision30-2009",
+      "title": "إحداث بلديّة السيّال الشرقيّ في العدد ٥٠ لسنة ٢٠٠٩",
+      "by": "مجلس محافظة دير الزور، فهرس الجريدة الرسميّة لدى سوريا ريبورت",
+      "year": "١٩ تشرين الثاني ٢٠٠٩",
+      "locator": "الجزء الأوّل، العدد ٥٠، ص ٣٤، القرار ٣٠",
+      "type": "قيد فهرس الجريدة الرسميّة",
+      "url": "https://odd.syria-report.com/official_gazette/%D8%A7%D9%84%D8%B9%D8%AF%D8%AF-50%D8%8C-%D8%A7%D9%84%D8%AC%D8%B2%D8%A1-1%D8%8C-2009/",
+      "note": "يثبت قيد الإحداث اسم البلديّة وتبعيّتها لمنطقة البوكمال، وتُطلب الصفحة لضبط نطاقها."
+    },
+    {
+      "id": "alanba-siyal-municipal-division-appeal-january-2010",
+      "title": "نداء بشأن تقسيم السيّال إلى جزأين",
+      "by": "مناشدة أهالٍ نشرتها الأنـباء",
+      "year": "٣٠ كانون الثاني ٢٠١٠",
+      "locator": "مقدّمة الخبر ومتن المناشدة، وطلب العودة إلى بلديّة واحدة",
+      "type": "مناشدة منشورة",
+      "url": "https://www.alanba.com.kw/ar/arabic-international-news/syria-news/91158/30-01-2010",
+      "note": "يحفظ الناشر صيغة الاعتراض، ويظلّ نصّ القرار المرجع لمجال الإحداث."
+    },
+    {
+      "id": "gazette-suwar-municipality-establishment-decision-2704-1971",
+      "title": "قيد إحداث بلديّة في قرية الصوَر بالقرار ٢٧٠٤",
+      "by": "وزارة الشؤون البلديّة والقرويّة، فهرس الجريدة الرسميّة لدى نوافذ",
+      "year": "١٩٧١",
+      "locator": "العدد ٥١، القرار ٢٧٠٤، عنوان إحداث بلديّة في ناحية الصور",
+      "type": "قيد فهرسيّ لقرار إحداث بلديّة",
+      "url": "https://gov.nawafith.net/ar/gazette/1971/51",
+      "note": "يفصل عنوان الفهرس بين القرية والبلديّة والناحية، ويحتاج يوم القرار إلى مقابلة الصفحة."
+    },
+    {
+      "id": "gazette-thiban-municipality-decision-2538-1971",
+      "title": "قيد إحداث بلديّة ذيبان، مركز ناحية ذيبان",
+      "by": "فهرس الجريدة الرسميّة لدى نوافذ",
+      "year": "١٩٧١",
+      "locator": "العدد ٤٧، القرار ٢٥٣٨، عنوان القيد تحت «قرية ذيبان مركز ناحية ذيبان»",
+      "type": "قيد فهرسيّ لقرار إحداث بلديّة",
+      "url": "https://gov.nawafith.net/ar/browse/decrees/117",
+      "note": "تعامل القرية والناحية في العنوان على مستويين إداريّين."
+    },
+    {
+      "id": "sader-zor-decree236-1925-qada-boundaries-articles2-7",
+      "title": "الموادّ ٢ إلى ٧ من تحديد أقضية لواء دير الزور",
+      "by": "رئاسة دولة سورية، أثبته جوزيف أ. صادر في مجموعته",
+      "year": "٢١ تمّوز ١٩٢٥ في صورة الصفحة",
+      "locator": "الجزء الثالث، الصورتان ٨٤ و٨٥ من الملفّ، حدود الأقضية في المواد ٢ إلى ٧",
+      "type": "نصّ قرار مطبوع، قراءة صورة الصفحتين",
+      "url": "https://mc.dlib.nyu.edu/files/books/aub_aco003972/aub_aco003972_lo.pdf#page=84",
+      "note": "يقابل النصّ حدود الميادين بحدّ الدير ثم يحيل الحدّ الغربيّ للبوكمال إلى مادّة الميادين.",
+      "original": "sader-zor-six-qadas-p83",
+      "relation": "مطبوعة واحدة، قراءة الموادّ المخصّصة للأقضية وحدودها"
+    },
+    {
+      "id": "syria-gazette-deir-temporary-registry-and-building-lots-2011",
+      "title": "قيدا دائرتَي السجلّ المؤقّت وإعمار العرصات في مجلس مدينة الدير",
+      "by": "وزارة الإدارة المحليّة، فهرس الجريدة الرسميّة لدى سوريا ريبورت",
+      "year": "٢٦ كانون الثاني ٢٠١١",
+      "locator": "العدد ٠٨، الجزء الأوّل، ص ٣٥ للقرار ٧ وص ٤٩ للقرار ١٢",
+      "type": "فهرس قرارين بلديّين",
+      "url": "https://odd.syria-report.com/official_gazette/%D8%A7%D9%84%D8%B9%D8%AF%D8%AF-08%D8%8C-%D8%A7%D9%84%D8%AC%D8%B2%D8%A1-1%D8%8C-2011/",
+      "note": "يثبت الفهرس إحداث دائرتين واختصاص عنوان كلّ واحدة منهما."
+    },
+    {
+      "id": "league-treaty564-paris-euphrates-crossing-1920",
+      "title": "الفرات عند البوكمال في الاتفاق الفرنسيّ البريطانيّ",
+      "by": "مجموعة معاهدات عصبة الأمم، رقم التسجيل ٥٦٤",
+      "year": "٢٣ كانون الأوّل ١٩٢٠؛ التسجيل ٦ شباط ١٩٢٤",
+      "locator": "المادّة الأولى، الفقرة الفرنسيّة عن الخابور الغربيّ وعبور الفرات عند البوكمال، ص ٣٥٤",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/fd/FRANCO-BRITISH_CONVENTION_ON_CERTAIN_POINTS_CONNECTED_WITH_THE_MANDATES_FOR_SYRIA_AND_THE_LEBANON%2C_PALESTINE_AND_MESOPOTAMIA%2C_SIGNED_AT_PARIS%2C_DECEMBER_23%2C_1920.pdf#page=2",
+      "type": "نصّ اتفاق منشور في مجموعة معاهدات",
+      "note": "يذكر النصّ باريس موضعًا للتوقيع، ويُفصل تاريخ التسجيل في صدر النشر."
+    },
+    {
+      "id": "lon-c578-albu-kemal-1932-frontier-article-interpretations",
+      "title": "تفاسير عبارة عبور الفرات عند البوكمال في تقرير العصبة",
+      "by": "عصبة الأمم، لجنة دراسة الحدود بين سورية والعراق، إتاحة المكتبة الوطنيّة في اسكتلندا",
+      "year": "١٠ أيلول ١٩٣٢",
+      "locator": "C.578.M.285.1932.VI، باب تفسير المادّة الأولى وموضعا وصف المسافة عن الضفّة اليمنى",
+      "url": "https://deriv.nls.uk/dcn23/1940/7098/194070984.23.pdf#page=2",
+      "type": "تقرير لجنة حدود وقراءة لاتفاق",
+      "note": "يورد التقرير مسافتين ضمن قراءتين، ويحتاج كلّ رقم إلى ربطه بكلام صاحبه."
+    },
+    {
+      "id": "lon-c578-albu-kemal-1920-practical-boundary-arrangement",
+      "title": "ترتيب أيّار ١٩٢٠ في وصف لجنة الحدود",
+      "by": "عصبة الأمم، لجنة دراسة الحدود بين سورية والعراق",
+      "year": "٥ أيّار ١٩٢٠ في الوقائع؛ تقرير ١٩٣٢",
+      "locator": "C.578.M.285.1932.VI، الفصل الرابع، المقطع الذي يصف اتفاق ليجمن وقرى الضفّتين",
+      "url": "https://deriv.nls.uk/dcn23/1940/7098/194070984.23.pdf",
+      "type": "نقل تاريخيّ في تقرير لجنة",
+      "note": "يذكر الموقّعين والقرى بحسب الضفّة، ويصف الحدّ الفعليّ في زمن اللجنة.",
+      "original": "lon-c578-albu-kemal-1932-frontier-article-interpretations",
+      "relation": "موضع آخر من تقرير لجنة الحدود نفسه"
+    },
+    {
+      "id": "lon-c578-albu-kemal-april-1932-field-hearings",
+      "title": "انتقال لجنة الحدود إلى البوكمال ودير الزور سنة ١٩٣٢",
+      "by": "عصبة الأمم، لجنة دراسة الحدود بين سورية والعراق",
+      "year": "نيسان ١٩٣٢",
+      "locator": "C.578.M.285.1932.VI، وصف المرحلة الميدانيّة في ٩–١٧ نيسان والاستماع لأهالي الضفّتين",
+      "url": "https://deriv.nls.uk/dcn23/1940/7098/194070984.23.pdf",
+      "type": "تقرير عن المعاينة الميدانيّة",
+      "note": "يربط التقرير الانتقال إلى البوكمال بمقابلات عن السوق والقرى والتوزّع على الضفّتين.",
+      "original": "lon-c578-albu-kemal-1932-frontier-article-interpretations",
+      "relation": "قراءة فصل أعمال اللجنة من التقرير نفسه"
+    },
+    {
+      "id": "lon-c578-boundary-maps-1-2-3a-3b-scales-1932",
+      "title": "أرقام ملحقات خرائط الحدود ومقاييسها في تقرير ١٩٣٢",
+      "by": "عصبة الأمم، فهرس ملحقات تقرير لجنة الحدود",
+      "year": "١٩٣٢",
+      "locator": "قائمة ملحقات الخرائط ١ و٢ و٣أ و٣ب، الناشر الطوبوغرافيّ والمقاييس",
+      "url": "https://deriv.nls.uk/dcn23/1940/7098/194070984.23.pdf#page=6",
+      "type": "قائمة رسميّة بخرائط التقرير",
+      "note": "يميّز الفهرس خريطة تفسير الخطوط من لوحتي مقترح اللجنة.",
+      "original": "lon-c578-albu-kemal-1932-frontier-article-interpretations",
+      "relation": "قائمة ملحقات التقرير نفسه"
+    },
+    {
+      "id": "loc-lon-syria-iraq-frontier-annex-map2",
+      "title": "اللوحة الثانية من تقرير الحدود السوريّة العراقيّة",
+      "by": "عصبة الأمم، مكتبة الكونغرس",
+      "year": "١٩٣٢",
+      "locator": "جرد الملحق الثاني، كود g7461f.ct000889b، بيان تفسير الخطوط",
+      "url": "https://www.loc.gov/resource/g7461f.ct000889b/",
+      "type": "قيد خريطة محفوظة",
+      "note": "يميّز الوصف تفسير حكومتَي الانتداب من اقتراح اللجنة."
+    },
+    {
+      "id": "nantes-frontier-paper-abu-kemal-1932-1933-385",
+      "title": "خرائط البوكمال وأعمال الطوبوغرافيا في صندوق 1SL/1/385",
+      "by": "الأرشيف الدبلوماسيّ الفرنسيّ، مركز نانت",
+      "year": "ملفّ ١٩٣٢–١٩٣٣ يتضمّن خرائط أقدم",
+      "locator": "1SL/1/385، خرائط البوكمال والجزيرة وذكر خرائط سنة ١٩٢٣ والأعمال المساحيّة",
+      "url": "https://archivesdiplomatiques.diplomatie.gouv.fr/media/fcc548d1-cd1e-4ca9-9fd0-c25b65f5a13c.pdf#page=57",
+      "type": "جرد ملفّ أرشيفيّ للخرائط والمراسلات",
+      "note": "الفهرس يصف مواضع الخرائط وأعمال المسح، ويُطلب الأصل لقراءة مفتاح اللوحة."
+    },
+    {
+      "id": "lon-c578-albu-kemal-1895-foundation-and-municipal-report",
+      "title": "عمران البوكمال وعدد أهلها في شهادة لجنة سنة ١٩٣٢",
+      "by": "عصبة الأمم، لجنة دراسة الحدود بين سورية والعراق",
+      "year": "١٩٣٢، وفيه رواية عن سنة ١٨٩٥",
+      "locator": "القسم الاقتصاديّ، فقرة Albu Kemal التي تذكر القائمقام والتجّار وتقدير السكان",
+      "url": "https://deriv.nls.uk/dcn23/1940/7098/194070984.23.pdf",
+      "type": "تقرير لجنة يتضمّن وصفًا للعمران وتقديرًا للسكان",
+      "note": "تورد اللجنة ١٨٩٥ بوصفها سنة تأسيسها في روايتها، وتذكر تقدير السكان في زمن المعاينة.",
+      "original": "lon-c578-albu-kemal-1932-frontier-article-interpretations",
+      "relation": "قراءة القسم الاقتصاديّ في التقرير نفسه"
+    },
+    {
+      "id": "muqaddasi-aqalim-furat-and-khabur-nawahi-p56",
+      "title": "ناحيتا الفرات والخابور في مختصر المقدسيّ للفقهاء",
+      "by": "شمس الدين المقدسيّ، أحسن التقاسيم في معرفة الأقاليم",
+      "year": "القرن الرابع الهجريّ",
+      "locator": "ص ٥٦، باب اختصرناه للفقهاء، سطور ناحية الفرات وناحية الخابور",
+      "url": "https://najafdesertlibrary.com/book/%D8%A3%D8%AD%D8%B3%D9%86-%D8%A7%D9%84%D8%AA%D9%82%D8%A7%D8%B3%D9%8A%D9%85-%D9%81%D9%8A-%D9%85%D8%B9%D8%B1%D9%81%D8%A9-%D8%A7%D9%84%D8%A3%D9%82%D8%A7%D9%84%D9%8A%D9%85/v/1/p/56",
+      "type": "نصّ جغرافيّ تراثيّ مرقمن",
+      "note": "يفرد المؤلّف لكلّ ناحية مدينةً تتلوها المواضع التابعة لها في تصنيفه."
+    },
+    {
+      "id": "ibn-shaddad-qirqisiya-khabur-kura-p138",
+      "title": "قرقيسيا قصبة كورة الخابور في الأعلاق الخطيرة",
+      "by": "عزّ الدين ابن شدّاد، الأعلاق الخطيرة في ذكر أمراء الشام والجزيرة",
+      "year": "القرن السابع الهجريّ",
+      "locator": "باب قرقيسيا، ص ١٣٨–١٣٩، من تعريف القصبة إلى فقرة سنة ٦٤٧هـ",
+      "url": "https://qurangallery.com/maktabah/book/758/p/139",
+      "type": "نصّ تاريخيّ تراثيّ مرقمن",
+      "note": "يعيّن المصبّ، ويسمّي ثلاثة مواضع في الكورة، ثمّ يورد أخبارًا عن تداول الولاية."
+    },
+    {
+      "id": "qudama-kharaj-maksin-qirqisiya-seven-farsakhs",
+      "title": "سنجار وماكسين وقرقيسيا في طريق قدامة بن جعفر",
+      "by": "قدامة بن جعفر، الخراج وصناعة الكتابة",
+      "year": "القرن الرابع الهجريّ",
+      "locator": "باب المسالك، فهرس PDF ص ٣٢، الطريق من بلد إلى قرقيسيا",
+      "url": "https://www.islamicbook.ws/adab/alkhraj-wsnaat-alktabt-.pdf#page=32",
+      "type": "نصّ مسالك تراثيّ مرقمن",
+      "note": "يدوّن مسافات المقاطع بالفراسخ، ويذكر موقع ماكسين على الخابور وقرقيسيا على النهرين."
+    },
+    {
+      "id": "qalqashandi-maksin-qirqisiya-and-sinjar-distances",
+      "title": "ماكسين بين قرقيسيا وسنجار في صبح الأعشى",
+      "by": "أحمد القلقشنديّ، صبح الأعشى في صناعة الإنشا",
+      "year": "أوائل القرن التاسع الهجريّ",
+      "locator": "المقالة الثانية، الباب الرابع، مدخل ماكسين بعد قرقيسيا",
+      "url": "https://www.al-eman.com/%D8%A7%D9%84%D9%83%D8%AA%D8%A8/%D8%B5%D8%A8%D8%AD%20%D8%A7%D9%84%D8%A3%D8%B9%D8%B4%D9%89%20%D9%81%D9%8A%20%D8%B5%D9%86%D8%A7%D8%B9%D8%A9%20%D8%A7%D9%84%D8%A5%D9%86%D8%B4%D8%A7%20(%D9%86%D8%B3%D8%AE%D8%A9%20%D9%85%D9%86%D9%82%D8%AD%D8%A9)/i843&n76&p1",
+      "type": "نصّ جغرافيّ منقول في مصنّف تراثيّ",
+      "note": "ينسب المؤلّف مقادير المسير إلى العزيزيّ ويورد موقع البلدة استنادًا إلى اللباب."
+    },
+    {
+      "id": "qalqashandi-qirqisiya-approximate-coordinates",
+      "title": "طول قرقيسيا وعرضها في نقل القلقشنديّ عن أبي الفداء",
+      "by": "أحمد القلقشنديّ، صبح الأعشى في صناعة الإنشا",
+      "year": "أوائل القرن التاسع الهجريّ",
+      "locator": "المقالة الثانية، الباب الرابع، مدخلا قرقيسيا وسنجار",
+      "url": "https://www.al-eman.com/%D8%A7%D9%84%D9%83%D8%AA%D8%A8/%D8%B5%D8%A8%D8%AD%20%D8%A7%D9%84%D8%A3%D8%B9%D8%B4%D9%89%20%D9%81%D9%8A%20%D8%B5%D9%86%D8%A7%D8%B9%D8%A9%20%D8%A7%D9%84%D8%A5%D9%86%D8%B4%D8%A7%20(%D9%86%D8%B3%D8%AE%D8%A9%20%D9%85%D9%86%D9%82%D8%AD%D8%A9)/i843&n76&p1",
+      "type": "نصّ جغرافيّ منقول في مصنّف تراثيّ",
+      "note": "يسبق الأرقام بإسنادها إلى تقويم البلدان ويسمّيها قياسًا.",
+      "original": "qalqashandi-maksin-qirqisiya-and-sinjar-distances",
+      "relation": "مدخل قرقيسيا في الباب نفسه الذي يضمّ مدخل ماكسين."
+    },
+    {
+      "id": "abufida-taqwim-coordinate-differences-method-p80",
+      "title": "اختلاف الطول والعرض في مقدّمة تقويم البلدان",
+      "by": "أبو الفداء، تقويم البلدان",
+      "year": "القرن الثامن الهجريّ",
+      "locator": "ص ٨٠، الفقرة التي يشرح فيها اختلاف كتب الأطوال والعروض",
+      "url": "https://books.rafed.net/view/2296/page/80",
+      "type": "مقدّمة منهجيّة لنصّ جغرافيّ مرقمن",
+      "note": "يذكر أبو الفداء أصوله ومراتب التقريب وصعوبة وصف حدود الأقاليم بالجهات الأربع."
+    },
+    {
+      "id": "pierre-middle-euphrates-rahba-and-tall-marwaniya-p73",
+      "title": "الرحبة وتلّ المروانيّة في عرض نتائج مسح الفرات الأوسط",
+      "by": "سيمون بيير، رسالة ماجستير في القبائل العربيّة المسيحيّة، قسم الاستيطان في وادي الفرات",
+      "year": "٢٠١٧؛ عرض لدراسة ٢٠٠١",
+      "locator": "ص ٧٢–٧٣، الفقرة عن ماري أوديل روسيه والحاشية ٥٣٦",
+      "url": "https://www.culture-islam.fr/wp-content/uploads/2022/03/PIERRE-Simon-M%C3%A9moire-M2-Tribus-Arabes-Chr%C3%A9tiennes2.pdf#page=73",
+      "type": "عرض بحثيّ لنتائج مسح وإحالة إلى أصلها",
+      "note": "يلخّص قراءة روسيه عن تلّ المروانيّة وتوسّع الرحبة؛ التعيين المعتمد هنا بمرتبة النقل."
+    },
+    {
+      "id": "bcai-berthier-euphrates-ceramic-survey-review-2003",
+      "title": "كيف أُرّخت مراحل الاستيطان في مسح الفرات الأوسط؟",
+      "by": "Bulletin critique des Annales islamologiques، مراجعة كتاب بإشراف صوفي برتييه",
+      "year": "٢٠٠٣؛ الكتاب المراجع ٢٠٠١",
+      "locator": "العدد ١٩، مراجعة Peuplement rural، فقرة الفخّار والتأريخ المطلق",
+      "url": "https://www.persee.fr/doc/bcai_0259-7373_2003_num_19_1_1005_t5_0107_0000_1",
+      "type": "مراجعة أكاديميّة منشورة",
+      "note": "تصف بناء تسلسل المراحل من أنماط الفخّار ووسائل التأريخ المطلقة في المسح."
+    },
+    {
+      "id": "ams-levant-k421-deir-sheet3-1943-margins",
+      "title": "لوحة دير الزور رقم ٣ في سلسلة بلاد الشام",
+      "by": "خدمة الخرائط الأميركيّة، النسخة الرقميّة من مجموعة بيري–كاستانييدا",
+      "year": "١٩٤٣؛ أصل فرنسيّ مؤرّخ في كانون الثاني ١٩٤٢ في الهامش",
+      "locator": "AMS 1، Sheet 3، عنوان اللوحة وهامش النشر أسفل اليمين ومفتاح اللوحات المجاورة",
+      "url": "https://commons.wikimedia.org/wiki/File:Map_by_the_US_Army_Map_Service_-_Deir_Ez_Zor_-_levant_500k_-_txu-pclmaps-oclc-6637272-deir-ez-zor-3-1943.jpg",
+      "type": "خريطة تاريخيّة مصوّرة",
+      "note": "يصرّح الهامش بأنّ إعادة الإنتاج في ١٩٤٢ اعتمدت أصلًا فرنسيًّا ورافقتها مراجعة تهجئة الأسماء."
+    },
+    {
+      "id": "pcl-levant-k421-sheet-index-deir-and-abukamal",
+      "title": "دليل لوحات دير الزور والرقّة والبوكمال في سلسلة K421",
+      "by": "مكتبات جامعة تكساس في أوستن، مجموعة بيري–كاستانييدا",
+      "year": "سلسلة من ١٩٤٢؛ فهرس رقميّ",
+      "locator": "فهرس Levant Maps، اللوحات ٢ و٣ و٦، مقياس ١:٥٠٠٬٠٠٠",
+      "url": "https://maps.lib.utexas.edu/maps/ams/levant_500k/index.html",
+      "type": "فهرس مكتبة للخرائط",
+      "note": "يفهرس لوحتَي الدير والبوكمال على حدة؛ أصل اللوحة ذو إتاحة بديلة مصوّرة."
+    },
+    {
+      "id": "jica-deir-sewerage-maps-2006-2025-appendix9",
+      "title": "خريطتا الصرف الصحيّ في دير الزور، أساس ٢٠٠٦ وأفق ٢٠٢٥",
+      "by": "الوكالة اليابانيّة للتعاون الدوليّ «جايكا»، التقرير النهائيّ لدراسة الصرف الصحيّ في سورية",
+      "year": "آذار ٢٠٠٨",
+      "locator": "الملحق ٩، AM9-7 وAM9-8، الشكل A9.1.5 وخانة محطّتَي المعالجة",
+      "url": "https://openjicareport.jica.go.jp/pdf/11879103_03.pdf#page=7",
+      "type": "لوحتان موضوعيّتان في ملحق تخطيطيّ",
+      "note": "عنوان اللوحة الثانية ٢٠٢٥، بينما تحتها رقم مبتور إلى 205. مفتاح اللوحتين يفرّق بين المنطقة والناحية والنسبة."
+    },
+    {
+      "id": "sprawlmap-deir-ez-zor-street-additions-sndi",
+      "title": "إضافات الشوارع في دير الزور حسب الفترات على Sprawlmap",
+      "by": "كريس بارينغتون لي وآدم ميلارد بول، مشروع Urban Connectivity",
+      "year": "سلسلة إضافات حتى ٢٠٢٠",
+      "locator": "صفحة دير الزور، قسم Trends، الرسم وشرح شبكة ٢٠٢٠ المجمّعة",
+      "url": "https://sprawlmap.org/trends/syria/dayrazzawr/deirezzor/trends.html",
+      "type": "عرض بيانات مكانيّة محلّية",
+      "note": "يفصل بين حجم الشوارع المضافة ودرجة اتصالها في كلّ فترة وقيمة الشبكة بكاملها."
+    },
+    {
+      "id": "barrington-millard-urban-network-disconnectedness-method-2019",
+      "title": "منهج قياس اتصال الشوارع في دراسة الشبكات الحضريّة",
+      "by": "كريس بارينغتون لي وآدم ميلارد بول، PLOS ONE",
+      "year": "٢٠١٩",
+      "locator": "المنهج، تعريف الحواف وتعيين نطاق الشبكة الحضريّة، فقرة OpenStreetMap",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0223078",
+      "type": "منهج بحث علميّ محكّم",
+      "note": "يشرح طريقة حصر الشبكة الحضريّة ومصادر البيانات، والفرق بين كثافة البناء وترابط الشوارع."
+    },
+    {
+      "id": "mapaction-pcode-deir-named-units-reference-p55",
+      "title": "رموز المنطقة والناحية والموضع في مرجع دير الزور",
+      "by": "MapAction، Syria P-code Reference Map v2",
+      "year": "نسخة مرجعيّة مرقمنة",
+      "locator": "صفحة PDF ٥٥، تسميات دير الزور ومَوحَسن والبصيرة والميادين وذيبان والبوكمال",
+      "url": "https://maps.mapaction.org/dataset/abdd0045-070f-4e58-aeec-cfe3b6c582ce/resource/9a2c95c8-f563-4b29-98e0-194d32f817b1/download/ma8000syrpcodereferencev2.pdf#page=55",
+      "type": "خريطة مرجعيّة للترميز الإداريّ",
+      "note": "تبرز تسميات تحمل أسماء متطابقة لكنّها تتبع مستويات مختلفة في الفهرس."
+    },
+    {
+      "id": "mapaction-pcode-deir-border-settlements-reference-p67",
+      "title": "علامات التجمّعات والناحية المحيطة بالبوكمال في مرجع الترميز",
+      "by": "MapAction، Syria P-code Reference Map v2",
+      "year": "نسخة مرجعيّة مرقمنة",
+      "locator": "صفحة PDF ٦٧، الحزام الجنوبيّ الشرقيّ، رموز البوكمال والسوسة والجلاء وهجين",
+      "url": "https://maps.mapaction.org/dataset/abdd0045-070f-4e58-aeec-cfe3b6c582ce/resource/9a2c95c8-f563-4b29-98e0-194d32f817b1/download/ma8000syrpcodereferencev2.pdf#page=67",
+      "type": "خريطة مرجعيّة لترميز التجمّعات",
+      "note": "تظهر رموز تبدأ بحرف C إلى جوار أرقام النواحي التي تبدأ بـ SY.",
+      "original": "mapaction-pcode-deir-named-units-reference-p55",
+      "relation": "صفحة أخرى من إصدار دليل الرموز نفسه."
+    },
+    {
+      "id": "hdx-syria-cod-ab-v02-2024-index",
+      "title": "طبقات الحدود الإداريّة السوريّة في نسخة البيانات الإنسانيّة ٠٢",
+      "by": "بوّابة جيو ديسكفري بجامعة ويسكونسن–ميلووكي، وصف بيانات HDX",
+      "year": "١ نيسان ٢٠٢٤، تاريخ البيانات كما في الوصف",
+      "locator": "السجلّ 356a63e9-90aa-4b9c-a938-58ef24469c00، مستويات Admin 1–3",
+      "url": "https://geodiscovery.uwm.edu/catalog/hdx-356a63e9-90aa-4b9c-a938-58ef24469c00",
+      "type": "فهرس مجموعة بيانات جغرافيّة",
+      "note": "يفصل مستويات المحافظة والمنطقة والناحية للطبقة المنشورة."
+    },
+    {
+      "id": "kassioun-mayadin-planning-zones-objections-2016",
+      "title": "خبر إدخال مناطق عقاريّة في مخطّط مدينة الميادين",
+      "by": "قاسيون",
+      "year": "٢٠١٦",
+      "locator": "تكليف اللجان الإقليميّة، وفقرتا إدخال مراكز إداريّة وحدائق وأراضٍ",
+      "url": "https://kassioun.org/syria/item/46681%3A20364",
+      "type": "متابعة صحفيّة لمخطّط تنظيميّ",
+      "note": "يصف المقال التكليف والأصناف المعنيّة ويطلب مقارنة اللوحات القديمة والجديدة."
+    },
+    {
+      "id": "kassioun-abu-kamal-sukkariyya-planning-decision-5642",
+      "title": "العقاران ٢٠٤٦ و٢٠٤٥ وذكر فصل السكّريّة عن البوكمال",
+      "by": "قاسيون",
+      "year": "٢٠١٦",
+      "locator": "فقرتا العقارين والفقرة الأخيرة التي تورد القرار ٥٦٤٢ في ١٥ تمّوز ٢٠٠٠",
+      "url": "https://kassioun.org/syria/item/48790-22536",
+      "type": "متابعة صحفيّة في الصفة التنظيميّة",
+      "note": "يسند المقال رقم القرار وتاريخه ويصف ما آل إليه التنفيذ بحسب مصدره."
+    },
+    {
+      "id": "logcluster-deir-governorate-2014-map-levels",
+      "title": "لوحة محافظة دير الزور رقم LogCluster-SYR-006-A0",
+      "by": "مجموعة الخدمات اللوجستيّة، برنامج الأغذية العالميّ",
+      "year": "٢٠١٤",
+      "locator": "عنوان اللوحة، مفتاح مستويات الحدود، ورقمها ومصادر البيانات",
+      "url": "https://logcluster.org/sites/default/files/public/maps/lcsyr006a2l20141002dezc.pdf#page=1",
+      "type": "لوحة خرائطيّة مؤرّخة",
+      "note": "تبيّن اللوحة المحافظة والمراكز والتقسيمات وفق رموز دليلها."
+    },
+    {
+      "id": "mapaction-deir-governorate-pcoded-districts-2016",
+      "title": "محافظة دير الزور ونواحيها في لوحة MapAction",
+      "by": "MapAction",
+      "year": "٢٩ تمّوز ٢٠١٦",
+      "locator": "معرّف الصفحة 217-2938، وصف أسماء المناطق والنواحي والرموز المكانيّة",
+      "url": "https://maps.mapaction.org/dataset/217-2938",
+      "type": "بطاقة لوحة تقسيم إداريّ",
+      "note": "يعرّف الناشر الورقة بوصفها مرجعًا لحدود النواحي وأسمائها ورموزها."
+    },
+    {
+      "id": "unosat-deir-road-assessment-analysis-extent-2017",
+      "title": "نطاق لوحة الطرق والمرافق الحضرية لدير الزور",
+      "by": "اليونوسات، معهد الأمم المتحدة للتدريب والبحث",
+      "year": "تحليل ٩ تشرين الثاني ٢٠١٧؛ نشر ١١ كانون الأوّل ٢٠١٧",
+      "locator": "صدر اللوحة ومفتاح Analysis Extent وبيان المقياس ١:٢٠٬٠٠٠ ومصدر الطرق",
+      "url": "https://unosat.org/static/unosat_filesystem/1197/UNOSAT_A3_Deir_Ez_Zor_Damage_Points_20171109v2_o.pdf#page=1",
+      "type": "لوحة نطاق رصد مدنيّ للطرق",
+      "note": "يصرّح النصّ بأن اللوحة تخصّ جزءًا من المدينة؛ ويبيّن المفتاح حدود نطاق المعاينة."
+    },
+    {
+      "id": "arab-encyclopedia-abu-kamal-sukkariyya-1986",
+      "title": "اتّصال البوكمال بالسكريّة في وصف مخطّط ١٩٨٦",
+      "by": "داود جميان، الموسوعة العربيّة",
+      "year": "طبعة دمشق ١٩٩٨",
+      "type": "مقالة موسوعيّة جغرافيّة",
+      "locator": "فقرة الامتداد العمرانيّ شمالًا ومخطّط ١٩٨٦ في مادّة البوكمال",
+      "url": "https://mail.arab-ency.com.sy/details/1107",
+      "note": "تصف الموسوعة الاتصال العمرانيّ بالسكريّة وتورد عدّها حيًّا في المخطّط.",
+      "original": "ency-abu-kamal-sites-and-markets",
+      "relation": "فقرة مخصوصة في مادّة الموسوعة العربيّة نفسها"
     }
   ],
   "questions": [
@@ -27765,6 +28141,493 @@
         "abu-kamal"
       ],
       "period": "modern",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-mayadin-boukamal-shared-qada-line-decree236-1925-next",
+      "title": "أين تقع تلّ عفرة والدوّارة على خريطة الأقضية المعاصرة للقرار؟",
+      "summary": "تحيل مادّة البوكمال إلى حدّ تعرّفه مادّة الميادين، فيصحّ تتبّع الحدّ المشترك في النصّين.",
+      "next": "تُراجع طبعة خريطة السنجق ورسم الأسماء قبل تعيين أيّ خطّ على الأطلس.",
+      "refs": [
+        "sader-zor-decree236-1925-qada-boundaries-articles2-7",
+        "nantes-deir-sanjak-map-inventory-1929"
+      ],
+      "works": [
+        "deir-mayadin-boukamal-shared-qada-line-decree236-1925"
+      ],
+      "places": [
+        "deir",
+        "mayadin",
+        "abu-kamal"
+      ],
+      "period": "modern",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-raqqa-hasakeh-boundary-cross-references-decree236-next",
+      "title": "هل يوجد مخطّط يسمّي مواقع تلّ نقل ووصف الخابور في المادتين؟",
+      "summary": "تصف موادّ القرار حدودًا مشتركة، وتستعمل بعض أسماء المواضع أكثر من مرّة.",
+      "next": "تُقابل الإحالات بين موادّ القرار بصور خرائط الأقضية المنشورة عند الجهة الحافظة.",
+      "refs": [
+        "sader-zor-decree236-1925-qada-boundaries-articles2-7",
+        "sader-furat-jazira-separation-1930"
+      ],
+      "works": [
+        "deir-raqqa-hasakeh-boundary-cross-references-decree236"
+      ],
+      "places": [
+        "deir",
+        "raqqa",
+        "hasakeh-city"
+      ],
+      "period": "modern",
+      "status": "مفتوح"
+    },
+    {
+      "id": "siyal-east-municipality-decision-and-2010-local-petition-next",
+      "title": "ما خطّ الفصل الذي تعيّنه الصفحة ٣٤؟",
+      "summary": "يقيد الفهرس إنشاء بلديّة باسم السيّال الشرقيّ، وتنقل صحيفة اعتراضًا على فصل القرية في العام التالي.",
+      "next": "يُطلب متن القرار والمخطّط الملحق به ومحضر بدء العمل في البلديّة.",
+      "refs": [
+        "syria-gazette-siyal-east-municipality-decision30-2009",
+        "alanba-siyal-municipal-division-appeal-january-2010"
+      ],
+      "works": [
+        "siyal-east-municipality-decision-and-2010-local-petition"
+      ],
+      "places": [
+        "abu-kamal",
+        "al-siyal-sharqi-municipality-place"
+      ],
+      "period": "modern",
+      "status": "مفتوح"
+    },
+    {
+      "id": "suwar-village-and-nahiya-municipality-in-1971-register-next",
+      "title": "هل يضمّ قرار ٢٧٠٤ قرى أخرى إلى بلديّة الصوَر؟",
+      "summary": "يجمع عنوان القرار بين قرية هي موضع البلديّة وناحية تحمل اسمها.",
+      "next": "تُراجع صفحة العدد ٥١ وقيود الملاك البلديّ ومحضر بدء العمل.",
+      "refs": [
+        "gazette-suwar-municipality-establishment-decision-2704-1971",
+        "syrmh-zor-nahiya-appointments-95"
+      ],
+      "works": [
+        "suwar-village-and-nahiya-municipality-in-1971-register"
+      ],
+      "places": [
+        "al-suwar-town"
+      ],
+      "period": "modern",
+      "status": "مفتوح"
+    },
+    {
+      "id": "thiban-municipality-and-nahiya-decision2538-1971-next",
+      "title": "أين تقع حدود البلديّة في القرار أو بيانه المرفق؟",
+      "summary": "يُثبت الفهرس صفة مركز الناحية في عنوان القرار الذي أحدث البلديّة.",
+      "next": "يُستخرج نصّ العدد ٤٧ ويُقابل بجداول أسماء القرى في تعدادَي المنطقة.",
+      "refs": [
+        "gazette-thiban-municipality-decision-2538-1971",
+        "jica-deir-districts-subdistricts-1994-2004-population"
+      ],
+      "works": [
+        "thiban-municipality-and-nahiya-decision2538-1971"
+      ],
+      "places": [
+        "thiban-nahiya",
+        "mayadin"
+      ],
+      "period": "modern",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-temporary-register-and-building-lots-decrees-2011-next",
+      "title": "ما المهام التي نصّ عليها القراران ٧ و١٢؟",
+      "summary": "يفهرس العدد قرارين في يوم واحد لدائرتين تحمل كلّ واحدة منهما اسمًا خاصًّا.",
+      "next": "تُراجع صفحتا ٣٥ و٤٩ من العدد ٠٨ وتُقابل المهام بنظام المجلس الذي يشير إليه كلّ قرار.",
+      "refs": [
+        "syria-gazette-deir-temporary-registry-and-building-lots-2011"
+      ],
+      "works": [
+        "deir-temporary-register-and-building-lots-decrees-2011"
+      ],
+      "places": [
+        "deir"
+      ],
+      "period": "recent",
+      "status": "مفتوح"
+    },
+    {
+      "id": "abu-kamal-paris-boundary-1920-crossing-and-1932-interpretation-next",
+      "title": "ما الموضع الذي استعمله كلّ طرف لقياس المسافة من المدينة إلى الضفّة؟",
+      "summary": "تذكر المعاهدة العبور عند البوكمال، ثم يظهر اختلاف في تقدير بعدها عن الضفّة في التقرير.",
+      "next": "تُقابل وثائق تفسير الخريطة بعنوان البوكمال ومقياس اللوحة في كلّ نسخة.",
+      "refs": [
+        "league-treaty564-paris-euphrates-crossing-1920",
+        "lon-c578-albu-kemal-1932-frontier-article-interpretations"
+      ],
+      "works": [
+        "abu-kamal-paris-boundary-1920-crossing-and-1932-interpretation"
+      ],
+      "places": [
+        "abu-kamal"
+      ],
+      "period": "modern",
+      "status": "مفتوح"
+    },
+    {
+      "id": "abu-kamal-may-1920-practical-frontier-and-two-banks-next",
+      "title": "هل تُعرف كتابة أسماء القرى في النسخة العربيّة من ترتيب أيّار؟",
+      "summary": "يورد تقرير سنة ١٩٣٢ ترتيبًا أقدم من نصّ باريس ويصف القرى التي وقف عندها حدّ العمل الفعليّ.",
+      "next": "تُطلب الوثيقة المؤرّخة وتُقابل بتهجئة أسماء الضفّتين في خرائط اللجنة.",
+      "refs": [
+        "lon-c578-albu-kemal-1920-practical-boundary-arrangement",
+        "league-treaty564-paris-euphrates-crossing-1920"
+      ],
+      "works": [
+        "abu-kamal-may-1920-practical-frontier-and-two-banks"
+      ],
+      "places": [
+        "deir",
+        "abu-kamal"
+      ],
+      "period": "modern",
+      "status": "مفتوح"
+    },
+    {
+      "id": "abu-kamal-deir-field-hearings-1932-frontier-commission-next",
+      "title": "أين تحفظ نصوص الاستماع التي أشار إليها تقرير البوكمال؟",
+      "summary": "أقامت لجنة الحدود في البوكمال وسمعت إفادات عن القرى والسوق قبل انتقالها إلى دير الزور.",
+      "next": "يُطلب محضر جلسة نيسان أو ورقة ملحقة تسمّي موضوع كلّ إفادة وتاريخها.",
+      "refs": [
+        "lon-c578-albu-kemal-april-1932-field-hearings"
+      ],
+      "works": [
+        "abu-kamal-deir-field-hearings-1932-frontier-commission"
+      ],
+      "places": [
+        "deir",
+        "abu-kamal"
+      ],
+      "period": "modern",
+      "status": "مفتوح"
+    },
+    {
+      "id": "abu-kamal-scale-and-purpose-league-boundary-map-annexes-1932-next",
+      "title": "أيّ لوحة تُظهر مقطع البوكمال بأكبر مقياس في الملفّ؟",
+      "summary": "تفرّق القائمة بين خريطة لتفسيرات الخطّ ولوحتين أدقّ تعرضان مقترح اللجنة.",
+      "next": "تُراجع اللوحتان ٣أ و٣ب مع عنوان المنطقة ومقياسها في فهرس النسخ.",
+      "refs": [
+        "lon-c578-boundary-maps-1-2-3a-3b-scales-1932",
+        "loc-lon-syria-iraq-frontier-annex-map2"
+      ],
+      "works": [
+        "abu-kamal-scale-and-purpose-league-boundary-map-annexes-1932"
+      ],
+      "places": [
+        "deir",
+        "abu-kamal"
+      ],
+      "period": "modern",
+      "status": "مفتوح"
+    },
+    {
+      "id": "abu-kamal-nantes-map-folder-385-and-1923-cartography-next",
+      "title": "هل يتطابق رسم البوكمال في ملفّ نانت مع أيّ ملحق من تقرير العصبة؟",
+      "summary": "يفهرس صندوق المراسلات من ١٩٣٢ و١٩٣٣ خرائط أقدم وأوراق أعمال مساحيّة.",
+      "next": "تُراجع أوراق الصندوق وتُقابل مفاتيحها وأرقامها بالملحقات المنشورة.",
+      "refs": [
+        "nantes-frontier-paper-abu-kemal-1932-1933-385",
+        "lon-c578-boundary-maps-1-2-3a-3b-scales-1932"
+      ],
+      "works": [
+        "abu-kamal-nantes-map-folder-385-and-1923-cartography"
+      ],
+      "places": [
+        "abu-kamal",
+        "deir"
+      ],
+      "period": "modern",
+      "status": "مفتوح"
+    },
+    {
+      "id": "abu-kamal-settlement-growth-1895-in-1932-commission-account-next",
+      "title": "أي طور من البوكمال تعنيه سنة ١٨٩٥ في التقرير؟",
+      "summary": "يذكر التقرير تأسيس المدينة في روايته لسنة ١٨٩٥ ويقدّر سكانها زمن المعاينة بنحو ألفين.",
+      "next": "تُطلب سجلات القائمقامية ومخطّط قريب من ذلك التاريخ لتعيين موقع أعمال التأسيس.",
+      "refs": [
+        "lon-c578-albu-kemal-1895-foundation-and-municipal-report",
+        "ency-abu-kamal-sites-and-markets"
+      ],
+      "works": [
+        "abu-kamal-settlement-growth-1895-in-1932-commission-account"
+      ],
+      "places": [
+        "abu-kamal"
+      ],
+      "period": "modern",
+      "status": "مفتوح"
+    },
+    {
+      "id": "muqaddasi-furat-khabur-subregions-qirqisiya-araban-next",
+      "title": "أين تظهر الناحيتان في نسخ أخرى من أحسن التقاسيم؟",
+      "summary": "يفرّق المقدسيّ بين مرجعيّة قرقيسيا في ناحية الفرات ومرجعيّة عرابان في ناحية الخابور في قائمة واحدة.",
+      "next": "تقابل الصفحة في طبعتين وتثبّت ألفاظ المدينة والناحية وتقيّد صور أسماء المواضع المختلفة.",
+      "refs": [
+        "muqaddasi-aqalim-furat-and-khabur-nawahi-p56",
+        "ibn-shaddad-qirqisiya-khabur-kura-p138",
+        "qalqashandi-maksin-qirqisiya-and-sinjar-distances"
+      ],
+      "works": [
+        "muqaddasi-furat-khabur-subregions-qirqisiya-araban"
+      ],
+      "places": [
+        "busayrah",
+        "anah-town",
+        "lower-rahba-excavations-below-castle",
+        "medieval-araban-khabur-register-place",
+        "medieval-maksin-khabur-register-place"
+      ],
+      "period": "medieval",
+      "status": "مفتوح"
+    },
+    {
+      "id": "ibn-shaddad-qirqisiya-as-seat-of-khabur-next",
+      "title": "كيف ترد قرقيسيا والخابور في تواريخ القرن السابع الهجريّ الأخرى؟",
+      "summary": "يسمّي ابن شدّاد قرقيسيا قصبة كورة الخابور ويضع معها ثلاثة مواضع، ثمّ يؤرّخ خبرًا يختلف فيه تعيين مَن يحكم المدينة والخابور.",
+      "next": "تُقابَل فقرة ٦٤٧هـ بالأخبار المؤرّخة عن صاحب الموصل وصاحب حلب ويُضبط تعلّق كلّ عبارة بموضعها.",
+      "refs": [
+        "ibn-shaddad-qirqisiya-khabur-kura-p138",
+        "muqaddasi-aqalim-furat-and-khabur-nawahi-p56"
+      ],
+      "works": [
+        "ibn-shaddad-qirqisiya-as-seat-of-khabur"
+      ],
+      "places": [
+        "busayrah",
+        "medieval-araban-khabur-register-place",
+        "medieval-maksin-khabur-register-place"
+      ],
+      "period": "medieval",
+      "status": "مفتوح"
+    },
+    {
+      "id": "qudama-maksin-qirqisiya-route-stage-distances-next",
+      "title": "كيف تُقرأ أسماء المنازل الوسيطة في كتب المسالك؟",
+      "summary": "يتّفق نصّا قدامة والقلقشنديّ على سبعة فراسخ للمقطع الأخير، ويحتفظان بمقادير مختلفة في وصف الصلة بسنجار.",
+      "next": "تقابَل رواية قدامة مع نصوص المسير المجاورة، ويظلّ إسناد الاسم إلى موقع معاصر مرتبطًا بقرينة مستقلّة.",
+      "refs": [
+        "qudama-kharaj-maksin-qirqisiya-seven-farsakhs",
+        "qalqashandi-maksin-qirqisiya-and-sinjar-distances"
+      ],
+      "works": [
+        "qudama-maksin-qirqisiya-route-stage-distances"
+      ],
+      "places": [
+        "busayrah",
+        "medieval-maksin-khabur-register-place"
+      ],
+      "period": "medieval",
+      "status": "مفتوح"
+    },
+    {
+      "id": "qirqisiya-coordinate-estimate-abufida-and-qalqashandi-next",
+      "title": "ما أصل الرقمين الواردين لقرقيسيا في طبعات تقويم البلدان؟",
+      "summary": "يقدّم القلقشنديّ موقع قرقيسيا بالأرقام نقلًا عن أبي الفداء، ويُبقي وصف المصبّ شاهدًا مكانيًّا مستقلًّا عن القياس.",
+      "next": "يُراجع صفّ المدينة في نسخ التقويم ويُضبط موضع علامة القياس ومصدر الرقم قبل أيّ مقارنة خرائطيّة.",
+      "refs": [
+        "qalqashandi-qirqisiya-approximate-coordinates",
+        "abufida-taqwim-coordinate-differences-method-p80",
+        "ibn-shaddad-qirqisiya-khabur-kura-p138"
+      ],
+      "works": [
+        "qirqisiya-coordinate-estimate-abufida-and-qalqashandi"
+      ],
+      "places": [
+        "busayrah"
+      ],
+      "period": "medieval",
+      "status": "مفتوح"
+    },
+    {
+      "id": "tall-marwaniya-and-rahba-across-euphrates-survey-next",
+      "title": "أين تظهر حدود تلّ المروانيّة والرحبة على لوحات المسح؟",
+      "summary": "يعرض سيمون بيير نتائج مسح تميّز بين تلّ على الضفّة اليسرى ومدينة الرحبة التي اتّسعت قبالته لاحقًا.",
+      "next": "يُفهرَس الرسم الأصليّ لكلّ موضع مع مقياسه ومادة التأريخ المستخدمة، ويُوثّق موضع الشاهد الذي يسند ترتيب المساحتين.",
+      "refs": [
+        "pierre-middle-euphrates-rahba-and-tall-marwaniya-p73",
+        "muqaddasi-aqalim-furat-and-khabur-nawahi-p56",
+        "bcai-berthier-euphrates-ceramic-survey-review-2003"
+      ],
+      "works": [
+        "tall-marwaniya-and-rahba-across-euphrates-survey"
+      ],
+      "places": [
+        "lower-rahba-excavations-below-castle",
+        "rahba-castle",
+        "busayrah",
+        "anah-town",
+        "tall-marwaniya-euphrates-historical-place"
+      ],
+      "period": "medieval",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-k421-1943-sheet-margins-and-chart-footprint-next",
+      "title": "أيّ أسماء بقيت على حالها بعد إعادة إنتاج اللوحة؟",
+      "summary": "تشرح الهوامش كيف انتقلت اللوحة من أصل فرنسيّ إلى طبعة أعيد فيها ضبط الأسماء، ويبيّن مفتاحها مسار الوصل بلوحة البوكمال.",
+      "next": "يُتتبّع أصل كانون الثاني ١٩٤٢ ويُقابل معه هجاء مجموعة مواضع عند التقاء الخابور بالفرات.",
+      "refs": [
+        "ams-levant-k421-deir-sheet3-1943-margins",
+        "pcl-levant-k421-sheet-index-deir-and-abukamal"
+      ],
+      "works": [
+        "deir-k421-1943-sheet-margins-and-chart-footprint"
+      ],
+      "places": [
+        "deir",
+        "mayadin",
+        "busayrah",
+        "abu-kamal"
+      ],
+      "period": "modern",
+      "status": "مفتوح"
+    },
+    {
+      "id": "jica-deir-sewerage-baseline-2006-horizon-2025-map-next",
+      "title": "ما الأعمال التي خرجت من لوحة أفق ٢٠٢٥ إلى سجلات التنفيذ؟",
+      "summary": "يقابل ملحق جايكا لوحة الأساس بأفق التخطيط، ويضيف إلى اللوحة الثانية موضعَي معالجة مرقّمين.",
+      "next": "تُقابَل علامتا المعالجة بوثائق التسليم والتشغيل، وتُقرأ كلّ وصلة شبكة بموجب تاريخها ومنطقة الخدمة الفعليّة.",
+      "refs": [
+        "jica-deir-sewerage-maps-2006-2025-appendix9"
+      ],
+      "works": [
+        "jica-deir-sewerage-baseline-2006-horizon-2025-map"
+      ],
+      "places": [
+        "deir",
+        "mayadin",
+        "abu-kamal",
+        "tabni-town",
+        "al-kasra-nahiya-deir"
+      ],
+      "period": "modern",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-street-network-sndi-construction-cohorts-1975-2020-next",
+      "title": "هل يمكن ربط دفعة ١٩٩١–٢٠٠٥ بمحاور توسّع موثّقة في المدينة؟",
+      "summary": "يقيس رسم Sprawlmap بنية اتصال الشوارع، ويضع قمّة الانفصال بين إضافات ١٩٩١–٢٠٠٥ مع حساب مستقلّ للشبكة المجمّعة.",
+      "next": "تُقابَل الخرائط والصور المؤرّخة بسجلات فتح الشوارع، وتُميّز الدفعة المرسومة من تاريخ اعتماد المخطّط.",
+      "refs": [
+        "sprawlmap-deir-ez-zor-street-additions-sndi",
+        "barrington-millard-urban-network-disconnectedness-method-2019"
+      ],
+      "works": [
+        "deir-street-network-sndi-construction-cohorts-1975-2020"
+      ],
+      "places": [
+        "deir"
+      ],
+      "period": "recent",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-mapaction-pcodes-town-district-and-subdistrict-names-next",
+      "title": "هل يحتفظ رمز الناحية بشكل الحدّ نفسه في كلّ إصدار؟",
+      "summary": "يمنع رقم المستوى الإداريّ الخلط بين الوحدات المتشابهة الاسم، وتخصّ الخريطة التجمّعات بعلامات إضافيّة.",
+      "next": "تُستخرج بطاقتا البيانات وتواريخ التعديل أولًا، ثمّ تُقارَن الأشكال ووصف وحداتها قبل وصل أيّ مجموع سكانيّ.",
+      "refs": [
+        "mapaction-pcode-deir-named-units-reference-p55",
+        "hdx-syria-cod-ab-v02-2024-index",
+        "mapaction-pcode-deir-border-settlements-reference-p67"
+      ],
+      "works": [
+        "deir-mapaction-pcodes-town-district-and-subdistrict-names"
+      ],
+      "places": [
+        "deir",
+        "mayadin",
+        "abu-kamal",
+        "busayrah",
+        "thiban-nahiya",
+        "al-jalaa-nahiya",
+        "susah-abu-kamal"
+      ],
+      "period": "recent",
+      "status": "مفتوح"
+    },
+    {
+      "id": "mayadin-cadastral-zones-proposed-inclusion-planning-2016-next",
+      "title": "ما اللوحات التي تعيّن العقارات التي درستها اللجان؟",
+      "summary": "يصف الخبر تكليف لجان إقليميّة ويذكر أنواع الأراضي التي شملها النقاش.",
+      "next": "تُراجع نسخة المخطّط السابق واللوحة المعدّلة ومحاضر قرارات اللجان عند الجهة الحافظة.",
+      "refs": [
+        "kassioun-mayadin-planning-zones-objections-2016"
+      ],
+      "works": [
+        "mayadin-cadastral-zones-proposed-inclusion-planning-2016"
+      ],
+      "places": [
+        "mayadin"
+      ],
+      "period": "recent",
+      "status": "مفتوح"
+    },
+    {
+      "id": "abu-kamal-sukkariyya-zoning-and-municipal-separation-report-next",
+      "title": "أين قيد القرار ٥٦٤٢ ومحضر مباشرة بلديّة السكّريّة؟",
+      "summary": "يضع تقرير المخطّط عقارين في موضعين من النقاش ويورد رقم قرار إحداث البلديّة.",
+      "next": "تُراجع أضبارة القرار واللوحات المعدّلة وكتب المباشرة قبل تأريخ الفصل الفعليّ.",
+      "refs": [
+        "arab-encyclopedia-abu-kamal-sukkariyya-1986",
+        "kassioun-abu-kamal-sukkariyya-planning-decision-5642"
+      ],
+      "works": [
+        "abu-kamal-sukkariyya-zoning-and-municipal-separation-report"
+      ],
+      "places": [
+        "abu-kamal",
+        "sukkariyya-abu-kamal-planning-edge"
+      ],
+      "period": "recent",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-governorate-two-reference-maps-logcluster-mapaction-next",
+      "title": "هل يظهر تعديل محدّد في حدّ ناحية بين اللوحتين؟",
+      "summary": "تقابل الدراسة مفتاح لوحة برنامج الأغذية بدليل MapAction للنواحي والأسماء والرموز.",
+      "next": "تُقابل اللوحتان بعد توحيد الأسماء والرموز والمقياس ويُطلب سند القرار لكلّ فرق.",
+      "refs": [
+        "logcluster-deir-governorate-2014-map-levels",
+        "mapaction-deir-governorate-pcoded-districts-2016"
+      ],
+      "works": [
+        "deir-governorate-two-reference-maps-logcluster-mapaction"
+      ],
+      "places": [
+        "deir",
+        "mayadin",
+        "abu-kamal"
+      ],
+      "period": "recent",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-2015-city-boundary-and-2017-urban-map-analysis-extent-next",
+      "title": "هل يوجد أصل مصادق عليه للحدّ الذي اعتمده موئل الأمم المتحدة؟",
+      "summary": "تقرأ الدراسة الفرق بين نطاق مسح يتّخذ حدّ سنة ٢٠٠٦ مرجعًا ونطاق لوحة ترصد جزءًا حضريًّا سنة ٢٠١٧.",
+      "next": "تُقابل خرائط البلدية وقرار التوسيع مع حدود المسح والمعاينة بحسب عنوان كلّ خريطة.",
+      "refs": [
+        "unhabitat-deir-2015-method",
+        "unosat-deir-road-assessment-analysis-extent-2017"
+      ],
+      "works": [
+        "deir-2015-city-boundary-and-2017-urban-map-analysis-extent"
+      ],
+      "places": [
+        "deir"
+      ],
+      "period": "recent",
       "status": "مفتوح"
     }
   ],
@@ -79534,6 +80397,1293 @@
         }
       ],
       "question": "dura-ifpo-20124-20125-oblique-photograph-registers-next"
+    },
+    {
+      "id": "deir-mayadin-boukamal-shared-qada-line-decree236-1925",
+      "title": "الحدّ بين قضائي الميادين والبوكمال في القرار ٢٣٦ لسنة ١٩٢٥",
+      "summary": "تحيل مادّة البوكمال إلى حدّ تعرّفه مادّة الميادين، فيصحّ تتبّع الحدّ المشترك في النصّين.",
+      "scope": "المادتان الرابعة والخامسة من قرار تحديد لواء دير الزور.",
+      "places": [
+        "deir",
+        "mayadin",
+        "abu-kamal"
+      ],
+      "related": [
+        "zor-six-provisional-qada-seats-1925",
+        "deir-sanjak-1929-1930-map-in-nantes"
+      ],
+      "axis": "modern",
+      "period": "modern",
+      "topic": "المخطّطات وضمّ الأطراف",
+      "focus": "المادتان الرابعة والخامسة من قرار تحديد لواء دير الزور.",
+      "batch": 21,
+      "edition": 46,
+      "sections": [
+        {
+          "id": "west",
+          "title": "حدّ الميادين من جهة قضاء الدير",
+          "text": "تضع المادّة الرابعة حدّ الميادين الغربيّ عند خطّ أسماء تشمل رجم الخيل وسبعًا والحريجيّة بحسب صورة المطبوع، وتحيل إلى شروط وصف حدّ الدير في المادّة الثالثة.",
+          "grade": "original",
+          "refs": [
+            "sader-zor-decree236-1925-qada-boundaries-articles2-7"
+          ]
+        },
+        {
+          "id": "shared",
+          "title": "الحدّ الشرقيّ للميادين حدًّا غربيًّا للبوكمال",
+          "text": "تسمّي المادّة الرابعة تلّ عفرة في قضاء البوكمال والدوّارة في قضاء الميادين ضمن وصفها للجهة الشرقيّة. وتتخذ المادّة الخامسة الخطّ نفسه حدّ البوكمال الغربيّ.",
+          "grade": "original",
+          "refs": [
+            "sader-zor-decree236-1925-qada-boundaries-articles2-7"
+          ]
+        },
+        {
+          "id": "scale",
+          "title": "الإحالة إلى لوح السنجق",
+          "text": "يفهرس أرشيف نانت خريطة سنجق دير الزور في ملفّ من عامَي ١٩٢٩ و١٩٣٠. ويمكن مقابلة أسماء الحدّ في النصّ بلوحة الجهة الحافظة إذا أُتيحت، من دون تعيين حديث للمواضع من تشابه الاسم وحده.",
+          "grade": "single",
+          "refs": [
+            "sader-zor-decree236-1925-qada-boundaries-articles2-7",
+            "nantes-deir-sanjak-map-inventory-1929"
+          ]
+        }
+      ],
+      "question": "deir-mayadin-boukamal-shared-qada-line-decree236-1925-next"
+    },
+    {
+      "id": "deir-raqqa-hasakeh-boundary-cross-references-decree236",
+      "title": "الحدّ بين الدير والرقة والحسكة في إحالات قرار سنة ١٩٢٥",
+      "summary": "تصف موادّ القرار حدودًا مشتركة، وتستعمل بعض أسماء المواضع أكثر من مرّة.",
+      "scope": "الموادّ الثانية والثالثة والسادسة في نصّ تحديد الأقضية.",
+      "places": [
+        "deir",
+        "raqqa",
+        "hasakeh-city"
+      ],
+      "related": [
+        "zor-six-provisional-qada-seats-1925",
+        "upper-jazira-fiscal-chapter-285-1926"
+      ],
+      "axis": "geography",
+      "period": "modern",
+      "topic": "المخطّطات وضمّ الأطراف",
+      "focus": "الموادّ الثانية والثالثة والسادسة في نصّ تحديد الأقضية.",
+      "batch": 21,
+      "edition": 46,
+      "sections": [
+        {
+          "id": "reference",
+          "title": "إحالة مادّة الدير إلى مادّة الرقة",
+          "text": "تربط المادّة الثالثة الحدّ الغربيّ لقضاء الدير بالشروط الواردة في مادّة الرقة. وتشترك الإحالتان في أسماء منها تلّ نقل، فيما يتغيّر اتجاه الخطّ بحسب القضاء الموصوف.",
+          "grade": "original",
+          "refs": [
+            "sader-zor-decree236-1925-qada-boundaries-articles2-7"
+          ]
+        },
+        {
+          "id": "khabur",
+          "title": "المواضع بين الدير والحسكة",
+          "text": "تذكر المادّة الثالثة تلًّا على الخابور في وصف الحدّ الشماليّ للدير، وتُحيل مادّة الحسكة في حدّها الجنوبيّ والغربيّ إلى أسماء من المادتين السابقتين. يحتاج الرسم الدقيق إلى خريطة من زمن القرار.",
+          "grade": "original",
+          "refs": [
+            "sader-zor-decree236-1925-qada-boundaries-articles2-7"
+          ]
+        },
+        {
+          "id": "separation",
+          "title": "الحدّ السابق لفصل منطقة الجزيرة",
+          "text": "يرد في وثيقة عام ١٩٣٠ فصل منطقة الجزيرة إداريًّا. تتيح مقارنة النصّين إسناد وصف القضاء إلى وقته، وتفسير تغيّر نطاق الوحدات في إحصاء السنوات التالية.",
+          "grade": "single",
+          "refs": [
+            "sader-zor-decree236-1925-qada-boundaries-articles2-7",
+            "sader-furat-jazira-separation-1930"
+          ]
+        }
+      ],
+      "question": "deir-raqqa-hasakeh-boundary-cross-references-decree236-next"
+    },
+    {
+      "id": "siyal-east-municipality-decision-and-2010-local-petition",
+      "title": "بلديّة السيّال الشرقيّ بين قرار الإحداث ومناشدة سنة ٢٠١٠",
+      "summary": "يقيد الفهرس إنشاء بلديّة باسم السيّال الشرقيّ، وتنقل صحيفة اعتراضًا على فصل القرية في العام التالي.",
+      "scope": "قيد القرار ٣٠ وما يثبته خطاب أهالٍ عن تصوّرهم للتقسيم.",
+      "places": [
+        "abu-kamal",
+        "al-siyal-sharqi-municipality-place"
+      ],
+      "related": [
+        "abu-kamal-sukkariyya-zoning-and-municipal-separation-report",
+        "deir-abu-kamal-four-nahiyas-1994-2004"
+      ],
+      "axis": "geography",
+      "period": "modern",
+      "topic": "المخطّطات وضمّ الأطراف",
+      "focus": "قيد القرار ٣٠ وما يثبته خطاب أهالٍ عن تصوّرهم للتقسيم.",
+      "batch": 21,
+      "edition": 46,
+      "sections": [
+        {
+          "id": "order",
+          "title": "إحداث بلديّة السيّال الشرقيّ",
+          "text": "يفهرس العدد ٥٠ من الجريدة الرسميّة قرار مجلس محافظة دير الزور ٣٠ في ١٩ تشرين الثاني ٢٠٠٩ بإحداث بلديّة السيّال الشرقيّ التابعة لمنطقة البوكمال.",
+          "grade": "single",
+          "refs": [
+            "syria-gazette-siyal-east-municipality-decision30-2009"
+          ]
+        },
+        {
+          "id": "petition",
+          "title": "اعتراض منشور على تقسيم القرية",
+          "text": "نشرت الأنباء في كانون الثاني ٢٠١٠ نداءً من أهالٍ في السيّال يطلب العودة إلى بلديّة واحدة. يورد الخطاب عبارة الجزأين الشرقيّ والغربيّ، ويؤرّخ الاعتراض كما ورد إلى الصحيفة.",
+          "grade": "single",
+          "refs": [
+            "alanba-siyal-municipal-division-appeal-january-2010"
+          ]
+        },
+        {
+          "id": "scope",
+          "title": "تعيين نطاق العمل البلديّ",
+          "text": "يثبت قيد الإحداث الاسم والتبعيّة، وتبيّن المناشدة ما اعترض عليه أصحابها. ويبقى وصف حدود الخدمة وأثر القرار في القرى والأحياء مرتبطًا بقراءة الصفحة الأصلية ومحضر التنفيذ.",
+          "grade": "single",
+          "refs": [
+            "syria-gazette-siyal-east-municipality-decision30-2009",
+            "alanba-siyal-municipal-division-appeal-january-2010"
+          ]
+        }
+      ],
+      "question": "siyal-east-municipality-decision-and-2010-local-petition-next"
+    },
+    {
+      "id": "suwar-village-and-nahiya-municipality-in-1971-register",
+      "title": "قرية الصوَر وناحيتها في قيد إحداث البلديّة سنة ١٩٧١",
+      "summary": "يجمع عنوان القرار بين قرية هي موضع البلديّة وناحية تحمل اسمها.",
+      "scope": "مكان بلديّة الصوَر في قيد ٢٧٠٤ وصلته باستعمال اسم الناحية في السجلّات.",
+      "places": [
+        "al-suwar-town"
+      ],
+      "related": [
+        "deir-nahiya-directors-decree-95-1925",
+        "deir-1994-2004-district-totals-jica-annex"
+      ],
+      "axis": "geography",
+      "period": "modern",
+      "topic": "المخطّطات وضمّ الأطراف",
+      "focus": "مكان بلديّة الصوَر في قيد ٢٧٠٤ وصلته باستعمال اسم الناحية في السجلّات.",
+      "batch": 21,
+      "edition": 46,
+      "sections": [
+        {
+          "id": "title",
+          "title": "مراتب المكان في عنوان القرار",
+          "text": "يفهرس العدد ٥١ لسنة ١٩٧١ القرار ٢٧٠٤ لإحداث بلديّة في قرية الصوَر. ويضيف العنوان انتساب الموضع إلى ناحية الصوَر ومحافظة دير الزور.",
+          "grade": "single",
+          "refs": [
+            "gazette-suwar-municipality-establishment-decision-2704-1971"
+          ]
+        },
+        {
+          "id": "earlier",
+          "title": "اسم الصوَر في تعيين مدير الناحية",
+          "text": "يظهر اسم الصوَر في قرار تعيين مديري النواحي سنة ١٩٢٥. ويصلح هذا القيد لتأريخ استعمال اسم الناحية في الإدارة قبل عنوان قرار البلديّة.",
+          "grade": "single",
+          "refs": [
+            "gazette-suwar-municipality-establishment-decision-2704-1971",
+            "syrmh-zor-nahiya-appointments-95"
+          ]
+        },
+        {
+          "id": "limits",
+          "title": "الحدّ المنتظر من متن القرار",
+          "text": "يترك عنوان الفهرس مجال الخدمة إلى متن القرار. وتُطلب الصفحة الأصلية لمعرفة التجمعات الملحقة، إن سُميت، وتاريخ نفاذ الإحداث.",
+          "grade": "single",
+          "refs": [
+            "gazette-suwar-municipality-establishment-decision-2704-1971"
+          ]
+        }
+      ],
+      "question": "suwar-village-and-nahiya-municipality-in-1971-register-next"
+    },
+    {
+      "id": "thiban-municipality-and-nahiya-decision2538-1971",
+      "title": "ذيبان مركز ناحية وموضع بلديّة في قيد سنة ١٩٧١",
+      "summary": "يُثبت الفهرس صفة مركز الناحية في عنوان القرار الذي أحدث البلديّة.",
+      "scope": "تمييز وحدة الخدمة البلديّة من وحدة التعداد الإداريّ في ذيبان.",
+      "places": [
+        "thiban-nahiya",
+        "mayadin"
+      ],
+      "related": [
+        "deir-1994-2004-district-totals-jica-annex",
+        "suwar-village-and-nahiya-municipality-in-1971-register"
+      ],
+      "axis": "geography",
+      "period": "modern",
+      "topic": "المخطّطات وضمّ الأطراف",
+      "focus": "تمييز وحدة الخدمة البلديّة من وحدة التعداد الإداريّ في ذيبان.",
+      "batch": 21,
+      "edition": 46,
+      "sections": [
+        {
+          "id": "title",
+          "title": "صفة ذيبان في رقم الإحداث",
+          "text": "يثبت فهرس القرارات الرقم ٢٥٣٨ لسنة ١٩٧١ لبلديّة في قرية ذيبان، ويسمّي القرية مركز ناحية ذيبان في محافظة دير الزور.",
+          "grade": "single",
+          "refs": [
+            "gazette-thiban-municipality-decision-2538-1971"
+          ]
+        },
+        {
+          "id": "population",
+          "title": "ذيبان في جدول مستوى الناحية",
+          "text": "يعرض ملحق جايكا القرى والتجمّعات في صفوف، ويضع النواحي في مستوى تجميع مستقلّ. ويُقابل به قيد البلديّة على مستوى الصفة والوحدة الإحصائيّة.",
+          "grade": "single",
+          "refs": [
+            "gazette-thiban-municipality-decision-2538-1971",
+            "jica-deir-districts-subdistricts-1994-2004-population"
+          ]
+        },
+        {
+          "id": "scope",
+          "title": "متن القرار وحدّ الخدمة",
+          "text": "يحتاج ربط التجمّعات التابعة لناحية ذيبان بمجال عمل البلديّة إلى موادّ القرار أو بيان لاحق للحدّ البلديّ. تُحفظ صيغة مركز الناحية كما في عنوان الفهرس.",
+          "grade": "single",
+          "refs": [
+            "gazette-thiban-municipality-decision-2538-1971"
+          ]
+        }
+      ],
+      "question": "thiban-municipality-and-nahiya-decision2538-1971-next"
+    },
+    {
+      "id": "deir-temporary-register-and-building-lots-decrees-2011",
+      "title": "السجلّ المؤقّت وإعمار العرصات في مجلس مدينة دير الزور سنة ٢٠١١",
+      "summary": "يفهرس العدد قرارين في يوم واحد لدائرتين تحمل كلّ واحدة منهما اسمًا خاصًّا.",
+      "scope": "موضع القرارين ٧ و١٢ واسم الجهة التي أحدثتهما.",
+      "places": [
+        "deir"
+      ],
+      "related": [
+        "deir-habitat-municipal-boundary-2006"
+      ],
+      "axis": "geography",
+      "period": "recent",
+      "topic": "المخطّطات وضمّ الأطراف",
+      "focus": "موضع القرارين ٧ و١٢ واسم الجهة التي أحدثتهما.",
+      "batch": 21,
+      "edition": 46,
+      "sections": [
+        {
+          "id": "register",
+          "title": "إحداث دائرة السجلّ المؤقّت",
+          "text": "يضع فهرس الجريدة الرسميّة القرار ٧ الصادر عن وزارة الإدارة المحليّة في ٢٦ كانون الثاني ٢٠١١ في الصفحة ٣٥. ويذكر عنوانه إحداث دائرة السجلّ المؤقّت في مجلس مدينة دير الزور.",
+          "grade": "single",
+          "refs": [
+            "syria-gazette-deir-temporary-registry-and-building-lots-2011"
+          ]
+        },
+        {
+          "id": "vacant",
+          "title": "إحداث دائرة إعمار العرصات",
+          "text": "في الصفحة ٤٩ من العدد نفسه يرد القرار ١٢ بالتاريخ عينه لإحداث دائرة إعمار العرصات في المجلس نفسه. ويتيح رقم القرار طلب الموادّ المتعلّقة بالتبعيّة والعمل.",
+          "grade": "single",
+          "refs": [
+            "syria-gazette-deir-temporary-registry-and-building-lots-2011"
+          ]
+        },
+        {
+          "id": "city",
+          "title": "اختصاص الدائرة ونطاق المخطّط",
+          "text": "يسمّي القيدان دائرتين داخل مجلس المدينة بحسب فهرس العدد. وتحتاج فهرسة طبيعة العقارات أو مناطق اختصاص الدائرتين إلى متن القرارين، وما عمل به المجلس من سجلات ولوحات.",
+          "grade": "single",
+          "refs": [
+            "syria-gazette-deir-temporary-registry-and-building-lots-2011"
+          ]
+        }
+      ],
+      "question": "deir-temporary-register-and-building-lots-decrees-2011-next"
+    },
+    {
+      "id": "abu-kamal-paris-boundary-1920-crossing-and-1932-interpretation",
+      "title": "عبور الفرات عند البوكمال بين نصّ سنة ١٩٢٠ وقراءات سنة ١٩٣٢",
+      "summary": "تذكر المعاهدة العبور عند البوكمال، ثم يظهر اختلاف في تقدير بعدها عن الضفّة في التقرير.",
+      "scope": "المادّة الأولى من اتفاق باريس وقراءة موضع البوكمال في تقرير اللجنة.",
+      "places": [
+        "abu-kamal"
+      ],
+      "related": [
+        "deir-mayadin-boukamal-shared-qada-line-decree236-1925",
+        "deir-boukamal-river-and-steppe-town"
+      ],
+      "axis": "modern",
+      "period": "modern",
+      "topic": "المخطّطات وضمّ الأطراف",
+      "focus": "المادّة الأولى من اتفاق باريس وقراءة موضع البوكمال في تقرير اللجنة.",
+      "batch": 21,
+      "edition": 46,
+      "sections": [
+        {
+          "id": "wording",
+          "title": "الموضع في صيغة المعاهدة",
+          "text": "تذكر المادّة الأولى حوض الخابور الغربيّ في وصف الحدّ وتتّجه إلى الفرات الذي يقطعه الخطّ عند البوكمال. تثبت مجموعة عصبة الأمم توقيع الاتفاق في باريس في ٢٣ كانون الأوّل ١٩٢٠ وتسجيله في شباط ١٩٢٤.",
+          "grade": "original",
+          "refs": [
+            "league-treaty564-paris-euphrates-crossing-1920"
+          ]
+        },
+        {
+          "id": "estimate",
+          "title": "المسافة عن الضفّة بحسب القراءة",
+          "text": "يورد التقرير في معرض تفسير أحد الطرفين نحو ٤٠٠ متر إلى الغرب من الضفّة اليمنى، بينما يذكر في قراءة اللجنة نحو كيلومتر من الضفّة. يتعلّق كلّ رقم بالوصف الذي يرافقه.",
+          "grade": "conflicting",
+          "refs": [
+            "lon-c578-albu-kemal-1932-frontier-article-interpretations"
+          ]
+        },
+        {
+          "id": "place",
+          "title": "العبور وحدود النواة المبنيّة",
+          "text": "استعملت اللجنة اختلاف موضع المدينة عن ضفّة النهر في تفسير لفظ العبور. ولا تعيّن صيغة الاتفاق وحدها حدّ النواة السكنيّة، فتُستكمل بجرد الخرائط التي تستند إليها القراءات.",
+          "grade": "single",
+          "refs": [
+            "league-treaty564-paris-euphrates-crossing-1920",
+            "lon-c578-albu-kemal-1932-frontier-article-interpretations"
+          ]
+        }
+      ],
+      "question": "abu-kamal-paris-boundary-1920-crossing-and-1932-interpretation-next"
+    },
+    {
+      "id": "abu-kamal-may-1920-practical-frontier-and-two-banks",
+      "title": "قرى الضفّتين في ترتيب البوكمال المؤرّخ في ٥ أيّار ١٩٢٠",
+      "summary": "يورد تقرير سنة ١٩٣٢ ترتيبًا أقدم من نصّ باريس ويصف القرى التي وقف عندها حدّ العمل الفعليّ.",
+      "scope": "قراءة شهادة لجنة الحدود عن أسماء القرى وطريق رواية الاتفاق.",
+      "places": [
+        "deir",
+        "abu-kamal"
+      ],
+      "related": [
+        "abu-kamal-paris-boundary-1920-crossing-and-1932-interpretation",
+        "deir-boukamal-river-and-steppe-town"
+      ],
+      "axis": "modern",
+      "period": "modern",
+      "topic": "المخطّطات وضمّ الأطراف",
+      "focus": "قراءة شهادة لجنة الحدود عن أسماء القرى وطريق رواية الاتفاق.",
+      "batch": 21,
+      "edition": 46,
+      "sections": [
+        {
+          "id": "records",
+          "title": "يوم الاتفاق وأسماء موقّعيه",
+          "text": "يؤرّخ تقرير اللجنة الترتيب المحلّيّ في ٥ أيّار ١٩٢٠، ويذكر علي جودت ومظهر أرسلان وليجمن في وصف الموقّعين. يأتي ذلك في فصل الوضع الفعليّ للحدّ.",
+          "grade": "single",
+          "refs": [
+            "lon-c578-albu-kemal-1920-practical-boundary-arrangement"
+          ]
+        },
+        {
+          "id": "banks",
+          "title": "وصف القرى على ضفّتين",
+          "text": "يورد التقرير على الضفّة اليمنى قريتين يرسمهما Heri وHasseiba، وعلى الضفّة اليسرى Baghuz وRapt. تحافظ الإحالة على الرسم الفهرسيّ إلى حين مقابلة الأسماء بخريطة من الوقت نفسه.",
+          "grade": "single",
+          "refs": [
+            "lon-c578-albu-kemal-1920-practical-boundary-arrangement"
+          ]
+        },
+        {
+          "id": "sequence",
+          "title": "اتفاق أيّار واتفاق كانون الأوّل",
+          "text": "يأتي ترتيب القرى في تقرير اللجنة قبل اتفاق باريس بنحو سبعة أشهر. وتذكر اللجنة استمرار خطّ الترتيب من حيث العمل به عند إعداد تقريرها، بينما يرد في نصّ باريس وصف مختلف لعبور النهر.",
+          "grade": "single",
+          "refs": [
+            "lon-c578-albu-kemal-1920-practical-boundary-arrangement",
+            "league-treaty564-paris-euphrates-crossing-1920"
+          ]
+        }
+      ],
+      "question": "abu-kamal-may-1920-practical-frontier-and-two-banks-next"
+    },
+    {
+      "id": "abu-kamal-deir-field-hearings-1932-frontier-commission",
+      "title": "المعاينة والاستماع في البوكمال ودير الزور خلال نيسان ١٩٣٢",
+      "summary": "أقامت لجنة الحدود في البوكمال وسمعت إفادات عن القرى والسوق قبل انتقالها إلى دير الزور.",
+      "scope": "فصل المشاهدة ومجال الإفادات عن صياغة مقترح اللجنة.",
+      "places": [
+        "deir",
+        "abu-kamal"
+      ],
+      "related": [
+        "abu-kamal-paris-boundary-1920-crossing-and-1932-interpretation"
+      ],
+      "axis": "modern",
+      "period": "modern",
+      "topic": "المخطّطات وضمّ الأطراف",
+      "focus": "فصل المشاهدة ومجال الإفادات عن صياغة مقترح اللجنة.",
+      "batch": 21,
+      "edition": 46,
+      "sections": [
+        {
+          "id": "visit",
+          "title": "الانتقال إلى البوكمال في ٩ نيسان",
+          "text": "يقول التقرير إنّ اللجنة انتقلت في ٩ نيسان ١٩٣٢ إلى البوكمال ودرست الوضع الاقتصاديّ في جزء الوادي القريب. وذكر أنّها دعت عددًا من وجهاء المدينة لتزويدها بالمعلومات.",
+          "grade": "original",
+          "refs": [
+            "lon-c578-albu-kemal-april-1932-field-hearings"
+          ]
+        },
+        {
+          "id": "villages",
+          "title": "شهادات من قرى الضفّتين",
+          "text": "يذكر التقرير زيارات إلى القرى على جانبَي النهر واستماع اللجنة إلى أهالٍ عن توزّع التجمّعات التي تزرع ضفاف الفرات. تسمح هذه الفقرة بتعيين نطاق المشاهدة في أعمال التقرير.",
+          "grade": "original",
+          "refs": [
+            "lon-c578-albu-kemal-april-1932-field-hearings"
+          ]
+        },
+        {
+          "id": "deir",
+          "title": "دير الزور في ترتيب الزيارات",
+          "text": "يضع النصّ زيارة مدينة دير الزور بعد أعمال البوكمال، وقبل انتقال اللجنة في ١٧ نيسان إلى موضع سمّاه Bir Sehil. يأتي ترتيب الزيارات في فصل الأعمال السابقة إلى صياغة المقترح.",
+          "grade": "original",
+          "refs": [
+            "lon-c578-albu-kemal-april-1932-field-hearings"
+          ]
+        }
+      ],
+      "question": "abu-kamal-deir-field-hearings-1932-frontier-commission-next"
+    },
+    {
+      "id": "abu-kamal-scale-and-purpose-league-boundary-map-annexes-1932",
+      "title": "مقاييس خرائط لجنة الحدود سنة ١٩٣٢ ووظيفة كلّ ملحق",
+      "summary": "تفرّق القائمة بين خريطة لتفسيرات الخطّ ولوحتين أدقّ تعرضان مقترح اللجنة.",
+      "scope": "أرقام ملحقات التقرير ومقاييسها وطريق حفظ اللوحة الثانية.",
+      "places": [
+        "deir",
+        "abu-kamal"
+      ],
+      "related": [
+        "abu-kamal-paris-boundary-1920-crossing-and-1932-interpretation",
+        "deir-governorate-two-reference-maps-logcluster-mapaction"
+      ],
+      "axis": "geography",
+      "period": "modern",
+      "topic": "المخطّطات وضمّ الأطراف",
+      "focus": "أرقام ملحقات التقرير ومقاييسها وطريق حفظ اللوحة الثانية.",
+      "batch": 21,
+      "edition": 46,
+      "sections": [
+        {
+          "id": "index",
+          "title": "تمييز الملحقات بأرقامها",
+          "text": "يذكر فهرس التقرير الملحقات ١ و٢ و٣أ و٣ب. وتظهر في القائمة وظيفة كلّ ورقة، فيُطلب رسم التفسيرات ورسم المقترح تحت قيدين مختلفين.",
+          "grade": "original",
+          "refs": [
+            "lon-c578-boundary-maps-1-2-3a-3b-scales-1932"
+          ]
+        },
+        {
+          "id": "scales",
+          "title": "مقياس المقابلة ومقياس الاقتراح",
+          "text": "يذكر الفهرس ١:٥٠٠٬٠٠٠ للملحق الثاني الذي يقابل الخطوط، و١:٢٠٠٬٠٠٠ للملحقين ٣أ و٣ب، حيث يظهر حدّ اقترحته اللجنة.",
+          "grade": "original",
+          "refs": [
+            "lon-c578-boundary-maps-1-2-3a-3b-scales-1932"
+          ]
+        },
+        {
+          "id": "copy",
+          "title": "سجلّ اللوحة الثانية عند الحافظ",
+          "text": "تفهرس مكتبة الكونغرس اللوحة الثانية ضمن ملفّ التقرير. ويُستفاد من معرّفها في العثور عليها ومقابلة تسمية الخطوط بمفتاح النصّ المطبوع.",
+          "grade": "single",
+          "refs": [
+            "lon-c578-boundary-maps-1-2-3a-3b-scales-1932",
+            "loc-lon-syria-iraq-frontier-annex-map2"
+          ]
+        }
+      ],
+      "question": "abu-kamal-scale-and-purpose-league-boundary-map-annexes-1932-next"
+    },
+    {
+      "id": "abu-kamal-nantes-map-folder-385-and-1923-cartography",
+      "title": "خرائط البوكمال في جرد نانت بين سنة اللوحة وسنة ملفّها",
+      "summary": "يفهرس صندوق المراسلات من ١٩٣٢ و١٩٣٣ خرائط أقدم وأوراق أعمال مساحيّة.",
+      "scope": "قيد 1SL/1/385 وبيانات الخرائط المرتبطة بالبوكمال والجزيرة.",
+      "places": [
+        "abu-kamal",
+        "deir"
+      ],
+      "related": [
+        "abu-kamal-scale-and-purpose-league-boundary-map-annexes-1932",
+        "deir-sanjak-1929-1930-map-in-nantes"
+      ],
+      "axis": "geography",
+      "period": "modern",
+      "topic": "المخطّطات وضمّ الأطراف",
+      "focus": "قيد 1SL/1/385 وبيانات الخرائط المرتبطة بالبوكمال والجزيرة.",
+      "batch": 21,
+      "edition": 46,
+      "sections": [
+        {
+          "id": "entry",
+          "title": "عنوان الصندوق ونطاقه الزمنيّ",
+          "text": "يضع جرد الأرشيف الدبلوماسيّ الفرنسيّ الوثائق تحت الرقم 1SL/1/385 في سياق أعمال لجنة الحدود والمراسلات بين ١٩٣٢ و١٩٣٣.",
+          "grade": "original",
+          "refs": [
+            "nantes-frontier-paper-abu-kemal-1932-1933-385"
+          ]
+        },
+        {
+          "id": "maps",
+          "title": "خرائط البوكمال وموادّ أقدم من الملفّ",
+          "text": "يذكر الجرد خرائط من سنة ١٩٢٣ بين رميلان والبوكمال، وخرائط للجزيرة والبوكمال، وأعمالًا طوبوغرافيّة. يخصّ تاريخ ١٩٢٣ الخرائط التي يعيّنها الوصف.",
+          "grade": "original",
+          "refs": [
+            "nantes-frontier-paper-abu-kemal-1932-1933-385"
+          ]
+        },
+        {
+          "id": "comparison",
+          "title": "الوصول إلى نسخة الخريطة المعنيّة",
+          "text": "يتصل الجرد بوثائق العمل والاقتراح المتداولة بين الإدارات. ويحتاج تعيين اللوحة المناظرة لملحق تقرير العصبة إلى مطابقة العنوان والمقياس ورقم الحفظ.",
+          "grade": "single",
+          "refs": [
+            "nantes-frontier-paper-abu-kemal-1932-1933-385",
+            "lon-c578-boundary-maps-1-2-3a-3b-scales-1932"
+          ]
+        }
+      ],
+      "question": "abu-kamal-nantes-map-folder-385-and-1923-cartography-next"
+    },
+    {
+      "id": "abu-kamal-settlement-growth-1895-in-1932-commission-account",
+      "title": "رواية تأسيس البوكمال سنة ١٨٩٥ ووصف عمرانها في تقرير ١٩٣٢",
+      "summary": "يذكر التقرير تأسيس المدينة في روايته لسنة ١٨٩٥ ويقدّر سكانها زمن المعاينة بنحو ألفين.",
+      "scope": "فصل رواية تأسيس النواة عن تعداد السكان ووصف الوظيفة العمرانيّة.",
+      "places": [
+        "abu-kamal"
+      ],
+      "related": [
+        "deir-boukamal-river-and-steppe-town",
+        "abu-kamal-deir-field-hearings-1932-frontier-commission"
+      ],
+      "axis": "modern",
+      "period": "modern",
+      "topic": "المخطّطات وضمّ الأطراف",
+      "focus": "فصل رواية تأسيس النواة عن تعداد السكان ووصف الوظيفة العمرانيّة.",
+      "batch": 21,
+      "edition": 46,
+      "sections": [
+        {
+          "id": "origin",
+          "title": "سنة ١٨٩٥ في رواية تقرير اللجنة",
+          "text": "ينسب القسم الاقتصاديّ من تقرير ١٩٣٢ تأسيس المدينة إلى القائمقام حسين رأفت سنة ١٨٩٥. ويقف هذا التأريخ عند الرواية الواردة في التقرير اللاحق للحدث.",
+          "grade": "single",
+          "refs": [
+            "lon-c578-albu-kemal-1895-foundation-and-municipal-report"
+          ]
+        },
+        {
+          "id": "growth",
+          "title": "العمران الموصوف وزمن التقدير",
+          "text": "يصف التقرير البوكمال مركزًا لتجّار وفدوا من عانة، ويقدّر أهلها بنحو ألفين في زمن المعاينة. يبقى الرقم متعلقًا بالمدينة كما عاينتها اللجنة.",
+          "grade": "single",
+          "refs": [
+            "lon-c578-albu-kemal-1895-foundation-and-municipal-report"
+          ]
+        },
+        {
+          "id": "old",
+          "title": "النحّامة والقشلة في وصف مختلف",
+          "text": "تستعيد الموسوعة العربيّة تجمعًا سكنيًّا أول في النحّامة ومحاولة الانتقال إلى تلّ مجاور، ثم تذكر القشلة واتّساع البناء. يساعد هذا الترتيب على تمييز أطوار النواة من التاريخ الذي استعمله التقرير للتأسيس.",
+          "grade": "single",
+          "refs": [
+            "lon-c578-albu-kemal-1895-foundation-and-municipal-report",
+            "ency-abu-kamal-sites-and-markets"
+          ]
+        }
+      ],
+      "question": "abu-kamal-settlement-growth-1895-in-1932-commission-account-next"
+    },
+    {
+      "id": "muqaddasi-furat-khabur-subregions-qirqisiya-araban",
+      "title": "قرقيسيا وعرابان في ناحيتَي الفرات والخابور عند المقدسيّ",
+      "summary": "يفرّق المقدسيّ بين مرجعيّة قرقيسيا في ناحية الفرات ومرجعيّة عرابان في ناحية الخابور في قائمة واحدة.",
+      "scope": "قراءة بنية قائمتَي المدن عند المقدسيّ في ص ٥٦ من أحسن التقاسيم.",
+      "places": [
+        "busayrah",
+        "anah-town",
+        "lower-rahba-excavations-below-castle",
+        "medieval-araban-khabur-register-place",
+        "medieval-maksin-khabur-register-place"
+      ],
+      "related": [
+        "qirqisiya-confluence-yaqut",
+        "ibn-hawqal-raqqa-qirqisiya-route",
+        "ibn-shaddad-qirqisiya-as-seat-of-khabur"
+      ],
+      "axis": "islamic",
+      "period": "medieval",
+      "topic": "المخطّطات وضمّ الأطراف",
+      "focus": "قراءة بنية قائمتَي المدن عند المقدسيّ في ص ٥٦ من أحسن التقاسيم.",
+      "batch": 21,
+      "edition": 46,
+      "sections": [
+        {
+          "id": "separate",
+          "title": "مدينتان في قائمتين متجاورتين",
+          "text": "رتّب المقدسيّ أسماء المواضع في باب موجز للفقهاء. جعل قرقيسيا مدينة ناحية الفرات وأتبعها بالرحبة والدالية وعانة والحديثة. وعندما انتقل إلى ناحية الخابور قدّم عرابان، ثمّ أورد أسماء منها الحصين والشمسينيّة وميكسين. ترتيب الباب يوضح أنّ اسمَي النهرين يؤدّيان وظيفة تصنيفيّة إلى جانب وصفهما للمكان.",
+          "grade": "original",
+          "refs": [
+            "muqaddasi-aqalim-furat-and-khabur-nawahi-p56"
+          ]
+        },
+        {
+          "id": "outlet",
+          "title": "المصبّ بين اسمَي الناحيتين",
+          "text": "قرقيسيا مدينة عند اجتماع الخابور والفرات كما يعرّفها ابن شدّاد. لذلك يجتمع وصفُها مدينةً على الخابور مع وقوعها في ناحية الفرات عند المقدسيّ. المفيد في المقارنة أن يُقرأ اسم الناحية من القائمة نفسها ويُقرأ وصف المصبّ من العبارة الجغرافيّة التي تخصّه.",
+          "grade": "single",
+          "refs": [
+            "muqaddasi-aqalim-furat-and-khabur-nawahi-p56",
+            "ibn-shaddad-qirqisiya-khabur-kura-p138"
+          ]
+        },
+        {
+          "id": "limits",
+          "title": "مقدار ما تضبطه قائمة الأسماء",
+          "text": "تتيح القائمة رسم علاقةٍ بين المدينة والمواضع التي يسردها الكتاب باسم ناحيتها. أمّا مدى أراضي كلّ موضع، وتداخل الانتفاع على الضفّتين، وتاريخ سريان التصنيف، فتحتاج إلى شواهد مختلفة. وينبغي الاحتفاظ بتهجئة «ميكسين» في تفريغ المقدسيّ إلى جانب «ماكسين» في نصّ آخر.",
+          "grade": "single",
+          "refs": [
+            "muqaddasi-aqalim-furat-and-khabur-nawahi-p56",
+            "qalqashandi-maksin-qirqisiya-and-sinjar-distances"
+          ]
+        }
+      ],
+      "question": "muqaddasi-furat-khabur-subregions-qirqisiya-araban-next"
+    },
+    {
+      "id": "ibn-shaddad-qirqisiya-as-seat-of-khabur",
+      "title": "قرقيسيا قصبةً لكورة الخابور في الأعلاق الخطيرة",
+      "summary": "يسمّي ابن شدّاد قرقيسيا قصبة كورة الخابور ويضع معها ثلاثة مواضع، ثمّ يؤرّخ خبرًا يختلف فيه تعيين مَن يحكم المدينة والخابور.",
+      "scope": "المصبّ والكورة في خبر ابن شدّاد من القرن السابع الهجريّ.",
+      "places": [
+        "busayrah",
+        "medieval-araban-khabur-register-place",
+        "medieval-maksin-khabur-register-place"
+      ],
+      "related": [
+        "qirqisiya-confluence-yaqut",
+        "muqaddasi-furat-khabur-subregions-qirqisiya-araban"
+      ],
+      "axis": "islamic",
+      "period": "medieval",
+      "topic": "المخطّطات وضمّ الأطراف",
+      "focus": "المصبّ والكورة في خبر ابن شدّاد من القرن السابع الهجريّ.",
+      "batch": 21,
+      "edition": 46,
+      "sections": [
+        {
+          "id": "seat",
+          "title": "تعريف المدينة وبلاد الكورة",
+          "text": "يصل ابن شدّاد بين موضع قرقيسيا عند المصبّ وبين وظيفتها قصبةً لكورة الخابور. ويذكر ماكسين وعربان والمجدل من بلاد الكورة. لفظه يدلّ على إدراج هذه الأسماء في النطاق الذي يصفه، فيما تصف كلمة قصبة مرتبة المدينة داخل ذلك النطاق.",
+          "grade": "original",
+          "refs": [
+            "ibn-shaddad-qirqisiya-khabur-kura-p138"
+          ]
+        },
+        {
+          "id": "assignment",
+          "title": "خبر مؤرّخ في ٦٤٧هـ",
+          "text": "في سرد تداول الولاية يخصّ ابن شدّاد قرقيسيا بخبر عودتها إلى الملك الناصر صلاح الدين يوسف بعد وفاة صاحب حمص، ويذكر بدر الدين لؤلؤ في العبارة الخاصّة بالخابور. تتيح صياغته متابعة الاسمين كلًّا على حدة، فيما يظلّ تفسير تفاصيل الترتيب رهن مقابلة الخبر مع نسخة أخرى ومصدر معاصر.",
+          "grade": "original",
+          "refs": [
+            "ibn-shaddad-qirqisiya-khabur-kura-p138"
+          ]
+        },
+        {
+          "id": "readings",
+          "title": "مدخل القصبة ومدخل الناحية",
+          "text": "عند المقدسيّ تتصدّر عرابان قائمة ناحية الخابور وتتصدر قرقيسيا قائمة ناحية الفرات. وعند ابن شدّاد ترد عربان ضمن كورةٍ قصبتها قرقيسيا. يُحفظ كلّ وصف مع زمن مؤلّفه ولفظه، لأنّ الانتقال من تصنيف جغرافيّ إلى رواية في أحوال الولاية يغيّر ما نستطيع استنتاجه.",
+          "grade": "single",
+          "refs": [
+            "muqaddasi-aqalim-furat-and-khabur-nawahi-p56",
+            "ibn-shaddad-qirqisiya-khabur-kura-p138"
+          ]
+        }
+      ],
+      "question": "ibn-shaddad-qirqisiya-as-seat-of-khabur-next"
+    },
+    {
+      "id": "qudama-maksin-qirqisiya-route-stage-distances",
+      "title": "مقطع ماكسين وقرقيسيا في حساب فراسخ الطريق",
+      "summary": "يتّفق نصّا قدامة والقلقشنديّ على سبعة فراسخ للمقطع الأخير، ويحتفظان بمقادير مختلفة في وصف الصلة بسنجار.",
+      "scope": "المسافات التاريخيّة في مقطع سنجار والخابور وقرقيسيا.",
+      "places": [
+        "busayrah",
+        "medieval-maksin-khabur-register-place"
+      ],
+      "related": [
+        "ibn-hawqal-raqqa-qirqisiya-route",
+        "ibn-shaddad-qirqisiya-as-seat-of-khabur"
+      ],
+      "axis": "islamic",
+      "period": "medieval",
+      "topic": "المخطّطات وضمّ الأطراف",
+      "focus": "المسافات التاريخيّة في مقطع سنجار والخابور وقرقيسيا.",
+      "batch": 21,
+      "edition": 46,
+      "sections": [
+        {
+          "id": "chain",
+          "title": "المنازل من سنجار إلى المصبّ",
+          "text": "يسرد قدامة بن جعفر المنازل في اتجاه قرقيسيا. يبلغ المقطع من سنجار إلى عين الجبال خمسة فراسخ، ثمّ تسعة إلى سكر العبّاس، وخمسة إلى الغُدَين، وستّة إلى ماكسين، وسبعة من ماكسين إلى قرقيسيا. ويساعد وصفه للنهرين في تثبيت آخر موضع في السلسلة.",
+          "grade": "original",
+          "refs": [
+            "qudama-kharaj-maksin-qirqisiya-seven-farsakhs"
+          ]
+        },
+        {
+          "id": "comparison",
+          "title": "السبعة في مدخل القلقشنديّ",
+          "text": "نقل القلقشنديّ عن العزيزيّ سبعة فراسخ بين ماكسين وقرقيسيا واثنين وعشرين بين ماكسين وسنجار. جمع المقاطع الأربعة السابقة لماكسين في رواية قدامة يعطي خمسةً وعشرين. ووجه المقابلة هنا هو اختلاف مقدار الطريق إلى سنجار مع اتفاق مقدار المقطع الأقرب إلى المصبّ.",
+          "grade": "single",
+          "refs": [
+            "qudama-kharaj-maksin-qirqisiya-seven-farsakhs",
+            "qalqashandi-maksin-qirqisiya-and-sinjar-distances"
+          ]
+        },
+        {
+          "id": "measurement",
+          "title": "ما يدلّ عليه مجموع المراحل",
+          "text": "المجموع المستخرج يصف السير على توالي المنازل التي سمّاها قدامة، بينما جاء رقم القلقشنديّ في تعريف ماكسين من غير تسمية المنازل الوسيطة. يبقى اختيار المسار وطريقة تقدير الفرسخ من عناصر البحث قبل إسقاط الرقم على مسافة حديثة أو ترجيح موقع وسيط من الحساب.",
+          "grade": "single",
+          "refs": [
+            "qudama-kharaj-maksin-qirqisiya-seven-farsakhs",
+            "qalqashandi-maksin-qirqisiya-and-sinjar-distances"
+          ]
+        }
+      ],
+      "question": "qudama-maksin-qirqisiya-route-stage-distances-next"
+    },
+    {
+      "id": "qirqisiya-coordinate-estimate-abufida-and-qalqashandi",
+      "title": "كيف قُدّر موقع قرقيسيا في جدول الطول والعرض؟",
+      "summary": "يقدّم القلقشنديّ موقع قرقيسيا بالأرقام نقلًا عن أبي الفداء، ويُبقي وصف المصبّ شاهدًا مكانيًّا مستقلًّا عن القياس.",
+      "scope": "نسبة الأرقام إلى جدولها القديم وقراءة شرح التقريب عند أبي الفداء.",
+      "places": [
+        "busayrah"
+      ],
+      "related": [
+        "qirqisiya-confluence-yaqut",
+        "qudama-maksin-qirqisiya-route-stage-distances"
+      ],
+      "axis": "islamic",
+      "period": "medieval",
+      "topic": "المخطّطات وضمّ الأطراف",
+      "focus": "نسبة الأرقام إلى جدولها القديم وقراءة شرح التقريب عند أبي الفداء.",
+      "batch": 21,
+      "edition": 46,
+      "sections": [
+        {
+          "id": "figures",
+          "title": "الرقمان بلفظ المصنّف",
+          "text": "يضع القلقشنديّ قرقيسيا في ديار مضر من الجزيرة، وينقل عن تقويم البلدان طولًا مقداره أربع وستّون درجة وأربعون دقيقة، وعرضًا مقداره ستّ وثلاثون درجة. ويتقدّم التعبير عن القياس على الرقمين في النصّ، وهو جزء من دلالة النقل ينبغي حفظه مع القيم في الفهرس.",
+          "grade": "original",
+          "refs": [
+            "qalqashandi-qirqisiya-approximate-coordinates"
+          ]
+        },
+        {
+          "id": "origin",
+          "title": "ما الذي جمعه أبو الفداء؟",
+          "text": "في مقدّمة تقويم البلدان يذكر أبو الفداء أنّه جمع الأطوال والعروض من أصول منها القانون للبيرونيّ وأعمال ابن سعيد. ويعلّل ما رآه من اختلاف موقعٍ واحد باختلاف الأصول ومقادير التقريب. قراءة هذا التنبيه إلى جانب مدخل قرقيسيا تمنع أن يُفهم كلّ رقم منقول على أنّه رصد ميدانيّ جديد.",
+          "grade": "single",
+          "refs": [
+            "abufida-taqwim-coordinate-differences-method-p80",
+            "qalqashandi-qirqisiya-approximate-coordinates"
+          ]
+        },
+        {
+          "id": "confluence",
+          "title": "المصبّ قرينة من نوع آخر",
+          "text": "استعان القلقشنديّ باللباب والعزيزيّ في وصف علاقة المدينة بالفرات والخابور. وتتوافق الإشارة إلى النهرين مع تعريف ابن شدّاد عند المصبّ. لذلك تُربط بطاقة المكان في الأطلس بالموضع المعروف، وتبقى أرقام القياس القديم في سياق مصنّفها، إذ يتطلّب نقل طولها إلى مرجع حديث معرفة الأصل الذي قيس منه.",
+          "grade": "single",
+          "refs": [
+            "qalqashandi-qirqisiya-approximate-coordinates",
+            "ibn-shaddad-qirqisiya-khabur-kura-p138",
+            "abufida-taqwim-coordinate-differences-method-p80"
+          ]
+        }
+      ],
+      "question": "qirqisiya-coordinate-estimate-abufida-and-qalqashandi-next"
+    },
+    {
+      "id": "tall-marwaniya-and-rahba-across-euphrates-survey",
+      "title": "تلّ المروانيّة وتوسّع الرحبة في قراءة مسح الفرات",
+      "summary": "يعرض سيمون بيير نتائج مسح تميّز بين تلّ على الضفّة اليسرى ومدينة الرحبة التي اتّسعت قبالته لاحقًا.",
+      "scope": "خريطة الاستيطان على ضفّتَي الفرات من العصر الأمويّ إلى القرن التاسع الميلاديّ في عرض نتائج المسح.",
+      "places": [
+        "lower-rahba-excavations-below-castle",
+        "rahba-castle",
+        "busayrah",
+        "anah-town",
+        "tall-marwaniya-euphrates-historical-place"
+      ],
+      "related": [
+        "rahba-old-and-new-abu-fida",
+        "rahba-mayadin-1976-1978-three-excavation-sites",
+        "muqaddasi-furat-khabur-subregions-qirqisiya-araban"
+      ],
+      "axis": "islamic",
+      "period": "medieval",
+      "topic": "المخطّطات وضمّ الأطراف",
+      "focus": "خريطة الاستيطان على ضفّتَي الفرات من العصر الأمويّ إلى القرن التاسع الميلاديّ في عرض نتائج المسح.",
+      "batch": 21,
+      "edition": 46,
+      "sections": [
+        {
+          "id": "banks",
+          "title": "علامتان على ضفّتين",
+          "text": "ينقل سيمون بيير عن دراسة ماري أوديل روسيه تعيين تلّ المروانيّة مستوطنةً مبكرة على الضفّة اليسرى، أسفل قرقيسيا وفي مقابلة موضع الرحبة اللاحق. ينسب العرض تأسيس التلّ إلى العهد الأمويّ. وإفرادُه باسم وموقع نسبيّ يحول دون جمع طبقات الموضعين في تاريخ مدينة واحدة.",
+          "grade": "single",
+          "refs": [
+            "pierre-middle-euphrates-rahba-and-tall-marwaniya-p73"
+          ]
+        },
+        {
+          "id": "district",
+          "title": "اتّساع الرحبة وامتداد اسم الطريق",
+          "text": "بحسب العرض نفسه تجاوزت الرقعة العمرانيّة للرحبة مساحة قرقيسيا خلال القرن التاسع، وأصبحت الرحبة مركز ناحية يسميها العرض طريق الفرات ويصلها بإقليمي قرقيسيا وعانة. ويسمّي المقدسيّ لاحقًا الرحبة وقرقيسيا وعانة في قائمة ناحية الفرات مع تقديم قرقيسيا. لذلك يفيد تسجيل مرتبة كلّ مدينة مع تاريخ الشاهد ومعنى النطاق الذي يقصده.",
+          "grade": "single",
+          "refs": [
+            "pierre-middle-euphrates-rahba-and-tall-marwaniya-p73",
+            "muqaddasi-aqalim-furat-and-khabur-nawahi-p56"
+          ]
+        },
+        {
+          "id": "method",
+          "title": "من تحقيب المسح إلى حدود الفرضيّة",
+          "text": "تشرح المراجعة العلميّة لكتاب المسح دور أنماط الفخّار والتواريخ المطلقة في ترتيب مراحل إشغال الوادي. تُحفظ هنا المقارنة النسبيّة بين الموضعين ونسبة التأريخ إلى عرضه البحثيّ. ويتطلّب ضبط مساحة كلّ رقعة ومعنى حدودها الرجوع إلى خرائط المواقع وفصل روسيه نفسه.",
+          "grade": "single",
+          "refs": [
+            "pierre-middle-euphrates-rahba-and-tall-marwaniya-p73",
+            "bcai-berthier-euphrates-ceramic-survey-review-2003"
+          ]
+        }
+      ],
+      "question": "tall-marwaniya-and-rahba-across-euphrates-survey-next"
+    },
+    {
+      "id": "deir-k421-1943-sheet-margins-and-chart-footprint",
+      "title": "لوحة دير الزور لسنة ١٩٤٣ وما تقوله هوامشها",
+      "summary": "تشرح الهوامش كيف انتقلت اللوحة من أصل فرنسيّ إلى طبعة أعيد فيها ضبط الأسماء، ويبيّن مفتاحها مسار الوصل بلوحة البوكمال.",
+      "scope": "قراءة النسخة المرقمنة رقم ٣، بمقياس ١:٥٠٠٬٠٠٠، ورصد تاريخ الطبعة ونطاقها.",
+      "places": [
+        "deir",
+        "mayadin",
+        "busayrah",
+        "abu-kamal"
+      ],
+      "related": [
+        "deir-regional-map-ca246-and-lyon-editions"
+      ],
+      "axis": "geography",
+      "period": "modern",
+      "topic": "المخطّطات وضمّ الأطراف",
+      "focus": "قراءة النسخة المرقمنة رقم ٣، بمقياس ١:٥٠٠٬٠٠٠، ورصد تاريخ الطبعة ونطاقها.",
+      "batch": 21,
+      "edition": 46,
+      "sections": [
+        {
+          "id": "dates",
+          "title": "ثلاثة تواريخ في نسب اللوحة",
+          "text": "تظهر عبارة DEIR EZ ZOR مع رقم اللوحة ٣ والمقياس ١:٥٠٠٬٠٠٠ أعلى الصورة. وفي أسفلها تاريخ ١٩٤٣ لطباعة خدمة الخرائط الأميركيّة، وذكر إعادة إنتاج في آب ١٩٤٢ من أصل فرنسيّ مؤرّخ في كانون الثاني ١٩٤٢. يفصل هذا التسلسل بين تاريخ الوثيقة الموجودة وبين تاريخ المادة الخرائطيّة التي تقوم عليها.",
+          "grade": "original",
+          "refs": [
+            "ams-levant-k421-deir-sheet3-1943-margins"
+          ]
+        },
+        {
+          "id": "extent",
+          "title": "الفرات والخابور داخل إطار أوسع",
+          "text": "تحتلّ مدينة دير الزور جزءًا من الربع الجنوبيّ الغربيّ من الإطار. ويقع اسم الميادين أسفلها على الفرات، ويسهل تعقّب الخابور إلى المصبّ قرب البصيرة. يمتدّ الإطار شمالًا إلى ما وراء الخابور الأدنى، ويعيّن مفتاح الوصل السفليّ لوحة البوكمال المجاورة رقم ٦ التي يفهرسها دليل مجموعة تكساس مستقلّة.",
+          "grade": "single",
+          "refs": [
+            "ams-levant-k421-deir-sheet3-1943-margins",
+            "pcl-levant-k421-sheet-index-deir-and-abukamal"
+          ]
+        },
+        {
+          "id": "labels",
+          "title": "تهجئة تتبع تاريخ النسخة",
+          "text": "يورد الهامش أنّ أسماء المواضع راجعت إعادةُ الإنتاج هجاءها. ولذلك تحمل صيغةٌ مطبوعة في هذه اللوحة دلالةً على عمل ناسخها أو محرّرها إلى جانب إشارتها إلى الموضع المعروف. ويستدعي توثيق تبدّل اسم محلّي مقابلةَ نسخة ١٩٤٣ بالأصل الفرنسيّ وشواهد من أهل المكان أو من سجلاته.",
+          "grade": "original",
+          "refs": [
+            "ams-levant-k421-deir-sheet3-1943-margins"
+          ]
+        }
+      ],
+      "question": "deir-k421-1943-sheet-margins-and-chart-footprint-next"
+    },
+    {
+      "id": "jica-deir-sewerage-baseline-2006-horizon-2025-map",
+      "title": "دير الزور والميادين في لوحتَي الصرف لعامَي ٢٠٠٦ و٢٠٢٥",
+      "summary": "يقابل ملحق جايكا لوحة الأساس بأفق التخطيط، ويضيف إلى اللوحة الثانية موضعَي معالجة مرقّمين.",
+      "scope": "تمييز مستويات الحدود وفئات النسب وعلامتَي المعالجة في ملحق الدراسة النهائيّة.",
+      "places": [
+        "deir",
+        "mayadin",
+        "abu-kamal",
+        "tabni-town",
+        "al-kasra-nahiya-deir"
+      ],
+      "related": [
+        "deir-governorate-three-censuses-jica-1981-2004",
+        "deir-1994-2004-district-totals-jica-annex"
+      ],
+      "axis": "geography",
+      "period": "modern",
+      "topic": "المخطّطات وضمّ الأطراف",
+      "focus": "تمييز مستويات الحدود وفئات النسب وعلامتَي المعالجة في ملحق الدراسة النهائيّة.",
+      "batch": 21,
+      "edition": 46,
+      "sections": [
+        {
+          "id": "years",
+          "title": "أيّ تاريخ يخصّ كلّ لوحة؟",
+          "text": "تضع الصفحة AM9-7 عبارة دير الزور ٢٠٠٦ في عنوان الخريطة. وفي الصفحة التالية يظهر ٢٠٢٥ في عنوان اللوحة، مع اختصار طباعيّ إلى 205 في السطر السفليّ. لأنّ التقرير صدر في آذار ٢٠٠٨، تُحفظ ٢٠٠٦ سنةً للأساس و٢٠٢٥ أفقًا للتصوّر التخطيطيّ.",
+          "grade": "original",
+          "refs": [
+            "jica-deir-sewerage-maps-2006-2025-appendix9"
+          ]
+        },
+        {
+          "id": "reading",
+          "title": "ألوان النواحي وأرقام المحطّات",
+          "text": "تفصل اللوحتان في مفتاحيهما بين المنطقة والناحية وتدرّج النسبة. وتضيف لوحة الأفق جدولًا صغيرًا يربط الرقم ١ بمحطّة معالجة دير الزور والرقم ٢ بمحطّة معالجة الميادين. وتظهر البوكمال باسمها عند المستوى الإداريّ في الخريطة، فيما تسرد خانة المحطّات المذكورتين وحدهما.",
+          "grade": "original",
+          "refs": [
+            "jica-deir-sewerage-maps-2006-2025-appendix9"
+          ]
+        },
+        {
+          "id": "verification",
+          "title": "قراءة حدود اسميّة وخدمات متوقّعة",
+          "text": "تسند الخرائط إلى كلّ مساحةٍ فئة في تمثيل الصرف، وتُظهر وحدات مثل الكسرة والتبني والجلاء. ويقتضي التحقّق من اكتمال مشروع أو من مساكن مخدومة سنة ٢٠٢٥ الرجوع إلى سجلات تشغيل وملحقات ربط مؤرّخة، ثمّ مقابلة حدود المنطقة التي غطّاها كلّ سجلّ.",
+          "grade": "single",
+          "refs": [
+            "jica-deir-sewerage-maps-2006-2025-appendix9"
+          ]
+        }
+      ],
+      "question": "jica-deir-sewerage-baseline-2006-horizon-2025-map-next"
+    },
+    {
+      "id": "deir-street-network-sndi-construction-cohorts-1975-2020",
+      "title": "اتصال الشوارع القديمة والمضافة في رسم دير الزور",
+      "summary": "يقيس رسم Sprawlmap بنية اتصال الشوارع، ويضع قمّة الانفصال بين إضافات ١٩٩١–٢٠٠٥ مع حساب مستقلّ للشبكة المجمّعة.",
+      "scope": "مقارنة طريقة حساب الدفعات مع النتيجة الجامعة للشوارع حتى ٢٠٢٠.",
+      "places": [
+        "deir"
+      ],
+      "related": [
+        "deir-habitat-municipal-boundary-2006",
+        "deir-city-satellite-damage-count-2017"
+      ],
+      "axis": "geography",
+      "period": "recent",
+      "topic": "المخطّطات وضمّ الأطراف",
+      "focus": "مقارنة طريقة حساب الدفعات مع النتيجة الجامعة للشوارع حتى ٢٠٢٠.",
+      "batch": 21,
+      "edition": 46,
+      "sections": [
+        {
+          "id": "bars",
+          "title": "قراءتان لكلّ عمود",
+          "text": "تصف صفحة دير الزور فترات إضافة الشوارع منذ ١٩٧٥ حتى ٢٠٢٠. يعبّر ارتفاع عمود الفترة عن قيمة مؤشّر ضعف الاتصال، ويعبّر عرضه عن حجم الإضافة في تلك الفترة. لذلك يصحّ التفريق بين إضافة كبيرة في مجموع أطوال الشوارع المرصودة وبين دفعة ترتفع فيها قيمة المؤشّر.",
+          "grade": "original",
+          "refs": [
+            "sprawlmap-deir-ez-zor-street-additions-sndi"
+          ]
+        },
+        {
+          "id": "total",
+          "title": "الإضافات والحصيلة العامّة",
+          "text": "تحدّد النتيجة المنشورة الفترة ١٩٩١–٢٠٠٥ بوصفها صاحبة أعلى قيمة بين دفعات الشوارع المضافة في المدينة. وتبلغ قيمة المؤشّر للشبكة المجمّعة ١٫٩ حتى ٢٠٢٠ بحسب الصفحة. توضع القيمتان في موضعين مستقلّين عند الفهرسة، لأنّ الأولى مرتبة بين دفعات والثانية حصيلة الشبكة كلها.",
+          "grade": "original",
+          "refs": [
+            "sprawlmap-deir-ez-zor-street-additions-sndi"
+          ]
+        },
+        {
+          "id": "scope",
+          "title": "كيف عُرّف النطاق الحضريّ؟",
+          "text": "يستند منهج الدراسة إلى شبكة شوارع OpenStreetMap وإلى مؤشّرات مكانيّة لتقدير اتّصال الرقعة الحضريّة. لهذا القياس وحدة رصد تخصّ الشارع وعلاقته بفروع الشبكة، بينما توثّق أوامر التنظيم العقارات والإضافات في نطاق ذي غرض إداريّ. ولربط تغير المؤشّر بحيّ معيّن يلزم عزل شوارعه والتحقّق من تاريخ فتحها.",
+          "grade": "single",
+          "refs": [
+            "sprawlmap-deir-ez-zor-street-additions-sndi",
+            "barrington-millard-urban-network-disconnectedness-method-2019"
+          ]
+        }
+      ],
+      "question": "deir-street-network-sndi-construction-cohorts-1975-2020-next"
+    },
+    {
+      "id": "deir-mapaction-pcodes-town-district-and-subdistrict-names",
+      "title": "اسم دير الزور بين رمز المحافظة والمنطقة والناحية",
+      "summary": "يمنع رقم المستوى الإداريّ الخلط بين الوحدات المتشابهة الاسم، وتخصّ الخريطة التجمّعات بعلامات إضافيّة.",
+      "scope": "التحقّق من أمثلة الترميز المكانيّ في دير الزور والميادين والبوكمال قبل ربط الجداول بأشكالها.",
+      "places": [
+        "deir",
+        "mayadin",
+        "abu-kamal",
+        "busayrah",
+        "thiban-nahiya",
+        "al-jalaa-nahiya",
+        "susah-abu-kamal"
+      ],
+      "related": [
+        "deir-1994-2004-district-totals-jica-annex",
+        "deir-mayadin-boukamal-shared-qada-line-decree236-1925"
+      ],
+      "axis": "geography",
+      "period": "recent",
+      "topic": "المخطّطات وضمّ الأطراف",
+      "focus": "التحقّق من أمثلة الترميز المكانيّ في دير الزور والميادين والبوكمال قبل ربط الجداول بأشكالها.",
+      "batch": 21,
+      "edition": 46,
+      "sections": [
+        {
+          "id": "shared",
+          "title": "دير الزور بثلاث مراتب",
+          "text": "تحتفظ خريطة MapAction برمز SY09 للمحافظة، وSY0901 للمنطقة، وSY090100 للناحية التي تحمل الاسم نفسه. وتتكرّر البنية في الميادين بين SY0903 وSY090300، وتظهر ذيبان ضمنها بالرمز SY090301. تسمح قراءة كلّ رمز مع مرتبته بتمييز الصفّ المقصود عند نقل رقم أو اسم من جدول.",
+          "grade": "single",
+          "refs": [
+            "mapaction-pcode-deir-named-units-reference-p55",
+            "hdx-syria-cod-ab-v02-2024-index"
+          ]
+        },
+        {
+          "id": "local",
+          "title": "رمز التجمّع في صفحة البوكمال",
+          "text": "تتّضح مرتبة أخرى عند متابعة صفحة البوكمال. تظهر البلدة بعلامة C5167، وتظهر السوسة بعلامة تجمّع C5186 قرب النطاق الموسوم SY090203 للناحية. عند إدراج الشاهد في فهرس المكان تبقى علامة التجمّع مرتبطة بموضعها المحدّد، ويُحفَظ رمز الناحية عند الاستدلال على الرقعة الأوسع.",
+          "grade": "single",
+          "refs": [
+            "mapaction-pcode-deir-border-settlements-reference-p67",
+            "hdx-syria-cod-ab-v02-2024-index"
+          ]
+        },
+        {
+          "id": "join",
+          "title": "بماذا يرتبط السجلّ عبر الزمن؟",
+          "text": "يعرّف دليل النسخة ٠٢ من بيانات الحدود لعام ٢٠٢٤ تمييزًا بين مستويات المحافظة والمنطقة والناحية. وفي ربط طبقتين ينبغي فحص اسم المستوى وتاريخ البيانات ورمز الوحدة معًا. وإذا قورنت هذه الأشكال بأقضية ١٩٢٥ أو بوحدات تعداد قديم، فالعثور على الاسم نفسه يبدأ المقابلة ويحتاج إلى شاهد على تطابق نطاقها.",
+          "grade": "single",
+          "refs": [
+            "hdx-syria-cod-ab-v02-2024-index",
+            "mapaction-pcode-deir-named-units-reference-p55"
+          ]
+        }
+      ],
+      "question": "deir-mapaction-pcodes-town-district-and-subdistrict-names-next"
+    },
+    {
+      "id": "mayadin-cadastral-zones-proposed-inclusion-planning-2016",
+      "title": "إدخال مناطق عقاريّة في مخطّط الميادين كما ورد في خبر ٢٠١٦",
+      "summary": "يصف الخبر تكليف لجان إقليميّة ويذكر أنواع الأراضي التي شملها النقاش.",
+      "scope": "مسار إدخال العقار وصفته في مخطّط المدينة بحسب خبر اللجان.",
+      "places": [
+        "mayadin"
+      ],
+      "related": [
+        "rahba-mayadin-1976-1978-three-excavation-sites"
+      ],
+      "axis": "geography",
+      "period": "recent",
+      "topic": "المخطّطات وضمّ الأطراف",
+      "focus": "مسار إدخال العقار وصفته في مخطّط المدينة بحسب خبر اللجان.",
+      "batch": 21,
+      "edition": 46,
+      "sections": [
+        {
+          "id": "charge",
+          "title": "تكليف اللجان الإقليميّة",
+          "text": "تنقل قاسيون تكليف مديريّة الخدمات الفنّيّة لجانًا إقليميّة دائمة واستثنائيّة لبحث إدخال مناطق عقاريّة من الميادين في المخطّط وتعديل صفتها.",
+          "grade": "single",
+          "refs": [
+            "kassioun-mayadin-planning-zones-objections-2016"
+          ]
+        },
+        {
+          "id": "elements",
+          "title": "أصناف الأراضي المذكورة",
+          "text": "يورد النصّ مراكز إداريّة ومقاصف وحدائق وأراضي خالية ضمن نقاش الإدخال، ويقابلها بمواضع مبنيّة منذ سنوات عدّة بحسب الرواية المنشورة.",
+          "grade": "single",
+          "refs": [
+            "kassioun-mayadin-planning-zones-objections-2016"
+          ]
+        },
+        {
+          "id": "record",
+          "title": "ما يُطلب من لوحتَي المخطّط",
+          "text": "يحتاج تعيين الصفة القديمة والجديدة لكلّ قطعة إلى رقمها العقاريّ ونسختَي اللوحة ومفتاحهما. ويُحفظ تاريخ المتابعة بوصفه زمن الإبلاغ عن عمل اللجان.",
+          "grade": "single",
+          "refs": [
+            "kassioun-mayadin-planning-zones-objections-2016"
+          ]
+        }
+      ],
+      "question": "mayadin-cadastral-zones-proposed-inclusion-planning-2016-next"
+    },
+    {
+      "id": "abu-kamal-sukkariyya-zoning-and-municipal-separation-report",
+      "title": "السكّريّة بين صفة العقار وذكر قرار فصلها عن البوكمال",
+      "summary": "يضع تقرير المخطّط عقارين في موضعين من النقاش ويورد رقم قرار إحداث البلديّة.",
+      "scope": "مقابلة صفة الاستعمال وقيد القرار وما يرويه التقرير عن التنفيذ.",
+      "places": [
+        "abu-kamal",
+        "sukkariyya-abu-kamal-planning-edge"
+      ],
+      "related": [
+        "deir-boukamal-river-and-steppe-town",
+        "abu-kamal-sukkariyya-water-station-completion-and-main-station-2026"
+      ],
+      "axis": "geography",
+      "period": "recent",
+      "topic": "المخطّطات وضمّ الأطراف",
+      "focus": "مقابلة صفة الاستعمال وقيد القرار وما يرويه التقرير عن التنفيذ.",
+      "batch": 21,
+      "edition": 46,
+      "sections": [
+        {
+          "id": "plan",
+          "title": "السكّريّة في وصف مخطّط ١٩٨٦",
+          "text": "تصف الموسوعة العربيّة وصول الامتداد الشماليّ للبوكمال إلى السكّريّة وتعدّها حيًّا بحسب مخطّط ١٩٨٦. ويتعلّق قيد تلك السنة بتسمية المخطّط في الدراسة.",
+          "grade": "single",
+          "refs": [
+            "arab-encyclopedia-abu-kamal-sukkariyya-1986"
+          ]
+        },
+        {
+          "id": "plots",
+          "title": "رقما العقارين في التقرير",
+          "text": "تضع قاسيون العقار ٢٠٤٦ داخل مخطّط البوكمال وتذكر صفة الحزام الأخضر في سياقه، وتورد العقار ٢٠٤٥ في وصف السكّريّة. تُقابل صفة كلّ عقار بخانتها في اللوحة وسجلّه.",
+          "grade": "single",
+          "refs": [
+            "kassioun-abu-kamal-sukkariyya-planning-decision-5642"
+          ]
+        },
+        {
+          "id": "decision",
+          "title": "رقم قرار فصل السكّريّة وتاريخه",
+          "text": "يورد التقرير القرار ٥٦٤٢ في ١٥ تمّوز ٢٠٠٠ لإحداث بلديّة في السكّريّة وفصلها. ويذكر الصحفيّ أن التنفيذ لم يتّضح له. تُطلب نسخة القرار ومحضر بدء العمل لتأريخ الوضع الإداريّ.",
+          "grade": "single",
+          "refs": [
+            "kassioun-abu-kamal-sukkariyya-planning-decision-5642"
+          ]
+        }
+      ],
+      "question": "abu-kamal-sukkariyya-zoning-and-municipal-separation-report-next"
+    },
+    {
+      "id": "deir-governorate-two-reference-maps-logcluster-mapaction",
+      "title": "لوحتا محافظة دير الزور لسنتَي ٢٠١٤ و٢٠١٦ ومستويات الترسيم",
+      "summary": "تقابل الدراسة مفتاح لوحة برنامج الأغذية بدليل MapAction للنواحي والأسماء والرموز.",
+      "scope": "مرجع المقابلة بين حدود المحافظة والمناطق والنواحي في لوحتين.",
+      "places": [
+        "deir",
+        "mayadin",
+        "abu-kamal"
+      ],
+      "related": [
+        "deir-1994-2004-district-totals-jica-annex",
+        "deir-habitat-municipal-boundary-2006"
+      ],
+      "axis": "geography",
+      "period": "recent",
+      "topic": "المخطّطات وضمّ الأطراف",
+      "focus": "مرجع المقابلة بين حدود المحافظة والمناطق والنواحي في لوحتين.",
+      "batch": 21,
+      "edition": 46,
+      "sections": [
+        {
+          "id": "plate",
+          "title": "لوحة سنة ٢٠١٤ ودليلها",
+          "text": "تحمل الورقة LogCluster-SYR-006-A0 عنوان محافظة دير الزور وتستعمل رموزًا للتقسيمات الإداريّة والطرق والتجمّعات. وتبيّن خانة المصدر اشتراك مراجع للبيانات.",
+          "grade": "original",
+          "refs": [
+            "logcluster-deir-governorate-2014-map-levels"
+          ]
+        },
+        {
+          "id": "codes",
+          "title": "أسماء النواحي والرموز في لوحة سنة ٢٠١٦",
+          "text": "يصف فهرس MapAction اللوحة بأنها مرجع للنواحي على خريطة أساس مع أسماء للمناطق والنواحي ورموز مكانيّة. ويتصل تحديث البطاقة بتاريخ ٢٩ تمّوز ٢٠١٦.",
+          "grade": "original",
+          "refs": [
+            "mapaction-deir-governorate-pcoded-districts-2016"
+          ]
+        },
+        {
+          "id": "scale",
+          "title": "المستوى الذي تصلح اللوحة لتعيينه",
+          "text": "تفيد اللوحتان في قراءة انتشار التجمّعات ومستوى المنطقة والناحية. ويُطلب لوح مستقلّ على مقياس المدينة حتى يمكن تعيين حدّ بلديّة أو تاريخ تغييره.",
+          "grade": "single",
+          "refs": [
+            "logcluster-deir-governorate-2014-map-levels",
+            "mapaction-deir-governorate-pcoded-districts-2016"
+          ]
+        }
+      ],
+      "question": "deir-governorate-two-reference-maps-logcluster-mapaction-next"
+    },
+    {
+      "id": "deir-2015-city-boundary-and-2017-urban-map-analysis-extent",
+      "title": "حدّ البلديّة في مسح دير الزور ونطاق الرصد في لوحة ٢٠١٧",
+      "summary": "تقرأ الدراسة الفرق بين نطاق مسح يتّخذ حدّ سنة ٢٠٠٦ مرجعًا ونطاق لوحة ترصد جزءًا حضريًّا سنة ٢٠١٧.",
+      "scope": "وظيفة الخطّ المرسوم وحدود الاستدلال به في خرائط المدينة.",
+      "places": [
+        "deir"
+      ],
+      "related": [
+        "deir-habitat-municipal-boundary-2006",
+        "deir-city-satellite-damage-count-2017"
+      ],
+      "axis": "geography",
+      "period": "recent",
+      "topic": "المخطّطات وضمّ الأطراف",
+      "focus": "وظيفة الخطّ المرسوم وحدود الاستدلال به في خرائط المدينة.",
+      "batch": 21,
+      "edition": 46,
+      "sections": [
+        {
+          "id": "baseline",
+          "title": "نطاق أحياء مسح سنة ٢٠١٥",
+          "text": "تبيّن وثيقة الموئل أنّ المسح شمل ١٩ حيًّا ضمن حدود البلديّة لسنة ٢٠٠٦. ويضع معدّو المسح بين هذه المواضع أربع مناطق طرفيّة.",
+          "grade": "single",
+          "refs": [
+            "unhabitat-deir-2015-method"
+          ]
+        },
+        {
+          "id": "scale",
+          "title": "خطّ نطاق التحليل في لوحة الطرق",
+          "text": "تذكر لوحة اليونوسات المنشورة في كانون الأوّل ٢٠١٧ أنها تعرض جزءًا من المدينة، وتسمّي خطّ النطاق في مفتاح الرصد، وتضع مقياسها عند ١:٢٠٬٠٠٠ في طباعة A3.",
+          "grade": "original",
+          "refs": [
+            "unosat-deir-road-assessment-analysis-extent-2017"
+          ]
+        },
+        {
+          "id": "comparison",
+          "title": "تاريخ الصورة وتاريخ الحدّ",
+          "text": "يُقرأ الخطّ الأول في سياق تحديد مجال الأحياء ومسحها، ويُقرأ الخطّ الثاني في سياق امتداد اللقطة التحليليّة. ويحتاج تأريخ توسيع حدّ البلديّة إلى قرار ولوحة مصادق عليها.",
+          "grade": "single",
+          "refs": [
+            "unhabitat-deir-2015-method",
+            "unosat-deir-road-assessment-analysis-extent-2017"
+          ]
+        }
+      ],
+      "question": "deir-2015-city-boundary-and-2017-urban-map-analysis-extent-next"
     }
   ],
   "releases": [
@@ -79761,6 +81911,11 @@
       "edition": 45,
       "count": 25,
       "notes": "خمس وعشرون دراسة تُتمّ دفعة «ألبومات الأسر والمصوّرون» عند ألف دراسة. تتناول ظهر بطاقة هنري خيّاط وختمًا في فهرس منغنا، وتقرأ ألواح البوكمال وصور مدارس دير الزور ومعارض مصوّريها. يتاح تقرير التغطية عند الألف في برنامج الدراسات."
+    },
+    {
+      "edition": 46,
+      "count": 25,
+      "notes": "خمس وعشرون دراسة من دفعة «المخطّطات وضمّ الأطراف»، من قصبات الفرات والخابور إلى حدود لواء الزور وخرائط البوكمال والترميز الحديث. تُقرأ لوحتا الصرف عند جايكا مع تمييز سنة الأساس وأفق التخطيط، وتُوثّق المواضع التي تحتاج إلى أصل القرار أو إلى خريطة أكثر تفصيلًا."
     }
   ]
 }
