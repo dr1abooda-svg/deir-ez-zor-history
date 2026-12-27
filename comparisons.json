@@ -3250,5 +3250,75 @@
       "finding": "يذكر خبر الميادين أكثر من ٣٠٠ مريض استُقبلوا في تقرير من الموقع."
     },
     "synthesis": "تتطلّب المقابلة الختاميّة عدد المستفيدين بحسب المشفى والفترة ونوع الخدمة."
+  },
+  {
+    "id": "deir-1985-hospital-inventory-and-classification",
+    "title": "جرد المشافي الخاصّة وقرار التصنيف في ١٩٨٥",
+    "question": "ما الذي يثبته كلّ شاهد؟",
+    "left": {
+      "source": "syrmh-deir-health-bed-and-clinic-totals-1985",
+      "finding": "يعرض الجرد ستّة مشافٍ خاصّة ضمن عدّ الأسرّة."
+    },
+    "right": {
+      "source": "syrmh-deir-private-hospitals-classification-21t-1985",
+      "finding": "يسمّي قرار ٢١/ت أربع منشآت في درجة إداريّة معيّنة."
+    },
+    "synthesis": "يُسترجع سجلّ التراخيص لتعيين نطاق القائمتين."
+  },
+  {
+    "id": "deir-2021-pump-test-and-june-2026-water-restarts",
+    "title": "اختبار مضخّة وإعلان استعادة الضخّ",
+    "question": "ما الذي يثبته كلّ شاهد؟",
+    "left": {
+      "source": "srtf-deir-water-pump-trial-feb2021",
+      "finding": "يؤرّخ الصندوق اكتمال العمل في مضخّة وبدء اختبارها."
+    },
+    "right": {
+      "source": "sana-deir-water-stations-ten-restarts-june17-2026",
+      "finding": "يسمّي الإعلان محطّات عادت إلى العمل في ١٧ حزيران."
+    },
+    "synthesis": "يقيّد الفهرس كلّ خبر بحسب مرحلة التشغيل التي يعيّنها."
+  },
+  {
+    "id": "deir-2021-fixed-and-mobile-primary-care",
+    "title": "بدء الرعاية في المراكز الثابتة والعيادة المتنقّلة",
+    "question": "ما الذي يثبته كلّ شاهد؟",
+    "left": {
+      "source": "srtf-deir-primary-care-two-centres-oct06-2021",
+      "finding": "أعلن الصندوق تشغيل مركزين في السادس من تشرين الأوّل."
+    },
+    "right": {
+      "source": "srtf-deir-mobile-clinic-launch-oct27-2021",
+      "finding": "أعلنت العيادة المتنقّلة في السابع والعشرين من الشهر نفسه."
+    },
+    "synthesis": "يُقابل نطاق كلّ خدمة بسجلّ مواضعها ومدّتها."
+  },
+  {
+    "id": "deir-2026-august-water-status-and-september-protection",
+    "title": "توقّفات آب وأعمال الوقاية في أيلول",
+    "question": "ما الذي يثبته كلّ شاهد؟",
+    "left": {
+      "source": "sana-deir-august-water-pauses-and-september-baghouz-shaafa-protection-2026",
+      "finding": "يبيّن التصريح عدد حالات التوقّف وأسبابها في آب."
+    },
+    "right": {
+      "source": "sana-baghouz-shaafa-water-station-protection-sept21-2026",
+      "finding": "يضع خبر أيلول أعمال الوقاية في الباغوز والشعفة."
+    },
+    "synthesis": "يُفصل تاريخ إجراء الوقاية عن تاريخ استعادة الضخّ."
+  },
+  {
+    "id": "deir-taym-generating-units-and-transformer",
+    "title": "مجموعتا توليد التيم ومحوّلة عام ٢٠٢٦",
+    "question": "ما الذي يثبته كلّ شاهد؟",
+    "left": {
+      "source": "sana-deir-taym-two-generating-units-restart-nov2025",
+      "finding": "ينقل الخبر تشغيل مجموعتَي التوليد في تشرين الثاني ٢٠٢٥."
+    },
+    "right": {
+      "source": "sana-taym-transformer-entry-aug15-2026",
+      "finding": "يؤرّخ الخبر إدخال محوّلة جديدة في آب ٢٠٢٦."
+    },
+    "synthesis": "يُحفظ وصف كلّ تجهيز ووحدة قياسه عند المقابلة."
   }
 ]

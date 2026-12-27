@@ -7186,5 +7186,167 @@
     "topic": "الطبابة والمياه والكهرباء",
     "period": "recent",
     "axis": "institutions"
+  },
+  {
+    "id": "service-deir-american-mission-hospital-charitable-status-decree-1942-1942-08-25",
+    "iso": "1942-08-25",
+    "date": "٢٥ آب ١٩٤٢",
+    "title": "مرسوم يسمّي مستشفى الإرساليّة الأميركيّة بدير الزور",
+    "where": "دير الزور",
+    "description": "يؤرّخ المصدر المنشور هذه المرحلة، وتفصّل الدراسة ما تتيحه بياناته عن المرفق والخدمة.",
+    "precision": "day",
+    "sort": 1942.6465753424657,
+    "source": "syrmh-deir-american-mission-hospital-decree-196-1942",
+    "article": "deir-american-mission-hospital-charitable-status-decree-1942",
+    "places": [
+      "deir"
+    ],
+    "topic": "الطبابة والمياه والكهرباء",
+    "period": "modern",
+    "axis": "institutions"
+  },
+  {
+    "id": "service-deir-private-hospital-classification-decision-21t-1985-1985-06-08",
+    "iso": "1985-06-08",
+    "date": "٨ حزيران ١٩٨٥",
+    "title": "قرار تصنيف أربعة مشافٍ خاصّة في دير الزور",
+    "where": "دير الزور",
+    "description": "يؤرّخ المصدر المنشور هذه المرحلة، وتفصّل الدراسة ما تتيحه بياناته عن المرفق والخدمة.",
+    "precision": "day",
+    "sort": 1985.4328767123288,
+    "source": "syrmh-deir-private-hospitals-classification-21t-1985",
+    "article": "deir-private-hospital-classification-decision-21t-1985",
+    "places": [
+      "deir"
+    ],
+    "topic": "الطبابة والمياه والكهرباء",
+    "period": "modern",
+    "axis": "institutions"
+  },
+  {
+    "id": "service-deir-water-pump-testing-after-rehabilitation-feb2021-2021-02-09",
+    "iso": "2021-02-09",
+    "date": "٩ شباط ٢٠٢١",
+    "title": "الإعلان عن اختبار مضخّة بعد تأهيلها",
+    "where": "دير الزور",
+    "description": "يؤرّخ المصدر المنشور هذه المرحلة، وتفصّل الدراسة ما تتيحه بياناته عن المرفق والخدمة.",
+    "precision": "day",
+    "sort": 2021.1068493150685,
+    "source": "srtf-deir-water-pump-trial-feb2021",
+    "article": "deir-water-pump-testing-after-rehabilitation-feb2021",
+    "places": [
+      "deir"
+    ],
+    "topic": "الطبابة والمياه والكهرباء",
+    "period": "recent",
+    "axis": "institutions"
+  },
+  {
+    "id": "service-deir-primary-care-fixed-centres-and-mobile-clinic-oct2021-2021-10-06",
+    "iso": "2021-10-06",
+    "date": "٦ تشرين الأوّل ٢٠٢١",
+    "title": "إعلان بدء الخدمة في مركزَي رعاية أوّليّة",
+    "where": "دير الزور",
+    "description": "يؤرّخ المصدر المنشور هذه المرحلة، وتفصّل الدراسة ما تتيحه بياناته عن المرفق والخدمة.",
+    "precision": "day",
+    "sort": 2021.7616438356165,
+    "source": "srtf-deir-primary-care-two-centres-oct06-2021",
+    "article": "deir-primary-care-fixed-centres-and-mobile-clinic-oct2021",
+    "places": [
+      "deir"
+    ],
+    "topic": "الطبابة والمياه والكهرباء",
+    "period": "recent",
+    "axis": "institutions"
+  },
+  {
+    "id": "service-deir-central-lab-and-blood-bank-service-launch-feb2022-2022-02-02",
+    "iso": "2022-02-02",
+    "date": "٢ شباط ٢٠٢٢",
+    "title": "الإعلان عن تشغيل بنك الدم والمخبر المركزيّ",
+    "where": "دير الزور",
+    "description": "يؤرّخ المصدر المنشور هذه المرحلة، وتفصّل الدراسة ما تتيحه بياناته عن المرفق والخدمة.",
+    "precision": "day",
+    "sort": 2022.0876712328768,
+    "source": "srtf-deir-central-lab-and-blood-bank-start-feb2022",
+    "article": "deir-central-lab-and-blood-bank-service-launch-feb2022",
+    "places": [
+      "deir"
+    ],
+    "topic": "الطبابة والمياه والكهرباء",
+    "period": "recent",
+    "axis": "institutions"
+  },
+  {
+    "id": "service-deir-taym-two-generating-units-restart-nov2025-2025-11-10",
+    "iso": "2025-11-10",
+    "date": "١٠ تشرين الثاني ٢٠٢٥",
+    "title": "إعلان تشغيل مجموعتَي التوليد في التيم",
+    "where": "التيم",
+    "description": "يؤرّخ المصدر المنشور هذه المرحلة، وتفصّل الدراسة ما تتيحه بياناته عن المرفق والخدمة.",
+    "precision": "day",
+    "sort": 2025.8575342465754,
+    "source": "sana-deir-taym-two-generating-units-restart-nov2025",
+    "article": "deir-taym-two-generating-units-restart-nov2025",
+    "places": [
+      "taym-electric-conversion-place"
+    ],
+    "topic": "الطبابة والمياه والكهرباء",
+    "period": "recent",
+    "axis": "institutions"
+  },
+  {
+    "id": "service-deir-water-stations-ten-restarts-june17-2026-2026-06-17",
+    "iso": "2026-06-17",
+    "date": "١٧ حزيران ٢٠٢٦",
+    "title": "خبر استعادة تشغيل عشر محطّات مياه",
+    "where": "دير الزور",
+    "description": "يؤرّخ المصدر المنشور هذه المرحلة، وتفصّل الدراسة ما تتيحه بياناته عن المرفق والخدمة.",
+    "precision": "day",
+    "sort": 2026.4575342465753,
+    "source": "sana-deir-water-stations-ten-restarts-june17-2026",
+    "article": "deir-water-stations-ten-restarts-june17-2026",
+    "places": [
+      "deir"
+    ],
+    "topic": "الطبابة والمياه والكهرباء",
+    "period": "recent",
+    "axis": "institutions"
+  },
+  {
+    "id": "service-abu-kamal-majawada-water-station-commissioning-july2026-2026-07-23",
+    "iso": "2026-07-23",
+    "date": "٢٣ تمّوز ٢٠٢٦",
+    "title": "الإعلان عن تشغيل محطّة مياه المجاودة",
+    "where": "المجاودة",
+    "description": "يؤرّخ المصدر المنشور هذه المرحلة، وتفصّل الدراسة ما تتيحه بياناته عن المرفق والخدمة.",
+    "precision": "day",
+    "sort": 2026.5561643835617,
+    "source": "sana-abu-kamal-majawada-water-station-commissioning-july2026",
+    "article": "abu-kamal-majawada-water-station-commissioning-july2026",
+    "places": [
+      "abu-kamal-majawada-water-project-place"
+    ],
+    "topic": "الطبابة والمياه والكهرباء",
+    "period": "recent",
+    "axis": "institutions"
+  },
+  {
+    "id": "service-abu-hamam-kasra-two-dialysis-centres-fourth-phase-results-2026-2026-11-10",
+    "iso": "2026-11-10",
+    "date": "١٠ تشرين الثاني ٢٠٢٦",
+    "title": "نشر حصيلة جلسات غسيل الكلى في أبو حمّام والكسرة",
+    "where": "الكسرة وأبو حمّام",
+    "description": "يؤرّخ المصدر المنشور هذه المرحلة، وتفصّل الدراسة ما تتيحه بياناته عن المرفق والخدمة.",
+    "precision": "day",
+    "sort": 2026.8575342465754,
+    "source": "srtf-deir-kasra-abu-hamam-dialysis-phase-four-2026",
+    "article": "abu-hamam-kasra-two-dialysis-centres-fourth-phase-results-2026",
+    "places": [
+      "al-kasra-nahiya-deir"
+    ],
+    "topic": "الطبابة والمياه والكهرباء",
+    "period": "recent",
+    "axis": "institutions"
   }
 ]
