@@ -6979,5 +6979,212 @@
     "topic": "اللفظ الديري في الشهادات",
     "period": "recent",
     "axis": "heritage"
+  },
+  {
+    "id": "mayadin-dialysis-open-june15-2025",
+    "iso": "2025-06-15",
+    "date": "١٥ حزيران ٢٠٢٥",
+    "title": "افتتاح قسم غسيل الكلى في مشفى الميادين",
+    "where": "الميادين",
+    "description": "أعلنت المديريّة افتتاح القسم وتشغيل خمسة أجهزة.",
+    "precision": "day",
+    "sort": 2025.4520547945206,
+    "source": "sana-mayadin-hospital-dialysis-service-june2025",
+    "article": "mayadin-hospital-dialysis-service-june2025",
+    "places": [
+      "mayadin",
+      "mayadin-national-hospital-service-place"
+    ],
+    "topic": "الطبابة والمياه والكهرباء",
+    "period": "recent",
+    "axis": "institutions"
+  },
+  {
+    "id": "mayadin-surgery-restart-july21-2025",
+    "iso": "2025-07-21",
+    "date": "٢١ تمّوز ٢٠٢٥",
+    "title": "إعادة تفعيل قسم الجراحة في الميادين",
+    "where": "الميادين",
+    "description": "يؤرّخ الخبر أول عمل جراحيّ في القسم المعاد تفعيله.",
+    "precision": "day",
+    "sort": 2025.5506849315068,
+    "source": "sana-mayadin-hospital-surgery-first-operation-july2025",
+    "article": "mayadin-hospital-surgery-first-operation-july2025",
+    "places": [
+      "mayadin",
+      "mayadin-national-hospital-service-place"
+    ],
+    "topic": "الطبابة والمياه والكهرباء",
+    "period": "recent",
+    "axis": "institutions"
+  },
+  {
+    "id": "furat-major-water-full-restart-june01-2026",
+    "iso": "2026-06-01",
+    "date": "١ حزيران ٢٠٢٦",
+    "title": "عودة محطّة الفرات إلى طاقتها الإنتاجيّة",
+    "where": "دير الزور",
+    "description": "ذكر إعلان التشغيل عودة العمل بعد فترة تشغيل جزئيّ.",
+    "precision": "day",
+    "sort": 2026.4136986301369,
+    "source": "sana-deir-furat-water-station-rehabilitation-and-full-restart-2026",
+    "article": "deir-furat-water-station-rehabilitation-and-full-restart-2026",
+    "places": [
+      "deir",
+      "furat-major-water-station-place"
+    ],
+    "topic": "الطبابة والمياه والكهرباء",
+    "period": "recent",
+    "axis": "institutions"
+  },
+  {
+    "id": "taym-new-transformer-in-service-aug15-2026",
+    "iso": "2026-08-15",
+    "date": "١٥ آب ٢٠٢٦",
+    "title": "دخول محوّلة التيم الجديدة الخدمة",
+    "where": "التيم",
+    "description": "يؤرّخ خبر آب إدخال المحوّلة في الخدمة بعد نقلها في تمّوز.",
+    "precision": "day",
+    "sort": 2026.6191780821919,
+    "source": "sana-taym-transformer-entry-aug15-2026",
+    "article": "deir-taym-substation-transformer-transfer-and-commissioning-2026",
+    "places": [
+      "deir",
+      "taym-electric-conversion-place"
+    ],
+    "topic": "الطبابة والمياه والكهرباء",
+    "period": "recent",
+    "axis": "institutions"
+  },
+  {
+    "id": "abu-kamal-maternity-opening-aug10-2026",
+    "iso": "2026-08-10",
+    "date": "١٠ آب ٢٠٢٦",
+    "title": "افتتاح مستشفى البوكمال للتوليد",
+    "where": "البوكمال",
+    "description": "يسجّل الخبر الافتتاح ويثبت إعلان بدء مشروع آخر هو تأهيل المستشفى الوطنيّ.",
+    "precision": "day",
+    "sort": 2026.6054794520549,
+    "source": "sana-abu-kamal-maternity-opening-and-national-hospital-works-2026",
+    "article": "abu-kamal-maternity-opening-and-national-hospital-works-2026",
+    "places": [
+      "abu-kamal",
+      "abu-kamal-maternity-hospital-2026-place"
+    ],
+    "topic": "الطبابة والمياه والكهرباء",
+    "period": "recent",
+    "axis": "institutions"
+  },
+  {
+    "id": "huwaidi-neonatal-opening-aug10-2026",
+    "iso": "2026-08-10",
+    "date": "١٠ آب ٢٠٢٦",
+    "title": "افتتاح وحدة حديثي الولادة في مشفى الهويدي",
+    "where": "دير الزور",
+    "description": "يسمّي خبر الافتتاح الوحدة الجديدة ويسجّل عشرة أسرّة حواضن.",
+    "precision": "day",
+    "sort": 2026.6054794520549,
+    "source": "sana-deir-huwaidi-neonatal-unit-opening-aug2026",
+    "article": "deir-huwaidi-neonatal-unit-opening-aug2026",
+    "places": [
+      "deir",
+      "deir-huwaidi-hospital-opening-place"
+    ],
+    "topic": "الطبابة والمياه والكهرباء",
+    "period": "recent",
+    "axis": "institutions"
+  },
+  {
+    "id": "national-hospital-cath-first-use-sept20-2026",
+    "iso": "2026-09-20",
+    "date": "٢٠ أيلول ٢٠٢٦",
+    "title": "بدء العمل السريريّ لقسم القثطرة في المشفى الوطنيّ",
+    "where": "دير الزور",
+    "description": "يؤرّخ خبر أيلول أول إجراء في القسم بحسب تصريح مدير الصحّة.",
+    "precision": "day",
+    "sort": 2026.717808219178,
+    "source": "sana-deir-bridges-recovery-first-cardiac-use-sept2026",
+    "article": "deir-cardiac-care-commissioning-and-fattayeh-contract-2026",
+    "places": [
+      "deir",
+      "deir-national-hospital-current-service-place"
+    ],
+    "topic": "الطبابة والمياه والكهرباء",
+    "period": "recent",
+    "axis": "institutions"
+  },
+  {
+    "id": "safira-two-stations-return-sept30-2026",
+    "iso": "2026-09-30",
+    "date": "٣٠ أيلول ٢٠٢٦",
+    "title": "عودة محطّتَي مياه سفيرة بعد التأهيل",
+    "where": "سفيرة",
+    "description": "أعلنت الشركة عودة محطّتَي فوقاني وتحتاني إلى الخدمة.",
+    "precision": "day",
+    "sort": 2026.7452054794521,
+    "source": "sana-safira-two-water-stations-reopened-sept30-2026",
+    "article": "safira-upper-lower-water-stations-restart-sept2026",
+    "places": [
+      "safira-upper-water-station-place",
+      "safira-lower-water-station-place"
+    ],
+    "topic": "الطبابة والمياه والكهرباء",
+    "period": "recent",
+    "axis": "institutions"
+  },
+  {
+    "id": "deir-oncology-construction-start-nov16-2026",
+    "iso": "2026-11-16",
+    "date": "١٦ تشرين الثاني ٢٠٢٦",
+    "title": "بدء الأعمال الإنشائيّة لمشفى الأورام",
+    "where": "دير الزور",
+    "description": "تبدأ في الخبر مرحلة البناء بعد وضع حجر الأساس في آب.",
+    "precision": "day",
+    "sort": 2026.8739726027397,
+    "source": "sana-deir-oncology-hospital-foundation-and-construction-2026",
+    "article": "deir-oncology-hospital-foundation-and-construction-2026",
+    "places": [
+      "deir"
+    ],
+    "topic": "الطبابة والمياه والكهرباء",
+    "period": "recent",
+    "axis": "institutions"
+  },
+  {
+    "id": "hajin-water-neighbourhoods-report-dec12-2026",
+    "iso": "2026-12-12",
+    "date": "١٢ كانون الأوّل ٢٠٢٦",
+    "title": "إعلان عودة المياه إلى ثلاثة أحياء في هجين",
+    "where": "هجين",
+    "description": "يعيّن الخبر الأحياء ضمن المرحلة الأولى ويذكر اختبار خطّ حامد الرجا.",
+    "precision": "day",
+    "sort": 2026.945205479452,
+    "source": "sana-hajin-three-water-neighbourhoods-phase-one-dec2026",
+    "article": "hajin-three-water-neighbourhoods-phase-one-dec2026",
+    "places": [
+      "hajin"
+    ],
+    "topic": "الطبابة والمياه والكهرباء",
+    "period": "recent",
+    "axis": "institutions"
+  },
+  {
+    "id": "mayadin-baqras-rehab-completion-dec22-2026",
+    "iso": "2026-12-22",
+    "date": "٢٢ كانون الأوّل ٢٠٢٦",
+    "title": "إعلان إنجاز تأهيل محطّتَي الميادين وبقرص",
+    "where": "الريف الشرقيّ",
+    "description": "تعلن شركة المياه إتمام أعمال التأهيل التي بدأتها في تشرين الثاني.",
+    "precision": "day",
+    "sort": 2026.972602739726,
+    "source": "sana-mayadin-baqras-two-water-stations-completion-dec2026",
+    "article": "mayadin-baqras-two-water-stations-completion-dec2026",
+    "places": [
+      "mayadin",
+      "baqras-lower-water-station-place"
+    ],
+    "topic": "الطبابة والمياه والكهرباء",
+    "period": "recent",
+    "axis": "institutions"
   }
 ]

@@ -1,5 +1,5 @@
 {
-  "version": "41.0.1",
+  "version": "42.0.0",
   "periods": [
     {
       "id": "ancient",
@@ -12600,6 +12600,404 @@
       "url": "https://www.jstor.org/stable/i40140010",
       "note": "يضبط الفهرس بيانات المقالة، وتأتي الإحالة إلى شاهد البوكمال من فصل بار موشيه.",
       "workTitle": "Qəltu-Dialekte in Ost-Syrien"
+    },
+    {
+      "id": "sana-deir-national-hospital-mri-oct17-2026",
+      "title": "افتتاح قسم التصوير بالرنين في مشفى دير الزور الوطنيّ",
+      "by": "وكالة سانا، تصريح وزير الصحّة",
+      "year": "١٧ تشرين الأوّل ٢٠٢٦",
+      "type": "إعلان افتتاح مرفق صحيّ",
+      "locator": "فقرة جاهزيّة القسم ونطاق الخدمة",
+      "url": "https://sana.sy/governorates/dayer-al-zoor/2609132/",
+      "note": "تؤرّخ الصفحة النشر في ١٧ تشرين الأوّل وتردّ الافتتاح إلى يوم الجمعة، وتعلن جاهزيّة الخدمة.",
+      "workTitle": "افتتاح قسم الرنين المغناطيسي وإجراء عمليات نوعية في مستشفى دير الزور الوطني"
+    },
+    {
+      "id": "sana-mayadin-hospital-radiology-service-july30-2026",
+      "title": "استئناف الأشعة والطبقيّ المحوريّ في مشفى الميادين",
+      "by": "وكالة سانا، تصريحات من قسم الأشعة",
+      "year": "٣٠ تمّوز ٢٠٢٦",
+      "type": "خبر تشغيل مرفق صحيّ",
+      "locator": "فقرتا تاريخ الاستئناف والأعداد التشغيليّة",
+      "url": "https://sana.sy/health/2541207/",
+      "note": "يفصل الخبر بين تاريخ عودة العمل ومؤشّرات الاستقبال والصور للأشعّة والطبقيّ.",
+      "workTitle": "استئناف خدمات الأشعة والطبقي المحوري في مشفى الميادين ينهي معاناة الأهالي"
+    },
+    {
+      "id": "sana-taym-transformer-entry-aug15-2026",
+      "title": "دخول محولة التيم الجديدة في الخدمة",
+      "by": "وكالة سانا، تصريح الشركة السوريّة للكهرباء",
+      "year": "١٥ آب ٢٠٢٦",
+      "type": "خبر إدخال تجهيز كهربائيّ إلى الخدمة",
+      "locator": "فقرة التشغيل وفقرة سعة المحطّة الاسميّة",
+      "url": "https://sana.sy/governorates/dayer-al-zoor/2553797/",
+      "note": "يؤرّخ الخبر بدء الخدمة ويورد تقدير سعة المحطّة والقدرة الفعليّة بوحدتين مختلفتين.",
+      "workTitle": "محولة جديدة تدخل الخدمة في محطة التيم لدعم استقرار الكهرباء بدير الزور"
+    },
+    {
+      "id": "sana-taym-transformer-transfer-july17-2026",
+      "title": "نقل محولة من دمشق إلى التيم قبل التركيب",
+      "by": "وكالة سانا، متابعة بيان الشركة السوريّة للكهرباء",
+      "year": "١٧ تمّوز ٢٠٢٦",
+      "type": "خبر إعداد مشروع كهربائيّ",
+      "locator": "فقرة النقل ونسبة جهد المحولة",
+      "url": "https://sana.sy/locals/2530145/",
+      "note": "يصف الخبر النقل قبل التركيب ويذكر تصنيف الجهد والزيادة المتوقعة في قدرة التغذية.",
+      "workTitle": "محولة جديدة لرفع القدرة الاستيعابية لمحطة تحويل التيم بدير الزور"
+    },
+    {
+      "id": "sana-safira-two-water-stations-reopened-sept30-2026",
+      "title": "إعادة تشغيل محطّتَي سفيرة فوقاني وسفيرة تحتاني",
+      "by": "وكالة سانا، تصريحات الشركة العامّة للمياه والصرف الصحّيّ",
+      "year": "٣٠ أيلول ٢٠٢٦",
+      "type": "خبر تشغيل مرفقَين",
+      "locator": "الفقرات التي تسمّي المحطّتين ومدّة العمل والتغطية المقدّرة",
+      "url": "https://sana.sy/governorates/2594041/",
+      "note": "يسمّي الخبر المحطّتين ويذكر مدّة الأعمال وتقديرًا إجماليًّا لمجال الخدمة.",
+      "workTitle": "إعادة تشغيل محطتَي مياه بدير الزور لخدمة نحو 28 ألف شخص"
+    },
+    {
+      "id": "sana-deir-prosthetics-centre-opening-aug10-2026",
+      "title": "افتتاح مركز تصنيع الأطراف في مشفى دير الزور الوطنيّ",
+      "by": "وكالة سانا، بيان وزارة الصحّة",
+      "year": "١٠ آب ٢٠٢٦",
+      "type": "خبر تدشين مرفق صحيّ",
+      "locator": "الفقرة التي تعيّن مكان المركز وخدماته المعلنة",
+      "url": "https://sana.sy/health/2549728/",
+      "note": "يسمّي الخبر مركز تصنيع الأطراف في المشفى الوطنيّ ويذكر مجاله التأهيليّ.",
+      "workTitle": "افتتاح قسم القثطرة القلبية ومركز تصنيع الأطراف الصناعية في مستشفى دير الزور الوطني",
+      "original": "sana-deir-national-hospital-august-2026",
+      "relation": "خبر التدشين نفسه في تغطيتَي الوكالة، مع قراءة تخصّ مركز الأطراف وطريقة عمله"
+    },
+    {
+      "id": "furat-deir-prosthetics-centre-preparation-before-opening",
+      "title": "بدء تهيئة موضع مركز الأطراف في المشفى الوطنيّ",
+      "by": "صحيفة الفرات",
+      "year": "٧ كانون الثاني ٢٠٢٦",
+      "type": "خبر بدء أعمال تهيئة",
+      "locator": "٧ كانون الثاني ٢٠٢٦، مطلع الخبر وذكر قسم العلاج الفيزيائيّ",
+      "url": "https://furat.alwehda.gov.sy/?p=183278",
+      "note": "يصف خبر ٧ كانون الثاني بدء أعمال التطوير ويعيّن علاقة المركز الجديد بقسم العلاج الفيزيائيّ.",
+      "workTitle": "انطلاق أعمال تجهيز مركز الأطراف الصناعية في مشفى دير الزور الوطني"
+    },
+    {
+      "id": "sana-deir-seven-named-water-stations-restart-june06-2026",
+      "title": "إعادة سبع محطّات مياه إلى الخدمة بعد ارتفاع الفرات",
+      "by": "وكالة سانا، نقل إعلان وزارة الطاقة",
+      "year": "٦ حزيران ٢٠٢٦",
+      "type": "إعلان تشغيل مرفق عامّ",
+      "locator": "قائمة المحطّات وشرط إعادة تجهيزها",
+      "url": "https://sana.sy/locals/2494484/",
+      "note": "يعيّن الإعلان أسماء سبع محطّات على ضفّتَي النهر وسبب تفكيك التجهيزات قبل عودتها.",
+      "workTitle": "وزارة الطاقة: إعادة تشغيل 7 محطات مياه في دير الزور بعد استقرار منسوب الفرات"
+    },
+    {
+      "id": "sana-deir-water-status-flood-june04-2026",
+      "title": "حصيلة محطّات المياه الخارجة والعائدة في ٤ حزيران",
+      "by": "وكالة سانا، تصريح مدير شركة مياه دير الزور",
+      "year": "٤ حزيران ٢٠٢٦",
+      "type": "حصيلة تشغيل مرفق",
+      "locator": "الفقرة التي تعدّ الخارجة والعائدة والباقية خارج الخدمة",
+      "url": "https://sana.sy/governorates/dayer-al-zoor/2492830/",
+      "note": "يميّز التصريح المحطات الخارجة منذ بداية ارتفاع المياه وتلك التي عادت حتى يوم التصريح.",
+      "workTitle": "مدير مياه دير الزور: 84 محطة خرجت من الخدمة جراء فيضان الفرات وأعيد تشغيل 30"
+    },
+    {
+      "id": "sana-mayadin-hospital-dialysis-service-june2025",
+      "title": "إدخال أجهزة غسيل الكلى إلى الخدمة في مشفى الميادين",
+      "by": "سانا، خبر من قطاع الصحّة",
+      "year": "١٥ حزيران ٢٠٢٥",
+      "type": "خبر مؤرّخ عن مرفق صحّيّ",
+      "locator": "صدر الخبر وتصريح مدير الصحّة عن الأجهزة والمناطق المخدومة",
+      "url": "https://sana.sy/health/2232324/",
+      "note": "تتبّع بدء قسم غسيل الكلى في المشفى الوطنيّ وحدود نطاق الاستقبال الذي وصفته مديريّة الصحّة.",
+      "workTitle": "إدخال أجهزة غسيل الكلى إلى الخدمة في مشفى الميادين"
+    },
+    {
+      "id": "sana-mayadin-hospital-surgery-first-operation-july2025",
+      "title": "استئناف العمليات الجراحيّة في مشفى الميادين في تمّوز ٢٠٢٥",
+      "by": "سانا، خبر من قطاع الصحّة",
+      "year": "٢١ تمّوز ٢٠٢٥",
+      "type": "خبر مؤرّخ عن مرفق صحّيّ",
+      "locator": "فقرة تفعيل قسم العمليات والإشارة إلى افتتاح غسيل الكلى السابق",
+      "url": "https://sana.sy/health/2253461/",
+      "note": "قراءة تاريخ أول عمل جراحي في القسم المعاد تشغيله وعلاقته بتدرّج عودة أقسام المشفى.",
+      "workTitle": "استئناف العمليات الجراحيّة في مشفى الميادين في تمّوز ٢٠٢٥"
+    },
+    {
+      "id": "sana-abu-kamal-maternity-opening-and-national-hospital-works-2026",
+      "title": "افتتاح مستشفى التوليد وإعلان تأهيل المستشفى الوطنيّ في البوكمال",
+      "by": "سانا، خبر من قطاع الصحّة",
+      "year": "١٠ آب ٢٠٢٦",
+      "type": "خبر مؤرّخ عن مرفق صحّيّ",
+      "locator": "فقرتا افتتاح مرفق التوليد وإعلان بدء أعمال المستشفى الوطنيّ",
+      "url": "https://sana.sy/health/2550017/",
+      "note": "تعيين المرفق المفتتح والأقسام التي يذكرها الخبر، وتأريخ بدء مشروع المستشفى الوطنيّ في اليوم نفسه.",
+      "workTitle": "افتتاح مستشفى التوليد وإعلان تأهيل المستشفى الوطنيّ في البوكمال"
+    },
+    {
+      "id": "sana-deir-huwaidi-neonatal-unit-opening-aug2026",
+      "title": "افتتاح وحدة حديثي الولادة في مشفى الهويدي",
+      "by": "سانا، خبر من قطاع الصحّة",
+      "year": "١٠ آب ٢٠٢٦",
+      "type": "خبر مؤرّخ عن مرفق صحّيّ",
+      "locator": "فقرة الوحدة الجديدة وعدد أسرّة الحواضن",
+      "url": "https://sana.sy/health/2549687/",
+      "note": "تأريخ افتتاح وحدات في مشفى الأطفال والتوليد وقراءة الطاقة المعلنة لوحدة حديثي الولادة.",
+      "workTitle": "افتتاح وحدة حديثي الولادة في مشفى الهويدي"
+    },
+    {
+      "id": "sana-mayadin-blood-bank-reopening-and-coverage-2026",
+      "title": "عودة بنك الدم في الميادين ونطاق المؤسسات التي يخدمها",
+      "by": "سانا، خبر من قطاع الصحّة",
+      "year": "٢٨ تشرين الأوّل ٢٠٢٦",
+      "type": "خبر مؤرّخ عن مرفق صحّيّ",
+      "locator": "خبر إعادة الافتتاح المنشور بصيغة بيان مصوّر",
+      "url": "https://sana.sy/infographic/2619643/",
+      "note": "مقابلة إعلان العودة بتصريح يعيّن ستّ مناطق ويُفرّق بين طاقة السحب والتخزين.",
+      "workTitle": "عودة بنك الدم في الميادين ونطاق المؤسسات التي يخدمها"
+    },
+    {
+      "id": "ikhbariah-mayadin-blood-bank-service-scope-oct2026",
+      "title": "تقدير طاقة بنك الدم في الميادين والمناطق المشمولة",
+      "by": "الإخباريّة السوريّة، تصريح مدير بنك الدم",
+      "year": "٢٥ تشرين الأوّل ٢٠٢٦",
+      "type": "مقابلة عن تشغيل مرفق صحّيّ",
+      "locator": "فقرتا طاقة السحب والتخزين ونطاق الخدمة",
+      "url": "https://alikhbariah.com/%D8%A8%D9%86%D9%83-%D8%A7%D9%84%D8%AF%D9%85-%D8%A8%D8%A7%D9%84%D9%85%D9%8A%D8%A7%D8%AF%D9%8A%D9%86-%D9%8A%D8%B3%D8%AA%D8%A3%D9%86%D9%81-%D8%B9%D9%85%D9%84%D9%87-%D8%B7%D8%A7%D9%82%D8%A9-%D8%A7%D8%B3/",
+      "note": "يذكر التصريح وحدتَي العدّ ويسمّي ست مناطق وفق آليّة التوزيع المقرّرة.",
+      "workTitle": "90 عملية سحب يومياً.. بنك الدم في الميادين يخدم 6 مناطق شرقي دير الزور"
+    },
+    {
+      "id": "sana-deir-oncology-hospital-foundation-and-construction-2026",
+      "title": "حجر أساس مشفى الأورام وبدء أعمال البناء في دير الزور",
+      "by": "سانا، خبر من قطاع الصحّة",
+      "year": "١٦ تشرين الثاني ٢٠٢٦",
+      "type": "خبر مؤرّخ عن مرفق صحّيّ",
+      "locator": "صدر خبر الإنشاء وفقرة الإحالة إلى وضع حجر الأساس",
+      "url": "https://sana.sy/health/2636797/",
+      "note": "مقابلة مرحلتَي وضع حجر الأساس وبدء البناء مع حفظ سعة المشفى المستهدفة ومدّة الإنجاز بحسب كلّ إعلان.",
+      "workTitle": "حجر أساس مشفى الأورام وبدء أعمال البناء في دير الزور"
+    },
+    {
+      "id": "sana-deir-oncology-foundation-aug10-2026",
+      "title": "حجر أساس المشفى التخصّصيّ للأورام وسعته المستهدفة",
+      "by": "وكالة سانا، تصريح وزارة الصحّة",
+      "year": "١٠ آب ٢٠٢٦",
+      "type": "إعلان وضع حجر أساس",
+      "locator": "تاريخ الإعلان وبيانات طاقة المشفى المخطّطة",
+      "url": "https://sana.sy/health/2549694/",
+      "note": "يعلن الخبر وضع حجر الأساس ويذكر الطاقة المستهدفة والتقدير الزمنيّ للمشروع والتجهيز.",
+      "workTitle": "وزير الصحة يضع حجر الأساس لمشفى دير الزور التخصصي للأورام بسعة 230 سريراً"
+    },
+    {
+      "id": "furat-ghariba-electricity-restoration-oct12-2026",
+      "title": "إعادة التغذية الكهربائيّة لقرية غريبة",
+      "by": "صحيفة الفرات، خبر عن الشركة السوريّة للكهرباء",
+      "year": "١٢ تشرين الأوّل ٢٠٢٦",
+      "type": "خبر إعادة خدمة",
+      "locator": "قيد انتهاء الأعمال وإعادة ربط المحوّلات",
+      "url": "https://furat.alwehda.gov.sy/?p=202059",
+      "note": "يذكر الخبر طول الشبكة الجديدة وعدد المحوّلات المعادة إلى الخدمة وتقدير عدد من يستفيدون منها.",
+      "workTitle": "إعادة التغذية الكهربائية لقرية غريبة بريف دير الزور الشرقي"
+    },
+    {
+      "id": "furat-deir-harweil-transformer-service-preparation-dec10-2026",
+      "title": "تمديد كابل تمهيدًا لتفعيل مركز تحويل جامع حرويل",
+      "by": "صحيفة الفرات، نقل عن شركة كهرباء دير الزور",
+      "year": "١٠ كانون الأوّل ٢٠٢٦",
+      "type": "متابعة أعمال كهربائيّة",
+      "locator": "الفقرة التي تسمّي المركز والحيّين في مجال الخدمة المقترح",
+      "url": "https://furat.alwehda.gov.sy/?p=212396",
+      "note": "يذكر الخبر أعمال تمديد جارية، ويحدّد منطقتَي العرضي والكنامات ضمن مجال المركز.",
+      "workTitle": "كهرباء دير الزور تمد كابل توتر متوسط تمهيداً لتفعيل مركز تحويل جامع حرويل"
+    },
+    {
+      "id": "furat-ashara-quriya-electricity-work-dec04-2026",
+      "title": "أعمال استعادة التغذية الكهربائيّة وتخفيف الأحمال في العشارة والقوريّة",
+      "by": "صحيفة الفرات، خبر متابعة خطّة الشركة",
+      "year": "٤ كانون الأوّل ٢٠٢٦",
+      "type": "خبر صيانة وتأهيل",
+      "locator": "فقرة إصلاح العطل ومشاريع التشغيل التي يذكرها الخبر",
+      "url": "https://furat.alwehda.gov.sy/?p=211425",
+      "note": "يفصل الخبر العمل على إعادة الخدمة في العشارة والقوريّة عن مشاريع تحسين التغذية الجاري إعدادها.",
+      "workTitle": "كهرباء دير الزور تعمل على معالجة أعطال خط العشارة _ القورية وتخفيف أحماله"
+    },
+    {
+      "id": "furat-deir-planned-electricity-interruption-dec11-2026",
+      "title": "إعلان توقّف مؤقّت للتغذية الكهربائيّة لأعمال صيانة في دير الزور",
+      "by": "صحيفة الفرات، نقل تنويه شركة كهرباء دير الزور",
+      "year": "١١ كانون الأوّل ٢٠٢٦",
+      "type": "إشعار صيانة مؤرّخ",
+      "locator": "نافذة التوقّف المعلنة ومجال الأعمال في يوم الصيانة",
+      "url": "https://furat.alwehda.gov.sy/?p=212500",
+      "note": "يتناول التنويه توقفًا مؤقتًا متوقّعًا وصيانةً على مستوى الإمداد والمحطّة، ويذكر العودة بعد إنجازها.",
+      "workTitle": "انقطاع مؤقت للتيار الكهربائي في محافظة دير الزور نتيجة أعمال صيانة"
+    },
+    {
+      "id": "sana-deir-gradual-electricity-restoration-oct01-2026",
+      "title": "العودة التدريجيّة للتغذية الكهربائيّة إلى دير الزور",
+      "by": "وكالة سانا، نقل بيان الشركة السوريّة للكهرباء",
+      "year": "١ تشرين الأوّل ٢٠٢٦",
+      "type": "خبر متابعة عودة خدمة",
+      "locator": "بيان إعادة التغذية تباعًا ومقدارها المتاح",
+      "url": "https://sana.sy/governorates/dayer-al-zoor/2594432/",
+      "note": "يذكر الخبر عودةً تدريجيّة بحسب المتاح من الطاقة في وقت النشر.",
+      "workTitle": "عودة التغذية الكهربائية إلى محافظة دير الزور بشكل تدريجي"
+    },
+    {
+      "id": "sana-mayadin-abu-kamal-gharanij-service-interruption-oct04-2026",
+      "title": "انقطاع الكهرباء عن الميادين والبوكمال وغرانيج وأريافها",
+      "by": "وكالة سانا، بلاغ شركة الكهرباء",
+      "year": "٤ تشرين الأوّل ٢٠٢٦",
+      "type": "إعلان انقطاع خدمة",
+      "locator": "الأسماء التي يحدّدها البلاغ ومرحلة الكشف الميدانيّ",
+      "url": "https://sana.sy/governorates/dayer-al-zoor/2596647/",
+      "note": "يسمّي البلاغ ثلاثة نطاقات جغرافيّة ويذكر أن المعالجة والمراجعة كانتا جاريتين عند النشر.",
+      "workTitle": "عطل يتسبب بانقطاع الكهرباء عن الميادين والبوكمال وغرانيج"
+    },
+    {
+      "id": "sana-deir-furat-water-station-rehabilitation-and-full-restart-2026",
+      "title": "المرحلة الثانية من تأهيل محطّة الفرات وعودتها إلى كامل الطاقة",
+      "by": "وكالة سانا، خبر من قطاع المياه",
+      "year": "١ حزيران ٢٠٢٦",
+      "type": "خبر مؤرّخ عن مرفق مياه",
+      "locator": "خبر عودة محطّة الفرات بعد ارتفاع النهر",
+      "url": "https://sana.sy/locals/2490494/",
+      "note": "مقابلة مرحلة التأهيل المعلنة في كانون الثاني بتقرير حزيران عن استعادة الطاقة التشغيليّة بعد ارتفاع الفرات.",
+      "workTitle": "المرحلة الثانية من تأهيل محطّة الفرات وعودتها إلى كامل الطاقة"
+    },
+    {
+      "id": "sana-furat-water-station-phase-two-january2026",
+      "title": "المرحلة الثانية من تأهيل محطّة الفرات للمياه",
+      "by": "وكالة سانا، تصريح مؤسّسة المياه",
+      "year": "١ كانون الثاني ٢٠٢٦",
+      "type": "خبر متابعة تأهيل",
+      "locator": "المرحلة الثانية والحوض الترسيبيّ وموعد الإنجاز المتوقّع",
+      "url": "https://sana.sy/locals/2365587/",
+      "note": "يذكر المصدر استمرار التأهيل في مطلع العام وتقديرًا للسكان المخدومين.",
+      "workTitle": "دير الزور.. تأهيل محطة الفرات لتعزيز إمدادات المياه لأكثر من نصف مليون نسمة"
+    },
+    {
+      "id": "sana-al-hari-water-station-rehabilitation-progress-aug2026",
+      "title": "مرحلة التأهيل المعلنة لمحطّة مياه الهري شرقيّ البوكمال",
+      "by": "وكالة سانا، خبر من قطاع المياه",
+      "year": "١٠ آب ٢٠٢٦",
+      "type": "خبر مؤرّخ عن مرفق مياه",
+      "locator": "إفادة المحافظة عن الأعمال الجارية ونسبة إنجازها",
+      "url": "https://sana.sy/governorates/dayer-al-zoor/2550038/",
+      "note": "تعيين موضع محطّة الهري ومجالها السكّاني في إعلان بلوغ التأهيل تسعين بالمئة.",
+      "workTitle": "مرحلة التأهيل المعلنة لمحطّة مياه الهري شرقيّ البوكمال"
+    },
+    {
+      "id": "sana-hajin-three-water-neighbourhoods-phase-one-dec2026",
+      "title": "عودة المياه إلى ثلاثة أحياء في هجين في كانون الأوّل ٢٠٢٦",
+      "by": "وكالة سانا، خبر من قطاع المياه",
+      "year": "١٢ كانون الأوّل ٢٠٢٦",
+      "type": "خبر مؤرّخ عن مرفق مياه",
+      "locator": "تعريف المرحلة الأولى وفقرة اختبار خطّ حيّ حامد الرجا",
+      "url": "https://sana.sy/governorates/2663396/",
+      "note": "تأريخ عودة المياه، وتعيين الأحياء في الخبرين، والتمييز بين نتائج الاختبار ونطاق المرحلة.",
+      "workTitle": "عودة المياه إلى ثلاثة أحياء في هجين في كانون الأوّل ٢٠٢٦"
+    },
+    {
+      "id": "alsouriya-hajin-water-three-neighbourhoods-dec10-2026",
+      "title": "إعادة وصل ثلاثة أحياء في هجين في خبر القناة السوريّة",
+      "by": "القناة السوريّة، نقل إعلان شركة المياه",
+      "year": "١٠ كانون الأوّل ٢٠٢٦",
+      "type": "خبر تشغيل شبكة",
+      "locator": "أسماء الأحياء وطول الخطوط بعد التمديد",
+      "url": "https://alsouriya.tv/drinking-water-restored-3-neighborhoods-hajin-deir-ez-zor/",
+      "note": "يكتب الخبر اسم الحيّ الثالث طويجان ويذكر اكتمال تمديد أربعة آلاف متر تقريبًا.",
+      "workTitle": "عودة مياه الشرب إلى 3 أحياء في هجين بريف دير الزور بعد 14 عاماً"
+    },
+    {
+      "id": "sana-deir-drinking-water-pipe-extension-first-phase-oct2026",
+      "title": "مرحلة تمديد خطوط مياه الشرب المعلنة في تشرين الأوّل ٢٠٢٦",
+      "by": "وكالة سانا، خبر من قطاع المياه",
+      "year": "١٦ تشرين الأوّل ٢٠٢٦",
+      "type": "خبر مؤرّخ عن مرفق مياه",
+      "locator": "إعلان المرحلة الأولى وقائمة التجمعات وحال الحفر عند النشر",
+      "url": "https://sana.sy/locals/2608226/",
+      "note": "تمييز أطوال الخطوط والسكان المستهدفين من مواقع انتهى فيها الحفر عند صدور الإعلان.",
+      "workTitle": "مرحلة تمديد خطوط مياه الشرب المعلنة في تشرين الأوّل ٢٠٢٦"
+    },
+    {
+      "id": "sana-al-suwar-water-station-decline-and-rehabilitation-survey-2026",
+      "title": "مدى خدمة محطّة مياه الصور وما وثّقته جولة التأهيل",
+      "by": "وكالة سانا، خبر من قطاع المياه",
+      "year": "٢١ تشرين الأوّل و٣ تشرين الثاني ٢٠٢٦",
+      "type": "خبر مؤرّخ عن مرفق مياه",
+      "locator": "تصريح وحدة المياه عن مدى خدمة الصور وانقطاع المياه في غريبة الشرقيّة",
+      "url": "https://sana.sy/governorates/2612904/",
+      "note": "مقابلة وصف تقلّص الخدمة في تشرين الأوّل بجولة لفحص احتياجات المحطّة في تشرين الثاني.",
+      "workTitle": "مدى خدمة محطّة مياه الصور وما وثّقته جولة التأهيل"
+    },
+    {
+      "id": "furat-unicef-al-suwar-station-inspection-nov03-2026",
+      "title": "جولة مشتركة لمراجعة احتياجات محطّة مياه الصور",
+      "by": "محمّد الطراد، صحيفة الفرات",
+      "year": "٣ تشرين الثاني ٢٠٢٦",
+      "type": "خبر جولة ميدانيّة",
+      "locator": "الفقرتان عن الكشف الفنيّ وهدف إعداد التصوّر",
+      "url": "https://furat.alwehda.gov.sy/?p=205760",
+      "note": "تصف الصحيفة الجولة وتعيّن جهاتها بوصفها مرحلة لدراسة إعادة التأهيل.",
+      "workTitle": "جولة ميدانية لمنظمة اليونيسف والمؤسسة العامة لمياه الشرب والصرف الصحي في دير الزور إلى محطة مياه الصور"
+    },
+    {
+      "id": "sana-mayadin-baqras-two-water-stations-completion-dec2026",
+      "title": "إنجاز تأهيل محطّتَي الميادين وبقرص بعد إعلان البدء",
+      "by": "وكالة سانا، خبر من قطاع المياه",
+      "year": "٢٢ كانون الأوّل ٢٠٢٦",
+      "type": "خبر مؤرّخ عن مرفق مياه",
+      "locator": "إعلان إنجاز الأعمال وفقرة شهادة الأهالي",
+      "url": "https://sana.sy/locals/2672666/",
+      "note": "ربط إعلان البدء في تشرين الثاني بخبر الإنجاز في كانون الأوّل مع بيان المرفقين وموضع الأعمال.",
+      "workTitle": "إنجاز تأهيل محطّتَي الميادين وبقرص بعد إعلان البدء"
+    },
+    {
+      "id": "sana-deir-cardiac-hospital-rehabilitation-agreement-dec2026",
+      "title": "عقد إعادة تأهيل مستشفى أحمد فتيّح لأمراض القلب في دير الزور",
+      "by": "وكالة سانا، تصريح وزارة الصحّة",
+      "year": "٢٠ كانون الأوّل ٢٠٢٦",
+      "type": "خبر عقد تأهيل مرفق صحيّ",
+      "locator": "موضع التوقيع ومدّة التنفيذ وذكر قسم القثطرة في المشفى الوطنيّ",
+      "url": "https://sana.sy/health/2670454/",
+      "note": "يميّز الخبر مشروع المستشفى التخصّصيّ من الخدمة التي بدأت في المشفى الوطنيّ خلال السنة نفسها.",
+      "workTitle": "توقيع عقد تأهيل وتطوير مستشفى تخصصي لأمراض وجراحة القلب في دير الزور"
+    },
+    {
+      "id": "sana-deir-bridges-recovery-first-cardiac-use-sept2026",
+      "title": "بدء العمل السريريّ لقسم القثطرة في المشفى الوطنيّ",
+      "by": "وكالة سانا، تصريح مديريّة الصحّة",
+      "year": "٢٠ أيلول ٢٠٢٦",
+      "type": "خبر مباشرة خدمة صحيّة",
+      "locator": "فقرتا بدء الأعمال الطبيّة وقيد أول إجراء في قسم القثطرة",
+      "url": "https://sana.sy/governorates/dayer-al-zoor/2585524/",
+      "note": "يؤرّخ الخبر بدء العمل الفعليّ للقسم في وصف مديريّة الصحّة ويذكر المرفق داخل المشفى.",
+      "workTitle": "حملة «جسور التعافي» تقدّم خدمات تخصصية لنحو 800 مريض بدير الزور"
+    },
+    {
+      "id": "sana-mayadin-bridges-recovery-activity-sept2026",
+      "title": "نشاط حملة جسور التعافي في مشفى الميادين",
+      "by": "وكالة سانا، تصريحات مشفى الميادين",
+      "year": "٢٢ أيلول ٢٠٢٦",
+      "type": "خبر نشاط صحّيّ محدّد المدّة",
+      "locator": "فقرتا الاستقبال وتصريح مدير المشفى عن العمل في ذلك اليوم",
+      "url": "https://sana.sy/governorates/dayer-al-zoor/2587169/",
+      "note": "يفصل الخبر بين المرضى المستقبَلين والاستشارات، ويعيّن مشفى الميادين موضعًا للنشاط.",
+      "workTitle": "حملة «جسور التعافي» تقدم خدمات صحية لأكثر من 300 مريض في مشفى الميادين الوطني"
+    },
+    {
+      "id": "sana-deir-bridges-recovery-announcement-sept2026",
+      "title": "إعلان المواقع والهدف العدديّ لحملة جسور في المنطقة الشرقيّة",
+      "by": "وكالة سانا، تصريح مدير الصحّة",
+      "year": "١٩ أيلول ٢٠٢٦",
+      "type": "إعلان بدء نشاط صحّيّ",
+      "locator": "فقرتا عدد المرضى المستهدف وأسماء المشافي",
+      "url": "https://sana.sy/health/2584926/",
+      "note": "يعيّن الإعلان مدى الحملة في خمسة مشافٍ ويذكر عدد المستهدفين وتدريب الكوادر.",
+      "workTitle": "حملة جسور الطبيّة في دير الزور تستهدف تقديم خدمات نوعيّة لـ٨٠٠ مريض"
     }
   ],
   "questions": [
@@ -24567,6 +24965,486 @@
       "places": [
         "deir",
         "abu-kamal"
+      ],
+      "period": "recent",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-national-hospital-mri-installation-and-opening-oct2026-next",
+      "title": "متى بدأ استقبال المراجعين في قسم الرنين؟",
+      "summary": "خبر الافتتاح يثبت جاهزية القسم في تشرين الأوّل.",
+      "next": "قابل يوم التدشين بأوّل قيد إجماليّ للفحوص والمواعيد.",
+      "refs": [
+        "sana-deir-national-hospital-mri-oct17-2026"
+      ],
+      "works": [
+        "deir-national-hospital-mri-installation-and-opening-oct2026"
+      ],
+      "places": [
+        "deir",
+        "deir-national-hospital-current-service-place"
+      ],
+      "period": "recent",
+      "status": "مفتوح"
+    },
+    {
+      "id": "mayadin-hospital-radiology-and-ct-restart-july2026-next",
+      "title": "كم فحصًا أُنجز بعد استئناف التصوير في الميادين؟",
+      "summary": "يفصل الخبر بين عدد الحالات المستقبلة وقدرة الجهاز على التقاط الصور.",
+      "next": "قابل عدّ الحالات بعدد الصور المنجزة بحسب نوع الجهاز والفترة.",
+      "refs": [
+        "sana-mayadin-hospital-radiology-service-july30-2026"
+      ],
+      "works": [
+        "mayadin-hospital-radiology-and-ct-restart-july2026"
+      ],
+      "places": [
+        "mayadin",
+        "mayadin-national-hospital-service-place"
+      ],
+      "period": "recent",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-taym-substation-transformer-transfer-and-commissioning-2026-next",
+      "title": "متى ظهر أثر محولة التيم الجديدة في ساعات الوصل؟",
+      "summary": "يوثّق الخبر نقلها في تمّوز وإدخالها الخدمة في آب.",
+      "next": "قابل سجلات الوصل الإجماليّة عبر عدّة أسابيع حول تاريخ التشغيل.",
+      "refs": [
+        "sana-taym-transformer-transfer-july17-2026",
+        "sana-taym-transformer-entry-aug15-2026"
+      ],
+      "works": [
+        "deir-taym-substation-transformer-transfer-and-commissioning-2026"
+      ],
+      "places": [
+        "deir",
+        "taym-electric-conversion-place"
+      ],
+      "period": "recent",
+      "status": "مفتوح"
+    },
+    {
+      "id": "safira-upper-lower-water-stations-restart-sept2026-next",
+      "title": "كيف توزّع نطاق الخدمة بين محطّتَي سفيرة؟",
+      "summary": "يذكر إعلان الإعادة تقديرًا واحدًا للمحطّتين معًا.",
+      "next": "ابحث عن بيان يعيّن التجمّعات المخدومة من كلّ محطّة.",
+      "refs": [
+        "sana-safira-two-water-stations-reopened-sept30-2026"
+      ],
+      "works": [
+        "safira-upper-lower-water-stations-restart-sept2026"
+      ],
+      "places": [
+        "deir",
+        "safira-upper-water-station-place",
+        "safira-lower-water-station-place"
+      ],
+      "period": "recent",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-national-hospital-prosthetics-centre-preparation-opening-2026-next",
+      "title": "متى باشر مركز تصنيع الأطراف استقبال المراجعين؟",
+      "summary": "بدأ تجهيز المركز في كانون الثاني وأُعلن افتتاحه في آب.",
+      "next": "قابل افتتاح المركز بأوّل إحصاء إجماليّ لمواعيد الاستقبال والتأهيل.",
+      "refs": [
+        "furat-deir-prosthetics-centre-preparation-before-opening",
+        "sana-deir-prosthetics-centre-opening-aug10-2026"
+      ],
+      "works": [
+        "deir-national-hospital-prosthetics-centre-preparation-opening-2026"
+      ],
+      "places": [
+        "deir",
+        "deir-national-hospital-current-service-place"
+      ],
+      "period": "recent",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-water-station-restart-flood-june04-to-june06-2026-next",
+      "title": "ما المحطّات التي دخلت في حصيلة الرابع ثمّ في خبر السادس من حزيران؟",
+      "summary": "يسجّل أحد الخبرين حصيلة شاملة، ويسمّي الثاني سبعة مواقع.",
+      "next": "ارجع إلى قيد يوميّ للمحطّات يفرّق بين العدّ السابق وعمليات التشغيل الإضافيّة.",
+      "refs": [
+        "sana-deir-water-status-flood-june04-2026",
+        "sana-deir-seven-named-water-stations-restart-june06-2026",
+        "sana-safira-two-water-stations-reopened-sept30-2026"
+      ],
+      "works": [
+        "deir-water-station-restart-flood-june04-to-june06-2026"
+      ],
+      "places": [
+        "deir",
+        "abu-kamal"
+      ],
+      "period": "recent",
+      "status": "مفتوح"
+    },
+    {
+      "id": "mayadin-hospital-dialysis-service-june2025-next",
+      "title": "كم جهازًا عمل خلال أوّل شهر لقسم غسيل الكلى؟",
+      "summary": "أعلن الخبر وضع خمسة أجهزة في الخدمة في حزيران ٢٠٢٥.",
+      "next": "قابل الإعلان بكشف إجماليّ للأجهزة والجلسات في الشهر التالي.",
+      "refs": [
+        "sana-mayadin-hospital-dialysis-service-june2025"
+      ],
+      "works": [
+        "mayadin-hospital-dialysis-service-june2025"
+      ],
+      "places": [
+        "mayadin",
+        "abu-kamal",
+        "mayadin-national-hospital-service-place"
+      ],
+      "period": "recent",
+      "status": "مفتوح"
+    },
+    {
+      "id": "mayadin-hospital-surgery-first-operation-july2025-next",
+      "title": "أيّ اختصاصات استقرّ تشغيلها بعد أول عملية في مشفى الميادين؟",
+      "summary": "يؤرّخ خبر تمّوز أول عمل جراحيّ بعد إعادة تفعيل القسم.",
+      "next": "ابحث عن جدول تشغيل للقسم يبيّن الاختصاصات المتاحة وتاريخ مباشرتها.",
+      "refs": [
+        "sana-mayadin-hospital-surgery-first-operation-july2025",
+        "sana-mayadin-hospital-dialysis-service-june2025"
+      ],
+      "works": [
+        "mayadin-hospital-surgery-first-operation-july2025"
+      ],
+      "places": [
+        "mayadin",
+        "mayadin-national-hospital-service-place"
+      ],
+      "period": "recent",
+      "status": "مفتوح"
+    },
+    {
+      "id": "abu-kamal-maternity-opening-and-national-hospital-works-2026-next",
+      "title": "ما تاريخ تسلّم أعمال المستشفى الوطنيّ في البوكمال؟",
+      "summary": "يعلن خبر واحد افتتاح مرفق التوليد وبدء مشروع تأهيل الوطنيّ.",
+      "next": "راجع جدولين مستقلّين لتشغيل مرفق التوليد وإنجاز أعمال المشفى الوطنيّ.",
+      "refs": [
+        "sana-abu-kamal-maternity-opening-and-national-hospital-works-2026"
+      ],
+      "works": [
+        "abu-kamal-maternity-opening-and-national-hospital-works-2026"
+      ],
+      "places": [
+        "abu-kamal",
+        "abu-kamal-maternity-hospital-2026-place"
+      ],
+      "period": "recent",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-huwaidi-neonatal-unit-opening-aug2026-next",
+      "title": "كم سريرًا استقبل حالات في أوّل شهر من عمل وحدة الحواضن؟",
+      "summary": "يذكر الخبر تجهيز عشرة أسرّة عند الافتتاح.",
+      "next": "قابل سعة التجهيز بحصيلة إشغال إجماليّة منشورة بحسب الشهر.",
+      "refs": [
+        "sana-deir-huwaidi-neonatal-unit-opening-aug2026"
+      ],
+      "works": [
+        "deir-huwaidi-neonatal-unit-opening-aug2026"
+      ],
+      "places": [
+        "deir",
+        "deir-huwaidi-hospital-opening-place"
+      ],
+      "period": "recent",
+      "status": "مفتوح"
+    },
+    {
+      "id": "mayadin-blood-bank-reopening-and-coverage-2026-next",
+      "title": "ما المؤسسات التي استلمت وحدات دم في أول شهر بعد إعادة الافتتاح؟",
+      "summary": "يسمّي مدير البنك ستّ مناطق في وصف مجال الخدمة.",
+      "next": "قابل التصريح بملخّص إجماليّ لتوزيع الوحدات بحسب المؤسسة والمنطقة.",
+      "refs": [
+        "sana-mayadin-blood-bank-reopening-and-coverage-2026",
+        "ikhbariah-mayadin-blood-bank-service-scope-oct2026"
+      ],
+      "works": [
+        "mayadin-blood-bank-reopening-and-coverage-2026"
+      ],
+      "places": [
+        "mayadin",
+        "thiban-nahiya",
+        "mayadin-blood-bank-service-place"
+      ],
+      "period": "recent",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-oncology-hospital-foundation-and-construction-2026-next",
+      "title": "متى تُستلم الأعمال الإنشائيّة لمشفى الأورام ومتى يُستكمل تجهيزه؟",
+      "summary": "يؤرّخ الخبران وضع حجر الأساس والمباشرة الإنشائيّة.",
+      "next": "ابحث عن برنامج تسليم يفرّق بين البناء وتركيب التجهيزات وبدء الاستقبال.",
+      "refs": [
+        "sana-deir-oncology-foundation-aug10-2026",
+        "sana-deir-oncology-hospital-foundation-and-construction-2026"
+      ],
+      "works": [
+        "deir-oncology-hospital-foundation-and-construction-2026"
+      ],
+      "places": [
+        "deir"
+      ],
+      "period": "recent",
+      "status": "مفتوح"
+    },
+    {
+      "id": "ghariba-electricity-network-restoration-oct2026-next",
+      "title": "ما اسم غريبة في كشوف شركة الكهرباء؟",
+      "summary": "يسمّي خبر الفرات القرية في الريف الشرقيّ ويذكر عودة تجهيّزات الشبكة.",
+      "next": "قابل تسمية القرية في نسخة الصحيفة بجدول مواضع التشغيل.",
+      "refs": [
+        "furat-ghariba-electricity-restoration-oct12-2026"
+      ],
+      "works": [
+        "ghariba-electricity-network-restoration-oct2026"
+      ],
+      "places": [
+        "deir",
+        "ghariba-electricity-project-reported-place"
+      ],
+      "period": "recent",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-harweil-transformer-work-for-ardi-and-kanamat-dec2026-next",
+      "title": "متى بدأ مركز تحويل جامع حرويل تغذية الأحياء المذكورة؟",
+      "summary": "يذكر الخبر التمديد تمهيدًا للتفعيل في العَرضي والكنامات.",
+      "next": "قابل خبر التمديد بقيد تشغيل للمركز وإعلان بدء الوصل في الحيّين.",
+      "refs": [
+        "furat-deir-harweil-transformer-service-preparation-dec10-2026"
+      ],
+      "works": [
+        "deir-harweil-transformer-work-for-ardi-and-kanamat-dec2026"
+      ],
+      "places": [
+        "deir",
+        "ardi",
+        "deir-harweil-transformer-ardi-place"
+      ],
+      "period": "recent",
+      "status": "مفتوح"
+    },
+    {
+      "id": "ashara-quriya-electricity-restoration-and-service-improvement-dec2026-next",
+      "title": "أيّ أعمال تحسين الكهرباء سُلّمت في العشارة والقوريّة؟",
+      "summary": "يفصل الخبر بين الصيانة الجارية وخطط تخفيف الأحمال.",
+      "next": "اطلب قيدًا لكلّ مشروع يعيّن مرحلته والبلدات المخدومة.",
+      "refs": [
+        "furat-ashara-quriya-electricity-work-dec04-2026"
+      ],
+      "works": [
+        "ashara-quriya-electricity-restoration-and-service-improvement-dec2026"
+      ],
+      "places": [
+        "ashara-terqa",
+        "quriya-sewer-project-town-place",
+        "mahkan-town"
+      ],
+      "period": "recent",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-december-electricity-maintenance-notice-and-return-2026-next",
+      "title": "كم دامت فترة التوقّف فعليًّا في ١١ كانون الأوّل؟",
+      "summary": "تقدّر الشركة التوقف المجدول بنحو ستّ ساعات.",
+      "next": "قابل نافذة الإعلان بسجلّ العودة الإجماليّ بعد العمل.",
+      "refs": [
+        "furat-deir-planned-electricity-interruption-dec11-2026"
+      ],
+      "works": [
+        "deir-december-electricity-maintenance-notice-and-return-2026"
+      ],
+      "places": [
+        "deir",
+        "taym-electric-conversion-place"
+      ],
+      "period": "recent",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-electricity-sequential-restoration-and-oct4-interruption-2026-next",
+      "title": "كيف توزّعت أوقات العودة بين المدينة وريفها في مطلع تشرين الأوّل؟",
+      "summary": "يذكر خبر عودةً تدريجيّة، ويعلن خبر لاحق انقطاعًا موضعيًّا.",
+      "next": "اطلب بيانَين مؤرّخين لكلّ نطاق لتعيين زمن الوصل والانقطاع.",
+      "refs": [
+        "sana-deir-gradual-electricity-restoration-oct01-2026",
+        "sana-mayadin-abu-kamal-gharanij-service-interruption-oct04-2026"
+      ],
+      "works": [
+        "deir-electricity-sequential-restoration-and-oct4-interruption-2026"
+      ],
+      "places": [
+        "deir",
+        "mayadin",
+        "abu-kamal",
+        "gharanij-tannur-place"
+      ],
+      "period": "recent",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-furat-water-station-rehabilitation-and-full-restart-2026-next",
+      "title": "بماذا يختلف مجال خدمة محطّة الفرات بين كانون الثاني وحزيران؟",
+      "summary": "ورد تقديران للسكّان في سياقين مختلفين.",
+      "next": "قابل مرفقات الخبرين بقوائم المناطق التي كانت تعتمد على المحطّة وقت النشر.",
+      "refs": [
+        "sana-furat-water-station-phase-two-january2026",
+        "sana-deir-furat-water-station-rehabilitation-and-full-restart-2026"
+      ],
+      "works": [
+        "deir-furat-water-station-rehabilitation-and-full-restart-2026"
+      ],
+      "places": [
+        "deir",
+        "furat-major-water-station-place"
+      ],
+      "period": "recent",
+      "status": "مفتوح"
+    },
+    {
+      "id": "al-hari-water-station-rehabilitation-progress-aug2026-next",
+      "title": "متى تجاوز مشروع محطّة الهري مرحلة التسعين بالمئة؟",
+      "summary": "ذكر خبر آب أن نسبة الإنجاز بلغت نحو تسعين بالمئة.",
+      "next": "قابل التقرير بمحضر تسلّم وتاريخ عودة الضخّ بعد استكمال الأعمال.",
+      "refs": [
+        "sana-al-hari-water-station-rehabilitation-progress-aug2026"
+      ],
+      "works": [
+        "al-hari-water-station-rehabilitation-progress-aug2026"
+      ],
+      "places": [
+        "al-hari-abu-kamal",
+        "abu-kamal"
+      ],
+      "period": "recent",
+      "status": "مفتوح"
+    },
+    {
+      "id": "hajin-three-water-neighbourhoods-phase-one-dec2026-next",
+      "title": "ما رسم اسم الحيّ الثالث في سجلّ شبكة هجين؟",
+      "summary": "تذكره القناة السوريّة «طويجان» وتكتب سانا «حويجان».",
+      "next": "ابحث عن مخطّط شبكة أو لائحة محليّة تحدّد الاسم ومسار المشروع.",
+      "refs": [
+        "sana-hajin-three-water-neighbourhoods-phase-one-dec2026",
+        "alsouriya-hajin-water-three-neighbourhoods-dec10-2026"
+      ],
+      "works": [
+        "hajin-three-water-neighbourhoods-phase-one-dec2026"
+      ],
+      "places": [
+        "hajin"
+      ],
+      "period": "recent",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-drinking-water-pipe-extension-first-phase-oct2026-next",
+      "title": "أيّ تجمّعات وصلت إليها مياه المرحلة الأولى عند اكتمال المشروع؟",
+      "summary": "يعلن خبر تشرين الأوّل طولًا إجماليًّا ومواقع للحفر.",
+      "next": "قابل قائمة الإعلان ببيانات التسليم وتشغيل خطوط كلّ تجمع.",
+      "refs": [
+        "sana-deir-drinking-water-pipe-extension-first-phase-oct2026"
+      ],
+      "works": [
+        "deir-drinking-water-pipe-extension-first-phase-oct2026"
+      ],
+      "places": [
+        "deir",
+        "mayadin",
+        "hajin",
+        "hatla-ocha",
+        "jafra-ocha",
+        "tabni-town",
+        "husseineih-village"
+      ],
+      "period": "recent",
+      "status": "مفتوح"
+    },
+    {
+      "id": "al-suwar-water-station-decline-and-rehabilitation-survey-2026-next",
+      "title": "ما الأعمال التي تحوّلت إلى تنفيذ بعد جولة محطّة الصور؟",
+      "summary": "يذكر تقرير توقّف الإمداد في قرية مجاورة وتؤرّخ الصحيفة جولة لتقييم المحطّة.",
+      "next": "راجع تقرير الزيارة وخطّة العمل وسجلّ الضخّ بعد أيّ تأهيل.",
+      "refs": [
+        "sana-al-suwar-water-station-decline-and-rehabilitation-survey-2026",
+        "furat-unicef-al-suwar-station-inspection-nov03-2026"
+      ],
+      "works": [
+        "al-suwar-water-station-decline-and-rehabilitation-survey-2026"
+      ],
+      "places": [
+        "al-suwar-town",
+        "deir"
+      ],
+      "period": "recent",
+      "status": "مفتوح"
+    },
+    {
+      "id": "mayadin-baqras-two-water-stations-completion-dec2026-next",
+      "title": "كيف توزّعت أعمال التأهيل بين محطّتَي الميادين وبقرص؟",
+      "summary": "يسمّي خبر البدء المحطّتين ويعلن الخبر اللاحق الإنجاز.",
+      "next": "اطلب محضر عمل منفصلًا لكلّ محطّة وتاريخ العودة إلى الضخّ.",
+      "refs": [
+        "sana-eastern-water-projects-boukamal-main-station-nov2026",
+        "sana-mayadin-baqras-two-water-stations-completion-dec2026"
+      ],
+      "works": [
+        "mayadin-baqras-two-water-stations-completion-dec2026"
+      ],
+      "places": [
+        "mayadin",
+        "baqras-lower-water-station-place"
+      ],
+      "period": "recent",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-cardiac-care-commissioning-and-fattayeh-contract-2026-next",
+      "title": "ما مراحل خدمة القلب من التدشين إلى استقبال الحالات؟",
+      "summary": "تؤرّخ الأخبار تدشين القسم في آب وأول إجراء في أيلول وتوقيع عقد لمشفى مستقلّ في كانون الأوّل.",
+      "next": "قابل كلّ مرحلة بمستندها مع حفظ اسم المرفق وتاريخ بدء الخدمة.",
+      "refs": [
+        "sana-deir-prosthetics-centre-opening-aug10-2026",
+        "sana-deir-bridges-recovery-first-cardiac-use-sept2026",
+        "sana-deir-cardiac-hospital-rehabilitation-agreement-dec2026"
+      ],
+      "works": [
+        "deir-cardiac-care-commissioning-and-fattayeh-contract-2026"
+      ],
+      "places": [
+        "deir",
+        "deir-national-hospital-current-service-place"
+      ],
+      "period": "recent",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-mayadin-bridges-care-campaign-scope-sept2026-next",
+      "title": "كيف توزّعت الاستشارات والعمليات على مواقع الحملة الخمسة؟",
+      "summary": "يحدّد الإعلان هدفًا عامًّا ويصف خبر الميادين نشاط يوم واحد.",
+      "next": "ابحث عن تقرير ختاميّ يفصل أعداد المستفيدين عن الاستشارات والعمليات بحسب المرفق.",
+      "refs": [
+        "sana-deir-bridges-recovery-announcement-sept2026",
+        "sana-mayadin-bridges-recovery-activity-sept2026"
+      ],
+      "works": [
+        "deir-mayadin-bridges-care-campaign-scope-sept2026"
+      ],
+      "places": [
+        "deir",
+        "mayadin",
+        "hajin",
+        "abu-kamal",
+        "deir-national-hospital-current-service-place",
+        "mayadin-national-hospital-service-place",
+        "deir-huwaidi-hospital-opening-place"
       ],
       "period": "recent",
       "status": "مفتوح"
@@ -37199,7 +38077,10 @@
       "related": [
         "deir-herams-health-services-2018-and-2024",
         "deir-mahkan-ashara-emergency-care-2025",
-        "deir-national-hospital-first-floor-and-rashdiyah-site-1928-1931"
+        "deir-national-hospital-first-floor-and-rashdiyah-site-1928-1931",
+        "deir-national-hospital-mri-installation-and-opening-oct2026",
+        "deir-national-hospital-prosthetics-centre-preparation-opening-2026",
+        "deir-cardiac-care-commissioning-and-fattayeh-contract-2026"
       ],
       "sections": [
         {
@@ -67053,7 +67934,9 @@
       "scope": "تعيين كلّ محطّة باسمها وتاريخ العمل الذي تصفه التغطية في منطقة البوكمال.",
       "related": [
         "deir-municipal-sewer-function-transfer-and-jbeila-line-2026",
-        "abu-kamal-ashara-civil-registry-offices-opening-dec2026"
+        "abu-kamal-ashara-civil-registry-offices-opening-dec2026",
+        "al-hari-water-station-rehabilitation-progress-aug2026",
+        "mayadin-baqras-two-water-stations-completion-dec2026"
       ],
       "sections": [
         {
@@ -67255,7 +68138,9 @@
       "scope": "نافذة الشركة في مدينة دير الزور كما تظهر في تغطيتَي ٢٣ كانون الأول ٢٠٢٦.",
       "related": [
         "abu-kamal-ashara-civil-registry-offices-opening-dec2026",
-        "deir-port-said-road-rehabilitation-2026"
+        "deir-port-said-road-rehabilitation-2026",
+        "deir-taym-substation-transformer-transfer-and-commissioning-2026",
+        "deir-harweil-transformer-work-for-ardi-and-kanamat-dec2026"
       ],
       "sections": [
         {
@@ -67663,7 +68548,12 @@
       "scope": "محافظة دير الزور في حصيلة الشركة المنشورة في ٢٤ كانون الأول ٢٠٢٦.",
       "related": [
         "ashara-sewer-renewal-two-stages-and-cleaning-length-2026",
-        "abu-kamal-sukkariyya-water-station-completion-and-main-station-2026"
+        "abu-kamal-sukkariyya-water-station-completion-and-main-station-2026",
+        "safira-upper-lower-water-stations-restart-sept2026",
+        "deir-furat-water-station-rehabilitation-and-full-restart-2026",
+        "hajin-three-water-neighbourhoods-phase-one-dec2026",
+        "deir-drinking-water-pipe-extension-first-phase-oct2026",
+        "mayadin-baqras-two-water-stations-completion-dec2026"
       ],
       "sections": [
         {
@@ -68363,7 +69253,8 @@
       "scope": "القوريّة ومُحكان ونطاق مشروع شبكة الصرف الصحّيّ الذي تذكره تغطية ١ أيّار ٢٠٢٦.",
       "related": [
         "ashara-sewer-renewal-two-stages-and-cleaning-length-2026",
-        "mahkan-hawi-compound-water-network-request-and-provincial-plan-2026"
+        "mahkan-hawi-compound-water-network-request-and-provincial-plan-2026",
+        "ashara-quriya-electricity-restoration-and-service-improvement-dec2026"
       ],
       "sections": [
         {
@@ -68515,7 +69406,9 @@
       "related": [
         "deir-national-hospital-services-august-2026",
         "deir-national-hospital-first-floor-and-rashdiyah-site-1928-1931",
-        "deir-herams-health-services-2018-and-2024"
+        "deir-herams-health-services-2018-and-2024",
+        "deir-national-hospital-mri-installation-and-opening-oct2026",
+        "deir-huwaidi-neonatal-unit-opening-aug2026"
       ],
       "sections": [
         {
@@ -71287,6 +72180,1282 @@
         "abu-kamal"
       ],
       "question": "deir-abu-kamal-distal-locative-adverbs-comparison-2024-next"
+    },
+    {
+      "id": "deir-national-hospital-mri-installation-and-opening-oct2026",
+      "title": "إدخال التصوير بالرنين المغناطيسيّ في المشفى الوطنيّ بدير الزور",
+      "summary": "موضع الجهاز وزمن الافتتاح في خبر يعلن جاهزيّة القسم لخدمة المحافظة.",
+      "scope": "خبر سانا المؤرّخ في ١٧ تشرين الأوّل ٢٠٢٦ عن افتتاح قسم التصوير في المشفى الوطنيّ.",
+      "related": [
+        "deir-national-hospital-ward-and-two-health-centres-openings-2025",
+        "mayadin-hospital-radiology-and-ct-restart-july2026"
+      ],
+      "sections": [
+        {
+          "id": "opening",
+          "title": "موضع القسم والافتتاح",
+          "text": "يعيّن خبر سانا المشفى الوطنيّ بدير الزور مقرًّا لقسم الرنين المغناطيسيّ. وتؤرّخ الصفحة نشر الخبر في الساعات الأولى من السبت ١٧ تشرين الأوّل، وتصف تدشين القسم يوم الجمعة.",
+          "grade": "original",
+          "refs": [
+            "sana-deir-national-hospital-mri-oct17-2026"
+          ]
+        },
+        {
+          "id": "scope",
+          "title": "الجاهزيّة ونطاق الاستقبال المذكور",
+          "text": "ينقل الخبر تصريح وزير الصحّة بجاهزيّة القسم للعمل. ويعرض الخدمة بوصفها تجهيزًا للتصوير التشخيصيّ داخل المحافظة يخدم المنطقة الشرقيّة أيضًا بحسب الإعلان.",
+          "grade": "single",
+          "refs": [
+            "sana-deir-national-hospital-mri-oct17-2026"
+          ]
+        },
+        {
+          "id": "records",
+          "title": "تأريخ البدء الفعليّ بالسجلّ الإجماليّ",
+          "text": "تثبت بطاقة الافتتاح تاريخ إعلان الجاهزيّة. وتتيح بيانات المواعيد الإجماليّة الأولى والمباشرة الفنيّة تعيين بدء استقبال الحالات ونطاق الإحالة إلى القسم.",
+          "grade": "unresolved",
+          "refs": [
+            "sana-deir-national-hospital-mri-oct17-2026"
+          ]
+        }
+      ],
+      "axis": "institutions",
+      "period": "recent",
+      "topic": "الطبابة والتصوير التشخيصيّ",
+      "focus": "تعيين القسم والبدء المعلن ومسار إثبات الخدمة",
+      "batch": 19,
+      "edition": 42,
+      "places": [
+        "deir",
+        "deir-national-hospital-current-service-place"
+      ],
+      "question": "deir-national-hospital-mri-installation-and-opening-oct2026-next"
+    },
+    {
+      "id": "mayadin-hospital-radiology-and-ct-restart-july2026",
+      "title": "استئناف الأشعّة والطبقيّ المحوريّ في مشفى الميادين",
+      "summary": "تأريخ عودة قسم الأشعّة والتمييز بين عدد الحالات المستقبلة وقدرة التصوير المعلنة.",
+      "scope": "خبر ٣٠ تمّوز ٢٠٢٦ وشهادة فنّي من القسم في المشفى.",
+      "related": [
+        "deir-national-hospital-mri-installation-and-opening-oct2026"
+      ],
+      "sections": [
+        {
+          "id": "restart",
+          "title": "تاريخ استئناف القسم",
+          "text": "ينسب الخبر إلى فنّي في المشفى إعادة تشغيل القسم في ١٦ تمّوز ٢٠٢٦، ويذكر في روايته توقّف العمل منذ ٢٠١٨. ويؤرّخ نشر الشهادة في ٣٠ تمّوز.",
+          "grade": "single",
+          "refs": [
+            "sana-mayadin-hospital-radiology-service-july30-2026"
+          ]
+        },
+        {
+          "id": "counts",
+          "title": "الحالات في القسم والصور المعلنة",
+          "text": "يورد الفنّي نطاقًا بين ٣٠ و٤٠ حالة للطبقيّ يوميًّا وبين ٧٠ و٧٥ للأشعّة البسيطة. وتأتي في الخبر نفسه قدرة معلنة قدرها ٣٠ صورة طبقيّ يوميًّا. وتُحفظ الحالة والصورة وحدتين مستقلّتين في بطاقة القيد.",
+          "grade": "original",
+          "refs": [
+            "sana-mayadin-hospital-radiology-service-july30-2026"
+          ]
+        },
+        {
+          "id": "records",
+          "title": "مراجعة الاستخدام بعد بدء التشغيل",
+          "text": "تستكمل القراءة ببيانات إجماليّة مؤرّخة بحسب الجهاز، وتبيّن ما إذا كانت الأرقام للحالات المحالة إلى القسم أو للفحوص التي أُنجزت يوميًّا.",
+          "grade": "unresolved",
+          "refs": [
+            "sana-mayadin-hospital-radiology-service-july30-2026"
+          ]
+        }
+      ],
+      "axis": "institutions",
+      "period": "recent",
+      "topic": "الطبابة والتصوير التشخيصيّ",
+      "focus": "فصل تاريخ الخبر عن التشغيل والتمييز بين وحدة الحالة والصورة",
+      "batch": 19,
+      "edition": 42,
+      "places": [
+        "mayadin",
+        "mayadin-national-hospital-service-place"
+      ],
+      "question": "mayadin-hospital-radiology-and-ct-restart-july2026-next"
+    },
+    {
+      "id": "deir-taym-substation-transformer-transfer-and-commissioning-2026",
+      "title": "نقل محولة التيم وتركيبها ودخولها الخدمة في صيف ٢٠٢٦",
+      "summary": "تتبّع النقل والإدخال في الخدمة مع فصل الجهد عن سعة التحويل والقدرة المورّدة.",
+      "scope": "خبرا تمّوز وآب ٢٠٢٦ عن مشروع المحولة في محطّة التيم.",
+      "related": [
+        "deir-december-electricity-maintenance-notice-and-return-2026",
+        "deir-electric-company-1936-1956"
+      ],
+      "sections": [
+        {
+          "id": "transfer",
+          "title": "تصنيف الجهد عند إعلان النقل",
+          "text": "أفاد خبر ١٧ تمّوز بنقل محولة من دمشق إلى محطة التيم، وذكر تصنيف جهدها ٢٣٠/٦٦ كيلوفولت. يخصّ تصنيف الجهد التجهيز المقرّر تركيبه عند صدور الخبر.",
+          "grade": "original",
+          "refs": [
+            "sana-taym-transformer-transfer-july17-2026"
+          ]
+        },
+        {
+          "id": "service",
+          "title": "إدخال المحولة الجديدة في آب",
+          "text": "أعلن خبر ١٥ آب دخول المحولة الخدمة إلى جانب التجهيز القائم. ونقل عن الشركة ارتفاع سعة المحطّة من ١٢٥ إلى ٢٥٠ ميغافولت أمبير، وأورد تقديرًا للقدرة المورّدة إلى المحافظة بنحو ١٢٠ ميغاواط.",
+          "grade": "original",
+          "refs": [
+            "sana-taym-transformer-entry-aug15-2026"
+          ]
+        },
+        {
+          "id": "service-range",
+          "title": "توثيق أثر المشروع على خطوط التوزيع",
+          "text": "يمكن لسجلّ الأحمال بحسب المغذّي أن يبيّن أثر إدخال المحولة على ساعات الوصل في مواضع مختلفة. ويُطلب تأريخ سجلّ القياس وتعيين نطاق الخدمة المشمول به.",
+          "grade": "unresolved",
+          "refs": [
+            "sana-taym-transformer-transfer-july17-2026",
+            "sana-taym-transformer-entry-aug15-2026"
+          ]
+        }
+      ],
+      "axis": "institutions",
+      "period": "recent",
+      "topic": "الكهرباء ومحطّات التحويل",
+      "focus": "مقابلة مرحلة العمل ووحدة القياس في كلّ خبر",
+      "batch": 19,
+      "edition": 42,
+      "places": [
+        "deir",
+        "taym-electric-conversion-place"
+      ],
+      "question": "deir-taym-substation-transformer-transfer-and-commissioning-2026-next"
+    },
+    {
+      "id": "safira-upper-lower-water-stations-restart-sept2026",
+      "title": "عودة محطّتَي مياه سفيرة فوقاني وسفيرة تحتاني بعد التأهيل",
+      "summary": "تأريخ عودة التشغيل مع تمييز الإنجاز الفنيّ عن عدد المستفيدين المقدّر.",
+      "scope": "خبر ٣٠ أيلول ٢٠٢٦ وتصريحات المرفق في أثناء وضع المحطّتين في الخدمة.",
+      "related": [
+        "deir-water-station-restart-flood-june04-to-june06-2026",
+        "deir-west-rural-water-restoration-2019"
+      ],
+      "sections": [
+        {
+          "id": "names",
+          "title": "اسما المحطّتين وتاريخ العودة",
+          "text": "يسمّي خبر ٣٠ أيلول محطّتَي سفيرة فوقاني وسفيرة تحتاني، ويعلن وضعهما في الخدمة بعد تأهيلهما. ويورد خبر ارتفاع منسوب الفرات في رواية عن توقّفهما السابق.",
+          "grade": "original",
+          "refs": [
+            "sana-safira-two-water-stations-reopened-sept30-2026"
+          ]
+        },
+        {
+          "id": "work",
+          "title": "مدّة العمل وتقدير مجال الخدمة",
+          "text": "ينقل الخبر تقدير الشركة أن المحطّتين تؤمّنان المياه لنحو ٢٨ ألف شخص إجمالًا. ويورد عن القائم على التأهيل مدّة عشرين يومًا للأعمال الفنيّة والهندسيّة.",
+          "grade": "single",
+          "refs": [
+            "sana-safira-two-water-stations-reopened-sept30-2026"
+          ]
+        },
+        {
+          "id": "coverage",
+          "title": "المناطق المخدومة من كلّ محطّة",
+          "text": "تحتاج قراءة توزيع الاستفادة إلى سجلّ الضخّ ومخطّط الشبكات الموصولة بكلّ محطّة. ويمكن لدفتر التشغيل أن يفرّق بين بداية استعادة العمل ودوراته بعد الإعادة.",
+          "grade": "unresolved",
+          "refs": [
+            "sana-safira-two-water-stations-reopened-sept30-2026"
+          ]
+        }
+      ],
+      "axis": "institutions",
+      "period": "recent",
+      "topic": "المياه وتشغيل المحطّات",
+      "focus": "تعيين المحطّتين ونطاق الخدمة والتاريخ",
+      "batch": 19,
+      "edition": 42,
+      "places": [
+        "deir",
+        "safira-upper-water-station-place",
+        "safira-lower-water-station-place"
+      ],
+      "question": "safira-upper-lower-water-stations-restart-sept2026-next"
+    },
+    {
+      "id": "deir-national-hospital-prosthetics-centre-preparation-opening-2026",
+      "title": "مركز تصنيع الأطراف في مشفى دير الزور من التهيئة إلى الافتتاح",
+      "summary": "مقابلة خبر بدء تجهيز المركز في المشفى الوطنيّ بإعلان افتتاحه في آب ٢٠٢٦.",
+      "scope": "خبر الفرات في ٧ كانون الثاني عن بداية التهيئة وإعلان سانا عن افتتاح المركز في ١٠ آب ٢٠٢٦.",
+      "related": [
+        "deir-national-hospital-ward-and-two-health-centres-openings-2025",
+        "deir-national-hospital-mri-installation-and-opening-oct2026"
+      ],
+      "sections": [
+        {
+          "id": "preparation",
+          "title": "المركز في خبر بدء التهيئة",
+          "text": "يذكر خبر الفرات في ٧ كانون الثاني ٢٠٢٦ أن مديريّة الصحّة باشرت أعمال ترميم وتطوير في المشفى الوطنيّ لإنشاء المركز. ويصفه بإضافة إلى قسم العلاج الفيزيائيّ القائم حينها.",
+          "grade": "single",
+          "refs": [
+            "furat-deir-prosthetics-centre-preparation-before-opening"
+          ]
+        },
+        {
+          "id": "opening",
+          "title": "الإعلان عن اكتمال المركز",
+          "text": "يؤرّخ خبر سانا افتتاح المركز في ١٠ آب ٢٠٢٦. ويذكر خدمات التصنيع والتدريب والتأهيل للاستعمال ضمن وصف ما أُضيف إلى المشفى.",
+          "grade": "original",
+          "refs": [
+            "sana-deir-prosthetics-centre-opening-aug10-2026"
+          ]
+        },
+        {
+          "id": "first-record",
+          "title": "توثيق بدء استقبال المراجعين",
+          "text": "يُراجع سجلّ العمل الإجماليّ للمركز لتعيين يوم مباشرة الاستقبال وأعداد الحالات المخدومة بحسب الفترة. ويُربط ذلك بقيد تسليم تجهيزات المركز عند إتاحته.",
+          "grade": "unresolved",
+          "refs": [
+            "furat-deir-prosthetics-centre-preparation-before-opening",
+            "sana-deir-prosthetics-centre-opening-aug10-2026"
+          ]
+        }
+      ],
+      "axis": "institutions",
+      "period": "recent",
+      "topic": "المرافق الصحيّة والتأهيل",
+      "focus": "تمييز تجهيز المقرّ وتدشين المركز والخدمة التي أُعلن عنها",
+      "batch": 19,
+      "edition": 42,
+      "places": [
+        "deir",
+        "deir-national-hospital-current-service-place"
+      ],
+      "question": "deir-national-hospital-prosthetics-centre-preparation-opening-2026-next"
+    },
+    {
+      "id": "deir-water-station-restart-flood-june04-to-june06-2026",
+      "title": "محطّات المياه العائدة بعد ارتفاع الفرات بين ٤ و٦ حزيران ٢٠٢٦",
+      "summary": "قراءة حصيلة الشركة التي أحصت المحطّات المتوقّفة ومقارنتها بخبر يسمّي سبع محطّات أُعيد تشغيلها.",
+      "scope": "تصريح ٤ حزيران عن إجماليّ المحطّات وإعلان ٦ حزيران عن قائمة محطّات عادت إلى العمل.",
+      "related": [
+        "safira-upper-lower-water-stations-restart-sept2026"
+      ],
+      "sections": [
+        {
+          "id": "snapshot",
+          "title": "مجال أرقام الرابع من حزيران",
+          "text": "يذكر مدير شركة المياه أنّ ٨٤ محطّة خرجت من الخدمة منذ بداية ارتفاع الفرات، وأنّ ٣٠ منها عاد إلى الخدمة حتى يوم التصريح فيما بقيت ٥٤ متوقّفة. ويُسند الأعداد إلى نطاق المحافظة.",
+          "grade": "original",
+          "refs": [
+            "sana-deir-water-status-flood-june04-2026"
+          ]
+        },
+        {
+          "id": "named",
+          "title": "قائمة محطّات السادس من حزيران",
+          "text": "يورد الإعلان سبعة أسماء، ويعيّن منها الكسرة، والقصبي قرب التبني، وسفيرة «خطّ الغاز»، والشعفة، وأبو حمّام الأولى، والمجاودة، والشحيل الغربيّ.",
+          "grade": "original",
+          "refs": [
+            "sana-deir-seven-named-water-stations-restart-june06-2026"
+          ]
+        },
+        {
+          "id": "counting",
+          "title": "طريقة تدقيق العدّ والتداخل",
+          "text": "تحتاج مقارنة الحصيلتين إلى قيد يوميّ يوضّح المحطّة ووقت إعادة التجهيز وبدء الضخّ. ويُراجع اسم سفيرة في كلّ إعلان لأنّ الخبر اللاحق عن سفيرة فوقاني وسفيرة تحتاني يذكر محطّتَين باسميهما.",
+          "grade": "unresolved",
+          "refs": [
+            "sana-deir-water-status-flood-june04-2026",
+            "sana-deir-seven-named-water-stations-restart-june06-2026",
+            "sana-safira-two-water-stations-reopened-sept30-2026"
+          ]
+        }
+      ],
+      "axis": "institutions",
+      "period": "recent",
+      "topic": "المياه واستعادة تشغيل المحطّات",
+      "focus": "تعيين تاريخ العدّ وموضع المحطّة في قائمة الإعادة",
+      "batch": 19,
+      "edition": 42,
+      "places": [
+        "deir",
+        "abu-kamal"
+      ],
+      "question": "deir-water-station-restart-flood-june04-to-june06-2026-next"
+    },
+    {
+      "id": "mayadin-hospital-dialysis-service-june2025",
+      "title": "إدخال أجهزة غسيل الكلى إلى الخدمة في مشفى الميادين",
+      "summary": "تتبّع بدء قسم غسيل الكلى في المشفى الوطنيّ وحدود نطاق الاستقبال الذي وصفته مديريّة الصحّة.",
+      "scope": "صدر الخبر وتصريح مدير الصحّة عن الأجهزة والمناطق المخدومة، في مصدر ١٥ حزيران ٢٠٢٥.",
+      "related": [
+        "mayadin-hospital-radiology-and-ct-restart-july2026",
+        "mayadin-hospital-surgery-first-operation-july2025"
+      ],
+      "sections": [
+        {
+          "id": "operation",
+          "title": "خمسة أجهزة عند الافتتاح",
+          "text": "أعلنت مديريّة الصحّة افتتاح قسم غسيل الكلى في المشفى الوطنيّ في الميادين في ١٥ حزيران ٢٠٢٥. ويذكر الخبر تشغيل خمسة أجهزة فعليًّا عند الافتتاح.",
+          "grade": "original",
+          "refs": [
+            "sana-mayadin-hospital-dialysis-service-june2025"
+          ]
+        },
+        {
+          "id": "reach",
+          "title": "مجال الخدمة في تصريح المديريّة",
+          "text": "ربط مدير الصحّة القسم بتقديم خدمة تخصّصيّة لمرضى الميادين والبوكمال وريفهما. ويرد في تصريحه أن بعض المرضى كانوا يتّجهون إلى مدينة دير الزور للحصول عليها قبل الافتتاح.",
+          "grade": "single",
+          "refs": [
+            "sana-mayadin-hospital-dialysis-service-june2025"
+          ]
+        },
+        {
+          "id": "record",
+          "title": "المواعيد والجلسات بعد الافتتاح",
+          "text": "يمكن لسجلّ إجماليّ للجلسات في الأسابيع الأولى أن يثبت عدد الأجهزة العاملة وتواتر الاستقبال بحسب الفترة. ويُدوّن موضع الإحالة على مستوى المدينة أو الناحية.",
+          "grade": "unresolved",
+          "refs": [
+            "sana-mayadin-hospital-dialysis-service-june2025"
+          ]
+        }
+      ],
+      "axis": "institutions",
+      "period": "recent",
+      "topic": "الطبابة والمرافق الصحيّة",
+      "focus": "تاريخ الخدمة ونطاق المرفق",
+      "batch": 19,
+      "edition": 42,
+      "places": [
+        "mayadin",
+        "abu-kamal",
+        "mayadin-national-hospital-service-place"
+      ],
+      "question": "mayadin-hospital-dialysis-service-june2025-next"
+    },
+    {
+      "id": "mayadin-hospital-surgery-first-operation-july2025",
+      "title": "استئناف العمليات الجراحيّة في مشفى الميادين في تمّوز ٢٠٢٥",
+      "summary": "قراءة تاريخ أول عمل جراحي في القسم المعاد تشغيله وعلاقته بتدرّج عودة أقسام المشفى.",
+      "scope": "فقرة تفعيل قسم العمليات والإشارة إلى افتتاح غسيل الكلى السابق، في مصدر ٢١ تمّوز ٢٠٢٥.",
+      "related": [
+        "mayadin-hospital-dialysis-service-june2025",
+        "mayadin-hospital-radiology-and-ct-restart-july2026"
+      ],
+      "sections": [
+        {
+          "id": "first",
+          "title": "قيد أوّل عملية بعد إعادة التفعيل",
+          "text": "يوثّق خبر ٢١ تمّوز ٢٠٢٥ إجراء أول عمل جراحيّ في القسم المعاد تفعيله بالمشفى الوطنيّ في الميادين. وتصف المديريّة العودة بعد انقطاع قالت إنه تجاوز عشر سنوات.",
+          "grade": "original",
+          "refs": [
+            "sana-mayadin-hospital-surgery-first-operation-july2025"
+          ]
+        },
+        {
+          "id": "other",
+          "title": "قسمان في تاريخَين مختلفَين",
+          "text": "يحيل الخبر نفسه إلى إعادة افتتاح غسيل الكلى في ١٥ حزيران السابق. ويتيح هذا التأريخ التمييز بين تشغيل قسم في حزيران وتفعيل قسم آخر في تمّوز ضمن المرفق نفسه.",
+          "grade": "original",
+          "refs": [
+            "sana-mayadin-hospital-surgery-first-operation-july2025",
+            "sana-mayadin-hospital-dialysis-service-june2025"
+          ]
+        },
+        {
+          "id": "later",
+          "title": "ما استقرّ من برنامج تشغيل القسم",
+          "text": "تتطلّب متابعة عودة القسم معرفة أيّ اختصاصات جراحيّة وُضعت في الخدمة بعد التاريخ المعلن. ويُستفاد من جدول تشغيل إجماليّ أو تقرير دوريّ للمشفى إذا أُتيح.",
+          "grade": "unresolved",
+          "refs": [
+            "sana-mayadin-hospital-surgery-first-operation-july2025"
+          ]
+        }
+      ],
+      "axis": "institutions",
+      "period": "recent",
+      "topic": "الطبابة والمرافق الصحيّة",
+      "focus": "تاريخ الخدمة ونطاق المرفق",
+      "batch": 19,
+      "edition": 42,
+      "places": [
+        "mayadin",
+        "mayadin-national-hospital-service-place"
+      ],
+      "question": "mayadin-hospital-surgery-first-operation-july2025-next"
+    },
+    {
+      "id": "abu-kamal-maternity-opening-and-national-hospital-works-2026",
+      "title": "افتتاح مستشفى التوليد وإعلان تأهيل المستشفى الوطنيّ في البوكمال",
+      "summary": "تعيين المرفق المفتتح والأقسام التي يذكرها الخبر، وتأريخ بدء مشروع المستشفى الوطنيّ في اليوم نفسه.",
+      "scope": "فقرتا افتتاح مرفق التوليد وإعلان بدء أعمال المستشفى الوطنيّ، في مصدر ١٠ آب ٢٠٢٦.",
+      "related": [
+        "deir-huwaidi-neonatal-unit-opening-aug2026",
+        "mayadin-hospital-dialysis-service-june2025"
+      ],
+      "sections": [
+        {
+          "id": "opened",
+          "title": "افتتاح مرفق التوليد",
+          "text": "يؤرّخ الخبر افتتاح مستشفى التوليد في البوكمال في ١٠ آب ٢٠٢٦. ويذكر من مرافقه قسم المخاض وغرف العمليات والمخبر والتصوير بالأمواج فوق الصوتيّة وفق إعلان المحافظة.",
+          "grade": "original",
+          "refs": [
+            "sana-abu-kamal-maternity-opening-and-national-hospital-works-2026"
+          ]
+        },
+        {
+          "id": "works",
+          "title": "إعلان عملٍ في المستشفى الوطنيّ",
+          "text": "تسجّل الفقرة التالية إعلان بدء العمل في مشروع إعادة تأهيل مستشفى البوكمال الوطنيّ. ويظهر المشروع بصفته مرحلة تتعلّق بمرفق مستقلّ عن المستشفى الذي أُعلن افتتاحه للتوليد.",
+          "grade": "original",
+          "refs": [
+            "sana-abu-kamal-maternity-opening-and-national-hospital-works-2026"
+          ]
+        },
+        {
+          "id": "separate",
+          "title": "محضر الاستلام وأوّل بيانات التشغيل",
+          "text": "يُراجع خبر افتتاح التوليد مع إحصاء نشاط الأقسام بعد تشغيلها. وأمّا مشروع المستشفى الوطنيّ فيُتتبّع من محضر المباشرة إلى وثيقة تسليم تخصّه.",
+          "grade": "unresolved",
+          "refs": [
+            "sana-abu-kamal-maternity-opening-and-national-hospital-works-2026"
+          ]
+        }
+      ],
+      "axis": "institutions",
+      "period": "recent",
+      "topic": "الطبابة والمرافق الصحيّة",
+      "focus": "تاريخ الخدمة ونطاق المرفق",
+      "batch": 19,
+      "edition": 42,
+      "places": [
+        "abu-kamal",
+        "abu-kamal-maternity-hospital-2026-place"
+      ],
+      "question": "abu-kamal-maternity-opening-and-national-hospital-works-2026-next"
+    },
+    {
+      "id": "deir-huwaidi-neonatal-unit-opening-aug2026",
+      "title": "افتتاح وحدة حديثي الولادة في مشفى الهويدي",
+      "summary": "تأريخ افتتاح وحدات في مشفى الأطفال والتوليد وقراءة الطاقة المعلنة لوحدة حديثي الولادة.",
+      "scope": "فقرة الوحدة الجديدة وعدد أسرّة الحواضن، في مصدر ١٠ آب ٢٠٢٦.",
+      "related": [
+        "abu-kamal-maternity-opening-and-national-hospital-works-2026",
+        "deir-national-hospital-ward-and-two-health-centres-openings-2025"
+      ],
+      "sections": [
+        {
+          "id": "opening",
+          "title": "المشفى والوحدة الجديدة",
+          "text": "يسمّي خبر ١٠ آب ٢٠٢٦ مشفى الأطفال والتوليد «الهويدي» في دير الزور، ويضع وحدة العناية بحديثي الولادة ضمن الأقسام التي افتُتحت فيه يوم الإثنين.",
+          "grade": "original",
+          "refs": [
+            "sana-deir-huwaidi-neonatal-unit-opening-aug2026"
+          ]
+        },
+        {
+          "id": "capacity",
+          "title": "وحدة العدّ في خبر الافتتاح",
+          "text": "يورد الخبر عشرة أسرّة حواضن مجهّزة في الوحدة. وتسجّل البطاقة الرقم لطاقة التجهيز المذكورة عند الافتتاح، وتربطه بالوحدة التي ورد اسمها في النصّ.",
+          "grade": "original",
+          "refs": [
+            "sana-deir-huwaidi-neonatal-unit-opening-aug2026"
+          ]
+        },
+        {
+          "id": "followup",
+          "title": "القدرة المتاحة عند بدء الاستقبال",
+          "text": "يمكن مقارنة الخبر بمجموع الأسرّة التي استقبلت حالات عند التشغيل، وبإحصاء الإحالات الإجماليّ عبر أشهر متعاقبة. ويساعد توثيق الفترة في متابعة تطوّر استعمال الوحدة.",
+          "grade": "unresolved",
+          "refs": [
+            "sana-deir-huwaidi-neonatal-unit-opening-aug2026"
+          ]
+        }
+      ],
+      "axis": "institutions",
+      "period": "recent",
+      "topic": "الطبابة والمرافق الصحيّة",
+      "focus": "تاريخ الخدمة ونطاق المرفق",
+      "batch": 19,
+      "edition": 42,
+      "places": [
+        "deir",
+        "deir-huwaidi-hospital-opening-place"
+      ],
+      "question": "deir-huwaidi-neonatal-unit-opening-aug2026-next"
+    },
+    {
+      "id": "mayadin-blood-bank-reopening-and-coverage-2026",
+      "title": "عودة بنك الدم في الميادين ونطاق المؤسسات التي يخدمها",
+      "summary": "مقابلة إعلان العودة بتصريح يعيّن ستّ مناطق ويُفرّق بين طاقة السحب والتخزين.",
+      "scope": "خبر إعادة الافتتاح المنشور بصيغة بيان مصوّر، في مصدر ٢٨ تشرين الأوّل ٢٠٢٦.",
+      "related": [
+        "mayadin-hospital-surgery-first-operation-july2025",
+        "mayadin-hospital-dialysis-service-june2025"
+      ],
+      "sections": [
+        {
+          "id": "announcement",
+          "title": "إعلان عودة المرفق إلى العمل",
+          "text": "يوثّق خبر مصوّر نشرته سانا في ٢٨ تشرين الأوّل إعادة افتتاح بنك الدم في الميادين. وكان تقرير الإخباريّة المؤرّخ في ٢٥ تشرين الأوّل قد وصف استئناف المرفق بعد توقّف لسنوات.",
+          "grade": "corroborated",
+          "refs": [
+            "sana-mayadin-blood-bank-reopening-and-coverage-2026",
+            "ikhbariah-mayadin-blood-bank-service-scope-oct2026"
+          ]
+        },
+        {
+          "id": "area",
+          "title": "ستّ مناطق في وصف مجال الخدمة",
+          "text": "سمّى مدير البنك الميادين وذيبان والشحيل والطيانة وغرانيج وأبو حمّام. ويربط التصريح نطاق الخدمة بحاجات المؤسسات الصحّيّة والتنسيق بينها، ويُحفظ فهرس المواضع بحسب التسمية التي أوردها.",
+          "grade": "single",
+          "refs": [
+            "ikhbariah-mayadin-blood-bank-service-scope-oct2026"
+          ]
+        },
+        {
+          "id": "counts",
+          "title": "عدد عمليات السحب وعدد الوحدات للتخزين",
+          "text": "يورد التصريح طاقة قدرها نحو ٩٠ عمليّة سحب في اليوم، وتقديرًا للتخزين بين ١٠٠ و١٥٠ وحدة في اليوم. ويساعد إحصاء إجماليّ بعد الاستئناف على قياس الاستعمال الفعليّ مع حفظ اختلاف الوحدتين.",
+          "grade": "single",
+          "refs": [
+            "ikhbariah-mayadin-blood-bank-service-scope-oct2026"
+          ]
+        }
+      ],
+      "axis": "institutions",
+      "period": "recent",
+      "topic": "الطبابة والمرافق الصحيّة",
+      "focus": "تاريخ الخدمة ونطاق المرفق",
+      "batch": 19,
+      "edition": 42,
+      "places": [
+        "mayadin",
+        "thiban-nahiya",
+        "mayadin-blood-bank-service-place"
+      ],
+      "question": "mayadin-blood-bank-reopening-and-coverage-2026-next"
+    },
+    {
+      "id": "deir-oncology-hospital-foundation-and-construction-2026",
+      "title": "حجر أساس مشفى الأورام وبدء أعمال البناء في دير الزور",
+      "summary": "مقابلة مرحلتَي وضع حجر الأساس وبدء البناء مع حفظ سعة المشفى المستهدفة ومدّة الإنجاز بحسب كلّ إعلان.",
+      "scope": "صدر خبر الإنشاء وفقرة الإحالة إلى وضع حجر الأساس، في مصدر ١٦ تشرين الثاني ٢٠٢٦.",
+      "related": [
+        "deir-national-hospital-prosthetics-centre-preparation-opening-2026",
+        "deir-national-hospital-mri-installation-and-opening-oct2026"
+      ],
+      "sections": [
+        {
+          "id": "foundation",
+          "title": "استهلال المشروع في آب",
+          "text": "يؤرّخ خبر ١٠ آب وضع حجر الأساس، ويذكر طاقة تقارب ٢٣٠ سريرًا ضمن وصف المشروع. ويعيّن دير الزور والرقة والحسكة في مجال خدمة المشفى المستهدف.",
+          "grade": "original",
+          "refs": [
+            "sana-deir-oncology-foundation-aug10-2026"
+          ]
+        },
+        {
+          "id": "construction",
+          "title": "بدء الأشغال الإنشائيّة في تشرين الثاني",
+          "text": "يسجّل خبر ١٦ تشرين الثاني بدء الأعمال الإنشائيّة ويورد تقدير عضو المكتب التنفيذيّ بإنجاز المشروع في عامين. وكان الإعلان الأوّل يقدّر مدّة البناء والتجهيز مجتمعة بثلاث سنوات.",
+          "grade": "original",
+          "refs": [
+            "sana-deir-oncology-hospital-foundation-and-construction-2026",
+            "sana-deir-oncology-foundation-aug10-2026"
+          ]
+        },
+        {
+          "id": "schedule",
+          "title": "برنامج البناء والتجهيز",
+          "text": "يمكن للبرنامج التنفيذيّ أن يبيّن موعد تسليم المبنى ومدة تركيب التجهيزات والإعداد لافتتاح الأقسام. وتُحفظ وعود الإنجاز في الخطّ الزمنيّ عند مرحلة صدورها.",
+          "grade": "unresolved",
+          "refs": [
+            "sana-deir-oncology-hospital-foundation-and-construction-2026"
+          ]
+        }
+      ],
+      "axis": "institutions",
+      "period": "recent",
+      "topic": "الطبابة والمرافق الصحيّة",
+      "focus": "تاريخ الخدمة ونطاق المرفق",
+      "batch": 19,
+      "edition": 42,
+      "places": [
+        "deir"
+      ],
+      "question": "deir-oncology-hospital-foundation-and-construction-2026-next"
+    },
+    {
+      "id": "ghariba-electricity-network-restoration-oct2026",
+      "title": "إعادة ربط محوّلات غريبة بعد أعمال تأهيل الشبكة",
+      "summary": "قراءة طول الشبكة وعدد المحوّلات والمستفيدين في خبر عودة الكهرباء إلى غريبة.",
+      "scope": "تقرير الفرات المنشور في ١٢ تشرين الأوّل ٢٠٢٦ عن عودة الخدمة للقرية في الريف الشرقيّ.",
+      "related": [
+        "deir-taym-substation-transformer-transfer-and-commissioning-2026",
+        "deir-electricity-sequential-restoration-and-oct4-interruption-2026"
+      ],
+      "sections": [
+        {
+          "id": "network",
+          "title": "طول الشبكة المحليّة في الإعلان",
+          "text": "يؤرّخ تقرير ١٢ تشرين الأوّل انتهاء أعمال الصيانة والتأهيل في قرية غريبة، ويذكر مدّ شبكة جديدة يزيد طولها على ثمانية كيلومترات في وصف ما نُفّذ.",
+          "grade": "original",
+          "refs": [
+            "furat-ghariba-electricity-restoration-oct12-2026"
+          ]
+        },
+        {
+          "id": "linked",
+          "title": "المحوّلات المعادة إلى الخدمة",
+          "text": "يذكر التقرير إعادة ربط خمس عشرة محوّلة كهربائيّة، ويقدّر المستفيدين المحتملين من الخدمة بأكثر من ستّة آلاف من أهل القرية.",
+          "grade": "original",
+          "refs": [
+            "furat-ghariba-electricity-restoration-oct12-2026"
+          ]
+        },
+        {
+          "id": "location",
+          "title": "تعيين القرية والمنازل المشمولة",
+          "text": "يسمّي التقرير القرية «غريبة» في ريف دير الزور الشرقيّ. ويُطلب محضر من الوحدة الكهربائيّة يعيّن اسم القرية في سجلّ الخدمة والمواقع التي أعيد وصلها في تاريخ الإعلان.",
+          "grade": "unresolved",
+          "refs": [
+            "furat-ghariba-electricity-restoration-oct12-2026"
+          ]
+        }
+      ],
+      "axis": "institutions",
+      "period": "recent",
+      "topic": "الكهرباء والشبكات المحلّية",
+      "focus": "تمييز الشبكة الجديدة من التجهيزات المعادة إلى العمل",
+      "batch": 19,
+      "edition": 42,
+      "places": [
+        "deir",
+        "ghariba-electricity-project-reported-place"
+      ],
+      "question": "ghariba-electricity-network-restoration-oct2026-next"
+    },
+    {
+      "id": "deir-harweil-transformer-work-for-ardi-and-kanamat-dec2026",
+      "title": "تجهيز مركز تحويل جامع حرويل لخدمة العرضي والكنامات",
+      "summary": "تعيين الأحياء التي تظهر في إعلان تجهيز المركز ومرحلة العمل التي بلَغها يوم النشر.",
+      "scope": "تقرير الفرات في ١٠ كانون الأوّل ٢٠٢٦ عن عمل جارٍ في مركز التحويل.",
+      "related": [
+        "deir-electricity-window-city-opening-and-satellite-plan-dec2026",
+        "deir-taym-substation-transformer-transfer-and-commissioning-2026"
+      ],
+      "sections": [
+        {
+          "id": "work",
+          "title": "مرحلة التجهيز في العاشر من كانون الأوّل",
+          "text": "يصف خبر الفرات عملًا جاريًا في تمديد خطّ أرضي استعدادًا لتفعيل مركز التحويل الذي يسمّيه «جامع حرويل». ويربطه بخطّة ترميم شبكة المدينة.",
+          "grade": "original",
+          "refs": [
+            "furat-deir-harweil-transformer-service-preparation-dec10-2026"
+          ]
+        },
+        {
+          "id": "area",
+          "title": "منطقتا العَرضي والكنامات",
+          "text": "يذكر الخبر منطقتَي العَرضي والكنامات في مجال الخدمة المراد تأمينها من المركز. وتُحفظ تسميتا الموضعين ضمن حدّ إعلان التجهيز المؤرّخ.",
+          "grade": "original",
+          "refs": [
+            "furat-deir-harweil-transformer-service-preparation-dec10-2026"
+          ]
+        },
+        {
+          "id": "date",
+          "title": "من التجهيز إلى أوّل يوم وصل",
+          "text": "يحدد قيد تشغيل المركز ومواعيد الوصل المنشورة للأحياء متى بدأت خدمة كلّ منطقة. ويُراجع سجلّ الاستلام مع خبر التمديد لتأريخ الانتقال بين المرحلتين.",
+          "grade": "unresolved",
+          "refs": [
+            "furat-deir-harweil-transformer-service-preparation-dec10-2026"
+          ]
+        }
+      ],
+      "axis": "institutions",
+      "period": "recent",
+      "topic": "الكهرباء في أحياء المدينة",
+      "focus": "تعيين الموضع المخدوم ووقت إعلان المباشرة",
+      "batch": 19,
+      "edition": 42,
+      "places": [
+        "deir",
+        "ardi",
+        "deir-harweil-transformer-ardi-place"
+      ],
+      "question": "deir-harweil-transformer-work-for-ardi-and-kanamat-dec2026-next"
+    },
+    {
+      "id": "ashara-quriya-electricity-restoration-and-service-improvement-dec2026",
+      "title": "إعادة الكهرباء ومشاريع تحسين التغذية في العشارة والقوريّة",
+      "summary": "قراءة خبر الصيانة ضمن الفرق بين معالجة العطل الجاري وبرامج تخفيف الأحمال المعلنة للبلدات.",
+      "scope": "خبر ٤ كانون الأوّل ٢٠٢٦ عن أعمال الشركة في العشارة والقوريّة ومُحكان.",
+      "related": [
+        "deir-taym-substation-transformer-transfer-and-commissioning-2026",
+        "quriya-mahkan-sewer-rehabilitation-and-shared-scope-may2026"
+      ],
+      "sections": [
+        {
+          "id": "actual",
+          "title": "الصيانة عند صدور الخبر",
+          "text": "يذكر تقرير الفرات في ٤ كانون الأوّل عمل الفرق على إعادة التغذية الكهربائيّة بعد عطل في نطاق العشارة والقوريّة. وترد الصيانة بوصفها عملًا جاريًا في وقت النشر.",
+          "grade": "original",
+          "refs": [
+            "furat-ashara-quriya-electricity-work-dec04-2026"
+          ]
+        },
+        {
+          "id": "plan",
+          "title": "تحسين التوزيع في البلدتين ومُحكان",
+          "text": "يصف التقرير مشاريع تحسين تغذية في نطاق ريفيّ يشمل البلدتين، ويذكر أعمالًا مرتبطة بمُحكان والطيبة ضمن المرحلة التي تلي الصيانة.",
+          "grade": "original",
+          "refs": [
+            "furat-ashara-quriya-electricity-work-dec04-2026"
+          ]
+        },
+        {
+          "id": "followup",
+          "title": "تعيين عودة الخدمة في كلّ بلدة",
+          "text": "يمكن لبيان ختام العمل وسجلّ الوصل أن يبيّنا ما إذا عاد التيار إلى البلدات في التاريخ نفسه. وتسمح قائمة الأشغال بتأريخ المشاريع اللاحقة مستقلةً عن أعمال الصيانة.",
+          "grade": "unresolved",
+          "refs": [
+            "furat-ashara-quriya-electricity-work-dec04-2026"
+          ]
+        }
+      ],
+      "axis": "institutions",
+      "period": "recent",
+      "topic": "الكهرباء في الريف الشرقيّ",
+      "focus": "مرحلة العمل والأماكن التي يذكرها نطاق الخدمة",
+      "batch": 19,
+      "edition": 42,
+      "places": [
+        "ashara-terqa",
+        "quriya-sewer-project-town-place",
+        "mahkan-town"
+      ],
+      "question": "ashara-quriya-electricity-restoration-and-service-improvement-dec2026-next"
+    },
+    {
+      "id": "deir-december-electricity-maintenance-notice-and-return-2026",
+      "title": "إعلان صيانة ١١ كانون الأوّل ومراجعة زمن عودة الكهرباء",
+      "summary": "توثيق نافذة التوقّف التي أعلنتها الشركة مع تحديد ما يحتاج إلى سجلّ تشغيل بعد الصيانة.",
+      "scope": "تنويه شركة كهرباء دير الزور المنشور في صحيفة الفرات في ١١ كانون الأوّل ٢٠٢٦.",
+      "related": [
+        "deir-taym-substation-transformer-transfer-and-commissioning-2026",
+        "deir-electricity-sequential-restoration-and-oct4-interruption-2026"
+      ],
+      "sections": [
+        {
+          "id": "window",
+          "title": "وقت الصيانة المعلن",
+          "text": "ينقل تقرير ١١ كانون الأوّل تنويه الشركة بفصل مؤقّت للتغذية خلال عمل صيانة يُقدّر بنحو ستّ ساعات. ويسجّل الوقت في سياق الإشعار المسبق الذي نشرته الشركة.",
+          "grade": "original",
+          "refs": [
+            "furat-deir-planned-electricity-interruption-dec11-2026"
+          ]
+        },
+        {
+          "id": "works",
+          "title": "المجال الذي جمعه إعلان الصيانة",
+          "text": "يذكر الإعلان صيانة في منظومة النقل وعملًا متزامنًا لتحسين سعة جهاز في محطة التيم. ويَعِد بإعادة التغذية بعد انتهاء الأشغال.",
+          "grade": "original",
+          "refs": [
+            "furat-deir-planned-electricity-interruption-dec11-2026"
+          ]
+        },
+        {
+          "id": "observed",
+          "title": "سجلّ أوقات الانقطاع والعودة",
+          "text": "يمكن لسجلّ التشغيل الإجماليّ في يوم الصيانة أن يثبت ساعة الانقطاع وساعة عودة الكهرباء في مناطق المحافظة. ويُقابل ذلك بالمدّة التي وردت في التنويه.",
+          "grade": "unresolved",
+          "refs": [
+            "furat-deir-planned-electricity-interruption-dec11-2026"
+          ]
+        }
+      ],
+      "axis": "institutions",
+      "period": "recent",
+      "topic": "الكهرباء وجدولة الصيانة",
+      "focus": "تمييز الزمن المجدول من عودة التغذية المقاسة",
+      "batch": 19,
+      "edition": 42,
+      "places": [
+        "deir",
+        "taym-electric-conversion-place"
+      ],
+      "question": "deir-december-electricity-maintenance-notice-and-return-2026-next"
+    },
+    {
+      "id": "deir-electricity-sequential-restoration-and-oct4-interruption-2026",
+      "title": "العودة التدريجيّة للكهرباء في دير الزور وانقطاعها اللاحق في الريف",
+      "summary": "مقابلة خبر عودة الإمداد على مستوى المحافظة ببلاغ انقطاع موضعيّ في ثلاثة نطاقات بعد أيّام.",
+      "scope": "خبرا ١ و٤ تشرين الأوّل ٢٠٢٦ عن مرحلتين في الخدمة الكهربائيّة.",
+      "related": [
+        "deir-taym-substation-transformer-transfer-and-commissioning-2026",
+        "deir-december-electricity-maintenance-notice-and-return-2026"
+      ],
+      "sections": [
+        {
+          "id": "restoration",
+          "title": "عودة الإمداد المعلن عند مطلع تشرين الأوّل",
+          "text": "ينقل خبر ١ تشرين الأوّل بيانًا عن إعادة التغذية تباعًا عبر المحافظة، وفق المتاح من القدرة. ويصف استمرار انخفاض الكميّة المخصّصة مؤقّتًا في وقت الإعلان.",
+          "grade": "original",
+          "refs": [
+            "sana-deir-gradual-electricity-restoration-oct01-2026"
+          ]
+        },
+        {
+          "id": "interruption",
+          "title": "مواضع الانقطاع في خبر الرابع من الشهر",
+          "text": "يسمّي خبر ٤ تشرين الأوّل الميادين والبوكمال وغرانيج وأريافها عند إعلان انقطاع التيار. ويعرض البلاغ عمل الفرق على الكشف والمتابعة يوم النشر.",
+          "grade": "original",
+          "refs": [
+            "sana-mayadin-abu-kamal-gharanij-service-interruption-oct04-2026"
+          ]
+        },
+        {
+          "id": "time",
+          "title": "مطابقة تواريخ الوصل موضعًا بموضع",
+          "text": "تبيّن كشوف التغذية الإجماليّة أيّ منطقة أعيد وصلها وفي أيّ وقت. وتبقى قراءتا الخبرين متعاقبتين زمنيًّا، ويحتاج ربط مدة الانقطاع بكلّ منطقة إلى سجلّ محليّ.",
+          "grade": "unresolved",
+          "refs": [
+            "sana-deir-gradual-electricity-restoration-oct01-2026",
+            "sana-mayadin-abu-kamal-gharanij-service-interruption-oct04-2026"
+          ]
+        }
+      ],
+      "axis": "institutions",
+      "period": "recent",
+      "topic": "الكهرباء واستعادة الخدمة",
+      "focus": "تأريخ الخبر وتعيين نطاقه الجغرافيّ دون دمج الحادثتين",
+      "batch": 19,
+      "edition": 42,
+      "places": [
+        "deir",
+        "mayadin",
+        "abu-kamal",
+        "gharanij-tannur-place"
+      ],
+      "question": "deir-electricity-sequential-restoration-and-oct4-interruption-2026-next"
+    },
+    {
+      "id": "deir-furat-water-station-rehabilitation-and-full-restart-2026",
+      "title": "المرحلة الثانية من تأهيل محطّة الفرات وعودتها إلى كامل الطاقة",
+      "summary": "مقابلة مرحلة التأهيل المعلنة في كانون الثاني بتقرير حزيران عن استعادة الطاقة التشغيليّة بعد ارتفاع الفرات.",
+      "scope": "خبر عودة محطّة الفرات بعد ارتفاع النهر.",
+      "related": [
+        "deir-water-station-restart-flood-june04-to-june06-2026",
+        "deir-water-services-year-end-balance-2026"
+      ],
+      "sections": [
+        {
+          "id": "works",
+          "title": "أعمال المرحلة الثانية في مطلع السنة",
+          "text": "يصف خبر ١ كانون الثاني ٢٠٢٦ عملًا جاريًا في المرحلة الثانية من التأهيل، ويذكر الأعمال في الحوض الترسيبيّ الأوّل. وينقل تقديرًا بإنجاز المرحلة عند منتصف العام.",
+          "grade": "original",
+          "refs": [
+            "sana-furat-water-station-phase-two-january2026"
+          ]
+        },
+        {
+          "id": "restart",
+          "title": "استرجاع طاقة الإنتاج بعد ارتفاع النهر",
+          "text": "أعلنت الوزارة في ١ حزيران استعادة تشغيل محطة الفرات بكامل طاقتها بعد فترة تشغيل جزئيّ. ويذكر الخبر طاقة إنتاج تبلغ ٦٠ ألف متر مكعّب يوميًّا، ويقدّر المستفيدين من استقرار التزويد بنحو ٤٠٠ ألف نسمة.",
+          "grade": "original",
+          "refs": [
+            "sana-deir-furat-water-station-rehabilitation-and-full-restart-2026"
+          ]
+        },
+        {
+          "id": "scope",
+          "title": "مقابلة نطاقَي التقدير",
+          "text": "يورد خبر كانون الثاني أكثر من نصف مليون شخص ضمن وصف مجال المحطّة، فيما يذكر خبر حزيران نحو ٤٠٠ ألف في سياق الاستعادة. ويُطلب جدول المناطق المشمولة في الخبرين قبل تفسير الفرق في العدد.",
+          "grade": "unresolved",
+          "refs": [
+            "sana-furat-water-station-phase-two-january2026",
+            "sana-deir-furat-water-station-rehabilitation-and-full-restart-2026"
+          ]
+        }
+      ],
+      "axis": "institutions",
+      "period": "recent",
+      "topic": "خدمات المياه وتأهيل المحطّات",
+      "focus": "مرحلة العمل ومجال الخدمة عند نشر الشاهد",
+      "batch": 19,
+      "edition": 42,
+      "places": [
+        "deir",
+        "furat-major-water-station-place"
+      ],
+      "question": "deir-furat-water-station-rehabilitation-and-full-restart-2026-next"
+    },
+    {
+      "id": "al-hari-water-station-rehabilitation-progress-aug2026",
+      "title": "مرحلة التأهيل المعلنة لمحطّة مياه الهري شرقيّ البوكمال",
+      "summary": "تعيين موضع محطّة الهري ومجالها السكّاني في إعلان بلوغ التأهيل تسعين بالمئة.",
+      "scope": "إفادة المحافظة عن الأعمال الجارية ونسبة إنجازها.",
+      "related": [
+        "abu-kamal-sukkariyya-water-station-completion-and-main-station-2026",
+        "deir-furat-water-station-rehabilitation-and-full-restart-2026"
+      ],
+      "sections": [
+        {
+          "id": "progress",
+          "title": "نسبة الإنجاز عند النشر",
+          "text": "في ١٠ آب ٢٠٢٦ نقلت سانا عن المحافظة استمرار تأهيل محطّة الهري وبلوغ الأعمال نحو تسعين بالمئة. وتثبت النسبة مرحلة المشروع عند نشر الخبر.",
+          "grade": "original",
+          "refs": [
+            "sana-al-hari-water-station-rehabilitation-progress-aug2026"
+          ]
+        },
+        {
+          "id": "facility",
+          "title": "المرفق والمجال المخدوم",
+          "text": "يضع الخبر المحطّة في ريف البوكمال الشرقيّ ويقدّر مجال خدمتها بنحو ١١ ألف نسمة. وتذكر القائمة أعمالًا في الضخّ والترشيح والتخزين عند التأهيل.",
+          "grade": "single",
+          "refs": [
+            "sana-al-hari-water-station-rehabilitation-progress-aug2026"
+          ]
+        },
+        {
+          "id": "handover",
+          "title": "الوثيقة المطلوبة عند اكتمال المشروع",
+          "text": "يوثّق قيد تسلّم الأعمال تاريخ اكتمالها، ويبيّن سجلّ التشغيل أوّل يوم عاد فيه الضخّ ضمن التهيئة الجديدة. ويمكن مقارنة مجال الخدمة عندئذ بالتقدير المنشور في آب.",
+          "grade": "unresolved",
+          "refs": [
+            "sana-al-hari-water-station-rehabilitation-progress-aug2026"
+          ]
+        }
+      ],
+      "axis": "institutions",
+      "period": "recent",
+      "topic": "خدمات المياه وتأهيل المحطّات",
+      "focus": "مرحلة العمل ومجال الخدمة عند نشر الشاهد",
+      "batch": 19,
+      "edition": 42,
+      "places": [
+        "al-hari-abu-kamal",
+        "abu-kamal"
+      ],
+      "question": "al-hari-water-station-rehabilitation-progress-aug2026-next"
+    },
+    {
+      "id": "hajin-three-water-neighbourhoods-phase-one-dec2026",
+      "title": "عودة المياه إلى ثلاثة أحياء في هجين في كانون الأوّل ٢٠٢٦",
+      "summary": "تأريخ عودة المياه، وتعيين الأحياء في الخبرين، والتمييز بين نتائج الاختبار ونطاق المرحلة.",
+      "scope": "تعريف المرحلة الأولى وفقرة اختبار خطّ حيّ حامد الرجا.",
+      "related": [
+        "safira-upper-lower-water-stations-restart-sept2026",
+        "deir-drinking-water-pipe-extension-first-phase-oct2026"
+      ],
+      "sections": [
+        {
+          "id": "neighbourhoods",
+          "title": "اسما حيَّين ورسمان للثالث",
+          "text": "يسمّي خبرا ١٠ و١٢ كانون الأوّل حيَّي حامد الرجا والزيتون ضمن المرحلة. ويُكتب اسم الحيّ الثالث «طويجان» في خبر القناة السوريّة، و«حويجان» في خبر سانا؛ وتُحفظ الكتابتان مع مصدر كلّ منهما.",
+          "grade": "conflicting",
+          "refs": [
+            "sana-hajin-three-water-neighbourhoods-phase-one-dec2026",
+            "alsouriya-hajin-water-three-neighbourhoods-dec10-2026"
+          ]
+        },
+        {
+          "id": "first",
+          "title": "نتيجة اختبار خطّ حامد الرجا",
+          "text": "يذكر رئيس وحدة مياه هجين اختبار الخطّ الواصل إلى حيّ حامد الرجا، ويقدّر وصول الماء إلى نحو ٩٠ بالمئة من أهله. ويورد نحو ٤٬٠٠٠ نسمة في نطاق المرحلة التي تضمّ الأحياء الثلاثة.",
+          "grade": "original",
+          "refs": [
+            "sana-hajin-three-water-neighbourhoods-phase-one-dec2026"
+          ]
+        },
+        {
+          "id": "map",
+          "title": "ما يحسم رسم الحيّ الثالث ومدى التغطية",
+          "text": "يمكن لبطاقة شبكة أو لائحة عناوين من مجلس هجين تعيين اسم الحيّ وضبط علاقته بالمرحلة. ويُراجع سجلّ الوصل بحسب كلّ حيّ بعد تاريخ الاختبار.",
+          "grade": "unresolved",
+          "refs": [
+            "sana-hajin-three-water-neighbourhoods-phase-one-dec2026",
+            "alsouriya-hajin-water-three-neighbourhoods-dec10-2026"
+          ]
+        }
+      ],
+      "axis": "institutions",
+      "period": "recent",
+      "topic": "خدمات المياه وتأهيل المحطّات",
+      "focus": "مرحلة العمل ومجال الخدمة عند نشر الشاهد",
+      "batch": 19,
+      "edition": 42,
+      "places": [
+        "hajin"
+      ],
+      "question": "hajin-three-water-neighbourhoods-phase-one-dec2026-next"
+    },
+    {
+      "id": "deir-drinking-water-pipe-extension-first-phase-oct2026",
+      "title": "مرحلة تمديد خطوط مياه الشرب المعلنة في تشرين الأوّل ٢٠٢٦",
+      "summary": "تمييز أطوال الخطوط والسكان المستهدفين من مواقع انتهى فيها الحفر عند صدور الإعلان.",
+      "scope": "إعلان المرحلة الأولى وقائمة التجمعات وحال الحفر عند النشر.",
+      "related": [
+        "hajin-three-water-neighbourhoods-phase-one-dec2026",
+        "deir-water-services-year-end-balance-2026"
+      ],
+      "sections": [
+        {
+          "id": "target",
+          "title": "مدى المشروع في خبر الإطلاق",
+          "text": "يذكر خبر ١٦ تشرين الأوّل مشروعًا بطولٍ إجماليّ يقارب ١٩ كيلومترًا، ويقدّر المستفيدين من المرحلة المعلنة بنحو ثمانين ألف نسمة. وتُحفظ الأرقام في سياق الإعلان عن تنفيذ المشروع.",
+          "grade": "original",
+          "refs": [
+            "sana-deir-drinking-water-pipe-extension-first-phase-oct2026"
+          ]
+        },
+        {
+          "id": "sites",
+          "title": "المواضع المذكورة ومرحلتان من الحفر",
+          "text": "يذكر بيان الشركة الميادين والحسينيّة وحطلة والجفرة والتبني، مع مواضع أخرى وثلاثة مواقع في هجين. وأفاد باكتمال الحفر حينذاك في مشروعَي دير الزور والمسرب.",
+          "grade": "original",
+          "refs": [
+            "sana-deir-drinking-water-pipe-extension-first-phase-oct2026"
+          ]
+        },
+        {
+          "id": "delivered",
+          "title": "توثيق الوصل بعد تمديد الأنابيب",
+          "text": "تتيح محاضر إنجاز كلّ مقطع وسجلّ الوصل بيان متى اكتمل العمل ووصلت المياه إلى التجمعات المزمع شمولها. ويُقرأ كلّ قيد على مستوى موضعه.",
+          "grade": "unresolved",
+          "refs": [
+            "sana-deir-drinking-water-pipe-extension-first-phase-oct2026"
+          ]
+        }
+      ],
+      "axis": "institutions",
+      "period": "recent",
+      "topic": "خدمات المياه وتأهيل المحطّات",
+      "focus": "مرحلة العمل ومجال الخدمة عند نشر الشاهد",
+      "batch": 19,
+      "edition": 42,
+      "places": [
+        "deir",
+        "mayadin",
+        "hajin",
+        "hatla-ocha",
+        "jafra-ocha",
+        "tabni-town",
+        "husseineih-village"
+      ],
+      "question": "deir-drinking-water-pipe-extension-first-phase-oct2026-next"
+    },
+    {
+      "id": "al-suwar-water-station-decline-and-rehabilitation-survey-2026",
+      "title": "مدى خدمة محطّة مياه الصور وما وثّقته جولة التأهيل",
+      "summary": "مقابلة وصف تقلّص الخدمة في تشرين الأوّل بجولة لفحص احتياجات المحطّة في تشرين الثاني.",
+      "scope": "تصريح وحدة المياه عن مدى خدمة الصور وانقطاع المياه في غريبة الشرقيّة.",
+      "related": [
+        "deir-drinking-water-pipe-extension-first-phase-oct2026",
+        "deir-furat-water-station-rehabilitation-and-full-restart-2026"
+      ],
+      "sections": [
+        {
+          "id": "earlier",
+          "title": "مجال الخدمة في تقرير تشرين الأوّل",
+          "text": "يقابل خبر ٢١ تشرين الأوّل بين أكثر من ٤٥ ألف نسمة كانت المحطّة تغذّيهم سابقًا ونحو عشرين ألفًا في وقت التقرير. وينسب مدير الوحدة استمرار عدم وصول المياه إلى قرية غريبة الشرقيّة منذ ٢٠١١ إلى رواية العمل لديه.",
+          "grade": "single",
+          "refs": [
+            "sana-al-suwar-water-station-decline-and-rehabilitation-survey-2026"
+          ]
+        },
+        {
+          "id": "inspection",
+          "title": "الجولة في مطلع تشرين الثاني",
+          "text": "تؤرّخ صحيفة الفرات جولة مشتركة في ٣ تشرين الثاني لمراجعة احتياجات محطّة الصور. وتحدّد غرضها بتقييم وضع المحطّة قبل تحديد أعمال إعادة التأهيل.",
+          "grade": "original",
+          "refs": [
+            "furat-unicef-al-suwar-station-inspection-nov03-2026"
+          ]
+        },
+        {
+          "id": "result",
+          "title": "متابعة ما أعقب الكشف",
+          "text": "يُمكن مقارنة تقدير الخدمة قبل التأهيل ببيانات الضخّ وتعداد المشتركين بعد أيّ أعمال تُستلم. ويُطلب تثبيت أسماء القرى التي وصلت إليها المياه عند بدء التشغيل إن أُعلن عنه.",
+          "grade": "unresolved",
+          "refs": [
+            "sana-al-suwar-water-station-decline-and-rehabilitation-survey-2026"
+          ]
+        }
+      ],
+      "axis": "institutions",
+      "period": "recent",
+      "topic": "خدمات المياه وتأهيل المحطّات",
+      "focus": "مرحلة العمل ومجال الخدمة عند نشر الشاهد",
+      "batch": 19,
+      "edition": 42,
+      "places": [
+        "al-suwar-town",
+        "deir"
+      ],
+      "question": "al-suwar-water-station-decline-and-rehabilitation-survey-2026-next"
+    },
+    {
+      "id": "mayadin-baqras-two-water-stations-completion-dec2026",
+      "title": "إنجاز تأهيل محطّتَي الميادين وبقرص بعد إعلان البدء",
+      "summary": "ربط إعلان البدء في تشرين الثاني بخبر الإنجاز في كانون الأوّل مع بيان المرفقين وموضع الأعمال.",
+      "scope": "إعلان إنجاز الأعمال وفقرة شهادة الأهالي.",
+      "related": [
+        "abu-kamal-sukkariyya-water-station-completion-and-main-station-2026",
+        "deir-furat-water-station-rehabilitation-and-full-restart-2026"
+      ],
+      "sections": [
+        {
+          "id": "kickoff",
+          "title": "اسما المحطّتين في إعلان البدء",
+          "text": "يسمّي خبر ٢٥ تشرين الثاني محطّة الميادين النموذجيّة ومحطّة بقرص تحتاني «اللايذ» عند بدء التأهيل. وتصف الفقرة خطّة عمل في كلّ منهما وتقدّر المجال المقصود بنحو خمسين ألف نسمة.",
+          "grade": "original",
+          "refs": [
+            "sana-eastern-water-projects-boukamal-main-station-nov2026"
+          ]
+        },
+        {
+          "id": "completion",
+          "title": "خبر الإنجاز في ٢٢ كانون الأوّل",
+          "text": "يعلن خبر كانون الأوّل إنجاز أعمال تأهيل المحطّتين، وينقل عن شركة المياه أعمال صيانة واستبدال تجهيزات ضمن محطّتَي الريف الشرقيّ. ويَرِد في الخبر وصف للأثر يرويه أهل المنطقة.",
+          "grade": "original",
+          "refs": [
+            "sana-mayadin-baqras-two-water-stations-completion-dec2026"
+          ]
+        },
+        {
+          "id": "coverage",
+          "title": "كيف تُقاس خدمة المحطّتين بعد التأهيل؟",
+          "text": "تستكمل المقابلة ببيان مستقلّ لكلّ محطّة، يحدّد تاريخ الضخّ بعد التأهيل والمناطق التي وصلتها المياه. ويحفظ تحديد العيّنة تاريخها عند الاستناد إلى تقييم الأهالي.",
+          "grade": "unresolved",
+          "refs": [
+            "sana-mayadin-baqras-two-water-stations-completion-dec2026"
+          ]
+        }
+      ],
+      "axis": "institutions",
+      "period": "recent",
+      "topic": "خدمات المياه وتأهيل المحطّات",
+      "focus": "مرحلة العمل ومجال الخدمة عند نشر الشاهد",
+      "batch": 19,
+      "edition": 42,
+      "places": [
+        "mayadin",
+        "baqras-lower-water-station-place"
+      ],
+      "question": "mayadin-baqras-two-water-stations-completion-dec2026-next"
+    },
+    {
+      "id": "deir-cardiac-care-commissioning-and-fattayeh-contract-2026",
+      "title": "قسم القثطرة ومشروع مستشفى القلب في دير الزور خلال ٢٠٢٦",
+      "summary": "مقارنة إعلان افتتاح القسم بأوّل استخدام موثّق له، ثمّ تأريخ عقد المستشفى التخصّصيّ.",
+      "scope": "أخبار ١٠ آب و٢٠ أيلول و٢٠ كانون الأوّل عن خدمة القلب في المشفى الوطنيّ ومشروع مستشفى أحمد فتيّح.",
+      "related": [
+        "deir-national-hospital-prosthetics-centre-preparation-opening-2026",
+        "deir-oncology-hospital-foundation-and-construction-2026"
+      ],
+      "sections": [
+        {
+          "id": "inauguration",
+          "title": "القسم في خبر تدشين آب",
+          "text": "يسمّي خبر ١٠ آب قسم القثطرة القلبيّة ضمن المرافق التي دُشّنت في مشفى دير الزور الوطنيّ. ويظهر القسم في اليوم ذاته مع مركز تصنيع الأطراف وتوسعة الإسعاف.",
+          "grade": "original",
+          "refs": [
+            "sana-deir-prosthetics-centre-opening-aug10-2026"
+          ]
+        },
+        {
+          "id": "clinical",
+          "title": "بدء الاستخدام الموثّق في أيلول",
+          "text": "يعرض خبر ٢٠ أيلول أول إجراء فعليّ في القسم ويَعدّه مدير الصحّة بداية العمل السريريّ. وبذلك يظهر تاريخ استعمال موثّق بعد خبر التدشين في آب.",
+          "grade": "original",
+          "refs": [
+            "sana-deir-bridges-recovery-first-cardiac-use-sept2026",
+            "sana-deir-prosthetics-centre-opening-aug10-2026"
+          ]
+        },
+        {
+          "id": "contract",
+          "title": "عقد مستشفى القلب في كانون الأوّل",
+          "text": "يؤرّخ خبر ٢٠ كانون الأوّل توقيع عقد لتأهيل مستشفى أحمد فتيّح لأمراض القلب وجراحتها. ويقدّر الوزير مدّة التنفيذ بأربعة وعشرين شهرًا في الإعلان عن المشروع.",
+          "grade": "original",
+          "refs": [
+            "sana-deir-cardiac-hospital-rehabilitation-agreement-dec2026"
+          ]
+        }
+      ],
+      "axis": "institutions",
+      "period": "recent",
+      "topic": "الطبابة وخدمة القلب",
+      "focus": "الفصل بين التدشين والمباشرة وعقد مشروع مستقلّ",
+      "batch": 19,
+      "edition": 42,
+      "places": [
+        "deir",
+        "deir-national-hospital-current-service-place"
+      ],
+      "question": "deir-cardiac-care-commissioning-and-fattayeh-contract-2026-next"
+    },
+    {
+      "id": "deir-mayadin-bridges-care-campaign-scope-sept2026",
+      "title": "المشافي المشمولة بحملة جسور ونتيجة يوم الميادين",
+      "summary": "الفصل بين هدف الحملة في خمسة مشافٍ وحصيلة خبر موقع واحد منها.",
+      "scope": "إعلان ١٩ أيلول ٢٠٢٦ وخبر نشاط الميادين في ٢٢ أيلول.",
+      "related": [
+        "mayadin-hospital-surgery-first-operation-july2025",
+        "deir-cardiac-care-commissioning-and-fattayeh-contract-2026"
+      ],
+      "sections": [
+        {
+          "id": "target",
+          "title": "الهدف العام والمواقع المعنيّة",
+          "text": "يذكر إعلان ١٩ أيلول هدفًا يبلغ نحو ٨٠٠ مريض، ويسمّي مشافي الوطنيّ والهويدي والبوكمال والميادين وهجين. ويورد تدريب الكوادر إلى جانب الخدمات الصحّيّة في وصف النشاط.",
+          "grade": "original",
+          "refs": [
+            "sana-deir-bridges-recovery-announcement-sept2026"
+          ]
+        },
+        {
+          "id": "mayadin",
+          "title": "حصيلة اليوم في مشفى الميادين",
+          "text": "ذكر خبر ٢٢ أيلول استقبال أكثر من ثلاثمئة مريض في مشفى الميادين. وقدّر مدير المشفى الاستشارات بنحو ثلاثمئة وذكر أربع عمليات كبرى في ذلك اليوم.",
+          "grade": "single",
+          "refs": [
+            "sana-mayadin-bridges-recovery-activity-sept2026"
+          ]
+        },
+        {
+          "id": "register",
+          "title": "قيد الحصيلة الإجماليّة عند الختام",
+          "text": "يوضح التقرير النهائيّ عدد المستفيدين في كلّ موقع ونوع ما تلقّوه. ويتيح فصل الاستشارات عن الأشخاص مقارنة النتيجة بهدف الإعلان على أساس موحّد.",
+          "grade": "unresolved",
+          "refs": [
+            "sana-deir-bridges-recovery-announcement-sept2026",
+            "sana-mayadin-bridges-recovery-activity-sept2026"
+          ]
+        }
+      ],
+      "axis": "institutions",
+      "period": "recent",
+      "topic": "الطبابة والأنشطة محدّدة المدّة",
+      "focus": "تعريف نطاق الحملة ووحدة العدّ وتاريخ الحصيلة",
+      "batch": 19,
+      "edition": 42,
+      "places": [
+        "deir",
+        "mayadin",
+        "hajin",
+        "abu-kamal",
+        "deir-national-hospital-current-service-place",
+        "mayadin-national-hospital-service-place",
+        "deir-huwaidi-hospital-opening-place"
+      ],
+      "question": "deir-mayadin-bridges-care-campaign-scope-sept2026-next"
     }
   ],
   "releases": [
@@ -71494,6 +73663,11 @@
       "edition": 41,
       "count": 25,
       "notes": "خمس وعشرون دراسة تُتمّ دفعة «اللفظ الديري في الشهادات». تقابل ألفاظًا من المدينة والبوكمال في الضمائر والإشارة والملكيّة، وتقرأ عيّنة الدير في مدوّنة «نَبْرة» وشواهد النفي والشرط، وتُثبت صيغًا للأمثال وألفاظًا من الرعي والحيّ والبيت مع سياق كلّ شاهد."
+    },
+    {
+      "edition": 42,
+      "count": 25,
+      "notes": "خمس وعشرون دراسة تفتح دفعة «الطبابة والمياه والكهرباء». توثّق عودة أقسام في مشافي دير الزور والميادين والبوكمال، وتأهيل مرافق المياه في الفرات والهري وهجين وسفيرة، وتتابع إدخال المحوّلات وأعمال استعادة الكهرباء. وتضع في الفهارس تواريخ الافتتاح والمباشرة ونطاق الخدمة في كلّ مرحلة."
     }
   ]
 }

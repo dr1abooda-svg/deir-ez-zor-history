@@ -3166,5 +3166,89 @@
       "finding": "يعرّف الخلف لفظًا لردّ الغنم إلى مرعاها."
     },
     "synthesis": "يتطلّب فهرس الرعي حفظ نوع الحيوان والعمل الذي تعيّنه العبارة."
+  },
+  {
+    "id": "deir-cardiac-unit-opening-and-first-use-2026",
+    "title": "تدشين قسم القلب وبدء عمله السريريّ",
+    "question": "أيّ مرحلة يؤرّخها كلّ خبر؟",
+    "left": {
+      "source": "sana-deir-prosthetics-centre-opening-aug10-2026",
+      "finding": "يسمّي خبر آب قسم القثطرة ضمن المرافق المدشّنة في المشفى الوطنيّ."
+    },
+    "right": {
+      "source": "sana-deir-bridges-recovery-first-cardiac-use-sept2026",
+      "finding": "يعزو خبر أيلول إلى مدير الصحّة تأريخ أوّل استخدام عند بدء العمل السريريّ."
+    },
+    "synthesis": "تُحفظ في سجلّ القسم مرحلتان مؤرّختان بإعلان كلّ منهما."
+  },
+  {
+    "id": "deir-furat-water-rehab-versus-restarted-capacity",
+    "title": "تأهيل محطّة الفرات ثمّ استعادة قدرتها",
+    "question": "ما نسبة الأرقام إلى مجال كلّ خبر؟",
+    "left": {
+      "source": "sana-furat-water-station-phase-two-january2026",
+      "finding": "يذكر التأهيل الجاري في كانون الثاني وتقدير المجال السكّاني."
+    },
+    "right": {
+      "source": "sana-deir-furat-water-station-rehabilitation-and-full-restart-2026",
+      "finding": "يعلن استعادة كامل الطاقة في حزيران بعد تشغيل جزئيّ."
+    },
+    "synthesis": "يُطلب سجلّ تغذية مؤرّخ لمقابلة المجال السكّاني بين المرحلتين."
+  },
+  {
+    "id": "hajin-december-third-neighbourhood-variant",
+    "title": "رسم الحيّ الثالث في خبرَي هجين",
+    "question": "كيف تسجّل كلّ تغطية اسم الحيّ؟",
+    "left": {
+      "source": "alsouriya-hajin-water-three-neighbourhoods-dec10-2026",
+      "finding": "تكتب القناة السوريّة طويجان في القائمة."
+    },
+    "right": {
+      "source": "sana-hajin-three-water-neighbourhoods-phase-one-dec2026",
+      "finding": "يظهر في سانا رسم حويجان إلى جانب الاسمين المشار إليهما في الخبر الأوّل."
+    },
+    "synthesis": "يحفظ الفهرس الرسمين، ويُطلب مخطّط من هجين لتعيين اسم الحيّ."
+  },
+  {
+    "id": "al-suwar-water-report-and-site-survey-2026",
+    "title": "تقدير خدمة الصور وجولة مراجعة احتياجاتها",
+    "question": "كيف اختلف موضوع الخبرين؟",
+    "left": {
+      "source": "sana-al-suwar-water-station-decline-and-rehabilitation-survey-2026",
+      "finding": "يقدّم التقرير تقديرًا سابقًا وآخر جاريًا للسكان المخدومين."
+    },
+    "right": {
+      "source": "furat-unicef-al-suwar-station-inspection-nov03-2026",
+      "finding": "يذكر التقرير التالي جولة ميدانيّة للوقوف على احتياجات المحطّة."
+    },
+    "synthesis": "تُربط شهادة المستفيدين بخطوات الكشف والتأهيل على التوالي."
+  },
+  {
+    "id": "mayadin-baqras-start-and-completion-2026",
+    "title": "بدء تأهيل محطّتَي الميادين وبقرص وختامه",
+    "question": "في أيّ مرحلة وجد كلّ خبر؟",
+    "left": {
+      "source": "sana-eastern-water-projects-boukamal-main-station-nov2026",
+      "finding": "يسمّي المحطّتين عند إعلان بدء الأعمال في تشرين الثاني."
+    },
+    "right": {
+      "source": "sana-mayadin-baqras-two-water-stations-completion-dec2026",
+      "finding": "يعلن إنجاز أعمال التأهيل في كانون الأوّل."
+    },
+    "synthesis": "يتطلّب تأريخ بدء الضخّ لكلّ محطّة سجلًّا خاصًّا بمباشرة العمل فيها."
+  },
+  {
+    "id": "deir-bridges-campaign-target-and-mayadin-results",
+    "title": "هدف حملة جسور وحصيلة الميادين",
+    "question": "أين يقع عدد الميادين من الرقم المعلن للحملة؟",
+    "left": {
+      "source": "sana-deir-bridges-recovery-announcement-sept2026",
+      "finding": "يذكر الإعلان نحو ٨٠٠ مريض مستهدف في المشافي المذكورة."
+    },
+    "right": {
+      "source": "sana-mayadin-bridges-recovery-activity-sept2026",
+      "finding": "يذكر خبر الميادين أكثر من ٣٠٠ مريض استُقبلوا في تقرير من الموقع."
+    },
+    "synthesis": "تتطلّب المقابلة الختاميّة عدد المستفيدين بحسب المشفى والفترة ونوع الخدمة."
   }
 ]

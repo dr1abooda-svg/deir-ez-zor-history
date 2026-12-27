@@ -665,7 +665,23 @@
       "deir-abu-kamal-first-person-independent-pronouns-2024",
       "deir-nabra-corpus-dialect-counts-and-annotation-2023",
       "deir-abu-kamal-proximal-feminine-demonstratives-comparison-2024",
-      "deir-abu-kamal-distal-locative-adverbs-comparison-2024"
+      "deir-abu-kamal-distal-locative-adverbs-comparison-2024",
+      "deir-national-hospital-mri-installation-and-opening-oct2026",
+      "deir-taym-substation-transformer-transfer-and-commissioning-2026",
+      "safira-upper-lower-water-stations-restart-sept2026",
+      "deir-national-hospital-prosthetics-centre-preparation-opening-2026",
+      "deir-water-station-restart-flood-june04-to-june06-2026",
+      "deir-huwaidi-neonatal-unit-opening-aug2026",
+      "deir-oncology-hospital-foundation-and-construction-2026",
+      "ghariba-electricity-network-restoration-oct2026",
+      "deir-harweil-transformer-work-for-ardi-and-kanamat-dec2026",
+      "deir-december-electricity-maintenance-notice-and-return-2026",
+      "deir-electricity-sequential-restoration-and-oct4-interruption-2026",
+      "deir-furat-water-station-rehabilitation-and-full-restart-2026",
+      "deir-drinking-water-pipe-extension-first-phase-oct2026",
+      "al-suwar-water-station-decline-and-rehabilitation-survey-2026",
+      "deir-cardiac-care-commissioning-and-fattayeh-contract-2026",
+      "deir-mayadin-bridges-care-campaign-scope-sept2026"
     ],
     "questions": [
       "identify-crossings",
@@ -1065,7 +1081,23 @@
       "deir-abu-kamal-first-person-independent-pronouns-2024-next",
       "deir-nabra-corpus-dialect-counts-and-annotation-2023-next",
       "deir-abu-kamal-proximal-feminine-demonstratives-comparison-2024-next",
-      "deir-abu-kamal-distal-locative-adverbs-comparison-2024-next"
+      "deir-abu-kamal-distal-locative-adverbs-comparison-2024-next",
+      "deir-national-hospital-mri-installation-and-opening-oct2026-next",
+      "deir-taym-substation-transformer-transfer-and-commissioning-2026-next",
+      "safira-upper-lower-water-stations-restart-sept2026-next",
+      "deir-national-hospital-prosthetics-centre-preparation-opening-2026-next",
+      "deir-water-station-restart-flood-june04-to-june06-2026-next",
+      "deir-huwaidi-neonatal-unit-opening-aug2026-next",
+      "deir-oncology-hospital-foundation-and-construction-2026-next",
+      "ghariba-electricity-network-restoration-oct2026-next",
+      "deir-harweil-transformer-work-for-ardi-and-kanamat-dec2026-next",
+      "deir-december-electricity-maintenance-notice-and-return-2026-next",
+      "deir-electricity-sequential-restoration-and-oct4-interruption-2026-next",
+      "deir-furat-water-station-rehabilitation-and-full-restart-2026-next",
+      "deir-drinking-water-pipe-extension-first-phase-oct2026-next",
+      "al-suwar-water-station-decline-and-rehabilitation-survey-2026-next",
+      "deir-cardiac-care-commissioning-and-fattayeh-contract-2026-next",
+      "deir-mayadin-bridges-care-campaign-scope-sept2026-next"
     ],
     "area": "city",
     "lat": 35.33117867,
@@ -1616,7 +1648,8 @@
       "lower-euphrates-map-irrigated-terrace-and-canal-certainty",
       "nahr-said-right-bank-traces-and-mari-canal-identification",
       "terqa-icehouse-foundation-and-tablet-provenance-ao20161",
-      "terqa-distribution-list-gimil-ninkarrak-seal-link"
+      "terqa-distribution-list-gimil-ninkarrak-seal-link",
+      "ashara-quriya-electricity-restoration-and-service-improvement-dec2026"
     ],
     "questions": [
       "ashara-village-school-opening-records",
@@ -1634,7 +1667,8 @@
       "lower-euphrates-map-irrigated-terrace-and-canal-certainty-next",
       "nahr-said-right-bank-traces-and-mari-canal-identification-next",
       "terqa-icehouse-foundation-and-tablet-provenance-ao20161-next",
-      "terqa-distribution-list-gimil-ninkarrak-seal-link-next"
+      "terqa-distribution-list-gimil-ninkarrak-seal-link-next",
+      "ashara-quriya-electricity-restoration-and-service-improvement-dec2026-next"
     ]
   },
   {
@@ -1737,7 +1771,13 @@
       "deir-abu-kamal-perfect-stem-vowel-patterns",
       "deir-abu-kamal-first-person-independent-pronouns-2024",
       "deir-abu-kamal-proximal-feminine-demonstratives-comparison-2024",
-      "deir-abu-kamal-distal-locative-adverbs-comparison-2024"
+      "deir-abu-kamal-distal-locative-adverbs-comparison-2024",
+      "deir-water-station-restart-flood-june04-to-june06-2026",
+      "mayadin-hospital-dialysis-service-june2025",
+      "abu-kamal-maternity-opening-and-national-hospital-works-2026",
+      "deir-electricity-sequential-restoration-and-oct4-interruption-2026",
+      "al-hari-water-station-rehabilitation-progress-aug2026",
+      "deir-mayadin-bridges-care-campaign-scope-sept2026"
     ],
     "questions": [
       "deir-electricity-original-register",
@@ -1785,7 +1825,13 @@
       "deir-abu-kamal-perfect-stem-vowel-patterns-next",
       "deir-abu-kamal-first-person-independent-pronouns-2024-next",
       "deir-abu-kamal-proximal-feminine-demonstratives-comparison-2024-next",
-      "deir-abu-kamal-distal-locative-adverbs-comparison-2024-next"
+      "deir-abu-kamal-distal-locative-adverbs-comparison-2024-next",
+      "deir-water-station-restart-flood-june04-to-june06-2026-next",
+      "mayadin-hospital-dialysis-service-june2025-next",
+      "abu-kamal-maternity-opening-and-national-hospital-works-2026-next",
+      "deir-electricity-sequential-restoration-and-oct4-interruption-2026-next",
+      "al-hari-water-station-rehabilitation-progress-aug2026-next",
+      "deir-mayadin-bridges-care-campaign-scope-sept2026-next"
     ]
   },
   {
@@ -2187,10 +2233,12 @@
       "deir-ardi-return-services-two-reports-2025",
       "deir-ardi-water-and-sewer-stages-2026",
       "deir-ocha-2017-central-neighbourhood-codes",
-      "deir-hassan-taha-street-urban-link"
+      "deir-hassan-taha-street-urban-link",
+      "deir-harweil-transformer-work-for-ardi-and-kanamat-dec2026"
     ],
     "questions": [
-      "deir-ardi-water-and-sewer-reception"
+      "deir-ardi-water-and-sewer-reception",
+      "deir-harweil-transformer-work-for-ardi-and-kanamat-dec2026-next"
     ],
     "area": "city",
     "lat": null,
@@ -2535,7 +2583,15 @@
       "april-seven-farm-drainage-and-groundwater-irrigation-trial-1977-1999",
       "deir-truffle-stalls-and-price-grading-spring-2024",
       "deir-wheat-silo-capacity-and-receiving-centres-april-2026",
-      "abu-kamal-wheat-direct-shipping-and-permanent-centres-2022"
+      "abu-kamal-wheat-direct-shipping-and-permanent-centres-2022",
+      "mayadin-hospital-radiology-and-ct-restart-july2026",
+      "mayadin-hospital-dialysis-service-june2025",
+      "mayadin-hospital-surgery-first-operation-july2025",
+      "mayadin-blood-bank-reopening-and-coverage-2026",
+      "deir-electricity-sequential-restoration-and-oct4-interruption-2026",
+      "deir-drinking-water-pipe-extension-first-phase-oct2026",
+      "mayadin-baqras-two-water-stations-completion-dec2026",
+      "deir-mayadin-bridges-care-campaign-scope-sept2026"
     ],
     "questions": [
       "deir-electricity-original-register",
@@ -2571,7 +2627,15 @@
       "april-seven-farm-drainage-and-groundwater-irrigation-trial-1977-1999-next",
       "deir-truffle-stalls-and-price-grading-spring-2024-next",
       "deir-wheat-silo-capacity-and-receiving-centres-april-2026-next",
-      "abu-kamal-wheat-direct-shipping-and-permanent-centres-2022-next"
+      "abu-kamal-wheat-direct-shipping-and-permanent-centres-2022-next",
+      "mayadin-hospital-radiology-and-ct-restart-july2026-next",
+      "mayadin-hospital-dialysis-service-june2025-next",
+      "mayadin-hospital-surgery-first-operation-july2025-next",
+      "mayadin-blood-bank-reopening-and-coverage-2026-next",
+      "deir-electricity-sequential-restoration-and-oct4-interruption-2026-next",
+      "deir-drinking-water-pipe-extension-first-phase-oct2026-next",
+      "mayadin-baqras-two-water-stations-completion-dec2026-next",
+      "deir-mayadin-bridges-care-campaign-scope-sept2026-next"
     ],
     "area": "near",
     "lat": 35.0191,
@@ -2693,11 +2757,17 @@
       "deir-hajin-hol-movements-2018-2019",
       "deir-ddd-household-intent-march2026",
       "deir-reach-shelter-documents-six-subdistricts-2018",
-      "deir-abu-kamal-four-nahiyas-1994-2004"
+      "deir-abu-kamal-four-nahiyas-1994-2004",
+      "hajin-three-water-neighbourhoods-phase-one-dec2026",
+      "deir-drinking-water-pipe-extension-first-phase-oct2026",
+      "deir-mayadin-bridges-care-campaign-scope-sept2026"
     ],
     "questions": [
       "deir-2004-household-subdistrict-census-tables",
-      "deir-2026-ddd-followup-intents"
+      "deir-2026-ddd-followup-intents",
+      "hajin-three-water-neighbourhoods-phase-one-dec2026-next",
+      "deir-drinking-water-pipe-extension-first-phase-oct2026-next",
+      "deir-mayadin-bridges-care-campaign-scope-sept2026-next"
     ],
     "area": "near",
     "lat": 34.68941,
@@ -3093,9 +3163,12 @@
     "articles": [
       "deir-clay-tannur-craft",
       "deir-muna-granij-tayba-household-stories-2024",
-      "gharanij-ramadan-sweets-2022-compared-prices"
+      "gharanij-ramadan-sweets-2022-compared-prices",
+      "deir-electricity-sequential-restoration-and-oct4-interruption-2026"
     ],
-    "questions": []
+    "questions": [
+      "deir-electricity-sequential-restoration-and-oct4-interruption-2026-next"
+    ]
   },
   {
     "id": "meskene",
@@ -3257,7 +3330,8 @@
       "deir-irrigated-land-flood-damage-register-and-committee-2026",
       "deir-seven-rehabilitated-pumps-and-targets-for-water-user-groups",
       "tabni-wednesday-livestock-market-opening-december-2026",
-      "tabni-yellow-maize-drying-capacity-before-market-2023"
+      "tabni-yellow-maize-drying-capacity-before-market-2023",
+      "deir-drinking-water-pipe-extension-first-phase-oct2026"
     ],
     "questions": [
       "deir-western-road-khan-inventory",
@@ -3266,7 +3340,8 @@
       "deir-irrigated-land-flood-damage-register-and-committee-2026-next",
       "deir-seven-rehabilitated-pumps-and-targets-for-water-user-groups-next",
       "tabni-wednesday-livestock-market-opening-december-2026-next",
-      "tabni-yellow-maize-drying-capacity-before-market-2023-next"
+      "tabni-yellow-maize-drying-capacity-before-market-2023-next",
+      "deir-drinking-water-pipe-extension-first-phase-oct2026-next"
     ]
   },
   {
@@ -3495,10 +3570,12 @@
     ],
     "articles": [
       "deir-mahkan-ashara-emergency-care-2025",
-      "ashara-and-its-villages-primary-schools-1321"
+      "ashara-and-its-villages-primary-schools-1321",
+      "ashara-quriya-electricity-restoration-and-service-improvement-dec2026"
     ],
     "questions": [
-      "ashara-village-school-opening-records"
+      "ashara-village-school-opening-records",
+      "ashara-quriya-electricity-restoration-and-service-improvement-dec2026-next"
     ]
   },
   {
@@ -3642,7 +3719,8 @@
       "khabur-banat-secondary-channel-lower-town-tell-sheikh-hamad",
       "subha-khabur-channel-service-estimates-2019-2025",
       "khabur-souar-gauge-and-euphrates-confluence-average-1943-1961",
-      "lower-khabur-suwar-and-fiden-canal-extension-hypothesis"
+      "lower-khabur-suwar-and-fiden-canal-extension-hypothesis",
+      "al-suwar-water-station-decline-and-rehabilitation-survey-2026"
     ],
     "questions": [
       "deir-suwar-class-roster-and-rehabilitation",
@@ -3654,7 +3732,8 @@
       "khabur-banat-secondary-channel-lower-town-tell-sheikh-hamad-next",
       "subha-khabur-channel-service-estimates-2019-2025-next",
       "khabur-souar-gauge-and-euphrates-confluence-average-1943-1961-next",
-      "lower-khabur-suwar-and-fiden-canal-extension-hypothesis-next"
+      "lower-khabur-suwar-and-fiden-canal-extension-hypothesis-next",
+      "al-suwar-water-station-decline-and-rehabilitation-survey-2026-next"
     ]
   },
   {
@@ -4006,10 +4085,12 @@
       "enab-print-clay-ovens-655-2024"
     ],
     "articles": [
-      "deir-clay-tannur-sales-abu-hardub-hari-2024"
+      "deir-clay-tannur-sales-abu-hardub-hari-2024",
+      "al-hari-water-station-rehabilitation-progress-aug2026"
     ],
     "questions": [
-      "hari-shatti-tannur-family-orders"
+      "hari-shatti-tannur-family-orders",
+      "al-hari-water-station-rehabilitation-progress-aug2026-next"
     ]
   },
   {
@@ -4812,10 +4893,12 @@
       "jica-deir-districts-subdistricts-1994-2004-population"
     ],
     "articles": [
-      "deir-reach-shelter-documents-six-subdistricts-2018"
+      "deir-reach-shelter-documents-six-subdistricts-2018",
+      "mayadin-blood-bank-reopening-and-coverage-2026"
     ],
     "questions": [
-      "deir-2018-shelter-counting-unit"
+      "deir-2018-shelter-counting-unit",
+      "mayadin-blood-bank-reopening-and-coverage-2026-next"
     ]
   },
   {
@@ -5016,10 +5099,12 @@
       "ocha-deir-city-reference-atlas-2017"
     ],
     "articles": [
-      "deir-ocha-2017-husainia-city-village"
+      "deir-ocha-2017-husainia-city-village",
+      "deir-drinking-water-pipe-extension-first-phase-oct2026"
     ],
     "questions": [
-      "deir-ocha-husainia-municipal-lines"
+      "deir-ocha-husainia-municipal-lines",
+      "deir-drinking-water-pipe-extension-first-phase-oct2026-next"
     ]
   },
   {
@@ -5066,11 +5151,13 @@
     "articles": [
       "deir-ocha-2017-husainia-city-village",
       "deir-hatla-abdullah-garabed-kunz-may1985",
-      "deir-hatla-srpouhi-papazian-family-photo-hypothesis"
+      "deir-hatla-srpouhi-papazian-family-photo-hypothesis",
+      "deir-drinking-water-pipe-extension-first-phase-oct2026"
     ],
     "questions": [
       "deir-hatla-garabed-abdullah-recorded-names",
-      "deir-hatla-srpouhi-papazian-relative-of-fabrikatorian"
+      "deir-hatla-srpouhi-papazian-relative-of-fabrikatorian",
+      "deir-drinking-water-pipe-extension-first-phase-oct2026-next"
     ]
   },
   {
@@ -5198,11 +5285,13 @@
     ],
     "articles": [
       "deir-ocha-eastern-neighbourhood-terminology",
-      "deir-sectors-three-five-irrigation-restart-and-area-definitions-2020"
+      "deir-sectors-three-five-irrigation-restart-and-area-definitions-2020",
+      "deir-drinking-water-pipe-extension-first-phase-oct2026"
     ],
     "questions": [
       "deir-eastern-atlas-settlement-designation",
-      "deir-sectors-three-five-irrigation-restart-and-area-definitions-2020-next"
+      "deir-sectors-three-five-irrigation-restart-and-area-definitions-2020-next",
+      "deir-drinking-water-pipe-extension-first-phase-oct2026-next"
     ]
   },
   {
@@ -7852,11 +7941,13 @@
     ],
     "articles": [
       "quriya-mahkan-sewer-rehabilitation-and-shared-scope-may2026",
-      "east-deir-nine-town-roads-contract-works-stages-oct2026"
+      "east-deir-nine-town-roads-contract-works-stages-oct2026",
+      "ashara-quriya-electricity-restoration-and-service-improvement-dec2026"
     ],
     "questions": [
       "quriya-mahkan-sewer-rehabilitation-and-shared-scope-may2026-next",
-      "east-deir-nine-town-roads-contract-works-stages-oct2026-next"
+      "east-deir-nine-town-roads-contract-works-stages-oct2026-next",
+      "ashara-quriya-electricity-restoration-and-service-improvement-dec2026-next"
     ]
   },
   {
@@ -7882,6 +7973,314 @@
     ],
     "questions": [
       "deir-abu-kamal-and-mid-euphrates-four-linguistic-survey-points-next"
+    ]
+  },
+  {
+    "id": "deir-national-hospital-current-service-place",
+    "name": "المشفى الوطنيّ بدير الزور",
+    "aliases": [
+      "مستشفى دير الزور الوطني",
+      "المشفى الوطني"
+    ],
+    "kind": "مشفى",
+    "description": "تظهر أقسام المشفى الوطنيّ في أخبار العمل الصحّيّ في آب وأيلول وتشرين الأوّل ٢٠٢٦.",
+    "precision": "تعيين وصفيّ بحسب اسم المرفق أو الموضع في الخبر.",
+    "area": "city",
+    "lat": null,
+    "lon": null,
+    "reference": null,
+    "sources": [
+      "sana-deir-prosthetics-centre-opening-aug10-2026",
+      "sana-deir-bridges-recovery-first-cardiac-use-sept2026",
+      "sana-deir-national-hospital-mri-oct17-2026"
+    ],
+    "articles": [
+      "deir-national-hospital-mri-installation-and-opening-oct2026",
+      "deir-national-hospital-prosthetics-centre-preparation-opening-2026",
+      "deir-cardiac-care-commissioning-and-fattayeh-contract-2026",
+      "deir-mayadin-bridges-care-campaign-scope-sept2026"
+    ],
+    "questions": [
+      "deir-national-hospital-mri-installation-and-opening-oct2026-next",
+      "deir-national-hospital-prosthetics-centre-preparation-opening-2026-next",
+      "deir-cardiac-care-commissioning-and-fattayeh-contract-2026-next",
+      "deir-mayadin-bridges-care-campaign-scope-sept2026-next"
+    ]
+  },
+  {
+    "id": "mayadin-national-hospital-service-place",
+    "name": "المشفى الوطنيّ في الميادين",
+    "aliases": [
+      "مشفى الميادين الوطني",
+      "مشفى الميادين"
+    ],
+    "kind": "مشفى",
+    "description": "موضع من أخبار استئناف أقسام غسيل الكلى والعمليات والأشعّة ومتابعة عملها في الميادين.",
+    "precision": "تعيين وصفيّ بحسب اسم المرفق أو الموضع في الخبر.",
+    "area": "far",
+    "lat": null,
+    "lon": null,
+    "reference": null,
+    "sources": [
+      "sana-mayadin-hospital-dialysis-service-june2025",
+      "sana-mayadin-hospital-surgery-first-operation-july2025",
+      "sana-mayadin-hospital-radiology-service-july30-2026",
+      "sana-mayadin-bridges-recovery-activity-sept2026"
+    ],
+    "articles": [
+      "mayadin-hospital-radiology-and-ct-restart-july2026",
+      "mayadin-hospital-dialysis-service-june2025",
+      "mayadin-hospital-surgery-first-operation-july2025",
+      "deir-mayadin-bridges-care-campaign-scope-sept2026"
+    ],
+    "questions": [
+      "mayadin-hospital-radiology-and-ct-restart-july2026-next",
+      "mayadin-hospital-dialysis-service-june2025-next",
+      "mayadin-hospital-surgery-first-operation-july2025-next",
+      "deir-mayadin-bridges-care-campaign-scope-sept2026-next"
+    ]
+  },
+  {
+    "id": "deir-huwaidi-hospital-opening-place",
+    "name": "مشفى الأطفال والتوليد «الهويدي»",
+    "aliases": [
+      "مستشفى الهويدي"
+    ],
+    "kind": "مشفى",
+    "description": "يسمّي مصدر آب ٢٠٢٦ مشفى الهويدي ويعيّن ضمنه وحدة العناية بحديثي الولادة.",
+    "precision": "تعيين وصفيّ بحسب اسم المرفق أو الموضع في الخبر.",
+    "area": "city",
+    "lat": null,
+    "lon": null,
+    "reference": null,
+    "sources": [
+      "sana-deir-huwaidi-neonatal-unit-opening-aug2026",
+      "sana-deir-bridges-recovery-first-cardiac-use-sept2026"
+    ],
+    "articles": [
+      "deir-huwaidi-neonatal-unit-opening-aug2026",
+      "deir-mayadin-bridges-care-campaign-scope-sept2026"
+    ],
+    "questions": [
+      "deir-huwaidi-neonatal-unit-opening-aug2026-next",
+      "deir-mayadin-bridges-care-campaign-scope-sept2026-next"
+    ]
+  },
+  {
+    "id": "abu-kamal-maternity-hospital-2026-place",
+    "name": "مستشفى البوكمال للتوليد",
+    "aliases": [
+      "مشفى التوليد في البوكمال"
+    ],
+    "kind": "مشفى توليد",
+    "description": "يظهر في خبر افتتاح مرفق التوليد في ١٠ آب ٢٠٢٦، الذي يميّزه من مشروع تأهيل المستشفى الوطنيّ.",
+    "precision": "تعيين وصفيّ بحسب اسم المرفق أو الموضع في الخبر.",
+    "area": "far",
+    "lat": null,
+    "lon": null,
+    "reference": null,
+    "sources": [
+      "sana-abu-kamal-maternity-opening-and-national-hospital-works-2026"
+    ],
+    "articles": [
+      "abu-kamal-maternity-opening-and-national-hospital-works-2026"
+    ],
+    "questions": [
+      "abu-kamal-maternity-opening-and-national-hospital-works-2026-next"
+    ]
+  },
+  {
+    "id": "mayadin-blood-bank-service-place",
+    "name": "بنك الدم في الميادين",
+    "aliases": [
+      "مركز بنك الدم في الميادين"
+    ],
+    "kind": "مرفق صحّيّ",
+    "description": "تذكر أخبار تشرين الأوّل ٢٠٢٦ عودة العمل وتعيّن ستّ مناطق ترتبط بخدمات المرفق.",
+    "precision": "تعيين وصفيّ بحسب اسم المرفق أو الموضع في الخبر.",
+    "area": "far",
+    "lat": null,
+    "lon": null,
+    "reference": null,
+    "sources": [
+      "ikhbariah-mayadin-blood-bank-service-scope-oct2026",
+      "sana-mayadin-blood-bank-reopening-and-coverage-2026"
+    ],
+    "articles": [
+      "mayadin-blood-bank-reopening-and-coverage-2026"
+    ],
+    "questions": [
+      "mayadin-blood-bank-reopening-and-coverage-2026-next"
+    ]
+  },
+  {
+    "id": "taym-electric-conversion-place",
+    "name": "محطّة تحويل التيم",
+    "aliases": [
+      "محطة التيم الكهربائيّة"
+    ],
+    "kind": "محطّة تحويل كهربائيّ",
+    "description": "يُسند إليها خبر نقل محوّلة جديدة في تمّوز وإدخالها الخدمة في آب ٢٠٢٦، ويذكرها تنويه أعمال كانون الأوّل.",
+    "precision": "تعيين وصفيّ بحسب اسم المرفق أو الموضع في الخبر.",
+    "area": "far",
+    "lat": null,
+    "lon": null,
+    "reference": null,
+    "sources": [
+      "sana-taym-transformer-transfer-july17-2026",
+      "sana-taym-transformer-entry-aug15-2026",
+      "furat-deir-planned-electricity-interruption-dec11-2026"
+    ],
+    "articles": [
+      "deir-taym-substation-transformer-transfer-and-commissioning-2026",
+      "deir-december-electricity-maintenance-notice-and-return-2026"
+    ],
+    "questions": [
+      "deir-taym-substation-transformer-transfer-and-commissioning-2026-next",
+      "deir-december-electricity-maintenance-notice-and-return-2026-next"
+    ]
+  },
+  {
+    "id": "safira-upper-water-station-place",
+    "name": "محطّة مياه سفيرة فوقاني",
+    "aliases": [
+      "سفيرة فوقاني"
+    ],
+    "kind": "محطّة مياه",
+    "description": "واحدة من محطّتَين سمّتهما الشركة عند إعادة التشغيل في أيلول ٢٠٢٦.",
+    "precision": "تعيين وصفيّ بحسب اسم المرفق أو الموضع في الخبر.",
+    "area": "far",
+    "lat": null,
+    "lon": null,
+    "reference": null,
+    "sources": [
+      "sana-safira-two-water-stations-reopened-sept30-2026"
+    ],
+    "articles": [
+      "safira-upper-lower-water-stations-restart-sept2026"
+    ],
+    "questions": [
+      "safira-upper-lower-water-stations-restart-sept2026-next"
+    ]
+  },
+  {
+    "id": "safira-lower-water-station-place",
+    "name": "محطّة مياه سفيرة تحتاني",
+    "aliases": [
+      "سفيرة تحتاني"
+    ],
+    "kind": "محطّة مياه",
+    "description": "واحدة من محطّتَين سمّتهما الشركة عند إعادة التشغيل في أيلول ٢٠٢٦.",
+    "precision": "تعيين وصفيّ بحسب اسم المرفق أو الموضع في الخبر.",
+    "area": "far",
+    "lat": null,
+    "lon": null,
+    "reference": null,
+    "sources": [
+      "sana-safira-two-water-stations-reopened-sept30-2026"
+    ],
+    "articles": [
+      "safira-upper-lower-water-stations-restart-sept2026"
+    ],
+    "questions": [
+      "safira-upper-lower-water-stations-restart-sept2026-next"
+    ]
+  },
+  {
+    "id": "furat-major-water-station-place",
+    "name": "محطّة الفرات العملاقة للمياه",
+    "aliases": [
+      "محطة الفرات للمياه",
+      "محطة الفرات العملاقة"
+    ],
+    "kind": "محطّة مياه",
+    "description": "يتناول خبر كانون الثاني تأهيلها، ويذكر خبر حزيران استعادة كامل طاقتها الإنتاجيّة.",
+    "precision": "تعيين وصفيّ بحسب اسم المرفق أو الموضع في الخبر.",
+    "area": "far",
+    "lat": null,
+    "lon": null,
+    "reference": null,
+    "sources": [
+      "sana-furat-water-station-phase-two-january2026",
+      "sana-deir-furat-water-station-rehabilitation-and-full-restart-2026"
+    ],
+    "articles": [
+      "deir-furat-water-station-rehabilitation-and-full-restart-2026"
+    ],
+    "questions": [
+      "deir-furat-water-station-rehabilitation-and-full-restart-2026-next"
+    ]
+  },
+  {
+    "id": "deir-harweil-transformer-ardi-place",
+    "name": "مركز تحويل جامع حرويل",
+    "aliases": [
+      "مركز تحويل حرويل"
+    ],
+    "kind": "مركز تحويل كهربائيّ",
+    "description": "يعيّن خبر كانون الأوّل مركزًا يُجهَّز لخدمة منطقتَي العَرضي والكنامات.",
+    "precision": "تعيين وصفيّ بحسب اسم المرفق أو الموضع في الخبر.",
+    "area": "city",
+    "lat": null,
+    "lon": null,
+    "reference": null,
+    "sources": [
+      "furat-deir-harweil-transformer-service-preparation-dec10-2026"
+    ],
+    "articles": [
+      "deir-harweil-transformer-work-for-ardi-and-kanamat-dec2026"
+    ],
+    "questions": [
+      "deir-harweil-transformer-work-for-ardi-and-kanamat-dec2026-next"
+    ]
+  },
+  {
+    "id": "baqras-lower-water-station-place",
+    "name": "محطّة مياه بقرص تحتاني «اللايذ»",
+    "aliases": [
+      "محطّة اللايذ",
+      "محطّة بقرص تحتاني"
+    ],
+    "kind": "محطّة مياه",
+    "description": "ترد بالاسم في إعلان تشرين الثاني عن بدء تأهيلها وتأهيل محطّة الميادين النموذجيّة.",
+    "precision": "تعيين وصفيّ بحسب اسم المرفق أو الموضع في الخبر.",
+    "area": "far",
+    "lat": null,
+    "lon": null,
+    "reference": null,
+    "sources": [
+      "sana-eastern-water-projects-boukamal-main-station-nov2026",
+      "sana-mayadin-baqras-two-water-stations-completion-dec2026"
+    ],
+    "articles": [
+      "mayadin-baqras-two-water-stations-completion-dec2026"
+    ],
+    "questions": [
+      "mayadin-baqras-two-water-stations-completion-dec2026-next"
+    ]
+  },
+  {
+    "id": "ghariba-electricity-project-reported-place",
+    "name": "قرية غريبة في خبر إعادة الكهرباء",
+    "aliases": [
+      "غريبة",
+      "قرية غريبة"
+    ],
+    "kind": "قرية في خبر خدمة",
+    "description": "تذكر صحيفة الفرات قرية غريبة في ريف دير الزور الشرقيّ عند إعلان عودة التغذية في ١٢ تشرين الأوّل ٢٠٢٦.",
+    "precision": "تعيين وصفيّ بحسب اسم المرفق أو الموضع في الخبر.",
+    "area": "far",
+    "lat": null,
+    "lon": null,
+    "reference": null,
+    "sources": [
+      "furat-ghariba-electricity-restoration-oct12-2026"
+    ],
+    "articles": [
+      "ghariba-electricity-network-restoration-oct2026"
+    ],
+    "questions": [
+      "ghariba-electricity-network-restoration-oct2026-next"
     ]
   }
 ]

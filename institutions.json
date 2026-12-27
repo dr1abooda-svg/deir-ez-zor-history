@@ -2361,5 +2361,89 @@
     "docs": [
       "furat-mayadin-local-bus-lines-launch-oct17-2026"
     ]
+  },
+  {
+    "id": "mayadin-national-hospital-institution",
+    "title": "المشفى الوطنيّ في الميادين",
+    "type": "مشفى عامّ",
+    "summary": "تُؤرّخ شواهد ٢٠٢٥ و٢٠٢٦ إعادة عمل غسيل الكلى والعمليات والأشعّة. وتذكر الشواهد تواريخ مختلفة لبدء هذه الخدمات.",
+    "places": [
+      "mayadin",
+      "mayadin-national-hospital-service-place"
+    ],
+    "articles": [
+      "mayadin-hospital-dialysis-service-june2025",
+      "mayadin-hospital-surgery-first-operation-july2025",
+      "mayadin-hospital-radiology-and-ct-restart-july2026"
+    ],
+    "people": [],
+    "events": [
+      "mayadin-dialysis-open-june15-2025",
+      "mayadin-surgery-restart-july21-2025"
+    ],
+    "docs": [
+      "sana-mayadin-hospital-dialysis-service-june2025",
+      "sana-mayadin-hospital-radiology-service-july30-2026"
+    ]
+  },
+  {
+    "id": "deir-huwaidi-maternity-hospital-institution",
+    "title": "مشفى الأطفال والتوليد «الهويدي»",
+    "type": "مشفى أطفال وتوليد",
+    "summary": "أُدرجت وحدة العناية بحديثي الولادة في خبر افتتاح مرافق داخل المشفى في آب ٢٠٢٦.",
+    "places": [
+      "deir",
+      "deir-huwaidi-hospital-opening-place"
+    ],
+    "articles": [
+      "deir-huwaidi-neonatal-unit-opening-aug2026",
+      "deir-mayadin-bridges-care-campaign-scope-sept2026"
+    ],
+    "people": [],
+    "events": [
+      "huwaidi-neonatal-opening-aug10-2026"
+    ],
+    "docs": [
+      "sana-deir-huwaidi-neonatal-unit-opening-aug2026"
+    ]
+  },
+  {
+    "id": "abu-kamal-maternity-hospital-institution",
+    "title": "مستشفى البوكمال للتوليد",
+    "type": "مشفى توليد",
+    "summary": "يسمّي الخبر مرافق افتتاح ١٠ آب ٢٠٢٦ إلى جانب مشروع تأهيل المستشفى الوطنيّ.",
+    "places": [
+      "abu-kamal",
+      "abu-kamal-maternity-hospital-2026-place"
+    ],
+    "articles": [
+      "abu-kamal-maternity-opening-and-national-hospital-works-2026"
+    ],
+    "people": [],
+    "events": [
+      "abu-kamal-maternity-opening-aug10-2026"
+    ],
+    "docs": [
+      "sana-abu-kamal-maternity-opening-and-national-hospital-works-2026"
+    ]
+  },
+  {
+    "id": "mayadin-blood-bank-institution",
+    "title": "بنك الدم في الميادين",
+    "type": "مرفق صحّيّ",
+    "summary": "توثّق أخبار تشرين الأوّل عودة المرفق وتقدير قدرته ومجال خدمته.",
+    "places": [
+      "mayadin",
+      "mayadin-blood-bank-service-place"
+    ],
+    "articles": [
+      "mayadin-blood-bank-reopening-and-coverage-2026"
+    ],
+    "people": [],
+    "events": [],
+    "docs": [
+      "ikhbariah-mayadin-blood-bank-service-scope-oct2026",
+      "sana-mayadin-blood-bank-reopening-and-coverage-2026"
+    ]
   }
 ]

@@ -1866,5 +1866,55 @@
     "example": "تقابلها «مالي» في المثال الذي ينفي الحيازة.",
     "path": "article-deir-mani-mali-negated-identity-and-possession.html#section-identity",
     "keywords": "ماني مالي نفي"
+  },
+  {
+    "id": "service-commissioning",
+    "term": "المباشرة بالتشغيل",
+    "display": "المباشرة بالتشغيل",
+    "definition": "اليوم الذي يثبت فيه خبر أو سجلّ بدء استخدام مرفق أو قسم.",
+    "example": "يؤرّخ مدير الصحّة بدء عمل القثطرة في أيلول بخبر أول إجراء.",
+    "path": "article-deir-cardiac-care-commissioning-and-fattayeh-contract-2026.html#section-clinical",
+    "keywords": "المباشرة التشغيل بدء خدمة",
+    "category": "الطبابة والمياه والكهرباء"
+  },
+  {
+    "id": "service-daily-throughput",
+    "term": "طاقة الإنتاج اليوميّة",
+    "display": "طاقة الإنتاج اليوميّة",
+    "definition": "كمية الإنتاج التي يوردها المصدر عن يوم واحد للمرفق.",
+    "example": "يعطي خبر حزيران طاقة محطّة الفرات بالمتر المكعّب يوميًّا.",
+    "path": "article-deir-furat-water-station-rehabilitation-and-full-restart-2026.html#section-restart",
+    "keywords": "طاقة إنتاج يومية كمية مكعب",
+    "category": "الطبابة والمياه والكهرباء"
+  },
+  {
+    "id": "service-coverage-scope",
+    "term": "نطاق الخدمة",
+    "display": "نطاق الخدمة",
+    "definition": "المواضع أو الفئات التي يحدّدها مصدر المرفق لاستقبال الخدمة.",
+    "example": "يسمّي مدير بنك الدم ستّ مناطق في تصريح أكتوبر.",
+    "path": "article-mayadin-blood-bank-reopening-and-coverage-2026.html#section-area",
+    "keywords": "نطاق خدمة تغطية",
+    "category": "الطبابة والمياه والكهرباء"
+  },
+  {
+    "id": "electric-transformer-apparent-capacity",
+    "term": "سعة التحويل",
+    "display": "سعة التحويل",
+    "definition": "قدرة جهاز التحويل الاسميّة، ويذكرها الشاهد بوحدة ميغافولت أمبير.",
+    "example": "يذكر تقرير التيم سعة المحطّة قبل المحوّلة وبعدها.",
+    "path": "article-deir-taym-substation-transformer-transfer-and-commissioning-2026.html#section-service",
+    "keywords": "محولة سعة apparent MVA",
+    "category": "الطبابة والمياه والكهرباء"
+  },
+  {
+    "id": "service-actual-use-count",
+    "term": "حصيلة التشغيل",
+    "display": "حصيلة التشغيل",
+    "definition": "إحصاء ما أنجزه المرفق خلال فترة أو في موقع يعيّنه المصدر.",
+    "example": "يبيّن خبر الميادين أعداد الاستقبال والعمليات في يوم معيّن.",
+    "path": "article-deir-mayadin-bridges-care-campaign-scope-sept2026.html#section-mayadin",
+    "keywords": "تشغيل حصيلة عدّ",
+    "category": "الطبابة والمياه والكهرباء"
   }
 ]

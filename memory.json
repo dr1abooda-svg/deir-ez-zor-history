@@ -1170,6 +1170,28 @@
       "article": "deir-proverb-khather-and-khater-yogurt-variant",
       "place": "deir",
       "period": "recent"
+    },
+    {
+      "id": "mayadin-blood-bank-reopen-visual-notice-2026",
+      "title": "بيان مصوّر عن إعادة افتتاح بنك الدم في الميادين",
+      "date": "٢٨ تشرين الأوّل ٢٠٢٦",
+      "source": "sana-mayadin-blood-bank-reopening-and-coverage-2026",
+      "kind": "بيان صحفيّ مصوّر",
+      "note": "يظهر الإعلان في صفحة سانا بوصفه شاهدًا مرئيًّا على خبر عودة عمل المرفق.",
+      "article": "mayadin-blood-bank-reopening-and-coverage-2026",
+      "place": "mayadin-blood-bank-service-place",
+      "period": "recent"
+    },
+    {
+      "id": "hajin-three-water-neighbourhoods-announcement-2026",
+      "title": "الشاهد المصوّر المرافق لإعلان مياه هجين",
+      "date": "١٢ كانون الأوّل ٢٠٢٦",
+      "source": "sana-hajin-three-water-neighbourhoods-phase-one-dec2026",
+      "kind": "صور مرافقة لخبر تشغيل",
+      "note": "تُراجع في صفحة الخبر مع متن تسمية الأحياء، ويحتاج تعيين مواقع اللقطات إلى وصف مستقلّ.",
+      "article": "hajin-three-water-neighbourhoods-phase-one-dec2026",
+      "place": "hajin",
+      "period": "recent"
     }
   ],
   "testimonies": [
