@@ -1967,5 +1967,118 @@
       },
       "profile": "satenik-haykian-rescue-deir"
     }
+  ],
+  "family-moutafian-deir-account": [
+    {
+      "id": "grandfather-from-urfa",
+      "section": "origins",
+      "text": "يروي الحفيد تهجير الجدّ هاكوب من قرية قرب أورفا إلى جهة الدير.",
+      "refs": [
+        "agmi-hakob-moutafian-deir-family-testimony"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "agmi-hakob-moutafian-deir-family-testimony",
+            "type": "oral",
+            "locator": "مطلع إفادة هاكوب هوفهانس"
+          }
+        ],
+        "gap": "تحتاج صيغة اسم قرية المنشأ إلى كشف محليّ أصليّ.",
+        "question": "deir-moutafian-grandfather-origin-record"
+      },
+      "profile": "hakob-moutafian-family-narrator"
+    },
+    {
+      "id": "naming-after-grandfather",
+      "section": "people",
+      "text": "يذكر الحفيد أنّه سمّي على اسم الجدّ، ويذكر تكرّر الاسم في الجيل التالي للأبناء.",
+      "refs": [
+        "svazlyan-armenology-moutafian-2016-transcript"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "svazlyan-armenology-moutafian-2016-transcript",
+            "type": "transcript",
+            "locator": "العدد ٢ (٤)، ص ٦٣ من الملف"
+          }
+        ],
+        "gap": "أسماء فروع الأسرة كاملةً والفصل بين المتشابهين يتطلّبان قيودًا مستقلّة.",
+        "question": "deir-moutafian-grandfather-origin-record"
+      },
+      "profile": "hakob-moutafian-family-narrator"
+    }
+  ],
+  "family-baghdishian-in-testimony294": [
+    {
+      "id": "name-and-sister-claim",
+      "section": "people",
+      "text": "تسمّي مريم أختها في رواية النزوح واللقاء في مأوى للأيتام.",
+      "refs": [
+        "agmi-mariam-baghdishian-testimony294"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "agmi-mariam-baghdishian-testimony294",
+            "type": "oral",
+            "locator": "الشهادة ٢٩٤، فقرة المأوى"
+          }
+        ],
+        "gap": "يُطلب قيد استقبال معاصر لتعيين اسم المأوى وصيغ الأسماء.",
+        "question": "deir-baghdishian-orphanage-identity"
+      },
+      "profile": "mariam-baghdishian-deportation-testimony"
+    }
+  ],
+  "family-nijris-in-bell-diary": [
+    {
+      "id": "wali-cited-by-bell",
+      "section": "people",
+      "text": "ورد الرسم اللاتيني في تفريغ يوميّة ٥ آذار مع وصف الزيارة.",
+      "refs": [
+        "bell-1909-next"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "bell-1909-next",
+            "type": "transcript",
+            "locator": "GB/2/11/3/5، سطر التسمية"
+          }
+        ],
+        "gap": "يحتاج الرسم العربيّ والموضع الذي وصفه إلى سجلّ معاصر.",
+        "question": "deir-wali-ibn-nijris-land-and-name-record"
+      },
+      "profile": "wali-effendi-ibn-nijris-deir"
+    }
+  ],
+  "family-arto-listed-occupation": [
+    {
+      "id": "pharmacist-name-from-published-extract",
+      "section": "people",
+      "text": "يظهر آرتو بصفته صيدليًّا في المقطع المعروض عن دير الزور.",
+      "refs": [
+        "agmi-eitan-belkind-civilian-encounters-1979"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "agmi-eitan-belkind-civilian-encounters-1979",
+            "type": "excerpt",
+            "locator": "طبعة ١٩٧٩، مختارات لقاءات الدير"
+          }
+        ],
+        "gap": "تُطلب صفحة الأصل وسجلّ المهنة لتعيين رسم الاسم كاملاً.",
+        "question": "deir-arto-pharmacy-wartime-register"
+      },
+      "profile": "arto-deir-pharmacist-in-belkind"
+    }
   ]
 }

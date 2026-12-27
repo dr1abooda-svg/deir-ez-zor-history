@@ -1304,5 +1304,110 @@
     },
     "synthesis": "يُقرأ رقم كلّ وثيقة مع فئتها المشمولة، سواء أكانت مقصدًا أو خدمة وصلت إلى مستفيدين.",
     "followup": "deir-2025-arrival-intention-and-settlement"
+  },
+  {
+    "id": "deir-baedeker-and-musil-population-coverage",
+    "title": "تقديرا بايديكر وموزيل لسكان المدينة",
+    "question": "كيف عرّف كلّ نصّ فئاته؟",
+    "left": {
+      "source": "baedeker-aleppo-baghdad-route53-deir-1906",
+      "finding": "يذكر ٧ إلى ٨ آلاف شخص إجمالًا وسبعمئة مسيحيّ."
+    },
+    "right": {
+      "source": "musil-middle-euphrates-deir-chapter1-1927",
+      "finding": "يسمّي عدّة فئات دينيّة في وصف زيارة سنة ١٩١٢."
+    },
+    "synthesis": "تختلف الفئات وتواريخ الرصد داخل وصفين رحليّين، وتحتاج المقابلة العددية إلى تعريف سكان المدينة في المصدرين.",
+    "followup": "deir-baedeker-musil-urban-count-origins"
+  },
+  {
+    "id": "deir-bell-nijris-diary-and-book",
+    "title": "والي أفندي بين اليوميّة والرحلة المطبوعة",
+    "question": "كيف تُسند الرواية إلى المحاور؟",
+    "left": {
+      "source": "bell-1909-next",
+      "finding": "يسمّي قيد ٥ آذار الرجل ويذكر رسالة التعريف."
+    },
+    "right": {
+      "source": "bell-amurath-deir-court-and-hosts-1911",
+      "finding": "ينقل الخبر في سياق حديث أصدقاء عرفهم المؤلف في الدير."
+    },
+    "synthesis": "تُستعاد تسمية المحاور من اليوميّة، وتبقى كتابة الاسم بحاجة إلى شاهد محليّ.",
+    "followup": "deir-wali-ibn-nijris-land-and-name-record"
+  },
+  {
+    "id": "deir-censuses-2004-analysis-unit-in-table-and-catalogue",
+    "title": "وحدة التحليل في فهرس تعداد ٢٠٠٤ وملحق جايكا",
+    "question": "كيف نصل من عدد الناحية إلى خصائص الأسر؟",
+    "left": {
+      "source": "ihsn-syria-2004-census-scope-catalogue",
+      "finding": "يعرّف الفرد والأسرة بوحدتي تحليل."
+    },
+    "right": {
+      "source": "jica-deir-districts-subdistricts-1994-2004-population",
+      "finding": "يضع أعداد الأشخاص في أسطر النواحي والمناطق."
+    },
+    "synthesis": "تحتاج مقارنة الأسر إلى جدول الأسر في المكان والفترة نفسيهما.",
+    "followup": "deir-2004-household-subdistrict-census-tables"
+  },
+  {
+    "id": "deir-areesha-may2025-unhcr-and-ocha-tally",
+    "title": "العريشة في نشرتين من أيّار ٢٠٢٥",
+    "question": "ما الذي تقوله النشرتان عن عودة الدفعتين؟",
+    "left": {
+      "source": "unhcr-areesha-two-movements-may2025",
+      "finding": "تسجل ١٠٠ أسرة و٥٢٦ فردًا في الحركتين الميسّرتين."
+    },
+    "right": {
+      "source": "ocha-areesha-deir-27may2025-report6",
+      "finding": "تعيد تأريخ الدفعتين وتذكر الحصيلة نفسها ومقصد دير الزور."
+    },
+    "synthesis": "يؤدي العدّ وظيفته في توثيق الدفعتين. وتحتاج المقاصد التفصيليّة إلى سجلّ وصول.",
+    "followup": "deir-2025-areesha-nahiya-follow-up"
+  },
+  {
+    "id": "deir-unhcr-may2026-internal-external-maps",
+    "title": "خريطتا عودة للمفوضية في ٢١ أيّار ٢٠٢٦",
+    "question": "من عُدّ في كلّ خريطة؟",
+    "left": {
+      "source": "unhcr-deir-internal-returns-21may2026",
+      "finding": "تعرّف الفئة بالعائدين من نزوح داخل سوريا."
+    },
+    "right": {
+      "source": "unhcr-deir-external-returns-21may2026",
+      "finding": "تعرّف الفئة بالعائدين من خارجها وتشير إلى من كانوا في العبور."
+    },
+    "synthesis": "يُقرأ كلّ تقدير بفئته وزمنه وتبقى استدامة الإقامة مسألة متابعة.",
+    "followup": "deir-2026-unhcr-two-returns-durable-residence"
+  },
+  {
+    "id": "deir-moutafian-museum-and-journal-variants",
+    "title": "طبعتان من شهادة أسرة موتافيان",
+    "question": "ماذا يضيف فحص النصين إلى قراءة القرابة؟",
+    "left": {
+      "source": "agmi-hakob-moutafian-deir-family-testimony",
+      "finding": "يروي الحفيد قدوم الجدّ وسبب تسمية الحفيد باسمِه."
+    },
+    "right": {
+      "source": "svazlyan-armenology-moutafian-2016-transcript",
+      "finding": "يرد التسلسل نفسه وتقدير أفراد الأسرة في نصّ الدورية."
+    },
+    "synthesis": "يشهد النصّ على رواية عائليّة مؤرّخة بالنشر، وتبقى صيغة القرية في سجلّ المنشأ موضع تحقيق.",
+    "followup": "deir-moutafian-grandfather-origin-record"
+  },
+  {
+    "id": "deir-shelter-informants-vs-households-report",
+    "title": "مقابلات المخبرين ومقابلات الأسرة في دراسة المأوى",
+    "question": "ما المقام الذي خرجت منه كلّ نتيجة؟",
+    "left": {
+      "source": "reach-deir-shelter-key-informants-aug2018",
+      "finding": "جمع مسح ٢٠١٨ مقابلات مخبرين ونقل وصفهم للتجمّعات."
+    },
+    "right": {
+      "source": "ddd-march2026-deir-return-household-sample",
+      "finding": "قابل مسح ٢٠٢٦ أسرًا في خمسة مواضع وعرّف عدد الأسر النازحة."
+    },
+    "synthesis": "يرتبط كلّ استنتاج بمعنى المقابلة وحجم العيّنة ونطاقها الجغرافيّ.",
+    "followup": "deir-2018-shelter-counting-unit"
   }
 ]

@@ -21,6 +21,7 @@ const comparisons = JSON.parse(readFileSync(resolve(root, "comparisons.json"), "
 const memory = JSON.parse(readFileSync(resolve(root, "memory.json"), "utf8"));
 const glossary = JSON.parse(readFileSync(resolve(root, "glossary.json"), "utf8"));
 const program = JSON.parse(readFileSync(resolve(root, "program.json"), "utf8"));
+const coverage500 = JSON.parse(readFileSync(resolve(root, "coverage-500.json"), "utf8"));
 const siteUrl = "https://dr1abooda-svg.github.io/deir-ez-zor-history/";
 const siteName = "أرشيف دير الزور";
 const draftLink = (path, anchor = "") => `<a class="draft-link" href="contribute.html?material=${encodeURIComponent(path + anchor)}">أعدّ مسوّدة تصحيح</a>`;
@@ -163,6 +164,15 @@ function validateContent() {
   assert.equal(byFamily.size,families.length);
   assert.equal(program.length, 30);
   assert.ok(program.every((batch, index) => batch.batch === index + 1 && batch.target === 50));
+  assert.equal(articles.filter(article => article.edition <= coverage500.edition).length, coverage500.studies);
+  assert.equal(coverage500.axes.reduce((total, item) => total + item.current, 0), coverage500.studies);
+  assert.equal(coverage500.periods.reduce((total, item) => total + item.current, 0), coverage500.studies);
+  assert.equal(coverage500.sources.types.reduce((total, item) => total + item.current, 0), coverage500.sources.total);
+  if (Number(data.version.split(".")[0]) === coverage500.edition) {
+    assert.equal(sources.length, coverage500.sources.total);
+    assert.equal(articles.flatMap(article => article.sections).length,
+      Object.values(coverage500.grades).reduce((total, item) => total + item.current, 0));
+  }
   assert.equal(new Set(glossary.map(entry => entry.id)).size, glossary.length);
   for(const [id,notes] of Object.entries(familyResearch)) {
     assert.ok(byFamily.has(id) && notes.length, id);
@@ -249,6 +259,7 @@ function validateContent() {
     if (source.original) assert.ok(sourcesById.has(source.original) && source.original !== source.id && source.relation, source.id);
   }
   for (const place of places) {
+    assert.ok(["city", "near", "far"].includes(place.area), place.id);
     if (place.lat == null) {
       assert.ok(place.lon == null && place.precision && !place.reference, place.id);
     } else {
@@ -915,6 +926,53 @@ page("glossary.html", "معجم أرشيف دير الزور", "ألفاظ ال�
         <p><a href="${html(e.path)}">موضع الشاهد</a> · <a href="#alphabetical">العودة إلى الفهرس</a></p></article>`).join("")}
   </section>`);
 
+const coverageTable = (caption, labels, rows) => `<div class="table-wrap" tabindex="0" role="region" aria-label="${html(caption)}">
+  <table><caption>${html(caption)}</caption><thead><tr>${labels.map(label => `<th scope="col">${html(label)}</th>`).join("")}</tr></thead>
+  <tbody>${rows.map(([label, ...values]) => `<tr><th scope="row">${label}</th>${values.map(value => `<td>${number(value)}</td>`).join("")}</tr>`).join("")}</tbody>
+  </table></div>`;
+const coverageColumns = ["وجه المقابلة", "في أول ٢٥٠ دراسة", "عند ٥٠٠ دراسة"];
+const coverageRows = (items, renderLabel) => items.map(item => [renderLabel(item), item.earlier, item.current]);
+const coverageAreas = {city: "داخل المدينة", near: "جوار دير الزور", far: "صلات أبعد"};
+page("coverage-500.html", "مراجعة تغطية أول ٥٠٠ دراسة", "مقارنة تغطية أرشيف دير الزور بحسب المحاور والفترات والأحياء وأنواع الشواهد عند الإصدار الخامس والعشرين.", `
+  ${heading("مراجعة تغطية أول ٥٠٠ دراسة", "تقابل المراجعة إصداري ٢٥٠ و٥٠٠ دراسة، وتبيّن موضوعات البحث ذات الأولويّة في الدفعات التالية.")}
+  <p><a href="program.html">برنامج الدراسات</a> · <a href="releases.html#edition-${coverage500.edition}">الإصدار الخامس والعشرون</a></p>
+  <section class="reading" id="coverage-axes"><h2>المحاور والفترات</h2>
+    <p>تُحسب الدراسة تحت محور رئيس واحد وفترة رئيسة واحدة. يمثّل العمود الأخير ثلث هدف المحور عند اكتمال برنامج ١٬٥٠٠ دراسة، ويُستخدم للمقارنة.</p>
+    ${coverageTable("الدراسات بحسب المحور الرئيس", [...coverageColumns, "ثلث هدف المحور"], coverage500.axes.map(item => [
+      `<a href="topics.html#${html(item.id)}">${html(item.title)}</a>`, item.earlier, item.current, item.benchmark
+    ]))}
+    ${coverageTable("الدراسات بحسب الفترة الرئيسة", coverageColumns, coverageRows(coverage500.periods, item => html(item.name)))}
+  </section>
+  <section class="reading" id="coverage-neighbourhoods"><h2>الأحياء والمواضع</h2>
+    <p>يضمّ الأطلس ${number(coverage500.indexes.places)} موضعًا، وترتبط ${number(coverage500.studies - coverage500.placeCoverage.withoutLink.length)} دراسة بموضع معيّن. يمكن أن ترتبط الدراسة الواحدة بأكثر من مكان، فتظهر في كل صفّ يخصّها. وعند تعذّر تعيين المكان يبقى الموضع قيد التحقيق.</p>
+    ${coverageTable("الروابط حسب نطاق الموضع", ["نطاق الموضع", "بطاقات المواضع", "دراسات مرتبطة بموضع في النطاق"], Object.entries(coverage500.placeCoverage.byArea).map(([area, entry]) => [
+      html(coverageAreas[area]), entry.places, entry.studies
+    ]))}
+    ${coverageTable("الإحالات إلى الأحياء والضواحي المفهرسة", coverageColumns, coverageRows(coverage500.placeCoverage.neighbourhoods,
+      item => `<a href="${placePath(item.id)}">${html(item.name)}</a>`))}
+  </section>
+  <section class="reading" id="coverage-evidence"><h2>أنواع الشواهد ودرجاتها</h2>
+    <p>تضمّ المكتبة ${number(coverage500.sources.cards)} بطاقة، من ${number(coverage500.sources.total)} مصدرًا. دخل ${number(coverage500.sources.cited)} منها في أسانيد فقرات الموسوعة. وتُجمع البطاقات بحسب النوع المثبت في الفهرس، فيما تُحسب درجة السند لكل فقرة على حدة.</p>
+    ${coverageTable("مجموعات المصادر بحسب وصف البطاقة", coverageColumns, coverageRows(coverage500.sources.types, item => html(item.name)))}
+    ${coverageTable("فقرات الموسوعة بحسب درجة السند", coverageColumns, Object.entries(reportGrades).map(([id, name]) => [
+      html(name), coverage500.grades[id].earlier, coverage500.grades[id].current
+    ]))}
+  </section>
+  <section class="reading" id="coverage-people"><h2>الأسر والأعلام والمؤسّسات</h2>
+    <p>يضمّ فهرس <a href="people.html">الأعلام</a> ${number(coverage500.indexes.profiles)} ترجمةً، ويضمّ <a href="institutions.html">الفهرس المؤسّسيّ</a> ${number(coverage500.indexes.institutions)} بطاقة. وفي <a href="families-review.html">فهرس العائلات</a> ${number(coverage500.indexes.familyReadings)} قراءةً مسندة.</p>
+    ${coverageTable("تصنيف مداخل فهرس العائلات", coverageColumns, Object.entries(coverage500.indexes.families).map(([id, item]) => [
+      html(familyEntryTypes[id]), item.earlier, item.current
+    ]))}
+  </section>
+  <section class="reading" id="coverage-priorities"><h2>أولويّات الدفعات التالية</h2>
+    <ul>
+      <li><a href="program.html#batch-11">الحارات وبدايات الاتّساع</a>. تُقابل خرائط العرضي وهرابش وحطّين والعمّال والحميديّة بسجلّات الضمّ وخطط الخدمات. وتُفحص إلى جانبها حدود الدير العتيق والرشديّة في أوصاف العهد العثمانيّ.</li>
+      <li><a href="program.html#batch-12">الكنى والمصاهرات</a>. تُقدَّم سجلات البيوت والمهن والأوقاف التي تسمّي النساء والأسر وأطراف الصلات وتؤرّخها، وتُربط القراءات بأوراق القدوم والإقامة حيث تتوافر.</li>
+      <li><a href="program.html#batch-13">مراحل البناء والاستعمال</a>. تُطلب أوصاف إسلاميّة ووسيطة وخرائط تنقيب مؤرّخة لمواضع الوادي، مع تعيين الشاهد الذي يصل إطار التاريخ العامّ بموضع محدّد.</li>
+      <li><a href="program.html#batch-17">البلديّة ونشأة المرافق</a>. تُقابل محاضر المجالس ورسوم حدود البلدية بجداول السكان والمساكن، وتُستكمل وثائق العقود الأولى من القرن العشرين.</li>
+    </ul>
+  </section>`);
+
 page("program.html", "برنامج الدراسات", "ثلاثون دفعة لتوثيق دير الزور وأهلها وعمرانها.", `
   ${heading("برنامج الدراسات", "يُعدّ كلّ معرّف لدراسة واحدة. تُحسب دراسة التأسيس ضمن دفعتها، وتُفهرس البطاقات والوثائق على حدة.")}
   <section class="reading" id="first-round"><h2>الجولة الموسوعيّة الأولى</h2>
@@ -930,6 +988,7 @@ page("program.html", "برنامج الدراسات", "ثلاثون دفعة ل�
   </section>
   <h2>برنامج التوسّع في ثلاثين دفعة</h2>
   <p>${number(articles.length)} دراسة من ${number(program.reduce((n,b) => n+b.target,0))} مستهدفة. <a href="topics.html">تقدّم المحاور العشرة</a></p>
+  <p><a href="coverage-500.html">مراجعة تغطية أول ٥٠٠ دراسة</a></p>
   <p>تضمّ الدفعات الخمس الأولى دراسات الجولة الموسوعيّة في مجموعات من خمسين بحسب ترتيب النشر. وتبيّن عناوين الدفعات أولويّات التحقيق على امتداد البرنامج.</p>
   <div class="axis-grid">${program.map(batch => {
     const done = articles.filter(a => a.batch === batch.batch).length;

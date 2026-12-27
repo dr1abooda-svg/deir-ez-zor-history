@@ -455,6 +455,39 @@
       "article": "deir-raqqa-camp-convoys-november-2026",
       "place": "raqqa",
       "period": "recent"
+    },
+    {
+      "id": "deir-unhcr-may2026-idp-map-memory",
+      "title": "خريطة مواقع العائدين من النزوح الداخليّ",
+      "date": "٢١ أيّار ٢٠٢٦",
+      "source": "unhcr-deir-internal-returns-21may2026",
+      "kind": "خريطة",
+      "note": "تُقرأ دائرة الدير في نسخة خريطة المفوضية.",
+      "article": "deir-unhcr-internal-and-cross-border-returns-21may2026",
+      "place": "deir",
+      "period": "recent"
+    },
+    {
+      "id": "deir-unhcr-may2026-external-map-memory",
+      "title": "خريطة العائدين من خارج سوريا بحسب المحافظة",
+      "date": "٢١ أيّار ٢٠٢٦",
+      "source": "unhcr-deir-external-returns-21may2026",
+      "kind": "خريطة",
+      "note": "تبيّن الخريطة تاريخ التقدير والفئة المذكورة في هامشها.",
+      "article": "deir-unhcr-internal-and-cross-border-returns-21may2026",
+      "place": "deir",
+      "period": "recent"
+    },
+    {
+      "id": "deir-reach-aug2018-shelter-map-memory",
+      "title": "خريطة نواحي تقييم المأوى سنة ٢٠١٨",
+      "date": "آب ٢٠١٨",
+      "source": "reach-deir-shelter-key-informants-aug2018",
+      "kind": "خريطة",
+      "note": "يتضح نطاق التقييم من أسماء النواحي ومفتاح الرسم.",
+      "article": "deir-reach-shelter-documents-six-subdistricts-2018",
+      "place": "deir",
+      "period": "recent"
     }
   ],
   "testimonies": [
@@ -671,6 +704,78 @@
       "summary": "يروي الخبر عودة طالب إلى التعلّم ورحلته من الرقة إلى دير الزور لأداء امتحان الصف التاسع.",
       "article": "deir-raqqa-student-national-exams-2020",
       "place": "deir",
+      "period": "recent"
+    },
+    {
+      "id": "deir-mariam-baghdishian-testimony-294-memory",
+      "title": "مريم بغدشيان ومسار تهجير أسرتها",
+      "published": "مجموعة ٢٠١١، عرض كانون الثاني ٢٠١٧",
+      "recalled": "الحرب العالميّة الأولى",
+      "source": "agmi-mariam-baghdishian-testimony294",
+      "access": "تُقرأ نسخة المعهد مع رقم الشهادة.",
+      "summary": "تذكر الشاهدة الدير في مسير التهجير، وتصف الإقامة والإيواء واللقاء بأختها.",
+      "article": "deir-mariam-baghdishian-deportation-destination",
+      "place": "deir",
+      "period": "ottoman"
+    },
+    {
+      "id": "deir-mkrtich-karapetian-testimony-139-memory",
+      "title": "مكرتيش كارابيتيان وذاكرة ماردين والخياطة",
+      "published": "مجموعة ٢٠١١، عرض أيّار ٢٠١٦",
+      "recalled": "التهجير سنة ١٩١٥",
+      "source": "agmi-mkrtich-karapetian-testimony139",
+      "access": "تُقرأ مختارات الشهادة في صفحة المعهد.",
+      "summary": "يروي الرجل ذاكرة طفولته ويصف عمل والدته في الخياطة أثناء التهجير.",
+      "article": "deir-mkrtich-karapetian-mardin-and-sewing",
+      "place": "mardin-city",
+      "period": "ottoman"
+    },
+    {
+      "id": "deir-moutafian-family-story-memory",
+      "title": "ذاكرة القدوم في شهادة أسرة موتافيان",
+      "published": "صفحة المعهد، ٩ آب ٢٠١٦",
+      "recalled": "خبر تهجير الجدّ وحياة الأسرة اللاحقة",
+      "source": "agmi-hakob-moutafian-deir-family-testimony",
+      "access": "يُقرأ النصّ المنشور وتُقابل صِيَغه مع نسخة الدورية.",
+      "summary": "يربط هاكوب الحفيد اسمه باسم جدّه ويذكر انتقال الجدّ إلى جهة الدير.",
+      "article": "deir-moutafian-grandfather-and-household-account",
+      "place": "deir",
+      "period": "recent"
+    },
+    {
+      "id": "deir-belkind-arto-account-memory",
+      "title": "إيتان بلكيند وآرتو في ذكرى رحلة الدير",
+      "published": "مختارات من طبعة ١٩٧٩",
+      "recalled": "الحرب العالميّة الأولى",
+      "source": "agmi-eitan-belkind-civilian-encounters-1979",
+      "access": "تُقرأ الترجمة المنشورة في باب شهود العيان.",
+      "summary": "تسمّي الرواية صيدليًّا وتذكر لقاءات في الدير في زمن الحرب.",
+      "article": "deir-eitan-belkind-pharmacist-arto-wartime-account",
+      "place": "deir",
+      "period": "ottoman"
+    },
+    {
+      "id": "deir-makaryan-memoir-holding-memory",
+      "title": "تيغران ماكاريان وعرض مذكرات الدير",
+      "published": "خبر المعهد، ٢٠ أيّار ٢٠٢٥",
+      "recalled": "الدير في زمن التهجير وما تلاه",
+      "source": "agmi-tigran-makaryan-memoir-launch-may2025",
+      "access": "تُقرأ بطاقة التقديم ويُرجع إلى الطبعة لقراءة المذكرات.",
+      "summary": "يوثق المعهد الإيداع وإعداد الطبعة وعرضها في فعاليّة أيّار.",
+      "article": "deir-tigran-makaryan-memoir-archive-2025",
+      "place": "deir",
+      "period": "recent"
+    },
+    {
+      "id": "deir-huweiqa-hamidiyya-return-interviews-memory",
+      "title": "ذكريات العودة إلى البيوت والمحالّ في الحويقة والحميديّة",
+      "published": "٢٣ كانون الأوّل ٢٠٢٦",
+      "recalled": "العودة قبل نشر التقرير",
+      "source": "snack-syrian-deir-returned-huweiqa-hamidiya-dec2026",
+      "access": "تُقرأ المقابلات في النصّ المنسوب لسناك سوري.",
+      "summary": "تنقل المقابلات وصفًا لإصلاح البيوت وإعادة فتح المحالّ على مستوى الحيّ.",
+      "article": "deir-huweiqa-hamidiyya-home-and-shop-returns-dec2026",
+      "place": "huweiqa",
       "period": "recent"
     }
   ],
@@ -980,6 +1085,24 @@
         }
       ],
       "conclusion": "تحفظ اليوميّتان الدير في موضعين مختلفين من خطّ سير الرحلة."
+    },
+    {
+      "id": "deir-two-unhcr-return-dashboards-memory",
+      "title": "خريطتان لفئتَي عودة في تاريخ واحد",
+      "type": "خريطتان",
+      "items": [
+        {
+          "source": "unhcr-deir-internal-returns-21may2026",
+          "article": "deir-unhcr-internal-and-cross-border-returns-21may2026",
+          "detail": "توزيع العائدين من النزوح الداخليّ بحسب المحافظة."
+        },
+        {
+          "source": "unhcr-deir-external-returns-21may2026",
+          "article": "deir-unhcr-internal-and-cross-border-returns-21may2026",
+          "detail": "توزيع العائدين من خارج سوريا بحسب المحافظة."
+        }
+      ],
+      "conclusion": "يتّفق تاريخ النسختين ويعرّف عنوان كلّ رسم جمهورَه وكيف تُقرأ دائرته."
     }
   ]
 }

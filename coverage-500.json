@@ -1,0 +1,332 @@
+{
+  "edition": 25,
+  "studies": 500,
+  "firstRound": 250,
+  "axes": [
+    {
+      "id": "archaeology",
+      "title": "التاريخ القديم والآثار",
+      "benchmark": 30,
+      "earlier": 15,
+      "current": 15
+    },
+    {
+      "id": "islamic",
+      "title": "التاريخ الإسلامي والعثماني",
+      "benchmark": 50,
+      "earlier": 8,
+      "current": 8
+    },
+    {
+      "id": "modern",
+      "title": "التاريخ الحديث",
+      "benchmark": 40,
+      "earlier": 5,
+      "current": 19
+    },
+    {
+      "id": "geography",
+      "title": "الجغرافيا والأحياء والمعالم",
+      "benchmark": 70,
+      "earlier": 46,
+      "current": 62
+    },
+    {
+      "id": "people",
+      "title": "الأسر والأعلام",
+      "benchmark": 90,
+      "earlier": 16,
+      "current": 50
+    },
+    {
+      "id": "heritage",
+      "title": "الحياة الاجتماعية والتراث الشعبي",
+      "benchmark": 50,
+      "earlier": 40,
+      "current": 72
+    },
+    {
+      "id": "institutions",
+      "title": "المؤسّسات والتعليم ودور العبادة",
+      "benchmark": 50,
+      "earlier": 53,
+      "current": 128
+    },
+    {
+      "id": "economy",
+      "title": "الاقتصاد والحرف والتجارة",
+      "benchmark": 40,
+      "earlier": 27,
+      "current": 63
+    },
+    {
+      "id": "migration",
+      "title": "الاغتراب والهجرة",
+      "benchmark": 30,
+      "earlier": 15,
+      "current": 49
+    },
+    {
+      "id": "recent",
+      "title": "التاريخ المعاصر",
+      "benchmark": 50,
+      "earlier": 25,
+      "current": 34
+    }
+  ],
+  "periods": [
+    {
+      "id": "ancient",
+      "name": "العصور القديمة",
+      "earlier": 16,
+      "current": 16
+    },
+    {
+      "id": "medieval",
+      "name": "العصور الإسلامية والوسيطة",
+      "earlier": 6,
+      "current": 6
+    },
+    {
+      "id": "ottoman",
+      "name": "العهد العثماني",
+      "earlier": 50,
+      "current": 94
+    },
+    {
+      "id": "modern",
+      "name": "من ١٩١٨ إلى ٢٠١٠",
+      "earlier": 99,
+      "current": 213
+    },
+    {
+      "id": "recent",
+      "name": "منذ ٢٠١١",
+      "earlier": 79,
+      "current": 171
+    }
+  ],
+  "grades": {
+    "single": {
+      "earlier": 282,
+      "current": 656
+    },
+    "unresolved": {
+      "earlier": 97,
+      "current": 199
+    },
+    "original": {
+      "earlier": 241,
+      "current": 462
+    },
+    "conflicting": {
+      "earlier": 28,
+      "current": 49
+    },
+    "corroborated": {
+      "earlier": 106,
+      "current": 139
+    }
+  },
+  "sources": {
+    "total": 680,
+    "cited": 678,
+    "cards": 680,
+    "types": [
+      {
+        "name": "الصحافة والأخبار",
+        "earlier": 68,
+        "current": 147
+      },
+      {
+        "name": "التقارير والدراسات",
+        "earlier": 79,
+        "current": 122
+      },
+      {
+        "name": "الرحلات واليوميّات والشهادات",
+        "earlier": 35,
+        "current": 84
+      },
+      {
+        "name": "القيود والوثائق والمراسلات",
+        "earlier": 31,
+        "current": 76
+      },
+      {
+        "name": "الكتب والمقالات والمعاجم",
+        "earlier": 39,
+        "current": 63
+      },
+      {
+        "name": "الفهارس والبطاقات والأدلّة",
+        "earlier": 30,
+        "current": 50
+      },
+      {
+        "name": "التعداد والجداول والسنويّات",
+        "earlier": 23,
+        "current": 47
+      },
+      {
+        "name": "أوصاف أخرى",
+        "earlier": 28,
+        "current": 47
+      },
+      {
+        "name": "الصور والتسجيلات والألبومات",
+        "earlier": 17,
+        "current": 24
+      },
+      {
+        "name": "الخرائط والرسوم التخطيطيّة",
+        "earlier": 16,
+        "current": 20
+      }
+    ]
+  },
+  "indexes": {
+    "questions": 260,
+    "profiles": 65,
+    "institutions": 66,
+    "places": 110,
+    "families": {
+      "family": {
+        "earlier": 13,
+        "current": 28
+      },
+      "recordedName": {
+        "earlier": 0,
+        "current": 18
+      },
+      "label": {
+        "earlier": 0,
+        "current": 2
+      },
+      "clan": {
+        "earlier": 0,
+        "current": 1
+      },
+      "branch": {
+        "earlier": 0,
+        "current": 1
+      },
+      "nisba": {
+        "earlier": 0,
+        "current": 1
+      }
+    },
+    "familyReadings": 87,
+    "memory": 84
+  },
+  "placeCoverage": {
+    "overall": 110,
+    "byArea": {
+      "city": {
+        "places": 42,
+        "studies": 461
+      },
+      "near": {
+        "places": 14,
+        "studies": 78
+      },
+      "far": {
+        "places": 54,
+        "studies": 191
+      }
+    },
+    "withoutLink": [
+      "bell-dawwarin-channel",
+      "haleb-census-zor-scope-1309",
+      "shahr-zor-kirkuk-yearbook",
+      "ibn-hawqal-jazira-map-euphrates-khabur",
+      "zor-zaki-court-notice-1920"
+    ],
+    "neighbourhoods": [
+      {
+        "id": "old-deir",
+        "name": "الدير العتيق",
+        "earlier": 18,
+        "current": 29
+      },
+      {
+        "id": "rashdiyah",
+        "name": "الرشديّة",
+        "earlier": 15,
+        "current": 22
+      },
+      {
+        "id": "qusoor",
+        "name": "القصور",
+        "earlier": 6,
+        "current": 7
+      },
+      {
+        "id": "joura",
+        "name": "الجورة",
+        "earlier": 4,
+        "current": 5
+      },
+      {
+        "id": "ardi",
+        "name": "العَرضي",
+        "earlier": 1,
+        "current": 1
+      },
+      {
+        "id": "huweiqa",
+        "name": "الحويقة",
+        "earlier": 4,
+        "current": 6
+      },
+      {
+        "id": "jbeila",
+        "name": "الجبيلة",
+        "earlier": 5,
+        "current": 6
+      },
+      {
+        "id": "harabish",
+        "name": "هرابش",
+        "earlier": 1,
+        "current": 2
+      },
+      {
+        "id": "old-airport",
+        "name": "المطار القديم (حطّين)",
+        "earlier": 1,
+        "current": 2
+      },
+      {
+        "id": "muhajireen-deir",
+        "name": "حيّ المهاجرين",
+        "earlier": 4,
+        "current": 4
+      },
+      {
+        "id": "workers-neighborhood",
+        "name": "حيّ العمال",
+        "earlier": 2,
+        "current": 2
+      },
+      {
+        "id": "sheikh-yasin",
+        "name": "حيّ الشيخ ياسين",
+        "earlier": 3,
+        "current": 6
+      },
+      {
+        "id": "hamidiyya-deir-city",
+        "name": "الحميديّة في مدينة الدير",
+        "earlier": 0,
+        "current": 2
+      },
+      {
+        "id": "thawra",
+        "name": "ضاحية الثورة",
+        "earlier": 2,
+        "current": 2
+      }
+    ]
+  }
+}

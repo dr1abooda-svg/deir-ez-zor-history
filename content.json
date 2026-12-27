@@ -1,5 +1,5 @@
 {
-  "version": "24.0.0",
+  "version": "25.0.0",
   "periods": [
     {
       "id": "ancient",
@@ -6791,6 +6791,309 @@
       "locator": "١٠ تشرين الثاني، نطاق الحملة وفقرة الدفعة الأولى",
       "url": "https://sana.sy/governorates/2631323/",
       "note": "يذكر متن الخبر ٣٧٠ عائلة تضم ٢٬١١٤ شخصًا في الدفعة الأولى ويضع الحملة العامة في سياق أكثر من مقصد."
+    },
+    {
+      "id": "ocha-northeast-dec2017-civil-documents-areesha",
+      "title": "أوراق النازحين وأوضاع موقع العريشة في كانون الأوّل ٢٠١٧",
+      "by": "مكتب الأمم المتحدة لتنسيق الشؤون الإنسانيّة",
+      "year": 2017,
+      "type": "تقرير ميدانيّ",
+      "locator": "تقرير شمال شرقي سوريا ٢٠، فقرة الحماية وبطاقة العريشة",
+      "url": "https://www.ecoi.net/en/file/local/1423000/1788_1517235044_2101.pdf#page=2",
+      "note": "يعرض التقرير حواجز التنقّل، وينقل دوافع عودة ومخاوف قالها أشخاص من موقع العريشة."
+    },
+    {
+      "id": "acu-dec2017-raqqa-deir-housing-aleppo",
+      "title": "أشكال إيواء النازحين من الرقة ودير الزور في ريف حلب",
+      "by": "وحدة تنسيق الدعم",
+      "year": 2017,
+      "type": "تقرير ميدانيّ",
+      "locator": "كانون الأوّل، ص ١٣، أشكال المأوى في شمال حلب",
+      "url": "https://acu-sy.org/wp-content/uploads/2022/01/Deir-ez-Zour-Ar-Raqqa_Situation-Report_Dec-2017_Eng.pdf#page=16",
+      "note": "يسجّل التقرير أعدادًا مجمّعة لأشخاص من المحافظتين بحسب ترتيبات السكن."
+    },
+    {
+      "id": "ocha-hno2024-deir-july2023-subdistricts",
+      "title": "تقديرات تمّوز ٢٠٢٣ لناحيتي الكسرة وموحسن ونواحٍ أخرى من الدير",
+      "by": "مكتب الأمم المتحدة لتنسيق الشؤون الإنسانيّة",
+      "year": 2024,
+      "type": "جدول تقديرات إنسانيّة",
+      "locator": "ملحق تقديرات السكان، الصفحة ١٠٨ من الملفّ، عمود تمّوز ٢٠٢٣",
+      "url": "https://www.ecoi.net/en/file/local/2113362/Syria%20HNO%202024_EN.pdf#page=108",
+      "note": "يقسّم الجدول سكان النواحي إلى مقيمين ونازحين وعائدين من النزوح، ويضع تقدير الحاجة في عمود مستقلّ."
+    },
+    {
+      "id": "ocha-hno2024-method-jiaf-2",
+      "title": "منهج تقدير الاحتياجات الإنسانيّة في سوريا لسنة ٢٠٢٤",
+      "by": "مكتب الأمم المتحدة لتنسيق الشؤون الإنسانيّة",
+      "year": 2024,
+      "type": "وصف منهج تقدير",
+      "locator": "قسم المنهج العامّ ومجالات التغطية",
+      "url": "https://digitallibrary.un.org/record/4059256/files/Syria%2520HNO%25202024_EN.pdf#page=9",
+      "note": "يصف التقرير طريقة الجمع بين تقدير احتياجات متعدد القطاعات ومعطيات الشركاء ومراجعة الخبراء."
+    },
+    {
+      "id": "unhcr-areesha-two-movements-may2025",
+      "title": "دفعتا العريشة الرابعة والخامسة في نشرة ٢٢ أيّار ٢٠٢٥",
+      "by": "المفوضية السامية للأمم المتحدة لشؤون اللاجئين",
+      "year": 2025,
+      "type": "نشرة إغاثيّة",
+      "locator": "التحديث الإقليميّ ٢٨، ص ١–٢، مقطع العريشة",
+      "url": "https://www.unhcr.org/docs/default/2025-05/250516%20UNHCR%20Regional%20Flash%20Update%20%2328%20-%20Syria%20situation%20crisis_0.pdf#page=1",
+      "note": "تورد النشرة يومَي الحركة إلى الدير والأسَر والأفراد، ثمّ إجمالي المغادرة الميسّرة والمنظّمة ذاتيًّا من الموقع."
+    },
+    {
+      "id": "ocha-areesha-deir-27may2025-report6",
+      "title": "تأكيد عودة الدفعتين من العريشة إلى دير الزور",
+      "by": "مكتب الأمم المتحدة لتنسيق الشؤون الإنسانيّة",
+      "year": 2025,
+      "type": "تقرير إغاثيّ",
+      "locator": "التقرير السادس، ٢٧ أيّار، قسم العودة والتعافي",
+      "url": "https://www.unocha.org/publications/report/syrian-arab-republic/syrian-arab-republic-humanitarian-situation-report-no-6-27-may-2025",
+      "note": "يعيد النشر تاريخَي الدفعتين والأعداد. تنتمي الوثيقتان إلى نفس سياق التنسيق الإنسانيّ."
+    },
+    {
+      "id": "iom-baseline-feb2025-overview-deir",
+      "title": "المنهج الافتتاحيّ لجولة تتبّع التنقّل السكانيّ في شباط ٢٠٢٥",
+      "by": "المنظمة الدوليّة للهجرة",
+      "year": 2025,
+      "type": "تقرير رصد سكانيّ",
+      "locator": "الجولة الأولى، ١–٢٨ شباط، الملخّص ومنهج التصنيف",
+      "url": "https://dtm.iom.int/reports/syrian-arab-republic-community-baseline-assessment-round-1-01-28-february-2025",
+      "note": "يعرض التقرير المفاهيم الأوليّة للمقيمين والنازحين والعائدين من النزوح والواصلين من الخارج."
+    },
+    {
+      "id": "euaa-deir-idp-stocks-feb2025-apr2026",
+      "title": "مقارنة تقدير النازحين في دير الزور بين شباط ٢٠٢٥ ونيسان ٢٠٢٦",
+      "by": "وكالة الاتحاد الأوروبيّ للجوء",
+      "year": 2026,
+      "type": "تجميع رصد سكانيّ",
+      "locator": "تمّوز ٢٠٢٦، القسم ٢٫٩٫٧، حاشيتا جولتي شباط ونيسان",
+      "url": "https://www.euaa.europa.eu/syria-security-situation/297-conflict-induced-displacement-and-return",
+      "note": "تنقل الوكالة عن المنظمة الدوليّة للهجرة تقديرين موقوتين لرصيد النازحين داخل المحافظة."
+    },
+    {
+      "id": "ddd-march2026-deir-return-household-sample",
+      "title": "عيّنة الأُسَر وأوضاع العودة في مسح آذار ٢٠٢٦",
+      "by": "جمعيّة أطبّاء العالم في تركيا",
+      "year": 2026,
+      "type": "مسح ميدانيّ",
+      "locator": "غلاف المسح والملخّص التنفيذيّ، ص ١–٢",
+      "url": "https://dunyadoktorlari.org.tr/wp-content/uploads/2026/04/Deir_Ezzor_MSNA_DDD_pdf_compressed.pdf#page=2",
+      "note": "يُسمّي المسح خمسة مواقع ويعرّف حدود التمثيل الإحصائيّ، ويورد توقّعات العودة ضمن اثنتي عشرة أسرة نازحة."
+    },
+    {
+      "id": "unhcr-deir-internal-returns-21may2026",
+      "title": "مواقع العائدين من النزوح الداخليّ بحسب المحافظة في ٢١ أيّار ٢٠٢٦",
+      "by": "المفوضية السامية للأمم المتحدة لشؤون اللاجئين",
+      "year": 2026,
+      "type": "خريطة إحصائيّة",
+      "locator": "نسخة ٢١ أيّار، دائرة دير الزور والمجموع على مستوى سوريا",
+      "url": "https://data.unhcr.org/en/documents/download/122541#page=1",
+      "note": "تبيّن الخريطة مواقع العودة الداخليّة بحسب المحافظة مع تقدير إجمالي مرحليّ."
+    },
+    {
+      "id": "unhcr-deir-external-returns-21may2026",
+      "title": "مواقع العائدين من خارج سوريا بحسب المحافظة في ٢١ أيّار ٢٠٢٦",
+      "by": "المفوضية السامية للأمم المتحدة لشؤون اللاجئين",
+      "year": 2026,
+      "type": "خريطة إحصائيّة",
+      "locator": "نسخة ٢١ أيّار، الدائرة المقابلة لدير الزور وهامش الفئات المشمولة",
+      "url": "https://data.unhcr.org/en/documents/download/122540#page=1",
+      "note": "تقدّر الخريطة العائدين من خارج سوريا وتشرح مصادر الرصد والفئات الداخلة في الحساب."
+    },
+    {
+      "id": "baedeker-aleppo-baghdad-route53-deir-1906",
+      "title": "الدير في الطريق الثالث والخمسين من دليل بايديكر",
+      "by": "كارل بايديكر، دليل فلسطين وسوريا",
+      "year": 1906,
+      "type": "دليل رحلات مطبوع",
+      "locator": "الطبعة الرابعة، ص ٤١١–٤١٢، مسير حلب إلى بغداد في الطريق ٥٣",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Palestine_and_Syria_with_the_chief_routes_through_Mesopotamia_and_Babylonia%3B_handbook_for_travellers%3B_%28IA_gri_000033125010860670%29.pdf#page=581",
+      "note": "يصف الدليل مراحل الطريق على الفرات ويعطي أوقات المسير وتقديرًا لسكان مدينة دير الزور.",
+      "workTitle": "Palestine and Syria, Handbook for Travellers"
+    },
+    {
+      "id": "musil-middle-euphrates-deir-chapter1-1927",
+      "title": "أحياء دير الزور وسكانها وتجارتها في وصف موزيل",
+      "by": "ألويس موزيل",
+      "year": 1927,
+      "type": "رحلة مطبوعة",
+      "locator": "الفصل الأوّل، ص ١–٢، وصول ٨ نيسان ١٩١٢ ووصف البلدة",
+      "url": "https://www.scribd.com/document/537640210/Alois-Musil-The-Middle-Euphrates-a-Topographical-Itinerary-American-Geographical-Society-1923",
+      "note": "ترد سنة ١٩٢٧ في مقدّمة المجلّد وقائمة السلسلة. يعرض الفصل وصف الموضع والسكان ومسارات التجارة في سنة وصول المؤلف.",
+      "workTitle": "The Middle Euphrates: A Topographical Itinerary"
+    },
+    {
+      "id": "google-books-musil-middle-euphrates-1927-record",
+      "title": "فهرسة طبعة «الفرات الأوسط» لسنة ١٩٢٧",
+      "by": "الجمعيّة الجغرافيّة الأمريكيّة، فهرس كتب غوغل",
+      "year": 1927,
+      "type": "فهرس كتاب",
+      "locator": "بيانات المجلّد الثالث ومطلع الفصل عن الدير",
+      "url": "https://books.google.com/books/about/The_Middle_Euphrates.html?id=bJtCAAAAYAAJ",
+      "note": "تعيّن الفهرسة تاريخ الطبعة وموضع الفصل الأول. ويحمل النصّ نفسه تاريخ رحلة ١٩١٢."
+    },
+    {
+      "id": "bell-amurath-deir-court-and-hosts-1911",
+      "title": "لقاءات الدير في الفصل الثاني من كتاب «من مراد إلى مراد»",
+      "by": "غيرترود بِلّ",
+      "year": 1911,
+      "type": "رحلة مطبوعة",
+      "locator": "الفصل الثاني، ص ٧١–٧٣، مجلس القاضي وأخبار الأصدقاء",
+      "url": "https://www.gutenberg.org/cache/epub/52495/pg52495-images.html",
+      "note": "تتيح الطبعة المنشورة مقابلة أسماء اليوميّة ووجهة نظر الراوية في وصف مجلس القاضي ولقاء الأصدقاء.",
+      "workTitle": "Amurath to Amurath"
+    },
+    {
+      "id": "agmi-mariam-baghdishian-testimony294",
+      "title": "دير الزور في شهادة مريم بغدشيان",
+      "by": "مريم بغدشيان، جمع فيرجيني سفازليان",
+      "year": 2011,
+      "type": "شهادة شفهيّة منشورة",
+      "locator": "الشهادة ٢٩٤، عرض المعهد المنشور في ١٩ كانون الثاني ٢٠١٧",
+      "url": "https://www.genocide-museum.am/eng/Mariam-Baghdishian-eng.php",
+      "note": "تذكر الشهادة الدير وجهةً في مسير التهجير وتتابع ما روته مريم عن الإقامة والإيواء في حمص."
+    },
+    {
+      "id": "agmi-hakob-moutafian-deir-family-testimony",
+      "title": "رواية هاكوب موتافيان عن جدّه وأسرته في دير الزور",
+      "by": "هاكوب هوفهانس موتافيان، عرض معهد ومتحف الإبادة الأرمنيّة",
+      "year": 2016,
+      "type": "شهادة عائليّة منشورة",
+      "locator": "عرض ٩ آب ٢٠١٦، فقرة الجدّ والاسم وتقدير حجم الأسرة",
+      "url": "https://www.genocide-museum.am/eng/Hakob-Moutafian-eng.php",
+      "note": "يحفظ القيد رواية الحفيد عن الجدّ وموضع قدومه، ويعطي أحوال الأسرة كما وصفها زمن الإفادة."
+    },
+    {
+      "id": "svazlyan-armenology-moutafian-2016-transcript",
+      "title": "شهادة هاكوب موتافيان في مجلّة Fundamental Armenology",
+      "by": "فيرجيني سفازليان",
+      "year": 2016,
+      "type": "نصّ شهادة في دورية",
+      "locator": "العدد ٢ (٤)، صفحة ٦٣ من الملف، قيد الأسرة في الدير",
+      "url": "https://fundamentalarmenology.am/datas/issues/ISSUE-2-%284%29-2016.pdf#page=63",
+      "note": "تضمّ الدورية صيغة من الشهادة نفسها وتظهر فيها علاقة الجدّ والحفيد ومعطيات الأسرة المنقولة."
+    },
+    {
+      "id": "agmi-mkrtich-karapetian-testimony139",
+      "title": "التهجير والعمل بالخياطة في شهادة مكرتيش كارابيتيان",
+      "by": "مكرتيش كارابيتيان، جمع فيرجيني سفازليان",
+      "year": 2011,
+      "type": "شهادة شفهيّة منشورة",
+      "locator": "الشهادة ١٣٩، ص ٢٨٨–٢٩٠، عرض ٢٦ أيّار ٢٠١٦",
+      "url": "https://genocide-museum.am/eng/mkrtich-karapetian-eng.php",
+      "note": "يروي الشاهد انتقاله في طفولته إلى جهة ماردين وما يذكره من عمل أمه بالخياطة في مخيّم على الطريق."
+    },
+    {
+      "id": "agmi-eitan-belkind-civilian-encounters-1979",
+      "title": "لقاءات في دير الزور أثناء الحرب في شهادة إيتان بلكيند",
+      "by": "إيتان بلكيند، عرض معهد ومتحف الإبادة الأرمنيّة",
+      "year": 1979,
+      "type": "مذكّرات منشورة",
+      "locator": "عرض مختارات من طبعة ١٩٧٩، فقرة الوصول إلى الدير ولقاء الصيدليّ",
+      "url": "https://genocide-museum.am/eng/eye_witnesses1.php",
+      "note": "تعرض الصفحة رواية منقولة عن رحلة في الحرب وتذكر صيدليًّا وطبيبًا بصيغتَي الاسم في الترجمة."
+    },
+    {
+      "id": "agmi-tigran-makaryan-memoir-launch-may2025",
+      "title": "عرض مذكّرات تيغران ماكاريان «دير الزور–غولاغ»",
+      "by": "معهد ومتحف الإبادة الأرمنيّة",
+      "year": 2025,
+      "type": "خبر عن كتاب",
+      "locator": "النشر في ٢٠ أيّار، فعاليّة ١٧ أيّار ٢٠٢٥",
+      "url": "https://www.genocide-museum.am/eng/20.5.25.php",
+      "note": "يثبّت المصدر عرض المذكرات ويذكر إيداعها وإعدادها للنشر مع موادّ من الأرشيف."
+    },
+    {
+      "id": "cinii-syria-1981-census-deir-volume",
+      "title": "مجلّد محافظة دير الزور من نتائج تعداد ١٩٨١",
+      "by": "المكتب المركزيّ للإحصاء، فهرس سي نيي للكتب",
+      "year": 1981,
+      "type": "فهرس مطبوعات رسميّة",
+      "locator": "BB08200285، رقم الحفظ 661-J T079779، وقيد الإصدار 522/1/221-85",
+      "url": "https://ci.nii.ac.jp/ncid/BB08200285?l=en",
+      "note": "تعيّن البطاقة مجلّد المحافظة ومكان الحفظ، وتورد ١٩٨٥ سنة نشر محتملة."
+    },
+    {
+      "id": "ilo-syria-census-employment-method-sept1994",
+      "title": "تعريف النشاط الاقتصاديّ في تعداد سوريا سنة ١٩٩٤",
+      "by": "منظمة العمل الدوليّة",
+      "year": 1994,
+      "type": "وصف منهج إحصائيّ",
+      "locator": "وصف تعداد ٣ أيلول، الأقسام ٣–٦ و٨",
+      "url": "https://webapps.ilo.org/ilostat-files/SSM/SSM5/E/SY.html",
+      "note": "يذكر الوصف إطار العدّ العامّ وعينة أسئلة النشاط الاقتصاديّ وفترتَي الاسترجاع."
+    },
+    {
+      "id": "ihsn-syria-2004-census-scope-catalogue",
+      "title": "بطاقة نطاق تعداد السكان والمساكن في سوريا سنة ٢٠٠٤",
+      "by": "المكتب المركزيّ للإحصاء، فهرس شبكة المسوح الأسريّة الدوليّة",
+      "year": 2004,
+      "type": "بيانات وصفية لتعداد",
+      "locator": "SYR_2004_PHC_v01_M، أقسام النطاق والتغطية ووحدة التحليل",
+      "url": "https://catalog.ihsn.org/catalog/4085",
+      "note": "تعرّف البطاقة المنتج والوحدات وموضوعات العدّ، وتؤرّخ تحرير وصف الفهرس في ٢٠١٤."
+    },
+    {
+      "id": "ihsn-syria-2004-census-microdata-access",
+      "title": "حالة النفاذ إلى بيانات تعداد سوريا ٢٠٠٤ في فهرس الشبكة",
+      "by": "شبكة المسوح الأسريّة الدوليّة",
+      "year": 2004,
+      "type": "بيان إتاحة",
+      "locator": "تبويب البيانات الدقيقة لتعداد ٢٠٠٤",
+      "url": "https://catalog.ihsn.org/catalog/4085/get-microdata",
+      "note": "يميّز التبويب بين نشر بيانات التوثيق وفهرسة مجموعة إحصائيّة وبين إتاحة السجلات الفرديّة."
+    },
+    {
+      "id": "jica-deir-districts-subdistricts-1994-2004-population",
+      "title": "مناطق دير الزور ونواحيها في ملحق تقدير السكّان",
+      "by": "الوكالة اليابانيّة للتعاون الدوليّ",
+      "year": 2007,
+      "type": "ملحق تخطيطيّ",
+      "locator": "الجدول A7.1.3، ص AM7-6، صفوف المناطق والنواحي والأعوام",
+      "url": "https://openjicareport.jica.go.jp/pdf/11879137_02.pdf#page=43",
+      "note": "يضع الملحق مستويات المحافظة والمنطقة والناحية والتجمّع في أعمدة منفصلة، إلى جانب أعداد الفترات الماضية وإسقاطات التخطيط."
+    },
+    {
+      "id": "reach-deir-shelter-key-informants-aug2018",
+      "title": "نطاق رصد المأوى في ستّ نواحٍ من دير الزور سنة ٢٠١٨",
+      "by": "مبادرة ريتش",
+      "year": 2018,
+      "type": "مسح مخبرين محليّين",
+      "locator": "آب ٢٠١٨ في رأس النشرة، ص ١، فترة ٢٤ حزيران إلى ٢ آب",
+      "url": "https://www.ecoi.net/en/file/local/2003101/reach_syr_factsheet_shelter_and_nfi_assessment_deir-ez-zor_september_2018.pdf#page=1",
+      "note": "يشرح التقرير المقابلات حسب التجمّعات وتوزيعها الجغرافيّ وأوزان التقديرات الكلّية."
+    },
+    {
+      "id": "reach-deir-housing-occupancy-documents-aug2018",
+      "title": "صفة شَغل المسكن والوثائق في رصد المأوى سنة ٢٠١٨",
+      "by": "مبادرة ريتش",
+      "year": 2018,
+      "type": "مسح مخبرين محليّين",
+      "locator": "أقسام الإيواء ووثائق الإشغال، ص ٢ من النشرة",
+      "url": "https://www.ecoi.net/en/file/local/2003101/reach_syr_factsheet_shelter_and_nfi_assessment_deir-ez-zor_september_2018.pdf#page=2",
+      "note": "تجمع النشرة إجابات المخبرين عن الوثائق المسندة للسكن ومشكلات الإشغال والملكيّة."
+    },
+    {
+      "id": "snack-syrian-deir-returned-huweiqa-hamidiya-dec2026",
+      "title": "أقوال العائدين إلى الحويقة والحميديّة في كانون الأوّل ٢٠٢٦",
+      "by": "دعاء عبد الله، سناك سوري، نسخة منشورة لدى وعي",
+      "year": 2026,
+      "type": "مقابلات صحفيّة",
+      "locator": "٢٣ كانون الأوّل، شهادات السكن وعودة العمل إلى المحالّ",
+      "url": "https://waey.org/article/5f45a4e0a764ae8b29eae6851850ba52",
+      "note": "ينسب الناشر النصّ إلى سناك سوري ودعاء عبد الله ويعرض آراء أشخاص عادوا إلى بيوتهم أو محالّهم."
+    },
+    {
+      "id": "sana-deir-rashdiyah-rubble-launch-sept2026",
+      "title": "بدء مشروع إزالة الأنقاض في الرشديّة",
+      "by": "الوكالة العربية السورية للأنباء",
+      "year": 2026,
+      "type": "خبر ميدانيّ",
+      "locator": "١٠ أيلول، بداية المشروع ومدّته المعلنة",
+      "url": "https://sana.sy/en/syria/2341843/",
+      "note": "يعيّن الخبر حي الرشديّة موضع البداية ويُفرد خطط التوسّع اللاحقة."
     }
   ],
   "questions": [
@@ -11253,6 +11556,384 @@
         "deir",
         "raqqa",
         "maadan-town"
+      ],
+      "period": "recent",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-1981-census-volume-title-sheet",
+      "title": "ما تاريخ طباعة مجلّد دير الزور من تعداد ١٩٨١ وما جداول مواضعه؟",
+      "summary": "يرد ١٩٨٥ في بطاقة المجلّد بصيغة ترجيح، ويعيّن الفهرس رقم حفظه.",
+      "next": "معاينة صفحة العنوان وكلّ من جدول سكان المحافظة وجداول التجمّعات ومقابلتها بأرقامها المنقولة.",
+      "refs": [
+        "cinii-syria-1981-census-deir-volume",
+        "jica-syria-population-1981-1994-2004-deir"
+      ],
+      "works": [
+        "deir-1981-census-printed-volume-holding"
+      ],
+      "places": [
+        "deir",
+        "deir-matsushita-1981-census-holding"
+      ],
+      "period": "modern",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-1994-economic-activity-sampling-tables",
+      "title": "أيّ جداول محليّة تبين أوزان عيّنة النشاط الاقتصاديّ لسنة ١٩٩٤؟",
+      "summary": "يعطي وصف المنهج نسبة عيّنة وأعمار المشمولين وفترتي استرجاع.",
+      "next": "طلب متن التعليمات ونتائج النشاط الاقتصاديّ لمحافظة دير الزور مع التعريفات والأوزان.",
+      "refs": [
+        "ilo-syria-census-employment-method-sept1994"
+      ],
+      "works": [
+        "deir-1994-census-economic-activity-sample"
+      ],
+      "places": [
+        "deir"
+      ],
+      "period": "modern",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-2004-household-subdistrict-census-tables",
+      "title": "أين توجد جداول الأُسَر لتعداد ٢٠٠٤ على مستوى نواحي الدير؟",
+      "summary": "تفهرس بطاقة التعداد الفرد والأسرة ضمن وحدات الدراسة.",
+      "next": "تعيين الطبعة أو الملفّ الذي يُظهر أعمدة الأسر والمساكن وفق أرقام النواحي.",
+      "refs": [
+        "ihsn-syria-2004-census-scope-catalogue",
+        "jica-deir-districts-subdistricts-1994-2004-population"
+      ],
+      "works": [
+        "deir-2004-census-person-household-catalogue",
+        "deir-1994-2004-district-totals-jica-annex",
+        "deir-abu-kamal-four-nahiyas-1994-2004"
+      ],
+      "places": [
+        "deir",
+        "abu-kamal",
+        "hajin",
+        "al-jalaa-nahiya"
+      ],
+      "period": "recent",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-baedeker-musil-urban-count-origins",
+      "title": "من أين أخذ بايديكر وموزيل تقديراتهما لسكّان المدينة؟",
+      "summary": "يعطي الدليل إجماليًّا وفئة مجمعة، ويذكر موزيل فئات سمّاها في وصف سنة ١٩١٢.",
+      "next": "مقابلة طبعات الدليل ومراجع موزيل بسجلات النفوس والتجمّعات في الفترة التي يغطيها كلّ رقم.",
+      "refs": [
+        "baedeker-aleppo-baghdad-route53-deir-1906",
+        "musil-middle-euphrates-deir-chapter1-1927"
+      ],
+      "works": [
+        "deir-population-in-baedeker-and-musil-1906-1912"
+      ],
+      "places": [
+        "deir"
+      ],
+      "period": "ottoman",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-baedeker-1906-stage-table-crosswalk",
+      "title": "أيّ منازل تؤيّد أوقات السفر بين طريف والدير والميادين والبوكمال؟",
+      "summary": "يعطي دليل بايديكر أوقاتًا لأقسام الطريق ومدة للرحلة الكاملة.",
+      "next": "مقابلة قيود المبيت في رحلات مؤرّخة مع تبديل وسائل النقل ومواقع عبور النهر.",
+      "refs": [
+        "baedeker-aleppo-baghdad-route53-deir-1906"
+      ],
+      "works": [
+        "deir-baedeker-route53-travel-stages-1906"
+      ],
+      "places": [
+        "deir",
+        "mayadin",
+        "abu-kamal"
+      ],
+      "period": "ottoman",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-musil-serai-and-mahalls-map-key",
+      "title": "كيف تظهر محلّات موزيل في مخطّط معاصر للدير؟",
+      "summary": "يتعرّف موزيل إلى ستّ محلّات ويضع السراي بين اثنتين منها.",
+      "next": "مقابلة أسماء المحلّات وموضع السراي بخرائط البلديّة والأوقاف ووصف بلنت.",
+      "refs": [
+        "musil-middle-euphrates-deir-chapter1-1927",
+        "anne-blunt-approach-deyr-january-1878"
+      ],
+      "works": [
+        "deir-mahalls-in-musil-arrival-april1912"
+      ],
+      "places": [
+        "deir",
+        "sheikh-yasin",
+        "rashdiyah",
+        "musil-deir-serai-1912-description"
+      ],
+      "period": "ottoman",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-musil-euphrates-freight-registers",
+      "title": "هل يعيّن سجلّ شحن انتظام تجار الدير على خطّ البيرة والفلوجة؟",
+      "summary": "يسمّي موزيل سلعًا ومسارات نقل ويورد مددًا متباينة على النهر.",
+      "next": "مقابلة الوصف بدفاتر تجار أو سجلات شحن الحبوب والأطواف والوجهات.",
+      "refs": [
+        "musil-middle-euphrates-deir-chapter1-1927"
+      ],
+      "works": [
+        "deir-musil-wool-butter-and-river-grain-1912"
+      ],
+      "places": [
+        "deir",
+        "damascus-city",
+        "baghdad-city"
+      ],
+      "period": "ottoman",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-wali-ibn-nijris-land-and-name-record",
+      "title": "كيف ظهر اسم والي أفندي بن نجرس في السجلّ المحليّ؟",
+      "summary": "تسمّيه اليوميّة وتذكر قوله عن أرض الميادين، ويشير الكتاب إلى الأصدقاء بصيغة أعمّ.",
+      "next": "ضبط صيغة الاسم العربيّة ومقابلة صِلة الأرض واللجنة بالسجلّ المؤرّخ.",
+      "refs": [
+        "bell-1909-next",
+        "bell-amurath-deir-court-and-hosts-1911"
+      ],
+      "works": [
+        "deir-bell-wali-ibn-nijris-interview-march1909"
+      ],
+      "places": [
+        "deir",
+        "mayadin"
+      ],
+      "period": "ottoman",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-qadi-1909-hearing-court-register",
+      "title": "هل تكشف سجلات المحكمة اسم قاضي الدير في آذار ١٩٠٩؟",
+      "summary": "تسمّيه بِلّ بصفته وتصف نزاع دين سمعته عند الزيارة.",
+      "next": "البحث عن قيد القاضي أو سجلّ جلسة يعيّن أطرافها ويؤرّخ إجراءها اللاحق.",
+      "refs": [
+        "bell-1909",
+        "bell-amurath-deir-court-and-hosts-1911"
+      ],
+      "works": [
+        "deir-bell-qadi-debt-hearing-march1909"
+      ],
+      "places": [
+        "deir"
+      ],
+      "period": "ottoman",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-baghdishian-orphanage-identity",
+      "title": "أيّ مأوى سجّل استقبال مريم وأختها في شهادة ٢٩٤؟",
+      "summary": "تظهر الدير في سياق جهة التهجير وترد الإقامة في حمص ثمّ الوصول إلى المأوى.",
+      "next": "مقابلة النصّ الأول للإفادة بدفاتر الاستقبال التي تعيّن اسم المأوى والطفلتين.",
+      "refs": [
+        "agmi-mariam-baghdishian-testimony294"
+      ],
+      "works": [
+        "deir-mariam-baghdishian-deportation-destination"
+      ],
+      "places": [
+        "deir"
+      ],
+      "period": "ottoman",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-karapetian-mardin-camp-names",
+      "title": "أين كان موضع الخيام في رواية مكرتيش كارابيتيان؟",
+      "summary": "تعيّن الشهادة ماردين في مسير الأسرة وتذكر عمل الأمّ بالخياطة.",
+      "next": "مقابلة أصل الإفادة وخرائط الطريق ومواضع القطار في زمن الشاهد.",
+      "refs": [
+        "agmi-mkrtich-karapetian-testimony139"
+      ],
+      "works": [
+        "deir-mkrtich-karapetian-mardin-and-sewing"
+      ],
+      "places": [
+        "mardin-city",
+        "deir"
+      ],
+      "period": "ottoman",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-moutafian-grandfather-origin-record",
+      "title": "ما الرسم الأصلي لاسم قرية جدّ أسرة موتافيان؟",
+      "summary": "يحفظ المصدر اسمَ الجدّ ورواية قدومه من قرب أورفا، ويورد للقرية صيغتين في العرض.",
+      "next": "مقابلة رواية الأسرة بقيد القرية وأسماء العائلات في محفوظات المنشأ.",
+      "refs": [
+        "agmi-hakob-moutafian-deir-family-testimony",
+        "svazlyan-armenology-moutafian-2016-transcript"
+      ],
+      "works": [
+        "deir-moutafian-grandfather-and-household-account"
+      ],
+      "places": [
+        "deir"
+      ],
+      "period": "recent",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-arto-pharmacy-wartime-register",
+      "title": "هل يرد آرتو في سجلّ مهن الدير زمن الحرب؟",
+      "summary": "يميز نصّ بلكيند بين صيدليّ باسم آرتو ورسم غير مؤكّد لاسم الطبيب.",
+      "next": "مقابلة الأصل بلغته وسجلات الصيدليّات والمشفى من زمن الرحلة.",
+      "refs": [
+        "agmi-eitan-belkind-civilian-encounters-1979"
+      ],
+      "works": [
+        "deir-eitan-belkind-pharmacist-arto-wartime-account"
+      ],
+      "places": [
+        "deir"
+      ],
+      "period": "ottoman",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-makaryan-memoir-dated-derzor-pages",
+      "title": "ما صفحات المذكرات التي يروي فيها ماكاريان أيام الدير؟",
+      "summary": "خبر العرض يصف إيداع المذكرات وإعدادها ويربط الدير بسيرة صاحبها.",
+      "next": "معاينة الطبعة لتعيين صفحات الدير وإحالات المحقق إلى الشواهد التي استعملها.",
+      "refs": [
+        "agmi-tigran-makaryan-memoir-launch-may2025"
+      ],
+      "works": [
+        "deir-tigran-makaryan-memoir-archive-2025"
+      ],
+      "places": [
+        "deir"
+      ],
+      "period": "recent",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-2017-aleppo-housing-origin-split",
+      "title": "هل يتاح جدول يفصل بلد المنشأ عن وضع المأوى في ريف حلب؟",
+      "summary": "تعطي نشرة كانون الأوّل أعدادًا بحسب نوع السكن وتجمع النازحين القادمين من الرقة والدير.",
+      "next": "البحث عن تفصيل مصفوفة بلد المنشأ ونوع الإيواء في تجمعات ريف حلب.",
+      "refs": [
+        "acu-dec2017-raqqa-deir-housing-aleppo"
+      ],
+      "works": [
+        "deir-raqqa-displaced-housing-rural-aleppo-dec2017"
+      ],
+      "places": [
+        "deir",
+        "raqqa",
+        "jerablus-town"
+      ],
+      "period": "recent",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-2025-areesha-nahiya-follow-up",
+      "title": "ما نواحي دير الزور التي استقبلت أسر دفعتَي العريشة في أيّار ٢٠٢٥؟",
+      "summary": "تتفق النشرتان على العدد وتاريخَي الرحلة، وتسمّيان المحافظة على وجه الإجمال.",
+      "next": "طلب تقرير وصول مجمّع يوزّع المقاصد ويفصّل توقيت الوصول والإقامة.",
+      "refs": [
+        "unhcr-areesha-two-movements-may2025",
+        "ocha-areesha-deir-27may2025-report6"
+      ],
+      "works": [
+        "deir-areesha-facilitated-returns-may2025"
+      ],
+      "places": [
+        "deir",
+        "areesha-shelter-area"
+      ],
+      "period": "recent",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-2026-ddd-followup-intents",
+      "title": "كيف تغيّرت خطط العودة بعد مسح آذار ٢٠٢٦؟",
+      "summary": "يفصل التقييم خيارات اثنتي عشرة أسرة نازحة داخل العيّنة.",
+      "next": "مقابلة الفئات برصد لاحق ومجمّع للعودة والسكن يتّفق معها في تعريف الحالة.",
+      "refs": [
+        "ddd-march2026-deir-return-household-sample"
+      ],
+      "works": [
+        "deir-ddd-household-intent-march2026"
+      ],
+      "places": [
+        "deir",
+        "mayadin",
+        "abu-kamal",
+        "hajin"
+      ],
+      "period": "recent",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-2026-unhcr-two-returns-durable-residence",
+      "title": "ما الذي تقوله المتابعة عن دوام الإقامة بعد العودة إلى المحافظة؟",
+      "summary": "تقدّر الخريطتان مجموعين بحسب مسار العودة وتاريخ ٢١ أيّار ٢٠٢٦.",
+      "next": "طلب إحصاء إقامة مجمّع لاحق يعيّن فئات العودة والنواحي المغطاة وكيفية رصد الحركة المتكرّرة.",
+      "refs": [
+        "unhcr-deir-internal-returns-21may2026",
+        "unhcr-deir-external-returns-21may2026"
+      ],
+      "works": [
+        "deir-unhcr-internal-and-cross-border-returns-21may2026"
+      ],
+      "places": [
+        "deir"
+      ],
+      "period": "recent",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-2018-shelter-counting-unit",
+      "title": "متى يشير المأوى إلى مسكن واحد ومتى يكون مرفقًا تتشاركه الأسر؟",
+      "summary": "يورد مسح ريتش معدلًا للمأوى في ستّ نواحٍ وجداول وثائق الإشغال.",
+      "next": "مقابلة دليل المقابلة وتعريفاته بجداول المساكن مع ضبط وحدة الإشغال.",
+      "refs": [
+        "reach-deir-shelter-key-informants-aug2018",
+        "reach-deir-housing-occupancy-documents-aug2018"
+      ],
+      "works": [
+        "deir-reach-shelter-documents-six-subdistricts-2018"
+      ],
+      "places": [
+        "deir",
+        "al-kasra-nahiya-deir",
+        "al-suwar-town",
+        "thiban-nahiya"
+      ],
+      "period": "recent",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-huweiqa-hamidiyya-reoccupation-service-ledger",
+      "title": "كيف يتوزّع ترميم البيوت وعودة الخدمات بين الحويقة والحميديّة؟",
+      "summary": "تصف المقابلات أعمالًا نفّذها أصحاب المساكن والمحالّ، ويؤرّخ خبر المشروع العمل في الرشديّة.",
+      "next": "مقابلة إحصاء مجمّع لأشغال الخدمات وعودة الإقامة بحسب الحيّ والفترة.",
+      "refs": [
+        "snack-syrian-deir-returned-huweiqa-hamidiya-dec2026",
+        "sana-deir-rashdiyah-rubble-launch-sept2026"
+      ],
+      "works": [
+        "deir-huweiqa-hamidiyya-home-and-shop-returns-dec2026"
+      ],
+      "places": [
+        "deir",
+        "huweiqa",
+        "hamidiyya-deir-city",
+        "rashdiyah"
       ],
       "period": "recent",
       "status": "مفتوح"
@@ -36106,6 +36787,1327 @@
         "aleppo-city"
       ],
       "question": "deir-gazette-273-1922-areal-scope"
+    },
+    {
+      "id": "deir-areesha-civil-documentation-december2017",
+      "title": "أوراق النازحين ومشروع العودة إلى الدير في رصد العريشة سنة ٢٠١٧",
+      "summary": "ينقل تقرير كانون الأوّل دوافع العودة التي ذكرتها أسر في العريشة، ويضع فقد الأوراق والقدرة على الحركة في خلفيّة التقييم.",
+      "scope": "تقرير الوضع ٢٠ عن شمال شرقي سوريا، مع ضبط ما يخصّ العريشة وما يخصّ الحماية في النطاق الأوسع.",
+      "related": [
+        "deir-areesha-refuge-and-flood-2018",
+        "deir-return-busayrah-qusoor-november-2017"
+      ],
+      "sections": [
+        {
+          "id": "site",
+          "title": "من كان في موقع العريشة؟",
+          "text": "قدّر التقرير وجود ٢١٬٥٩٩ شخصًا في العريشة في الرصد المذكور، وكانت أغلبيّتهم من محافظة دير الزور بحسبه. ويذكر تراجع العدد مقارنة بأواخر تشرين الأوّل واستمرار قدوم أشخاص إلى الموقع.",
+          "grade": "original",
+          "refs": [
+            "ocha-northeast-dec2017-civil-documents-areesha"
+          ]
+        },
+        {
+          "id": "documentation",
+          "title": "الوثائق شرطًا في بعض المعاملات",
+          "text": "أشار التقرير إلى أثر نقص الأوراق المدنيّة أو فقدها على التنقّل والمعاملات في نطاق الرصد. وذكر قيودًا تتصل بالكفالة حين يريد النازحون الخروج من مواقع الإيواء والاستقرار ضمن تجمعات مضيفة في الحسكة والرقة.",
+          "grade": "original",
+          "refs": [
+            "ocha-northeast-dec2017-civil-documents-areesha"
+          ]
+        },
+        {
+          "id": "views",
+          "title": "العودة في أقوال من جرت استشارتهم",
+          "text": "ذكر من استشارهم شركاء الحماية في العريشة رغبتهم في العودة إلى الدير للمحافظة على الممتلكات والعمل، وعبّروا في الوقت نفسه عن قلقهم من الأوضاع ونقص الخدمات. وتبقى معرفة ما حدث بعد العودة رهينة رصد مؤرّخ لأماكن المقصد.",
+          "grade": "single",
+          "refs": [
+            "ocha-northeast-dec2017-civil-documents-areesha"
+          ]
+        }
+      ],
+      "also": [],
+      "axis": "migration",
+      "period": "recent",
+      "topic": "وثائق النازحين والإقامة",
+      "focus": "صلة الثبوتيّات بالسكن والعودة في شهادة تقرير ميدانيّ",
+      "batch": 10,
+      "edition": 25,
+      "places": [
+        "deir",
+        "areesha-shelter-area",
+        "hasakeh-city",
+        "raqqa"
+      ]
+    },
+    {
+      "id": "deir-raqqa-displaced-housing-rural-aleppo-dec2017",
+      "title": "المأوى في ريف حلب لنازحين من دير الزور والرقة سنة ٢٠١٧",
+      "summary": "يعرض تقرير وحدة تنسيق الدعم أشكال السكن التي اعتمد عليها أشخاص من المحافظتين في تجمعات من ريف حلب في كانون الأوّل ٢٠١٧.",
+      "scope": "تقديرات مجمّعة لدير الزور والرقة في تقرير واحد، مع الإبقاء على مناطق الرصد والفئات السكنيّة كما سمّاها.",
+      "related": [
+        "deir-raqqa-arrivals-and-departures-june-2017",
+        "deir-areesha-civil-documentation-december2017"
+      ],
+      "sections": [
+        {
+          "id": "tenure",
+          "title": "الإيجار والاستضافة",
+          "text": "يورد التقرير ١٦٬٣٤٨ شخصًا في مساكن مستأجرة و١٢٬٦٣٩ يقيمون لدى أُسر مضيفة. ويجمع التقرير في الموضع نفسه نازحين من دير الزور والرقة ضمن مناطق الرصد في ريف حلب.",
+          "grade": "original",
+          "refs": [
+            "acu-dec2017-raqqa-deir-housing-aleppo"
+          ]
+        },
+        {
+          "id": "collective",
+          "title": "مراكز جماعيّة ومبان غير مكتملة",
+          "text": "يسجّل الفصل ٦٬٩٥٨ شخصًا في مراكز إيواء جماعيّ في نطاق الباب وجرابلس، ويورد ٣٬٧٤٥ في أبنية غير مكتملة. ويفرد السكن في المخيمات في فئة أخرى ضمن تقديراته.",
+          "grade": "original",
+          "refs": [
+            "acu-dec2017-raqqa-deir-housing-aleppo"
+          ]
+        },
+        {
+          "id": "coverage",
+          "title": "تعيين حصة النازحين القادمين من الدير",
+          "text": "تتيح الفئات قراءة تنوّع ترتيبات السكن في نطاق التقرير. ولتعيين حصة القادمين من دير الزور في كل فئة يُطلب جدول يجمع بلد المنشأ ونوع الإقامة والتوقيت على المستوى نفسه.",
+          "grade": "unresolved",
+          "refs": [
+            "acu-dec2017-raqqa-deir-housing-aleppo"
+          ]
+        }
+      ],
+      "also": [],
+      "axis": "migration",
+      "period": "recent",
+      "topic": "السكن في أماكن النزوح",
+      "focus": "التمييز بين الاستضافة والإيجار والمأوى الجماعيّ ونطاق العدّ",
+      "batch": 10,
+      "edition": 25,
+      "places": [
+        "deir",
+        "raqqa",
+        "aleppo-city",
+        "jerablus-town"
+      ],
+      "question": "deir-2017-aleppo-housing-origin-split"
+    },
+    {
+      "id": "deir-kisreh-muhasan-tabni-sur-july2023-estimates",
+      "title": "الكسرة وموحسن والتبنّي والصور في تقدير سكّان تمّوز ٢٠٢٣",
+      "summary": "يفصّل ملحق الاحتياجات أربع نواحٍ من منطقة دير الزور ويربط كلّ تقدير بفئات السكان، مع عمود مستقلّ للاحتياجات الإنسانيّة.",
+      "scope": "تقديرات فريق السكان في تمّوز ٢٠٢٣ من ملحق تقرير الاحتياجات لسنة ٢٠٢٤، على مستوى الناحية.",
+      "related": [
+        "deir-1994-2004-district-totals-jica-annex",
+        "deir-central-eastern-cantons-displacement-method-2021"
+      ],
+      "sections": [
+        {
+          "id": "first-rows",
+          "title": "الكسرة وموحسن",
+          "text": "في ناحية الكسرة يورد الجدول ١٢٤٬٥٧٢ شخصًا إجمالًا، منهم ٣٦٬٣٩٥ في عمود النازحين و٤٤ في عمود العائدين من تلقاء أنفسهم. وفي ناحية موحسن يورد ١٩٬٠٢٤ شخصًا، وصفرًا في خانة النازحين و٨٢٠ في خانة العائدين.",
+          "grade": "original",
+          "refs": [
+            "ocha-hno2024-deir-july2023-subdistricts"
+          ]
+        },
+        {
+          "id": "other-rows",
+          "title": "التبنّي والصور",
+          "text": "يورد الملحق ٨٣٬٩٧١ شخصًا لِناحية التبنّي، منها ١٬٦٣٠ في فئة العائدين. وفي الصور يظهر ٤١٬٧٦٠ شخصًا، منهم ٦٬١١٣ نازحًا و١٩٠ عائدًا. ويندرج تقدير الاحتياجات العامّ في خانة منفصلة عن هذه الفئات.",
+          "grade": "original",
+          "refs": [
+            "ocha-hno2024-deir-july2023-subdistricts"
+          ]
+        },
+        {
+          "id": "method",
+          "title": "زمن التقدير وزمن نشر التقرير",
+          "text": "يؤرّخ الملحق بيانات السكان في تمّوز ٢٠٢٣، ويحمل التقرير سنة ٢٠٢٤ في عنوانه. ويشرح مبحث المنهج اجتماع معطيات قطاعية ومراجعة خبراء ودراسات حاجات. ولهذا تُقرأ خانة الحاجة بصفتها تقديرًا منفصلًا من المجاميع السكانيّة.",
+          "grade": "original",
+          "refs": [
+            "ocha-hno2024-deir-july2023-subdistricts",
+            "ocha-hno2024-method-jiaf-2"
+          ]
+        }
+      ],
+      "also": [],
+      "axis": "migration",
+      "period": "recent",
+      "topic": "تقديرات السكان بحسب الناحية",
+      "focus": "مقارنة أعمدة السكان والنازحين والعائدين في أربع نواحٍ",
+      "batch": 10,
+      "edition": 25,
+      "places": [
+        "deir",
+        "al-kasra-nahiya-deir",
+        "tabni-town",
+        "al-suwar-town",
+        "muhasan-town"
+      ]
+    },
+    {
+      "id": "deir-areesha-facilitated-returns-may2025",
+      "title": "عودة دفعتين من العريشة إلى دير الزور في أيّار ٢٠٢٥",
+      "summary": "تُسجّل نشرتان من أيّار عودة مئة أسرة تضمّ ٥٢٦ شخصًا في دفعتين، وتضع المفوضية العدد في سياق إجماليّ مغادرات العريشة.",
+      "scope": "الدفعتان الرابعة والخامسة في ١٥ و١٨ أيّار، مع فصل العدد المصرّح لمقصد الدير عن الإجمالي الأوسع.",
+      "related": [
+        "deir-areesha-civil-documentation-december2017",
+        "deir-raqqa-camp-convoys-november-2026"
+      ],
+      "sections": [
+        {
+          "id": "dates",
+          "title": "يومان لدفعتين",
+          "text": "تذكر المفوضية أن الحركة الرابعة والخامسة من العريشة حصلتا في ١٥ و١٨ أيّار ٢٠٢٥. وتضع النشرة مئة أسرة تضمّ ٥٢٦ شخصًا في الحصيلة المشتركة للدفعتين إلى مناطق المنشأ في دير الزور.",
+          "grade": "original",
+          "refs": [
+            "unhcr-areesha-two-movements-may2025",
+            "ocha-areesha-deir-27may2025-report6"
+          ]
+        },
+        {
+          "id": "departure",
+          "title": "كلّ مغادرات الموقع في نشرة المفوضية",
+          "text": "تعطي نشرة ٢٢ أيّار إجمالي مغادرة بلغ ٣٥٦ أسرة تضمّ ١٬٨٧٨ شخصًا. وتوضح أن هذا الإجمالي يشمل من يسّرت لهم المفوضية العودة ومن نظّموها بأنفسهم. لذلك يُقرأ بوصفه عددًا عامًا للمغادرات المذكورة.",
+          "grade": "original",
+          "refs": [
+            "unhcr-areesha-two-movements-may2025"
+          ]
+        },
+        {
+          "id": "followup",
+          "title": "من إعلان الوصول إلى الإقامة اللاحقة",
+          "text": "يربط التقريران الدفعتين بمناطق منشأ في محافظة دير الزور. ويبقى توزيع الأُسر بحسب ناحية العودة ومدّة إقامتها فيها بحاجة إلى متابعة مجمّعة بعد تاريخ الرحلة.",
+          "grade": "unresolved",
+          "refs": [
+            "unhcr-areesha-two-movements-may2025",
+            "ocha-areesha-deir-27may2025-report6"
+          ]
+        }
+      ],
+      "also": [],
+      "axis": "migration",
+      "period": "recent",
+      "topic": "العودة من الإيواء خارج المحافظة",
+      "focus": "وحدة الأسرة والفرد ونطاق الدفعة والمغادرة الكلّية",
+      "batch": 10,
+      "edition": 25,
+      "places": [
+        "deir",
+        "areesha-shelter-area",
+        "hasakeh-city"
+      ],
+      "question": "deir-2025-areesha-nahiya-follow-up"
+    },
+    {
+      "id": "deir-cba-idp-share-feb2025-apr2026",
+      "title": "رصيد النازحين في دير الزور بين جولتي شباط ٢٠٢٥ ونيسان ٢٠٢٦",
+      "summary": "تنقل وكالة الاتحاد الأوروبيّ للجوء تقديرين من جولتَي تتبّع للسكان، وتذكر لكلّ منهما عدد النازحين ونسبتهم التقريبيّة من سكان المحافظة.",
+      "scope": "محافظة دير الزور، مع اعتماد صياغة النقل المقارن وتوثيق مصدر الجولة الافتتاحيّة.",
+      "related": [
+        "deir-unhcr-intended-destinations-april2025",
+        "deir-population-mobility-september-2026"
+      ],
+      "sections": [
+        {
+          "id": "categories",
+          "title": "فئات الرصد في الجولة الافتتاحيّة",
+          "text": "تشرح المنظمة الدوليّة للهجرة أن جولات التتبّع تحصر ضمن فئاتها النازحين داخل البلاد والعائدين من النزوح والواصلين من الخارج، مع سكان الإقامة. وهذا التبويب يعرّف رصيد النازحين ضمن تقدير سكان المحافظة في تاريخ معيّن.",
+          "grade": "original",
+          "refs": [
+            "iom-baseline-feb2025-overview-deir"
+          ]
+        },
+        {
+          "id": "comparison",
+          "title": "عدد ونسبة في تاريخين",
+          "text": "تورد المقارنة الصادرة عن وكالة الاتحاد الأوروبيّ للجوء نحو ٦٨٬٥٠٠ نازح من حوالى ١٫٣٧ مليون شخص في شباط ٢٠٢٥، ونحو ٢٨ ألف نازح من حوالى ١٫٤ مليون شخص في نيسان ٢٠٢٦. وتنسب إليهما نسبتي ٥ و٢ في المئة تقريبًا.",
+          "grade": "single",
+          "refs": [
+            "euaa-deir-idp-stocks-feb2025-apr2026"
+          ]
+        },
+        {
+          "id": "change",
+          "title": "تفسير تغيّر الرصيد",
+          "text": "تفيد المقارنة في متابعة تغير التقدير على مستوى المحافظة. ولفصل ما ينجم عن العودة أو الانتقال مجددًا أو تغيّر التغطية، تُطلب جداول الحركة بين التاريخين وطريقة تحديث نقاط الرصد.",
+          "grade": "unresolved",
+          "refs": [
+            "euaa-deir-idp-stocks-feb2025-apr2026",
+            "iom-baseline-feb2025-overview-deir"
+          ]
+        }
+      ],
+      "also": [],
+      "axis": "migration",
+      "period": "recent",
+      "topic": "أرصدة النازحين عبر الزمن",
+      "focus": "مقارنة لقطة للسكان في وقتين وتعيين حدود دلالتها",
+      "batch": 10,
+      "edition": 25,
+      "places": [
+        "deir"
+      ]
+    },
+    {
+      "id": "deir-ddd-household-intent-march2026",
+      "title": "توقيت العودة كما أجابت عنه اثنتا عشرة أسرة نازحة في مسح آذار ٢٠٢٦",
+      "summary": "يرصد المسح خمسة مواقع في دير الزور ويفرد إجابات اثنتي عشرة أسرة نازحة ضمن عينة من مئتي أسرة.",
+      "scope": "مسح جمعية أطبّاء العالم في آذار ٢٠٢٦، مع إسناد النسب إلى مقاماتها المعلنة.",
+      "related": [
+        "deir-cba-idp-share-feb2025-apr2026",
+        "deir-2026-communities-return-housing"
+      ],
+      "sections": [
+        {
+          "id": "coverage",
+          "title": "خمس نقاط جمع في المحافظة",
+          "text": "تذكر مقدّمة التقرير مئتي أسرة في الميادين ومدينة الدير والبوكمال والحسينيّة وهجين. ويقدّم الناشر النتائج بوصفها دليلًا على أوضاع المواقع التي شملها المسح.",
+          "grade": "original",
+          "refs": [
+            "ddd-march2026-deir-return-household-sample"
+          ]
+        },
+        {
+          "id": "subsample",
+          "title": "اثنتا عشرة أسرة ومواعيد مقترحة",
+          "text": "في مجموعة الأسر النازحة الاثنتي عشرة يذكر المسح ٤١٫٧٪ للعودة المباشرة و٢٥٪ للعودة التدريجيّة، و٢٥٪ لانتظار استقرار أكبر و٨٫٣٪ لمن لم يحسموا قرارهم. ويَرِد السؤال هنا عن الخطوة التي كانت الأسرة تفكّر فيها.",
+          "grade": "original",
+          "refs": [
+            "ddd-march2026-deir-return-household-sample"
+          ]
+        },
+        {
+          "id": "obstacles",
+          "title": "الموانع والموعد في لغة المقابلة",
+          "text": "يعرض المسح نقص الخدمات والسكن المتضرّر والمخاوف على السلامة في تفسير الحواجز التي ذكرتها الأسر. ويمكن سؤال المجموعة نفسها في متابعة لاحقة عن الخطوات التي تحقّقت بعد المقابلات ومدى استمرار الإقامة.",
+          "grade": "unresolved",
+          "refs": [
+            "ddd-march2026-deir-return-household-sample"
+          ]
+        }
+      ],
+      "also": [],
+      "axis": "migration",
+      "period": "recent",
+      "topic": "نيّات العودة في المسوح الأسريّة",
+      "focus": "كيف تتغير دلالة النسبة عند تخصيصها للأسر النازحة داخل العينة",
+      "batch": 10,
+      "edition": 25,
+      "places": [
+        "deir",
+        "mayadin",
+        "abu-kamal",
+        "hajin"
+      ],
+      "question": "deir-2026-ddd-followup-intents"
+    },
+    {
+      "id": "deir-unhcr-internal-and-cross-border-returns-21may2026",
+      "title": "دير الزور في خريطتَي العودة الداخليّة والعودة من الخارج في أيّار ٢٠٢٦",
+      "summary": "تقيس خريطتان للمفوضية في اليوم نفسه مسارين مختلفين. تظهر دير الزور فيهما بتقدير ٢٣٩٬٧٥٢ عائدًا من النزوح الداخليّ و٤٤٬٦٣٦ عائدًا من الخارج.",
+      "scope": "الخريطتان المؤرّختان في ٢١ أيّار ٢٠٢٦، مع قراءة فترة التقدير ومقامه وهامش كلّ خريطة كما طُبع.",
+      "related": [
+        "deir-unhcr-intended-destinations-april2025",
+        "deir-cba-idp-share-feb2025-apr2026"
+      ],
+      "sections": [
+        {
+          "id": "inner",
+          "title": "دائرة دير الزور في خريطة العائدين من النزوح",
+          "text": "تضع خريطة النزوح الداخليّ محافظة دير الزور عند ٢٣٩٬٧٥٢ عائدًا في ٢١ أيّار. ويظهر في عنوان الرسم إجمالي وطنيّ قدره ١٬٩١٢٬١٩٢ عائدًا بين كانون الأوّل ٢٠٢٤ وتاريخ الخريطة.",
+          "grade": "original",
+          "refs": [
+            "unhcr-deir-internal-returns-21may2026"
+          ]
+        },
+        {
+          "id": "external",
+          "title": "دائرة المحافظة في خريطة العودة من الخارج",
+          "text": "في خريطة العائدين من خارج سوريا ظهر ٤٤٬٦٣٦ تحت اسم دير الزور. ويضع الرسم مجموع العودة الوطنيّة عند ١٬٦٥١٬١٥١ منذ ٨ كانون الأوّل ٢٠٢٤. وتذكر ملاحظة الناشر أنّ التقدير يشمل مسجّلين وغير مسجّلين وأشخاصًا في العبور.",
+          "grade": "original",
+          "refs": [
+            "unhcr-deir-external-returns-21may2026"
+          ]
+        },
+        {
+          "id": "scope",
+          "title": "السؤال الذي تجيب عنه كلّ خريطة",
+          "text": "يقدّم الرسمان توزيعًا بحسب المحافظة لفئتَي عودة مختلفتين. وتحتاج معرفة الانتقال المتكرر، أو بلوغ بلدة بعينها، أو الإقامة المستقرّة إلى جداول أو مشاهدات تضبط تواريخ الحركة ومجال العدّ.",
+          "grade": "unresolved",
+          "refs": [
+            "unhcr-deir-internal-returns-21may2026",
+            "unhcr-deir-external-returns-21may2026"
+          ]
+        }
+      ],
+      "also": [],
+      "axis": "migration",
+      "period": "recent",
+      "topic": "خرائط العودة السكانيّة",
+      "focus": "مقابلة فئات العودة الداخليّة والعودة العابرة للحدود",
+      "batch": 10,
+      "edition": 25,
+      "places": [
+        "deir",
+        "raqqa",
+        "hasakeh-city"
+      ],
+      "question": "deir-2026-unhcr-two-returns-durable-residence"
+    },
+    {
+      "id": "deir-baedeker-route53-travel-stages-1906",
+      "title": "دير الزور في منازل دليل بايديكر بين حلب وبغداد",
+      "summary": "يضع دليل ١٩٠٦ الدير على الطريق الثالث والخمسين، ويعطي زمنًا للرحلة الكاملة وأوقاتًا منفصلة للمراحل القريبة من المدينة.",
+      "scope": "الطبعة الإنكليزيّة الرابعة من دليل بايديكر، ص ٤١١–٤١٢، مع اعتماد الأوقات الواردة في وصف الطريق.",
+      "related": [
+        "deir-badiya-road-kurd-ali-1927",
+        "deir-mayadin-boukamal-road-segments"
+      ],
+      "sections": [
+        {
+          "id": "whole",
+          "title": "مدّة المسار في دليل الرحلات",
+          "text": "يضع الدليل الطريق بين حلب وبغداد في مسير على الفرات يتراوح بين ٢٢ و٢٥ يومًا. ويصف استعمال العربات على خطّ القوافل، ويذكر بدائل نقل الأمتعة والتزوّد بالطعام. جاءت هذه المعلومات في صدر الطريق ٥٣.",
+          "grade": "original",
+          "refs": [
+            "baedeker-aleppo-baghdad-route53-deir-1906"
+          ]
+        },
+        {
+          "id": "stages",
+          "title": "المراحل على طرفَي الدير",
+          "text": "في الطريق باتجاه الشرق يضع الدليل ثماني ساعات ونصفًا بين طريف والدير. وبعد الدير يذكر نحو ثماني ساعات إلى المجرى أسفل مصبّ الخابور، ثمّ ساعة إلى الميادين، ويعطي تسع ساعات ونصفًا في وصف متابعة الطريق نحو البوكمال.",
+          "grade": "original",
+          "refs": [
+            "baedeker-aleppo-baghdad-route53-deir-1906"
+          ]
+        },
+        {
+          "id": "reuse",
+          "title": "منزلة مدوّنة على طريق متغيّر",
+          "text": "يصف الدليل استمرار المسير بمحاذاة الضفّة اليمنى ومفارقة بعض التعرّجات عبر مسالك أقصر. ويمكن مقابلة أزمنة الدليل بقيود الرحلات الفرديّة لتعيين مواضع المبيت ومعرفة أثر وسيلة النقل ومنسوب النهر على برنامج المسير.",
+          "grade": "unresolved",
+          "refs": [
+            "baedeker-aleppo-baghdad-route53-deir-1906"
+          ]
+        }
+      ],
+      "also": [],
+      "axis": "geography",
+      "period": "ottoman",
+      "topic": "منازل الرحلات",
+      "focus": "التفريق بين مدة خطّ حلب–بغداد ومراحل السفر قرب الدير",
+      "batch": 10,
+      "edition": 25,
+      "places": [
+        "deir",
+        "raqqa",
+        "mayadin",
+        "abu-kamal",
+        "aleppo-city",
+        "baghdad-city"
+      ],
+      "question": "deir-baedeker-1906-stage-table-crosswalk"
+    },
+    {
+      "id": "deir-population-in-baedeker-and-musil-1906-1912",
+      "title": "سكّان مدينة دير الزور في دليل بايديكر ورحلة موزيل",
+      "summary": "يورد بايديكر تقديرًا عامًا للمدينة، ويسمّي موزيل فئات من السكان في وصف زيارة ١٩١٢. يحفظ الأرشيف ألفاظ كلّ مصدر وحدود أعداده.",
+      "scope": "مقارنة وصفَين مطبوعين لمدينة الدير في مطلع القرن العشرين، من دون تحويل التقديرات إلى نتائج تعداد.",
+      "related": [
+        "britannica-deir-town-and-sanjak",
+        "deir-anne-blunt-serai-visitors-and-christian-count-1878"
+      ],
+      "sections": [
+        {
+          "id": "guide",
+          "title": "رقم المدينة في دليل ١٩٠٦",
+          "text": "يقدّر بايديكر سكان دير الزور بسبعة إلى ثمانية آلاف شخص، ويذكر منهم نحو سبعمئة مسيحيّ. يرد الرقم عقب اسم المدينة وعلى صفحة مسير الفرات، وتخلو الفقرة من بيان تاريخ إجراء العدّ وطريقته.",
+          "grade": "original",
+          "refs": [
+            "baedeker-aleppo-baghdad-route53-deir-1906"
+          ]
+        },
+        {
+          "id": "musil",
+          "title": "أسماء فئات في وصف سنة ١٩١٢",
+          "text": "يذكر موزيل أربعة آلاف مسلم ونحو ثمانمئة مسيحيّ سمّاهم بالسريان الكاثوليك وفق صياغة الفقرة وبصحبتهم ستّمئة من الأرمن الكاثوليك، ويذكر مئتي يهوديّ. ويربط هذه الأسماء بوصفه للمدينة ويذكر موضعَي عبادة لدى الأرمن والسريان.",
+          "grade": "original",
+          "refs": [
+            "musil-middle-euphrates-deir-chapter1-1927",
+            "google-books-musil-middle-euphrates-1927-record"
+          ]
+        },
+        {
+          "id": "bounds",
+          "title": "كيف تُقارَن فئات التقديرين؟",
+          "text": "يعطي الدليل نطاقًا لإجمالي المدينة وفئة للمسيحيّين مجتمعة، فيما يسمّي نصّ موزيل فئات أكثر تفصيلًا بصياغته. وتحتاج المقارنة العدديّة بين عامين إلى بيان حدود المدينة والفئات المشمولة ووقت تسجيل كلّ تقدير.",
+          "grade": "unresolved",
+          "refs": [
+            "baedeker-aleppo-baghdad-route53-deir-1906",
+            "musil-middle-euphrates-deir-chapter1-1927"
+          ]
+        }
+      ],
+      "also": [],
+      "axis": "migration",
+      "period": "ottoman",
+      "topic": "تقديرات السكان في الرحلات",
+      "focus": "تعريف وحدة التقدير واختلاف فئات السكان بين شاهدين",
+      "batch": 10,
+      "edition": 25,
+      "places": [
+        "deir",
+        "old-deir"
+      ],
+      "question": "deir-baedeker-musil-urban-count-origins"
+    },
+    {
+      "id": "deir-mahalls-in-musil-arrival-april1912",
+      "title": "المحلّات والسراي في وصف موزيل للمدينة سنة ١٩١٢",
+      "summary": "يضع موزيل السراي على الفرات بين محلّتَي عبد العزيز والشيخ ياسين ويورد أسماء ستّ محلّات رآها من معالم المدينة.",
+      "scope": "ص ١–٢ من طبعة «الفرات الأوسط» لسنة ١٩٢٧، مع تمييز مواضع الوصف عن حدود الأحياء المدونة لاحقًا.",
+      "related": [
+        "deir-anne-blunt-approach-and-serai-jan1878",
+        "jbeila-baaijin-and-rdeisat"
+      ],
+      "sections": [
+        {
+          "id": "arrival",
+          "title": "الوصول من جهة البشري",
+          "text": "يؤرّخ موزيل الوصول إلى دير الزور في ٨ نيسان ١٩١٢ بعد عبور البشري. ويضع المدينة على الضفة اليمنى قبالة جزيرة، ويصف الحدائق والحقول من جهة والأرض المكشوفة من جهة أخرى.",
+          "grade": "original",
+          "refs": [
+            "musil-middle-euphrates-deir-chapter1-1927",
+            "google-books-musil-middle-euphrates-1927-record"
+          ]
+        },
+        {
+          "id": "mahalls",
+          "title": "ستّة أسماء وموضع للسراي",
+          "text": "يسمّي موزيل الشيخ ياسين وأبو عبد في رسمه اللاتيني والرشديّة والجامع الكبير والوسط وعبد العزيز. ويضع السراي على الضفة بين عبد العزيز والشيخ ياسين. تساعد هذه المقابلة في ربط اسم السراي بالوصف المكاني الذي عاينه.",
+          "grade": "original",
+          "refs": [
+            "musil-middle-euphrates-deir-chapter1-1927"
+          ]
+        },
+        {
+          "id": "outskirts",
+          "title": "ما يمكن تعيينه في أطراف المدينة",
+          "text": "يذكر الوصف ثكنة في جهة الشمال ومستوطنة شركسيّة أبعد منها وبساتين الصالحيّة إلى الشمال. وتبقى معرفة حدود المحلّات وتطابق اسم كلّ موضع مع استعمال لاحق مهمة لخرائط البلديّة والمخططات العقارية.",
+          "grade": "unresolved",
+          "refs": [
+            "musil-middle-euphrates-deir-chapter1-1927"
+          ]
+        }
+      ],
+      "also": [],
+      "axis": "geography",
+      "period": "ottoman",
+      "topic": "معالم المدينة وأسماء المحلّات",
+      "focus": "أسماء المحلّات كما نقلها الرحّالة وموقع السراي بين اثنتين منها",
+      "batch": 10,
+      "edition": 25,
+      "places": [
+        "deir",
+        "old-deir",
+        "sheikh-yasin",
+        "rashdiyah",
+        "musil-deir-serai-1912-description"
+      ],
+      "question": "deir-musil-serai-and-mahalls-map-key"
+    },
+    {
+      "id": "deir-musil-wool-butter-and-river-grain-1912",
+      "title": "الصوف والسمن والحبوب في وصف موزيل لتجارة الدير",
+      "summary": "يفصل موزيل بين أسواق المصنوعات الصوفيّة، وتجارة السمن مع دمشق، ونقل الحبوب بالطرّادات من البيرة إلى الفلوجة.",
+      "scope": "وصف التجارة في مطلع الفصل الأوّل من «الفرات الأوسط»، مع حفظ صيغة الرواية لأوقات النقل والأقيام.",
+      "related": [
+        "deir-short-caravan-links-1930s",
+        "deir-baedeker-route53-travel-stages-1906"
+      ],
+      "sections": [
+        {
+          "id": "products",
+          "title": "الصوف والسمن بين الدير ودمشق",
+          "text": "يصف موزيل شراء الصوف وصنع البسط والأغطية لأسواق أهل الزراعة والبادية. ويذكر شراء سمن الماعز والضأن وإرساله خاصّة إلى دمشق، وورود أقمشة من دمشق وحلب في الاتجاه المقابل.",
+          "grade": "original",
+          "refs": [
+            "musil-middle-euphrates-deir-chapter1-1927"
+          ]
+        },
+        {
+          "id": "grain",
+          "title": "أطواف الحبوب من البيرة إلى الفلوجة",
+          "text": "يصف النصّ شراء أطواف صغيرة في البيرة لتحميل القمح والشعير والإبحار في النهار. وينقل أن النزول إلى الفلوجة يستغرق ثمانية إلى عشرة أيام، ثمّ تُنقل عليهما الحبوب برًّا وتباع الأطواف في موضع الوصول.",
+          "grade": "single",
+          "refs": [
+            "musil-middle-euphrates-deir-chapter1-1927"
+          ]
+        },
+        {
+          "id": "upstream",
+          "title": "التجارة الصاعدة من العراق",
+          "text": "يذكر موزيل شراء سمن وسلع أخرى في العراق والتوقّف في تجمّعات للبيع على طريق الصعود. ويقدّر مدة رحلة المركب من الفلوجة إلى الدير بنحو شهرين. وتحتاج معرفة انتظامه إلى كشوف شحن أو سجلات أسعار على الطرفين.",
+          "grade": "unresolved",
+          "refs": [
+            "musil-middle-euphrates-deir-chapter1-1927"
+          ]
+        }
+      ],
+      "also": [],
+      "axis": "economy",
+      "period": "ottoman",
+      "topic": "التجارة وأسواق الفرات",
+      "focus": "مسارات السلع واتجاهها وفق وصف رحلة ١٩١٢",
+      "batch": 10,
+      "edition": 25,
+      "places": [
+        "deir",
+        "damascus-city",
+        "aleppo-city",
+        "baghdad-city"
+      ],
+      "question": "deir-musil-euphrates-freight-registers"
+    },
+    {
+      "id": "deir-bell-wali-ibn-nijris-interview-march1909",
+      "title": "والي أفندي بن نجرس وأخبار الدير في يوميّة ٥ آذار ١٩٠٩",
+      "summary": "تسمّي يوميّة بِلّ محاورها في الدير وتدوّن ما قاله عن الصحافة واللجنة المحليّة وأرضه في الميادين. وتعود بعض أقواله بصيغة أعمّ في الكتاب.",
+      "scope": "قيد ٥ آذار من أرشيف نيوكاسل والفقرة المقابلة من كتاب بِلّ، مع إبقاء الآراء لمسندها.",
+      "related": [
+        "deir-bell-kaza-border-march2-1909",
+        "bell-haji-fadhil-visit",
+        "deir-bell-qadi-debt-hearing-march1909"
+      ],
+      "sections": [
+        {
+          "id": "guest",
+          "title": "زيارة بتحيّة من الخوري",
+          "text": "تسجّل بِلّ قدوم رجل تسميه في نقلها «Wali Effend ibn Nijris». وتذكر أنه جاءها بعد رسالة تعريف من الخوري، وأن الحديث امتدّ من بعد الظهر إلى ما قبل الخامسة.",
+          "grade": "original",
+          "refs": [
+            "bell-1909-next"
+          ]
+        },
+        {
+          "id": "conversation",
+          "title": "أخبار عن الإدارة والأرض",
+          "text": "تسند اليوميّة إلى الزائر أخبارًا عن تبدّل الصدر الأعظم ودعوة تلقّاها للانضمام إلى اللجنة المحليّة. وتذكر قوله إنّ له أرضًا في الميادين، وإن ظروف الحماية والتمويل تؤثّر في استعداده للإنفاق على الريّ.",
+          "grade": "original",
+          "refs": [
+            "bell-1909-next"
+          ]
+        },
+        {
+          "id": "published",
+          "title": "تسمية المحاور في القيد الخاصّ",
+          "text": "يأتي خبر دعوة أحد الأصدقاء إلى اللجنة في الكتاب من دون تسمية ذلك الصديق في الفقرة. وتتيح اليوميّة تعيين اسم صاحب الزيارة. وتبقى صيغة الاسم العربيّة وسند الأرض بحاجة إلى شاهد مستقلّ.",
+          "grade": "unresolved",
+          "refs": [
+            "bell-1909-next",
+            "bell-amurath-deir-court-and-hosts-1911"
+          ]
+        }
+      ],
+      "also": [],
+      "axis": "people",
+      "period": "ottoman",
+      "topic": "أسماء ومحاورات في الرحلة",
+      "focus": "تعيين صاحب القول ومقابلة اسمه في اليوميّة مع صياغة الكتاب",
+      "batch": 10,
+      "edition": 25,
+      "places": [
+        "deir",
+        "mayadin"
+      ],
+      "question": "deir-wali-ibn-nijris-land-and-name-record"
+    },
+    {
+      "id": "deir-bell-qadi-debt-hearing-march1909",
+      "title": "مجلس القاضي ونزاع دَين في يوميّة بِلّ عند وصولها إلى الدير",
+      "summary": "توثّق يوميّة ٤ آذار ١٩٠٩ زيارة القاضي الذي كان يقوم بعمل المتصرّف، ومشهد نزاع بين تاجر وشيخ حضرت بِلّ جزءًا منه.",
+      "scope": "اليوميّة والكتاب للرحّالة نفسها. تُقرأ ملاحظاتها عن اللغة والإجراء بوصفها خبرًا عن جلسة زارتها.",
+      "related": [
+        "deir-bell-wali-ibn-nijris-interview-march1909",
+        "deir-anne-blunt-approach-and-serai-jan1878"
+      ],
+      "sections": [
+        {
+          "id": "acting",
+          "title": "زيارة القاضي في غياب المتصرّف",
+          "text": "تسجّل اليوميّة زيارة القاضي قبيل نهاية اليوم، وتذكر أنه كان يقوم بعمل المتصرّف في غيابه. ويضع الكتاب الزيارة في سياق عبور الرحّالة إلى المدينة وقضاء أشغال السفر.",
+          "grade": "original",
+          "refs": [
+            "bell-1909",
+            "bell-amurath-deir-court-and-hosts-1911"
+          ]
+        },
+        {
+          "id": "hearing",
+          "title": "تاجر وشيخ في مساءلة عن دَين",
+          "text": "تصف بِلّ دخول خصمين وتسمي أحدهما تاجرًا والآخر شيخًا. وتورد أنّ الحديث دار على دين، وتعلّق على تمكّن التاجر من التركيّة وتقديرها لمعرفة القاضي بالعربيّة.",
+          "grade": "original",
+          "refs": [
+            "bell-1909",
+            "bell-amurath-deir-court-and-hosts-1911"
+          ]
+        },
+        {
+          "id": "later",
+          "title": "الجلسة وما تُرك للتحرّي",
+          "text": "يذكر النصّ انصراف الخصمين بعد نقاش على أن تُستكمل الاستفسارات. ويظلّ تعيين رسم اسم القاضي ومآل الخصومة رهن ظهور سجلّ المحكمة أو وثيقة من زمن الزيارة.",
+          "grade": "unresolved",
+          "refs": [
+            "bell-1909",
+            "bell-amurath-deir-court-and-hosts-1911"
+          ]
+        }
+      ],
+      "also": [],
+      "axis": "institutions",
+      "period": "ottoman",
+      "topic": "الإدارة والمجلس في الشهادات الرحليّة",
+      "focus": "تعيين ما وقع في جلسة واحدة وما تركه القاضي للاستقصاء",
+      "batch": 10,
+      "edition": 25,
+      "places": [
+        "deir",
+        "old-deir"
+      ],
+      "question": "deir-qadi-1909-hearing-court-register"
+    },
+    {
+      "id": "deir-mariam-baghdishian-deportation-destination",
+      "title": "دير الزور وجهةً في شهادة مريم بغدشيان",
+      "summary": "تميّز شهادة مريم بين الجهة التي قيل لها إن القافلة تُساق نحوها، والموضع الذي تذكر الإقامةَ فيه والالتحاق بمأوى الأيتام.",
+      "scope": "شهادة ٢٩٤ من مجموعة سفازليان، مع فحص وسم المكان في المقدّمة ومتن شهادة الطفولة.",
+      "related": [
+        "deir-batra-remembered-arrivals-testimony-306",
+        "deir-chouchan-kharpout-aleppo-intake-june1927"
+      ],
+      "sections": [
+        {
+          "id": "origin",
+          "title": "من قرية حاجي حبيبلّي إلى مسير التهجير",
+          "text": "تعرّف المقدّمة مريم بأنها من حاجي حبيبلّي في جبل موسى. وتتذكّر خروجها مع أمّها وأطفال الأسرة وتذكر تجنيد أبيها في الرواية عن ابتداء الأحداث.",
+          "grade": "single",
+          "refs": [
+            "agmi-mariam-baghdishian-testimony294"
+          ]
+        },
+        {
+          "id": "intended",
+          "title": "الدير في جهة المسير وحمص في الإقامة",
+          "text": "تذكر مريم أنّ القافلة سِيقت باتجاه الدير، وتروي أنّ وجود أبيها في الجيش أتاح لفرع أسرتها الإفلات من هذه الوجهة. وتذكر انتقالها بعد ذلك إلى حمص وإقامتها فيها، فيما تشير خلاصة المعهد أيضًا إلى أضنة.",
+          "grade": "single",
+          "refs": [
+            "agmi-mariam-baghdishian-testimony294"
+          ]
+        },
+        {
+          "id": "orphanage",
+          "title": "لقاء الأخت في مأوى الأيتام",
+          "text": "تروي مريم عملًا في بيت خيّاطة بعد فقد أمها. وتُتبع ذلك بلقاء قسّ عرّفها بمأوى للأيتام حيث وجدت أختها. ولضبط اسم المأوى ومسارها قبله تُطلب النسخة الأولى من الإفادة وما يتاح من سجلات الاستقبال.",
+          "grade": "unresolved",
+          "refs": [
+            "agmi-mariam-baghdishian-testimony294"
+          ]
+        }
+      ],
+      "also": [],
+      "axis": "migration",
+      "period": "ottoman",
+      "topic": "مقاصد التهجير وشهادات الناجين",
+      "focus": "مواضع مسير مريم كما تميّزها المقدّمة والرواية",
+      "batch": 10,
+      "edition": 25,
+      "places": [
+        "deir"
+      ],
+      "question": "deir-baghdishian-orphanage-identity"
+    },
+    {
+      "id": "deir-mkrtich-karapetian-mardin-and-sewing",
+      "title": "ماردين وخياطة الثياب في شهادة مكرتيش كارابيتيان",
+      "summary": "يروي مكرتيش مشاهد تفرّق الأسرة عند ماردين وعمل أمّه بالخياطة في مرحلة من التهجير. وتضع روايته الدير في الوصف الإقليميّ للمسير.",
+      "scope": "عرض الشهادة ١٣٩ مع تعيين القيد والصفحات، والتمييز بين أسماء الأمكنة في ذاكرة الشاهد ومسار الرحلة المتحقق.",
+      "related": [
+        "deir-mariam-baghdishian-deportation-destination",
+        "deir-mardin-rural-migration-in-2023-report"
+      ],
+      "sections": [
+        {
+          "id": "mardin",
+          "title": "ماردين في خبر المسير",
+          "text": "يذكر الشاهد أنه كان صغيرًا حين هُجّر أهله من تيغراناكرت سنة ١٩١٥. ويصف انتقالهم إلى ماردين، ويربطها بشمال الجهة التي يسميها صحراء الدير، ويذكر اتصالها بطريق القطار إلى حلب في روايته.",
+          "grade": "single",
+          "refs": [
+            "agmi-mkrtich-karapetian-testimony139"
+          ]
+        },
+        {
+          "id": "work",
+          "title": "الخياطة بوصفها باب رزق للأسرة",
+          "text": "يتذكّر الشاهد أن والدته كانت خيّاطة وأنّها عملت للنساء في خيام على الطريق لتؤمّن الطعام للأسرة. ويورد اسم من عرض عليها العمل في صيغته اللاتينيّة المنقولة في الترجمة.",
+          "grade": "single",
+          "refs": [
+            "agmi-mkrtich-karapetian-testimony139"
+          ]
+        },
+        {
+          "id": "edition",
+          "title": "الرقم والصفحات وسؤال المكان",
+          "text": "تحيل صفحة العرض إلى الشهادة ١٣٩، الصفحات ٢٨٨ إلى ٢٩٠ من مجموعة سفازليان المنشورة في ٢٠١١. ويُطلب أصل الإفادة لضبط أسماء الأمكنة والكتابات التي نقلتها الترجمة.",
+          "grade": "unresolved",
+          "refs": [
+            "agmi-mkrtich-karapetian-testimony139"
+          ]
+        }
+      ],
+      "also": [],
+      "axis": "migration",
+      "period": "ottoman",
+      "topic": "التهجير والعمل والإيواء",
+      "focus": "ماردين وموضع العمل في ذاكرة ناجٍ من التهجير",
+      "batch": 10,
+      "edition": 25,
+      "places": [
+        "deir",
+        "mardin-city",
+        "aleppo-city"
+      ],
+      "question": "deir-karapetian-mardin-camp-names"
+    },
+    {
+      "id": "deir-moutafian-grandfather-and-household-account",
+      "title": "اسم هاكوب عبر جيلين في شهادة أسرة موتافيان في الدير",
+      "summary": "يصف هاكوب موتافيان قدوم جدّه مهجَّرًا من منطقة أورفا ويشرح كيف تكرّر اسم الجدّ في الجيلين التاليين.",
+      "scope": "نص واحد في عرض المعهد والدورية، مع فصل خبر الجدّ المرويّ عن وصف الحفيد لأسرته في زمن الإفادة.",
+      "related": [
+        "deir-batra-remembered-arrivals-testimony-306",
+        "deir-chouchan-kharpout-aleppo-intake-june1927"
+      ],
+      "sections": [
+        {
+          "id": "ancestor",
+          "title": "قدوم الجدّ من قرية قرب أورفا",
+          "text": "يسمّي الراوي جدّه لأبيه هاكوب، ويصف موضع قدومه من قرية ترد بصيغتين لاتينيّتين في العرض، قرب أورفا. ويذكر بقاء الجدّ في جهة الدير بعد نجاته، وعمله مع صاحب غنم قبل زواجه.",
+          "grade": "single",
+          "refs": [
+            "agmi-hakob-moutafian-deir-family-testimony"
+          ]
+        },
+        {
+          "id": "names",
+          "title": "انتقال الاسم وتقدير تعداد الأسرة",
+          "text": "يقول الحفيد إن الجدّ ترك ثلاثة أبناء وابنتين، وإنّ أبناءه الثلاثة سمّوا أبناءهم البكر باسم أبيهم. ويذكر أنّ الأسرة ضمّت خمسة وعشرين شخصًا في وصفه، وهو عدّ للأسرة في لحظة الإفادة التي نقلها النصّ.",
+          "grade": "single",
+          "refs": [
+            "agmi-hakob-moutafian-deir-family-testimony",
+            "svazlyan-armenology-moutafian-2016-transcript"
+          ]
+        },
+        {
+          "id": "dating",
+          "title": "تأريخ الإفادة وأحوال الإقامة",
+          "text": "تؤرّخ صفحة المتحف عرض الشهادة في آب ٢٠١٦ وتذكر دير الزور و١٩٨٠ في تعريف الراوي. وتبقى سنة تسجيل الإفادة ومواضع إقامة الأسرة في الأزمنة التالية أمورًا تحتاج إلى وثائق تخصّها.",
+          "grade": "unresolved",
+          "refs": [
+            "agmi-hakob-moutafian-deir-family-testimony",
+            "svazlyan-armenology-moutafian-2016-transcript"
+          ]
+        }
+      ],
+      "also": [],
+      "axis": "people",
+      "period": "recent",
+      "topic": "شهادات الأسر والقدوم",
+      "focus": "قراءة طبقتَي الشهادة العائلية والحدود الزمنيّة لأعدادها",
+      "batch": 10,
+      "edition": 25,
+      "places": [
+        "deir"
+      ],
+      "question": "deir-moutafian-grandfather-origin-record"
+    },
+    {
+      "id": "deir-eitan-belkind-pharmacist-arto-wartime-account",
+      "title": "الصيدليّ آرتو في رواية إيتان بلكيند عن دير الزور",
+      "summary": "تحفظ المختارات من مذكّرات بلكيند اسم صيدليّ ولقاءً بطبيب أثناء مروره بالدير، مع تفاوت وضوح الاسمين في الترجمة.",
+      "scope": "الجزء المتعلّق بمقام بلكيند في الدير من مختارات ١٩٧٩، مع قراءة الشهادة على الأشخاص والموضع دون تحويلها إلى دليل مؤسّسيّ مكتمل.",
+      "related": [
+        "deir-batra-remembered-arrivals-testimony-306",
+        "deir-anne-blunt-serai-visitors-and-christian-count-1878"
+      ],
+      "sections": [
+        {
+          "id": "sequence",
+          "title": "الموضع في ترتيب الرحلة",
+          "text": "يضع الشاهد وصوله إلى مدينة الدير بعد مسير يقدّره بستة أيام ويذكر انتقاله قبلها على الفرات، ولقاء مهجّرين من الأرمن في الطريق. وتعطي العبارة ترتيبًا نسبيًّا لما رأى في الرحلة.",
+          "grade": "single",
+          "refs": [
+            "agmi-eitan-belkind-civilian-encounters-1979"
+          ]
+        },
+        {
+          "id": "pharmacist",
+          "title": "اسم آرتو في ترجمة الشهادة",
+          "text": "يذكر بلكيند صيدليًا تُثبت الترجمة اسمه «Arto» في فقرة مقامه بالدير. ويذكر مع الصيدليّ طبيبًا في المشفى ويورد رسمًا لاسم الطبيب ملحقًا بعلامة استفهام، ما أبقى الاسمين مختلفين في درجة التعيين.",
+          "grade": "single",
+          "refs": [
+            "agmi-eitan-belkind-civilian-encounters-1979"
+          ]
+        },
+        {
+          "id": "register",
+          "title": "ما الذي يثبته سجلّ المهن؟",
+          "text": "تتيح المختارات طلب مقابلة الأسماء بدفتر الصيدليّات أو سجلّ أسماء العاملين في المشفى من زمن الحرب. وتظلّ صفة صاحب المهنة ومكان عمله مفهرَسين بلفظ الشهادة إلى حين ظهور سجلّ مستقلّ.",
+          "grade": "unresolved",
+          "refs": [
+            "agmi-eitan-belkind-civilian-encounters-1979"
+          ]
+        }
+      ],
+      "also": [],
+      "axis": "people",
+      "period": "ottoman",
+      "topic": "أسماء المهن في المذكرات",
+      "focus": "ضبط صيغة اسم الصيدليّ وحدود تعيين الطبيب والمشفى",
+      "batch": 10,
+      "edition": 25,
+      "places": [
+        "deir"
+      ],
+      "question": "deir-arto-pharmacy-wartime-register"
+    },
+    {
+      "id": "deir-tigran-makaryan-memoir-archive-2025",
+      "title": "كيف وصلت مذكّرات تيغران ماكاريان عن الدير إلى النشر؟",
+      "summary": "يسجّل المعهد عرض «دير الزور–غولاغ» في أيّار ٢٠٢٥ ويعرّف بصاحب المذكرات وإيداع مادتها ودور الباحث الذي أعدّها.",
+      "scope": "خبر المعهد عن الكتاب، مع الفصل بين تاريخ عرض المذكرات والوقائع التي تستعيدها من زمن التهجير.",
+      "related": [
+        "deir-odian-deportation-memory-jamanak-1919",
+        "deir-moutafian-grandfather-and-household-account"
+      ],
+      "sections": [
+        {
+          "id": "life",
+          "title": "الدير في حياة صاحب المذكرات",
+          "text": "يضع خبر المعهد دير الزور في تجربة نجاة تيغران ماكاريان خلال الإبادة الأرمنيّة. ويمضي في سيرته إلى دراسة الهندسة في ألمانيا أوائل العشرينيّات، ثمّ العودة إلى أرمينيا وقصة النفي في حقبة لاحقة.",
+          "grade": "single",
+          "refs": [
+            "agmi-tigran-makaryan-memoir-launch-may2025"
+          ]
+        },
+        {
+          "id": "archive",
+          "title": "الإيداع والإعداد للقراءة",
+          "text": "يسمّي الخبر هاسميك تير كارابيتيان بين من حضروا العرض، وينسب إليها إيداع المذكرات لدى المعهد. ويذكر روبرت تاتويان بوصفه باحثًا في إعدادها وأنه قابلها بموادّ أرشيفيّة خلال العمل.",
+          "grade": "original",
+          "refs": [
+            "agmi-tigran-makaryan-memoir-launch-may2025"
+          ]
+        },
+        {
+          "id": "dates",
+          "title": "يوم العرض ويوم النشر مدخلان مستقلّان",
+          "text": "يؤرّخ المعهد تقديم الكتاب في ١٧ أيّار ٢٠٢٥، ويؤرّخ خبره في ٢٠ أيّار. وتبقى إحالات الدير الدقيقة في نصّ المذكرات خاضعة لمعاينة الفصول وتعيين فقرات المؤلف وتعليقات الطبعة.",
+          "grade": "unresolved",
+          "refs": [
+            "agmi-tigran-makaryan-memoir-launch-may2025"
+          ]
+        }
+      ],
+      "also": [],
+      "axis": "heritage",
+      "period": "recent",
+      "topic": "أرشيف الشهادات والمذكرات",
+      "focus": "مسار حفظ المذكرات وتنظيم طبعتها ثم توثيق يوم عرضها",
+      "batch": 10,
+      "edition": 25,
+      "places": [
+        "deir"
+      ],
+      "question": "deir-makaryan-memoir-dated-derzor-pages"
+    },
+    {
+      "id": "deir-1981-census-printed-volume-holding",
+      "title": "أين حُفظ مجلّد دير الزور من نتائج تعداد ١٩٨١؟",
+      "summary": "تعيّن فهرسة يابانيّة نسخة من مجلّد محافظة دير الزور وتتيح الوصول إلى رقم حفظه لطلب الجداول من الجهة الحافظة.",
+      "scope": "قيد السلسلة الرسميّة ومجلّد المحافظة، مع فصل سنة العدّ عن سنة الطباعة التي ترجّحها البطاقة.",
+      "related": [
+        "deir-governorate-three-censuses-jica-1981-2004",
+        "deir-1960-census-disagreement-first-plan-statistical-abstract"
+      ],
+      "sections": [
+        {
+          "id": "series",
+          "title": "السلسلة الصادرة عن المكتب المركزيّ للإحصاء",
+          "text": "يضع الفهرس «نتائج التعداد العامّ للسكان» باسم المكتب المركزيّ للإحصاء في سوريا، ويذكر عناوين المجلّدات بحسب المحافظات. ويظهر دير الزور في القائمة بمجلّد مستقلّ يحمل سنة التعداد ١٩٨١.",
+          "grade": "original",
+          "refs": [
+            "cinii-syria-1981-census-deir-volume"
+          ]
+        },
+        {
+          "id": "shelfmark",
+          "title": "قيد يسهل طلبه من الجهة الحافظة",
+          "text": "يورد قسم الحفظ رمز المجلّد 661-J T079779 في مركز ماتسوشيتا للمكتبة والمعلومات. ويضع الفهرس ١٩٨٥ بين معقوفين بصيغة الاحتمال، فتظلّ سنة طباعة المجلّد بحاجة إلى تثبيت من صفحة العنوان.",
+          "grade": "original",
+          "refs": [
+            "cinii-syria-1981-census-deir-volume"
+          ]
+        },
+        {
+          "id": "verification",
+          "title": "من رقم الحفظ إلى سطور المحلّات",
+          "text": "يُطلب من المجلّد جدول التجمّعات الذي يبيّن وحدات المنطقة والناحية والبلدة. وتتيح معاينته ردّ عدد ٤٠٨٬٣٥٧ الذي أورده جدول جايكا إلى المجموع المنشور وتعيين نصيب التجمعات والفئات التي عدّها المكتب.",
+          "grade": "unresolved",
+          "refs": [
+            "cinii-syria-1981-census-deir-volume",
+            "jica-syria-population-1981-1994-2004-deir"
+          ]
+        }
+      ],
+      "also": [],
+      "axis": "migration",
+      "period": "modern",
+      "topic": "تعداد السكان",
+      "focus": "السند الببليوغرافيّ لمجلّد المحافظة وموضع طلب النسخة",
+      "batch": 10,
+      "edition": 25,
+      "places": [
+        "deir",
+        "deir-matsushita-1981-census-holding"
+      ],
+      "question": "deir-1981-census-volume-title-sheet"
+    },
+    {
+      "id": "deir-1994-census-economic-activity-sample",
+      "title": "قراءة عيّنة العمل في تعداد ١٩٩٤ في دير الزور",
+      "summary": "يربط وصف منظمة العمل الدوليّة سؤال النشاط الاقتصاديّ بعينة من العدّ، ويبيّن كيف عُرّف زمن العمل قبل المقابلة.",
+      "scope": "منهج وطنيّ لتعداد ٣ أيلول ١٩٩٤ يُستخدم لتأطير قراءة جداول العمل المحتملة للدير.",
+      "related": [
+        "deir-governorate-three-censuses-jica-1981-2004",
+        "deir-1981-census-printed-volume-holding"
+      ],
+      "sections": [
+        {
+          "id": "scope",
+          "title": "تغطية العدّ وقيد أسئلة العمل",
+          "text": "يؤرّخ وصف منظمة العمل الدوليّة التعداد في ٣ أيلول ١٩٩٤ وينسب تنفيذه إلى المكتب المركزيّ للإحصاء. وتشمل التغطية العامّة الأشخاص من كلّ الأعمار، فيما يصف أسئلة النشاط الاقتصاديّ لعينة مقدارها عشرة في المئة.",
+          "grade": "original",
+          "refs": [
+            "ilo-syria-census-employment-method-sept1994"
+          ]
+        },
+        {
+          "id": "periods",
+          "title": "الأسبوع والسنة قبل المقابلة",
+          "text": "يفرد الوصف فترة مرجعيّة قصيرة تمتدّ أسبوعًا قبل المقابلة وأخرى طويلة تمتدّ سنة. ويبيّن أن أسئلة ساعات العمل في الأولى وتعداد أشهر العمل في الثانية تختلف في وحدتها، ويذكر أن تعداد ١٩٨١ استخدم الفترة القصيرة وحدها في هذا الموضع.",
+          "grade": "original",
+          "refs": [
+            "ilo-syria-census-employment-method-sept1994"
+          ]
+        },
+        {
+          "id": "provincial",
+          "title": "قراءة الدير عند ظهور الجدول التفصيليّ",
+          "text": "يحفظ تقرير جايكا ٧١١٬٣٧٥ نسمة لمحافظة دير الزور في سنة ١٩٩٤. وأيّ نسبة عمل تُنسب إلى المحافظة تحتاج إلى جدولها وإلى بيان أعمار المشمولين وأوزان العينة، بالإضافة إلى تعريف العمل في الفترة المرجعيّة.",
+          "grade": "unresolved",
+          "refs": [
+            "ilo-syria-census-employment-method-sept1994",
+            "jica-syria-population-1981-1994-2004-deir"
+          ]
+        }
+      ],
+      "also": [],
+      "axis": "migration",
+      "period": "modern",
+      "topic": "السكان والنشاط الاقتصاديّ",
+      "focus": "فصل عيّنة أسئلة العمل عن التغطية السكانية العامّة",
+      "batch": 10,
+      "edition": 25,
+      "places": [
+        "deir"
+      ],
+      "question": "deir-1994-economic-activity-sampling-tables"
+    },
+    {
+      "id": "deir-2004-census-person-household-catalogue",
+      "title": "الفرد والأسرة في وصف تعداد ٢٠٠٤ وحدود البيانات المتاحة",
+      "summary": "تسمّي بطاقة التعداد الفرد والأسرة وحدتين للتحليل، وتُحيل إلى وصف موضوعاته وتغطية العدّ قبل البحث عن الجداول المحلية.",
+      "scope": "قراءة توثيق التعداد الوطنيّ من فهرس المسوح وربطه بوحدات جداول دير الزور المنشورة في تقارير التخطيط.",
+      "related": [
+        "deir-census-2004-four-units",
+        "deir-governorate-three-censuses-jica-1981-2004"
+      ],
+      "sections": [
+        {
+          "id": "units",
+          "title": "الفرد والأسرة في وصف التعداد",
+          "text": "تضع بطاقة الفهرس الفرد والأسرة في خانة وحدات التحليل. وتذكر موضوعات الديموغرافيا والأسرة والإعاقة والوفيات ضمن الأسرة، وتُسند جمع البيانات على المستوى الوطنيّ إلى المكتب المركزيّ للإحصاء.",
+          "grade": "original",
+          "refs": [
+            "ihsn-syria-2004-census-scope-catalogue"
+          ]
+        },
+        {
+          "id": "access",
+          "title": "توثيق التعداد وإتاحة السجلّ",
+          "text": "تعطي البطاقة مرجع مجموعة التعداد وتتيح ملفات وصفها. ويعرض تبويب النفاذ إلى البيانات الدقيقة إشارة إلى عدم إتاحتها في الفهرس. ويمكن استخدام الوصف لتعريف المجاميع المنشورة ومواصلة البحث عن جداولها لدى الجهة المنتجة.",
+          "grade": "original",
+          "refs": [
+            "ihsn-syria-2004-census-scope-catalogue",
+            "ihsn-syria-2004-census-microdata-access"
+          ]
+        },
+        {
+          "id": "scale",
+          "title": "المقارنة مع ملحق دير الزور",
+          "text": "يضع الملحق التخطيطيّ أعداد الأشخاص في محافظة دير الزور ومناطقها ونواحيها. ولربطها ببنية الأسر أو خصائصها تُطلب جداول الأسر في المستوى الجغرافيّ عينه، مع بيان تاريخ الحدود الذي تنتمي إليه أعداد كلّ وحدة.",
+          "grade": "unresolved",
+          "refs": [
+            "ihsn-syria-2004-census-scope-catalogue",
+            "jica-deir-districts-subdistricts-1994-2004-population"
+          ]
+        }
+      ],
+      "also": [],
+      "axis": "migration",
+      "period": "recent",
+      "topic": "تعريفات التعداد والسكن",
+      "focus": "تمييز بيانات وصف التعداد والبيانات الفرديّة والمجاميع الإداريّة",
+      "batch": 10,
+      "edition": 25,
+      "places": [
+        "deir",
+        "mayadin",
+        "abu-kamal"
+      ],
+      "question": "deir-2004-household-subdistrict-census-tables"
+    },
+    {
+      "id": "deir-1994-2004-district-totals-jica-annex",
+      "title": "مجاميع مناطق دير الزور والميادين والبوكمال بين ١٩٩٤ و٢٠٠٤",
+      "summary": "يحفظ ملحق جايكا ثلاثة أسطر للمناطق، وتطابق مجاميعها عدد المحافظة في العمودين، مع بقاء أعداد النواحي في أسطرها الخاصّة.",
+      "scope": "قراءة الجدول A7.1.3 على مستوى المناطق الثلاث وتعيين موقعها بين إجماليّ المحافظة وصفوف النواحي.",
+      "related": [
+        "deir-census-2004-four-units",
+        "deir-governorate-three-censuses-jica-1981-2004"
+      ],
+      "sections": [
+        {
+          "id": "regions",
+          "title": "أسطر المناطق في عمود ١٩٩٤",
+          "text": "يورد الملحق لسنة ١٩٩٤ عدد ٣٥٧٬٠٧٥ في منطقة دير الزور، و١٦٤٬٧٠٥ في منطقة الميادين، و١٨٩٬٥٩٥ في منطقة البوكمال. ومع جمعها يظهر إجماليّ المحافظة في صدر الجدول البالغ ٧١١٬٣٧٥.",
+          "grade": "original",
+          "refs": [
+            "jica-deir-districts-subdistricts-1994-2004-population"
+          ]
+        },
+        {
+          "id": "census-2004",
+          "title": "المواضع نفسها في عمود ٢٠٠٤",
+          "text": "في عمود ٢٠٠٤ تظهر ٤٩٢٬٤٣٤ لمنطقة دير الزور، و٢٤٧٬١٧١ للميادين، و٢٦٥٬١٤٢ للبوكمال. ويبلغ مجموعها ١٬٠٠٤٬٧٤٧ نسمة، وهو الرقم الذي أورده التقرير للمحافظة في الجداول العامّة.",
+          "grade": "original",
+          "refs": [
+            "jica-deir-districts-subdistricts-1994-2004-population",
+            "jica-syria-population-1981-1994-2004-deir"
+          ]
+        },
+        {
+          "id": "hierarchy",
+          "title": "المنطقة والناحية وموضع المقارنة",
+          "text": "ترد النواحي في عمودٍ يتلو عمود المنطقة. وتحفظ القراءة أعداد المناطق إجماليات لها وتترك إسقاطات ٢٠١٠–٢٠٢٥ في أعمدتها. وتبقى مقارنة نموّ المنطقة بين التعدادين مرهونة بضبط تغيّر حدودها.",
+          "grade": "unresolved",
+          "refs": [
+            "jica-deir-districts-subdistricts-1994-2004-population"
+          ]
+        }
+      ],
+      "also": [],
+      "axis": "migration",
+      "period": "recent",
+      "topic": "تعداد المناطق",
+      "focus": "مقابلة مجموع المناطق بإجماليّ المحافظة وتمييز طبقات الملحق",
+      "batch": 10,
+      "edition": 25,
+      "places": [
+        "deir",
+        "mayadin",
+        "abu-kamal"
+      ],
+      "question": "deir-2004-household-subdistrict-census-tables"
+    },
+    {
+      "id": "deir-reach-shelter-documents-six-subdistricts-2018",
+      "title": "شَغل المسكن ووثائقه في رصد ستّ نواحٍ من دير الزور سنة ٢٠١٨",
+      "summary": "تبيّن نشرة ريتش كيف جمع مخبرون محليّون تقديرات المأوى، وما وصفوه من وثائق ومشاكل ترتبط بشَغل المسكن.",
+      "scope": "مسح ٢٤ حزيران–٢ آب ٢٠١٨، بضبط وحدات المقابلة والتجمّع والأسرة والسكن.",
+      "related": [
+        "deir-raqqa-displaced-housing-rural-aleppo-dec2017",
+        "deir-kisreh-muhasan-tabni-sur-july2023-estimates"
+      ],
+      "sections": [
+        {
+          "id": "sample",
+          "title": "٣٠٥ مقابلات في ستّ نواحٍ",
+          "text": "جمع مسح ريتش إجابات ٣٠٥ مخبرين محليّين في ٢٧٥ تجمّعًا من ستّ نواحٍ. وتسمّي خريطته الكسرة ودير الزور والصور والبصيرة وذيبان وهجين. ويشرح طريقة ترجيح النتائج بحسب حجم سكان الناحية.",
+          "grade": "original",
+          "refs": [
+            "reach-deir-shelter-key-informants-aug2018"
+          ]
+        },
+        {
+          "id": "occupancy",
+          "title": "وثائق قال المخبرون إنّها الأكثر ورودًا",
+          "text": "يعرض قسم الإشغال تسجيل العقار في الطابو في ٦١٪ من إجابات الوثيقة الأكثر تداولًا، وعقد البيع في ٣٧٪، وحكم المحكمة في ٢٪. وتعكس الحصيلة ورُود هذه الأنواع في إجابات المخبرين بحسب سؤال النشرة.",
+          "grade": "original",
+          "refs": [
+            "reach-deir-housing-occupancy-documents-aug2018"
+          ]
+        },
+        {
+          "id": "housing-conditions",
+          "title": "السكن المكتمل ووسيلة إثبات الإشغال",
+          "text": "يعطي التقرير تقديرًا لمشاركة ١٢٫٤ شخصًا في المأوى الواحد في تعريفه، ويورد نوع المسكن في خانة منفصلة عن إثبات الإشغال. وتحتاج مقابلة ذلك بتعداد المساكن إلى معرفة هل يعني المأوى مسكنًا كاملًا أم مساحة تتشاركها أسر عدّة.",
+          "grade": "unresolved",
+          "refs": [
+            "reach-deir-shelter-key-informants-aug2018",
+            "reach-deir-housing-occupancy-documents-aug2018"
+          ]
+        }
+      ],
+      "also": [],
+      "axis": "migration",
+      "period": "recent",
+      "topic": "المأوى والوثائق",
+      "focus": "نطاق تقدير المأوى والفرق بين المخبرين وشاغلي المساكن",
+      "batch": 10,
+      "edition": 25,
+      "places": [
+        "deir",
+        "al-kasra-nahiya-deir",
+        "al-suwar-town",
+        "busayrah",
+        "hajin",
+        "thiban-nahiya"
+      ],
+      "question": "deir-2018-shelter-counting-unit"
+    },
+    {
+      "id": "deir-abu-kamal-four-nahiyas-1994-2004",
+      "title": "نواحي منطقة البوكمال الأربع بين تعدادَي ١٩٩٤ و٢٠٠٤",
+      "summary": "يفصّل ملحق جايكا سكان نواحي مركز البوكمال وهجين والجلاء والسوسة، ويتيح مقابلة كلّ ناحية بمجموع المنطقة.",
+      "scope": "جدول A7.1.3، قراءة أعداد النواحي داخل منطقة البوكمال وتعيين موضعها في السلسلة التخطيطيّة للسكان.",
+      "related": [
+        "deir-1994-2004-district-totals-jica-annex",
+        "deir-hajin-hol-movements-2018-2019"
+      ],
+      "sections": [
+        {
+          "id": "composition",
+          "title": "أربع نواحٍ في عمود ١٩٩٤",
+          "text": "في عمود ١٩٩٤ يورد الملحق ٦٨٬٩١٣ نسمة لناحية مركز البوكمال و٦٠٬٧١٨ لهجين و٢٣٬٦٠٤ للجلاء و٣٦٬٣٦٠ للسوسة. وبعد جمع النواحي يبلغ مجموع المنطقة ١٨٩٬٥٩٥ نسمة.",
+          "grade": "original",
+          "refs": [
+            "jica-deir-districts-subdistricts-1994-2004-population"
+          ]
+        },
+        {
+          "id": "next-count",
+          "title": "عمود ٢٠٠٤ وترتيب النواحي",
+          "text": "يورد الملحق في ٢٠٠٤ عدد ٩٢٬٠٣١ لمركز البوكمال و٩٧٬٨٧٠ لهجين و٢٩٬٢٥٥ للجلاء و٤٥٬٩٨٦ للسوسة. وتظهر هجين أعلى عددًا من ناحية المركز في هذا العمود، ويُقرأ ذلك على مستوى الناحيتين.",
+          "grade": "original",
+          "refs": [
+            "jica-deir-districts-subdistricts-1994-2004-population"
+          ]
+        },
+        {
+          "id": "changes",
+          "title": "الأسماء والحدود عند مقارنة الأزمنة",
+          "text": "يحمل الجدول اسمًا مشابهًا لمركز المنطقة ومركز الناحية، ويضع كلّ مستوى في عمود مستقلّ. ولتفسير فروق الأعداد تبقى الحاجة إلى قوائم التجمّعات وقرارات الحدود بين التعدادين، مع تخصيص الإسقاطات التخطيطيّة لقوائمها اللاحقة.",
+          "grade": "unresolved",
+          "refs": [
+            "jica-deir-districts-subdistricts-1994-2004-population"
+          ]
+        }
+      ],
+      "also": [],
+      "axis": "migration",
+      "period": "recent",
+      "topic": "سكان نواحي البوكمال",
+      "focus": "مقابلة مفاصل التغيّر بحسب الناحية مع اتساق إجمالي المنطقة",
+      "batch": 10,
+      "edition": 25,
+      "places": [
+        "deir",
+        "abu-kamal",
+        "hajin",
+        "susah-abu-kamal",
+        "al-jalaa-nahiya"
+      ],
+      "question": "deir-2004-household-subdistrict-census-tables"
+    },
+    {
+      "id": "deir-huweiqa-hamidiyya-home-and-shop-returns-dec2026",
+      "title": "العودة إلى البيوت والمحالّ في الحويقة والحميديّة في كانون الأوّل ٢٠٢٦",
+      "summary": "ينقل تقرير صحفيّ عن الحويقة والحميديّة تجربتين متجاورتين، إحداهما لاستعادة المسكن والأخرى لإعادة فتح محلّ في حيّ متضرّر.",
+      "scope": "مقابلات كانون الأوّل وأخبار خدمات سابقة من أحياء مدينة دير الزور، مع الاكتفاء بمستوى الحيّ في وصف المنازل والمحالّ.",
+      "related": [
+        "huweiqa-othmaniya-urban-name",
+        "deir-2026-communities-return-housing"
+      ],
+      "sections": [
+        {
+          "id": "houses",
+          "title": "الإقامة بين الحويقة والحميديّة",
+          "text": "يورد التحقيق رواية عودة إلى منزل في الحويقة رغم صعوبات المعاش. وفي الحميديّة يصف ترميمًا قامت به أسرة لتستطيع الإقامة، مع استمرار طلب إزالة الأنقاض وتحسين الخدمات في الحيّ والمناطق المجاورة.",
+          "grade": "single",
+          "refs": [
+            "snack-syrian-deir-returned-huweiqa-hamidiya-dec2026"
+          ]
+        },
+        {
+          "id": "work",
+          "title": "فتح المحالّ بحسب رواية العاملين",
+          "text": "يصف عاملون عادوا إلى الحميديّة تنظيف الطريق وإعادة تأهيل المحالّ بحسب ما تيسّر لهم. ويجعل التحقيق فتح المحلّ خطوة في مسار استعادة العمل ترتبط بما بقي من أبنية وخدمات.",
+          "grade": "single",
+          "refs": [
+            "snack-syrian-deir-returned-huweiqa-hamidiya-dec2026"
+          ]
+        },
+        {
+          "id": "rubble",
+          "title": "ما يثبته خبر مشروع الأنقاض",
+          "text": "يؤرّخ خبر الوكالة بدء مشروع الأنقاض في الرشديّة في ١٠ أيلول ٢٠٢٦. وتظهر إزالة الأنقاض في مقابلات الأحياء بصفتها مطلبًا متصلاً بالمعيشة. وتحتاج معرفة امتداد المشروع إلى الحويقة أو الحميديّة إلى سجلّ تنفيذ مفصّل بحسب الحيّ.",
+          "grade": "unresolved",
+          "refs": [
+            "snack-syrian-deir-returned-huweiqa-hamidiya-dec2026",
+            "sana-deir-rashdiyah-rubble-launch-sept2026"
+          ]
+        }
+      ],
+      "also": [],
+      "axis": "migration",
+      "period": "recent",
+      "topic": "العودة وذاكرة الأحياء",
+      "focus": "فصل عودة الإقامة وعودة النشاط التجاريّ وبدء خدمات الإعمار",
+      "batch": 10,
+      "edition": 25,
+      "places": [
+        "deir",
+        "huweiqa",
+        "hamidiyya-deir-city",
+        "sheikh-yasin",
+        "rashdiyah"
+      ],
+      "question": "deir-huweiqa-hamidiyya-reoccupation-service-ledger"
     }
   ],
   "releases": [
@@ -36228,6 +38230,11 @@
       "edition": 24,
       "count": 25,
       "notes": "خمس وعشرون دراسة تفتتح دفعة «السكان والرحلات والتهجير». تجمع قراءات التعداد والمساكن مع يوميّات السفر وشهادات التهجير ودفاتر الإغاثة، وتتتبّع وحدات الرصد والوجهات في تقارير النزوح والعودة. تُضاف قراءات للوثائق وبطاقات للأطلس والخطّ الزمنيّ، وتُبيّن الأسئلة المفتوحة مواضع استكمال التحقيق."
+    },
+    {
+      "edition": 25,
+      "count": 25,
+      "notes": "خمس وعشرون دراسة تُتمّ دفعة «السكان والرحلات والتهجير». تضمّ قراءات في فهارس التعداد وطبقات العدّ من المحافظة إلى الناحية، ومشاهد بايديكر وموزيل وبِلّ، وشهادات عائليّة ومراجعات لرصد التنقّل والعودة. ويبلغ مجموع الموسوعة خمس مئة دراسة، تُقابَل تغطيتها بحسب المحور والفترة والموضع وأنواع الشواهد ودرجاتها."
     }
   ]
 }

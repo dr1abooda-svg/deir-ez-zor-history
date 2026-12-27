@@ -1468,5 +1468,62 @@
       "unicef-deir-child-protection-may2018",
       "unicef-raqqa-deir-grade9-exam-sept2020"
     ]
+  },
+  {
+    "id": "agmi-deir-testimony-custodian",
+    "title": "معهد ومتحف الإبادة الأرمنيّة",
+    "type": "جهة حفظ ونشر",
+    "summary": "تحفظ البوّابة روايات عن الدير وتوثّق إيداع مذكّرات صاحب شهادة عن التهجير.",
+    "places": [
+      "deir"
+    ],
+    "articles": [
+      "deir-mariam-baghdishian-deportation-destination",
+      "deir-moutafian-grandfather-and-household-account",
+      "deir-mkrtich-karapetian-mardin-and-sewing",
+      "deir-eitan-belkind-pharmacist-arto-wartime-account",
+      "deir-tigran-makaryan-memoir-archive-2025"
+    ],
+    "people": [
+      "hakob-moutafian-family-narrator",
+      "tigran-makaryan-survivor-memoir",
+      "arto-deir-pharmacist-in-belkind",
+      "mariam-baghdishian-deportation-testimony",
+      "mkrtich-karapetian-mardin-testimony"
+    ],
+    "events": [
+      "deir-makaryan-memory-launch-may2025-event"
+    ],
+    "docs": [
+      "agmi-mariam-baghdishian-testimony294",
+      "agmi-hakob-moutafian-deir-family-testimony",
+      "agmi-mkrtich-karapetian-testimony139",
+      "agmi-eitan-belkind-civilian-encounters-1979",
+      "agmi-tigran-makaryan-memoir-launch-may2025"
+    ]
+  },
+  {
+    "id": "reach-deir-shelter-assessment",
+    "title": "مبادرة ريتش ورصد المأوى في دير الزور",
+    "type": "جهة رصد للاحتياجات الإنسانيّة",
+    "summary": "يبيّن تقييم المأوى طريقة أخذ المقابلات في ستّ نواحٍ، مع جداول تخصّ الإشغال والإيجار.",
+    "places": [
+      "deir",
+      "al-kasra-nahiya-deir",
+      "al-suwar-town",
+      "hajin",
+      "thiban-nahiya"
+    ],
+    "articles": [
+      "deir-reach-shelter-documents-six-subdistricts-2018"
+    ],
+    "people": [],
+    "events": [
+      "deir-reach-six-subdistricts-aug2018-event"
+    ],
+    "docs": [
+      "reach-deir-shelter-key-informants-aug2018",
+      "reach-deir-housing-occupancy-documents-aug2018"
+    ]
   }
 ]

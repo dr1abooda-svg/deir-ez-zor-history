@@ -444,7 +444,32 @@
       "deir-tantawi-euphrates-and-iraq-literary-memory-1939",
       "deir-1960-census-disagreement-first-plan-statistical-abstract",
       "deir-1970-preliminary-census-settlement-size",
-      "deir-1922-population-count-aleppo-gazette-scope"
+      "deir-1922-population-count-aleppo-gazette-scope",
+      "deir-areesha-civil-documentation-december2017",
+      "deir-raqqa-displaced-housing-rural-aleppo-dec2017",
+      "deir-kisreh-muhasan-tabni-sur-july2023-estimates",
+      "deir-areesha-facilitated-returns-may2025",
+      "deir-cba-idp-share-feb2025-apr2026",
+      "deir-ddd-household-intent-march2026",
+      "deir-unhcr-internal-and-cross-border-returns-21may2026",
+      "deir-baedeker-route53-travel-stages-1906",
+      "deir-population-in-baedeker-and-musil-1906-1912",
+      "deir-mahalls-in-musil-arrival-april1912",
+      "deir-musil-wool-butter-and-river-grain-1912",
+      "deir-bell-wali-ibn-nijris-interview-march1909",
+      "deir-bell-qadi-debt-hearing-march1909",
+      "deir-mariam-baghdishian-deportation-destination",
+      "deir-mkrtich-karapetian-mardin-and-sewing",
+      "deir-moutafian-grandfather-and-household-account",
+      "deir-eitan-belkind-pharmacist-arto-wartime-account",
+      "deir-tigran-makaryan-memoir-archive-2025",
+      "deir-1981-census-printed-volume-holding",
+      "deir-1994-census-economic-activity-sample",
+      "deir-2004-census-person-household-catalogue",
+      "deir-1994-2004-district-totals-jica-annex",
+      "deir-reach-shelter-documents-six-subdistricts-2018",
+      "deir-abu-kamal-four-nahiyas-1994-2004",
+      "deir-huweiqa-hamidiyya-home-and-shop-returns-dec2026"
     ],
     "questions": [
       "identify-crossings",
@@ -655,7 +680,27 @@
       "deir-2018-return-rolls-qusoor-joura",
       "deir-2021-immap-canton-boundary-lookup",
       "deir-2025-arrival-intention-and-settlement",
-      "deir-raqqa-2026-convoys-by-destination"
+      "deir-raqqa-2026-convoys-by-destination",
+      "deir-1981-census-volume-title-sheet",
+      "deir-1994-economic-activity-sampling-tables",
+      "deir-2004-household-subdistrict-census-tables",
+      "deir-baedeker-musil-urban-count-origins",
+      "deir-baedeker-1906-stage-table-crosswalk",
+      "deir-musil-serai-and-mahalls-map-key",
+      "deir-musil-euphrates-freight-registers",
+      "deir-wali-ibn-nijris-land-and-name-record",
+      "deir-qadi-1909-hearing-court-register",
+      "deir-baghdishian-orphanage-identity",
+      "deir-karapetian-mardin-camp-names",
+      "deir-moutafian-grandfather-origin-record",
+      "deir-arto-pharmacy-wartime-register",
+      "deir-makaryan-memoir-dated-derzor-pages",
+      "deir-2017-aleppo-housing-origin-split",
+      "deir-2025-areesha-nahiya-follow-up",
+      "deir-2026-ddd-followup-intents",
+      "deir-2026-unhcr-two-returns-durable-residence",
+      "deir-2018-shelter-counting-unit",
+      "deir-huweiqa-hamidiyya-reoccupation-service-ledger"
     ],
     "area": "city",
     "lat": 35.33117867,
@@ -705,7 +750,10 @@
       "amsha-dadouni-rudaysat-old-deir-trade",
       "deir-balangi-mosul-saddles-silver-tradition",
       "old-deir-abu-shayma-noodle-pantry",
-      "deir-chesney-houses-count-and-canal-1850"
+      "deir-chesney-houses-count-and-canal-1850",
+      "deir-population-in-baedeker-and-musil-1906-1912",
+      "deir-mahalls-in-musil-arrival-april1912",
+      "deir-bell-qadi-debt-hearing-march1909"
     ],
     "questions": [
       "old-city-boundaries",
@@ -839,7 +887,8 @@
       "khabur-33-villages-in-1884-memorandum",
       "zor-water-and-administrative-plans-1892",
       "furat-three-qadas-table-1932",
-      "deir-hamidiyya-post-offices-damage-survey-jan-2026"
+      "deir-hamidiyya-post-offices-damage-survey-jan-2026",
+      "deir-reach-shelter-documents-six-subdistricts-2018"
     ],
     "questions": [
       "bank-toponym",
@@ -1145,7 +1194,12 @@
       "deir-archer-winter-drive-euphrates-1921",
       "deir-abu-kamal-shared-car-tawfiq-jana-1928",
       "deir-governorate-three-censuses-jica-1981-2004",
-      "deir-central-eastern-cantons-displacement-method-2021"
+      "deir-central-eastern-cantons-displacement-method-2021",
+      "deir-ddd-household-intent-march2026",
+      "deir-baedeker-route53-travel-stages-1906",
+      "deir-2004-census-person-household-catalogue",
+      "deir-1994-2004-district-totals-jica-annex",
+      "deir-abu-kamal-four-nahiyas-1994-2004"
     ],
     "questions": [
       "deir-electricity-original-register",
@@ -1167,7 +1221,10 @@
       "deir-khaled-ali-transport-name-distinction",
       "deir-jana-al-shaab-issue-and-signature",
       "deir-tabiya-bukamal-rail-segment-acceptance",
-      "deir-2021-immap-canton-boundary-lookup"
+      "deir-2021-immap-canton-boundary-lookup",
+      "deir-2004-household-subdistrict-census-tables",
+      "deir-baedeker-1906-stage-table-crosswalk",
+      "deir-2026-ddd-followup-intents"
     ]
   },
   {
@@ -1290,7 +1347,11 @@
       "deir-raqqa-arrivals-and-departures-june-2017",
       "deir-raqqa-student-national-exams-2020",
       "deir-unhcr-intended-destinations-april2025",
-      "deir-raqqa-camp-convoys-november-2026"
+      "deir-raqqa-camp-convoys-november-2026",
+      "deir-areesha-civil-documentation-december2017",
+      "deir-raqqa-displaced-housing-rural-aleppo-dec2017",
+      "deir-unhcr-internal-and-cross-border-returns-21may2026",
+      "deir-baedeker-route53-travel-stages-1906"
     ],
     "questions": [
       "raqqa-allegiance-order",
@@ -1303,7 +1364,8 @@
       "deir-rakka-damascus-airmail-receipt-stamps",
       "deir-raqqa-culvert-maintenance-follow-up",
       "deir-raqqa-2017-movement-serial-records",
-      "deir-raqqa-2026-convoys-by-destination"
+      "deir-raqqa-2026-convoys-by-destination",
+      "deir-2017-aleppo-housing-origin-split"
     ]
   },
   {
@@ -1364,7 +1426,9 @@
       "deir-capuchin-station-and-school-network-1931",
       "deir-rushdiya-supply-and-enumeration-1875-1890",
       "fayyad-house-rashdiyah-caption-and-ownership",
-      "amsha-dadouni-rudaysat-old-deir-trade"
+      "amsha-dadouni-rudaysat-old-deir-trade",
+      "deir-mahalls-in-musil-arrival-april1912",
+      "deir-huweiqa-hamidiyya-home-and-shop-returns-dec2026"
     ],
     "questions": [
       "old-deir-landing-coordinate",
@@ -1375,7 +1439,9 @@
       "deir-capuchin-station-local-school-register",
       "deir-rushdiya-founding-and-material-order",
       "rashdiyah-fayyad-house-divan-record",
-      "amsha-dadouni-dwelling-and-witness"
+      "amsha-dadouni-dwelling-and-witness",
+      "deir-musil-serai-and-mahalls-map-key",
+      "deir-huweiqa-hamidiyya-reoccupation-service-ledger"
     ],
     "area": "city",
     "lat": 35.33728,
@@ -1525,10 +1591,12 @@
       "huweiqa-divider-and-bridge-names",
       "deir-dar-al-muallimat-1955-1957",
       "deir-may-2026-flood-local-riverbanks",
-      "deir-sawwas-licorice-family-hawaj-and-sell"
+      "deir-sawwas-licorice-family-hawaj-and-sell",
+      "deir-huweiqa-hamidiyya-home-and-shop-returns-dec2026"
     ],
     "questions": [
-      "huweiqa-street-alias"
+      "huweiqa-street-alias",
+      "deir-huweiqa-hamidiyya-reoccupation-service-ledger"
     ],
     "area": "city",
     "lat": null,
@@ -1792,7 +1860,12 @@
       "mayadin-post-office-2021-proposal-2022-service",
       "deir-tabiya-rail-section-and-bukamal-work-2010",
       "deir-governorate-three-censuses-jica-1981-2004",
-      "deir-central-eastern-cantons-displacement-method-2021"
+      "deir-central-eastern-cantons-displacement-method-2021",
+      "deir-ddd-household-intent-march2026",
+      "deir-baedeker-route53-travel-stages-1906",
+      "deir-bell-wali-ibn-nijris-interview-march1909",
+      "deir-2004-census-person-household-catalogue",
+      "deir-1994-2004-district-totals-jica-annex"
     ],
     "questions": [
       "deir-electricity-original-register",
@@ -1810,7 +1883,10 @@
       "mayadin-asaya-dress-piece-photo",
       "mayadin-post-office-opening-and-first-quarter-count",
       "deir-tabiya-bukamal-rail-segment-acceptance",
-      "deir-2021-immap-canton-boundary-lookup"
+      "deir-2021-immap-canton-boundary-lookup",
+      "deir-baedeker-1906-stage-table-crosswalk",
+      "deir-wali-ibn-nijris-land-and-name-record",
+      "deir-2026-ddd-followup-intents"
     ],
     "area": "near",
     "lat": 35.0191,
@@ -1886,12 +1962,15 @@
       "deir-klash-family-and-neighborhood-workshops",
       "deir-rawi-takiyya-teaching-and-foundation",
       "deir-mingana-worship-postcards",
-      "deir-tea-coffeehouses-damascus-and-deir"
+      "deir-tea-coffeehouses-damascus-and-deir",
+      "deir-mahalls-in-musil-arrival-april1912",
+      "deir-huweiqa-hamidiyya-home-and-shop-returns-dec2026"
     ],
     "questions": [
       "almahmoud-shoemakers-workshop-record",
       "deir-rawi-waqf-and-care-records",
-      "deir-takaya-built-neighborhood-captions"
+      "deir-takaya-built-neighborhood-captions",
+      "deir-musil-serai-and-mahalls-map-key"
     ],
     "area": "city",
     "lat": 35.33398,
@@ -1915,9 +1994,15 @@
     ],
     "articles": [
       "deir-reed-zall-hajin-arqoub",
-      "deir-hajin-hol-movements-2018-2019"
+      "deir-hajin-hol-movements-2018-2019",
+      "deir-ddd-household-intent-march2026",
+      "deir-reach-shelter-documents-six-subdistricts-2018",
+      "deir-abu-kamal-four-nahiyas-1994-2004"
     ],
-    "questions": [],
+    "questions": [
+      "deir-2004-household-subdistrict-census-tables",
+      "deir-2026-ddd-followup-intents"
+    ],
     "area": "near",
     "lat": 34.68941,
     "lon": 40.8307,
@@ -2368,7 +2453,10 @@
       "deir-khabur-bridges-fiveyear-plan-1960",
       "deir-hasakeh-highway-ramco-scope-100-and-95",
       "deir-net-interprovincial-migration-1960-1970",
-      "deir-jeppe-rescue-agents-haykian-satenik-1924"
+      "deir-jeppe-rescue-agents-haykian-satenik-1924",
+      "deir-areesha-civil-documentation-december2017",
+      "deir-areesha-facilitated-returns-may2025",
+      "deir-unhcr-internal-and-cross-border-returns-21may2026"
     ],
     "questions": [
       "deir-hasakeh-1926-bridge-record",
@@ -2404,11 +2492,13 @@
     "articles": [
       "deir-boukamal-mardin-families-and-st-john",
       "deir-mardin-rural-migration-in-2023-report",
-      "deir-silversmith-founders-local-accounts"
+      "deir-silversmith-founders-local-accounts",
+      "deir-mkrtich-karapetian-mardin-and-sewing"
     ],
     "questions": [
       "deir-abu-kamal-church-mardin-documents",
-      "deir-goldmakers-hizqil-boutros-priority"
+      "deir-goldmakers-hizqil-boutros-priority",
+      "deir-karapetian-mardin-camp-names"
     ]
   },
   {
@@ -2438,7 +2528,8 @@
       "deir-courts-service-resumption-june-2025",
       "deir-ash-sabkha-tabni-euphrates-road-1949",
       "deir-western-post-offices-and-counters-2026",
-      "deir-raqqa-culvert-inspection-and-khneifis-2026"
+      "deir-raqqa-culvert-inspection-and-khneifis-2026",
+      "deir-kisreh-muhasan-tabni-sur-july2023-estimates"
     ],
     "questions": [
       "deir-western-road-khan-inventory",
@@ -2491,9 +2582,13 @@
       "ocha-areesha-flood-2018-2019"
     ],
     "articles": [
-      "deir-areesha-refuge-and-flood-2018"
+      "deir-areesha-refuge-and-flood-2018",
+      "deir-areesha-civil-documentation-december2017",
+      "deir-areesha-facilitated-returns-may2025"
     ],
-    "questions": []
+    "questions": [
+      "deir-2025-areesha-nahiya-follow-up"
+    ]
   },
   {
     "id": "abu-kamal-st-john",
@@ -2794,12 +2889,15 @@
       "furat-three-qadas-table-1932",
       "furat-suwar-tabna-kasra-revision-1933",
       "suwar-khabur-gisclard-bridge-1928-and-1960-plan",
-      "deir-khabur-bridges-fiveyear-plan-1960"
+      "deir-khabur-bridges-fiveyear-plan-1960",
+      "deir-kisreh-muhasan-tabni-sur-july2023-estimates",
+      "deir-reach-shelter-documents-six-subdistricts-2018"
     ],
     "questions": [
       "deir-suwar-class-roster-and-rehabilitation",
       "furat-932-official-text",
-      "suwar-khabur-bridge-plan-to-construction"
+      "suwar-khabur-bridge-plan-to-construction",
+      "deir-2018-shelter-counting-unit"
     ]
   },
   {
@@ -2903,12 +3001,15 @@
       "furat-suwar-tabna-kasra-revision-1933",
       "deir-nahiya-directors-decree-95-1925",
       "kasra-women-seasonal-muna-cooperative-2019",
-      "kasra-cultural-centre-euphrates-heritage-exhibit-2026"
+      "kasra-cultural-centre-euphrates-heritage-exhibit-2026",
+      "deir-kisreh-muhasan-tabni-sur-july2023-estimates",
+      "deir-reach-shelter-documents-six-subdistricts-2018"
     ],
     "questions": [
       "furat-932-official-text",
       "kasra-muna-coop-members-and-location-2019",
-      "deir-house-exhibit-and-kasra-loan-lists"
+      "deir-house-exhibit-and-kasra-loan-lists",
+      "deir-2018-shelter-counting-unit"
     ]
   },
   {
@@ -3069,13 +3170,15 @@
       "deir-airport-civil-reopening-damascus-kuwait-2026",
       "deir-aleppo-refugee-movements-at-end-of-war-1918-1919",
       "deir-tantawi-passenger-coach-and-winter-departure-1939",
-      "deir-tantawi-euphrates-and-iraq-literary-memory-1939"
+      "deir-tantawi-euphrates-and-iraq-literary-memory-1939",
+      "deir-musil-wool-butter-and-river-grain-1912"
     ],
     "questions": [
       "mazen-aani-damascus-nisba-witness",
       "deir-rawi-caravan-ibn-aqab-rabah-records",
       "deir-palmyra-rutbah-press-original-pages",
-      "deir-rakka-damascus-airmail-receipt-stamps"
+      "deir-rakka-damascus-airmail-receipt-stamps",
+      "deir-musil-euphrates-freight-registers"
     ]
   },
   {
@@ -3186,7 +3289,11 @@
       "deir-aleppo-refugee-movements-at-end-of-war-1918-1919",
       "deir-jeppe-rescue-agents-haykian-satenik-1924",
       "deir-anne-blunt-mariam-letter-and-return-march1878",
-      "deir-1922-population-count-aleppo-gazette-scope"
+      "deir-1922-population-count-aleppo-gazette-scope",
+      "deir-raqqa-displaced-housing-rural-aleppo-dec2017",
+      "deir-baedeker-route53-travel-stages-1906",
+      "deir-musil-wool-butter-and-river-grain-1912",
+      "deir-mkrtich-karapetian-mardin-and-sewing"
     ],
     "questions": [
       "sawwas-aleppo-deir-arrival-registers",
@@ -3221,11 +3328,14 @@
       "deir-palmyra-rutbah-rerouting-press-1935",
       "deir-archer-winter-drive-euphrates-1921",
       "deir-abu-kamal-shared-car-tawfiq-jana-1928",
-      "deir-tantawi-euphrates-and-iraq-literary-memory-1939"
+      "deir-tantawi-euphrates-and-iraq-literary-memory-1939",
+      "deir-baedeker-route53-travel-stages-1906",
+      "deir-musil-wool-butter-and-river-grain-1912"
     ],
     "questions": [
       "deir-niello-silver-makers-marks",
-      "farhan-abaya-issue-38-original"
+      "farhan-abaya-issue-38-original",
+      "deir-musil-euphrates-freight-registers"
     ]
   },
   {
@@ -3246,9 +3356,12 @@
       "pcm-deir-suspension-bridge-inauguration-1931"
     ],
     "articles": [
-      "deir-bridge-materials-jerablus-rail-and-river-1931"
+      "deir-bridge-materials-jerablus-rail-and-river-1931",
+      "deir-raqqa-displaced-housing-rural-aleppo-dec2017"
     ],
-    "questions": []
+    "questions": [
+      "deir-2017-aleppo-housing-origin-split"
+    ]
   },
   {
     "id": "palmyra-town",
@@ -3327,7 +3440,8 @@
       "syrmh-boukamal-two-bridges-1987"
     ],
     "articles": [
-      "boukamal-1987-bridge-and-susa-wooden-crossing"
+      "boukamal-1987-bridge-and-susa-wooden-crossing",
+      "deir-abu-kamal-four-nahiyas-1994-2004"
     ],
     "questions": [
       "boukamal-wooden-and-1987-bridge-registers"
@@ -3469,9 +3583,12 @@
       "sana-deir-hamidiyya-post-survey-photos-2026"
     ],
     "articles": [
-      "deir-hamidiyya-post-offices-damage-survey-jan-2026"
+      "deir-hamidiyya-post-offices-damage-survey-jan-2026",
+      "deir-huweiqa-hamidiyya-home-and-shop-returns-dec2026"
     ],
-    "questions": []
+    "questions": [
+      "deir-huweiqa-hamidiyya-reoccupation-service-ledger"
+    ]
   },
   {
     "id": "sabkha-raqqa-route",
@@ -3726,7 +3843,7 @@
     "kind": "بلدة في الرقة",
     "description": "تذكرها نشرة حزيران ٢٠١٧ موضعًا لوصول أشخاص من الرقة وشرق حلب وغرب دير الزور.",
     "precision": "التعيين على مستوى البلدة بحسب التقرير.",
-    "area": "regional",
+    "area": "far",
     "lat": null,
     "lon": null,
     "reference": null,
@@ -3752,7 +3869,7 @@
     "kind": "بلدة تاريخيّة",
     "description": "يرد اسم خربوط موطنًا لشوشان في قيد استقبالها بحلب، مع رواية عن الإقامة في دير الزور في سياق التهجير.",
     "precision": "تعيين البلدة كما سمّاها القيد. تبقى تفاصيل المساكن والطريق بحاجة إلى شواهد.",
-    "area": "regional",
+    "area": "far",
     "lat": null,
     "lon": null,
     "reference": null,
@@ -3790,6 +3907,128 @@
     ],
     "questions": [
       "deir-blunt-serai-location-1878"
+    ]
+  },
+  {
+    "id": "muhasan-town",
+    "name": "موحسن",
+    "aliases": [
+      "الموحسن",
+      "Muhasan",
+      "Mo Hasan"
+    ],
+    "kind": "ناحية في منطقة دير الزور",
+    "description": "تظهر موحسن في ملحق تقديرات تمّوز ٢٠٢٣ باسم ناحية وفي الجداول القديمة ضمن منطقة دير الزور.",
+    "precision": "التعيين على مستوى الناحية حسب اسمها في الجدول.",
+    "area": "near",
+    "lat": null,
+    "lon": null,
+    "reference": null,
+    "sources": [
+      "ocha-hno2024-deir-july2023-subdistricts",
+      "jica-deir-districts-subdistricts-1994-2004-population"
+    ],
+    "articles": [
+      "deir-kisreh-muhasan-tabni-sur-july2023-estimates"
+    ],
+    "questions": []
+  },
+  {
+    "id": "al-jalaa-nahiya",
+    "name": "ناحية الجلاء",
+    "aliases": [
+      "الجلاء",
+      "Al-Jalaa"
+    ],
+    "kind": "ناحية في منطقة البوكمال",
+    "description": "يندرج سطر الجلاء تحت منطقة البوكمال في ملحق جايكا عند تعدادَي ١٩٩٤ و٢٠٠٤.",
+    "precision": "تعيين وحدة إحصائيّة على مستوى الناحية.",
+    "area": "far",
+    "lat": null,
+    "lon": null,
+    "reference": null,
+    "sources": [
+      "jica-deir-districts-subdistricts-1994-2004-population"
+    ],
+    "articles": [
+      "deir-abu-kamal-four-nahiyas-1994-2004"
+    ],
+    "questions": [
+      "deir-2004-household-subdistrict-census-tables"
+    ]
+  },
+  {
+    "id": "thiban-nahiya",
+    "name": "ناحية ذيبان",
+    "aliases": [
+      "ذيبان",
+      "Thiban"
+    ],
+    "kind": "ناحية في منطقة الميادين",
+    "description": "تظهر ذيبان في مفتاح خريطة تقييم المأوى سنة ٢٠١٨ وفي صفوف النواحي في ملحق التخطيط.",
+    "precision": "التعيين على مستوى الناحية في الشاهدين.",
+    "area": "far",
+    "lat": null,
+    "lon": null,
+    "reference": null,
+    "sources": [
+      "reach-deir-shelter-key-informants-aug2018",
+      "jica-deir-districts-subdistricts-1994-2004-population"
+    ],
+    "articles": [
+      "deir-reach-shelter-documents-six-subdistricts-2018"
+    ],
+    "questions": [
+      "deir-2018-shelter-counting-unit"
+    ]
+  },
+  {
+    "id": "musil-deir-serai-1912-description",
+    "name": "سراي دير الزور في وصف موزيل سنة ١٩١٢",
+    "aliases": [
+      "السراي بين عبد العزيز والشيخ ياسين",
+      "as-serrija"
+    ],
+    "kind": "مبنى إداريّ في رواية رحلة",
+    "description": "يضعه موزيل بمحاذاة الفرات بين محلّتَي عبد العزيز والشيخ ياسين.",
+    "precision": "تعيين نسبيّ من رواية الرحلة. تتطلّب مطابقته بموضع السراي في وصف ١٨٧٨ شاهدًا خرائطيًا.",
+    "area": "city",
+    "lat": null,
+    "lon": null,
+    "reference": null,
+    "sources": [
+      "musil-middle-euphrates-deir-chapter1-1927"
+    ],
+    "articles": [
+      "deir-mahalls-in-musil-arrival-april1912"
+    ],
+    "questions": [
+      "deir-musil-serai-and-mahalls-map-key"
+    ]
+  },
+  {
+    "id": "deir-matsushita-1981-census-holding",
+    "name": "موضع حفظ مجلّد تعداد دير الزور ١٩٨١",
+    "aliases": [
+      "مركز ماتسوشيتا للمكتبة والمعلومات",
+      "Matsushita Library and Information Center",
+      "661-J T079779"
+    ],
+    "kind": "جهة حفظ خارج دير الزور",
+    "description": "تضع بطاقة سي نيي نسخة مجلّد محافظة دير الزور في مركز ماتسوشيتا للمكتبة والمعلومات.",
+    "precision": "هذا تعيين جهة الحفظ بحسب قيد المكتبة.",
+    "area": "far",
+    "lat": null,
+    "lon": null,
+    "reference": null,
+    "sources": [
+      "cinii-syria-1981-census-deir-volume"
+    ],
+    "articles": [
+      "deir-1981-census-printed-volume-holding"
+    ],
+    "questions": [
+      "deir-1981-census-volume-title-sheet"
     ]
   }
 ]

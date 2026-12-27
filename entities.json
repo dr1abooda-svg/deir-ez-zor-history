@@ -1936,5 +1936,229 @@
     "links": [],
     "period": "modern",
     "type": "شخص"
+  },
+  {
+    "id": "alois-musil-deir-1912-traveller",
+    "name": "ألويس موزيل",
+    "aliases": [
+      "Alois Musil",
+      "ألويس موسيل"
+    ],
+    "summary": "رحّالة وصف محلّات الدير وسكانها وتجارتها عقب زيارة سنة ١٩١٢.",
+    "relation": "ترد المدينة في مطلع «الفرات الأوسط» وتظهر في وصفه للمحلّات والوجهات الاقتصاديّة.",
+    "refs": [
+      "musil-middle-euphrates-deir-chapter1-1927",
+      "google-books-musil-middle-euphrates-1927-record"
+    ],
+    "places": [
+      "deir",
+      "musil-deir-serai-1912-description"
+    ],
+    "articles": [
+      "deir-mahalls-in-musil-arrival-april1912",
+      "deir-population-in-baedeker-and-musil-1906-1912",
+      "deir-musil-wool-butter-and-river-grain-1912"
+    ],
+    "events": [
+      "deir-musil-arrival-april1912-event"
+    ],
+    "roles": [
+      {
+        "label": "وصف جغرافيّ وسكّانيّ",
+        "detail": "ترد المدينة في مطلع «الفرات الأوسط» وتظهر في وصفه للمحلّات والوجهات الاقتصاديّة.",
+        "source": "musil-middle-euphrates-deir-chapter1-1927"
+      }
+    ],
+    "links": [],
+    "period": "ottoman",
+    "type": "شخص"
+  },
+  {
+    "id": "wali-effendi-ibn-nijris-deir",
+    "name": "والي أفندي بن نجرس",
+    "aliases": [
+      "Wali Effend ibn Nijris",
+      "والي أفندي بن نِجرِس"
+    ],
+    "summary": "يظهر بهذا الرسم المنقول في يوميّة غيرترود بِلّ في ٥ آذار ١٩٠٩.",
+    "relation": "يسند إليه القيد قولًا عن أرض في الميادين وآراء في الإدارة وأخبار المدينة.",
+    "refs": [
+      "bell-1909-next",
+      "bell-amurath-deir-court-and-hosts-1911"
+    ],
+    "places": [
+      "deir",
+      "mayadin"
+    ],
+    "articles": [
+      "deir-bell-wali-ibn-nijris-interview-march1909"
+    ],
+    "events": [
+      "deir-bell-wali-nijris-march1909-event"
+    ],
+    "roles": [
+      {
+        "label": "حديث في يوميّة رحلة",
+        "detail": "يسند إليه القيد قولًا عن أرض في الميادين وآراء في الإدارة وأخبار المدينة.",
+        "source": "bell-1909-next"
+      }
+    ],
+    "links": [],
+    "period": "ottoman",
+    "type": "شخص"
+  },
+  {
+    "id": "hakob-moutafian-family-narrator",
+    "name": "هاكوب هوفهانس موتافيان",
+    "aliases": [
+      "Hakob Hovhannes Moutafian",
+      "Hagop Hovhannes Moutafian"
+    ],
+    "summary": "راوٍ من دير الزور عرض المعهد شهادته عن قدوم جدّه إلى الدير.",
+    "relation": "تشرح شهادته انتقال اسم هاكوب في الأسرة وتورد تقديرًا لحجمها وقت الإفادة.",
+    "refs": [
+      "agmi-hakob-moutafian-deir-family-testimony",
+      "svazlyan-armenology-moutafian-2016-transcript"
+    ],
+    "places": [
+      "deir"
+    ],
+    "articles": [
+      "deir-moutafian-grandfather-and-household-account"
+    ],
+    "events": [],
+    "roles": [
+      {
+        "label": "شهادة عن قدوم أسرة",
+        "detail": "تشرح شهادته انتقال اسم هاكوب في الأسرة وتورد تقديرًا لحجمها وقت الإفادة.",
+        "source": "agmi-hakob-moutafian-deir-family-testimony"
+      }
+    ],
+    "links": [],
+    "period": "recent",
+    "type": "شخص"
+  },
+  {
+    "id": "tigran-makaryan-survivor-memoir",
+    "name": "تيغران ماكاريان",
+    "aliases": [
+      "Tigran Makaryan",
+      "تيغران مكاريان"
+    ],
+    "summary": "ناجٍ من التهجير وصاحب مذكرات قدّمها المعهد سنة ٢٠٢٥.",
+    "relation": "يرد الدير في عنوان المذكرات وفي وصف المعهد للحلقة الأولى من سيرته.",
+    "refs": [
+      "agmi-tigran-makaryan-memoir-launch-may2025"
+    ],
+    "places": [
+      "deir"
+    ],
+    "articles": [
+      "deir-tigran-makaryan-memoir-archive-2025"
+    ],
+    "events": [
+      "deir-makaryan-memory-launch-may2025-event"
+    ],
+    "roles": [
+      {
+        "label": "كتابة المذكرات",
+        "detail": "يرد الدير في عنوان المذكرات وفي وصف المعهد للحلقة الأولى من سيرته.",
+        "source": "agmi-tigran-makaryan-memoir-launch-may2025"
+      }
+    ],
+    "links": [],
+    "period": "recent",
+    "type": "شخص"
+  },
+  {
+    "id": "arto-deir-pharmacist-in-belkind",
+    "name": "آرتو",
+    "aliases": [
+      "Arto",
+      "أرتو"
+    ],
+    "summary": "اسم صيدليّ في دير الزور كما ظهر في ترجمة مذكّرات إيتان بلكيند.",
+    "relation": "تربط الشهادة الاسم بمقام صاحب المذكرات في الدير خلال الحرب.",
+    "refs": [
+      "agmi-eitan-belkind-civilian-encounters-1979"
+    ],
+    "places": [
+      "deir"
+    ],
+    "articles": [
+      "deir-eitan-belkind-pharmacist-arto-wartime-account"
+    ],
+    "events": [],
+    "roles": [
+      {
+        "label": "صيدليّ في شهادة رحلة",
+        "detail": "تربط الشهادة الاسم بمقام صاحب المذكرات في الدير خلال الحرب.",
+        "source": "agmi-eitan-belkind-civilian-encounters-1979"
+      }
+    ],
+    "links": [],
+    "period": "ottoman",
+    "type": "شخص"
+  },
+  {
+    "id": "mariam-baghdishian-deportation-testimony",
+    "name": "مريم بغدشيان",
+    "aliases": [
+      "Mariam Baghdishian",
+      "مريم بغديشيان"
+    ],
+    "summary": "تروي رحلتها وأسرتها في شهادة فهرسها المعهد برقم ٢٩٤.",
+    "relation": "تذكر الدير بوصفه وجهة في التهجير وتصف الوصول إلى مأوى والإقامة اللاحقة.",
+    "refs": [
+      "agmi-mariam-baghdishian-testimony294"
+    ],
+    "places": [
+      "deir"
+    ],
+    "articles": [
+      "deir-mariam-baghdishian-deportation-destination"
+    ],
+    "events": [],
+    "roles": [
+      {
+        "label": "شهادة تهجير",
+        "detail": "تذكر الدير بوصفه وجهة في التهجير وتصف الوصول إلى مأوى والإقامة اللاحقة.",
+        "source": "agmi-mariam-baghdishian-testimony294"
+      }
+    ],
+    "links": [],
+    "period": "ottoman",
+    "type": "شخص"
+  },
+  {
+    "id": "mkrtich-karapetian-mardin-testimony",
+    "name": "مكرتيش كارابيتيان",
+    "aliases": [
+      "Mkrtich Karapetian",
+      "مكرتيتش كارابتيان"
+    ],
+    "summary": "راوٍ يذكر التهجير من تيغراناكرت ومرور الأسرة بماردين.",
+    "relation": "تصف شهادته علاقة مواضع الطريق بجهة صحراء الدير والعمل في الخياطة أثناء التهجير.",
+    "refs": [
+      "agmi-mkrtich-karapetian-testimony139"
+    ],
+    "places": [
+      "deir",
+      "mardin-city"
+    ],
+    "articles": [
+      "deir-mkrtich-karapetian-mardin-and-sewing"
+    ],
+    "events": [],
+    "roles": [
+      {
+        "label": "شهادة مسير وإيواء",
+        "detail": "تصف شهادته علاقة مواضع الطريق بجهة صحراء الدير والعمل في الخياطة أثناء التهجير.",
+        "source": "agmi-mkrtich-karapetian-testimony139"
+      }
+    ],
+    "links": [],
+    "period": "ottoman",
+    "type": "شخص"
   }
 ]

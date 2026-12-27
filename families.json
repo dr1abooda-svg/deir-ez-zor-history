@@ -1320,5 +1320,110 @@
       }
     ],
     "see": []
+  },
+  {
+    "id": "family-moutafian-deir-account",
+    "name": "موتافيان",
+    "variants": [
+      "Moutafian",
+      "موتفيان",
+      "هاكوب موتافيان"
+    ],
+    "lookupForms": [
+      "أسرة موتافيان في شهادة الحفيد",
+      "هاكوب هوفهانس"
+    ],
+    "entryType": "family",
+    "articles": [
+      "deir-moutafian-grandfather-and-household-account"
+    ],
+    "evidence": [
+      {
+        "kind": "journey",
+        "source": "agmi-hakob-moutafian-deir-family-testimony",
+        "info": "تنسب الإفادة تهجير الجدّ إلى زمن الحرب، وتسند قدومه إلى قرية قرب أورفا.",
+        "place": "deir"
+      },
+      {
+        "kind": "record",
+        "source": "svazlyan-armenology-moutafian-2016-transcript",
+        "info": "يحفظ نصّ الدورية رواية الحفيد ووجه تسمية أكثر من شخص باسم الجدّ.",
+        "place": "deir"
+      }
+    ],
+    "see": []
+  },
+  {
+    "id": "family-baghdishian-in-testimony294",
+    "name": "بغدشيان في شهادة مريم",
+    "variants": [
+      "Mariam Baghdishian",
+      "مريم بغديشيان"
+    ],
+    "lookupForms": [
+      "الشهادة ٢٩٤"
+    ],
+    "entryType": "recordedName",
+    "articles": [
+      "deir-mariam-baghdishian-deportation-destination"
+    ],
+    "evidence": [
+      {
+        "kind": "record",
+        "source": "agmi-mariam-baghdishian-testimony294",
+        "info": "يحمل تعريف الشاهدة صيغة الاسم، وتصف الإفادة انتقالها مع أمّها وأختها.",
+        "place": "deir"
+      }
+    ],
+    "see": []
+  },
+  {
+    "id": "family-nijris-in-bell-diary",
+    "name": "نجرس في قيد والي أفندي",
+    "variants": [
+      "ابن نجرس",
+      "Wali Effend ibn Nijris"
+    ],
+    "lookupForms": [
+      "٥ آذار ١٩٠٩",
+      "أرض الميادين في دفتر بِلّ"
+    ],
+    "entryType": "recordedName",
+    "articles": [
+      "deir-bell-wali-ibn-nijris-interview-march1909"
+    ],
+    "evidence": [
+      {
+        "kind": "record",
+        "source": "bell-1909-next",
+        "info": "تذكر اليوميّة والي أفندي بن نجرس وتصف زيارته وحديثه عن الميادين.",
+        "place": "deir"
+      }
+    ],
+    "see": []
+  },
+  {
+    "id": "family-arto-listed-occupation",
+    "name": "آرتو في رواية بلكيند",
+    "variants": [
+      "Arto",
+      "أرتو"
+    ],
+    "lookupForms": [
+      "صيدليّ في الحرب"
+    ],
+    "entryType": "recordedName",
+    "articles": [
+      "deir-eitan-belkind-pharmacist-arto-wartime-account"
+    ],
+    "evidence": [
+      {
+        "kind": "record",
+        "source": "agmi-eitan-belkind-civilian-encounters-1979",
+        "info": "تظهر الصيغة في الترجمة المنشورة لخبر لقاء صيدليّ في الدير.",
+        "place": "deir"
+      }
+    ],
+    "see": []
   }
 ]

@@ -888,5 +888,55 @@
     "path": "article-deir-collective-shelter-child-support-may2018.html",
     "keywords": "مأوى إيواء لاجئون حماية خدمات",
     "category": "ألفاظ السكان والرحلات"
+  },
+  {
+    "id": "deir-key-informant",
+    "term": "مخبر محليّ في المسح",
+    "display": "مخبر محليّ في المسح",
+    "definition": "شخص تُستخدم معرفته بمكان أو خدمة لجمع معلومات عن مجموعة أو منشأة في موضع معلوم.",
+    "example": "أجرت ريتش مقابلات مخبرين في ٢٧٥ تجمعًا عند رصد المأوى.",
+    "path": "article-deir-reach-shelter-documents-six-subdistricts-2018.html",
+    "keywords": "مخبر رئيسيّ شاهد مسح مقابلة",
+    "category": "ألفاظ السكان والرحلات"
+  },
+  {
+    "id": "deir-idp-stock",
+    "term": "رصيد النازحين",
+    "display": "رصيد النازحين",
+    "definition": "تقدير عدد من تنطبق عليهم فئة النزوح الداخليّ ويقيمون في نطاق محدّد في وقت معيّن.",
+    "example": "تنقل وكالة الاتحاد الأوروبي للجوء مقارنة لرصيد دير الزور في جولتين.",
+    "path": "article-deir-cba-idp-share-feb2025-apr2026.html",
+    "keywords": "رصيد تقدير نزوح سكان نسبة",
+    "category": "ألفاظ السكان والرحلات"
+  },
+  {
+    "id": "deir-survey-reference-period",
+    "term": "الفترة المرجعيّة للسؤال",
+    "display": "الفترة المرجعيّة للسؤال",
+    "definition": "مدة يحدّدها المسح للمعلومة التي يطلب تذكّرها وحسابها.",
+    "example": "يظهر الأسبوع والسنة في وصف سؤال العمل في تعداد ١٩٩٤.",
+    "path": "article-deir-1994-census-economic-activity-sample.html",
+    "keywords": "تعداد مسح أسبوع سنة عينة عمل",
+    "category": "ألفاظ السكان والرحلات"
+  },
+  {
+    "id": "deir-return-travel-facilitation",
+    "term": "العودة الميسّرة",
+    "display": "العودة الميسّرة",
+    "definition": "حركة عودة يعين فيها طرف منظّم الأسر على التنقّل أو الوصول.",
+    "example": "يصف تقرير أيّار دفعتين من العريشة رتّبت المفوضية انتقالهما.",
+    "path": "article-deir-areesha-facilitated-returns-may2025.html",
+    "keywords": "عودة ميسرة مغادرة مخيم دفعة",
+    "category": "ألفاظ السكان والرحلات"
+  },
+  {
+    "id": "deir-mahall-musil-city-description",
+    "term": "المحلّة في دفتر الرحلة",
+    "display": "المحلّة في دفتر الرحلة",
+    "definition": "اسم يعيّن جزءًا من المدينة بحسب تقسيم صاحب الدفتر أو استعمال أهل المكان في زمنه.",
+    "example": "وردت المحلّات في قائمة موزيل عند وصف الدير سنة ١٩١٢.",
+    "path": "article-deir-mahalls-in-musil-arrival-april1912.html",
+    "keywords": "حي محلة موزيل سراي عمران",
+    "category": "ألفاظ السكان والرحلات"
   }
 ]

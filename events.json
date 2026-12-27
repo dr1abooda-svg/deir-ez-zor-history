@@ -3148,5 +3148,296 @@
     "topic": "العودة من المخيمات",
     "period": "recent",
     "axis": "migration"
+  },
+  {
+    "id": "deir-bell-qadi-hearing-march1909-event",
+    "title": "زيارة بِلّ لقاضي الدير وتدوين مجلس الدين",
+    "date": "٤ آذار ١٩٠٩",
+    "iso": "1909-03-04",
+    "sort": 1909.1698630136987,
+    "precision": "day",
+    "source": "bell-1909",
+    "article": "deir-bell-qadi-debt-hearing-march1909",
+    "places": [
+      "deir"
+    ],
+    "where": "دير الزور",
+    "description": "تؤرّخ اليوميّة اللقاء وتضع عمل القاضي في سياق غياب المتصرّف.",
+    "topic": "الرحلات والإدارة",
+    "period": "ottoman",
+    "axis": "institutions"
+  },
+  {
+    "id": "deir-bell-wali-nijris-march1909-event",
+    "title": "زيارة والي أفندي بن نجرس لركب بِلّ",
+    "date": "٥ آذار ١٩٠٩",
+    "iso": "1909-03-05",
+    "sort": 1909.172602739726,
+    "precision": "day",
+    "source": "bell-1909-next",
+    "article": "deir-bell-wali-ibn-nijris-interview-march1909",
+    "places": [
+      "deir",
+      "mayadin"
+    ],
+    "where": "دير الزور",
+    "description": "تورد اليوميّة الاسم بصيغته المنقولة وتذكر حديثًا عن أرض في الميادين.",
+    "topic": "أخبار السفر والأعلام",
+    "period": "ottoman",
+    "axis": "people"
+  },
+  {
+    "id": "deir-musil-arrival-april1912-event",
+    "title": "وصول موزيل إلى الدير بعد عبور البشري",
+    "date": "٨ نيسان ١٩١٢",
+    "iso": "1912-04-08",
+    "sort": 1912.2677595628415,
+    "precision": "day",
+    "source": "musil-middle-euphrates-deir-chapter1-1927",
+    "article": "deir-mahalls-in-musil-arrival-april1912",
+    "places": [
+      "deir",
+      "sheikh-yasin",
+      "musil-deir-serai-1912-description"
+    ],
+    "where": "دير الزور",
+    "description": "يؤرّخ المجلّد وصول الرحّالة قبل وصف المحلّات والضفّة.",
+    "topic": "مشاهد الرحلات",
+    "period": "ottoman",
+    "axis": "geography"
+  },
+  {
+    "id": "deir-1981-census-volume-event",
+    "title": "تعداد ١٩٨١ في مجلّد محافظة دير الزور",
+    "date": "١٩٨١",
+    "iso": "1981",
+    "sort": 1981,
+    "precision": "year",
+    "source": "cinii-syria-1981-census-deir-volume",
+    "article": "deir-1981-census-printed-volume-holding",
+    "places": [
+      "deir"
+    ],
+    "where": "محافظة دير الزور",
+    "description": "يعين الفهرس المجلّد المخصّص للمحافظة ضمن مجموعة نتائج التعداد.",
+    "topic": "تعداد السكان",
+    "period": "modern",
+    "axis": "migration"
+  },
+  {
+    "id": "deir-census-1994-economic-sample-event",
+    "title": "تعداد ١٩٩٤ وفترة أسئلة النشاط الاقتصاديّ",
+    "date": "٣ أيلول ١٩٩٤",
+    "iso": "1994-09-03",
+    "sort": 1994.6712328767123,
+    "precision": "day",
+    "source": "ilo-syria-census-employment-method-sept1994",
+    "article": "deir-1994-census-economic-activity-sample",
+    "places": [
+      "deir"
+    ],
+    "where": "سوريا ومحافظة دير الزور ضمن التعداد",
+    "description": "يؤرّخ وصف المنظمة بدء التعداد ويشرح إطار عيّنة النشاط الاقتصاديّ.",
+    "topic": "تعداد السكان",
+    "period": "modern",
+    "axis": "migration"
+  },
+  {
+    "id": "deir-areesha-dec2017-protection-event",
+    "title": "العريشة في تقرير الحماية عن كانون الأوّل ٢٠١٧",
+    "date": "كانون الأوّل ٢٠١٧",
+    "iso": "2017-12",
+    "sort": 2017.9166666666667,
+    "precision": "month",
+    "source": "ocha-northeast-dec2017-civil-documents-areesha",
+    "article": "deir-areesha-civil-documentation-december2017",
+    "places": [
+      "deir",
+      "areesha-shelter-area"
+    ],
+    "where": "العريشة ومحافظة دير الزور",
+    "description": "يفرد التقرير بطاقة للموقع وشهادات مجمّعة ومخاوف تتعلّق بالعودة.",
+    "topic": "النزوح والإيواء",
+    "period": "recent",
+    "axis": "migration"
+  },
+  {
+    "id": "deir-reach-six-subdistricts-aug2018-event",
+    "title": "إتمام جمع تقييم المأوى في ستّ نواحٍ من الدير",
+    "date": "٢ آب ٢٠١٨",
+    "iso": "2018-08-02",
+    "sort": 2018.5835616438355,
+    "precision": "day",
+    "source": "reach-deir-shelter-key-informants-aug2018",
+    "article": "deir-reach-shelter-documents-six-subdistricts-2018",
+    "places": [
+      "deir",
+      "al-kasra-nahiya-deir",
+      "al-suwar-town",
+      "busayrah",
+      "thiban-nahiya",
+      "hajin"
+    ],
+    "where": "محافظة دير الزور",
+    "description": "يضع التقرير آخر يوم لجمع المقابلات في ٢ آب.",
+    "topic": "الإيواء وحقوق السكن",
+    "period": "recent",
+    "axis": "migration"
+  },
+  {
+    "id": "deir-july2023-hno-population-date-event",
+    "title": "تأريخ تقدير السكان في ملحق الاحتياجات الإنسانيّة",
+    "date": "تمّوز ٢٠٢٣",
+    "iso": "2023-07",
+    "sort": 2023.5,
+    "precision": "month",
+    "source": "ocha-hno2024-deir-july2023-subdistricts",
+    "article": "deir-kisreh-muhasan-tabni-sur-july2023-estimates",
+    "places": [
+      "deir",
+      "al-kasra-nahiya-deir",
+      "muhasan-town",
+      "al-suwar-town"
+    ],
+    "where": "محافظة دير الزور",
+    "description": "يؤرّخ رأس الجدول التقدير بتمّوز ٢٠٢٣ ويجزّئه إلى نواحٍ وفئات.",
+    "topic": "تقديرات السكان",
+    "period": "recent",
+    "axis": "migration"
+  },
+  {
+    "id": "deir-areesha-fourth-may2025-event",
+    "title": "دفعة العريشة الرابعة إلى دير الزور",
+    "date": "١٥ أيّار ٢٠٢٥",
+    "iso": "2025-05-15",
+    "sort": 2025.3671232876711,
+    "precision": "day",
+    "source": "unhcr-areesha-two-movements-may2025",
+    "article": "deir-areesha-facilitated-returns-may2025",
+    "places": [
+      "deir",
+      "areesha-shelter-area"
+    ],
+    "where": "العريشة ودير الزور",
+    "description": "أولى دفعتين جمعهما تقرير المفوضية في حصيلة واحدة.",
+    "topic": "العودة إلى المحافظة",
+    "period": "recent",
+    "axis": "migration"
+  },
+  {
+    "id": "deir-areesha-fifth-may2025-event",
+    "title": "دفعة العريشة الخامسة إلى دير الزور",
+    "date": "١٨ أيّار ٢٠٢٥",
+    "iso": "2025-05-18",
+    "sort": 2025.3753424657534,
+    "precision": "day",
+    "source": "ocha-areesha-deir-27may2025-report6",
+    "article": "deir-areesha-facilitated-returns-may2025",
+    "places": [
+      "deir",
+      "areesha-shelter-area"
+    ],
+    "where": "العريشة ودير الزور",
+    "description": "ثانية الدفعتين الواردتين في نشرتَي أيّار.",
+    "topic": "العودة إلى المحافظة",
+    "period": "recent",
+    "axis": "migration"
+  },
+  {
+    "id": "deir-makaryan-memory-launch-may2025-event",
+    "title": "تقديم مذكّرات تيغران ماكاريان في معهد الذاكرة",
+    "date": "١٧ أيّار ٢٠٢٥",
+    "iso": "2025-05-17",
+    "sort": 2025.372602739726,
+    "precision": "day",
+    "source": "agmi-tigran-makaryan-memoir-launch-may2025",
+    "article": "deir-tigran-makaryan-memoir-archive-2025",
+    "places": [
+      "deir"
+    ],
+    "where": "معهد ومتحف الإبادة الأرمنيّة",
+    "description": "يؤرّخ الخبر عرض المذكرات التي تحمل اسم الدير.",
+    "topic": "ذاكرة التهجير",
+    "period": "recent",
+    "axis": "heritage"
+  },
+  {
+    "id": "deir-ddd-march2026-assessment-event",
+    "title": "مقابلات مسح الأسر في خمسة مواضع من دير الزور",
+    "date": "آذار ٢٠٢٦",
+    "iso": "2026-03",
+    "sort": 2026.1666666666667,
+    "precision": "month",
+    "source": "ddd-march2026-deir-return-household-sample",
+    "article": "deir-ddd-household-intent-march2026",
+    "places": [
+      "deir",
+      "mayadin",
+      "abu-kamal",
+      "hajin"
+    ],
+    "where": "محافظة دير الزور",
+    "description": "تذكر خلاصة التقرير مئتي أسرة في نطاق التقييم.",
+    "topic": "مسوح العودة",
+    "period": "recent",
+    "axis": "migration"
+  },
+  {
+    "id": "deir-unhcr-two-maps-may2026-event",
+    "title": "تاريخ خريطتَي مفوضية اللاجئين لعودة السوريين",
+    "date": "٢١ أيّار ٢٠٢٦",
+    "iso": "2026-05-21",
+    "sort": 2026.3835616438357,
+    "precision": "day",
+    "source": "unhcr-deir-internal-returns-21may2026",
+    "article": "deir-unhcr-internal-and-cross-border-returns-21may2026",
+    "places": [
+      "deir",
+      "raqqa"
+    ],
+    "where": "محافظات سوريا",
+    "description": "تتزامن خريطة العودة من النزوح مع خريطة العائدين من الخارج.",
+    "topic": "خرائط السكان",
+    "period": "recent",
+    "axis": "migration"
+  },
+  {
+    "id": "deir-rashdiyah-debris-launch-sept2026-event",
+    "title": "بدء أعمال إزالة الأنقاض المعلنة في الرشديّة",
+    "date": "١٠ أيلول ٢٠٢٦",
+    "iso": "2026-09-10",
+    "sort": 2026.690410958904,
+    "precision": "day",
+    "source": "sana-deir-rashdiyah-rubble-launch-sept2026",
+    "article": "deir-huweiqa-hamidiyya-home-and-shop-returns-dec2026",
+    "places": [
+      "deir",
+      "rashdiyah"
+    ],
+    "where": "حيّ الرشديّة",
+    "description": "تعيّن التغطية موضع بدء المشروع قبل التوسّع المعلن.",
+    "topic": "السكن والخدمات",
+    "period": "recent",
+    "axis": "migration"
+  },
+  {
+    "id": "deir-huweiqa-hamidiyya-return-interviews-dec2026-event",
+    "title": "نشر مقابلات عن العودة في الحويقة والحميديّة",
+    "date": "٢٣ كانون الأوّل ٢٠٢٦",
+    "iso": "2026-12-23",
+    "sort": 2026.9753424657533,
+    "precision": "day",
+    "source": "snack-syrian-deir-returned-huweiqa-hamidiya-dec2026",
+    "article": "deir-huweiqa-hamidiyya-home-and-shop-returns-dec2026",
+    "places": [
+      "deir",
+      "huweiqa",
+      "hamidiyya-deir-city"
+    ],
+    "where": "دير الزور",
+    "description": "هذا تاريخ نشر التحقيق وفيه شهادات عن العودة إلى البيوت والمحالّ.",
+    "topic": "ذاكرة العودة",
+    "period": "recent",
+    "axis": "migration"
   }
 ]
