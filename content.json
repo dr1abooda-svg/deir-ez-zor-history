@@ -1,5 +1,5 @@
 {
-  "version": "27.0.0",
+  "version": "28.0.0",
   "periods": [
     {
       "id": "ancient",
@@ -7694,6 +7694,296 @@
       "locator": "فقرة حضور المخاتير ولجان الأحياء ودورهم في متابعة طلبات الخدمة",
       "url": "https://furat.alwehda.gov.sy/?p=212740",
       "note": "يعرض اجتماعًا تنسيقيًّا عامًا، من دون سرد محضر المطالب بحسب الحيّ."
+    },
+    {
+      "id": "syrmh-deir-farhan-abuhaf-kunya-family",
+      "title": "الشيخ فرحان الأبوهف وكنيته وأولاده",
+      "by": "التاريخ السوري المعاصر، متحف المقالات والأبحاث",
+      "year": "27 كانون الأوّل 2017",
+      "type": "ترجمة محليّة منشورة",
+      "locator": "صدر الترجمة: أبو صالح، وقائمة الأولاد وخبر الديوان",
+      "url": "https://syrmh.com/2017/12/27/%D8%A7%D9%84%D8%B4%D9%8A%D8%AE-%D9%81%D8%B1%D8%AD%D8%A7%D9%86-%D8%A7%D9%84%D8%A3%D8%A8%D9%88%D9%87%D9%81/",
+      "note": "ينقل صيغة الاسم والكنية وأسماء أولاد، ويورد مشهد الديوان خلال شح الطعام."
+    },
+    {
+      "id": "khafaji-deir-siham-rashad-aghi-profile",
+      "title": "سهام رشاد آغي وسيرة دراستها والاسم في أسرتها",
+      "by": "غسان الشيخ الخفاجي، حضارة وتراث دير الزور",
+      "year": "19 أيلول 2018",
+      "type": "ترجمة محلّيّة مؤرّخة",
+      "locator": "فقرات تواريخ دراسة الطبّ والاختصاص، واسم والدها",
+      "url": "https://www.deirez-zor.com/2018/09/19/%D8%B3%D9%87%D8%A7%D9%85-%D8%B1%D8%B4%D8%A7%D8%AF-%D8%A2%D8%BA%D9%8A-%D8%A3%D9%88%D9%84-%D8%B7%D8%A8%D9%8A%D8%A8%D8%A9-%D8%A7%D8%AE%D8%AA%D8%B5%D8%A7%D8%B5-%D9%86%D8%B3%D8%A7%D8%A6%D9%8A%D8%A9/",
+      "note": "تعيّن السيرة اسم الطبيبة ووالدها، وتنسب إليها اجتياز مراحل التعليم والممارسة في دير الزور."
+    },
+    {
+      "id": "usul-tibb-alqulub-ahraar-family-note",
+      "title": "عبد الله أحرار العزى وصلات الأسرة في طبّ القلوب",
+      "by": "رسالة علاء الدين النقشبندي، وشرح حسين رمضان الخالدي، نصّ أصول",
+      "year": "طبعة معاصرة؛ تاريخها في قيد الفهرس",
+      "type": "كتاب منقول نصًّا",
+      "locator": "الصفحة ٣٠ من النصّ الرقمي، وفيها ذكرُ عبد الله أحرار وصلته بأبناء علاء الدين",
+      "url": "https://usul.ai/ar/t/risalat-tibb-al-qulub/30",
+      "note": "يميّز النصّ صلة الخؤولة بدير الزور ودور أمين في العناية بنشر الرسالة."
+    },
+    {
+      "id": "cinii-risalat-tibb-alqulub-publication-entry",
+      "title": "بيان مسؤوليّة طبّ القلوب في فهرس CiNii",
+      "by": "CiNii Books، فهارس المكتبات الجامعيّة اليابانيّة",
+      "year": "قيد الطبعة BA71306401",
+      "type": "قيد فهرس كتاب",
+      "locator": "حقل المؤلف والشرح والمقدّمة والتمهيد والعناية بالطبع",
+      "url": "https://ci.nii.ac.jp/ncid/BA71306401",
+      "note": "يربط مادة النصّ بمسؤوليّة كلّ مشارك في الكتاب المنشور."
+    },
+    {
+      "id": "khafaji-haydar-arfi-parent-and-editing",
+      "title": "حيدر محمّد سعيد العرفي في ترجمة ديريّة",
+      "by": "غسان الشيخ الخفاجي، حضارة وتراث دير الزور",
+      "year": "24 آب 2019",
+      "type": "ترجمة محلّيّة مؤرّخة",
+      "locator": "فقرات البنوة والمدارس وإعادة نشر آثار الوالد",
+      "url": "https://www.deirez-zor.com/2019/08/24/%D8%AD%D9%8A%D8%AF%D8%B1-%D9%85%D8%AD%D9%85%D8%AF%D8%B3%D8%B9%D9%8A%D8%AF%D8%A7%D9%84%D8%B9%D8%B1%D9%81%D9%8A-%D8%AF%D9%8A%D8%B1%D8%A7%D9%84%D8%B2%D9%88%D8%B1/",
+      "note": "تَذكر الترجمة اسم الأب وتربط عمل الابن بتحرير آثار أسرته."
+    },
+    {
+      "id": "khafaji-arif-aliwi-abu-ahmad-biography",
+      "title": "كنية عارف عليوي وأفراد أسرته في ترجمة ديريّة",
+      "by": "غسان الشيخ الخفاجي، حضارة وتراث دير الزور",
+      "year": "24 أيلول 2020",
+      "type": "ترجمة عائليّة ومهنيّة",
+      "locator": "اسم أبي أحمد واسم والده وأمّ عارف في قسم السيرة",
+      "url": "https://www.deirez-zor.com/2020/09/24/%D8%A7%D9%84%D8%B4%D9%8A%D8%AE-%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D8%B4%D8%A7%D8%B1-%D8%B9%D8%A7%D8%B1%D9%81-%D8%B9%D9%84%D9%8A%D9%88%D9%8A-%D8%AF%D9%8A%D8%B1-%D8%A7%D9%84%D8%B2%D9%88%D8%B1/",
+      "note": "تربط الترجمة الكنية بالاسم وتروي عملاً تجاريًّا للأب ودور الأمّ في تربية الأبناء."
+    },
+    {
+      "id": "khafaji-al-mufti-abd-aljabbar-and-father",
+      "title": "عبد الجبّار المفتي ومحمد سعيد المفتي في ترجمة واحدة",
+      "by": "غسان الشيخ الخفاجي، حضارة وتراث دير الزور",
+      "year": "7 أيلول 2018",
+      "type": "ترجمة علميّة محلّيّة",
+      "locator": "فقرات الوالد والإجازة سنة 1961 والتعليم بدير الزور",
+      "url": "https://www.deirez-zor.com/2018/09/07/%D8%A7%D9%84%D8%B4%D9%8A%D8%AE-%D8%B9%D8%A8%D8%AF-%D8%A7%D9%84%D8%AC%D8%A8%D8%A7%D8%B1-%D8%A7%D9%84%D9%85%D9%81%D8%AA%D9%8A-%D8%B9%D9%84%D9%91%D8%A7%D9%85%D8%A9-%D8%AF%D9%8A%D8%B1-%D8%A7%D9%84/",
+      "note": "يعرض صلة الأب والابن واسم العائلة، ويذكر انتقال التعليم والإجازة في الأسرة."
+    },
+    {
+      "id": "syrmh-hasan-ramadan-rizqiya-marriage",
+      "title": "حسن محمّد الرمضان ورزقيّة خالد حسن أفندي",
+      "by": "التاريخ السوري المعاصر",
+      "year": "30 تشرين الأوّل 2023",
+      "type": "ترجمة محلّيّة مؤرّخة",
+      "locator": "فقرتا الزواج ومنشأ رزقيّة، والتعليم في الرقة والدير",
+      "url": "https://syrmh.com/2023/10/30/%D8%AD%D8%B3%D9%86-%D9%85%D8%AD%D9%85%D8%AF-%D8%A7%D9%84%D8%B1%D9%85%D8%B6%D8%A7%D9%86/",
+      "note": "تسند الترجمة المصاهرة إلى شخصين مسمّيين وتربط مسار التعليم بمنشأ كلٍّ منهما."
+    },
+    {
+      "id": "khafaji-musleh-salem-rida-author-name",
+      "title": "مصلح عبد الرزّاق السالم الرضا في ترجمة ديريّة",
+      "by": "غسان الشيخ الخفاجي، حضارة وتراث دير الزور",
+      "year": "14 كانون الثاني 2020",
+      "type": "ترجمة محلّيّة وصفيّة",
+      "locator": "الاسم المركّب في المتن، والاسم المختصر في العنوان، ونسبة الرواية",
+      "url": "https://www.deirez-zor.com/2020/01/14/%D9%85%D8%B5%D9%84%D8%AD-%D8%B3%D8%A7%D9%84%D9%85-%D8%A7%D9%84%D8%B1%D8%B6%D8%A7-%D9%8A%D8%B4%D8%A7%D8%B1%D9%83-%D9%81%D9%8A-%D8%AD%D8%B1%D8%A8-%D9%81%D9%84%D8%B3%D8%B7%D9%8A%D9%86-%D8%B9%D8%A7%D9%85/",
+      "note": "يربط بين اسم المؤلف في رواية محلّيّة وعنوان عمل أدبيّ مصنّف في المكتبات."
+    },
+    {
+      "id": "msila-library-musleh-salem-catalogue",
+      "title": "من يصنع الأقدار في قائمة مكتبة جامعة المسيلة",
+      "by": "جامعة محمّد بوضياف بالمسيلة، فهرس المؤلفات العربية",
+      "year": "قيد رقميّ لطبعة 1983",
+      "type": "جدول فهرسيّ منشور",
+      "locator": "ص 12 من القائمة؛ رقم 800/1340",
+      "url": "https://www.univ-msila.dz/site/wp-content/uploads/2024/10/arabe_book.pdf#page=12",
+      "note": "تستعمل القائمة صيغة مصلح سالم في فهرسة الرواية."
+    },
+    {
+      "id": "gbooks-musleh-salem-makes-destinies-1983",
+      "title": "قيد من يصنع الأقدار للمجلّد الأول",
+      "by": "Google Books، بيانات المؤسسة الوطنية للكتاب",
+      "year": "1983، تاريخ الطبعة في القيد",
+      "type": "بطاقة فهرستيّة",
+      "locator": "معرّف kzP8zwEACAAJ ومدخل المجلّد الأوّل",
+      "url": "https://books.google.com/books/about/%D9%85%D9%86_%D9%8A%D8%B5%D9%86%D8%B9_%D8%A7%D9%84%D8%A3%D9%82%D8%AF%D8%A7%D8%B1.html?id=kzP8zwEACAAJ",
+      "note": "يذكر الناشر وسنة الطبعة واسم المؤلّف مرتّبًا باسم سالم."
+    },
+    {
+      "id": "eoh-deir-khirmah-sulaiman-alhamad",
+      "title": "خرمة بنت سليمان الحمد في مادة عين على التراث",
+      "by": "مشروع عين على التراث",
+      "year": "تقرير معاصر عن ذاكرة القرن التاسع عشر",
+      "type": "مقالة تراثيّة ثنائيّة اللغة",
+      "locator": "عنوان خرمة سليمان الحمد؛ وصف لقب القاصودة وطقس المَعْدة",
+      "url": "https://www.eyeonheritage.org/portfolio-item/the-19th-century-crying-poet-in-the-valley-of-euphrates/",
+      "note": "يذكر صيغة الاسم الموسّعة واللقب المهنيّ في رواية عن الرثاء الشعبيّ بالدير."
+    },
+    {
+      "id": "qisetna-yasser-chouhan-deir-women-memory",
+      "title": "ياسر شوحان عن حافظات الذاكرة الفراتيّة",
+      "by": "قصّتنا، مقابلة الباحث ياسر شوحان",
+      "year": "2020، زمن التغطية المفهرسة",
+      "type": "مقابلة تراثيّة منشورة",
+      "locator": "سؤال الشخصيات النسائيّة في تراث الفرات، ومثال القاصودة خرمة",
+      "url": "https://www.qisetna.com/ar/yasser-chouhan-archaeologist/",
+      "note": "يذكر خرمة السليمان بوصفها من حافظات البكائيّات ويعرض سبب ورود اسمها في ذاكرة المدينة."
+    },
+    {
+      "id": "usul-tibb-alqulub-rabia-alizzi-kin-statement",
+      "title": "رابعة بنت أحمد العزّي في مقدّمة طبّ القلوب",
+      "by": "عبد الكريم المدرّس، الترجمة والمقدّمة في طبّ القلوب",
+      "year": "الطبعة المفهرسة في CiNii، مقتطف رقميّ",
+      "type": "مقدّمة كتاب تفصّل صلات الأسرة",
+      "locator": "الصفحة ٢٠ من النصّ الرقمي، عند فقرة سفر علاء الدين إلى الدير وزواجه",
+      "url": "https://usul.ai/ar/t/risalat-tibb-al-qulub/20",
+      "note": "ينسب الزواج إلى رابعة بنت أحمد العزّي ويذكر أبناءها وانتقالها إلى بيارة."
+    },
+    {
+      "id": "houshamadyan-ashekian-aghadjanian-anna-doudou",
+      "title": "صلة أشيكيان وآغاجانيان في السجلّ العائليّ",
+      "by": "هوسهاماديان، مجموعة أشيكيان وإينيدجيان وباكاليان وبوجدليان",
+      "year": "سجلّ أسريّ منشور عن نحو 1915",
+      "type": "سجلّ أسرة في مجموعة تراثيّة",
+      "locator": "الجزء الخامس؛ الجيل الثالث؛ المدخل 4، Anna (Doudou)",
+      "url": "https://www.houshamadyan.org/oda/americas/ashekian/iynedjian/bakalian/bohdjelian-coll-5.html",
+      "note": "يُسمّي الزوجين وأولادهما ويصف فرع الأسرة الذي وصل إلى دير الزور."
+    },
+    {
+      "id": "houshamadyan-johar-aslanian-names-deir",
+      "title": "جوهر أصلانيان في مجموعة ماميغونيان",
+      "by": "هوسهاماديان، مجموعة ماميغونيان",
+      "year": "سجلّ معاصر عن وقائع 1915–1920",
+      "type": "شهادة عائليّة وبطاقات صور",
+      "locator": "فرع Aslanian؛ انتقال جوهر عبر الدير وحلب والأسماء المصاحبة",
+      "url": "https://www.houshamadyan.org/oda/americas/mamigonian-collection-usa.html",
+      "note": "يحفظ اسم ما قبل الزواج وصيغة هيلين المتداولة لاحقًا، ويذكر انتقالها مع ابنها."
+    },
+    {
+      "id": "houshamadyan-kitabjian-ucla-interview-deir-pages",
+      "title": "تفريغ مقابلة آرتين كتابجيان عن أسرته ومهنته",
+      "by": "مقابلة غارو مارديروسيان، ترجمة غريغوري كِتابغيان، إتاحة هوسهاماديان",
+      "year": "نحو 1967، تاريخ المقابلة في العنوان؛ الترجمة في 2009",
+      "type": "شهادة شفهيّة مترجمة",
+      "locator": "ص 1 و6–7 من ملف المقابلة: اسم الأب والمهنة ومدّة المقام",
+      "url": "https://www.houshamadyan.org/fileadmin/houshamadyan/ODA/Americas/Kitabjian_Collection_USA/_UCLA_Interview_of_ARTIN_KITABJIAN.pdf#page=7",
+      "note": "يسمّي والد المتحدّث ويسجّل عمل الأب والابن في الدير ضمن رواية شفهيّة."
+    },
+    {
+      "id": "houshamadyan-kitabjian-family-1909-and-1925",
+      "title": "أسماء كتابجيان في شرح صورة الأسرة وفهرس وثائقها",
+      "by": "غريغوري كِتابغيان، هوسهاماديان، مجموعة كتابجيان",
+      "year": "13 تمّوز 2020؛ صور ووثائق أقدم",
+      "type": "مجموعة وثائق وصور ذات شرح",
+      "locator": "صورة الأسرة في قيصريّة 1909 وبطاقة جماعة من الأسرة تُميّز آرتين (هاروتون) K. وG.",
+      "url": "https://www.houshamadyan.org/oda/americas/kitabjian-collection-usa.html",
+      "note": "يحفظ سجلّ المجموعة مواضع صورة الأسرة وأدوار مَن ظهروا فيها والصيغ المتداولة للاسم."
+    },
+    {
+      "id": "houshamadyan-kitabdjian-matosian-marriage-licence",
+      "title": "بطاقة وثيقة زواج آرتين كتابجيان وبياتريس ماتوسيان",
+      "by": "هوسهاماديان، مجموعة كتابدجيان وماتوسيان",
+      "year": "16 أيلول 1925، تاريخ الوثيقة",
+      "type": "بطاقة وثيقة مصاهرة مصوّرة",
+      "locator": "وصف رخصة الزواج الصادرة عن مطرانيّة الأرمن في حلب",
+      "url": "https://www.houshamadyan.org/oda/identities/kitabdjianmatosian-family-los-angeles.html",
+      "note": "يُقرأ تاريخ إصدار الوثيقة مع أسماء الزوجين التي تعيّنها بطاقة المجموعة."
+    },
+    {
+      "id": "agmi-loucia-meguerditchian-aleppo-intake-1931",
+      "title": "إفادة لوسيا في سجلّ بيت الاستقبال بحلب",
+      "by": "معهد ومتحف الإبادة الأرمنيّة، معرض سجلات الاستقبال",
+      "year": "كانون الثاني 1931 للقيد المنشور",
+      "type": "صورة سجلّ وتفريغ منشور",
+      "locator": "صورة القيد 2 والملاحظة رقم 2 من صفحة بيت الاستقبال",
+      "url": "https://genocide-museum.am/eng/RESCUE_HOME.php",
+      "note": "يوثّق الإفادة عن انفصال الطفلة عن والدتها في دير الزور ويعرض تسلسل المتابعة في حلب."
+    },
+    {
+      "id": "agmc-loucia-intake-research-2026",
+      "title": "بطاقة تحقيق اسم لوسيا كيفورك ميكرديتشيان",
+      "by": "متحف الإبادة الأرمنيّة في كندا",
+      "year": "11 كانون الأوّل 2026",
+      "type": "قراءة فهرسيّة لسجلّ تاريخيّ",
+      "locator": "The Unaccounted Armenians، AS-09، خانتا النتيجة والأسئلة المفتوحة",
+      "url": "https://armeniangenocidemuseum.ca/the-unaccounted-armenians/research/loucia-kevork-meguerditchian/",
+      "note": "تعيّن البطاقة القيد وتاريخ تلقي الرعاية وتُبقي مصير الأمّ قيد البحث."
+    },
+    {
+      "id": "aztag-lousin-yebraksee-deir-reunion-narrative",
+      "title": "أسماء الأمّ والابنة في رواية لقاء بين الدير وكسب",
+      "by": "أزتاك العربي، ملحق الشؤون الأرمنيّة",
+      "year": "إتاحة عربيّة منشورة؛ سرد عن منتصف القرن العشرين",
+      "type": "رواية عائليّة مترجمة",
+      "locator": "مقاطع نجيب وأوفسانا ولقاء لوسين بابنتها في النبعين",
+      "url": "https://aztagarabic.com/archives/937",
+      "note": "يَعرض السرد تعدّد الأسماء في قصة انفصال أسرة ولقائها لاحقًا، من غير صورة سجلّ رسميّ."
+    },
+    {
+      "id": "hanna-deir-thabet-azzawi-memoirs-2018",
+      "title": "ثابت عزاوي ومذكّراته وكنيته في دراسة عبد الله حنّا",
+      "by": "عبد الله حنّا، ضفّة ثالثة",
+      "year": "30 كانون الثاني 2018",
+      "type": "ترجمة تاريخيّة وإفادات",
+      "locator": "فقرات الكنية وابنه زهير ومصدر النسخة المستنسخة",
+      "url": "https://diffah.alaraby.co.uk/diffah/print/revisions/2018/1/29/%D8%AB%D8%A7%D8%A8%D8%AA-%D8%B9%D8%B2%D8%A7%D9%88%D9%8A-%D8%A7%D9%84%D9%88%D8%AC%D9%8A%D9%87-%D8%A7%D9%84%D9%85%D8%AB%D9%82%D9%81-%D9%81%D9%8A-%D8%AF%D9%8A%D8%B1-%D8%A7%D9%84%D8%B2%D9%88%D8%B1-%D9%88%D9%85%D8%B0%D9%83%D8%B1%D8%A7%D8%AA%D9%87",
+      "note": "تعتمد على مقابلات المؤلّف ونسخة من المذكرات حصل عليها من قريبٍ للعزاوي."
+    },
+    {
+      "id": "alnnour-1133-azzawi-handwritten-memoirs",
+      "title": "مقدّمة نشر مقاطع من مذكّرات ثابت عزّاوي",
+      "by": "نبيه جلاحج، جريدة النور",
+      "year": "2024",
+      "type": "صفحة جريدة مصوّرة",
+      "locator": "العدد 1133، ص 8، عنوان أبو زهير وإفادة استلام نسخة المذكرات",
+      "url": "https://alnnour.com/wp-content/uploads/2024/11/alnnour1133.pdf#page=8",
+      "note": "تذكر كنية ثابت واسم حامل نسخة من مذكّراته وتصف صلته العائليّة."
+    },
+    {
+      "id": "mohammadkhair-modern-authors-azzawi-modleji",
+      "title": "ثابت رشيد عزّاوي وثابت محمد زكي المدلجي في معجم المؤلفين المعاصرين",
+      "by": "محمد خير رمضان يوسف، معجم المؤلفين المعاصرين",
+      "year": "الطبعة الثانية؛ نسخة إلكترونيّة متاحة سنة 2025",
+      "type": "معجم مؤلّفين مصوّر",
+      "locator": "الجزء الثاني، ص 71، مدخلا ثابت محمد زكي المدلجي وثابت رشيد عزاوي",
+      "url": "https://mohammadkhair.com/uploads/2025/08/WPqIx06105.pdf#page=71",
+      "note": "يورد رسم الاسم الكامل ويفصل مدخلَي المؤلّفَين، ويحيل إلى كتاب الحركة الثقافيّة."
+    },
+    {
+      "id": "mounshid-deir-thabet-modlej-two-names",
+      "title": "ثابت المدلجي في أخبار خفاجة في بلاد الشام",
+      "by": "مجاهد منغر منشد، نقلًا عن محمد عبد المنعم خفاجي",
+      "year": "قيد حديث في نسخة رقميّة",
+      "type": "كتاب تاريخ عشائريّ مصوّر",
+      "locator": "ص 8 من الصورة، ثاني اسم في فقرة بني خفاجة في الشام في العصر الحديث",
+      "url": "https://kitabat.blog/static/uploads/books/1580835127af48b7f96034d487062fe599812a0e5a.pdf#page=8",
+      "note": "يورد صيغة مختلفة للاسم في التفريغ، ويذكر الانتقال إلى حلب والعمل في المحاماة."
+    },
+    {
+      "id": "greifswald-catalogue-aida-azawi-thesis-1971",
+      "title": "أطروحة عايدة عزّاوي في فهرس رسائل غرايفسفالد",
+      "by": "مستودع مكتبة جامعة غرايفسفالد، قائمة الرسائل المرفقة بدراسة أكاديميّة",
+      "year": "1971، تاريخ الأطروحة المفهرسة",
+      "type": "قائمة رسائل جامعيّة مرقمنة",
+      "locator": "ملحق الرسائل، المدخل 3؛ رمز الحفظ H 73b/3391",
+      "url": "https://d-nb.info/972333428/34#page=161",
+      "note": "يعيّن المؤلّفة بصيغة Azawi, Aida، ويذكر عنوان الأطروحة وسنة تسجيلها ورمز حفظها."
+    },
+    {
+      "id": "sawaf-index-id-tawfiq-212",
+      "title": "توفيق الصوّاف في دليل الأسرة بحسب المعرّف",
+      "by": "دليل أسرة الصوّاف",
+      "year": "قيد رقميّ عن مسيرة توفيق الصوّاف",
+      "type": "دليل أسريّ وفهرس أشخاص",
+      "locator": "ص 12، المعرّف 212، سلسلة الاسم وقيد سنة 1935",
+      "url": "https://www.sawafonline.net/Reports/PeopleDir-By-ID.pdf#page=12",
+      "note": "يعطي اسم الأب يحيى ويروي تعيين توفيق مديرًا لمدرسة في دير الزور."
+    },
+    {
+      "id": "sawaf-index-name-tawfiq",
+      "title": "توفيق الصوّاف في دليل الأسرة بحسب الاسم",
+      "by": "دليل أسرة الصوّاف",
+      "year": "قيد رقميّ عن مسيرة توفيق الصوّاف",
+      "type": "دليل أسريّ وفهرس أسماء",
+      "locator": "ص 12، مدخل توفيق الصوّاف وسنة الانتقال إلى دير الزور",
+      "url": "https://www.sawafonline.net/Reports/PeopleDir-By-Name.pdf#page=12",
+      "note": "يروي تعيين سنة 1935 بصيغة مدرس، ويورد سنة ميلاديّة مع مقابل هجريّ يحتاج مراجعة."
     }
   ],
   "questions": [
@@ -13211,6 +13501,472 @@
         "deir"
       ],
       "period": "recent",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-farhan-abuhaf-first-family-act",
+      "title": "أيّ وثيقة تَجمع كنية أبي صالح باسم فرحان الأبوهف؟",
+      "summary": "تقرن ترجمة حديثة بين الاسم والكنية وتذكر صالحًا في قائمة الأبناء.",
+      "next": "طلب قيد معاصر يُسمّي الأب والابن أو أثر يحمل الكنية ورسم الاسم الكامل.",
+      "refs": [
+        "syrmh-deir-farhan-abuhaf-kunya-family",
+        "khafaji-fayyad-house-2011-photo-and-caption"
+      ],
+      "works": [
+        "deir-abu-salih-farhan-abuhaf-kin-names"
+      ],
+      "places": [
+        "deir",
+        "rashdiyah"
+      ],
+      "period": "modern",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-siham-aghi-medical-and-parent-records",
+      "title": "ما قيود الطبّ التي تحمل اسم سهام رشاد آغي؟",
+      "summary": "تصرّح الترجمة باسم الوالد وبزمن تخرّج الطبيبة، وتصف اختصاصها.",
+      "next": "مقابلة رسم الاسم في سجلّ الخريجين أو مزاولة المهنة بقيد يَسمّي الأب.",
+      "refs": [
+        "khafaji-deir-siham-rashad-aghi-profile"
+      ],
+      "works": [
+        "deir-siham-rashad-aghi-two-generation-profile"
+      ],
+      "places": [
+        "deir",
+        "damascus-city"
+      ],
+      "period": "modern",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-ahraar-name-and-tibb-editions",
+      "title": "كيف رُسم اسم عبد الله أحرار العزّي في أصل طبّ القلوب؟",
+      "summary": "يذكر النصّ الخؤولة في الدير ويشرح الفهرس دور أفراد الأسرة في نشر الكتاب.",
+      "next": "مقابلة الصفحة المصوّرة بمواضع الخؤولة واسم الأب والأمّ والناشر.",
+      "refs": [
+        "usul-tibb-alqulub-ahraar-family-note",
+        "usul-tibb-alqulub-rabia-alizzi-kin-statement",
+        "cinii-risalat-tibb-alqulub-publication-entry"
+      ],
+      "works": [
+        "deir-ahraar-naqshbandi-maternal-uncle-book"
+      ],
+      "places": [
+        "deir",
+        "biyara-naqshbandi-town"
+      ],
+      "period": "modern",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-rabia-alizzi-marriage-date",
+      "title": "متى عُقد زواج رابعة بنت أحمد العزّي وعلاء الدين؟",
+      "summary": "ترِد المصاهرة بعد ذكر سفر علاء الدين إلى الدير في سياق 1341هـ.",
+      "next": "طلب أقدم قيد للزواج وسجلّ رحلة لاحقة يضبط زمن انتقال رابعة إلى بيارة.",
+      "refs": [
+        "usul-tibb-alqulub-rabia-alizzi-kin-statement",
+        "cinii-risalat-tibb-alqulub-publication-entry"
+      ],
+      "works": [
+        "deir-rabia-ahmad-alizzi-marriage-and-biyara"
+      ],
+      "places": [
+        "deir",
+        "biyara-naqshbandi-town"
+      ],
+      "period": "modern",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-haydar-arfi-edition-title-pages",
+      "title": "أيّ طبعات تحمل اسم حيدر العرفي معدًّا لآثار والده؟",
+      "summary": "يعيّن خبر توقيع عنوانًا جمعه الابن، وتذكر ترجمته إعادة نشر كتب أخرى.",
+      "next": "العثور على صفحات عناوين الطبعات وبيانات مسؤولية إعداد كلّ مجلّد منها.",
+      "refs": [
+        "khafaji-haydar-arfi-parent-and-editing",
+        "alnnour-arfi-reading-house"
+      ],
+      "works": [
+        "deir-haydar-arfi-father-and-editions"
+      ],
+      "places": [
+        "deir",
+        "damascus-city"
+      ],
+      "period": "modern",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-arif-aliwi-umm-arif-name-record",
+      "title": "ما الشاهد الذي يُثبّت الاسم الشخصيّ لأمّ عارف؟",
+      "summary": "تسمّي الترجمة عارفًا بكنية أبي أحمد، وتذكر أُمّه بكنيتها.",
+      "next": "طلب شاهد أسريّ أو قيد عامّ قديم يَذكر اسمها وصلتها بأحمد وعارف.",
+      "refs": [
+        "khafaji-arif-aliwi-abu-ahmad-biography"
+      ],
+      "works": [
+        "deir-arif-aliwi-abu-ahmad-and-umm-arif"
+      ],
+      "places": [
+        "deir"
+      ],
+      "period": "modern",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-abd-aljabbar-father-ijaza-original",
+      "title": "هل بقيت صورة إجازة محمد سعيد المفتي لعبد الجبّار سنة 1961؟",
+      "summary": "تؤرّخ الترجمة الإجازة في سنة الحصول على الثانويّة.",
+      "next": "معاينة أصل الإجازة أو صورة موقّعة تُعيّن المُجيز والمُجاز وتاريخها.",
+      "refs": [
+        "khafaji-al-mufti-abd-aljabbar-and-father"
+      ],
+      "works": [
+        "deir-abd-aljabbar-almufti-father-ijaza-1961"
+      ],
+      "places": [
+        "deir"
+      ],
+      "period": "modern",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-rizqiya-raqqa-school-and-marriage-act",
+      "title": "أيّ مدرسة أدارتها رزقيّة خالد حسن أفندي، ومتى وقع زواجها؟",
+      "summary": "تربط الترجمة زوجة حسن الرمضان بالدير وعملها في التعليم بالرقة.",
+      "next": "استعادة سجلّ تعيين المدرّسة أو قيد زواج يضبط الاسم والسنة.",
+      "refs": [
+        "syrmh-hasan-ramadan-rizqiya-marriage"
+      ],
+      "works": [
+        "deir-rizqiya-khaled-hasan-effendi-raqqa-marriage"
+      ],
+      "places": [
+        "deir",
+        "raqqa"
+      ],
+      "period": "modern",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-musleh-salem-original-title-page",
+      "title": "ما صيغة اسم مصلح على صفحة عنوان روايته؟",
+      "summary": "يتّفق قيدان على «مصلح سالم»، وتورد الترجمة رسمًا أطول.",
+      "next": "مقابلة صفحة عنوان المجلد الأول سنة 1983 بسجلّ المؤلّفين وطبعاته.",
+      "refs": [
+        "khafaji-musleh-salem-rida-author-name",
+        "msila-library-musleh-salem-catalogue",
+        "gbooks-musleh-salem-makes-destinies-1983"
+      ],
+      "works": [
+        "deir-musleh-abdulrazzaq-salem-rida-author-forms"
+      ],
+      "places": [
+        "deir"
+      ],
+      "period": "modern",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-khirmah-ritha-first-attestation",
+      "title": "ما أقدم شاهد يؤرّخ شعر خرمة بنت سليمان الحمد؟",
+      "summary": "تتباعد فترات الروايات عن نشاط القاصودة وتاريخ رثاء أبي صالح.",
+      "next": "طلب تفريغ أقدم مؤرّخ أو أصلٍ مطبوع يسمّي القاصودة والرثاء معًا.",
+      "refs": [
+        "eoh-deir-khirmah-sulaiman-alhamad",
+        "qisetna-yasser-chouhan-deir-women-memory",
+        "syrmh-deir-farhan-abuhaf-kunya-family"
+      ],
+      "works": [
+        "deir-khirmah-sulaiman-alhamad-qasouda-name"
+      ],
+      "places": [
+        "deir",
+        "old-deir"
+      ],
+      "period": "modern",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-aghadjanian-ashekian-marriage-original",
+      "title": "أين تُقرأ وثيقة زواج آنّا أشيكيان وغارابيد آغاجانيان؟",
+      "summary": "يورد جرد الأسرة الاسم قبل الزواج وبعده ومواضع الوالدين والأولاد.",
+      "next": "طلب سجلّ كنيسة قيصريّة أو أصل عائليّ يحمل تاريخ الزواج وأسماء طرفيه.",
+      "refs": [
+        "houshamadyan-ashekian-aghadjanian-anna-doudou"
+      ],
+      "works": [
+        "deir-anna-doudou-ashekian-aghadjanian-marriage"
+      ],
+      "places": [
+        "deir",
+        "kayseri-kitabjian-origin"
+      ],
+      "period": "ottoman",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-johar-aslanian-helen-vital-books",
+      "title": "أيّ وثيقة تُثبت اسم جوهر عند الإقامة في حلب؟",
+      "summary": "تورد المجموعة اسم مولدها وزواجها في حلب، وتذكر هيلين لاحقًا.",
+      "next": "مقابلة سجلّ الزواج أو ولادة يرفانت بوثيقة السفر المتّصلة باسم جوهر.",
+      "refs": [
+        "houshamadyan-johar-aslanian-names-deir"
+      ],
+      "works": [
+        "deir-johar-aslanian-helen-names-and-aleppo"
+      ],
+      "places": [
+        "deir",
+        "aleppo-city",
+        "kharpout-historic-town"
+      ],
+      "period": "modern",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-kitabjian-goldsmith-dates-deir",
+      "title": "متى أقامت أسرة الصائغ كريكور كتابجيان في الدير؟",
+      "summary": "تورد المقابلة صيغتين زمنيتين عن الوصول والمقام وتسمّي الأب والابن.",
+      "next": "طلب قيد إقامة أو حركة أو رخصة مهنة تضبط الفترة في دير الزور.",
+      "refs": [
+        "houshamadyan-kitabjian-ucla-interview-deir-pages",
+        "houshamadyan-kitabjian-family-1909-and-1925"
+      ],
+      "works": [
+        "deir-artin-kitabjian-and-father-krikor"
+      ],
+      "places": [
+        "deir",
+        "aleppo-city",
+        "kayseri-kitabjian-origin"
+      ],
+      "period": "ottoman",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-kitabjian-marriage-licence-and-entry",
+      "title": "كيف يُقابل تاريخ الرخصة بقيد إجراء الزواج؟",
+      "summary": "تحمل بطاقة الوثيقة المصوّرة تاريخ 16 أيلول 1925، وتعيّن الزوجين.",
+      "next": "العثور على قيد الإكليل في سجلّ مطرانيّة حلب وربطه برقم الرخصة وتاريخها.",
+      "refs": [
+        "houshamadyan-kitabdjian-matosian-marriage-licence",
+        "houshamadyan-kitabjian-family-1909-and-1925"
+      ],
+      "works": [
+        "deir-kitabdjian-matosian-1925-marriage-licence"
+      ],
+      "places": [
+        "deir",
+        "aleppo-city"
+      ],
+      "period": "modern",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-loucia-intake-maternal-name-file",
+      "title": "هل ورد اسم والدة لوسيا في بقيّة سجلّ الاستقبال؟",
+      "summary": "يتعيّن موضع انفصالهما في الدير، دون اسم الأمّ أو وثيقة تَلحق بها.",
+      "next": "طلب ملفّ حالة لوسيا وملاحظات المتابعة أو مراسلات تحفظ اسم قريبة مسمّاة.",
+      "refs": [
+        "agmi-loucia-meguerditchian-aleppo-intake-1931",
+        "agmc-loucia-intake-research-2026"
+      ],
+      "works": [
+        "deir-loucia-kevork-intake-record-maternal-link"
+      ],
+      "places": [
+        "deir",
+        "aleppo-city"
+      ],
+      "period": "modern",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-lousin-yebraksee-two-names-primary",
+      "title": "هل توجد وثيقتان تعيّنان اسمي لوسين وابنتها؟",
+      "summary": "يحفظ السرد اسمين لكلّ من الأمّ والابنة ويربط اللقاء بين الدير وكسب.",
+      "next": "البحث عن أصل الرواية وسجلّ مدرسيّ أو كنسيّ يَجمع صيغ الاسم أو يفسّر تبدّلها.",
+      "refs": [
+        "aztag-lousin-yebraksee-deir-reunion-narrative"
+      ],
+      "works": [
+        "deir-lousin-mariam-and-yebraksee-keghanous"
+      ],
+      "places": [
+        "deir",
+        "kasab-nabain-memory-site"
+      ],
+      "period": "modern",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-meguerditchian-kasab-cousins-clinics-records",
+      "title": "ما قيود عيادتَي نجيب وسديبان في الدير؟",
+      "summary": "تذكر الرواية صلة ابني العمّ ومزاولتهما طبّ الأسنان بعد القدوم من كسب.",
+      "next": "البحث عن رخصة قديمة أو إعلان باسمَي الطبيبَين، ومقابلة مصاهرة نجيب بقيد مستقلّ.",
+      "refs": [
+        "aztag-lousin-yebraksee-deir-reunion-narrative",
+        "khafaji-deir-old-urban-landmarks-2020"
+      ],
+      "works": [
+        "deir-meguerditchian-dentist-cousins-and-marriage"
+      ],
+      "places": [
+        "deir",
+        "kasab-nabain-memory-site"
+      ],
+      "period": "modern",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-azzawi-zuhair-son-and-nephew-distinction",
+      "title": "كيف يُعيّن اسم زهير في وثائق ثابت عزّاوي؟",
+      "summary": "يظهر زهير ابنًا في ترجمة وناقلًا لمخطوط بصفة ابن شقيق في مقدّمة أخرى.",
+      "next": "طلب صفحات الإهداء أو الوثيقة الدراسيّة التي تسمّي الأب، مع ضبط تاريخ كلّ سياق.",
+      "refs": [
+        "hanna-deir-thabet-azzawi-memoirs-2018",
+        "alnnour-1133-azzawi-handwritten-memoirs"
+      ],
+      "works": [
+        "deir-thabet-azzawi-abu-zuhair-and-two-relations"
+      ],
+      "places": [
+        "deir"
+      ],
+      "period": "modern",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-modleji-legal-register-and-author-form",
+      "title": "كيف ضُبط اسم والد ثابت المدلجي في سجلّ معاصر؟",
+      "summary": "يظهر «محمد زكي» في المعجم و«محمد وكي» في تفريغ رواية أخرى.",
+      "next": "مقابلة الرسم بصورتَي المصدرين وبقيد نقابة المحامين أو توقيع المخطوط.",
+      "refs": [
+        "mohammadkhair-modern-authors-azzawi-modleji",
+        "mounshid-deir-thabet-modlej-two-names"
+      ],
+      "works": [
+        "deir-thabet-modleji-name-variants"
+      ],
+      "places": [
+        "deir",
+        "aleppo-city"
+      ],
+      "period": "modern",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-aida-azawi-greifswald-title-page",
+      "title": "هل تتاح صفحة عنوان أطروحة عايدة عزّاوي؟",
+      "summary": "تفهرس جامعة غرايفسفالد أطروحة باسم Aida Azawi سنة 1971.",
+      "next": "العثور على صفحة العنوان أو قيد المناقشة برمز H 73b/3391 ومقابلتهما برسم الاسم العربيّ.",
+      "refs": [
+        "ninar-deir-womens-education",
+        "greifswald-catalogue-aida-azawi-thesis-1971"
+      ],
+      "works": [
+        "deir-aida-azawi-medical-thesis-catalogue"
+      ],
+      "places": [
+        "deir",
+        "aleppo-city"
+      ],
+      "period": "modern",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-layla-modlej-baghdad-degree-headship-record",
+      "title": "ما صيغة اسم ليلى مدلجي في قيد الشهادة وقرار الإدارة؟",
+      "summary": "تسند الرواية الشهادة إلى بغداد والإدارة إلى ثانويّة البنات بالدير.",
+      "next": "استعادة قيد خرّيجات 1952 أو قرار الإدارة سنة 1961 وقراءة الأسماء من الأصل.",
+      "refs": [
+        "ninar-deir-womens-education"
+      ],
+      "works": [
+        "deir-layla-najm-al-din-modlej-and-father"
+      ],
+      "places": [
+        "deir",
+        "baghdad-city"
+      ],
+      "period": "modern",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-saleha-bakr-teaching-and-family-acts",
+      "title": "أين تظهر صالحة بنت الحاج محيي الدين في قيد مؤرّخ؟",
+      "summary": "تربط الرواية قدوم صالحة بأبيها وزواجها بتعليم البنات في الشيخ ياسين.",
+      "next": "البحث عن قيد تعيين أبيها أو أثر لزواجها أو قائمة طالبات منسوبة إلى بيتها.",
+      "refs": [
+        "ninar-deir-womens-education",
+        "khafaji-ottoman-schools-deir"
+      ],
+      "works": [
+        "deir-saleha-mahyiddin-and-saleem-family-education"
+      ],
+      "places": [
+        "deir",
+        "sheikh-yasin",
+        "mosul-city"
+      ],
+      "period": "ottoman",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-fatima-bakr-and-khaled-rashid-family-record",
+      "title": "ما الوثيقة التي تجمع فاطمة بوالدتها وزوجها أو ولدها؟",
+      "summary": "تُسمّي الرواية الأمّ والزوج والابن في مقطع قصير عن التعليم.",
+      "next": "طلب سند زواج أو قيد تعيين كاتب العدل سليمان خالد رشيد لتعيين سلسلة الأسماء.",
+      "refs": [
+        "ninar-deir-womens-education"
+      ],
+      "works": [
+        "deir-fatima-saleem-bakr-family-three-generations"
+      ],
+      "places": [
+        "deir",
+        "sheikh-yasin"
+      ],
+      "period": "modern",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-hadbaa-sabbagh-hedbeh-name-proof",
+      "title": "أيّ شاهد يسمّي والد هدباء بنت الصبّاغ أو إخوتها؟",
+      "summary": "تحفظ الرواية اسم هدباء وصيغة أخو هدبة في الكلام الاجتماعيّ.",
+      "next": "البحث عن أصل شفهيّ أقدم أو قيد عائليّ يسند أحد الإخوة إلى أخت مسمّاة.",
+      "refs": [
+        "ninar-deir-womens-education"
+      ],
+      "works": [
+        "deir-hadbaa-sabbagh-sister-name-form"
+      ],
+      "places": [
+        "deir"
+      ],
+      "period": "modern",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-tawfiq-sawaf-deir-education-appointment-1935",
+      "title": "ما صفة تعيين توفيق الصوّاف في الدير سنة 1935؟",
+      "summary": "يختلف عرضا الدليل في عبارة التعيين وفي رقم السنة الهجريّة للمولد.",
+      "next": "مقابلة قرار وزارة المعارف أو قيد نفوس قديم ببيانات الدليل.",
+      "refs": [
+        "sawaf-index-id-tawfiq-212",
+        "sawaf-index-name-tawfiq"
+      ],
+      "works": [
+        "deir-tawfiq-sawaf-two-family-indexes-1935"
+      ],
+      "places": [
+        "deir",
+        "damascus-city"
+      ],
+      "period": "modern",
       "status": "مفتوح"
     }
   ],
@@ -42039,6 +42795,1316 @@
         "qusoor"
       ],
       "question": "deir-neighbourhood-committees-service-minutes"
+    },
+    {
+      "id": "deir-abu-salih-farhan-abuhaf-kin-names",
+      "title": "أبو صالح واسم فرحان الأبوهف في ترجمة ديريّة",
+      "summary": "تربط ترجمة فرحان الأبوهف كنية أبي صالح بقائمة أولاد فيها صالح، وتتيح المقارنة بسجلات موضع الديوان والمنازل.",
+      "scope": "تعيين شخص ذُكر بكنيته واسمه المركّب وقراءة ما يثبت من صلات أسرته.",
+      "related": [
+        "fayyad-house-rashdiyah-caption-and-ownership",
+        "mazal-copperwork-family-and-shop"
+      ],
+      "sections": [
+        {
+          "id": "name",
+          "title": "الاسم المركّب مع الكنية",
+          "text": "يُعرّف صدر الترجمة فرحان باسم فرحان الفيّاض الكنج المحمّد الأبوهف، ويضع كنية «أبو صالح» إلى جانبه. ويحفظ أيضًا لقبًا محليًّا يرتبط بمكانته في ذاكرة أهل الدير. تعين صيغة الاسم والكنية على ردّ الإحالات المتفرّقة إلى الترجمة ذاتها.",
+          "grade": "single",
+          "refs": [
+            "syrmh-deir-farhan-abuhaf-kunya-family"
+          ]
+        },
+        {
+          "id": "children",
+          "title": "صالح وأسماء أخرى في قائمة الأولاد",
+          "text": "يذكر المصدر صالحًا في مطلع قائمة أولاده، ويورد عبد الرزّاق وعبد الوهاب ضمن الأسماء. وقورنت القائمة بدراسة دور الفيّاض التي تتناول صالح الفرحان وموضع ديوان عبد الرزّاق الفرحان في الرشديّة. يساعد الجمع في تعيين صيغتي الإحالة عند توثيق الأملاك.",
+          "grade": "corroborated",
+          "refs": [
+            "syrmh-deir-farhan-abuhaf-kunya-family",
+            "khafaji-fayyad-house-2011-photo-and-caption",
+            "khafaji-rashdiyah-fayyad-divan-2018"
+          ]
+        },
+        {
+          "id": "house",
+          "title": "قرائن توثيق اسم صاحب الديوان",
+          "text": "ترد رواية عن دار فرحان غرب تكيّة الراوي في أيام الحرب العالميّة الأولى، إلى جانب وصف ديوان عبد الرزّاق في مادة لاحقة. تُحفظ نسبة كلّ دار إلى صاحب الاسم في الشاهد، ويُطلب قيد ملكيّة مؤرّخ يربط موضع الدار بمرحلة استعمالها.",
+          "grade": "unresolved",
+          "refs": [
+            "syrmh-deir-farhan-abuhaf-kunya-family",
+            "khafaji-rashdiyah-fayyad-divan-2018"
+          ]
+        }
+      ],
+      "also": [],
+      "axis": "people",
+      "period": "modern",
+      "topic": "الكنى وصلات القرابة",
+      "focus": "فرحان الفيّاض الكنج وأبو صالح",
+      "batch": 12,
+      "edition": 28,
+      "places": [
+        "deir",
+        "rashdiyah",
+        "rawi-takiyya-place"
+      ],
+      "question": "deir-farhan-abuhaf-first-family-act"
+    },
+    {
+      "id": "deir-siham-rashad-aghi-two-generation-profile",
+      "title": "سهام آغي ووالدها رشاد في رواية مسيرتها الطبيّة",
+      "summary": "تسمّي ترجمة سهام آغي والدها رشاد، وتوثّق دراستها في دمشق قبل الممارسة في دير الزور.",
+      "scope": "قراءة الاسم العائليّ وصلته بسيرة طبيبة من الربع الأخير من القرن العشرين.",
+      "related": [
+        "deir-arab-women-association-1959-1960",
+        "qamar-abboud-in-ayyash-family-sources"
+      ],
+      "sections": [
+        {
+          "id": "connection",
+          "title": "الأبوّة في نصّ الترجمة",
+          "text": "يُورد الخفاجي اسم الطبيبة سهام رشاد آغي، ويصفها صراحةً بأنها ابنة رشاد آغي. ويذكر أن والدها ترك مخطوطات، فتُفهرس هذه الإحالة باسم صاحبها وباسم الشخص الذي تَرِد في سياق ترجمته.",
+          "grade": "single",
+          "refs": [
+            "khafaji-deir-siham-rashad-aghi-profile"
+          ]
+        },
+        {
+          "id": "medical",
+          "title": "من دراسة الطبّ إلى الاختصاص",
+          "text": "تؤرّخ الترجمة دخولها كلية الطبّ في دمشق عام 1971 وتخرّجها في 1977، ثمّ دراستها اختصاص الأمراض النسائيّة في دمشق. وتربطها بتجربة ممارسة الطبّ في الدير، مع إبقاء وصف الأسبقيّة منسوبًا إلى المصدر بانتظار سجلات أطباء المحافظة.",
+          "grade": "single",
+          "refs": [
+            "khafaji-deir-siham-rashad-aghi-profile"
+          ]
+        },
+        {
+          "id": "checking",
+          "title": "الشواهد اللازمة لمقابلة الاسم",
+          "text": "يمكن مقابلة رسم آغي وتواريخ التعليم بثبت الخريجين وسجلّ الانتساب المهنيّ. ويحتاج فهرس آثار والدها إلى صورة غلاف أو بيان ملكيّة يردّ كلّ مخطوطة إلى صاحبها دون الاكتفاء بالانتساب المشترك للاسم.",
+          "grade": "unresolved",
+          "refs": [
+            "khafaji-deir-siham-rashad-aghi-profile"
+          ]
+        }
+      ],
+      "also": [],
+      "axis": "people",
+      "period": "modern",
+      "topic": "تراجم النساء والأسر",
+      "focus": "سهام رشاد آغي وعملها في الدير",
+      "batch": 12,
+      "edition": 28,
+      "places": [
+        "deir",
+        "damascus-city"
+      ],
+      "question": "deir-siham-aghi-medical-and-parent-records"
+    },
+    {
+      "id": "deir-ahraar-naqshbandi-maternal-uncle-book",
+      "title": "عبد الله أحرار العزّى وصلات الخؤولة في طبّ القلوب",
+      "summary": "تسمّي طبعة «طبّ القلوب» عبد الله أحرار من دير الزور خالًا لأولاد علاء الدين من رابعة العزّي، ويضبط الفهرس دور أمين في نشر الرسالة.",
+      "scope": "تعيين صلة قرابة مطبوعة والتمييز بين دور أفراد الأسرة في تأليف الكتاب وطباعته.",
+      "related": [
+        "deir-arfi-father-name-and-rashdiyah",
+        "deir-capuchin-station-and-school-network-1931"
+      ],
+      "sections": [
+        {
+          "id": "maternal",
+          "title": "النصّ الذي يصرّح بالخؤولة",
+          "text": "تورد مقدّمة طبّ القلوب اسم الشيخ عبد الله أحرار العزّي النقشبندي في الدير وتصفه بخال أمين وثابت ومظهر وأديبة. وعند تفصيل زواج علاء الدين برابعة بنت الشيخ أحمد العزّي يذكر النصّ الأولاد الأربعة أنفسهم، فيُعيّن الأب والأمّ المرادين في صلة الخؤولة.",
+          "grade": "single",
+          "refs": [
+            "usul-tibb-alqulub-ahraar-family-note"
+          ]
+        },
+        {
+          "id": "printed",
+          "title": "أمين في نسب الطبعة",
+          "text": "يسمّي النصُّ أمين النقشبندي ابن علاء الدين، ويصف عنايته بإخراج الرسالة. ويضبط فهرس CiNii إضافته للتمهيد وعنايته بالطباعة، بينما يسند التأليف إلى علاء الدين والشرح إلى حسين رمضان الخالدي.",
+          "grade": "corroborated",
+          "refs": [
+            "usul-tibb-alqulub-ahraar-family-note",
+            "cinii-risalat-tibb-alqulub-publication-entry"
+          ]
+        },
+        {
+          "id": "names",
+          "title": "اسم أديبة في قائمة الأسرة",
+          "text": "يَرِد اسم أديبة إلى جانب أمين وثابت ومظهر في القائمة المتصلة بالخؤولة. وتصفهم رواية الزواج أبناءَ علاء الدين من رابعة العزّي. يُحفظ الاسم في سياق هذه الأسرة، وتبقى أيّ مطابقة مع ترجمة أخرى لأديبة محتاجة إلى دليل مستقلّ.",
+          "grade": "single",
+          "refs": [
+            "usul-tibb-alqulub-ahraar-family-note"
+          ]
+        }
+      ],
+      "also": [],
+      "axis": "people",
+      "period": "modern",
+      "topic": "القرابة في المطبوعات",
+      "focus": "عبد الله أحرار وأبناء رابعة العزّي وعلاء الدين",
+      "batch": 12,
+      "edition": 28,
+      "places": [
+        "deir",
+        "biyara-naqshbandi-town"
+      ],
+      "question": "deir-ahraar-name-and-tibb-editions"
+    },
+    {
+      "id": "deir-haydar-arfi-father-and-editions",
+      "title": "حيدر العرفي وتحرير آثار والده محمّد سعيد",
+      "summary": "تَتّفق ترجمة حيدر العرفي وخبر افتتاح رواق الأسرة على بنوّته، ويحدّد الخبر عنوان كتاب جمعه عن أبيه.",
+      "scope": "توثيق صلة الأب والابن من سجلّ الترجمة وعمل الابن في تقديم آثار الأسرة للنشر.",
+      "related": [
+        "deir-arfi-father-name-and-rashdiyah",
+        "deir-hassan-taha-street-urban-link"
+      ],
+      "sections": [
+        {
+          "id": "identity",
+          "title": "الاسم كما ضُبط في ترجمة ديريّة",
+          "text": "يورد الخفاجي اسم حيدر محمّد سعيد العرفي ويذكر أنّه ابن الشيخ محمّد سعيد، وأنّه نشأ في دير الزور ودرس في مدرسة يوسف العظمة ثمّ التجهيز. فتجتمع قرينتا اسم الوالد ومكان الدراسة في قيد واحد عن شخص الابن.",
+          "grade": "single",
+          "refs": [
+            "khafaji-haydar-arfi-parent-and-editing"
+          ]
+        },
+        {
+          "id": "editing",
+          "title": "دور حيدر في عمل يحمل اسم والده",
+          "text": "يذكر خبر النور توقيع كتاب «قبسات من فكر العلّامة محمّد سعيد العرفي» وقت افتتاح الرواق، ويسند الجمع والإعداد إلى ابنه حيدر. وتقول ترجمته إنه أعاد نشر مؤلّفات لوالده، فتظهر صلة الأسرة في بيانات إنتاج كتاب محدّد.",
+          "grade": "corroborated",
+          "refs": [
+            "khafaji-haydar-arfi-parent-and-editing",
+            "alnnour-arfi-reading-house"
+          ]
+        },
+        {
+          "id": "access",
+          "title": "أسماء الطبعات وبياناتها",
+          "text": "ينبغي حفظ اسم المؤلّف في عنوان الكتاب واسم مَن جمع مادته، ثمّ مقابلة الطبعات التي أعاد الابن نشرها بصفحات عناوينها. يتيح ذلك حصر الأعمال التي ظهر فيها حيدر بصفته معدًّا أو ناشرًا منسوبًا إلى الأسرة.",
+          "grade": "unresolved",
+          "refs": [
+            "khafaji-haydar-arfi-parent-and-editing",
+            "alnnour-arfi-reading-house"
+          ]
+        }
+      ],
+      "also": [],
+      "axis": "people",
+      "period": "modern",
+      "topic": "أسماء محرّري آثار الأسر",
+      "focus": "حيدر ومحمّد سعيد العرفي",
+      "batch": 12,
+      "edition": 28,
+      "places": [
+        "deir",
+        "damascus-city",
+        "yusuf-al-azma-school-place"
+      ],
+      "question": "deir-haydar-arfi-edition-title-pages"
+    },
+    {
+      "id": "deir-arif-aliwi-abu-ahmad-and-umm-arif",
+      "title": "أبو أحمد وأمّ عارف في ترجمة عارف عليوي",
+      "summary": "تُسمّي ترجمة عارف عليوي والده أحمد وتذكر أمّه بكنية «أمّ عارف».",
+      "scope": "قراءة كنيتَين في سياق واحد وتعريفهما بعلاقة القرابة والدور داخل الأسرة.",
+      "related": [
+        "deir-abu-salih-farhan-abuhaf-kin-names",
+        "deir-thabet-azzawi-abu-zuhair-and-two-relations"
+      ],
+      "sections": [
+        {
+          "id": "kunya",
+          "title": "اسم عارف وكنية أبي أحمد",
+          "text": "يعنون الخفاجي الفقرة بعارف عليوي ويكتب كنيته «أبو أحمد». ويورد في المتن أيضًا صيغة «عارف أحمد المحمّد العليوي» ضمن سلسلة الاسم. يتيح ذلك قراءة الكنية والاسم المركّب بوصفهما مداخل إلى الترجمة نفسها.",
+          "grade": "single",
+          "refs": [
+            "khafaji-arif-aliwi-abu-ahmad-biography"
+          ]
+        },
+        {
+          "id": "parents",
+          "title": "أحمد تاجر وأمّ عارف في تربية الأبناء",
+          "text": "يروي الخفاجي أنّ أحمد العليوي اشتغل بتجارة سوق التجّار، وتوفّي حين كان عارف في الصفّ التاسع. وتذكر الترجمة أمّ عارف ودورها في تربية الإخوة مع ابنها. تُحفظ الكنية في بطاقة علاقة الأمومة مع ما يدلّ عليه النصّ عن دورها.",
+          "grade": "single",
+          "refs": [
+            "khafaji-arif-aliwi-abu-ahmad-biography"
+          ]
+        },
+        {
+          "id": "record",
+          "title": "تعيين صلات الأسرة في قيد مستقلّ",
+          "text": "يعطي الاسم المركّب أساسًا للبحث في سجلّات السوق والمدرسة في فترة نشأة عارف. ويمكن أن يَثبت اسم الأمّ أو يرسم اسم الأب على وجه أدقّ بقيد عائليّ أو إهداء موقّع يحمل الصفة التي يذكرها الشاهد.",
+          "grade": "unresolved",
+          "refs": [
+            "khafaji-arif-aliwi-abu-ahmad-biography"
+          ]
+        }
+      ],
+      "also": [],
+      "axis": "people",
+      "period": "modern",
+      "topic": "الكنى في تراجم الأسر",
+      "focus": "عارف عليوي وأحمد العليوي وأمّ عارف",
+      "batch": 12,
+      "edition": 28,
+      "places": [
+        "deir",
+        "covered-market"
+      ],
+      "question": "deir-arif-aliwi-umm-arif-name-record"
+    },
+    {
+      "id": "deir-abd-aljabbar-almufti-father-ijaza-1961",
+      "title": "عبد الجبّار المفتي وإجازة والده محمّد سعيد",
+      "summary": "تسمّي ترجمة عبد الجبّار المفتي والده وتؤرّخ سنة الإجازة التي تلقّاها على يده.",
+      "scope": "تعيين شخصين يحملان الاسم العائليّ المفتي وقراءة انتقال المعرفة بينهما.",
+      "related": [
+        "deir-arfi-father-name-and-rashdiyah",
+        "deir-ahraar-naqshbandi-maternal-uncle-book"
+      ],
+      "sections": [
+        {
+          "id": "father",
+          "title": "محمّد سعيد المفتي في رأس الترجمة",
+          "text": "يضع الخفاجي محمّد سعيد المفتي والدًا لعبد الجبّار، ويصف عبد الجبّار بأنّه أكبر أبنائه. ويذكر عبد القادر والملا مصطفى في توسيع سلسلة الاسم داخل الأسرة، فتُسجّل الرواية بدرجة تثبّتها من هذه الترجمة دون دمج أفرادها بغيرهم من أصحاب الاسم.",
+          "grade": "single",
+          "refs": [
+            "khafaji-al-mufti-abd-aljabbar-and-father"
+          ]
+        },
+        {
+          "id": "authorization",
+          "title": "إجازة الوالد للابن سنة 1961",
+          "text": "تقرن الترجمة سنة الحصول على الثانويّة العامّة بذكر إجازة محمّد سعيد لابنه في العلوم الدينيّة والشرعيّة. كما تصف التعليم المستمرّ في الفقه واللغة والفرائض على يد الأب، فتضيف إلى صلة القرابة شاهدًا على التعلّم داخل الأسرة.",
+          "grade": "single",
+          "refs": [
+            "khafaji-al-mufti-abd-aljabbar-and-father"
+          ]
+        },
+        {
+          "id": "identity",
+          "title": "صيغة الاسم في سجلّ المهنة",
+          "text": "تنسب السيرة إلى عبد الجبّار عملًا في مدارس الدير وجامع الروضة. يمكن أن تضبط سجلات التعيين صيغة المفتي في اسم الرجل، فيما تضبط نسخة الإجازة، إن أتيحت، اسم المجيز والمجاز وتاريخ الإسناد بينهما.",
+          "grade": "unresolved",
+          "refs": [
+            "khafaji-al-mufti-abd-aljabbar-and-father"
+          ]
+        }
+      ],
+      "also": [],
+      "axis": "people",
+      "period": "modern",
+      "topic": "صلات التعليم داخل الأسرة",
+      "focus": "محمّد سعيد المفتي وعبد الجبّار",
+      "batch": 12,
+      "edition": 28,
+      "places": [
+        "deir"
+      ],
+      "question": "deir-abd-aljabbar-father-ijaza-original"
+    },
+    {
+      "id": "deir-rizqiya-khaled-hasan-effendi-raqqa-marriage",
+      "title": "رزقيّة خالد حسن أفندي في ترجمة حسن الرمضان",
+      "summary": "تسمّي ترجمة حسن الرمضان زوجته رزقيّة من دير الزور وتذكر عملها في إدارة مدرسة بالرقة.",
+      "scope": "استخراج اسم معلّمة مُثبت في باب المصاهرة ومقابلته بسياق انتقال الأسرة بين مدينتين فراتيتين.",
+      "related": [
+        "deir-siham-rashad-aghi-two-generation-profile",
+        "labiba-dakhil-teaching-and-mayadin"
+      ],
+      "sections": [
+        {
+          "id": "marriage",
+          "title": "اسم رزقيّة في قيد المصاهرة",
+          "text": "تعطي ترجمة حسن محمّد الرمضان اسم الزوجة رزقيّة خالد حسن أفندي، وتذكر منشأها في دير الزور، بينما تؤرّخ مولد حسن في الرقة سنة 1935. يُفهرس اسم الزوجة بصيغته التامّة إلى جانب الصلة التي تصرّح بها المادة.",
+          "grade": "single",
+          "refs": [
+            "syrmh-hasan-ramadan-rizqiya-marriage"
+          ]
+        },
+        {
+          "id": "school",
+          "title": "العمل المدرسيّ في الرقة",
+          "text": "ينسب الخبر إلى رزقيّة إدارة مدرسة في الرقة ويذكر لها وصف الأسبقيّة. يحتاج تعيين المدرسة وزمن شغل الإدارة إلى كشف من محفوظات المعارف. ويمدّ الاسم المركّب البحث في السجلات إلى مصدر مختلف عن ترجمة الزوج.",
+          "grade": "single",
+          "refs": [
+            "syrmh-hasan-ramadan-rizqiya-marriage"
+          ]
+        },
+        {
+          "id": "cities",
+          "title": "مسارا دراسة ومهنة بين الدير والرقة",
+          "text": "تذكر الترجمة دراسة حسن في الرقة قبل انتقاله إلى الدير سنة 1950، وتذكر في السياق الأسريّ العمل المدرسيّ لزوجته في الرقة. تُسجّل المسارات في ترتيبها حسب كلّ شخص، ويظلّ زمن المصاهرة نفسه بحاجة إلى قيد مؤرّخ.",
+          "grade": "unresolved",
+          "refs": [
+            "syrmh-hasan-ramadan-rizqiya-marriage"
+          ]
+        }
+      ],
+      "also": [],
+      "axis": "people",
+      "period": "modern",
+      "topic": "المصاهرات وتعليم النساء",
+      "focus": "رزقيّة خالد حسن أفندي وحسن الرمضان",
+      "batch": 12,
+      "edition": 28,
+      "places": [
+        "deir",
+        "raqqa"
+      ],
+      "question": "deir-rizqiya-raqqa-school-and-marriage-act"
+    },
+    {
+      "id": "deir-musleh-abdulrazzaq-salem-rida-author-forms",
+      "title": "مصلح السالم الرضا ومصلح سالم في قيد الرواية",
+      "summary": "تَربط ترجمة الدير اسم مصلح عبد الرزّاق السالم الرضا بعنوان رواية يفهرسها مصدران باسم مصلح سالم.",
+      "scope": "ردّ اسم مؤلّف منشور إلى صيغة أطول من الاسم في ترجمة موثّقة بالإحالة إلى عمله.",
+      "related": [
+        "deir-furati-printed-poetry-1931-1959",
+        "deir-thabet-modleji-name-variants"
+      ],
+      "sections": [
+        {
+          "id": "form",
+          "title": "ثلاث صيغ لقيد واحد",
+          "text": "يستعمل عنوان ترجمة الخفاجي «مصلح سالم الرضا»، ويورد متنها «مصلح عبد الرزّاق السالم الرضا» ويذكر مولده في الدير. وتسمّي الترجمة رواية «من يصنع الأقدار»، فتتيح المطابقة بواسطة عنوان عمل محدّد.",
+          "grade": "single",
+          "refs": [
+            "khafaji-musleh-salem-rida-author-name"
+          ]
+        },
+        {
+          "id": "holdings",
+          "title": "مصلح سالم في فهرس الجزائر",
+          "text": "يفهرس دليل جامعة المسيلة رواية «من يصنع الأقدار» باسم مصلح سالم تحت رقم 800/1340. وتُدرج بطاقة Google Books المجلّد الأوّل باسم «سالم، مصلح» وناشره المؤسسة الوطنيّة للكتاب سنة 1983.",
+          "grade": "corroborated",
+          "refs": [
+            "msila-library-musleh-salem-catalogue",
+            "gbooks-musleh-salem-makes-destinies-1983"
+          ]
+        },
+        {
+          "id": "name",
+          "title": "تعيين موضع الاسم الكامل في نسخة الرواية",
+          "text": "تفيد مطابقة عنوان الرواية في وصل القيد المختصر بالترجمة الديريّة. ويُستكمل ضبط اسم الغلاف والصفحة الداخليّة باستعادة صورة صفحة العنوان من الطبعة، حتى يتبيّن ما إذا كان المؤلّف استخدم اسمًا مختلفًا في توقيع الكتاب.",
+          "grade": "unresolved",
+          "refs": [
+            "khafaji-musleh-salem-rida-author-name",
+            "msila-library-musleh-salem-catalogue",
+            "gbooks-musleh-salem-makes-destinies-1983"
+          ]
+        }
+      ],
+      "also": [],
+      "axis": "people",
+      "period": "modern",
+      "topic": "الأسماء في فهارس المؤلفين",
+      "focus": "مصلح سالم ومصلح عبد الرزّاق السالم الرضا",
+      "batch": 12,
+      "edition": 28,
+      "places": [
+        "deir"
+      ],
+      "question": "deir-musleh-salem-original-title-page"
+    },
+    {
+      "id": "deir-rabia-ahmad-alizzi-marriage-and-biyara",
+      "title": "رابعة بنت أحمد العزّي ومصاهرتها في طبّ القلوب",
+      "summary": "تصرّح ترجمة علاء الدين في طبّ القلوب بزواجه من رابعة بنت أحمد العزّي في سياق مقامه بالدير وانتقالهما إلى بيارة.",
+      "scope": "تعيين الزوجة والأب والزوج من شهادة مطبوعة، وقراءة صلة المصاهرة بما حفظه الابن عند نشر آثار أبيه.",
+      "related": [
+        "deir-ahraar-naqshbandi-maternal-uncle-book",
+        "deir-rizqiya-khaled-hasan-effendi-raqqa-marriage"
+      ],
+      "sections": [
+        {
+          "id": "bride",
+          "title": "اسم رابعة وأبيها في ترجمة علاء الدين",
+          "text": "تذكر المقدّمة سفر علاء الدين إلى دير الزور في سياق سنة 1341هـ ونزوله على عبد الله أحرار ابن أحمد العزّي. وتروي بعد ذلك زواجه من رابعة بنت الشيخ أحمد وانتقالها معه إلى بيارة. ويترك النصّ تاريخ العقد باليوم أو الشهر مفتوحًا للتحقيق.",
+          "grade": "single",
+          "refs": [
+            "usul-tibb-alqulub-rabia-alizzi-kin-statement"
+          ]
+        },
+        {
+          "id": "children",
+          "title": "رابعة في قيدي الأب والابن",
+          "text": "تسند ترجمة علاء الدين إلى رابعة أربعة أبناء هم أمين وثابت ومظهر وأديبة. وعند ترجمة أمين تُعرف بأنها والدته رابعة كريمة أحمد العزّي، مع نسبة أبيه إلى علاء الدين. تُفهرس صورتا التعريف وتبقى الرواية من كتاب واحد.",
+          "grade": "single",
+          "refs": [
+            "usul-tibb-alqulub-rabia-alizzi-kin-statement",
+            "usul-tibb-alqulub-ahraar-family-note"
+          ]
+        },
+        {
+          "id": "record",
+          "title": "فهرسة المصاهرة والرحلة على مستويين",
+          "text": "يوفّر فهرس الطبعة اسم علاء الدين ودور أمين في النشر. وتُستخدم المقدّمة لتوثيق المصاهرة ومكانَي الإقامة. ويبقى تعيين زمن الزواج وسجلّ قدوم رابعة إلى بيارة محتاجًا إلى وثيقة مؤرّخة من الأسرة أو من سجلات المحكمة.",
+          "grade": "unresolved",
+          "refs": [
+            "usul-tibb-alqulub-rabia-alizzi-kin-statement",
+            "cinii-risalat-tibb-alqulub-publication-entry"
+          ]
+        }
+      ],
+      "also": [],
+      "axis": "people",
+      "period": "modern",
+      "topic": "المصاهرات في مقدّمات الكتب",
+      "focus": "رابعة العزّي وعلاء الدين النقشبندي",
+      "batch": 12,
+      "edition": 28,
+      "places": [
+        "deir",
+        "biyara-naqshbandi-town"
+      ],
+      "question": "deir-rabia-alizzi-marriage-date"
+    },
+    {
+      "id": "deir-khirmah-sulaiman-alhamad-qasouda-name",
+      "title": "خرمة بنت سليمان الحمد ولقب القاصودة",
+      "summary": "تُقرن الروايات اسم خرمة السليمان بلقب القاصودة ومجالس الرثاء في دير الزور، وتورد رواية محليّة موضعًا أهليًّا لها عند وفاة أبي صالح.",
+      "scope": "تعيين اسم امرأة في ذاكرة الدير من صيغته المختصرة والموسّعة واللقب الشفهيّ.",
+      "related": [
+        "deir-hadbaa-sabbagh-sister-name-form",
+        "deir-abu-salih-farhan-abuhaf-kin-names"
+      ],
+      "sections": [
+        {
+          "id": "forms",
+          "title": "خرمة السليمان وخرمة بنت سليمان الحمد",
+          "text": "تورد مادّة عين على التراث الاسم «خرمة بنت سليمان الحمد»، وتستعمل لقب القاصودة في وصف عملها. ويذكر ياسر شوحان خرمة السليمان في أمثلة البكائيّات الديريّة. يجمع الشاهدان الاسم القصير طَورًا والموسّع طَورًا آخر في السياق نفسه.",
+          "grade": "corroborated",
+          "refs": [
+            "eoh-deir-khirmah-sulaiman-alhamad",
+            "qisetna-yasser-chouhan-deir-women-memory"
+          ]
+        },
+        {
+          "id": "role",
+          "title": "الرثاء ومجلس المَعْدة",
+          "text": "يشرح التقرير دور القاصودة في مجلس الرثاء الذي يُعرف في النصّ بالمَعْدة، وترجع إليها ترجمة أبي صالح الأبوهف في وصفٍ لرثائه. يفيد الجمع في معرفة السياق الذي تُذكر فيه خرمة باللقب، مع إبقاء نسبة الرثاء متصلة بالرواية الناقلة.",
+          "grade": "corroborated",
+          "refs": [
+            "eoh-deir-khirmah-sulaiman-alhamad",
+            "syrmh-deir-farhan-abuhaf-kunya-family"
+          ]
+        },
+        {
+          "id": "dates",
+          "title": "زمن الرواية وزمن القاصودة",
+          "text": "تضع مادة عين على التراث مولدها نحو 1800، ويضع شوحان نشاطها في منتصف القرن التاسع عشر، بينما توفّي أبو صالح في سنة 1925 بحسب ترجمته. يستدعي جمع الإحالات التحقّق من تأريخ الرثاء واسم قائلته في تسجيل أو أصل مطبوع أسبق.",
+          "grade": "conflicting",
+          "refs": [
+            "eoh-deir-khirmah-sulaiman-alhamad",
+            "qisetna-yasser-chouhan-deir-women-memory",
+            "syrmh-deir-farhan-abuhaf-kunya-family"
+          ]
+        }
+      ],
+      "also": [],
+      "axis": "people",
+      "period": "modern",
+      "topic": "الأسماء والكنى في ذاكرة النساء",
+      "focus": "خرمة السليمان والقاصودة",
+      "batch": 12,
+      "edition": 28,
+      "places": [
+        "deir",
+        "old-deir",
+        "rawi-takiyya-place"
+      ],
+      "question": "deir-khirmah-ritha-first-attestation"
+    },
+    {
+      "id": "deir-meguerditchian-dentist-cousins-and-marriage",
+      "title": "نجيب وسديبان مكرديجيان وصلات المصاهرة في رواية ديريّة",
+      "summary": "ترسم رواية مترجمة صلة ابني عمّ يمارسان مهنة واحدة في الدير، وتسمّي زوجة نجيب وأباها.",
+      "scope": "تمييز القرابة المصرّح بها في شهادة أسريّة عن التشابه المهنيّ بين أسماء وردت في وصف المدينة.",
+      "related": [
+        "deir-lousin-mariam-and-yebraksee-keghanous",
+        "deir-loucia-kevork-intake-record-maternal-link"
+      ],
+      "sections": [
+        {
+          "id": "cousins",
+          "title": "سديبان ونجيب ابنا عمّ",
+          "text": "تسمّي الرواية سديبان ونجيب مكرديجيان ابني عمّ، وتصفهما بمزاولة طبّ الأسنان بعد قدومهما من كسب إلى دير الزور سنة 1940 تقريبًا بحسب تسلسل السرد. يُفهرس المسار المهنيّ والقرابة بما ثبت في الرواية نفسها.",
+          "grade": "single",
+          "refs": [
+            "aztag-lousin-yebraksee-deir-reunion-narrative"
+          ]
+        },
+        {
+          "id": "marriage",
+          "title": "أوفسانا بنت سيم توتيكيان",
+          "text": "يذكر النصّ أوفسانا توتيكيان زوجة نجيب، ويسمّي والدها سيم توتيكيان. وتَرِد صلتها بهاكوب توتيكيان بصفتها إحدى قريباته، مع عدم تعيين درجة هذه القرابة في النصّ. تميّز بطاقة الأسرة بين الزواج والأبوّة والقرابة العامّة.",
+          "grade": "single",
+          "refs": [
+            "aztag-lousin-yebraksee-deir-reunion-narrative"
+          ]
+        },
+        {
+          "id": "profession",
+          "title": "تعيين العيادة من بين إشارات طبّ الأسنان",
+          "text": "تورد قائمة معالم الدير اسم الديچلي لعيادة تاريخيّة أخرى تُنسب إلى طبيب قدم نحو 1910. تختلف العلامة والزمن عن رواية كسب في الأربعينيّات. ويحتاج أيّ ربط بين العيادات إلى إعلان طبيّ مؤرّخ أو سجلّ مزاولة يذكر الأسماء والعناوين.",
+          "grade": "unresolved",
+          "refs": [
+            "aztag-lousin-yebraksee-deir-reunion-narrative",
+            "khafaji-deir-old-urban-landmarks-2020"
+          ]
+        }
+      ],
+      "also": [],
+      "axis": "people",
+      "period": "modern",
+      "topic": "المصاهرة ومهن الأسر",
+      "focus": "مكرديجيان وتوتيكيان في الدير",
+      "batch": 12,
+      "edition": 28,
+      "places": [
+        "deir",
+        "kasab-nabain-memory-site"
+      ],
+      "question": "deir-meguerditchian-kasab-cousins-clinics-records"
+    },
+    {
+      "id": "deir-anna-doudou-ashekian-aghadjanian-marriage",
+      "title": "آنّا دودو في قيدي أشيكيان وآغاجانيان",
+      "summary": "يربط جرد أسريّ اسم آنّا «دودو» بعائلتها الأولى وزواجها، ويبيّن اختلاف مسارات أفراد الأسرة بعد التهجير إلى الدير.",
+      "scope": "قراءة نسب الاسم والمصاهرة والموضع في قيد عائليّ مصنّف حسب الأجيال.",
+      "related": [
+        "deir-moutafian-grandfather-and-household-account",
+        "deir-boukamal-mardin-families-and-st-john"
+      ],
+      "sections": [
+        {
+          "id": "names",
+          "title": "آنّا ودودو في مدخل واحد",
+          "text": "يكتب الجرد اسم آنّا وبجانبه دودو، ويعيّنها من فرع بدروس بارسيغ أشيكيان في قيصريّة. ثمّ يربطها بصيغة آغاجانيان بعد زواجها من غارابيد. ويحفظ الفهرس صيغ الاسم بحسب علاقتها بالأسرة في كل موضع من البطاقة.",
+          "grade": "single",
+          "refs": [
+            "houshamadyan-ashekian-aghadjanian-anna-doudou"
+          ]
+        },
+        {
+          "id": "outcomes",
+          "title": "الدير في مسار الوالدَين والابن",
+          "text": "يضع الجرد وفاة آنّا وغارابيد وابنهما بدروس في دير الزور نحو 1915. ويميّز ابنهما البكر كريكور بكونه غادر البلاد قبل الإبادة، ويذكر نجاة ديكرانوهي وأرشاغوهي. حفظُ التقدير الزمنيّ يتيح مقابلة الشاهد العائليّ بقيود أخرى.",
+          "grade": "single",
+          "refs": [
+            "houshamadyan-ashekian-aghadjanian-anna-doudou"
+          ]
+        },
+        {
+          "id": "identity",
+          "title": "اسم بدروس وصفة رجل الدين",
+          "text": "يسمّي الجرد بدروس أيضًا بالأخ بيير في وصف عمله الدينيّ. ويساعد اقتران الصيغتين بوالدَيه ومسار الأسرة في طلب وثيقة من سجلّات الجماعة الدينيّة تعيّن سنّه ومكان وفاته على نحو أدقّ.",
+          "grade": "unresolved",
+          "refs": [
+            "houshamadyan-ashekian-aghadjanian-anna-doudou"
+          ]
+        }
+      ],
+      "also": [],
+      "axis": "people",
+      "period": "ottoman",
+      "topic": "المصاهرات في سجلات الأسر",
+      "focus": "آنّا أشيكيان وغارابيد آغاجانيان",
+      "batch": 12,
+      "edition": 28,
+      "places": [
+        "deir",
+        "kayseri-kitabjian-origin"
+      ],
+      "question": "deir-aghadjanian-ashekian-marriage-original"
+    },
+    {
+      "id": "deir-johar-aslanian-helen-names-and-aleppo",
+      "title": "جوهر أصلانيان وهيلين في قيود أسرة ماميغونيان",
+      "summary": "تميّز مجموعة الأسرة بين امرأتَين استعملتا اسم هيلين، وتربط جوهر تحديدًا بعبور دير الزور وحلب.",
+      "scope": "فصل اسم شائع عن اسم المولد والمصاهرة في رواية أسريّة من زمن التهجير وما بعده.",
+      "related": [
+        "deir-moutafian-grandfather-and-household-account",
+        "deir-anna-doudou-ashekian-aghadjanian-marriage"
+      ],
+      "sections": [
+        {
+          "id": "parents",
+          "title": "جوهر بنت سركيس وكوهار",
+          "text": "تضع رواية الأسرة ولادة جوهر في كسيرِغ قرب خربوط، وتسمّي والديها سركيس وكوهار مرجانيان. وتستعيد إرسالها مع قافلة التهجير سنة 1915 ووصولها إلى الدير. يجمع القيد صيغ الاسم الأصليّ واسم الأمّ ومسار النزوح.",
+          "grade": "single",
+          "refs": [
+            "houshamadyan-johar-aslanian-names-deir"
+          ]
+        },
+        {
+          "id": "aleppo",
+          "title": "ابن جوهر في قيد حلب",
+          "text": "تسرد المجموعة أنّها تزوّجت كريكور مارديروسيان في حلب بعد الحرب، وأنّ ابنها يرفانت وُلد سنة 1919. وتذكر أنّها سافرت معه إلى الولايات المتّحدة سنة 1920. تُحفظ القرابة كما توردها الرواية، ويُطلب مستند زواج أو ولادة للمقابلة.",
+          "grade": "single",
+          "refs": [
+            "houshamadyan-johar-aslanian-names-deir"
+          ]
+        },
+        {
+          "id": "helen",
+          "title": "هيلين في روايتَين تخصّان بيتًا واحدًا",
+          "text": "يسند الجرد اسم هيلين إلى جوهر عقب انتقالها، ويذكره أيضًا في ترجمة أزبهار أرسلانيان التي توفّيت سنة 1918. ويعيّن زواج همياك ماميغونيان من جوهر سنة 1920. تفيد هذه القرائن في قراءة اسم هيلين إذا ورد وحده في فهرس أو بطاقة صورة.",
+          "grade": "single",
+          "refs": [
+            "houshamadyan-johar-aslanian-names-deir"
+          ]
+        }
+      ],
+      "also": [],
+      "axis": "people",
+      "period": "modern",
+      "topic": "الاسم والقرابة بعد التهجير",
+      "focus": "جوهر أصلانيان من الدير إلى حلب",
+      "batch": 12,
+      "edition": 28,
+      "places": [
+        "deir",
+        "kharpout-historic-town",
+        "aleppo-city"
+      ],
+      "question": "deir-johar-aslanian-helen-vital-books"
+    },
+    {
+      "id": "deir-artin-kitabjian-and-father-krikor",
+      "title": "آرتين وكريكور كتابجيان في شهادة مهنة الأسرة",
+      "summary": "يسمّي آرتين والده كريكور ويصف اشتراكهما في الصياغة خلال المقام في دير الزور، وتثبت المجموعة اسمه في صورة الأسرة.",
+      "scope": "تعيين الأب والابن وتوثيق الصياغة العائليّة من مقابلة مسجّلة ووثائق شرحَت أسماء أفرادها.",
+      "related": [
+        "deir-mkrtich-karapetian-mardin-and-sewing",
+        "deir-eitan-belkind-pharmacist-arto-wartime-account"
+      ],
+      "sections": [
+        {
+          "id": "parents",
+          "title": "كريكور الصائغ واسم آرتين",
+          "text": "يعرّف المتحدّث نفسه بآرتين كتابجيان مولودًا في قيصريّة سنة 1896، ويذكر والده كريكور حرفيًّا في الصياغة. ويضمّ وصف مجموعة الصور اسم كريكور في صورة الأسرة ويستعمل آرتين إلى جانب هاروتون في سجلّ ابنه.",
+          "grade": "corroborated",
+          "refs": [
+            "houshamadyan-kitabjian-ucla-interview-deir-pages",
+            "houshamadyan-kitabjian-family-1909-and-1925"
+          ]
+        },
+        {
+          "id": "trade",
+          "title": "الصياغة مصدر عيش في الدير",
+          "text": "يروي آرتين أنه عمل مع والده في الصياغة في دير الزور في زمن التهجير. ويُميّز بين أشهر العمل والمدّة الأطول التي يقدّرها للمقام. تستند الإحالة إلى تجربة صاحب الشهادة ومَن عايشه في أسرته.",
+          "grade": "single",
+          "refs": [
+            "houshamadyan-kitabjian-ucla-interview-deir-pages"
+          ]
+        },
+        {
+          "id": "route",
+          "title": "تأريخ المقام والانتقال إلى حلب",
+          "text": "يضع المحاوِر الوصول في سؤال عند 1916، ثمّ تَرِد 1917–1919 في سؤال لاحق عن الإقامة في الدير. ويستعيد آرتين الذهاب من الدير إلى حلب. تُثبت المقابلة اتجاه الانتقال، ويظلّ الفرق بين صيغ التأريخ موضوعًا للمقابلة بقيد سفر أو إقامة.",
+          "grade": "conflicting",
+          "refs": [
+            "houshamadyan-kitabjian-ucla-interview-deir-pages",
+            "houshamadyan-kitabjian-family-1909-and-1925"
+          ]
+        }
+      ],
+      "also": [],
+      "axis": "people",
+      "period": "ottoman",
+      "topic": "مهن الأسر وأسماء أفرادها",
+      "focus": "آرتين وكريكور كتابجيان في الدير",
+      "batch": 12,
+      "edition": 28,
+      "places": [
+        "deir",
+        "aleppo-city",
+        "kayseri-kitabjian-origin"
+      ],
+      "question": "deir-kitabjian-goldsmith-dates-deir"
+    },
+    {
+      "id": "deir-kitabdjian-matosian-1925-marriage-licence",
+      "title": "رخصة زواج آرتين كتابجيان وبياتريس ماتوسيان",
+      "summary": "تعيّن وثيقة مطرانيّة حلب اسم آرتين وبياتريس في 1925، بعد إقامة أسرة آرتين في الدير خلال التهجير.",
+      "scope": "مقابلة صيغتي اسم الزوج مع اسم الزوجة وتاريخ الوثيقة وموضع صدورها.",
+      "related": [
+        "deir-artin-kitabjian-and-father-krikor",
+        "deir-johar-aslanian-helen-names-and-aleppo"
+      ],
+      "sections": [
+        {
+          "id": "document",
+          "title": "وثيقة حلب المؤرّخة في أيلول",
+          "text": "تؤرّخ بطاقة مجموعة هوسهاماديان رخصة زواج آرتين كتابجيان وبياتريس ماتوسيان في 16 أيلول 1925. وتضع إصدارها لدى مطرانيّة الأرمن في حلب وتسمّي المطران أرتافازد سورميان موقّعًا لها.",
+          "grade": "original",
+          "refs": [
+            "houshamadyan-kitabdjian-matosian-marriage-licence"
+          ]
+        },
+        {
+          "id": "variants",
+          "title": "من آرتين إلى هاروتون في أوصاف المجموعة",
+          "text": "تقرن مجموعة الصور آرتين بهاروتون في بطاقة الوثيقة، وتفصل في تعليق صورة جماعيّة بين شخصين يحملان الصيغة نفسها، تمييزًا بالحرف الأوسط K. وG. يستخدم الأرشيف صفة الزوج والوثيقة المؤرّخة لتعيين المقصود من القيد.",
+          "grade": "corroborated",
+          "refs": [
+            "houshamadyan-kitabdjian-matosian-marriage-licence",
+            "houshamadyan-kitabjian-family-1909-and-1925"
+          ]
+        },
+        {
+          "id": "city",
+          "title": "الدير في تاريخ الأسرة قبل وثيقة المصاهرة",
+          "text": "تذكر المجموعة أنّ أسرة الزوج هُجّرت إلى الدير ثمّ استقرّ في حلب، وتسند إلى بياتريس منشأً في عينتاب. يربط إصدار الوثيقة بحلب زمن المصاهرة بمكان معيّن، وتظلّ تفاصيل قدومهما إلى المدينة مستقلة في شهادات كلّ أسرة.",
+          "grade": "corroborated",
+          "refs": [
+            "houshamadyan-kitabdjian-matosian-marriage-licence",
+            "houshamadyan-kitabjian-ucla-interview-deir-pages"
+          ]
+        }
+      ],
+      "also": [],
+      "axis": "people",
+      "period": "modern",
+      "topic": "وثائق الزواج وأسماء الأسر",
+      "focus": "آرتين هاروتون وبياتريس في رخصة 1925",
+      "batch": 12,
+      "edition": 28,
+      "places": [
+        "deir",
+        "aleppo-city"
+      ],
+      "question": "deir-kitabjian-marriage-licence-and-entry"
+    },
+    {
+      "id": "deir-loucia-kevork-intake-record-maternal-link",
+      "title": "لوسيا واسم أبيها وانفصالها عن أمّها في سجلّ حلب",
+      "summary": "تذكر إفادة لوسيا كيفورك ميكرديتشيان انفصالها عن والدتها في الدير، وتحفظها بطاقة استقبال بحلب من كانون الثاني 1931.",
+      "scope": "تعيين الاسم المقروء والقرابة المذكورة في سجلّ استقبال تاريخيّ مع ضبط مستوى تفاصيله.",
+      "related": [
+        "deir-chouchan-kharpout-aleppo-intake-june1927",
+        "deir-johar-aslanian-helen-names-and-aleppo"
+      ],
+      "sections": [
+        {
+          "id": "card",
+          "title": "السجلّ واسمه الكامل",
+          "text": "ينشر معهد ومتحف الإبادة الأرمنيّة صورة القيد والتفريغ تحت اسم لوسيا كيفورك ميكرديتشيان. وتفسّر صيغة الاسم في الفهرس طلب القيد في سجلّ بيت الاستقبال، بينما تضع القراءة الكنديّة متابعة الرعاية في 21 كانون الثاني 1931.",
+          "grade": "corroborated",
+          "refs": [
+            "agmi-loucia-meguerditchian-aleppo-intake-1931",
+            "agmc-loucia-intake-research-2026"
+          ]
+        },
+        {
+          "id": "mother",
+          "title": "الأمّ على الطريق إلى دير الزور",
+          "text": "يُثبت التفريغ أنّ لوسيا كانت مع أمّها في طريق التهجير، وأنّ انفصالهما وقع بعد الوصول إلى دير الزور. وتَرِد إشارة إلى موت الأب في الحرب. تُسجّل صفة الأمّ ومكان الانفصال كما وردا، مع إبقاء اسم الأمّ مفتوحًا لمادة أرشيفيّة أخرى.",
+          "grade": "original",
+          "refs": [
+            "agmi-loucia-meguerditchian-aleppo-intake-1931"
+          ]
+        },
+        {
+          "id": "unresolved",
+          "title": "ما بعد الاستقبال في السجلّ",
+          "text": "يميّز القيد مرحلة تدوين الإفادة من ملاحظات رعاية لاحقة، وتُبقي قراءة متحف كندا سؤال لوسيا بعد مغادرتها الدار ومصير أمّها مفتوحَين. ويحتاج إثبات لمّ شمل لاحق إلى ورقة خروج أو مراسلة تسمّي القريبة وصفتها.",
+          "grade": "unresolved",
+          "refs": [
+            "agmi-loucia-meguerditchian-aleppo-intake-1931",
+            "agmc-loucia-intake-research-2026"
+          ]
+        }
+      ],
+      "also": [],
+      "axis": "people",
+      "period": "modern",
+      "topic": "قيود الأسر بعد التهجير",
+      "focus": "لوسيا كيفورك ميكرديتشيان",
+      "batch": 12,
+      "edition": 28,
+      "places": [
+        "deir",
+        "aleppo-city"
+      ],
+      "question": "deir-loucia-intake-maternal-name-file"
+    },
+    {
+      "id": "deir-lousin-mariam-and-yebraksee-keghanous",
+      "title": "لوسين ومريم ويِبراكسِي في رواية انفصال أسرة ولقائها",
+      "summary": "تتتبّع رواية مترجمة اسمَي الأمّ والابنة عبر دير الزور وكسب، وتصف دور أوفسانا توتيكيان في وصل الخبر بينهما.",
+      "scope": "قراءة أسماء القرابة في سرد عائليّ تاريخيّ مع ضبط الفصل بين المشهد المرويّ والقيد الرسميّ المطلوب.",
+      "related": [
+        "deir-loucia-kevork-intake-record-maternal-link",
+        "deir-johar-aslanian-helen-names-and-aleppo"
+      ],
+      "sections": [
+        {
+          "id": "names",
+          "title": "لوسين ومريم واسم الابنة",
+          "text": "تذكر رواية أزتاك لوسين باصماجيان باسم مريم في سياق مقامها، وتقرن اسم ابنتها يِبراكسِي باسم كيغانوش. يُحفظ كل اسم بصيغته المنقولة مع تحديد صفة صاحبه، حتى يُطلب أصل الشهادة أو أيُّ سجلّ يظهر الاسمين في قيد واحد.",
+          "grade": "single",
+          "refs": [
+            "aztag-lousin-yebraksee-deir-reunion-narrative"
+          ]
+        },
+        {
+          "id": "contact",
+          "title": "دير الزور في سلسلة إبلاغ الأسرة",
+          "text": "تجعل الرواية عيادة نجيب مكرديجيان في دير الزور موضع انتقال خبر الأمّ إلى أوفسانا توتيكيان، وتعرّف الأخيرة زوجةً لنجيب وقريبةً للأسرة التي عاشت معها الابنة. يَحفظ التحقيق الصلات المصرّح بها ويترك درجتها غير المعيّنة.",
+          "grade": "single",
+          "refs": [
+            "aztag-lousin-yebraksee-deir-reunion-narrative"
+          ]
+        },
+        {
+          "id": "evidence",
+          "title": "اللقاء المرويّ في النبعين",
+          "text": "يضع السرد اللقاء في النبعين بكسب بعد سنوات طويلة من الانفصال، ويورد فيه الاسم الأوّل للابنة. ويظلّ تاريخ اللقاء الدقيق وسند حمل الأسماء المتعدّدة مرتبطَين بالعثور على أصل الرواية أو قيد موازٍ من أرشيف الأسرة.",
+          "grade": "unresolved",
+          "refs": [
+            "aztag-lousin-yebraksee-deir-reunion-narrative"
+          ]
+        }
+      ],
+      "also": [],
+      "axis": "people",
+      "period": "modern",
+      "topic": "الأسماء وذاكرة لمّ الشمل",
+      "focus": "لوسين باصماجيان وأسماء ابنتها",
+      "batch": 12,
+      "edition": 28,
+      "places": [
+        "deir",
+        "kasab-nabain-memory-site"
+      ],
+      "question": "deir-lousin-yebraksee-two-names-primary"
+    },
+    {
+      "id": "deir-thabet-azzawi-abu-zuhair-and-two-relations",
+      "title": "كنية ثابت عزّاوي واسم زهير في روايتَين",
+      "summary": "تتّفق الشهادات المنشورة على كنية «أبو زهير»، وتقدّم صفتين مختلفتين للاسم عند ذكر الدراسة وإيداع المذكرات.",
+      "scope": "تحقيق الأسماء وصلات القرابة في نشرات ومقابلات عن ثابت رشيد عزّاوي.",
+      "related": [
+        "deir-furati-printed-poetry-1931-1959",
+        "deir-thabet-modleji-name-variants"
+      ],
+      "sections": [
+        {
+          "id": "kunya",
+          "title": "الاسم الكامل والكنية",
+          "text": "يدخل المعجم الكاتب باسم ثابت رشيد عزّاوي، وتُثبت مقدّمة نشر المذكرات في النور كنية «أبو زهير». وتوافقها دراسة عبد الله حنّا التي تذكر الكنية في وصف تداولها بين معارف الكاتب في دير الزور.",
+          "grade": "corroborated",
+          "refs": [
+            "mohammadkhair-modern-authors-azzawi-modleji",
+            "alnnour-1133-azzawi-handwritten-memoirs",
+            "hanna-deir-thabet-azzawi-memoirs-2018"
+          ]
+        },
+        {
+          "id": "two",
+          "title": "زهير في سياقين مختلفين",
+          "text": "يذكر حنّا إرسال ثابت ابنه زهير لدراسة الطبّ في فرنسا. ويذكر نبيه جلاحج أنّ زهير عزّاوي الذي أرسل إليه صورةً من مذكرات السجن وُصف بابن شقيق ثابت. تفهرس الإحالتان بعبارة القرابة التي استعملها كلّ مؤلّف.",
+          "grade": "conflicting",
+          "refs": [
+            "hanna-deir-thabet-azzawi-memoirs-2018",
+            "alnnour-1133-azzawi-handwritten-memoirs"
+          ]
+        },
+        {
+          "id": "verification",
+          "title": "تعيين حامل المخطوط والدارس",
+          "text": "يفصل التحقيق بين سياق تعلّم الطبّ وسياق وصول مخطوط المذكرات إلى محرّر المقدّمة. يساعد بيان اسم الأب كاملًا أو صورة غلاف الإهداء في تعيين حامل النسخة، بينما يُطلب سند دراسيّ مؤرّخ لإحالة زهير المذكور في رواية حنّا.",
+          "grade": "unresolved",
+          "refs": [
+            "hanna-deir-thabet-azzawi-memoirs-2018",
+            "alnnour-1133-azzawi-handwritten-memoirs"
+          ]
+        }
+      ],
+      "also": [],
+      "axis": "people",
+      "period": "modern",
+      "topic": "الكنى وصلات القرابة",
+      "focus": "ثابت رشيد عزّاوي وأبو زهير",
+      "batch": 12,
+      "edition": 28,
+      "places": [
+        "deir"
+      ],
+      "question": "deir-azzawi-zuhair-son-and-nephew-distinction"
+    },
+    {
+      "id": "deir-thabet-modleji-name-variants",
+      "title": "ثابت المدلجي بين ضبط الاسم في معجمين",
+      "summary": "يقابل التحقيق رسم الاسم في معجم المؤلّفين بالصيغة التي ترد في كتاب خفاجة، ويستبقي صلة كلّ اسم بحلب ودير الزور.",
+      "scope": "تعيين احتمال اتحاد اسمين في مراجع الأدب والتاريخ المحلّيّ من خلال العمل ومكان الإقامة.",
+      "related": [
+        "deir-thabet-azzawi-abu-zuhair-and-two-relations",
+        "deir-dallah-hilween-employee-roundabout-names"
+      ],
+      "sections": [
+        {
+          "id": "dictionary",
+          "title": "اسمٌ كامل في مدخلٍ أدبيّ",
+          "text": "يضع معجم المؤلّفين المعاصرين ترجمة ثابت محمد زكي المدلجي في مدخل مستقلّ، ويربطه بدير الزور والإقامة في حلب. ويورد مخطوطات في الشعر والأدب والتاريخ، ويحيل إلى كتاب الحركة الثقافيّة في محافظة دير الزور.",
+          "grade": "single",
+          "refs": [
+            "mohammadkhair-modern-authors-azzawi-modleji"
+          ]
+        },
+        {
+          "id": "tribes",
+          "title": "ضبط آخر في نقل عشائريّ",
+          "text": "يَرِد في تفريغ كتاب خفاجة ذكر ثابت المدلجي الخفاجي بصيغة «بن محمد وكي»، ويصفه النصّ في سياق الانتقال إلى حلب والعمل بالمحاماة. يُحفظ اختلاف الحرف في التفريغ بانتظار مقابلة الصفحة المصوّرة والمصدر الذي ينقل عنه المؤلّف.",
+          "grade": "single",
+          "refs": [
+            "mounshid-deir-thabet-modlej-two-names"
+          ]
+        },
+        {
+          "id": "matching",
+          "title": "موضع الإقامة في مقابلة الاسمين",
+          "text": "اجتماع اسم ثابت المدلجي والإقامة في حلب يقدّم قرينة للمقابلة. ويفيد سجلّ نقابة المحامين أو عنوان مخطوط موقّع في توثيق الاسم وتعيين صفة صاحب المخطوطات الأدبيّة، قبل جمع البيانات في ترجمة واحدة.",
+          "grade": "unresolved",
+          "refs": [
+            "mounshid-deir-thabet-modlej-two-names",
+            "mohammadkhair-modern-authors-azzawi-modleji"
+          ]
+        }
+      ],
+      "also": [],
+      "axis": "people",
+      "period": "modern",
+      "topic": "الأسماء وصلات القرابة",
+      "focus": "ثابت محمد زكي المدلجي",
+      "batch": 12,
+      "edition": 28,
+      "places": [
+        "deir",
+        "aleppo-city"
+      ],
+      "question": "deir-modleji-legal-register-and-author-form"
+    },
+    {
+      "id": "deir-aida-azawi-medical-thesis-catalogue",
+      "title": "عايدة عزّاوي في رواية ديريّة وفهرس جامعة غرايفسفالد",
+      "summary": "تَصل إحالة جامعيّة اسم Azawi, Aida بأطروحة عام 1971، وتُسمّيها رواية تعليميّة من دير الزور.",
+      "scope": "تعيين باحثة باسمها في سجلّين عربيّ وألمانيّ، ووضع وصف الأسبقيّة في سياق الشاهد.",
+      "related": [
+        "deir-siham-rashad-aghi-two-generation-profile",
+        "deir-thabet-azzawi-abu-zuhair-and-two-relations"
+      ],
+      "sections": [
+        {
+          "id": "spelling",
+          "title": "رسم الاسم في رواية التعليم",
+          "text": "تذكر شهادة منشورة في مادة أنثروبولوجيّة محليّة اسم عايدة عزّاوي في سياق انتقالها للدراسة من دير الزور إلى حلب ثم إلى جامعة غرايفسفالد. ويظهر الرسم العربيّ في متن الرواية، بينما تظهر في تعليق الصورة صيغة كتابيّة تحتاج إلى مقابلة بالأصل.",
+          "grade": "single",
+          "refs": [
+            "ninar-deir-womens-education"
+          ]
+        },
+        {
+          "id": "record",
+          "title": "العنوان ورمز الحفظ في فهرس الرسائل",
+          "text": "تدرج قائمة جامعيّة في غرايفسفالد أطروحة من سنة 1971 باسم Aida Azawi عن بناء النظام الصحّيّ في سورية وتطوّره، وترفقها برمز الحفظ H 73b/3391. يدعم اجتماع الاسم والجامعة والاختصاص ردّ القيد إلى الطبيبة المذكورة في الرواية.",
+          "grade": "corroborated",
+          "refs": [
+            "ninar-deir-womens-education",
+            "greifswald-catalogue-aida-azawi-thesis-1971"
+          ]
+        },
+        {
+          "id": "earliest",
+          "title": "المؤهّل الموثّق وطلب سجلّ التخرّج",
+          "text": "يؤرّخ الفهرس كتابة الأطروحة على مستوى الجامعة. ويبقى تقييم أسبقيّة الطبّيات الديريّات، أو معرفة سنة بدء مزاولة الطبّ لعايدة، بحاجة إلى قوائم الخريجات ورخص المهنة في السنوات المقارنة.",
+          "grade": "unresolved",
+          "refs": [
+            "ninar-deir-womens-education",
+            "greifswald-catalogue-aida-azawi-thesis-1971"
+          ]
+        }
+      ],
+      "also": [],
+      "axis": "people",
+      "period": "modern",
+      "topic": "تعيين أسماء الطبيبات",
+      "focus": "عايدة عزّاوي وأطروحة غرايفسفالد",
+      "batch": 12,
+      "edition": 28,
+      "places": [
+        "deir",
+        "aleppo-city"
+      ],
+      "question": "deir-aida-azawi-greifswald-title-page"
+    },
+    {
+      "id": "deir-layla-najm-al-din-modlej-and-father",
+      "title": "ليلى مدلجي ووالدها نجم الدين في سجلّ المعلّمات",
+      "summary": "تربط رواية تعليميّة اسمَ ليلى نجم الدين المدلج باسم أبيها المدرّس ومسار تدريسها بين العراق ودير الزور.",
+      "scope": "تعيين معلّمة من اسم الأب وحركة العمل العلميّ بين موضعين.",
+      "related": [
+        "deir-al-zahra-girls-school-name-1922",
+        "deir-thabet-modleji-name-variants"
+      ],
+      "sections": [
+        {
+          "id": "name",
+          "title": "المدلج ومدلجي في موضع واحد",
+          "text": "تورد الرواية اسم ليلى نجم الدين عبد الله الدرويش المدلج، ثمّ تستعمل «ليلى مدلجي» في وصف دراستها وإدارتها. وتذكر صراحةً أن نجم الدين المدلج والدها وأنّه عمل في التعليم في دير الزور قبل أن يذهب إلى العراق.",
+          "grade": "single",
+          "refs": [
+            "ninar-deir-womens-education"
+          ]
+        },
+        {
+          "id": "education",
+          "title": "بغداد وإدارة ثانويّة البنات",
+          "text": "تؤرّخ المادة نيلها شهادة كلية العلوم سنة 1952 ودورها في التعليم بالأنبار، وتذكر عودتها للعمل في إدارة ثانويّة البنات بالدير سنة 1961. وتقترن القرينة بعلاقتها بأبيها الذي تذكر الرواية موافقته على قرارها المهنيّ.",
+          "grade": "single",
+          "refs": [
+            "ninar-deir-womens-education"
+          ]
+        },
+        {
+          "id": "records",
+          "title": "ردّ الرسم العربيّ إلى قيد المدرسة",
+          "text": "تفيد المقابلة بين قيد الخريجات في بغداد وقرار الإدارة في الدير في تأكيد الاسم الواحد ورسم المدلج أو المدلجي في الأصلين. ويساعد تحديد سجلّ تعيين أبيها في إيضاح السيرة المهنيّة للأسرة قبل انتقالها.",
+          "grade": "unresolved",
+          "refs": [
+            "ninar-deir-womens-education"
+          ]
+        }
+      ],
+      "also": [],
+      "axis": "people",
+      "period": "modern",
+      "topic": "تراجم النساء والأسر",
+      "focus": "ليلى نجم الدين عبدالله الدرويش المدلج",
+      "batch": 12,
+      "edition": 28,
+      "places": [
+        "deir",
+        "baghdad-city"
+      ],
+      "question": "deir-layla-modlej-baghdad-degree-headship-record"
+    },
+    {
+      "id": "deir-saleha-mahyiddin-and-saleem-family-education",
+      "title": "صالحة بنت الحاج محيي الدين وأسرة سليم بكر",
+      "summary": "تسمّي الرواية المحلّيّة معلّمة استقرّت في الدير مع أبيها، وتربط زواجها بتعليم البنات في الشيخ ياسين.",
+      "scope": "قراءة الأبوّة والمصاهرة وأسماء الجيل التالي في شهادة عن التعليم الأهليّ.",
+      "related": [
+        "deir-ottoman-girls-school-and-crafts-school",
+        "deir-al-zahra-girls-school-name-1922"
+      ],
+      "sections": [
+        {
+          "id": "father",
+          "title": "من الموصل إلى الدير مع والدها",
+          "text": "تقول رواية تعليم البنات إنّ صالحة بنت الحاج محيي الدين جاءت من الموصل سنة 1875 مع أبيها، الذي تذكر أنّه كان أمين السجلّ المدنيّ. تحفظ هذه الإحالة اسم الأب ووظيفته ووجهة القدوم كما وردت في المادة.",
+          "grade": "single",
+          "refs": [
+            "ninar-deir-womens-education"
+          ]
+        },
+        {
+          "id": "marriage",
+          "title": "زواجها من سليم عبدالله بكر",
+          "text": "تسمّي الرواية سليم عبد الله بكر زوجًا لصالحة. وتربط تعليمها القراءة والكتابة في البيوت بحيّ الشيخ ياسين، وتذكر من الأسرة ابنها محمّد نوري السليم في تعليم الصبيان. يدلّ النصّ بذلك على صلتَي الزواج والأمومة باسمي صاحبيهما.",
+          "grade": "single",
+          "refs": [
+            "ninar-deir-womens-education"
+          ]
+        },
+        {
+          "id": "institution",
+          "title": "باب التحقّق من تواريخ عملها",
+          "text": "تذكر الرواية استمرار تعليمها إلى سنة وفاتها 1941، وتنسب إنشاء مدرسة الصبيان لابنها سنة 1933. ويمكن مقابلة ذاكرة التعليم المنزليّ بالسجلات التي تؤرّخ مراحل التدريس الأهليّ في المكان، مع الإبقاء على استقلاله عن تعداد مدارس الدولة.",
+          "grade": "unresolved",
+          "refs": [
+            "ninar-deir-womens-education",
+            "khafaji-ottoman-schools-deir"
+          ]
+        }
+      ],
+      "also": [],
+      "axis": "people",
+      "period": "ottoman",
+      "topic": "مصاهرات وأسر التعليم",
+      "focus": "صالحة بنت الحاج محيي الدين",
+      "batch": 12,
+      "edition": 28,
+      "places": [
+        "deir",
+        "sheikh-yasin",
+        "mosul-city"
+      ],
+      "question": "deir-saleha-bakr-teaching-and-family-acts"
+    },
+    {
+      "id": "deir-fatima-saleem-bakr-family-three-generations",
+      "title": "فاطمة بنت سليم بكر بين أمّها وبيتها في الدير",
+      "summary": "تجمع رواية معلّمات الدير اسم فاطمة بنت سليم بكر مع أمّها صالحة وزوجها خالد رشيد وولدها سليمان.",
+      "scope": "توثيق ثلاث صلات قرابة لتعيين معلّمة ظهرت في الذاكرة إلى جانب أمّها وفي سجلّ عمل الأسرة.",
+      "related": [
+        "deir-saleha-mahyiddin-and-saleem-family-education",
+        "deir-layla-najm-al-din-modlej-and-father"
+      ],
+      "sections": [
+        {
+          "id": "mother",
+          "title": "مساعدة صالحة في التعليم",
+          "text": "تسمّي الرواية فاطمة بنت سليم عبد الله بكر وتحدّد أمّها صالحة بنت الحاج محيي الدين. وتصف مساعدة الابنة لأمّها في التعليم، وهي قرينة تربط الشخصيتين بالفعل التعليميّ وبصلة الأمومة في النصّ نفسه.",
+          "grade": "single",
+          "refs": [
+            "ninar-deir-womens-education"
+          ]
+        },
+        {
+          "id": "spouse",
+          "title": "اسم الزوج في الترجمة",
+          "text": "يعرض النصّ خالد رشيد بكر زوجًا لفاطمة، ويكتب صيغة بكر المشتركة بين اسمها واسم زوجها. وتتّبع الدراسة عبارة الزوجيّة التي يستعملها المصدر، وتترك قرابةً أوسع محتملةً بينهما لقيود تُسمّي ذويهما.",
+          "grade": "single",
+          "refs": [
+            "ninar-deir-womens-education"
+          ]
+        },
+        {
+          "id": "son",
+          "title": "سليمان خالد رشيد مذكورًا باسم أمّه",
+          "text": "يذكر النصّ أنّها والدة سليمان خالد رشيد، الذي يصفه بكاتب العدل في الدير. يقدّم هذا الوصف طريقًا لمقابلة الاسم في قوائم الوظائف أو في دليل القضاة، ويفيد أصل قيد الزواج أو الولادة في ضبط الرسم الذي يرد به كلّ اسم.",
+          "grade": "unresolved",
+          "refs": [
+            "ninar-deir-womens-education"
+          ]
+        }
+      ],
+      "also": [],
+      "axis": "people",
+      "period": "modern",
+      "topic": "الأمومة والمصاهرة في التراجم",
+      "focus": "فاطمة بنت سليم عبدالله بكر",
+      "batch": 12,
+      "edition": 28,
+      "places": [
+        "deir",
+        "sheikh-yasin"
+      ],
+      "question": "deir-fatima-bakr-and-khaled-rashid-family-record"
+    },
+    {
+      "id": "deir-hadbaa-sabbagh-sister-name-form",
+      "title": "هدباء الصبّاغ و«هدبة» في تسمية الأُخوّة",
+      "summary": "تحفظ الرواية اسم هدباء بنت الصبّاغ وتربطه بصيغة «أخو هدبة» في خطاب أفراد أسرتها.",
+      "scope": "قراءة صيغة تدلّ على الأخت تاريخيًّا وتعيين ما تسميه عن المرأة والأسرة.",
+      "related": [
+        "deir-arif-aliwi-abu-ahmad-and-umm-arif",
+        "deir-abu-salih-farhan-abuhaf-kin-names"
+      ],
+      "sections": [
+        {
+          "id": "name",
+          "title": "هدباء بنت الصبّاغ في الترجمة",
+          "text": "تورد مادة عن نساء دير الزور اسم هدباء بنت الصبّاغ وتصفها أختًا لعدّة إخوة. وترد في المادة صيغة «هدبة» في خطابهم الاجتماعيّ، فتُحفظ الصيغتان تحت الشخص الذي تعيّنه الرواية.",
+          "grade": "single",
+          "refs": [
+            "ninar-deir-womens-education"
+          ]
+        },
+        {
+          "id": "form",
+          "title": "صيغة الأخوّة ودلالتها",
+          "text": "تُفهم الإحالة «أخو هدبة» من سياق الرواية على أنها انتساب لفظيّ إلى الأخت. يبيّن هذا السياق وظيفة الصيغة في الكلام العامّ، ويمكن مقابلتها بروايات ديريّة أخرى عن استعمال أسماء النساء في التعريف بالأقارب.",
+          "grade": "single",
+          "refs": [
+            "ninar-deir-womens-education"
+          ]
+        },
+        {
+          "id": "surname",
+          "title": "ضبط نسبة الصبّاغ عند تشابه الأسماء",
+          "text": "يبقى تعيين هدباء إلى فرع معيّن من أسرة الصبّاغ مرتبطًا بشاهد يذكر اسم والدها أو أسماء إخوتها. ويساعد حفظ الصيغتين «هدباء» و«هدبة» على البحث عنهما في مقابلات تراثيّة أو نصوص أقدم.",
+          "grade": "unresolved",
+          "refs": [
+            "ninar-deir-womens-education"
+          ]
+        }
+      ],
+      "also": [],
+      "axis": "people",
+      "period": "modern",
+      "topic": "صيغ القرابة في الذاكرة",
+      "focus": "هدباء الصبّاغ وصيغة أخو هدبة",
+      "batch": 12,
+      "edition": 28,
+      "places": [
+        "deir"
+      ],
+      "question": "deir-hadbaa-sabbagh-hedbeh-name-proof"
+    },
+    {
+      "id": "deir-tawfiq-sawaf-two-family-indexes-1935",
+      "title": "توفيق يحيى الصوّاف في ترتيبين من دليل الأسرة",
+      "summary": "يعطي دليل الصوّاف سلسلة اسم توفيق ووجه انتقاله إلى مدارس الدير سنة 1935، وتختلف عبارتا المهنة بين ترتيبَي القيد.",
+      "scope": "تعيين الاسم من سجلّ أسريّ وقراءة اختلاف الحقل المهنيّ في عرضين للدليل نفسه.",
+      "related": [
+        "deir-layla-najm-al-din-modlej-and-father",
+        "nouri-futaih-education-and-municipality"
+      ],
+      "sections": [
+        {
+          "id": "line",
+          "title": "يحيى في صلب الاسم",
+          "text": "يضع دليل الأسرة توفيقًا تحت المعرّف 212 ويبتدئ سلسلة اسمه بتوفيق ويحيى وعثمان، ثمّ يذكر التعليم وإدارة المعارف. وتسمح إحالة المعرّف بالمقابلة مع مدخل توفيق في ترتيب الأسماء.",
+          "grade": "single",
+          "refs": [
+            "sawaf-index-id-tawfiq-212",
+            "sawaf-index-name-tawfiq"
+          ]
+        },
+        {
+          "id": "deir-role",
+          "title": "مديرًا أو مدرّسًا في دير الزور",
+          "text": "يذكر ترتيب المعرّف سنة 1935 بصفته مديرًا لمدرسة دير الزور، ويذكر ترتيب الاسم السنة نفسها بصفة مدرس. يترك التحقيق الصفة المثبتة في قرار المعارف قيد البحث ويحفظ موضع العمل والسنة الواردَين في العرضين.",
+          "grade": "conflicting",
+          "refs": [
+            "sawaf-index-id-tawfiq-212",
+            "sawaf-index-name-tawfiq"
+          ]
+        },
+        {
+          "id": "dates",
+          "title": "سنة الميلاد في ضبطين",
+          "text": "يتّفق العرضان على سنة الميلاد الميلاديّة 1904، لكنّهما يختلفان في رقم مقابلها الهجريّ. يفيد سجلّ تخرّجه أو تعيينه في المعارف في ضبط السنة والصيغة الرسميّة للاسم معًا دون استبدال بيانات القيد الأصليّ بتحويل تقريبيّ.",
+          "grade": "conflicting",
+          "refs": [
+            "sawaf-index-id-tawfiq-212",
+            "sawaf-index-name-tawfiq"
+          ]
+        }
+      ],
+      "also": [],
+      "axis": "people",
+      "period": "modern",
+      "topic": "الأسماء في الأدلة الأسريّة",
+      "focus": "توفيق الصوّاف: قيد الاسم والتعيين",
+      "batch": 12,
+      "edition": 28,
+      "places": [
+        "deir",
+        "damascus-city"
+      ],
+      "question": "deir-tawfiq-sawaf-deir-education-appointment-1935"
     }
   ],
   "releases": [
@@ -42176,6 +44242,11 @@
       "edition": 27,
       "count": 25,
       "notes": "خمس وعشرون دراسة تُتمّ دفعة «الحارات وبدايات الاتّساع». عُوينت ورقة دير الزور المطبوعة عام ١٩١٥ وقوبلت بصورة لضفّة الرشديّة، واستُكمل فهرس أسواق الجبيلة وتسميات الحارات والدوّارات. تُقرأ كذلك مراحل تعديل المخطّط ومشروعات الشوارع في تواريخها المنشورة."
+    },
+    {
+      "edition": 28,
+      "count": 25,
+      "notes": "خمس وعشرون دراسة تفتتح دفعة «الكنى والمصاهرات»، وتقرأ صلات القرابة في التراجم والوثائق وسجلّات المهن. يفهرس الإصدار رخصة زواج مؤرّخة في حلب وقيد استقبال يسمّي طفلةً انفصلت عن أمّها في دير الزور، ويتتبّع أسماء معلّمات وطبيبات وصيغ أسماء المؤلّفين. يحمل دليل الأسر الشاهد وتقدير دلالته وسؤال المتابعة حيث يلزم."
     }
   ]
 }

@@ -735,6 +735,27 @@
         "gap": "لخبر السكن في الحيّ مصدر واحد في هذه المقابلة. وتفيد سجلات الحيّ والمدرسة في تعيين زمنه.",
         "question": "deir-arfi-father-name-document"
       }
+    },
+    {
+      "id": "haydar-edition",
+      "section": "people",
+      "text": "تذكر ترجمة حيدر أنه ابن محمّد سعيد العرفي، وتعدّ كتاب قبسات من آثاره بين الأعمال التي اعتنى بها.",
+      "refs": [
+        "khafaji-haydar-arfi-parent-and-editing"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "khafaji-haydar-arfi-parent-and-editing",
+            "type": "text",
+            "locator": "التعريف بالأب والمطبوعات"
+          }
+        ],
+        "question": "deir-haydar-arfi-edition-title-pages",
+        "gap": "تُطلب صفحات العنوان لتحديد دور حيدر في كلّ طبعة."
+      },
+      "profile": "haydar-muhammad-said-arfi"
     }
   ],
   "family-al-furati-pen-name": [
@@ -1371,6 +1392,28 @@
         "gap": "ذكر تشابه أجزاء الاسمين قرينة بحث، وصلة الشخصين تحتاج إلى شاهد يسمّيهما.",
         "question": "rashdiyah-fayyad-house-divan-record"
       }
+    },
+    {
+      "id": "abu-salih-kin-record",
+      "section": "people",
+      "text": "تورد ترجمة أبي صالح اسمَي صالح وعبد الرزّاق بين أولاد فرحان؛ تُقرأ مع مواضع ديوان عبد الرزّاق ودور الفيّاض في الرشديّة.",
+      "refs": [
+        "syrmh-deir-farhan-abuhaf-kunya-family"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "syrmh-deir-farhan-abuhaf-kunya-family",
+            "type": "text",
+            "locator": "قائمة أبناء فرحان"
+          }
+        ],
+        "question": "deir-farhan-abuhaf-first-family-act",
+        "gap": "يُطلب قيد ملكيّة يسمّي المالك ويؤرّخ انتقال العقار."
+      },
+      "profile": "farhan-abuhaf-abu-salih",
+      "relatedFamily": "family-abuhaf-farhan"
     }
   ],
   "family-dadouni-name-deir": [
@@ -2079,6 +2122,1012 @@
         "question": "deir-arto-pharmacy-wartime-register"
       },
       "profile": "arto-deir-pharmacist-in-belkind"
+    }
+  ],
+  "family-abuhaf-farhan": [
+    {
+      "id": "kunya",
+      "section": "history",
+      "text": "تضع ترجمة فرحان الفيّاض الكنج المحمّد الأبوهف كنية أبي صالح إلى جوار صيغة اسمه المطوّلة.",
+      "refs": [
+        "syrmh-deir-farhan-abuhaf-kunya-family"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "syrmh-deir-farhan-abuhaf-kunya-family",
+            "type": "text",
+            "locator": "صدر الترجمة"
+          }
+        ],
+        "question": "deir-farhan-abuhaf-first-family-act",
+        "gap": "يُطلب أقدم قيد يجمع الاسم والكنية."
+      },
+      "profile": "farhan-abuhaf-abu-salih"
+    },
+    {
+      "id": "sons",
+      "section": "branches",
+      "text": "تعدّ الترجمة صالحًا وعبد الرزّاق بين أبناء فرحان. يُقرأ ذكرُ ديوان عبد الرزّاق في بطاقة دور الفيّاض.",
+      "refs": [
+        "syrmh-deir-farhan-abuhaf-kunya-family"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "syrmh-deir-farhan-abuhaf-kunya-family",
+            "type": "text",
+            "locator": "قائمة الأولاد"
+          }
+        ],
+        "question": "deir-farhan-abuhaf-first-family-act",
+        "gap": "يُطلب قيد مستقلّ يثبت صيغة النسب وحدود القيد المكاني."
+      },
+      "profile": "farhan-abuhaf-abu-salih",
+      "relatedFamily": "family-fayyad-rashdiyah-house-names"
+    }
+  ],
+  "family-aghi-siham-rashad": [
+    {
+      "id": "father",
+      "section": "history",
+      "text": "تسمّي الترجمة الطبيبة سهام آغي ابنةَ رشاد آغي، وتعرض تعليمها الجامعي في دمشق.",
+      "refs": [
+        "khafaji-deir-siham-rashad-aghi-profile"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "khafaji-deir-siham-rashad-aghi-profile",
+            "type": "text",
+            "locator": "فقرتا التعريف بالأسرة والدراسة"
+          }
+        ],
+        "question": "deir-siham-aghi-medical-and-parent-records",
+        "gap": "يُطلب دليل تخرّج يثبت الاسم المهني وتاريخ الشهادة."
+      },
+      "profile": "siham-rashad-aghi"
+    },
+    {
+      "id": "specialty",
+      "section": "people",
+      "text": "تذكر الترجمة اختصاص سهام في الأمراض النسائيّة. تدلّ صيغة اسمها المنشورة على صلة اسم الأب الواردة في الرواية.",
+      "refs": [
+        "khafaji-deir-siham-rashad-aghi-profile"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "khafaji-deir-siham-rashad-aghi-profile",
+            "type": "text",
+            "locator": "فقرة الاختصاص"
+          }
+        ],
+        "question": "deir-siham-aghi-medical-and-parent-records",
+        "gap": "يُطلب قيد مهني منشور لبيان صيغة الاسم والاختصاص."
+      },
+      "profile": "siham-rashad-aghi"
+    }
+  ],
+  "family-alizzi-rabia-ahraar": [
+    {
+      "id": "marriage",
+      "section": "history",
+      "text": "تسمّي مقدّمة طبّ القلوب رابعة بنت الشيخ أحمد العزّي زوجةَ علاء الدين النقشبندي، وتذكر انتقالها معه من الدير إلى بيارة.",
+      "refs": [
+        "usul-tibb-alqulub-rabia-alizzi-kin-statement"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "usul-tibb-alqulub-rabia-alizzi-kin-statement",
+            "type": "text",
+            "locator": "الصفحة ٢٠، الترجمة والسفر والزواج"
+          }
+        ],
+        "question": "deir-rabia-alizzi-marriage-date",
+        "gap": "يُطلب قيد الزواج لتأريخ العقد."
+      },
+      "profile": "rabia-ahmad-alizzi",
+      "relatedFamily": "family-naqshbandi-tibb-book"
+    },
+    {
+      "id": "maternal-uncle",
+      "section": "branches",
+      "text": "تصف المقدّمة عبد الله أحرار العزّي بأنه خال أولاد علاء الدين. وتسمّي الأولاد أمين وثابت ومظهر وأديبة، وأمّهم رابعة بنت أحمد العزّي.",
+      "refs": [
+        "usul-tibb-alqulub-ahraar-family-note"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "usul-tibb-alqulub-ahraar-family-note",
+            "type": "text",
+            "locator": "الصفحة ٣٠، ذكر الخؤولة"
+          }
+        ],
+        "question": "deir-ahraar-name-and-tibb-editions",
+        "gap": "يُطلب قيد مستقلّ لصلة عبد الله بأحمد العزّي."
+      },
+      "profile": "abdullah-ahraar-alizzi"
+    }
+  ],
+  "family-naqshbandi-tibb-book": [
+    {
+      "id": "offspring",
+      "section": "history",
+      "text": "تورد المقدّمة أسماء أمين وثابت ومظهر وأديبة، وتسمّي رابعة العزّي أمّهم في رواية الأسرة.",
+      "refs": [
+        "usul-tibb-alqulub-rabia-alizzi-kin-statement"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "usul-tibb-alqulub-rabia-alizzi-kin-statement",
+            "type": "text",
+            "locator": "الصفحة ٢٠، ترجمة علاء الدين"
+          }
+        ],
+        "question": "deir-rabia-alizzi-marriage-date",
+        "gap": "يُطلب قيد مستقلّ يوثّق أسماء الأبناء وصيغتها."
+      },
+      "profile": "rabia-ahmad-alizzi",
+      "relatedFamily": "family-alizzi-rabia-ahraar"
+    },
+    {
+      "id": "edition",
+      "section": "people",
+      "text": "يعين فهرس طبعة بغداد اسم أمين في بيان العناية بالنشر، وتعيّن المقدّمة صلته بعلاء الدين وأبناء الأسرة.",
+      "refs": [
+        "cinii-risalat-tibb-alqulub-publication-entry",
+        "usul-tibb-alqulub-ahraar-family-note"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "cinii-risalat-tibb-alqulub-publication-entry",
+            "type": "catalogue",
+            "locator": "بيان مسؤوليّة النسخة الصادرة في بغداد"
+          },
+          {
+            "source": "usul-tibb-alqulub-ahraar-family-note",
+            "type": "contextual",
+            "locator": "الصفحة ٣٠، الإشارة العائليّة"
+          }
+        ],
+        "question": "deir-ahraar-name-and-tibb-editions",
+        "gap": "تُطلب صفحة عنوان الطبعة ومقابلتها بمقدّمة النسخة الرقميّة."
+      },
+      "profile": "abdullah-ahraar-alizzi"
+    }
+  ],
+  "family-aliwi-arif-umm-arif": [
+    {
+      "id": "mother",
+      "section": "history",
+      "text": "تُذكر والدة عارف العليوي بكنية أمّ عارف في ترجمته. تذكر الترجمة أباه أحمد أيضًا.",
+      "refs": [
+        "khafaji-arif-aliwi-abu-ahmad-biography"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "khafaji-arif-aliwi-abu-ahmad-biography",
+            "type": "text",
+            "locator": "فقرة الوالدين"
+          }
+        ],
+        "question": "deir-arif-aliwi-umm-arif-name-record",
+        "gap": "يُطلب شاهد يورد اسم الأمّ الكامل."
+      },
+      "profile": "arif-aliwi-abu-ahmad"
+    },
+    {
+      "id": "abu-ahmad",
+      "section": "people",
+      "text": "تقرن الترجمة عارف العليوي بكنية أبي أحمد وتسرد عمله في أسواق الدير.",
+      "refs": [
+        "khafaji-arif-aliwi-abu-ahmad-biography"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "khafaji-arif-aliwi-abu-ahmad-biography",
+            "type": "text",
+            "locator": "صدر الترجمة والعمل في السوق"
+          }
+        ],
+        "question": "deir-arif-aliwi-umm-arif-name-record",
+        "gap": "يُطلب قيد منشور يجمع الاسم والكنية مع تعيين العمل."
+      },
+      "profile": "arif-aliwi-abu-ahmad"
+    }
+  ],
+  "family-almufti-abd-aljabbar": [
+    {
+      "id": "father",
+      "section": "history",
+      "text": "تسمّي الترجمة محمّد سعيد المفتي والدًا لعبد الجبّار ومعلّمًا له.",
+      "refs": [
+        "khafaji-al-mufti-abd-aljabbar-and-father"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "khafaji-al-mufti-abd-aljabbar-and-father",
+            "type": "text",
+            "locator": "فقرة التعلّم على الوالد"
+          }
+        ],
+        "question": "deir-abd-aljabbar-father-ijaza-original",
+        "gap": "يُطلب شاهد مستقلّ لتعيين صفة الأب والمعلّم."
+      },
+      "profile": "abd-aljabbar-almufti"
+    },
+    {
+      "id": "license",
+      "section": "people",
+      "text": "تؤرّخ ترجمة عبد الجبّار إجازةً أخذها من والده سنة ١٩٦١.",
+      "refs": [
+        "khafaji-al-mufti-abd-aljabbar-and-father"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "khafaji-al-mufti-abd-aljabbar-and-father",
+            "type": "text",
+            "locator": "فقرة الإجازة"
+          }
+        ],
+        "question": "deir-abd-aljabbar-father-ijaza-original",
+        "gap": "تُطلب صورة الإجازة أو فهرس يصفها."
+      },
+      "profile": "abd-aljabbar-almufti"
+    }
+  ],
+  "family-ramadan-rizqiya-hasan": [
+    {
+      "id": "marriage",
+      "section": "history",
+      "text": "يسمّي النصّ رزقيّة خالد حسن أفندي زوجة حسن محمّد الرمضان، ويعرض انتقال عملها من الدير إلى الرقّة.",
+      "refs": [
+        "syrmh-hasan-ramadan-rizqiya-marriage"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "syrmh-hasan-ramadan-rizqiya-marriage",
+            "type": "text",
+            "locator": "فقرة الزوجة وعملها"
+          }
+        ],
+        "question": "deir-rizqiya-raqqa-school-and-marriage-act",
+        "gap": "يُطلب قيد زواج مؤرّخ أو مصدر مستقلّ يسمّي الزوجين."
+      },
+      "profile": "rizqiya-khaled-hasan-effendi"
+    },
+    {
+      "id": "school",
+      "section": "places",
+      "text": "ترد إدارة مدرسة في الرقّة ضمن خبر رزقيّة في ترجمة حسن الرمضان.",
+      "refs": [
+        "syrmh-hasan-ramadan-rizqiya-marriage"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "syrmh-hasan-ramadan-rizqiya-marriage",
+            "type": "text",
+            "locator": "فقرة التعليم في الرقّة"
+          }
+        ],
+        "question": "deir-rizqiya-raqqa-school-and-marriage-act",
+        "gap": "يُطلب قرار إدارتها أو دليل مدارس يعيّن المؤسّسة والسنة."
+      },
+      "profile": "rizqiya-khaled-hasan-effendi"
+    }
+  ],
+  "family-rida-musleh-author-name": [
+    {
+      "id": "publication-name",
+      "section": "history",
+      "text": "تعرض الترجمة الاسم مصلح عبد الرزّاق السالم الرضا. وتفهرس مكتبة المسيلة وGoogle Books الكتاب بصيغة مصلح سالم.",
+      "refs": [
+        "khafaji-musleh-salem-rida-author-name",
+        "msila-library-musleh-salem-catalogue",
+        "gbooks-musleh-salem-makes-destinies-1983"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "khafaji-musleh-salem-rida-author-name",
+            "type": "text",
+            "locator": "صدر الترجمة"
+          },
+          {
+            "source": "msila-library-musleh-salem-catalogue",
+            "type": "contextual",
+            "locator": "القيد 800/1340"
+          },
+          {
+            "source": "gbooks-musleh-salem-makes-destinies-1983",
+            "type": "contextual",
+            "locator": "بيانات المؤلّف والنشر"
+          }
+        ],
+        "question": "deir-musleh-salem-original-title-page",
+        "gap": "تُطلب صفحة عنوان تحمل اسم المؤلّف وصيغة النشر كاملة."
+      },
+      "profile": "musleh-salem-rida"
+    }
+  ],
+  "family-aghadjanian-anna-and-garabed": [
+    {
+      "id": "marriage",
+      "section": "history",
+      "text": "توثّق رواية المجموعة زواج آنا أشيكيان المعروفة بدودو من كارابيد أغاجانيان.",
+      "refs": [
+        "houshamadyan-ashekian-aghadjanian-anna-doudou"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "houshamadyan-ashekian-aghadjanian-anna-doudou",
+            "type": "text",
+            "locator": "فقرة آنا وكارابيد"
+          }
+        ],
+        "question": "deir-aghadjanian-ashekian-marriage-original",
+        "gap": "يُطلب سجلّ للزواج يثبت الأسماء وتاريخ العقد."
+      },
+      "profile": "anna-doudou-ashekian"
+    },
+    {
+      "id": "son",
+      "section": "branches",
+      "text": "تسمّي رواية المجموعة بيدروس ابنًا لآنا وكارابيد وتصل خبره بدير الزور نحو ١٩١٥.",
+      "refs": [
+        "houshamadyan-ashekian-aghadjanian-anna-doudou"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "houshamadyan-ashekian-aghadjanian-anna-doudou",
+            "type": "text",
+            "locator": "خبر بيدروس في سرد العائلة"
+          }
+        ],
+        "question": "deir-aghadjanian-ashekian-marriage-original",
+        "gap": "يُطلب شاهد مستقلّ يضبط تاريخ الخبر وموضعه."
+      },
+      "profile": "anna-doudou-ashekian"
+    }
+  ],
+  "family-aslanian-johar-mamigonian": [
+    {
+      "id": "two-names",
+      "section": "history",
+      "text": "تحفظ مجموعة الأسرة صيغة جوهر أصلانيان واسم هيلين للمرأة نفسها في مواضع معيّنة، وتسمّي والدتها كوهار مرجانيان.",
+      "refs": [
+        "houshamadyan-johar-aslanian-names-deir"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "houshamadyan-johar-aslanian-names-deir",
+            "type": "text",
+            "locator": "التعريف بالأسماء وشرح الصور"
+          }
+        ],
+        "question": "deir-johar-aslanian-helen-vital-books",
+        "gap": "يُطلب سجلّ مدنيّ يبيّن صيغ الاسم."
+      },
+      "profile": "johar-aslanian-mamigonian"
+    },
+    {
+      "id": "yervant",
+      "section": "branches",
+      "text": "تربط الرواية جوهر بإقامة في دير الزور، وتؤرّخ ولادة ابنها يرفانت في حلب سنة ١٩١٩.",
+      "refs": [
+        "houshamadyan-johar-aslanian-names-deir"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "houshamadyan-johar-aslanian-names-deir",
+            "type": "text",
+            "locator": "سرد التنقّل والولادة"
+          }
+        ],
+        "question": "deir-johar-aslanian-helen-vital-books",
+        "gap": "يُطلب قيد ولادة حلب للتحقّق من التاريخ وصيغة الاسم."
+      },
+      "profile": "johar-aslanian-mamigonian"
+    }
+  ],
+  "family-kitabjian-artin-and-krikor": [
+    {
+      "id": "father-and-craft",
+      "section": "history",
+      "text": "يذكر آرتين في الشهادة كريكور بوصفه أباه، ويضع عملهما في صياغة الذهب بدير الزور.",
+      "refs": [
+        "houshamadyan-kitabjian-ucla-interview-deir-pages"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "houshamadyan-kitabjian-ucla-interview-deir-pages",
+            "type": "oral",
+            "locator": "مقاطع العمل مع الأب في التفريغ"
+          }
+        ],
+        "question": "deir-kitabjian-goldsmith-dates-deir",
+        "gap": "يُطلب قيد مهنة مؤرّخ يعيّن مدّة العمل."
+      },
+      "profile": "artin-harutune-kitabjian"
+    },
+    {
+      "id": "city-years",
+      "section": "places",
+      "text": "تختلف طريقة ترتيب إقامة أرتين في الدير بين الشهادة الشفويّة والسرد المرافق لمجموعة الأسرة.",
+      "refs": [
+        "houshamadyan-kitabjian-ucla-interview-deir-pages",
+        "houshamadyan-kitabjian-family-1909-and-1925"
+      ],
+      "assessment": {
+        "grade": "conflicting",
+        "witnesses": [
+          {
+            "source": "houshamadyan-kitabjian-ucla-interview-deir-pages",
+            "type": "oral",
+            "locator": "تفريغ المقابلة، مقاطع الإقامة"
+          },
+          {
+            "source": "houshamadyan-kitabjian-family-1909-and-1925",
+            "type": "text",
+            "locator": "التسلسل الزمني في وصف المجموعة"
+          }
+        ],
+        "question": "deir-kitabjian-goldsmith-dates-deir",
+        "gap": "يُطلب سجلّ إقامة أو عمل مؤرّخ."
+      },
+      "profile": "artin-harutune-kitabjian"
+    }
+  ],
+  "family-matosian-beatrice-licence": [
+    {
+      "id": "license",
+      "section": "history",
+      "text": "تسمّي رخصة ١٦ أيلول ١٩٢٥ بياتريس ماتوسيان وأرتين كتابجيان في وثيقة صادرة عن مطرانيّة الأرمن بحلب.",
+      "refs": [
+        "houshamadyan-kitabdjian-matosian-marriage-licence"
+      ],
+      "assessment": {
+        "grade": "original",
+        "witnesses": [
+          {
+            "source": "houshamadyan-kitabdjian-matosian-marriage-licence",
+            "type": "original",
+            "locator": "صورة رخصة الزواج وشرحها"
+          }
+        ]
+      },
+      "profile": "beatrice-matosian-kitabjian",
+      "relatedFamily": "family-kitabjian-artin-and-krikor"
+    },
+    {
+      "id": "rite",
+      "section": "places",
+      "text": "يثبت التاريخ يوم إصدار الرخصة في حلب. يظلّ يوم إتمام الزواج سؤالًا لسجلّ الطقوس.",
+      "refs": [
+        "houshamadyan-kitabdjian-matosian-marriage-licence"
+      ],
+      "assessment": {
+        "grade": "unresolved",
+        "witnesses": [
+          {
+            "source": "houshamadyan-kitabdjian-matosian-marriage-licence",
+            "type": "original",
+            "locator": "موضع التاريخ في الرخصة"
+          }
+        ],
+        "question": "deir-kitabjian-marriage-licence-and-entry",
+        "gap": "يُطلب قيد المراسم في دفتر الزواج."
+      },
+      "profile": "beatrice-matosian-kitabjian"
+    }
+  ],
+  "family-loucia-meguerditchian-intake": [
+    {
+      "id": "intake",
+      "section": "history",
+      "text": "يسجّل قيد حلب المؤرّخ ٢١ كانون الثاني ١٩٣١ لوسيا بنت كيفورك ويذكر انفصالها عن أمّها في دير الزور.",
+      "refs": [
+        "agmi-loucia-meguerditchian-aleppo-intake-1931",
+        "agmc-loucia-intake-research-2026"
+      ],
+      "assessment": {
+        "grade": "original",
+        "witnesses": [
+          {
+            "source": "agmi-loucia-meguerditchian-aleppo-intake-1931",
+            "type": "original",
+            "locator": "الصورة الثانية، القيد المؤرّخ ٢١ كانون الثاني"
+          },
+          {
+            "source": "agmc-loucia-intake-research-2026",
+            "type": "transcript",
+            "locator": "عرض القيد AS-09"
+          }
+        ]
+      },
+      "profile": "loucia-kevork-meguerditchian"
+    },
+    {
+      "id": "mother-name",
+      "section": "people",
+      "text": "تدلّ صيغة القيد على علاقة الأمومة، ويبقى اسم الأمّ غير معيّن في الموضع المقروء.",
+      "refs": [
+        "agmi-loucia-meguerditchian-aleppo-intake-1931"
+      ],
+      "assessment": {
+        "grade": "unresolved",
+        "witnesses": [
+          {
+            "source": "agmi-loucia-meguerditchian-aleppo-intake-1931",
+            "type": "original",
+            "locator": "متن التدوين وذكر الأمّ"
+          }
+        ],
+        "question": "deir-loucia-intake-maternal-name-file",
+        "gap": "يُطلب قيد إحالة يحيل إلى اسم الأمّ."
+      },
+      "profile": "loucia-kevork-meguerditchian"
+    }
+  ],
+  "family-meguerditchian-najib-cousins": [
+    {
+      "id": "cousins",
+      "section": "history",
+      "text": "يصف سرد النبعين نجيبًا وسديبان مكرديجيان بأنهما ابنا عمّ، ويذكر عملهما في طبّ الأسنان بدير الزور.",
+      "refs": [
+        "aztag-lousin-yebraksee-deir-reunion-narrative"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "aztag-lousin-yebraksee-deir-reunion-narrative",
+            "type": "text",
+            "locator": "فقرة طبيبَي الأسنان"
+          }
+        ],
+        "question": "deir-meguerditchian-kasab-cousins-clinics-records",
+        "gap": "يُطلب قيد لكلّ طبيب يضبط الاسم والمهنة."
+      }
+    },
+    {
+      "id": "marriage",
+      "section": "branches",
+      "text": "يذكر السرد زواج نجيب من أوفسانا بنت سيم توتيكيان، في سياق انتقال خبر من دير الزور إلى النبعين.",
+      "refs": [
+        "aztag-lousin-yebraksee-deir-reunion-narrative"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "aztag-lousin-yebraksee-deir-reunion-narrative",
+            "type": "text",
+            "locator": "فقرة المصاهرة واللقاء"
+          }
+        ],
+        "question": "deir-meguerditchian-kasab-cousins-clinics-records",
+        "gap": "يُطلب سجلّ زواج يعين صيغة الاسمين."
+      }
+    }
+  ],
+  "family-basmajian-lousin-and-daughter": [
+    {
+      "id": "mother-daughter",
+      "section": "history",
+      "text": "تذكر الرواية المترجمة لوسين باصماجيان باسم مريم أيضًا وتعيّن يِبراكسِي، الواردة باسم كيغانوش، ابنتها.",
+      "refs": [
+        "aztag-lousin-yebraksee-deir-reunion-narrative"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "aztag-lousin-yebraksee-deir-reunion-narrative",
+            "type": "text",
+            "locator": "فقرتا التعارف واللقاء"
+          }
+        ],
+        "question": "deir-lousin-yebraksee-two-names-primary",
+        "gap": "يُطلب قيد سابق للرواية يضبط صيغ الأسماء."
+      },
+      "profile": "lousin-basmajian-mariam"
+    },
+    {
+      "id": "nabaain",
+      "section": "places",
+      "text": "تضع الرواية مشهد لقاء لوسين وابنتها في النبعين بكسب، بعد وصول خبر مرتبط بدير الزور.",
+      "refs": [
+        "aztag-lousin-yebraksee-deir-reunion-narrative"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "aztag-lousin-yebraksee-deir-reunion-narrative",
+            "type": "text",
+            "locator": "فقرة اللقاء في النبعين"
+          }
+        ],
+        "question": "deir-lousin-yebraksee-two-names-primary",
+        "gap": "تُطلب مراسلة أسرية مؤرّخة لتعيين توقيت الانتقال واللقاء."
+      },
+      "profile": "lousin-basmajian-mariam"
+    }
+  ],
+  "family-azzawi-thabet-zuhair": [
+    {
+      "id": "two-relations",
+      "section": "history",
+      "text": "تنقل قراءتان للمذكّرات كنية أبي زهير، وترد إحالة إلى ابن وإحالة أخرى إلى ابن أخ باسم زهير.",
+      "refs": [
+        "hanna-deir-thabet-azzawi-memoirs-2018",
+        "alnnour-1133-azzawi-handwritten-memoirs"
+      ],
+      "assessment": {
+        "grade": "unresolved",
+        "witnesses": [
+          {
+            "source": "hanna-deir-thabet-azzawi-memoirs-2018",
+            "type": "excerpt",
+            "locator": "عرض صاحب المذكّرات والإحالة إلى ابن الأخ"
+          },
+          {
+            "source": "alnnour-1133-azzawi-handwritten-memoirs",
+            "type": "excerpt",
+            "locator": "تقديم المذكّرات والإحالة إلى الابن"
+          }
+        ],
+        "question": "deir-azzawi-zuhair-son-and-nephew-distinction",
+        "gap": "يُطلب سند يعيّن الاسمين الكاملين وصفتي القرابة."
+      },
+      "profile": "thabet-rashid-azzawi"
+    },
+    {
+      "id": "catalogue-name",
+      "section": "people",
+      "text": "يورد معجم المؤلّفين اسم ثابت رشيد عزّاوي. يحفظ الدليل صيغة الاسم لأغراض الوصول إلى المذكّرات.",
+      "refs": [
+        "mohammadkhair-modern-authors-azzawi-modleji"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "mohammadkhair-modern-authors-azzawi-modleji",
+            "type": "catalogue",
+            "locator": "مدخل ثابت رشيد عزّاوي"
+          }
+        ],
+        "question": "deir-azzawi-zuhair-son-and-nephew-distinction",
+        "gap": "تُطلب صفحة عنوان مؤرّخة تعيّن الاسم كما اختاره المؤلّف."
+      },
+      "profile": "thabet-rashid-azzawi"
+    }
+  ],
+  "family-azawi-aida-thesis-name": [
+    {
+      "id": "printed-index",
+      "section": "history",
+      "text": "يسجّل فهرس الرسائل اسم Azawi, Aida ويلحق به سنة ١٩٧١ ورمز حفظ الأطروحة H 73b/3391.",
+      "refs": [
+        "greifswald-catalogue-aida-azawi-thesis-1971"
+      ],
+      "assessment": {
+        "grade": "original",
+        "witnesses": [
+          {
+            "source": "greifswald-catalogue-aida-azawi-thesis-1971",
+            "type": "original",
+            "locator": "صورة الصفحة المفهرسة، المدخل الثالث"
+          }
+        ]
+      },
+      "profile": "aida-azawi-medical-author"
+    },
+    {
+      "id": "name-limit",
+      "section": "people",
+      "text": "تُحفظ صيغة Azawi في سجلّ النشر. وتعود إحالة عزّاوي في الدليل إلى المقارنة بين صيغتين للاسم.",
+      "refs": [
+        "greifswald-catalogue-aida-azawi-thesis-1971"
+      ],
+      "assessment": {
+        "grade": "unresolved",
+        "witnesses": [
+          {
+            "source": "greifswald-catalogue-aida-azawi-thesis-1971",
+            "type": "catalogue",
+            "locator": "حقل اسم المؤلّفة"
+          }
+        ],
+        "question": "deir-aida-azawi-greifswald-title-page",
+        "gap": "تُطلب صفحة عنوان لإثبات صيغة الاسم المطوّلة."
+      },
+      "profile": "aida-azawi-medical-author",
+      "relatedFamily": "family-azzawi-thabet-zuhair"
+    }
+  ],
+  "family-modleji-thabet-name-record": [
+    {
+      "id": "variants",
+      "section": "history",
+      "text": "يروي تعريف محلي اسم ثابت زكي المدلجي المشهور بثابت مدلج. يورد معجم المؤلّفين صيغة ثابت المدلجي في مادّته.",
+      "refs": [
+        "mounshid-deir-thabet-modlej-two-names",
+        "mohammadkhair-modern-authors-azzawi-modleji"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "mounshid-deir-thabet-modlej-two-names",
+            "type": "text",
+            "locator": "صدر ترجمة المنشد"
+          },
+          {
+            "source": "mohammadkhair-modern-authors-azzawi-modleji",
+            "type": "contextual",
+            "locator": "مدخل ثابت المدلجي"
+          }
+        ],
+        "question": "deir-modleji-legal-register-and-author-form",
+        "gap": "يُطلب قيد جامع للصيغتين وللاسم الكامل."
+      },
+      "profile": "thabet-zaki-modleji"
+    }
+  ],
+  "family-modlej-layla-teacher-line": [
+    {
+      "id": "father",
+      "section": "history",
+      "text": "تسمّي رواية تعليم الديريّات ليلى نجم الدين عبد الله الدرويش المدلج، وتذكر أنّ والدها نجم الدين كان معلّمًا.",
+      "refs": [
+        "ninar-deir-womens-education"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "ninar-deir-womens-education",
+            "type": "text",
+            "locator": "فقرة ليلى مدلج"
+          }
+        ],
+        "question": "deir-layla-modlej-baghdad-degree-headship-record",
+        "gap": "يُطلب سجلّ مدرسي يورد اسم الأب والمهنة."
+      },
+      "profile": "layla-najm-al-din-modlej"
+    },
+    {
+      "id": "return",
+      "section": "places",
+      "text": "تؤرّخ الرواية تخرّج ليلى في بغداد سنة ١٩٥٢ وتربط خبر إدارتها في دير الزور بسنة ١٩٦١.",
+      "refs": [
+        "ninar-deir-womens-education"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "ninar-deir-womens-education",
+            "type": "text",
+            "locator": "فقرة الدراسة والإدارة"
+          }
+        ],
+        "question": "deir-layla-modlej-baghdad-degree-headship-record",
+        "gap": "يُطلب دليل التخرّج وقرار التكليف."
+      },
+      "profile": "layla-najm-al-din-modlej"
+    }
+  ],
+  "family-bakr-saleha-fatima-teaching": [
+    {
+      "id": "saleha-husband",
+      "section": "history",
+      "text": "تسمّي رواية التعليم صالحة بنت الحاج محيي الدين زوجةً لسليم عبد الله بكر، وتذكر مجيئها مع والدها من الموصل.",
+      "refs": [
+        "ninar-deir-womens-education"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "ninar-deir-womens-education",
+            "type": "text",
+            "locator": "الفقرات الافتتاحيّة عن صالحة"
+          }
+        ],
+        "question": "deir-saleha-bakr-teaching-and-family-acts",
+        "gap": "يُطلب سجلّ الزواج وقيد تعيين الوالد."
+      },
+      "profile": "saleha-hajj-mahyiddin"
+    },
+    {
+      "id": "fatima-child",
+      "section": "branches",
+      "text": "تسمّي الرواية فاطمة ابنةً لصالحة وسليم، وتصل ترجمتها بخالد رشيد بكر وابنهما سليمان.",
+      "refs": [
+        "ninar-deir-womens-education"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "ninar-deir-womens-education",
+            "type": "text",
+            "locator": "فقرة فاطمة وصلات الأسرة"
+          }
+        ],
+        "question": "deir-fatima-bakr-and-khaled-rashid-family-record",
+        "gap": "تُطلب قيود تسمّي الجيلين الثالث والثاني."
+      },
+      "profile": "fatima-salim-abdullah-bakr"
+    }
+  ],
+  "family-khirmah-sulaiman-alhamad-name": [
+    {
+      "id": "qasouda",
+      "section": "history",
+      "text": "يورد التعريف المحلّي اسم خرمة سليمان الحمد المعروف بلقب القاصودة في ذاكرة الدير.",
+      "refs": [
+        "eoh-deir-khirmah-sulaiman-alhamad"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "eoh-deir-khirmah-sulaiman-alhamad",
+            "type": "text",
+            "locator": "العنوان وفقرة الاسم"
+          }
+        ],
+        "question": "deir-khirmah-ritha-first-attestation",
+        "gap": "يُطلب شاهد مؤرّخ يقرن اللقب والاسم."
+      },
+      "profile": "khirmah-sulaiman-alhamad"
+    },
+    {
+      "id": "chronology",
+      "section": "people",
+      "text": "يختلف التأطير الزمني بين مادّة تضع الميلاد في نحو ١٨٠٠ ورواية تؤرّخ مرثيّة منسوبة إليها سنة ١٩٢٥.",
+      "refs": [
+        "eoh-deir-khirmah-sulaiman-alhamad",
+        "qisetna-yasser-chouhan-deir-women-memory"
+      ],
+      "assessment": {
+        "grade": "conflicting",
+        "witnesses": [
+          {
+            "source": "eoh-deir-khirmah-sulaiman-alhamad",
+            "type": "text",
+            "locator": "التقدير التقريبي للميلاد"
+          },
+          {
+            "source": "qisetna-yasser-chouhan-deir-women-memory",
+            "type": "text",
+            "locator": "موضع رواية المرثيّة"
+          }
+        ],
+        "question": "deir-khirmah-ritha-first-attestation",
+        "gap": "تُطلب أقدم نسخة مؤرّخة للمرثيّة وشاهد مستقلّ على الاسم."
+      },
+      "profile": "khirmah-sulaiman-alhamad"
+    }
+  ],
+  "family-sabbagh-hadbaa-name-record": [
+    {
+      "id": "hedbeh",
+      "section": "history",
+      "text": "تحفظ رواية تعليم الديريّات اسم حدباء بنت الصبّاغ وتذكر صيغة أخو هدبة في التعيين بالأخت.",
+      "refs": [
+        "ninar-deir-womens-education"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "ninar-deir-womens-education",
+            "type": "text",
+            "locator": "فقرة الأسماء في معرض خبر صالحة"
+          }
+        ],
+        "question": "deir-hadbaa-sabbagh-hedbeh-name-proof",
+        "gap": "يُطلب شاهد مستقلّ يعيّن الشخص المشار إليه بالأخوّة."
+      },
+      "profile": "hadbaa-al-sabbagh"
+    }
+  ],
+  "family-sawaf-tawfiq-yahya": [
+    {
+      "id": "two-entries",
+      "section": "history",
+      "text": "تسمّي صفحتا فهرس الأسرة توفيق يحيى الصوّاف وتذكران عملًا تعليميًّا في دير الزور سنة ١٩٣٥. تختلفان في وصف الوظيفة.",
+      "refs": [
+        "sawaf-index-id-tawfiq-212",
+        "sawaf-index-name-tawfiq"
+      ],
+      "assessment": {
+        "grade": "conflicting",
+        "witnesses": [
+          {
+            "source": "sawaf-index-id-tawfiq-212",
+            "type": "catalogue",
+            "locator": "بطاقة الشخص ذات المعرّف ٢١٢"
+          },
+          {
+            "source": "sawaf-index-name-tawfiq",
+            "type": "catalogue",
+            "locator": "المدخل بعنوان توفيق يحيى الصوّاف"
+          }
+        ],
+        "question": "deir-tawfiq-sawaf-deir-education-appointment-1935",
+        "gap": "يُطلب قرار التعيين لتحديد المسمّى الوظيفي."
+      },
+      "profile": "tawfiq-yahya-al-sawaf"
+    },
+    {
+      "id": "birth-variants",
+      "section": "people",
+      "text": "تتّفق صفحتا الفهرس على سنة الميلاد الميلاديّة ١٩٠٤، وتوردان رقمين مختلفين للسنة الهجريّة في القيد.",
+      "refs": [
+        "sawaf-index-id-tawfiq-212",
+        "sawaf-index-name-tawfiq"
+      ],
+      "assessment": {
+        "grade": "conflicting",
+        "witnesses": [
+          {
+            "source": "sawaf-index-id-tawfiq-212",
+            "type": "catalogue",
+            "locator": "حقل الميلاد"
+          },
+          {
+            "source": "sawaf-index-name-tawfiq",
+            "type": "catalogue",
+            "locator": "حقل الميلاد في المدخل الآخر"
+          }
+        ],
+        "question": "deir-tawfiq-sawaf-deir-education-appointment-1935",
+        "gap": "يُطلب قيد مؤرّخ للميلاد ومقابلته بتواريخ البطاقة."
+      },
+      "profile": "tawfiq-yahya-al-sawaf"
     }
   ]
 }

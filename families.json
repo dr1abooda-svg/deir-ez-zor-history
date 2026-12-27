@@ -407,7 +407,8 @@
     "articles": [
       "deir-arfi-father-name-and-rashdiyah",
       "said-arfi-weaving-schools-and-academy",
-      "arfi-euphrates-club-lecture-1931"
+      "arfi-euphrates-club-lecture-1931",
+      "deir-haydar-arfi-father-and-editions"
     ],
     "see": [],
     "evidence": [
@@ -849,7 +850,8 @@
     ],
     "entryType": "recordedName",
     "articles": [
-      "fayyad-house-rashdiyah-caption-and-ownership"
+      "fayyad-house-rashdiyah-caption-and-ownership",
+      "deir-abu-salih-farhan-abuhaf-kin-names"
     ],
     "see": [],
     "evidence": [
@@ -1425,5 +1427,677 @@
       }
     ],
     "see": []
+  },
+  {
+    "id": "family-abuhaf-farhan",
+    "name": "الأبوهف في ترجمة فرحان",
+    "entryType": "family",
+    "variants": [
+      "فرحان الفياض الكنج المحمد الأبوهف",
+      "أبو صالح الأبوهف",
+      "آل أبو هف"
+    ],
+    "articles": [
+      "deir-abu-salih-farhan-abuhaf-kin-names"
+    ],
+    "see": [
+      "family-fayyad-rashdiyah-house-names"
+    ],
+    "evidence": [
+      {
+        "kind": "record",
+        "source": "syrmh-deir-farhan-abuhaf-kunya-family",
+        "info": "يظهر الاسم المركّب والكنية في ترجمة فرحان.",
+        "place": "deir"
+      },
+      {
+        "kind": "kin",
+        "source": "syrmh-deir-farhan-abuhaf-kunya-family",
+        "info": "يذكر المصدر صالحًا وعبد الرزّاق ضمن أبنائه.",
+        "place": "rashdiyah"
+      }
+    ]
+  },
+  {
+    "id": "family-aghi-siham-rashad",
+    "name": "آغي",
+    "entryType": "family",
+    "variants": [
+      "سهام رشاد آغي",
+      "رشاد آغي",
+      "أسرة آغي في ترجمة الطبيبة"
+    ],
+    "articles": [
+      "deir-siham-rashad-aghi-two-generation-profile"
+    ],
+    "see": [],
+    "evidence": [
+      {
+        "kind": "kin",
+        "source": "khafaji-deir-siham-rashad-aghi-profile",
+        "info": "تنصّ الترجمة على بنوّة سهام لرشاد آغي.",
+        "place": "deir"
+      },
+      {
+        "kind": "record",
+        "source": "khafaji-deir-siham-rashad-aghi-profile",
+        "info": "تسمّي السيرة شهادتي الطبّ والاختصاص في دمشق.",
+        "place": "damascus-city"
+      }
+    ]
+  },
+  {
+    "id": "family-alizzi-rabia-ahraar",
+    "name": "العزّي في قيد رابعة",
+    "entryType": "family",
+    "variants": [
+      "رابعة أحمد العزي",
+      "عبد الله أحرار العزي",
+      "أحمد العزّى"
+    ],
+    "articles": [
+      "deir-rabia-ahmad-alizzi-marriage-and-biyara",
+      "deir-ahraar-naqshbandi-maternal-uncle-book"
+    ],
+    "see": [
+      "family-naqshbandi-tibb-book"
+    ],
+    "evidence": [
+      {
+        "kind": "kin",
+        "source": "usul-tibb-alqulub-rabia-alizzi-kin-statement",
+        "info": "تنصّ مقدّمة الكتاب على زواج رابعة بنت أحمد العزّي من علاء الدين.",
+        "place": "deir"
+      },
+      {
+        "kind": "kin",
+        "source": "usul-tibb-alqulub-ahraar-family-note",
+        "info": "تسمي عبد الله أحرار خالًا للأبناء الأربعة.",
+        "place": "biyara-naqshbandi-town"
+      }
+    ]
+  },
+  {
+    "id": "family-naqshbandi-tibb-book",
+    "name": "النقشبندي في أسرة علاء الدين",
+    "entryType": "family",
+    "variants": [
+      "علاء الدين النقشبندي",
+      "أمين بن علاء الدين"
+    ],
+    "articles": [
+      "deir-ahraar-naqshbandi-maternal-uncle-book",
+      "deir-rabia-ahmad-alizzi-marriage-and-biyara"
+    ],
+    "see": [
+      "family-alizzi-rabia-ahraar"
+    ],
+    "evidence": [
+      {
+        "kind": "record",
+        "source": "cinii-risalat-tibb-alqulub-publication-entry",
+        "info": "ينسب الفهرس الرسالة لعلاء الدين والعناية بالطباعة لأمين.",
+        "place": "biyara-naqshbandi-town"
+      },
+      {
+        "kind": "kin",
+        "source": "usul-tibb-alqulub-rabia-alizzi-kin-statement",
+        "info": "رابعة العزّي زوجة علاء الدين وأمّ أمين وثابت ومظهر وأديبة.",
+        "place": "deir"
+      }
+    ]
+  },
+  {
+    "id": "family-aliwi-arif-umm-arif",
+    "name": "العليوي في قيد عارف",
+    "entryType": "family",
+    "variants": [
+      "عارف أحمد العليوي",
+      "أبو أحمد عليوي",
+      "أم عارف العليوي"
+    ],
+    "articles": [
+      "deir-arif-aliwi-abu-ahmad-and-umm-arif"
+    ],
+    "see": [],
+    "evidence": [
+      {
+        "kind": "record",
+        "source": "khafaji-arif-aliwi-abu-ahmad-biography",
+        "info": "ترد كنية أبي أحمد إلى جانب اسم عارف.",
+        "place": "deir"
+      },
+      {
+        "kind": "kin",
+        "source": "khafaji-arif-aliwi-abu-ahmad-biography",
+        "info": "تسمّي الترجمة أحمد والدًا وأمّ عارف أمًّا، وتذكر تجارة الأب.",
+        "place": "covered-market"
+      }
+    ]
+  },
+  {
+    "id": "family-almufti-abd-aljabbar",
+    "name": "المفتي في ترجمة عبد الجبّار",
+    "entryType": "family",
+    "variants": [
+      "آل المفتي",
+      "عبد الجبار المفتي",
+      "محمد سعيد المفتي"
+    ],
+    "articles": [
+      "deir-abd-aljabbar-almufti-father-ijaza-1961"
+    ],
+    "see": [
+      "family-arfi-deir"
+    ],
+    "evidence": [
+      {
+        "kind": "kin",
+        "source": "khafaji-al-mufti-abd-aljabbar-and-father",
+        "info": "يسمّي المصدر محمّد سعيد المفتي والدًا لعبد الجبّار.",
+        "place": "deir"
+      },
+      {
+        "kind": "record",
+        "source": "khafaji-al-mufti-abd-aljabbar-and-father",
+        "info": "تنسب الترجمة إجازة الابن سنة 1961 إلى والده.",
+        "place": "deir"
+      }
+    ]
+  },
+  {
+    "id": "family-ramadan-rizqiya-hasan",
+    "name": "الرمضان في قيد حسن",
+    "entryType": "family",
+    "variants": [
+      "حسن محمد الرمضان",
+      "محمد رمضان العلي الظاهر",
+      "رزقية خالد حسن أفندي"
+    ],
+    "articles": [
+      "deir-rizqiya-khaled-hasan-effendi-raqqa-marriage"
+    ],
+    "see": [],
+    "evidence": [
+      {
+        "kind": "kin",
+        "source": "syrmh-hasan-ramadan-rizqiya-marriage",
+        "info": "يذكر الخبر محمّد الرمضان والدًا لحسن.",
+        "place": "raqqa"
+      },
+      {
+        "kind": "kin",
+        "source": "syrmh-hasan-ramadan-rizqiya-marriage",
+        "info": "تذكر الترجمة رزقيّة زوجةً لحسن ومنشؤها من دير الزور.",
+        "place": "deir"
+      }
+    ]
+  },
+  {
+    "id": "family-rida-musleh-author-name",
+    "name": "الرضا في قيد مصلح",
+    "entryType": "recordedName",
+    "variants": [
+      "مصلح سالم",
+      "مصلح سالم الرضا",
+      "مصلح عبد الرزاق السالم الرضا"
+    ],
+    "articles": [
+      "deir-musleh-abdulrazzaq-salem-rida-author-forms"
+    ],
+    "see": [],
+    "evidence": [
+      {
+        "kind": "record",
+        "source": "khafaji-musleh-salem-rida-author-name",
+        "info": "يورد المتن الاسم الطويل وينسب الرواية إليه.",
+        "place": "deir"
+      },
+      {
+        "kind": "record",
+        "source": "msila-library-musleh-salem-catalogue",
+        "info": "يفهرس الدليل الرواية باسم مصلح سالم.",
+        "place": "deir"
+      }
+    ]
+  },
+  {
+    "id": "family-aghadjanian-anna-and-garabed",
+    "name": "آغاجانيان وأشيكيان",
+    "entryType": "family",
+    "variants": [
+      "Aghadjanian",
+      "Anna Doudou Ashekian",
+      "آنّا أشيكيان",
+      "غارابيد آغاجانيان"
+    ],
+    "articles": [
+      "deir-anna-doudou-ashekian-aghadjanian-marriage"
+    ],
+    "see": [],
+    "evidence": [
+      {
+        "kind": "kin",
+        "source": "houshamadyan-ashekian-aghadjanian-anna-doudou",
+        "info": "يورد الجرد مصاهرة آنّا أشيكيان وغارابيد آغاجانيان.",
+        "place": "kayseri-kitabjian-origin"
+      },
+      {
+        "kind": "journey",
+        "source": "houshamadyan-ashekian-aghadjanian-anna-doudou",
+        "info": "يضع الجرد ثلاثة أفراد في دير الزور نحو 1915.",
+        "place": "deir"
+      }
+    ]
+  },
+  {
+    "id": "family-aslanian-johar-mamigonian",
+    "name": "أصلانيان في قيد جوهر",
+    "entryType": "family",
+    "variants": [
+      "Johar Aslanian",
+      "جوهر أصلانيان",
+      "جوهر ماميغونيان"
+    ],
+    "articles": [
+      "deir-johar-aslanian-helen-names-and-aleppo"
+    ],
+    "see": [],
+    "evidence": [
+      {
+        "kind": "kin",
+        "source": "houshamadyan-johar-aslanian-names-deir",
+        "info": "تسمّي الرواية سركيس وكوهار والدَي جوهر وتذكر يرفانت ابنها.",
+        "place": "aleppo-city"
+      },
+      {
+        "kind": "journey",
+        "source": "houshamadyan-johar-aslanian-names-deir",
+        "info": "تورد وصولها إلى دير الزور في أثناء التهجير.",
+        "place": "deir"
+      }
+    ]
+  },
+  {
+    "id": "family-kitabjian-artin-and-krikor",
+    "name": "كتابجيان",
+    "entryType": "family",
+    "variants": [
+      "Kitabjian",
+      "Kitabdjian",
+      "آرتين هاروتون كتابجيان",
+      "كريكور كتابجيان"
+    ],
+    "articles": [
+      "deir-artin-kitabjian-and-father-krikor",
+      "deir-kitabdjian-matosian-1925-marriage-licence"
+    ],
+    "see": [
+      "family-matosian-beatrice-licence"
+    ],
+    "evidence": [
+      {
+        "kind": "kin",
+        "source": "houshamadyan-kitabjian-ucla-interview-deir-pages",
+        "info": "يذكر آرتين اسم أبيه كريكور ومهنته في الصياغة.",
+        "place": "deir"
+      },
+      {
+        "kind": "kin",
+        "source": "houshamadyan-kitabdjian-matosian-marriage-licence",
+        "info": "تسند وثيقة 1925 رخصة الزواج إلى آرتين وبياتريس ماتوسيان.",
+        "place": "aleppo-city"
+      }
+    ]
+  },
+  {
+    "id": "family-matosian-beatrice-licence",
+    "name": "ماتوسيان في رخصة بياتريس",
+    "entryType": "family",
+    "variants": [
+      "Beatrice Matosian",
+      "Beatrice Matossian",
+      "بياتريس كتابجيان"
+    ],
+    "articles": [
+      "deir-kitabdjian-matosian-1925-marriage-licence"
+    ],
+    "see": [
+      "family-kitabjian-artin-and-krikor"
+    ],
+    "evidence": [
+      {
+        "kind": "kin",
+        "source": "houshamadyan-kitabdjian-matosian-marriage-licence",
+        "info": "تُسمّي بطاقة الوثيقة بياتريس طرفًا في رخصة الزواج من آرتين.",
+        "place": "aleppo-city"
+      },
+      {
+        "kind": "journey",
+        "source": "houshamadyan-kitabjian-family-1909-and-1925",
+        "info": "ترتبط عائلة الزوج بالدير في تاريخ تهجيرها قبل استقرارها بحلب.",
+        "place": "deir"
+      }
+    ]
+  },
+  {
+    "id": "family-loucia-meguerditchian-intake",
+    "name": "ميكرديتشيان في قيد لوسيا",
+    "entryType": "recordedName",
+    "variants": [
+      "Loucia Kevork Meguerditchian",
+      "لوسيا كيفورك",
+      "لوسيا مكرديتشيان"
+    ],
+    "articles": [
+      "deir-loucia-kevork-intake-record-maternal-link"
+    ],
+    "see": [
+      "family-meguerditchian-najib-cousins"
+    ],
+    "evidence": [
+      {
+        "kind": "record",
+        "source": "agmi-loucia-meguerditchian-aleppo-intake-1931",
+        "info": "يضع القيد لوسيا في سجلّ الاستقبال بحلب.",
+        "place": "aleppo-city"
+      },
+      {
+        "kind": "kin",
+        "source": "agmi-loucia-meguerditchian-aleppo-intake-1931",
+        "info": "ينقل القيد انفصالها عن أمّها في الدير.",
+        "place": "deir"
+      }
+    ]
+  },
+  {
+    "id": "family-meguerditchian-najib-cousins",
+    "name": "مكرديجيان في رواية نجيب وسديبان",
+    "entryType": "family",
+    "variants": [
+      "نجيب مكرديجيان",
+      "سديبان مكرديجيان",
+      "أوفسانا توتيكيان"
+    ],
+    "articles": [
+      "deir-meguerditchian-dentist-cousins-and-marriage",
+      "deir-lousin-mariam-and-yebraksee-keghanous"
+    ],
+    "see": [
+      "family-loucia-meguerditchian-intake",
+      "family-basmajian-lousin-and-daughter"
+    ],
+    "evidence": [
+      {
+        "kind": "kin",
+        "source": "aztag-lousin-yebraksee-deir-reunion-narrative",
+        "info": "تسمي الرواية نجيب وسديبان ابنَي عمّ.",
+        "place": "deir"
+      },
+      {
+        "kind": "kin",
+        "source": "aztag-lousin-yebraksee-deir-reunion-narrative",
+        "info": "تذكر أوفسانا بنت سيم توتيكيان زوجةً لنجيب.",
+        "place": "kasab-nabain-memory-site"
+      }
+    ]
+  },
+  {
+    "id": "family-basmajian-lousin-and-daughter",
+    "name": "باصماجيان في رواية لوسين",
+    "entryType": "family",
+    "variants": [
+      "لوسين باصماجيان",
+      "مريم في رواية لوسين",
+      "يبراكسي كيغانوش"
+    ],
+    "articles": [
+      "deir-lousin-mariam-and-yebraksee-keghanous"
+    ],
+    "see": [
+      "family-meguerditchian-najib-cousins"
+    ],
+    "evidence": [
+      {
+        "kind": "kin",
+        "source": "aztag-lousin-yebraksee-deir-reunion-narrative",
+        "info": "تجمع الرواية بين الأمّ لوسين وابنتها يِبراكسِي في اللقاء.",
+        "place": "kasab-nabain-memory-site"
+      },
+      {
+        "kind": "journey",
+        "source": "aztag-lousin-yebraksee-deir-reunion-narrative",
+        "info": "تضع لحظة التعارف الأولى التي أدّت إلى اللقاء في دير الزور.",
+        "place": "deir"
+      }
+    ]
+  },
+  {
+    "id": "family-azzawi-thabet-zuhair",
+    "name": "عزّاوي في شواهد ثابت",
+    "entryType": "family",
+    "variants": [
+      "ثابت رشيد عزاوي",
+      "أبو زهير الديري",
+      "زهير في رواية ثابت عزّاوي"
+    ],
+    "articles": [
+      "deir-thabet-azzawi-abu-zuhair-and-two-relations"
+    ],
+    "see": [
+      "family-azawi-aida-thesis-name"
+    ],
+    "evidence": [
+      {
+        "kind": "record",
+        "source": "alnnour-1133-azzawi-handwritten-memoirs",
+        "info": "تذكر مقدمة المذكرات الكنية أبو زهير.",
+        "place": "deir"
+      },
+      {
+        "kind": "kin",
+        "source": "hanna-deir-thabet-azzawi-memoirs-2018",
+        "info": "يذكر حنّا زهيرًا ابنًا لثابت عزّاوي، وترد صفة ابن الشقيق في سياق نقل مخطوط عند جلاحج.",
+        "place": "deir"
+      }
+    ]
+  },
+  {
+    "id": "family-azawi-aida-thesis-name",
+    "name": "عزّاوي في قيد عايدة",
+    "entryType": "recordedName",
+    "variants": [
+      "Aida Azawi",
+      "عايدة عزاوي",
+      "عايدة عزازي في تعليق الصورة"
+    ],
+    "articles": [
+      "deir-aida-azawi-medical-thesis-catalogue"
+    ],
+    "see": [
+      "family-azzawi-thabet-zuhair"
+    ],
+    "evidence": [
+      {
+        "kind": "record",
+        "source": "ninar-deir-womens-education",
+        "info": "تربط رواية التعليم عايدة عزّاوي بدير الزور ودراسة الطبّ.",
+        "place": "deir"
+      },
+      {
+        "kind": "record",
+        "source": "greifswald-catalogue-aida-azawi-thesis-1971",
+        "info": "يفهرس سجل الجامعة أطروحة Aida Azawi بتاريخ 1971.",
+        "place": "aleppo-city"
+      }
+    ]
+  },
+  {
+    "id": "family-modleji-thabet-name-record",
+    "name": "المدلجي في قيد ثابت",
+    "entryType": "recordedName",
+    "variants": [
+      "ثابت محمد زكي المدلجي",
+      "ثابت المدلجي الخفاجي",
+      "ثابت بن محمد وكي في التفريغ"
+    ],
+    "articles": [
+      "deir-thabet-modleji-name-variants"
+    ],
+    "see": [
+      "family-modlej-layla-teacher-line"
+    ],
+    "evidence": [
+      {
+        "kind": "record",
+        "source": "mohammadkhair-modern-authors-azzawi-modleji",
+        "info": "يذكر المعجم الاسم والموطن والإقامة بحلب.",
+        "place": "deir"
+      },
+      {
+        "kind": "record",
+        "source": "mounshid-deir-thabet-modlej-two-names",
+        "info": "يحفظ التفريغ ضبطًا مختلفًا لاسم الأب ويذكر مهنة المحاماة.",
+        "place": "aleppo-city"
+      }
+    ]
+  },
+  {
+    "id": "family-modlej-layla-teacher-line",
+    "name": "المدلج في ترجمة ليلى",
+    "entryType": "family",
+    "variants": [
+      "ليلى مدلجي",
+      "ليلى نجم الدين عبدالله الدرويش المدلج",
+      "نجم الدين المدلج"
+    ],
+    "articles": [
+      "deir-layla-najm-al-din-modlej-and-father"
+    ],
+    "see": [
+      "family-modleji-thabet-name-record"
+    ],
+    "evidence": [
+      {
+        "kind": "kin",
+        "source": "ninar-deir-womens-education",
+        "info": "يذكر النصّ نجم الدين أبًا لليلى ومدرّسًا بالدير.",
+        "place": "deir"
+      },
+      {
+        "kind": "record",
+        "source": "ninar-deir-womens-education",
+        "info": "تؤرّخ الرواية نيل ليلى شهادة العلوم في بغداد سنة 1952.",
+        "place": "baghdad-city"
+      }
+    ]
+  },
+  {
+    "id": "family-bakr-saleha-fatima-teaching",
+    "name": "بكر في شواهد صالحة وفاطمة",
+    "entryType": "family",
+    "variants": [
+      "سليم عبد الله بكر",
+      "صالحة بنت الحاج محيي الدين",
+      "فاطمة بنت سليم عبدالله بكر",
+      "خالد رشيد بكر"
+    ],
+    "articles": [
+      "deir-saleha-mahyiddin-and-saleem-family-education",
+      "deir-fatima-saleem-bakr-family-three-generations"
+    ],
+    "see": [],
+    "evidence": [
+      {
+        "kind": "journey",
+        "source": "ninar-deir-womens-education",
+        "info": "تجيء صالحة من الموصل مع والدها في الرواية.",
+        "place": "mosul-city"
+      },
+      {
+        "kind": "kin",
+        "source": "ninar-deir-womens-education",
+        "info": "تسمي الرواية سليمًا زوجًا لصالحة، وفاطمة ابنتهما، وخالدًا زوجًا لفاطمة.",
+        "place": "sheikh-yasin"
+      }
+    ]
+  },
+  {
+    "id": "family-khirmah-sulaiman-alhamad-name",
+    "name": "الحمد في اسم القاصودة خرمة",
+    "entryType": "recordedName",
+    "variants": [
+      "خرمة السليمان",
+      "خرمة بنت سليمان الحمد",
+      "القاصودة خرمة"
+    ],
+    "articles": [
+      "deir-khirmah-sulaiman-alhamad-qasouda-name"
+    ],
+    "see": [],
+    "evidence": [
+      {
+        "kind": "record",
+        "source": "eoh-deir-khirmah-sulaiman-alhamad",
+        "info": "ترد صيغة الاسم الموسّع ولقب القاصودة.",
+        "place": "old-deir"
+      },
+      {
+        "kind": "record",
+        "source": "qisetna-yasser-chouhan-deir-women-memory",
+        "info": "تستعيد المقابلة اسم خرمة السليمان في ذاكرة الرثاء الشعبيّ.",
+        "place": "deir"
+      }
+    ]
+  },
+  {
+    "id": "family-sabbagh-hadbaa-name-record",
+    "name": "الصبّاغ في رواية هدباء",
+    "entryType": "recordedName",
+    "variants": [
+      "هدباء بنت الصباغ",
+      "هدبة",
+      "أخو هدبة"
+    ],
+    "articles": [
+      "deir-hadbaa-sabbagh-sister-name-form"
+    ],
+    "see": [],
+    "evidence": [
+      {
+        "kind": "kin",
+        "source": "ninar-deir-womens-education",
+        "info": "تَذكر الرواية هدباء أختًا لإخوة وصيغة أخو هدبة في تسميتهم.",
+        "place": "deir"
+      }
+    ]
+  },
+  {
+    "id": "family-sawaf-tawfiq-yahya",
+    "name": "الصوّاف في قيد توفيق",
+    "entryType": "family",
+    "variants": [
+      "توفيق يحيى الصواف",
+      "توفيق الصواف",
+      "الصوّاف 212"
+    ],
+    "articles": [
+      "deir-tawfiq-sawaf-two-family-indexes-1935"
+    ],
+    "see": [],
+    "evidence": [
+      {
+        "kind": "kin",
+        "source": "sawaf-index-id-tawfiq-212",
+        "info": "يأتي يحيى بعد توفيق في سلسلة الأسماء تحت المعرّف 212.",
+        "place": "damascus-city"
+      },
+      {
+        "kind": "record",
+        "source": "sawaf-index-name-tawfiq",
+        "info": "يضع ترتيب الأسماء سنة التعيين بدير الزور في 1935.",
+        "place": "deir"
+      }
+    ]
   }
 ]

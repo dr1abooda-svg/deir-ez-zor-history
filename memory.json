@@ -554,6 +554,39 @@
       "article": "deir-street-network-connectivity-1975-2020",
       "place": "deir",
       "period": "recent"
+    },
+    {
+      "id": "kinship-aleppo-marriage-permit",
+      "title": "صورة رخصة زواج آرتين وبياتريس",
+      "date": "١٦ أيلول ١٩٢٥",
+      "source": "houshamadyan-kitabdjian-matosian-marriage-licence",
+      "kind": "وثيقة مصوّرة",
+      "note": "صورة لدى مجموعة هوسهاماديان، وتبيّن اسمَي الطرفين وتاريخ إصدار الرخصة.",
+      "article": "deir-kitabdjian-matosian-1925-marriage-licence",
+      "place": "aleppo-city",
+      "period": "modern"
+    },
+    {
+      "id": "kinship-loucia-aleppo-intake-image",
+      "title": "صورة قيد لوسيا في حلب",
+      "date": "٢١ كانون الثاني ١٩٣١",
+      "source": "agmi-loucia-meguerditchian-aleppo-intake-1931",
+      "kind": "وثيقة مصوّرة",
+      "note": "تُقرأ لدى المتحف، وفيها اسم الأب ووصف صلة الأمّ بدير الزور.",
+      "article": "deir-loucia-kevork-intake-record-maternal-link",
+      "place": "aleppo-city",
+      "period": "modern"
+    },
+    {
+      "id": "kinship-azawi-greifswald-catalogue",
+      "title": "صفحة فهرس رسائل غرايفسفالد",
+      "date": "قيد أطروحة لسنة ١٩٧١",
+      "source": "greifswald-catalogue-aida-azawi-thesis-1971",
+      "kind": "صفحة فهرس مرقمنة",
+      "note": "تظهر في النسخة المرقمنة صيغة اسم عايدة ورمز الحفظ الجامعي.",
+      "article": "deir-aida-azawi-medical-thesis-catalogue",
+      "place": "deir",
+      "period": "modern"
     }
   ],
   "testimonies": [
@@ -890,6 +923,30 @@
       "summary": "يعزو صبحي الفرج اسمًا إلى مجسّم الدلّة والآخر إلى محلّ عرفه السكان.",
       "article": "deir-dallah-hilween-employee-roundabout-names",
       "place": "dallah-roundabout",
+      "period": "modern"
+    },
+    {
+      "id": "kinship-kitabjian-goldsmith-interview",
+      "title": "آرتين كتابجيان يروي العمل مع والده",
+      "published": "التفريغ في مجموعة هوسهاماديان",
+      "recalled": "أواخر العهد العثماني وما بعده",
+      "source": "houshamadyan-kitabjian-ucla-interview-deir-pages",
+      "access": "يُقرأ النصّ عند الجهة الناشرة.",
+      "summary": "تورد المقابلة مهنة الصياغة مع كريكور. وتُقارن تواريخ الإقامة بالسرد العائلي.",
+      "article": "deir-artin-kitabjian-and-father-krikor",
+      "place": "deir",
+      "period": "ottoman"
+    },
+    {
+      "id": "kinship-lousin-nabaain-reunion",
+      "title": "لقاء لوسين بابنتها في النبعين",
+      "published": "الرواية المنشورة في أزتاك",
+      "recalled": "مسار للقاء بعد الحرب العالميّة الأولى",
+      "source": "aztag-lousin-yebraksee-deir-reunion-narrative",
+      "access": "يُقرأ النصّ عند الجهة الناشرة.",
+      "summary": "تذكر الرواية أسماءً متعدّدة للأمّ والابنة، وتصل وصول الخبر بالدير.",
+      "article": "deir-lousin-mariam-and-yebraksee-keghanous",
+      "place": "kasab-nabain-memory-site",
       "period": "modern"
     }
   ],
@@ -1289,6 +1346,60 @@
         }
       ],
       "conclusion": "يقتضي رصد نتيجة التنظيم فحص السوق والأرصفة المحيطة به في الوقت نفسه."
+    },
+    {
+      "id": "kinship-kitabjian-oral-and-license",
+      "title": "مهنة آرتين في الشهادة وتاريخ رخصة زواجه",
+      "type": "شهادة ووثيقة",
+      "items": [
+        {
+          "source": "houshamadyan-kitabjian-ucla-interview-deir-pages",
+          "article": "deir-artin-kitabjian-and-father-krikor",
+          "detail": "يصف آرتين عمله مع والده في الصياغة بدير الزور."
+        },
+        {
+          "source": "houshamadyan-kitabdjian-matosian-marriage-licence",
+          "article": "deir-kitabdjian-matosian-1925-marriage-licence",
+          "detail": "تسمّي وثيقة حلب آرتين وبياتريس وتؤرّخ إصدار الرخصة."
+        }
+      ],
+      "conclusion": "يربط اسم آرتين بين شاهد المهنة ووثيقة الزواج، ولكلٍّ منهما تاريخه وسياقه."
+    },
+    {
+      "id": "kinship-sawaf-name-and-id",
+      "title": "توفيق الصوّاف في ترتيبين من فهرس الأسرة",
+      "type": "قيدان فهرسيّان",
+      "items": [
+        {
+          "source": "sawaf-index-id-tawfiq-212",
+          "article": "deir-tawfiq-sawaf-two-family-indexes-1935",
+          "detail": "يورد المعرّف ٢١٢ وظيفة الإدارة."
+        },
+        {
+          "source": "sawaf-index-name-tawfiq",
+          "article": "deir-tawfiq-sawaf-two-family-indexes-1935",
+          "detail": "يرد في مدخل الاسم العمل في التدريس."
+        }
+      ],
+      "conclusion": "تتّفق الصفحتان في السنة والمكان ويُطلب بيان المعارف لتعيين الوظيفة."
+    },
+    {
+      "id": "kinship-rabia-and-her-children",
+      "title": "زواج رابعة وخؤولة عبد الله أحرار",
+      "type": "موضعان في كتاب",
+      "items": [
+        {
+          "source": "usul-tibb-alqulub-rabia-alizzi-kin-statement",
+          "article": "deir-rabia-ahmad-alizzi-marriage-and-biyara",
+          "detail": "تسمّي صفحة ٢٠ رابعة وزوجها علاء الدين."
+        },
+        {
+          "source": "usul-tibb-alqulub-ahraar-family-note",
+          "article": "deir-ahraar-naqshbandi-maternal-uncle-book",
+          "detail": "تورد صفحة ٣٠ صلة عبد الله أحرار بالأبناء."
+        }
+      ],
+      "conclusion": "تتيح قراءة الموضعين تسمية طرفي المصاهرة وبيان الخؤولة في الرواية نفسها."
     }
   ]
 }

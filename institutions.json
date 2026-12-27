@@ -1624,5 +1624,81 @@
       "sprawlmap-deir-street-connectivity-series",
       "pnas-street-network-sprawl-method-2020"
     ]
+  },
+  {
+    "id": "aleppo-armenian-prelacy",
+    "title": "مطرانيّة الأرمن في حلب",
+    "type": "جهة مصدرة لوثيقة",
+    "summary": "تظهر الجهة على رخصة زواج آرتين كتابجيان وبياتريس ماتوسيان الصادرة في ١٦ أيلول ١٩٢٥.",
+    "places": [
+      "aleppo-city"
+    ],
+    "articles": [
+      "deir-kitabdjian-matosian-1925-marriage-licence"
+    ],
+    "people": [
+      "artin-harutune-kitabjian",
+      "beatrice-matosian-kitabjian"
+    ],
+    "events": [
+      "kitabjian-licence-aleppo-1925"
+    ],
+    "docs": [
+      "houshamadyan-kitabdjian-matosian-marriage-licence"
+    ]
+  },
+  {
+    "id": "houshamadyan-family-archive",
+    "title": "هوسهاماديان",
+    "type": "أرشيف مجموعات أسر",
+    "summary": "ينشر الموقع صورًا ووثائق وشهادات عن الأسر الأرمنيّة، ومنها مجموعات تسمّي أشخاصًا عاشوا أو عملوا في دير الزور.",
+    "places": [
+      "deir",
+      "aleppo-city"
+    ],
+    "articles": [
+      "deir-anna-doudou-ashekian-aghadjanian-marriage",
+      "deir-johar-aslanian-helen-names-and-aleppo",
+      "deir-artin-kitabjian-and-father-krikor",
+      "deir-kitabdjian-matosian-1925-marriage-licence"
+    ],
+    "people": [
+      "anna-doudou-ashekian",
+      "johar-aslanian-mamigonian",
+      "artin-harutune-kitabjian",
+      "beatrice-matosian-kitabjian"
+    ],
+    "events": [
+      "kitabjian-licence-aleppo-1925",
+      "johar-yervant-aleppo-1919"
+    ],
+    "docs": [
+      "houshamadyan-ashekian-aghadjanian-anna-doudou",
+      "houshamadyan-johar-aslanian-names-deir",
+      "houshamadyan-kitabjian-ucla-interview-deir-pages",
+      "houshamadyan-kitabjian-family-1909-and-1925",
+      "houshamadyan-kitabdjian-matosian-marriage-licence"
+    ]
+  },
+  {
+    "id": "greifswald-university-archive",
+    "title": "جامعة غرايفسفالد",
+    "type": "جامعة وفهرس رسائل",
+    "summary": "تتيح ببليوغرافيا الرسائل قيد أطروحة عايدة عزّاوي عن بنية النظام الصحّي السوري، وتذكر سنة الأطروحة ورقم حفظها.",
+    "places": [
+      "deir"
+    ],
+    "articles": [
+      "deir-aida-azawi-medical-thesis-catalogue"
+    ],
+    "people": [
+      "aida-azawi-medical-author"
+    ],
+    "events": [
+      "azawi-greifswald-thesis-1971"
+    ],
+    "docs": [
+      "greifswald-catalogue-aida-azawi-thesis-1971"
+    ]
   }
 ]

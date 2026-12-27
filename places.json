@@ -501,7 +501,32 @@
       "deir-master-plan-public-stages-2019-2024",
       "deir-maunsell-1915-printed-city-signs",
       "deir-rashdiyah-riverfront-map-and-photo-1915-1920",
-      "deir-mukhtars-and-neighbourhood-service-coordination-2026"
+      "deir-mukhtars-and-neighbourhood-service-coordination-2026",
+      "deir-abu-salih-farhan-abuhaf-kin-names",
+      "deir-siham-rashad-aghi-two-generation-profile",
+      "deir-ahraar-naqshbandi-maternal-uncle-book",
+      "deir-haydar-arfi-father-and-editions",
+      "deir-arif-aliwi-abu-ahmad-and-umm-arif",
+      "deir-abd-aljabbar-almufti-father-ijaza-1961",
+      "deir-rizqiya-khaled-hasan-effendi-raqqa-marriage",
+      "deir-musleh-abdulrazzaq-salem-rida-author-forms",
+      "deir-rabia-ahmad-alizzi-marriage-and-biyara",
+      "deir-khirmah-sulaiman-alhamad-qasouda-name",
+      "deir-meguerditchian-dentist-cousins-and-marriage",
+      "deir-anna-doudou-ashekian-aghadjanian-marriage",
+      "deir-johar-aslanian-helen-names-and-aleppo",
+      "deir-artin-kitabjian-and-father-krikor",
+      "deir-kitabdjian-matosian-1925-marriage-licence",
+      "deir-loucia-kevork-intake-record-maternal-link",
+      "deir-lousin-mariam-and-yebraksee-keghanous",
+      "deir-thabet-azzawi-abu-zuhair-and-two-relations",
+      "deir-thabet-modleji-name-variants",
+      "deir-aida-azawi-medical-thesis-catalogue",
+      "deir-layla-najm-al-din-modlej-and-father",
+      "deir-saleha-mahyiddin-and-saleem-family-education",
+      "deir-fatima-saleem-bakr-family-three-generations",
+      "deir-hadbaa-sabbagh-sister-name-form",
+      "deir-tawfiq-sawaf-two-family-indexes-1935"
     ],
     "questions": [
       "identify-crossings",
@@ -742,7 +767,32 @@
       "deir-master-plan-adoption-plans-2024",
       "deir-street-network-growth-intersections-by-neighbourhood",
       "deir-garden-nasr-public-location",
-      "deir-neighbourhood-committees-service-minutes"
+      "deir-neighbourhood-committees-service-minutes",
+      "deir-farhan-abuhaf-first-family-act",
+      "deir-siham-aghi-medical-and-parent-records",
+      "deir-ahraar-name-and-tibb-editions",
+      "deir-rabia-alizzi-marriage-date",
+      "deir-haydar-arfi-edition-title-pages",
+      "deir-arif-aliwi-umm-arif-name-record",
+      "deir-abd-aljabbar-father-ijaza-original",
+      "deir-rizqiya-raqqa-school-and-marriage-act",
+      "deir-musleh-salem-original-title-page",
+      "deir-khirmah-ritha-first-attestation",
+      "deir-aghadjanian-ashekian-marriage-original",
+      "deir-johar-aslanian-helen-vital-books",
+      "deir-kitabjian-goldsmith-dates-deir",
+      "deir-kitabjian-marriage-licence-and-entry",
+      "deir-loucia-intake-maternal-name-file",
+      "deir-lousin-yebraksee-two-names-primary",
+      "deir-meguerditchian-kasab-cousins-clinics-records",
+      "deir-azzawi-zuhair-son-and-nephew-distinction",
+      "deir-modleji-legal-register-and-author-form",
+      "deir-aida-azawi-greifswald-title-page",
+      "deir-layla-modlej-baghdad-degree-headship-record",
+      "deir-saleha-bakr-teaching-and-family-acts",
+      "deir-fatima-bakr-and-khaled-rashid-family-record",
+      "deir-hadbaa-sabbagh-hedbeh-name-proof",
+      "deir-tawfiq-sawaf-deir-education-appointment-1935"
     ],
     "area": "city",
     "lat": 35.33117867,
@@ -800,7 +850,8 @@
       "deir-ocha-2017-central-neighbourhood-codes",
       "deir-2021-photogrammetry-three-public-landmarks",
       "deir-hassan-taha-arch-outside-old-core",
-      "deir-rashdiyah-riverfront-map-and-photo-1915-1920"
+      "deir-rashdiyah-riverfront-map-and-photo-1915-1920",
+      "deir-khirmah-sulaiman-alhamad-qasouda-name"
     ],
     "questions": [
       "old-city-boundaries",
@@ -815,7 +866,8 @@
       "balangi-mosul-trade-records",
       "deir-chesney-houses-count-register",
       "deir-2021-photogrammetry-model-catalogue",
-      "deir-1850-urban-plan-citation"
+      "deir-1850-urban-plan-citation",
+      "deir-khirmah-ritha-first-attestation"
     ],
     "area": "city",
     "lat": null,
@@ -850,7 +902,8 @@
       "deir-souk-miri-construction-chronology",
       "deir-birecik-khan-and-market-name",
       "deir-covered-market-hamza-bridal-fabrics",
-      "deir-maysat-street-municipal-works-2022"
+      "deir-maysat-street-municipal-works-2022",
+      "deir-arif-aliwi-abu-ahmad-and-umm-arif"
     ],
     "questions": [
       "market-trades",
@@ -1403,7 +1456,8 @@
       "deir-areesha-civil-documentation-december2017",
       "deir-raqqa-displaced-housing-rural-aleppo-dec2017",
       "deir-unhcr-internal-and-cross-border-returns-21may2026",
-      "deir-baedeker-route53-travel-stages-1906"
+      "deir-baedeker-route53-travel-stages-1906",
+      "deir-rizqiya-khaled-hasan-effendi-raqqa-marriage"
     ],
     "questions": [
       "raqqa-allegiance-order",
@@ -1417,7 +1471,8 @@
       "deir-raqqa-culvert-maintenance-follow-up",
       "deir-raqqa-2017-movement-serial-records",
       "deir-raqqa-2026-convoys-by-destination",
-      "deir-2017-aleppo-housing-origin-split"
+      "deir-2017-aleppo-housing-origin-split",
+      "deir-rizqiya-raqqa-school-and-marriage-act"
     ]
   },
   {
@@ -1485,7 +1540,8 @@
       "deir-2015-water-supply-neighbourhood-chart",
       "deir-2015-sanitation-and-waste-neighbourhood-map",
       "deir-rashdiyah-bank-promenade-old-lane",
-      "deir-rashdiyah-riverfront-map-and-photo-1915-1920"
+      "deir-rashdiyah-riverfront-map-and-photo-1915-1920",
+      "deir-abu-salih-farhan-abuhaf-kin-names"
     ],
     "questions": [
       "old-deir-landing-coordinate",
@@ -1500,7 +1556,8 @@
       "deir-musil-serai-and-mahalls-map-key",
       "deir-huweiqa-hamidiyya-reoccupation-service-ledger",
       "deir-armenian-catholic-church-map-entry",
-      "deir-rashdiyah-urban-edge-before-park"
+      "deir-rashdiyah-urban-edge-before-park",
+      "deir-farhan-abuhaf-first-family-act"
     ],
     "area": "city",
     "lat": 35.33728,
@@ -2086,14 +2143,18 @@
       "deir-huweiqa-hamidiyya-home-and-shop-returns-dec2026",
       "deir-hassan-taha-street-urban-link",
       "deir-women-market-and-commercial-lanes",
-      "deir-jaafar-junction-four-city-directions-2021"
+      "deir-jaafar-junction-four-city-directions-2021",
+      "deir-saleha-mahyiddin-and-saleem-family-education",
+      "deir-fatima-saleem-bakr-family-three-generations"
     ],
     "questions": [
       "almahmoud-shoemakers-workshop-record",
       "deir-rawi-waqf-and-care-records",
       "deir-takaya-built-neighborhood-captions",
       "deir-musil-serai-and-mahalls-map-key",
-      "deir-hassan-taha-street-naming-and-segments"
+      "deir-hassan-taha-street-naming-and-segments",
+      "deir-saleha-bakr-teaching-and-family-acts",
+      "deir-fatima-bakr-and-khaled-rashid-family-record"
     ],
     "area": "city",
     "lat": 35.33398,
@@ -2271,7 +2332,9 @@
       "deir-rawi-takiyya-teaching-and-foundation",
       "deir-mingana-worship-postcards",
       "deir-habiyya-and-eid-courtyards",
-      "deir-hussein-azawi-azhari-teaching-label"
+      "deir-hussein-azawi-azhari-teaching-label",
+      "deir-abu-salih-farhan-abuhaf-kin-names",
+      "deir-khirmah-sulaiman-alhamad-qasouda-name"
     ],
     "questions": [
       "deir-rawi-waqf-and-care-records",
@@ -2917,7 +2980,8 @@
     ],
     "articles": [
       "deir-yusuf-al-azma-school-in-three-witnesses",
-      "deir-teachers-committee-election-january-1947"
+      "deir-teachers-committee-election-january-1947",
+      "deir-haydar-arfi-father-and-editions"
     ],
     "questions": [
       "deir-yusuf-al-azma-school-opening-record",
@@ -3306,14 +3370,20 @@
       "deir-aleppo-refugee-movements-at-end-of-war-1918-1919",
       "deir-tantawi-passenger-coach-and-winter-departure-1939",
       "deir-tantawi-euphrates-and-iraq-literary-memory-1939",
-      "deir-musil-wool-butter-and-river-grain-1912"
+      "deir-musil-wool-butter-and-river-grain-1912",
+      "deir-siham-rashad-aghi-two-generation-profile",
+      "deir-haydar-arfi-father-and-editions",
+      "deir-tawfiq-sawaf-two-family-indexes-1935"
     ],
     "questions": [
       "mazen-aani-damascus-nisba-witness",
       "deir-rawi-caravan-ibn-aqab-rabah-records",
       "deir-palmyra-rutbah-press-original-pages",
       "deir-rakka-damascus-airmail-receipt-stamps",
-      "deir-musil-euphrates-freight-registers"
+      "deir-musil-euphrates-freight-registers",
+      "deir-siham-aghi-medical-and-parent-records",
+      "deir-haydar-arfi-edition-title-pages",
+      "deir-tawfiq-sawaf-deir-education-appointment-1935"
     ]
   },
   {
@@ -3386,11 +3456,13 @@
     "articles": [
       "deir-balangi-mosul-saddles-silver-tradition",
       "deir-hattab-mosul-road-motor-garage-1922",
-      "deir-anne-blunt-serai-visitors-and-christian-count-1878"
+      "deir-anne-blunt-serai-visitors-and-christian-count-1878",
+      "deir-saleha-mahyiddin-and-saleem-family-education"
     ],
     "questions": [
       "balangi-mosul-trade-records",
-      "deir-hattab-1922-trade-advert-name"
+      "deir-hattab-1922-trade-advert-name",
+      "deir-saleha-bakr-teaching-and-family-acts"
     ]
   },
   {
@@ -3428,7 +3500,13 @@
       "deir-raqqa-displaced-housing-rural-aleppo-dec2017",
       "deir-baedeker-route53-travel-stages-1906",
       "deir-musil-wool-butter-and-river-grain-1912",
-      "deir-mkrtich-karapetian-mardin-and-sewing"
+      "deir-mkrtich-karapetian-mardin-and-sewing",
+      "deir-johar-aslanian-helen-names-and-aleppo",
+      "deir-artin-kitabjian-and-father-krikor",
+      "deir-kitabdjian-matosian-1925-marriage-licence",
+      "deir-loucia-kevork-intake-record-maternal-link",
+      "deir-thabet-modleji-name-variants",
+      "deir-aida-azawi-medical-thesis-catalogue"
     ],
     "questions": [
       "sawwas-aleppo-deir-arrival-registers",
@@ -3437,7 +3515,13 @@
       "deir-airmail-opening-first-dispatch",
       "deir-blunt-mariam-consul-letter",
       "deir-chouchan-1927-register-original",
-      "deir-haykian-satenik-agency-correspondence"
+      "deir-haykian-satenik-agency-correspondence",
+      "deir-johar-aslanian-helen-vital-books",
+      "deir-kitabjian-goldsmith-dates-deir",
+      "deir-kitabjian-marriage-licence-and-entry",
+      "deir-loucia-intake-maternal-name-file",
+      "deir-modleji-legal-register-and-author-form",
+      "deir-aida-azawi-greifswald-title-page"
     ]
   },
   {
@@ -3465,12 +3549,14 @@
       "deir-abu-kamal-shared-car-tawfiq-jana-1928",
       "deir-tantawi-euphrates-and-iraq-literary-memory-1939",
       "deir-baedeker-route53-travel-stages-1906",
-      "deir-musil-wool-butter-and-river-grain-1912"
+      "deir-musil-wool-butter-and-river-grain-1912",
+      "deir-layla-najm-al-din-modlej-and-father"
     ],
     "questions": [
       "deir-niello-silver-makers-marks",
       "farhan-abaya-issue-38-original",
-      "deir-musil-euphrates-freight-registers"
+      "deir-musil-euphrates-freight-registers",
+      "deir-layla-modlej-baghdad-degree-headship-record"
     ]
   },
   {
@@ -4015,10 +4101,12 @@
       "nerhs-chouchan-aleppo-intake-register-1927"
     ],
     "articles": [
-      "deir-chouchan-kharpout-aleppo-intake-june1927"
+      "deir-chouchan-kharpout-aleppo-intake-june1927",
+      "deir-johar-aslanian-helen-names-and-aleppo"
     ],
     "questions": [
-      "deir-chouchan-1927-register-original"
+      "deir-chouchan-1927-register-original",
+      "deir-johar-aslanian-helen-vital-books"
     ]
   },
   {
@@ -5040,5 +5128,90 @@
       "deir-dallah-hilween-employee-roundabout-names"
     ],
     "questions": []
+  },
+  {
+    "id": "biyara-naqshbandi-town",
+    "name": "بيارة في رواية أسرة النقشبندي",
+    "aliases": [
+      "بيارة",
+      "Byara",
+      "بياره"
+    ],
+    "kind": "بلدة في مسار أسرة علميّة",
+    "description": "تذكر مقدّمة طبّ القلوب انتقال رابعة العزّي مع علاء الدين من الدير إلى بيارة في هذه الرواية المطبوعة.",
+    "precision": "تعيين وصفيّ من المصدر المسمّى.",
+    "area": "far",
+    "lat": null,
+    "lon": null,
+    "reference": null,
+    "sources": [
+      "usul-tibb-alqulub-rabia-alizzi-kin-statement",
+      "usul-tibb-alqulub-ahraar-family-note"
+    ],
+    "articles": [
+      "deir-rabia-ahmad-alizzi-marriage-and-biyara",
+      "deir-ahraar-naqshbandi-maternal-uncle-book"
+    ],
+    "questions": [
+      "deir-ahraar-name-and-tibb-editions",
+      "deir-rabia-alizzi-marriage-date"
+    ]
+  },
+  {
+    "id": "kayseri-kitabjian-origin",
+    "name": "قيصريّة في وثائق الأسر الأرمنيّة",
+    "aliases": [
+      "قيصريّة",
+      "Kayseri",
+      "Gesaria",
+      "قيصرية"
+    ],
+    "kind": "مدينة في مسار أسر من الأناضول",
+    "description": "تسمّيها مجموعتا أشيكيان وكتابجيان موضعًا سابقًا على التهجير، وتربطان بأفراد من الأسرتين بدير الزور.",
+    "precision": "تعيين وصفيّ من المصدر المسمّى.",
+    "area": "far",
+    "lat": null,
+    "lon": null,
+    "reference": null,
+    "sources": [
+      "houshamadyan-ashekian-aghadjanian-anna-doudou",
+      "houshamadyan-kitabjian-family-1909-and-1925",
+      "houshamadyan-kitabjian-ucla-interview-deir-pages"
+    ],
+    "articles": [
+      "deir-artin-kitabjian-and-father-krikor",
+      "deir-anna-doudou-ashekian-aghadjanian-marriage"
+    ],
+    "questions": [
+      "deir-aghadjanian-ashekian-marriage-original",
+      "deir-kitabjian-goldsmith-dates-deir"
+    ]
+  },
+  {
+    "id": "kasab-nabain-memory-site",
+    "name": "النبعين في كسب",
+    "aliases": [
+      "النبعين",
+      "كسب",
+      "Kessab"
+    ],
+    "kind": "قرية في رواية عائليّة عن اللقاء",
+    "description": "يضع السرد المترجَم فيها مشهد اللقاء بين لوسين وابنتها بعد انتقال الخبر من دير الزور.",
+    "precision": "تعيين وصفيّ من المصدر المسمّى.",
+    "area": "far",
+    "lat": null,
+    "lon": null,
+    "reference": null,
+    "sources": [
+      "aztag-lousin-yebraksee-deir-reunion-narrative"
+    ],
+    "articles": [
+      "deir-lousin-mariam-and-yebraksee-keghanous",
+      "deir-meguerditchian-dentist-cousins-and-marriage"
+    ],
+    "questions": [
+      "deir-lousin-yebraksee-two-names-primary",
+      "deir-meguerditchian-kasab-cousins-clinics-records"
+    ]
   }
 ]

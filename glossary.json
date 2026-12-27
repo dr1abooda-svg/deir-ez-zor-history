@@ -1048,5 +1048,75 @@
     "path": "article-deir-corniche-recreation-and-maintenance-2025-2026.html",
     "keywords": "كورنيش ضفة واجهة فرات شارع",
     "category": "البلديّة والطرق"
+  },
+  {
+    "id": "mother-kunya",
+    "term": "كنية الأمّ",
+    "display": "كنية الأمّ",
+    "definition": "صيغة تُعرّف فيها المرأة بلفظ أمّ متبوعًا باسمٍ. توثّق البطاقة موضع استعمالها وتبحث عن قيد يذكر اسمها الصريح.",
+    "example": "«أمّ عارف» في ترجمة عارف العليوي.",
+    "path": "article-deir-arif-aliwi-abu-ahmad-and-umm-arif.html",
+    "keywords": [
+      "أمّ عارف",
+      "كنى النساء",
+      "كنية"
+    ],
+    "category": "الأسماء والقرابة"
+  },
+  {
+    "id": "birth-and-use-name",
+    "term": "اسم الميلاد",
+    "display": "اسم الميلاد",
+    "definition": "الاسم الذي يعزوه الشاهد إلى الشخص قبل اسم آخر استُعمل لاحقًا. يحتاج إثبات الصيغتين إلى سند يعيّن الشخص الواحد.",
+    "example": "جوهر وهيلين في مجموعة أسرة ماميغونيان.",
+    "path": "article-deir-johar-aslanian-helen-names-and-aleppo.html",
+    "keywords": [
+      "اسم سابق",
+      "الأسماء المتعدّدة",
+      "صيغ الأسماء"
+    ],
+    "category": "الأسماء والقرابة"
+  },
+  {
+    "id": "marriage-record-naming",
+    "term": "الاسم في قيد المصاهرة",
+    "display": "الاسم في قيد المصاهرة",
+    "definition": "الصيغة التي تظهر في وثيقة الزواج أو في رواية تسمي زوجين. تُنسخ كما وردت ويُحدَّد نوع الوثيقة وموضعها.",
+    "example": "رابعة بنت أحمد العزّي كما ترد في مقدّمة طبّ القلوب.",
+    "path": "article-deir-rabia-ahmad-alizzi-marriage-and-biyara.html",
+    "keywords": [
+      "اسم الزوجة",
+      "مصاهرة",
+      "وثائق الأسرة"
+    ],
+    "category": "الأسماء والقرابة"
+  },
+  {
+    "id": "marriage-permit-entry",
+    "term": "رخصة الزواج",
+    "display": "رخصة الزواج",
+    "definition": "وثيقة مؤرّخة تثبت إصدار الإذن من الجهة المسمّاة فيها. ويُقرأ تاريخ المراسم من قيدها الخاصّ حين يتاح.",
+    "example": "رخصة آرتين كتابجيان وبياتريس ماتوسيان في حلب.",
+    "path": "article-deir-kitabdjian-matosian-1925-marriage-licence.html",
+    "keywords": [
+      "عقد",
+      "إذن الزواج",
+      "قيد المراسم"
+    ],
+    "category": "وثائق الأسرة"
+  },
+  {
+    "id": "catalogued-author-name",
+    "term": "اسم المؤلّف في الفهرس",
+    "display": "اسم المؤلّف في الفهرس",
+    "definition": "الصيغة التي يعتمدها قيد المكتبة للمؤلّف. تُقابل بصفحة العنوان وبموارد الترجمة لتيسير الوصول إلى أعماله.",
+    "example": "مصلح سالم في قيد رواية من يصنع الأقدار.",
+    "path": "article-deir-musleh-abdulrazzaq-salem-rida-author-forms.html",
+    "keywords": [
+      "القيد الفهرسي",
+      "صفحة العنوان",
+      "مصلح سالم"
+    ],
+    "category": "مصطلحات التوثيق"
   }
 ]

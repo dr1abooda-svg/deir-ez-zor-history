@@ -1619,5 +1619,140 @@
     },
     "synthesis": "تفيد المقابلة في طلب محضر الاستلام وجرد المحالّ عند محور العودة.",
     "followup": "deir-jbeila-market-road-paving-and-occupation"
+  },
+  {
+    "id": "kitabjian-marriage-license-and-family-archive",
+    "title": "رخصة الزواج وسرد مجموعة كتابجيان",
+    "question": "أيّ معلومة يحملها تاريخ الرخصة؟",
+    "left": {
+      "source": "houshamadyan-kitabdjian-matosian-marriage-licence",
+      "finding": "صورة مؤرّخة لإصدار رخصة باسم آرتين وبياتريس."
+    },
+    "right": {
+      "source": "houshamadyan-kitabjian-family-1909-and-1925",
+      "finding": "سرد أسري يصل بين الأسماء وبطاقات الإقامة."
+    },
+    "synthesis": "تثبت الوثيقة تاريخ إصدارها، ويضيف السرد مواضع انتقال الأسرة.",
+    "followup": "deir-kitabjian-marriage-licence-and-entry"
+  },
+  {
+    "id": "loucia-intake-image-and-research",
+    "title": "صورة القيد ونقل قيد لوسيا",
+    "question": "أين يرد خبر الأمّ في القيد؟",
+    "left": {
+      "source": "agmi-loucia-meguerditchian-aleppo-intake-1931",
+      "finding": "تُقرأ الصلة في صورة القيد المعروضة."
+    },
+    "right": {
+      "source": "agmc-loucia-intake-research-2026",
+      "finding": "يعرض قيد AS-09 في قراءة بحثيّة للسجلّ."
+    },
+    "synthesis": "يتتبّع المقال موضع العلاقة في السجلّ ويُبقي البحث عن اسم الأمّ مفتوحًا.",
+    "followup": "deir-loucia-intake-maternal-name-file"
+  },
+  {
+    "id": "aida-azawi-university-and-local-account",
+    "title": "اسم عايدة في الرواية والفهرس الجامعي",
+    "question": "كيف يتّصل اسم المؤلّفة بصيغته العربيّة؟",
+    "left": {
+      "source": "ninar-deir-womens-education",
+      "finding": "صيغة عربيّة ومسار دراسيّ يذكر جامعة غرايفسفالد."
+    },
+    "right": {
+      "source": "greifswald-catalogue-aida-azawi-thesis-1971",
+      "finding": "صيغة Azawi, Aida ورقم حفظ وموضوع أطروحة."
+    },
+    "synthesis": "تجتمع بيانات الاسم والجامعة، ويثبت الفهرس سنة الأطروحة.",
+    "followup": "deir-aida-azawi-greifswald-title-page"
+  },
+  {
+    "id": "tibb-alqulub-rabia-and-cinii",
+    "title": "أسماء الأسرة وبيان المشتركين في طبّ القلوب",
+    "question": "ما الصلة التي يرويها النصّ وما الدور الذي يثبته الفهرس؟",
+    "left": {
+      "source": "usul-tibb-alqulub-rabia-alizzi-kin-statement",
+      "finding": "تذكر المقدّمة رابعة وزوجها علاء الدين."
+    },
+    "right": {
+      "source": "cinii-risalat-tibb-alqulub-publication-entry",
+      "finding": "يعيّن بيان المسؤوليّة أدوار أصحاب الأسماء في إصدار بغداد."
+    },
+    "synthesis": "تُقرأ القرابة في متن المقدّمة، وتُعزى أدوار النشر والشرح إلى بيان الطبعة.",
+    "followup": "deir-rabia-alizzi-marriage-date"
+  },
+  {
+    "id": "azzawi-two-zuhair-memoir-readings",
+    "title": "اسم زهير بين قراءتين لمذكّرات ثابت عزّاوي",
+    "question": "كيف تعيّن كلّ قراءة موضع اسم زهير من عائلة ثابت؟",
+    "left": {
+      "source": "hanna-deir-thabet-azzawi-memoirs-2018",
+      "finding": "ترد صلة ابن الأخ في عرض المذكّرات."
+    },
+    "right": {
+      "source": "alnnour-1133-azzawi-handwritten-memoirs",
+      "finding": "ترد الإحالة إلى الابن في عرض المخطوط."
+    },
+    "synthesis": "تحفظ البطاقة الوصفين، وتطلب اسم صاحب كلّ إحالة وقيدها.",
+    "followup": "deir-azzawi-zuhair-son-and-nephew-distinction"
+  },
+  {
+    "id": "tawfiq-sawaf-cards-1935",
+    "title": "توفيق الصوّاف بين بطاقة المعرّف ومدخل الاسم",
+    "question": "أيّ وظيفة حمل توفيق إلى مدرسة الدير سنة ١٩٣٥؟",
+    "left": {
+      "source": "sawaf-index-id-tawfiq-212",
+      "finding": "تذكر البطاقة الإدارة."
+    },
+    "right": {
+      "source": "sawaf-index-name-tawfiq",
+      "finding": "تذكر صفحة ترتيب الأسماء عمله مدرّسًا."
+    },
+    "synthesis": "يُحال اختلاف المسمّى إلى قرار المعارف المؤرّخ، وتُحفظ سنة العمل.",
+    "followup": "deir-tawfiq-sawaf-deir-education-appointment-1935"
+  },
+  {
+    "id": "musleh-salem-author-and-catalogue",
+    "title": "اسم مصلح في الترجمة وفهرس الرواية",
+    "question": "ما صيغة اسم المؤلّف في قيد الكتاب؟",
+    "left": {
+      "source": "khafaji-musleh-salem-rida-author-name",
+      "finding": "تسوق الترجمة الاسم المطوّل وتذكر الرواية."
+    },
+    "right": {
+      "source": "msila-library-musleh-salem-catalogue",
+      "finding": "تعرض المكتبة صيغة مصلح سالم لقيد الكتاب."
+    },
+    "synthesis": "يُفهرس الاسمان للبحث ويُطلب غلاف مؤرّخ أو صفحة عنوان.",
+    "followup": "deir-musleh-salem-original-title-page"
+  },
+  {
+    "id": "thabet-modleji-dictionary-and-singing-profile",
+    "title": "ثابت المدلجي في ترجمة المنشد والمعجم",
+    "question": "كيف يختلف رسم اسم صاحب الترجمة بين الموردين؟",
+    "left": {
+      "source": "mounshid-deir-thabet-modlej-two-names",
+      "finding": "تُورد الترجمة ثابت زكي المدلجي وتذكر صيغة ثابت مدلج."
+    },
+    "right": {
+      "source": "mohammadkhair-modern-authors-azzawi-modleji",
+      "finding": "يبدأ المدخل باسم ثابت المدلجي."
+    },
+    "synthesis": "تُحفظ الصيغ كما وردت في الموردين ويُطلب قيد يوثّق الاسم المركّب.",
+    "followup": "deir-modleji-legal-register-and-author-form"
+  },
+  {
+    "id": "khirmah-eoh-qisetna-chronology",
+    "title": "خرمة الحمد وتأريخ الروايتين",
+    "question": "ما أقدم شاهد يؤرّخ لقب خرمة والمرثيّة المنسوبة إليها؟",
+    "left": {
+      "source": "eoh-deir-khirmah-sulaiman-alhamad",
+      "finding": "تقدير لميلادها نحو ١٨٠٠."
+    },
+    "right": {
+      "source": "qisetna-yasser-chouhan-deir-women-memory",
+      "finding": "خبر مرثيّة يُعزى إلى سنة ١٩٢٥."
+    },
+    "synthesis": "يظلّ تأريخ السيرة والمرثيّة محتاجًا إلى أصل مؤرّخ.",
+    "followup": "deir-khirmah-ritha-first-attestation"
   }
 ]

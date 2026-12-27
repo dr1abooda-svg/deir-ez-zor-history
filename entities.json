@@ -2195,5 +2195,667 @@
     "links": [],
     "period": "ottoman",
     "type": "شخص"
+  },
+  {
+    "id": "farhan-abuhaf-abu-salih",
+    "name": "فرحان الفيّاض الكنج الأبوهف",
+    "aliases": [
+      "أبو صالح",
+      "فرحان الفيّاض الكنج المحمّد الأبوهف"
+    ],
+    "summary": "تجمع ترجمته اسمَه المطوّل وكنية أبي صالح، وتورد أسماء أولاده.",
+    "relation": "تقرأ الدراسة الصلة بين الأسماء وقيود الدور في الرشديّة.",
+    "refs": [
+      "syrmh-deir-farhan-abuhaf-kunya-family",
+      "khafaji-rashdiyah-fayyad-divan-2018"
+    ],
+    "places": [
+      "deir",
+      "rashdiyah"
+    ],
+    "articles": [
+      "deir-abu-salih-farhan-abuhaf-kin-names"
+    ],
+    "events": [],
+    "roles": [],
+    "links": [],
+    "period": "modern",
+    "type": "شخص"
+  },
+  {
+    "id": "siham-rashad-aghi",
+    "name": "سهام رشاد آغي",
+    "aliases": [
+      "سهام آغي",
+      "سهام آغي رشاد"
+    ],
+    "summary": "طبيبة ديريّة تذكر الرواية اسم والدها ودراستها الجامعيّة بدمشق.",
+    "relation": "تسمّي الترجمة رشاد آغي والدًا لها، وتعرض اختصاصها النسائي.",
+    "refs": [
+      "khafaji-deir-siham-rashad-aghi-profile"
+    ],
+    "places": [
+      "deir",
+      "damascus-city"
+    ],
+    "articles": [
+      "deir-siham-rashad-aghi-two-generation-profile"
+    ],
+    "events": [],
+    "roles": [],
+    "links": [],
+    "period": "modern",
+    "type": "شخص"
+  },
+  {
+    "id": "rabia-ahmad-alizzi",
+    "name": "رابعة بنت أحمد العزّي",
+    "aliases": [
+      "رابعة العزّي",
+      "السيدة رابعة"
+    ],
+    "summary": "ترد في مقدّمة طبّ القلوب زوجةً لعلاء الدين النقشبندي وأمًّا لأبنائه المسمّين.",
+    "relation": "تصل رواية الأسرة بين دير الزور وبيارة.",
+    "refs": [
+      "usul-tibb-alqulub-rabia-alizzi-kin-statement",
+      "usul-tibb-alqulub-ahraar-family-note"
+    ],
+    "places": [
+      "deir",
+      "biyara-naqshbandi-town"
+    ],
+    "articles": [
+      "deir-rabia-ahmad-alizzi-marriage-and-biyara",
+      "deir-ahraar-naqshbandi-maternal-uncle-book"
+    ],
+    "events": [],
+    "roles": [],
+    "links": [],
+    "period": "modern",
+    "type": "شخص"
+  },
+  {
+    "id": "abdullah-ahraar-alizzi",
+    "name": "عبد الله أحرار العزّي",
+    "aliases": [
+      "عبد الله أحرار",
+      "عبدالله أحرار العزّى"
+    ],
+    "summary": "تسمّيه مقدّمة طبّ القلوب خالًا لأبناء رابعة وعلاء الدين.",
+    "relation": "يضبط النصّ صلة الخؤولة ويتيح فصلها عن أدوار مؤلّفي الكتاب وناشريه.",
+    "refs": [
+      "usul-tibb-alqulub-ahraar-family-note",
+      "cinii-risalat-tibb-alqulub-publication-entry"
+    ],
+    "places": [
+      "deir"
+    ],
+    "articles": [
+      "deir-ahraar-naqshbandi-maternal-uncle-book",
+      "deir-rabia-ahmad-alizzi-marriage-and-biyara"
+    ],
+    "events": [],
+    "roles": [],
+    "links": [],
+    "period": "modern",
+    "type": "شخص"
+  },
+  {
+    "id": "haydar-muhammad-said-arfi",
+    "name": "حيدر محمّد سعيد العرفي",
+    "aliases": [
+      "حيدر العرفي"
+    ],
+    "summary": "ابن محمّد سعيد العرفي، تولّى وفق ترجمته عنايةً بآثار والده.",
+    "relation": "تتناول الدراسة عمله في النشر وكتاب قبسات من آثار العرفي.",
+    "refs": [
+      "khafaji-haydar-arfi-parent-and-editing",
+      "alnnour-arfi-reading-house"
+    ],
+    "places": [
+      "deir",
+      "damascus-city"
+    ],
+    "articles": [
+      "deir-haydar-arfi-father-and-editions"
+    ],
+    "events": [],
+    "roles": [],
+    "links": [],
+    "period": "modern",
+    "type": "شخص"
+  },
+  {
+    "id": "arif-aliwi-abu-ahmad",
+    "name": "عارف أحمد العليوي",
+    "aliases": [
+      "أبو أحمد",
+      "عارف عليوي"
+    ],
+    "summary": "تذكر ترجمته عمله في سوق الدير وتضمّ كنيته وكنية أمّه.",
+    "relation": "يحفظ خبر والديه اسم أحمد وكنية أمّ عارف كما وردا في الترجمة.",
+    "refs": [
+      "khafaji-arif-aliwi-abu-ahmad-biography"
+    ],
+    "places": [
+      "deir",
+      "covered-market"
+    ],
+    "articles": [
+      "deir-arif-aliwi-abu-ahmad-and-umm-arif"
+    ],
+    "events": [],
+    "roles": [],
+    "links": [],
+    "period": "modern",
+    "type": "شخص"
+  },
+  {
+    "id": "abd-aljabbar-almufti",
+    "name": "عبد الجبّار المفتي",
+    "aliases": [
+      "عبد الجبار محمد سعيد المفتي"
+    ],
+    "summary": "تذكر الترجمة تعلّمه على والده محمّد سعيد المفتي وإجازته سنة ١٩٦١.",
+    "relation": "يجمع المصدر صلة الأبوة وعلاقة التعليم.",
+    "refs": [
+      "khafaji-al-mufti-abd-aljabbar-and-father"
+    ],
+    "places": [
+      "deir"
+    ],
+    "articles": [
+      "deir-abd-aljabbar-almufti-father-ijaza-1961"
+    ],
+    "events": [
+      "almufti-ijaza-1961"
+    ],
+    "roles": [],
+    "links": [],
+    "period": "modern",
+    "type": "شخص"
+  },
+  {
+    "id": "rizqiya-khaled-hasan-effendi",
+    "name": "رزقيّة خالد حسن أفندي",
+    "aliases": [
+      "رزقية حسن أفندي"
+    ],
+    "summary": "معلّمة تذكر ترجمة حسن الرمضان صلتها به وعملها بين الدير والرقّة.",
+    "relation": "ترد الزوجيّة وإدارة مدرسة في خبر واحد.",
+    "refs": [
+      "syrmh-hasan-ramadan-rizqiya-marriage"
+    ],
+    "places": [
+      "deir",
+      "raqqa"
+    ],
+    "articles": [
+      "deir-rizqiya-khaled-hasan-effendi-raqqa-marriage"
+    ],
+    "events": [],
+    "roles": [],
+    "links": [],
+    "period": "modern",
+    "type": "شخص"
+  },
+  {
+    "id": "musleh-salem-rida",
+    "name": "مصلح عبد الرزّاق السالم الرضا",
+    "aliases": [
+      "مصلح سالم",
+      "مصلح السالم"
+    ],
+    "summary": "مؤلّف ديريّ وترجمة معنيّة بصيغة اسمه في النشر.",
+    "relation": "يقترن قيد رواية من يصنع الأقدار بصيغة مصلح سالم.",
+    "refs": [
+      "khafaji-musleh-salem-rida-author-name",
+      "msila-library-musleh-salem-catalogue",
+      "gbooks-musleh-salem-makes-destinies-1983"
+    ],
+    "places": [
+      "deir"
+    ],
+    "articles": [
+      "deir-musleh-abdulrazzaq-salem-rida-author-forms"
+    ],
+    "events": [
+      "musleh-salem-book-1983"
+    ],
+    "roles": [],
+    "links": [],
+    "period": "modern",
+    "type": "شخص"
+  },
+  {
+    "id": "khirmah-sulaiman-alhamad",
+    "name": "خرمة بنت سليمان الحمد",
+    "aliases": [
+      "خرمة الحمد",
+      "القاصودة"
+    ],
+    "summary": "ترد في موادّ الذاكرة المحليّة باسمها ولقب القاصودة.",
+    "relation": "تراجع الدراسة نسبة المرثيّة والتأطير الزمني المختلف بين الروايتين.",
+    "refs": [
+      "eoh-deir-khirmah-sulaiman-alhamad",
+      "qisetna-yasser-chouhan-deir-women-memory"
+    ],
+    "places": [
+      "deir",
+      "old-deir"
+    ],
+    "articles": [
+      "deir-khirmah-sulaiman-alhamad-qasouda-name"
+    ],
+    "events": [],
+    "roles": [],
+    "links": [],
+    "period": "modern",
+    "type": "شخص"
+  },
+  {
+    "id": "anna-doudou-ashekian",
+    "name": "آنّا دودو أشيكيان",
+    "aliases": [
+      "دودو أشيكيان",
+      "آنا آغاجانيان"
+    ],
+    "summary": "تسمّي المجموعة آنّا زوجة كارابيد آغاجانيان وأمّ بيدروس.",
+    "relation": "يدخل خبر بيدروس في دير الزور ضمن مسار الأسرة الذي تحفظه المجموعة.",
+    "refs": [
+      "houshamadyan-ashekian-aghadjanian-anna-doudou"
+    ],
+    "places": [
+      "deir",
+      "kayseri-kitabjian-origin"
+    ],
+    "articles": [
+      "deir-anna-doudou-ashekian-aghadjanian-marriage"
+    ],
+    "events": [
+      "anna-family-deir-c1915"
+    ],
+    "roles": [],
+    "links": [],
+    "period": "ottoman",
+    "type": "شخص"
+  },
+  {
+    "id": "johar-aslanian-mamigonian",
+    "name": "جوهر أصلانيان",
+    "aliases": [
+      "هيلين",
+      "جوهر ماميغونيان"
+    ],
+    "summary": "ترد بصيغتين للاسم في مجموعة الأسرة التي تسمّي والدتها كوهار مرجانيان.",
+    "relation": "تتتبّع الدراسة صيغ الاسم ومراحل الإقامة بين الدير وحلب.",
+    "refs": [
+      "houshamadyan-johar-aslanian-names-deir"
+    ],
+    "places": [
+      "deir",
+      "aleppo-city",
+      "kharpout-historic-town"
+    ],
+    "articles": [
+      "deir-johar-aslanian-helen-names-and-aleppo"
+    ],
+    "events": [
+      "johar-yervant-aleppo-1919"
+    ],
+    "roles": [],
+    "links": [],
+    "period": "modern",
+    "type": "شخص"
+  },
+  {
+    "id": "artin-harutune-kitabjian",
+    "name": "آرتين كتابجيان",
+    "aliases": [
+      "هاروتون كتابجيان",
+      "Artin Kitabjian"
+    ],
+    "summary": "يسرد عمله مع والده كريكور في صياغة الذهب بدير الزور، وتسمّيه رخصة زواج صادرة في حلب.",
+    "relation": "تجمع دراستاه رواية المهنة وقراءة رخصة الزواج.",
+    "refs": [
+      "houshamadyan-kitabjian-ucla-interview-deir-pages",
+      "houshamadyan-kitabjian-family-1909-and-1925",
+      "houshamadyan-kitabdjian-matosian-marriage-licence"
+    ],
+    "places": [
+      "deir",
+      "aleppo-city",
+      "kayseri-kitabjian-origin"
+    ],
+    "articles": [
+      "deir-artin-kitabjian-and-father-krikor",
+      "deir-kitabdjian-matosian-1925-marriage-licence"
+    ],
+    "events": [
+      "kitabjian-licence-aleppo-1925"
+    ],
+    "roles": [],
+    "links": [
+      {
+        "to": "beatrice-matosian-kitabjian",
+        "label": "طرفا رخصة زواج سنة ١٩٢٥",
+        "source": "houshamadyan-kitabdjian-matosian-marriage-licence"
+      }
+    ],
+    "period": "modern",
+    "type": "شخص"
+  },
+  {
+    "id": "beatrice-matosian-kitabjian",
+    "name": "بياتريس ماتوسيان",
+    "aliases": [
+      "Beatrice Matossian",
+      "بياتريس كتابجيان"
+    ],
+    "summary": "تظهر باسمها في صورة رخصة زواج صادرة عن مطرانيّة الأرمن بحلب.",
+    "relation": "وثيقة مؤرّخة تسمي بياتريس وآرتين كتابجيان.",
+    "refs": [
+      "houshamadyan-kitabdjian-matosian-marriage-licence",
+      "houshamadyan-kitabjian-family-1909-and-1925"
+    ],
+    "places": [
+      "aleppo-city"
+    ],
+    "articles": [
+      "deir-kitabdjian-matosian-1925-marriage-licence"
+    ],
+    "events": [
+      "kitabjian-licence-aleppo-1925"
+    ],
+    "roles": [],
+    "links": [
+      {
+        "to": "artin-harutune-kitabjian",
+        "label": "طرفا رخصة زواج سنة ١٩٢٥",
+        "source": "houshamadyan-kitabdjian-matosian-marriage-licence"
+      }
+    ],
+    "period": "modern",
+    "type": "شخص"
+  },
+  {
+    "id": "loucia-kevork-meguerditchian",
+    "name": "لوسيا بنت كيفورك مكرديجيان",
+    "aliases": [
+      "Loucia",
+      "لوسيا مكرديجيان"
+    ],
+    "summary": "يسمّيها قيد حلب المؤرّخ سنة ١٩٣١ ويذكر فيه والدها.",
+    "relation": "يدوّن السجلّ خبر انفصالها عن أمّها بدير الزور، ويظلّ اسم الأمّ موضوع متابعة.",
+    "refs": [
+      "agmi-loucia-meguerditchian-aleppo-intake-1931",
+      "agmc-loucia-intake-research-2026"
+    ],
+    "places": [
+      "aleppo-city",
+      "deir"
+    ],
+    "articles": [
+      "deir-loucia-kevork-intake-record-maternal-link"
+    ],
+    "events": [
+      "loucia-aleppo-intake-1931"
+    ],
+    "roles": [],
+    "links": [],
+    "period": "modern",
+    "type": "شخص"
+  },
+  {
+    "id": "lousin-basmajian-mariam",
+    "name": "لوسين باصماجيان",
+    "aliases": [
+      "مريم",
+      "لوسين"
+    ],
+    "summary": "تظهر باسم مريم أيضًا في رواية عائلية تتناول لقاءها بابنتها يِبراكسِي.",
+    "relation": "تصل الرواية بين الدير والنبعين بكسب.",
+    "refs": [
+      "aztag-lousin-yebraksee-deir-reunion-narrative"
+    ],
+    "places": [
+      "deir",
+      "kasab-nabain-memory-site"
+    ],
+    "articles": [
+      "deir-lousin-mariam-and-yebraksee-keghanous"
+    ],
+    "events": [],
+    "roles": [],
+    "links": [],
+    "period": "modern",
+    "type": "شخص"
+  },
+  {
+    "id": "thabet-rashid-azzawi",
+    "name": "ثابت رشيد عزّاوي",
+    "aliases": [
+      "أبو زهير",
+      "ثابت العزّاوي"
+    ],
+    "summary": "صاحب مذكّرات ترد في عرضين منشورين، وتذكر التراجم كنيته.",
+    "relation": "تُحفظ صيغ الإحالة إلى زهير في العرضين مع طلب سند يعيّن الصلة.",
+    "refs": [
+      "hanna-deir-thabet-azzawi-memoirs-2018",
+      "alnnour-1133-azzawi-handwritten-memoirs",
+      "mohammadkhair-modern-authors-azzawi-modleji"
+    ],
+    "places": [
+      "deir"
+    ],
+    "articles": [
+      "deir-thabet-azzawi-abu-zuhair-and-two-relations"
+    ],
+    "events": [],
+    "roles": [],
+    "links": [],
+    "period": "modern",
+    "type": "شخص"
+  },
+  {
+    "id": "thabet-zaki-modleji",
+    "name": "ثابت المدلجي",
+    "aliases": [
+      "ثابت زكي المدلجي",
+      "ثابت مدلج"
+    ],
+    "summary": "منشد تعرض ترجمة محليّة اسمه المركّب وصيغته المتداولة.",
+    "relation": "يقابل التحقيق ترجمة المنشد بمدخل معجم المؤلّفين.",
+    "refs": [
+      "mounshid-deir-thabet-modlej-two-names",
+      "mohammadkhair-modern-authors-azzawi-modleji"
+    ],
+    "places": [
+      "deir",
+      "aleppo-city"
+    ],
+    "articles": [
+      "deir-thabet-modleji-name-variants"
+    ],
+    "events": [],
+    "roles": [],
+    "links": [],
+    "period": "modern",
+    "type": "شخص"
+  },
+  {
+    "id": "aida-azawi-medical-author",
+    "name": "عايدة عزّاوي",
+    "aliases": [
+      "Aida Azawi",
+      "عايدة عزاوي"
+    ],
+    "summary": "تصف الرواية المحليّة دراستها في غرايفسفالد، وتورد القائمة الجامعيّة أطروحتها سنة ١٩٧١.",
+    "relation": "تضبط الدراسة رسم الاسم كما فُهرس ورمز حفظ الأطروحة.",
+    "refs": [
+      "greifswald-catalogue-aida-azawi-thesis-1971",
+      "ninar-deir-womens-education"
+    ],
+    "places": [
+      "deir",
+      "aleppo-city"
+    ],
+    "articles": [
+      "deir-aida-azawi-medical-thesis-catalogue"
+    ],
+    "events": [
+      "azawi-greifswald-thesis-1971"
+    ],
+    "roles": [],
+    "links": [],
+    "period": "modern",
+    "type": "شخص"
+  },
+  {
+    "id": "layla-najm-al-din-modlej",
+    "name": "ليلى نجم الدين المدلج",
+    "aliases": [
+      "ليلى مدلجي",
+      "ليلى نجم الدين عبد الله الدرويش المدلج"
+    ],
+    "summary": "معلّمة تذكر الرواية دراستها في بغداد وإدارتها ثانويّة البنات بالدير.",
+    "relation": "تسمّي الرواية نجم الدين والدها وتذكر عمله في التعليم.",
+    "refs": [
+      "ninar-deir-womens-education"
+    ],
+    "places": [
+      "deir",
+      "baghdad-city"
+    ],
+    "articles": [
+      "deir-layla-najm-al-din-modlej-and-father"
+    ],
+    "events": [
+      "layla-modlej-baghdad-graduation-1952",
+      "layla-modlej-deir-headship-1961"
+    ],
+    "roles": [],
+    "links": [],
+    "period": "modern",
+    "type": "شخص"
+  },
+  {
+    "id": "saleha-hajj-mahyiddin",
+    "name": "صالحة بنت الحاج محيي الدين",
+    "aliases": [
+      "صالحة بنت الحاج محي الدين"
+    ],
+    "summary": "تربط الرواية مسيرتها من الموصل إلى دير الزور وتعليم القراءة والكتابة في البيوت.",
+    "relation": "تسمّي سليم عبد الله بكر زوجًا لها، وفاطمة ابنة شاركتها في التعليم.",
+    "refs": [
+      "ninar-deir-womens-education"
+    ],
+    "places": [
+      "deir",
+      "sheikh-yasin",
+      "mosul-city"
+    ],
+    "articles": [
+      "deir-saleha-mahyiddin-and-saleem-family-education",
+      "deir-fatima-saleem-bakr-family-three-generations"
+    ],
+    "events": [
+      "saleha-arrival-deir-1875",
+      "saleha-house-teaching-until-1941"
+    ],
+    "roles": [],
+    "links": [
+      {
+        "to": "fatima-salim-abdullah-bakr",
+        "label": "الأمّ وابنتها في رواية التعليم",
+        "source": "ninar-deir-womens-education"
+      }
+    ],
+    "period": "ottoman",
+    "type": "شخص"
+  },
+  {
+    "id": "fatima-salim-abdullah-bakr",
+    "name": "فاطمة بنت سليم عبد الله بكر",
+    "aliases": [
+      "فاطمة بكر",
+      "فاطمة السليم"
+    ],
+    "summary": "ترتبط في رواية التعليم بمساعدة أمّها صالحة وترد بأسماء أهل بيتها.",
+    "relation": "يسمّي النصّ خالد رشيد بكر زوجها وسليمان ابنها.",
+    "refs": [
+      "ninar-deir-womens-education"
+    ],
+    "places": [
+      "deir",
+      "sheikh-yasin"
+    ],
+    "articles": [
+      "deir-fatima-saleem-bakr-family-three-generations",
+      "deir-saleha-mahyiddin-and-saleem-family-education"
+    ],
+    "events": [],
+    "roles": [],
+    "links": [
+      {
+        "to": "saleha-hajj-mahyiddin",
+        "label": "الابنة وأمّها في رواية التعليم",
+        "source": "ninar-deir-womens-education"
+      }
+    ],
+    "period": "modern",
+    "type": "شخص"
+  },
+  {
+    "id": "hadbaa-al-sabbagh",
+    "name": "هدباء الصبّاغ",
+    "aliases": [
+      "هدباء بنت الصبّاغ",
+      "هدبة"
+    ],
+    "summary": "يظهر اسمها في رواية تعليم الديريّات، وفيها الإحالة إلى صيغة أخو هدبة.",
+    "relation": "تفرد الدراسة لعبارة التعريف بالأخت موضعًا في فهرس الأسماء.",
+    "refs": [
+      "ninar-deir-womens-education"
+    ],
+    "places": [
+      "deir"
+    ],
+    "articles": [
+      "deir-hadbaa-sabbagh-sister-name-form"
+    ],
+    "events": [],
+    "roles": [],
+    "links": [],
+    "period": "modern",
+    "type": "شخص"
+  },
+  {
+    "id": "tawfiq-yahya-al-sawaf",
+    "name": "توفيق يحيى الصوّاف",
+    "aliases": [
+      "توفيق الصواف",
+      "توفيق يحيى عثمان الصوّاف"
+    ],
+    "summary": "تتّفق صفحتا الدليل العائلي على صلته بالتعليم في الدير سنة ١٩٣٥.",
+    "relation": "تختلف الصفحتان في صفة عمله وفي رقم السنة الهجريّة للميلاد.",
+    "refs": [
+      "sawaf-index-id-tawfiq-212",
+      "sawaf-index-name-tawfiq"
+    ],
+    "places": [
+      "deir",
+      "damascus-city"
+    ],
+    "articles": [
+      "deir-tawfiq-sawaf-two-family-indexes-1935"
+    ],
+    "events": [
+      "sawaf-education-deir-1935"
+    ],
+    "roles": [],
+    "links": [],
+    "period": "modern",
+    "type": "شخص"
   }
 ]

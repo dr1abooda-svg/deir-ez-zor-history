@@ -4043,5 +4043,224 @@
     "topic": "مجالس الأحياء",
     "period": "recent",
     "axis": "institutions"
+  },
+  {
+    "id": "anna-family-deir-c1915",
+    "title": "خبر بيدروس في رواية أسرة آغاجانيان",
+    "date": "نحو ١٩١٥",
+    "iso": "1915",
+    "sort": 1915,
+    "precision": "approx",
+    "source": "houshamadyan-ashekian-aghadjanian-anna-doudou",
+    "article": "deir-anna-doudou-ashekian-aghadjanian-marriage",
+    "places": [
+      "deir"
+    ],
+    "where": "دير الزور",
+    "description": "تضع رواية الأسرة خبر وفاة بيدروس، ابن آنّا وكارابيد، في دير الزور نحو هذه السنة.",
+    "topic": "روايات الأسر",
+    "period": "ottoman",
+    "axis": "migration"
+  },
+  {
+    "id": "johar-yervant-aleppo-1919",
+    "title": "ولادة يرفانت في حلب وفق رواية جوهر",
+    "date": "١٩١٩",
+    "iso": "1919",
+    "sort": 1919,
+    "precision": "year",
+    "source": "houshamadyan-johar-aslanian-names-deir",
+    "article": "deir-johar-aslanian-helen-names-and-aleppo",
+    "places": [
+      "aleppo-city"
+    ],
+    "where": "حلب",
+    "description": "تؤرّخ مجموعة الأسرة ولادة يرفانت، ابن جوهر، في حلب سنة ١٩١٩.",
+    "topic": "قيود الأسرة",
+    "period": "modern",
+    "axis": "migration"
+  },
+  {
+    "id": "kitabjian-licence-aleppo-1925",
+    "title": "إصدار رخصة زواج آرتين وبياتريس",
+    "date": "١٦ أيلول ١٩٢٥",
+    "iso": "1925-09-16",
+    "sort": 1925.7068493150684,
+    "precision": "day",
+    "source": "houshamadyan-kitabdjian-matosian-marriage-licence",
+    "article": "deir-kitabdjian-matosian-1925-marriage-licence",
+    "places": [
+      "aleppo-city"
+    ],
+    "where": "مطرانيّة الأرمن في حلب",
+    "description": "يظهر في صورة الرخصة اسما آرتين كتابجيان وبياتريس ماتوسيان وتاريخ إصدارها.",
+    "topic": "رخص الزواج",
+    "period": "modern",
+    "axis": "people"
+  },
+  {
+    "id": "loucia-aleppo-intake-1931",
+    "title": "تدوين قيد لوسيا في سجلّ حلب",
+    "date": "٢١ كانون الثاني ١٩٣١",
+    "iso": "1931-01-21",
+    "sort": 1931.054794520548,
+    "precision": "day",
+    "source": "agmi-loucia-meguerditchian-aleppo-intake-1931",
+    "article": "deir-loucia-kevork-intake-record-maternal-link",
+    "places": [
+      "aleppo-city",
+      "deir"
+    ],
+    "where": "حلب ودير الزور",
+    "description": "تتضمّن الوثيقة اسم الأب وخبر انفصال لوسيا عن أمّها في دير الزور.",
+    "topic": "قيود الإغاثة",
+    "period": "modern",
+    "axis": "migration"
+  },
+  {
+    "id": "sawaf-education-deir-1935",
+    "title": "عمل توفيق الصوّاف في التعليم بدير الزور",
+    "date": "١٩٣٥",
+    "iso": "1935",
+    "sort": 1935,
+    "precision": "year",
+    "source": "sawaf-index-id-tawfiq-212",
+    "article": "deir-tawfiq-sawaf-two-family-indexes-1935",
+    "places": [
+      "deir"
+    ],
+    "where": "دير الزور",
+    "description": "تتّفق صفحتا الفهرس العائلي على المكان والسنة وتختلفان في وصف وظيفته.",
+    "topic": "التعليم",
+    "period": "modern",
+    "axis": "institutions"
+  },
+  {
+    "id": "saleha-arrival-deir-1875",
+    "title": "مجيء صالحة بنت الحاج محيي الدين من الموصل",
+    "date": "١٨٧٥",
+    "iso": "1875",
+    "sort": 1875,
+    "precision": "year",
+    "source": "ninar-deir-womens-education",
+    "article": "deir-saleha-mahyiddin-and-saleem-family-education",
+    "places": [
+      "mosul-city",
+      "deir"
+    ],
+    "where": "الموصل ودير الزور",
+    "description": "تؤرّخ الرواية قدوم صالحة إلى دير الزور مع والدها، وتذكر عمله في السجلّ المدنيّ.",
+    "topic": "مسارات الأسرة",
+    "period": "ottoman",
+    "axis": "migration"
+  },
+  {
+    "id": "saleha-house-teaching-until-1941",
+    "title": "نهاية عمل صالحة في التعليم وفق الرواية",
+    "date": "١٩٤١",
+    "iso": "1941",
+    "sort": 1941,
+    "precision": "year",
+    "source": "ninar-deir-womens-education",
+    "article": "deir-saleha-mahyiddin-and-saleem-family-education",
+    "places": [
+      "deir",
+      "sheikh-yasin"
+    ],
+    "where": "حيّ الشيخ ياسين",
+    "description": "تذكر المادّة استمرار تعليم صالحة البنات القراءة والكتابة حتى سنة وفاتها.",
+    "topic": "التعليم",
+    "period": "modern",
+    "axis": "institutions"
+  },
+  {
+    "id": "layla-modlej-baghdad-graduation-1952",
+    "title": "تخرّج ليلى المدلج من كلية العلوم",
+    "date": "١٩٥٢",
+    "iso": "1952",
+    "sort": 1952,
+    "precision": "year",
+    "source": "ninar-deir-womens-education",
+    "article": "deir-layla-najm-al-din-modlej-and-father",
+    "places": [
+      "baghdad-city"
+    ],
+    "where": "بغداد",
+    "description": "تؤرّخ رواية تعليم الديريّات نيلها الشهادة في بغداد بهذه السنة.",
+    "topic": "التعليم",
+    "period": "modern",
+    "axis": "institutions"
+  },
+  {
+    "id": "layla-modlej-deir-headship-1961",
+    "title": "عودة ليلى المدلج إلى ثانويّة البنات",
+    "date": "١٩٦١",
+    "iso": "1961",
+    "sort": 1961,
+    "precision": "year",
+    "source": "ninar-deir-womens-education",
+    "article": "deir-layla-najm-al-din-modlej-and-father",
+    "places": [
+      "deir"
+    ],
+    "where": "دير الزور",
+    "description": "تذكر الرواية عودتها إلى الدير لإدارة ثانويّة البنات في هذه السنة.",
+    "topic": "التعليم",
+    "period": "modern",
+    "axis": "institutions"
+  },
+  {
+    "id": "almufti-ijaza-1961",
+    "title": "إجازة عبد الجبّار المفتي من والده في الترجمة",
+    "date": "١٩٦١",
+    "iso": "1961",
+    "sort": 1961,
+    "precision": "year",
+    "source": "khafaji-al-mufti-abd-aljabbar-and-father",
+    "article": "deir-abd-aljabbar-almufti-father-ijaza-1961",
+    "places": [
+      "deir"
+    ],
+    "where": "دير الزور",
+    "description": "تنسب الترجمة الإجازة إلى الأب محمّد سعيد المفتي وتؤرّخها بالسنة.",
+    "topic": "الإجازات العلميّة",
+    "period": "modern",
+    "axis": "people"
+  },
+  {
+    "id": "azawi-greifswald-thesis-1971",
+    "title": "فهرسة أطروحة عايدة عزّاوي لسنة ١٩٧١",
+    "date": "١٩٧١",
+    "iso": "1971",
+    "sort": 1971,
+    "precision": "year",
+    "source": "greifswald-catalogue-aida-azawi-thesis-1971",
+    "article": "deir-aida-azawi-medical-thesis-catalogue",
+    "places": [
+      "deir"
+    ],
+    "where": "جامعة غرايفسفالد",
+    "description": "يورد الفهرس صيغة Aida Azawi في قيد يتناول بنية النظام الصحّي في سورية وتطوّره.",
+    "topic": "التعليم الجامعي",
+    "period": "modern",
+    "axis": "institutions"
+  },
+  {
+    "id": "musleh-salem-book-1983",
+    "title": "صدور رواية من يصنع الأقدار وفق الفهرس",
+    "date": "١٩٨٣",
+    "iso": "1983",
+    "sort": 1983,
+    "precision": "year",
+    "source": "gbooks-musleh-salem-makes-destinies-1983",
+    "article": "deir-musleh-abdulrazzaq-salem-rida-author-forms",
+    "places": [
+      "deir"
+    ],
+    "where": "فهرس الكتاب المرتبط بمؤلّف ديريّ",
+    "description": "يؤرّخ Google Books طبعة الرواية ويورد اسم المؤلّف بصيغة مصلح سالم.",
+    "topic": "النشر",
+    "period": "modern",
+    "axis": "heritage"
   }
 ]
