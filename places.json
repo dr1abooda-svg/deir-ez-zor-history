@@ -7557,5 +7557,100 @@
       "shaafa-cultural-station-reopening-and-library-launch-2026-next",
       "shaafa-library-collection-local-and-diaspora-2026-next"
     ]
+  },
+  {
+    "id": "abu-kamal-fayhaa-square-place",
+    "name": "ساحة الفيحاء في البوكمال",
+    "aliases": [
+      "ساحة الفيحاء",
+      "ساحة الخضر في الفيحاء"
+    ],
+    "kind": "ساحة ومرفق سوق مؤقّت",
+    "description": "تضعها التغطية في مركز البوكمال قرب البلديّة. وذكر المجلس تهيئة مواقع مؤقّتة للباعة ودراسة استعمال الساحة حديقة.",
+    "precision": "تعيين بحسب وصف موضع الساحة في مركز المدينة.",
+    "area": "far",
+    "lat": null,
+    "lon": null,
+    "reference": null,
+    "sources": [
+      "furat-boukamal-fayhaa-rain-and-stalls-april2023",
+      "furat-boukamal-fayhaa-council-statement-nov14-2026"
+    ],
+    "articles": [
+      "abu-kamal-fayhaa-square-vegetable-market-and-park-plan-2026"
+    ],
+    "questions": [
+      "abu-kamal-fayhaa-square-vegetable-market-and-park-plan-2026-next"
+    ]
+  },
+  {
+    "id": "deir-joura-popular-market-street-place",
+    "name": "شارع السوق الشعبيّ في الجورة",
+    "aliases": [
+      "طريق السوق الشعبيّ بدير الزور"
+    ],
+    "kind": "مقطع شارع في خبر تأهيل",
+    "description": "يعيّن الخبر المقطع من النافذة الواحدة إلى مستوصف الثورة في الجورة.",
+    "precision": "تعيين وصفيّ بطرفي المقطع كما يسمّيهما الخبر.",
+    "area": "city",
+    "lat": null,
+    "lon": null,
+    "reference": null,
+    "sources": [
+      "furat-deir-popular-market-street-initial-scope-oct29-2026",
+      "furat-deir-popular-market-street-seven-drainage-points-nov19-2026"
+    ],
+    "articles": [
+      "deir-joura-popular-market-street-drainage-counts-2026"
+    ],
+    "questions": [
+      "deir-joura-popular-market-street-drainage-counts-2026-next"
+    ]
+  },
+  {
+    "id": "deir-electricity-one-stop-window-place",
+    "name": "نافذة شركة كهرباء دير الزور",
+    "aliases": [
+      "النافذة الواحدة في شركة كهرباء دير الزور"
+    ],
+    "kind": "مركز معاملات خدميّة",
+    "description": "افتُتح مبنى النافذة في مقرّ الشركة في كانون الأوّل ٢٠٢٦.",
+    "precision": "موضع وصفيّ داخل مقرّ شركة الكهرباء بحسب خبر الافتتاح.",
+    "area": "city",
+    "lat": null,
+    "lon": null,
+    "reference": null,
+    "sources": [
+      "sana-deir-electricity-one-stop-window-opening-dec2026"
+    ],
+    "articles": [
+      "deir-electricity-window-city-opening-and-satellite-plan-dec2026"
+    ],
+    "questions": [
+      "deir-electricity-window-city-opening-and-satellite-plan-dec2026-next"
+    ]
+  },
+  {
+    "id": "mayadin-emergency-hub-behind-bakery-place",
+    "name": "موضع قسم إسعاف الميادين خلف فرن البلديّة",
+    "aliases": [
+      "موضع قسم الطوارئ التابع لشعبة الهلال الأحمر في الميادين"
+    ],
+    "kind": "مرفق إسعاف في خبر الإنشاء",
+    "description": "يعيّن خبر إنشاء القسم موضعه خلف فرن البلديّة في مدينة الميادين.",
+    "precision": "إحالة وصفيّة إلى المعلم كما ورد في خبر إنشاء المشروع.",
+    "area": "far",
+    "lat": null,
+    "lon": null,
+    "reference": null,
+    "sources": [
+      "furat-mayadin-crescent-emergency-hub-start-oct19-2026"
+    ],
+    "articles": [
+      "mayadin-red-crescent-emergency-hub-construction-oct2026"
+    ],
+    "questions": [
+      "mayadin-red-crescent-emergency-hub-construction-oct2026-next"
+    ]
   }
 ]

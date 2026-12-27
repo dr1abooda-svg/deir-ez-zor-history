@@ -2244,5 +2244,63 @@
       "furat-shaafa-cultural-station-reopening-sequence-oct2026",
       "furat-shaafa-cultural-library-nazzal-july2026"
     ]
+  },
+  {
+    "id": "abu-kamal-ashara-civil-registry-offices",
+    "title": "أمانتا السجلّ المدنيّ في البوكمال والعشارة",
+    "type": "أمانتا أحوال مدنيّة",
+    "summary": "تصف تغطية كانون الأول ٢٠٢٦ افتتاح مقرّين وتجهيزهما لاستقبال المراجعين.",
+    "places": [
+      "abu-kamal",
+      "ashara-terqa"
+    ],
+    "articles": [
+      "abu-kamal-ashara-civil-registry-offices-opening-dec2026"
+    ],
+    "people": [],
+    "events": [
+      "abu-kamal-ashara-civil-registries-opening-2026-12-06"
+    ],
+    "docs": [
+      "furat-boukamal-ashara-civil-registry-opening-dec6-2026"
+    ]
+  },
+  {
+    "id": "deir-electricity-service-window-office",
+    "title": "النافذة الواحدة في شركة كهرباء دير الزور",
+    "type": "مركز معاملات",
+    "summary": "أُعيد فتح المقرّ في كانون الأول ٢٠٢٦ لتجميع معاملات الفواتير والاشتراكات والعدّادات.",
+    "places": [
+      "deir-electricity-one-stop-window-place",
+      "deir"
+    ],
+    "articles": [
+      "deir-electricity-window-city-opening-and-satellite-plan-dec2026"
+    ],
+    "people": [],
+    "events": [
+      "deir-electricity-one-stop-window-opening-2026-12-22"
+    ],
+    "docs": [
+      "sana-deir-electricity-one-stop-window-opening-dec2026"
+    ]
+  },
+  {
+    "id": "mayadin-crescent-emergency-service-hub",
+    "title": "قسم إسعاف شعبة الهلال الأحمر في الميادين",
+    "type": "قسم إسعاف في مرحلة الإنشاء",
+    "summary": "ذكر خبر تشرين الأوّل ٢٠٢٦ بدء الإنشاء خلف فرن البلديّة.",
+    "places": [
+      "mayadin",
+      "mayadin-emergency-hub-behind-bakery-place"
+    ],
+    "articles": [
+      "mayadin-red-crescent-emergency-hub-construction-oct2026"
+    ],
+    "people": [],
+    "events": [],
+    "docs": [
+      "furat-mayadin-crescent-emergency-hub-start-oct19-2026"
+    ]
   }
 ]

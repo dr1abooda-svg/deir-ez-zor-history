@@ -1082,6 +1082,28 @@
       "article": "deir-furati-nafahat-end-list-printed-and-forthcoming-1936",
       "place": "deir",
       "period": "modern"
+    },
+    {
+      "id": "deir-municipal-technical-service-printed-table-1934",
+      "title": "صفحة أنصبة المصلحة الفنيّة للبلديّات",
+      "date": "١٩ كانون الثاني ١٩٣٤",
+      "source": "aco-syrian-municipal-technical-service-distribution-2027-1934",
+      "kind": "جدول في مصدر مطبوع مصوّر",
+      "note": "تظهر حصّة دير الزور بجانب اسمها، وترد الميادين وأبو كمال في مجموعة بلديّات تتساوى حصصها.",
+      "article": "deir-municipal-technical-service-apportionment-1934",
+      "place": "deir",
+      "period": "modern"
+    },
+    {
+      "id": "deir-municipal-loan-consolidation-printed-leaf-1932",
+      "title": "صفحة قرار توحيد قرضَي البلديّة",
+      "date": "١٧ شباط ١٩٣٢",
+      "source": "aco-deir-municipal-loans-consolidated-3969-feb1932",
+      "kind": "خلاصة قرار في كتاب مصوّر",
+      "note": "تظهر الخلاصة في وسط الصفحة المطبوعة ٩٠، وفيها مبلغ القسط والإحالة إلى العاصمة.",
+      "article": "deir-municipal-debt-consolidation-decision-3969-1932",
+      "place": "deir",
+      "period": "modern"
     }
   ],
   "testimonies": [

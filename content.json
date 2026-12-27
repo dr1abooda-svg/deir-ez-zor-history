@@ -1,5 +1,5 @@
 {
-  "version": "37.0.0",
+  "version": "38.0.0",
   "periods": [
     {
       "id": "ancient",
@@ -11100,6 +11100,386 @@
       "url": "https://sana.sy/culture-and-arts/2336806/",
       "note": "تثبت المتابعة حصول التكريم وتصف برنامجه، مع بقاء إصدار الأعمال أو رفعها في سجلّ مستقلّ.",
       "workTitle": "اتحاد الكتاب العرب بدير الزور يكرّم الفائزين بمسابقة «تميم صائب» الأدبية"
+    },
+    {
+      "id": "almashhad-deir-teachers-bir-maajoun-park-rehabilitation-2023",
+      "title": "خبر إعادة فتح حديقتَي المعلّمين وبير معجون",
+      "by": "المشهد أونلاين",
+      "year": 2023,
+      "type": "تغطية صحفيّة",
+      "locator": "الاستهلال وتصريحا رئيس مجلس المدينة ورئيس غرفة التجارة والصناعة",
+      "url": "https://almashhadonline.net/article/65585ca3a6acb",
+      "note": "يسمّي الخبر الحديقتين ويصف تجهيزات التأهيل. ويظهر اختلاف في وحدة تقدير مساحة حديقة المعلّمين داخل الخبر نفسه.",
+      "workTitle": "الحكومة تعيد تأهيل الحدائق في مدينة دير الزور"
+    },
+    {
+      "id": "sana-deir-river-street-cleaning-and-public-spaces-2026",
+      "title": "حملة تنظيف شارع النهر وبرنامج المواقع التالية",
+      "by": "الوكالة العربيّة السوريّة للأنباء",
+      "year": 2026,
+      "type": "خبر عمل خدميّ",
+      "locator": "الفقرات عن موقع النشاط وأدوار الشركاء والمرحلة التالية",
+      "url": "https://sana.sy/locals/2617574/",
+      "note": "يوثّق التقرير النشاط المنظّم في شارع النهر ويسمّي المديريّات المشاركة. ويذكر الحديقة المركزيّة ضمن مواقع المرحلة اللاحقة.",
+      "workTitle": "حملة لتنظيف شارع النهر في دير الزور وتعزيز الوعي البيئي"
+    },
+    {
+      "id": "furat-boukamal-fayhaa-council-statement-nov14-2026",
+      "title": "توضيح مجلس البوكمال عن ساحة الفيحاء",
+      "by": "مجلس مدينة البوكمال، نقلته صحيفة الفرات",
+      "year": "١٤ تشرين الثاني ٢٠٢٦",
+      "type": "بيان بلديّ منشور",
+      "locator": "الفقرات عن صفة الساحة والتهيئة المؤقّتة والمخطّط اللاحق",
+      "url": "https://furat.alwehda.gov.sy/?p=207664",
+      "note": "يصف المجلس المرحلة المؤقتة للباعة ودراسة تحويل الساحة إلى حديقة ضمن مشروع المركز.",
+      "workTitle": "توضيح صادر عن مجلس مدينة البوكمال حول ساحة الفيحاء"
+    },
+    {
+      "id": "furat-boukamal-fayhaa-vegetable-market-works-nov3-2026",
+      "title": "بدء تنظيم ساحة الفيحاء تمهيدًا لاستكمال سوق الخضر",
+      "by": "صحيفة الفرات",
+      "year": "٣ تشرين الثاني ٢٠٢٦",
+      "type": "تغطية ميدانيّة",
+      "locator": "بداية العمل وإزالة الإشغالات والمساطب المقرّرة",
+      "url": "https://furat.alwehda.gov.sy/?p=205614",
+      "note": "يصف الخبر تنظيم الساحة ومرحلة استكمال المساطب لبائعي الخضر كما كانت معلنة يوم نشره.",
+      "workTitle": "بدء تنظيم الساحة العامة في البوكمال وإزالة الإشغالات تمهيدًا لاستكمال سوق الخضار"
+    },
+    {
+      "id": "furat-boukamal-fayhaa-rain-and-stalls-april2023",
+      "title": "باعَة الخضر ومياه المطر في ساحة الفيحاء سنة ٢٠٢٣",
+      "by": "صحيفة الفرات",
+      "year": "٣ نيسان ٢٠٢٣",
+      "type": "تغطية محليّة",
+      "locator": "وصف الساحة وموضعها قرب مبنى البلديّة",
+      "url": "https://furat.alwehda.gov.sy/?p=110294",
+      "note": "يشهد الخبر استعمال الساحة للبيع وتجمّع مياه المطر فيها وقت التغطية.",
+      "workTitle": "طرق للتنقل عبر بحيرة بلدية البوكمال"
+    },
+    {
+      "id": "furat-boukamal-industrial-plot-registry-notice-nov6-2026",
+      "title": "دعوة تدقيق مقاسم البوكمال الصناعيّة",
+      "by": "بلديّة مدينة البوكمال، نقلتها صحيفة الفرات",
+      "year": "٦ تشرين الثاني ٢٠٢٦",
+      "type": "إعلان بلديّ منشور",
+      "locator": "فقرتا نطاق المناطق ومراجعة أصحاب الوثائق وسواهم",
+      "url": "https://furat.alwehda.gov.sy/?p=206118",
+      "note": "تسمّي الدعوة المنطقة الأولى والثانية والملحق وتوضح كيف تُستقبل طلبات تسجيل البيانات في مقرّ البلديّة.",
+      "workTitle": "بلدية البوكمال تدعو أصحاب المقاسم في المناطق الصناعية إلى مراجعتها لتثبيت الملكية"
+    },
+    {
+      "id": "furat-boukamal-livestock-market-abattoir-notice-nov16-2026",
+      "title": "إعلان سوق الماشية وموقع المسلخ في البوكمال",
+      "by": "مجلس مدينة البوكمال، نقلته صحيفة الفرات",
+      "year": "١٦ تشرين الثاني ٢٠٢٦",
+      "type": "إعلان بلديّ منشور",
+      "locator": "الفقرتان الخاصّتان بالسوق والمسلخ والإحالة إلى دفاتر الشروط",
+      "url": "https://furat.alwehda.gov.sy/?p=208063",
+      "note": "ينقل الإعلان طرح تطوير السوق وتجهيز مسلخ في موقع مخصّص ضمنه. تُراجع نتائج الطرح على محضر الإحالة.",
+      "workTitle": "مجلس مدينة البوكمال يعلن طرح سوق الماشية والمسلخ للاستثمار"
+    },
+    {
+      "id": "furat-boukamal-ashara-civil-registry-opening-dec6-2026",
+      "title": "افتتاح أمانتَي السجلّ المدنيّ في البوكمال والعشارة",
+      "by": "محمّد الطرّاد، صحيفة الفرات",
+      "year": "٦ كانون الأول ٢٠٢٦",
+      "type": "تغطية افتتاح",
+      "locator": "مطلع الخبر ووصف تجهيز المبنيين وحضور المحافظة والشؤون المدنيّة",
+      "url": "https://furat.alwehda.gov.sy/?p=211774",
+      "note": "يؤرّخ الخبر تغطية افتتاح أمانتين ويذكر تجهيزات العمل وأماكن انتظار المراجعين.",
+      "workTitle": "افتتاح أمانتي السجل المدني في البوكمال والعشارة"
+    },
+    {
+      "id": "furat-boukamal-development-committee-letter-dec16-2026",
+      "title": "كتاب تشكيل لجنة المشاريع التنمويّة في البوكمال",
+      "by": "مجلس مدينة البوكمال، نقلته صحيفة الفرات",
+      "year": "١٦ كانون الأول ٢٠٢٦؛ نُشر الخبر في ١٧ منه",
+      "type": "تغطية تنقل كتابًا بلديًّا",
+      "locator": "تاريخ الكتاب، عدد أعضاء اللجنة، نطاق عملها",
+      "url": "https://furat.alwehda.gov.sy/?p=213156",
+      "note": "تنقل التغطية كتابًا يصف تكليف لجنة من أحد عشر عضوًا بدراسة المشاريع المقترحة.",
+      "workTitle": "تشكيل لجنة متخصصة لدراسة ومناقشة المشاريع التنموية في البوكمال"
+    },
+    {
+      "id": "syrmh-deir-municipal-committee-decree-26-1939",
+      "title": "مرسوم إعادة تأليف لجنة بلديّة دير الزور",
+      "by": "التاريخ السوري المعاصر",
+      "year": "١١ كانون الثاني ١٩٣٩؛ نُقلت الوثيقة إلكترونيًّا سنة ٢٠١٩",
+      "type": "نقل لوثيقة",
+      "locator": "المرسوم ٢٦، الموادّ الثلاث",
+      "url": "https://syrmh.com/2019/11/13/%D9%85%D8%B1%D8%B3%D9%88%D9%85-%D8%AA%D8%A3%D9%84%D9%8A%D9%81-%D9%84%D8%AC%D9%86%D8%A9-%D8%A3%D8%B9%D8%B6%D8%A7%D8%A1-%D8%A8%D9%84%D8%AF%D9%8A%D8%A9-%D8%AF%D9%8A%D8%B1-%D8%A7%D9%84%D8%B2%D9%88%D8%B1/",
+      "note": "يذكر النقل حلّ اللجنة السابقة وإعادة تأليفها بثمانية أعضاء وإسناد رئاستها إلى محافظة الفرات. تُطلب نسخة الجريدة الرسميّة للمقابلة.",
+      "workTitle": "مرسوم تأليف لجنة أعضاء بلدية دير الزور عام ١٩٣٩"
+    },
+    {
+      "id": "sana-deir-municipal-sidewalk-notice-dec19-2026",
+      "title": "مهلة الأرصفة وموقعا سوق البسطات في دير الزور",
+      "by": "الوكالة العربيّة السوريّة للأنباء",
+      "year": 2026,
+      "type": "خبر ينقل تعميمًا بلديًّا",
+      "locator": "١٩ كانون الأوّل، استهلال الخبر وتصريح رئيس مجلس المدينة",
+      "url": "https://sana.sy/governorates/dayer-al-zoor/2669604/",
+      "note": "تنقل التغطية مهلة ثلاثة أيام وتحدّد سوق الكوخ في الجبيلة وسوق البركة في الجورة بصفتهما موقعين بديلين.",
+      "workTitle": "مجلس مدينة دير الزور يمهل أصحاب المحال ثلاثة أيام لإزالة التعديات عن الأرصفة"
+    },
+    {
+      "id": "sana-deir-nabd-first-corridor-start-sept15-2026",
+      "title": "بدء المحور الأوّل في مشروع نبض الدير",
+      "by": "الوكالة العربيّة السوريّة للأنباء",
+      "year": 2026,
+      "type": "تصريح صحفيّ عن أعمال المرافق",
+      "locator": "خبر ١٥ أيلول، مسار المحورين وتوجيه الشبكات والمدّة",
+      "url": "https://sana.sy/governorates/dayer-al-zoor/2581636/",
+      "note": "يؤرّخ بدء تأهيل المحور الأوّل ويحدّد الشوارع المقرّرة في المحور الثاني مع مدّتين في نطاقين مختلفين.",
+      "workTitle": "بدء المحور الأول من تأهيل الطرقات الرئيسية في دير الزور ضمن مشروع نبض الدير"
+    },
+    {
+      "id": "sana-deir-nabd-project-launch-sept2026",
+      "title": "إعلان إطلاق مشروع نبض الدير للطرقات والجسور",
+      "by": "الوكالة العربيّة السوريّة للأنباء",
+      "year": 2026,
+      "type": "خبر إطلاق مشروع",
+      "locator": "خبر الإطلاق، غايات المشروع ومجال عمله",
+      "url": "https://sana.sy/locals/2578960/",
+      "note": "يضع إطلاق المشروع في سياق عمل المحافظة على شبكة الطرق والجسور.",
+      "workTitle": "انطلاق مشروع نبض الدير لتأهيل الطرقات والجسور في دير الزور"
+    },
+    {
+      "id": "alkhabar-deir-municipal-debris-removal-notice-2018",
+      "title": "إعلان مهلة ترحيل أنقاض المنازل في دير الزور",
+      "by": "تلفزيون الخبر",
+      "year": 2018,
+      "type": "تغطية تتضمّن تصريحًا بلديًّا",
+      "locator": "خبر مهلة نهاية آب وتصريح رئيس مجلس المدينة",
+      "url": "https://alkhabar-sy.com/archives/39652",
+      "note": "يصف الخبر مهلة مرتبطة بالأحياء التي طالتها أعمال تنظيف وفتح طرقات، وفق تصريح رئيس المجلس.",
+      "workTitle": "مجلس مدينة دير الزور: ترحيل الأنقاض من المنازل على نفقة الحكومة حتى نهاية شهر آب"
+    },
+    {
+      "id": "sana-deir-waste-container-planned-oct2025",
+      "title": "إعلان دفعة حاويات لمجلس مدينة دير الزور",
+      "by": "الوكالة العربيّة السوريّة للأنباء",
+      "year": 2025,
+      "type": "خبر عمل خدميّ",
+      "locator": "تصريح مدير النظافة عن التجهيزات المقرّرة",
+      "url": "https://sana.sy/locals/2313721/",
+      "note": "يورد تصريح إدارة النظافة العدد المقرّر للحاويات مع آليّات ضغط للنفايات.",
+      "workTitle": "مجلس مدينة دير الزور يواصل أعمال إزالة مكبات القمامة العشوائية"
+    },
+    {
+      "id": "sana-deir-waste-container-handover-retrospective-2026",
+      "title": "ذكر تسلّم حاويات دير الزور في استعراض خدمات النظافة",
+      "by": "الوكالة العربيّة السوريّة للأنباء",
+      "year": 2026,
+      "type": "تقرير صحفيّ استعاديّ",
+      "locator": "فقرة دير الزور، تسلّم الحاويات في تشرين الأوّل ٢٠٢٥",
+      "url": "https://sana.sy/governorates/damascus/2564085/",
+      "note": "يصف التقرير تسلّم نحو مئتي حاوية وآليات في تشرين الأول، ويميّزها عن حملات سنة ٢٠٢٦.",
+      "workTitle": "النفايات في سوريا.. ١٤٠٠ مكبّ عشوائيّ ومسار نحو الفرز وإعادة التدوير"
+    },
+    {
+      "id": "furat-mayadin-bakery-request-near-tayba-roundabout-2026",
+      "title": "مناشدة أهل الميادين بشأن فرن قرب دوّار الطيبة",
+      "by": "صحيفة الفرات",
+      "year": 2026,
+      "type": "خبر خدميّ محلّيّ",
+      "locator": "المناشدة، الفرنان العاملان والموضع المقترح",
+      "url": "https://furat.alwehda.gov.sy/?p=206438",
+      "note": "يصف خبر مطالب الأهالي موضعًا مقترحًا لفرن إضافي ويذكر الفرن الآليّ وفرن البلديّة.",
+      "workTitle": "مناشدة لإنشاء فرن جديد قرب دوار الطيبة لتخفيف معاناة الأهالي مع تأمين الخبز"
+    },
+    {
+      "id": "sana-deir-sewer-administration-transfer-and-jbeila-march2026",
+      "title": "انتقال ملفّ الصرف وخطّ الجبيلة في خبر آذار",
+      "by": "الوكالة العربيّة السوريّة للأنباء",
+      "year": "١٢ آذار ٢٠٢٦",
+      "type": "تغطية مرفق عامّ",
+      "locator": "قسم الجبيلة، تصريح مدير شعبة الصرف، والفقرة عن انتقال الملفّ مطلع ٢٠٢٦",
+      "url": "https://sana.sy/locals/2424720/",
+      "note": "يذكر الخبر انتقال ملفّ الصرف الصحيّ من المجلس إلى مؤسسة المياه ويصف استمرار التنسيق ومقطع الجبيلة.",
+      "workTitle": "تأهيل شبكة الصرف الصحي بمدينة دير الزور بالتعاون مع منظمة أوكسفام"
+    },
+    {
+      "id": "sana-ashara-sewer-two-stages-dec23-2026",
+      "title": "مرحلتان لتأهيل الصرف الصحيّ في العشارة",
+      "by": "الوكالة العربيّة السوريّة للأنباء",
+      "year": "٢٣ كانون الأول ٢٠٢٦",
+      "type": "خبر أعمال مرفق",
+      "locator": "تصريح مدير شركة المياه عن أطوال المرحلتين ومجموع التعزيل",
+      "url": "https://sana.sy/locals/2673401/",
+      "note": "يورد التصريح ٧٠٠ متر للمرحلة الأولى و٥٣٠ مترًا للثانية ونحو ألفَي متر من أعمال التعزيل.",
+      "workTitle": "تأهيل شبكة الصرف الصحي في مدينة العشارة بريف دير الزور"
+    },
+    {
+      "id": "sana-sukkariyya-water-rehabilitation-finished-jan4-2026",
+      "title": "خبر انتهاء تأهيل محطّة مياه السكّريّة",
+      "by": "الوكالة العربيّة السوريّة للأنباء",
+      "year": "٤ كانون الثاني ٢٠٢٦",
+      "type": "تغطية إنجاز مرفق",
+      "locator": "العنوان المؤرّخ وتسميته المحطّة",
+      "url": "https://sana.sy/video/2367056/",
+      "note": "تؤرّخ التغطية نشر خبر انتهاء تأهيل محطّة السكّريّة إلى ٤ كانون الثاني ٢٠٢٦.",
+      "workTitle": "الانتهاء من تأهيل محطة مياه السكرية في مدينة البوكمال"
+    },
+    {
+      "id": "alhurriyah-sukkariyya-water-rehabilitation-start-dec1-2025",
+      "title": "بدء إعادة تأهيل محطّة السكّريّة",
+      "by": "عثمان الخلف، صحيفة الحرّيّة",
+      "year": "١ كانون الأول ٢٠٢٥",
+      "type": "خبر عن بدء أعمال",
+      "locator": "فقرة السكّريّة وتصريح المشرف على محطّات البوكمال",
+      "url": "https://alhurriyah.sy/%D8%A7%D9%84%D9%85%D8%A4%D8%B3%D8%B3%D8%A9-%D8%A7%D9%84%D8%B9%D8%A7%D9%85%D8%A9-%D9%84%D9%85%D9%8A%D8%A7%D9%87-%D8%A7%D9%84%D8%B4%D8%B1%D8%A8/",
+      "note": "يذكر بدء عمل الورشات في محطّة السكّريّة ضمن خبر يتناول أيضًا محطّة المسرب.",
+      "workTitle": "بدء تأهيل محطتي مياه السكرية والمسرب بدير الزور"
+    },
+    {
+      "id": "sana-eastern-water-projects-boukamal-main-station-nov2026",
+      "title": "موعد بدء تأهيل المحطّة الرئيسة في البوكمال",
+      "by": "الوكالة العربيّة السوريّة للأنباء",
+      "year": 2026,
+      "type": "خبر مشاريع مائيّة",
+      "locator": "الفقرة الختاميّة من خبر تأهيل محطتَي الميادين وبقرص",
+      "url": "https://sana.sy/governorates/dayer-al-zoor/2645000/",
+      "note": "تورد الفقرة أن عمل تأهيل محطّة البوكمال الرئيسة انطلق في ٥ تشرين الثاني ٢٠٢٦.",
+      "workTitle": "بدء تأهيل محطتي الميادين وبقرص بريف دير الزور لتزويد ٥٠ ألف نسمة بمياه الشرب"
+    },
+    {
+      "id": "furat-mayadin-crescent-emergency-hub-start-oct19-2026",
+      "title": "خبر إنشاء قسم للطوارئ والإسعاف في الميادين",
+      "by": "مساعد العلي، صحيفة الفرات",
+      "year": "١٩ تشرين الأول ٢٠٢٦",
+      "type": "خبر عن بدء إنشاء مرفق",
+      "locator": "اسم شعبة الهلال وموضع المرفق خلف فرن البلدية",
+      "url": "https://furat.alwehda.gov.sy/?p=203108",
+      "note": "يعلن الخبر بدء إنشاء القسم والمنظومة، ويعيّن مكانهما خلف فرن البلديّة في الميادين.",
+      "workTitle": "قريبًا افتتاح قسم الطوارئ ومنظومة إسعاف سريع بالميادين"
+    },
+    {
+      "id": "furat-deir-popular-market-street-initial-scope-oct29-2026",
+      "title": "نطاق إعداد شارع السوق الشعبيّ ومطريّاته",
+      "by": "صحيفة الفرات",
+      "year": "٢٩ تشرين الأول ٢٠٢٦",
+      "type": "خبر عن أعمال بلديّة",
+      "locator": "مسار الشارع في الجورة والأبعاد وعدد نقاط التصريف في الخبر الأول",
+      "url": "https://furat.alwehda.gov.sy/?p=204843",
+      "note": "يحدّد الخبر طرفي الشارع وطولًا تقريبيًّا وعرضًا وسطيًّا وثلاث نقاط تصريف في برنامج الأعمال.",
+      "workTitle": "بدء أعمال تأهيل شارع السوق الشعبي بدير الزور"
+    },
+    {
+      "id": "furat-deir-popular-market-street-seven-drainage-points-nov19-2026",
+      "title": "سبع نقاط تصريف في متابعة شارع السوق الشعبيّ",
+      "by": "صحيفة الفرات",
+      "year": "١٩ تشرين الثاني ٢٠٢٦",
+      "type": "متابعة أعمال بلديّة",
+      "locator": "وصف أعمال الورشة وعدد النقاط المذكورة في المتابعة",
+      "url": "https://furat.alwehda.gov.sy/?p=208691",
+      "note": "تذكر المتابعة سبع نقاط في سياق استمرار إعداد البنية التحتيّة قبل مدّ الإسفلت.",
+      "workTitle": "إنشاء نقاط لتصريف مياه الأمطار في شارع السوق الشعبي بدير الزور"
+    },
+    {
+      "id": "furat-deir-covered-market-architectural-survey-dec26-2026",
+      "title": "رفع قياسات محالّ السوق المقبّي استعدادًا للترميم",
+      "by": "صحيفة الفرات",
+      "year": "٢٦ كانون الأول ٢٠٢٦",
+      "type": "تغطية عمل ميدانيّ",
+      "locator": "جولة دائرة الآثار وتسميتا السوق ووصف الدراسة المساحيّة",
+      "url": "https://furat.alwehda.gov.sy/?p=214541",
+      "note": "يثبت الخبر جولة فريق الآثار ورفع قياسات المحالّ في مرحلة التحضير، ويسمّي الموقع «سوق عكاظ».",
+      "workTitle": "بدء التحضيرات لأعمال ترميم وتأهيل السوق المقبي بديرالزور"
+    },
+    {
+      "id": "sana-deir-electricity-one-stop-window-opening-dec2026",
+      "title": "إعادة فتح النافذة الواحدة في مقرّ كهرباء دير الزور",
+      "by": "الوكالة العربيّة السوريّة للأنباء",
+      "year": "٢٣ كانون الأول ٢٠٢٦؛ وقع الافتتاح يوم الثلاثاء ٢٢",
+      "type": "تغطية افتتاح",
+      "locator": "الاستهلال وتصريحا مدير الشركة ومدير النافذة عن الخدمات والفروع المقبلة",
+      "url": "https://sana.sy/video/2672468/",
+      "note": "يرصد افتتاح المركز في مقرّ الشركة ويصف المعاملات التي جمعها، ويفصّل مراكز ريفيّة تتطلّب متابعة.",
+      "workTitle": "افتتاح مبنى النافذة الواحدة في شركة كهرباء دير الزور لتسهيل خدمات المواطنين"
+    },
+    {
+      "id": "damascusdc-deir-electricity-window-dec23-2026",
+      "title": "خدمات النافذة الواحدة والفروع المعلن عنها",
+      "by": "دمشق دي سي",
+      "year": "٢٣ كانون الأول ٢٠٢٦",
+      "type": "تغطية تنقل تصريح الشركة",
+      "locator": "فقرة الخدمات والفروع المصغّرة في البوكمال والميادين وهجين",
+      "url": "https://damascusdc.net/articles/20261223-deir-ezzor-electricity-one-stop-window",
+      "note": "ينقل الموقع عن سانا تصريح مدير الشركة بشأن افتتاح النافذة وتوسيعها إلى مراكز مصغّرة.",
+      "workTitle": "افتتاح النافذة الواحدة في شركة الكهرباء لتسهيل معاملات المواطنين",
+      "original": "sana-deir-electricity-one-stop-window-opening-dec2026",
+      "relation": "تغطية تنقل عن"
+    },
+    {
+      "id": "khafaji-deir-hospital-construction-first-floor-and-site",
+      "title": "الطابق الأوّل من مستشفى الدير وموضعه في الرشديّة",
+      "by": "حضارة وتراث دير الزور",
+      "year": "تقرير ١٩٣١؛ نُشر العرض المحليّ سنة ٢٠٢٦",
+      "type": "نقل من تقرير أشغال مع تعليق محلّيّ",
+      "locator": "فقرة بناء المستشفى في نصّ الأشغال، وتعليق صورة المشفى الوطنيّ",
+      "url": "https://www.deirez-zor.com/2026/08/15/%D9%84%D9%88%D8%A7%D8%A1-%D8%AF%D9%8A%D8%B1-%D8%A7%D9%84%D8%B2%D9%88%D8%B1/",
+      "note": "تنقل الصفحة اكتمال الطابق الأوّل في تقرير الأشغال، ويضع تعليق الصورة مبنى المشفى في أرض من بستان في الرشديّة.",
+      "workTitle": "الأشغال العامة في لواء دير الزور بعهد محمد تاج الدين الحسني ١٩٢٨–١٩٣١",
+      "original": "deir-works-1928-1931-excerpts",
+      "relation": "فقرة وتعليق صورة من الصفحة التي تعرض"
+    },
+    {
+      "id": "aco-deir-municipal-loans-consolidated-3969-feb1932",
+      "title": "خلاصة قرار توحيد قرضَي بلديّة دير الزور",
+      "by": "المجموعة القانونية، محفوظات الجامعة الأميركيّة في بيروت",
+      "year": "١٧ شباط ١٩٣٢",
+      "type": "خلاصة قرار مطبوعة",
+      "locator": "ص ٩٠ المطبوعة؛ الصورة ٩٤؛ «العاصمة» سنة ١٩٣٢ ص ٥٠",
+      "url": "https://mc.dlib.nyu.edu/files/books/aub_aco003976/aub_aco003976_lo.pdf#page=94",
+      "note": "تذكر الخلاصة رقم القرار ٣٩٦٩ وتوحيد قرضين وجدولًا من عشرة أقساط.",
+      "workTitle": "المجموعة القانونية"
+    },
+    {
+      "id": "aco-syrian-municipal-technical-service-distribution-2027-1934",
+      "title": "نفقات المصلحة الفنيّة للبلديّات في قرار ٢٠٢٧",
+      "by": "المجموعة القانونية، محفوظات الجامعة الأميركيّة في بيروت",
+      "year": "١٩ كانون الثاني ١٩٣٤",
+      "type": "خلاصة وجدول مطبوعان",
+      "locator": "ص ٣٦ المطبوعة والصورة ٣٦؛ إحالة إلى النشرة الرسميّة ص ٢٠",
+      "url": "https://mc.dlib.nyu.edu/files/books/aub_aco003977/aub_aco003977_lo.pdf#page=36",
+      "note": "توزّع الخلاصة مبلغ ٤٬٠٥٣ ليرة سوريّة على بلديّات، وتسمّي الدير وأبا كمال والميادين في الجدول.",
+      "workTitle": "المجموعة القانونية"
+    },
+    {
+      "id": "aco-municipal-composition-decision-160-bis-1925",
+      "title": "تاريخ القرار ١٦٠ مكرّر في تأليف البلديّات",
+      "by": "المجموعة القانونية، محفوظات الجامعة الأميركيّة في بيروت",
+      "year": "١٠ حزيران ١٩٢٥",
+      "type": "قرار مطبوع",
+      "locator": "الجزء الثالث، ص ٣٩ المطبوعة، الصورة ٤١، صدر القرار ومطلع المادّة الأولى",
+      "url": "https://mc.dlib.nyu.edu/files/books/aub_aco003972/aub_aco003972_lo.pdf#page=41",
+      "note": "تذكر المجموعة تاريخ القرار وتحدّد نطاقه في مدن يزيد عدد سكانها على عشرة آلاف.",
+      "workTitle": "المجموعة القانونية"
+    },
+    {
+      "id": "aco-municipal-minutes-160-bis-procedural-text",
+      "title": "تدوين محاضر جلسات المجلس البلديّ في القرار ١٦٠ مكرّر",
+      "by": "نسخة الجامعة الأميركيّة في بيروت، المجموعات العربية على الإنترنت",
+      "year": "١٩٢٥؛ طبعة محفوظة غير مؤرّخة في هذه الصفحات",
+      "type": "نصّ قرار مطبوع",
+      "locator": "ص ١٧٤–١٧٧، الصور ١٨٦–١٨٩؛ وواجبات المجلس، ص ١٧٩ المطبوعة والصورة ١٩١",
+      "url": "https://mc.dlib.nyu.edu/files/books/aub_aco003978/aub_aco003978_lo.pdf#page=186",
+      "note": "تبيّن الصفحات تنظيم دفتر الجلسات وإثبات أسماء الحاضرين والتوقيع وإرسال الضبط. يثبت تاريخ القرار من مجموعة صادر.",
+      "workTitle": "تأليف بلديات مدن الدولة السورية",
+      "original": "aco-municipal-composition-decision-160-bis-1925",
+      "relation": "صفحات من نصّ القرار نفسه الذي تؤرّخه بداية النصّ في"
+    },
+    {
+      "id": "aco-zor-mutassarif-hasakah-municipal-area-300-1926",
+      "title": "تعيين منطقة بلديّة الحسكة في قرار لواء دير الزور",
+      "by": "المجموعة القانونية، محفوظات الجامعة الأميركيّة في بيروت",
+      "year": "٤ أيلول ١٩٢٦",
+      "type": "قرار مطبوع",
+      "locator": "ص ٣١–٣٢ المطبوعة، الصورتان ٣٥–٣٦؛ المادّتان الأولى والثانية وحاشية الأجل",
+      "url": "https://mc.dlib.nyu.edu/files/books/aub_aco003973/aub_aco003973_lo.pdf#page=35",
+      "note": "يذكر القرار مجلس البلديّة والمجلس الإداريّ المحلّيّ ومتصرّف لواء دير الزور في إجراء تعيين النطاق وتصديقه.",
+      "workTitle": "المجموعة القانونية"
     }
   ],
   "questions": [
@@ -21285,6 +21665,466 @@
       ],
       "period": "recent",
       "status": "مفتوح"
+    },
+    {
+      "id": "deir-teachers-and-bir-maajoun-parks-reopening-2023-next",
+      "title": "ما مساحة حديقة المعلّمين في مخطّط البلديّة؟",
+      "summary": "تختلف التقديرات ووحداتها في وصف مساحة الحديقة.",
+      "next": "قابل ملفّ إعادة التأهيل بمخطّط عقاريّ يحدّد حدود الحديقة ومساحتها.",
+      "refs": [
+        "almashhad-deir-teachers-bir-maajoun-park-rehabilitation-2023",
+        "harmoon-deir-qusoor"
+      ],
+      "works": [
+        "deir-teachers-and-bir-maajoun-parks-reopening-2023"
+      ],
+      "places": [
+        "deir",
+        "qusoor",
+        "bir-maajoun"
+      ],
+      "period": "recent",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-river-street-cleaning-and-central-park-announced-stage-2026-next",
+      "title": "متى بلغت حملة شارع النهر الحديقة المركزيّة؟",
+      "summary": "يذكر التقرير الحديقة ضمن برنامج مرحلة تالية.",
+      "next": "اطلب كشف تنفيذ مؤرّخًا يعيّن المواقع التي شملها ذلك البرنامج.",
+      "refs": [
+        "sana-deir-river-street-cleaning-and-public-spaces-2026"
+      ],
+      "works": [
+        "deir-river-street-cleaning-and-central-park-announced-stage-2026"
+      ],
+      "places": [
+        "deir"
+      ],
+      "period": "recent",
+      "status": "مفتوح"
+    },
+    {
+      "id": "abu-kamal-fayhaa-square-vegetable-market-and-park-plan-2026-next",
+      "title": "ما المخطّط المعتمد لساحة الفيحاء؟",
+      "summary": "يذكر البيان سوقًا مؤقّتًا ودراسة للحديقة ومحيطها.",
+      "next": "اعثر على مخطّط الساحة المؤرّخ، وقابله بأخبار التهيئة وبداية العمل.",
+      "refs": [
+        "furat-boukamal-fayhaa-rain-and-stalls-april2023",
+        "furat-boukamal-fayhaa-vegetable-market-works-nov3-2026",
+        "furat-boukamal-fayhaa-council-statement-nov14-2026"
+      ],
+      "works": [
+        "abu-kamal-fayhaa-square-vegetable-market-and-park-plan-2026"
+      ],
+      "places": [
+        "abu-kamal",
+        "abu-kamal-fayhaa-square-place"
+      ],
+      "period": "recent",
+      "status": "مفتوح"
+    },
+    {
+      "id": "abu-kamal-industrial-plots-register-call-nov2026-next",
+      "title": "كم مقسمًا دُقّقت بياناته في البوكمال؟",
+      "summary": "تسمّي الدعوة منطقتين صناعيّتين وملحقًا.",
+      "next": "ابحث عن كشف إجماليّ للمقاسم المدقّقة ومخطّط كلّ منطقة.",
+      "refs": [
+        "furat-boukamal-industrial-plot-registry-notice-nov6-2026"
+      ],
+      "works": [
+        "abu-kamal-industrial-plots-register-call-nov2026"
+      ],
+      "places": [
+        "abu-kamal"
+      ],
+      "period": "recent",
+      "status": "مفتوح"
+    },
+    {
+      "id": "abu-kamal-livestock-market-abattoir-two-notices-nov2026-next",
+      "title": "ما مدى تنفيذ برنامج سوق الماشية والمسلخ؟",
+      "summary": "يُفرد الإعلان فقرة لكلّ مرفق ويوجّه إلى دفاتر الشروط.",
+      "next": "اطلب دفترَي الشروط ومحاضر الإحالة أو الاستلام بحسب المشروع.",
+      "refs": [
+        "furat-boukamal-livestock-market-abattoir-notice-nov16-2026"
+      ],
+      "works": [
+        "abu-kamal-livestock-market-abattoir-two-notices-nov2026"
+      ],
+      "places": [
+        "abu-kamal"
+      ],
+      "period": "recent",
+      "status": "مفتوح"
+    },
+    {
+      "id": "abu-kamal-ashara-civil-registry-offices-opening-dec2026-next",
+      "title": "ما نطاق الخدمة الإداريّة لكلّ أمانة؟",
+      "summary": "تثبت التغطية افتتاح مقرّ في كلّ من البوكمال والعشارة.",
+      "next": "قابل تعليمات بدء العمل ببيان القرى والبلدات الملحقة بكلّ أمانة.",
+      "refs": [
+        "furat-boukamal-ashara-civil-registry-opening-dec6-2026"
+      ],
+      "works": [
+        "abu-kamal-ashara-civil-registry-offices-opening-dec2026"
+      ],
+      "places": [
+        "abu-kamal",
+        "ashara-terqa"
+      ],
+      "period": "recent",
+      "status": "مفتوح"
+    },
+    {
+      "id": "abu-kamal-development-projects-committee-letter-dec2026-next",
+      "title": "ما أوّل المشاريع التي درستها لجنة البوكمال؟",
+      "summary": "يؤرّخ الخبر كتاب التشكيل ويذكر مهمّة اللجنة وعدد أعضائها.",
+      "next": "اطلب صورة الكتاب ومحضر أوّل اجتماع وما يثبت إحالة التوصيات.",
+      "refs": [
+        "furat-boukamal-development-committee-letter-dec16-2026"
+      ],
+      "works": [
+        "abu-kamal-development-projects-committee-letter-dec2026"
+      ],
+      "places": [
+        "abu-kamal"
+      ],
+      "period": "recent",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-municipal-committee-decree-26-january1939-next",
+      "title": "من باشر رئاسة لجنة دير الزور سنة ١٩٣٩؟",
+      "summary": "ينسب المرسوم رئاسة اللجنة إلى محافظة الفرات.",
+      "next": "اطلب صفحة الجريدة الرسميّة ومحضر اجتماع اللجنة الأوّل.",
+      "refs": [
+        "syrmh-deir-municipal-committee-decree-26-1939"
+      ],
+      "works": [
+        "deir-municipal-committee-decree-26-january1939"
+      ],
+      "places": [
+        "deir"
+      ],
+      "period": "modern",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-municipal-sidewalk-clearance-notice-and-market-alternatives-dec2026-next",
+      "title": "كيف نُفّذ تعميم الأرصفة؟",
+      "summary": "سمّى المجلس مهلة وموقعَين بديلَين للباعة.",
+      "next": "ابحث عن متابعة مؤرّخة أو كشف تسليم يعيّن تنفيذ التعميم واستعمال السوقين.",
+      "refs": [
+        "sana-deir-municipal-sidewalk-notice-dec19-2026",
+        "sana-deir-al-kokh-market-opening-apr2026"
+      ],
+      "works": [
+        "deir-municipal-sidewalk-clearance-notice-and-market-alternatives-dec2026"
+      ],
+      "places": [
+        "deir",
+        "jbeila",
+        "joura",
+        "deir-kokh-market"
+      ],
+      "period": "recent",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-nabd-roadworks-first-and-second-corridors-sept2026-next",
+      "title": "ما مدة العمل لكلّ محور من «نبض الدير»؟",
+      "summary": "يذكر خبر البدء إطارين زمنيين وأسماء شوارع المحورَين.",
+      "next": "قابل أمر المباشرة وجدول الأعمال بمحاضر الاستلام لكلّ محور.",
+      "refs": [
+        "sana-deir-nabd-first-corridor-start-sept15-2026",
+        "sana-deir-nabd-project-launch-sept2026"
+      ],
+      "works": [
+        "deir-nabd-roadworks-first-and-second-corridors-sept2026"
+      ],
+      "places": [
+        "deir",
+        "joura",
+        "saba-baharat-roundabout"
+      ],
+      "period": "recent",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-municipal-household-rubble-removal-notice-aug2018-next",
+      "title": "ما الأحياء التي شملتها مهلة الترحيل في ٢٠١٨؟",
+      "summary": "تدلّ التغطية على أحياء سبق أن نُظّفت طرقها.",
+      "next": "اطلب نصّ الإعلان أو جدول الترحيل الذي يحدّد الأحياء وتواريخ العمل.",
+      "refs": [
+        "alkhabar-deir-municipal-debris-removal-notice-2018"
+      ],
+      "works": [
+        "deir-municipal-household-rubble-removal-notice-aug2018"
+      ],
+      "places": [
+        "deir"
+      ],
+      "period": "recent",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-waste-container-provision-and-handover-oct2025-next",
+      "title": "أين وُزّعت حاويات تشرين الأوّل ٢٠٢٥؟",
+      "summary": "يوثّق خبران حجم الدفعة عند التخطيط والتسلّم.",
+      "next": "ابحث عن كشف تسليم للأحياء يوثّق أعداد الحاويات وتواريخ بدء خدمتها.",
+      "refs": [
+        "sana-deir-waste-container-planned-oct2025",
+        "sana-deir-waste-container-handover-retrospective-2026"
+      ],
+      "works": [
+        "deir-waste-container-provision-and-handover-oct2025"
+      ],
+      "places": [
+        "deir"
+      ],
+      "period": "recent",
+      "status": "مفتوح"
+    },
+    {
+      "id": "mayadin-bakery-service-and-tayba-roundabout-request-2026-next",
+      "title": "كيف استُجيب لمطلب فرن دوّار الطيبة؟",
+      "summary": "تعيّن المناشدة موضعًا مقترحًا وتسمّي فرنَي الخدمة القائمة.",
+      "next": "اطلب ردّ الجهة المعنيّة أو قيد تخصيص الأرض، وقابل نطاق التوزيع بخريطة الأحياء.",
+      "refs": [
+        "furat-mayadin-bakery-request-near-tayba-roundabout-2026"
+      ],
+      "works": [
+        "mayadin-bakery-service-and-tayba-roundabout-request-2026"
+      ],
+      "places": [
+        "mayadin"
+      ],
+      "period": "recent",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-municipal-sewer-function-transfer-and-jbeila-line-2026-next",
+      "title": "ما الذي انتقل إلى مؤسسة المياه مطلع ٢٠٢٦؟",
+      "summary": "يصف الخبر انتقال ملفّ الصرف وتعاون الجهتين في الجبيلة.",
+      "next": "اطلب محضر نقل الملفّ وقائمة الأعمال والأصول التي شملها.",
+      "refs": [
+        "sana-deir-sewer-administration-transfer-and-jbeila-march2026"
+      ],
+      "works": [
+        "deir-municipal-sewer-function-transfer-and-jbeila-line-2026"
+      ],
+      "places": [
+        "deir",
+        "jbeila",
+        "takaya-street"
+      ],
+      "period": "recent",
+      "status": "مفتوح"
+    },
+    {
+      "id": "ashara-sewer-renewal-two-stages-and-cleaning-length-2026-next",
+      "title": "أيّ أجزاء من العشارة شملها عمل كلّ مرحلة؟",
+      "summary": "يورد التصريح طولين للتأهيل ورقمًا مستقلًّا للتعزيل.",
+      "next": "قابل مخطّط التنفيذ بكشوف الأعمال وبيان نطاق خدمة الشبكة.",
+      "refs": [
+        "sana-ashara-sewer-two-stages-dec23-2026"
+      ],
+      "works": [
+        "ashara-sewer-renewal-two-stages-and-cleaning-length-2026"
+      ],
+      "places": [
+        "ashara-terqa"
+      ],
+      "period": "recent",
+      "status": "مفتوح"
+    },
+    {
+      "id": "abu-kamal-sukkariyya-water-station-completion-and-main-station-2026-next",
+      "title": "ما رقم المرفق وتاريخ تسلّم العمل لكلّ محطّة؟",
+      "summary": "تسمّي التغطيات السكّريّة ومحطّة البوكمال الرئيسة في مراحل مختلفة.",
+      "next": "اطلب قيدَي المحطّتين ومحضر كلّ تسلّم، وسجّل مناطق الخدمة كما تظهر في الخرائط.",
+      "refs": [
+        "alhurriyah-sukkariyya-water-rehabilitation-start-dec1-2025",
+        "sana-sukkariyya-water-rehabilitation-finished-jan4-2026",
+        "sana-eastern-water-projects-boukamal-main-station-nov2026"
+      ],
+      "works": [
+        "abu-kamal-sukkariyya-water-station-completion-and-main-station-2026"
+      ],
+      "places": [
+        "abu-kamal"
+      ],
+      "period": "recent",
+      "status": "مفتوح"
+    },
+    {
+      "id": "mayadin-red-crescent-emergency-hub-construction-oct2026-next",
+      "title": "متى تلقّى قسم إسعاف الميادين أولى الحالات؟",
+      "summary": "يذكر خبر الإنشاء موقع القسم خلف فرن البلديّة.",
+      "next": "ابحث عن خبر افتتاح مؤرّخ أو إحصاء افتتاحيّ منشور من الشعبة.",
+      "refs": [
+        "furat-mayadin-crescent-emergency-hub-start-oct19-2026"
+      ],
+      "works": [
+        "mayadin-red-crescent-emergency-hub-construction-oct2026"
+      ],
+      "places": [
+        "mayadin",
+        "mayadin-emergency-hub-behind-bakery-place"
+      ],
+      "period": "recent",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-joura-popular-market-street-drainage-counts-2026-next",
+      "title": "كم مطريّةً استُلمت في شارع السوق الشعبيّ؟",
+      "summary": "يظهر عددان مختلفان في خبرَي الإعداد والمتابعة.",
+      "next": "قابل وثيقة التغييرات بمحضر استلام الطريق والمطريّات.",
+      "refs": [
+        "furat-deir-popular-market-street-initial-scope-oct29-2026",
+        "furat-deir-popular-market-street-seven-drainage-points-nov19-2026"
+      ],
+      "works": [
+        "deir-joura-popular-market-street-drainage-counts-2026"
+      ],
+      "places": [
+        "deir",
+        "joura",
+        "deir-joura-popular-market-street-place"
+      ],
+      "period": "recent",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-covered-market-architectural-survey-before-restoration-dec2026-next",
+      "title": "متى انتقل السوق المقبّي من الرفع المساحيّ إلى الترميم؟",
+      "summary": "توثّق التغطية قياس المحالّ في مرحلة التحضير.",
+      "next": "اطلب المخطّط المصدّق وأمر المباشرة حين يصدران.",
+      "refs": [
+        "furat-deir-covered-market-architectural-survey-dec26-2026"
+      ],
+      "works": [
+        "deir-covered-market-architectural-survey-before-restoration-dec2026"
+      ],
+      "places": [
+        "deir",
+        "covered-market"
+      ],
+      "period": "recent",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-electricity-window-city-opening-and-satellite-plan-dec2026-next",
+      "title": "متى بدأت النوافذ المصغّرة استقبال المعاملات؟",
+      "summary": "يثبت خبر الافتتاح عمل النافذة في المدينة ويعلن فروعًا لاحقة.",
+      "next": "ابحث عن خبر افتتاح مستقلّ لكلّ فرع وتاريخ بدء خدمته.",
+      "refs": [
+        "sana-deir-electricity-one-stop-window-opening-dec2026",
+        "damascusdc-deir-electricity-window-dec23-2026"
+      ],
+      "works": [
+        "deir-electricity-window-city-opening-and-satellite-plan-dec2026"
+      ],
+      "places": [
+        "deir",
+        "abu-kamal",
+        "mayadin",
+        "deir-electricity-one-stop-window-place"
+      ],
+      "period": "recent",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-national-hospital-first-floor-and-rashdiyah-site-1928-1931-next",
+      "title": "متى أُنجز بناء المشفى وبدأ استقبال المرضى؟",
+      "summary": "يذكر التقرير مرحلة الطابق الأوّل في نهاية فترة ١٩٢٨–١٩٣١.",
+      "next": "قابل محضر تسلّم البناء بتقارير مديرية الصحّة عن مباشرة المرفق.",
+      "refs": [
+        "khafaji-deir-hospital-construction-first-floor-and-site",
+        "khafaji-rashdiyah-fayyad-divan-2018"
+      ],
+      "works": [
+        "deir-national-hospital-first-floor-and-rashdiyah-site-1928-1931"
+      ],
+      "places": [
+        "deir",
+        "rashdiyah"
+      ],
+      "period": "modern",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-municipal-debt-consolidation-decision-3969-1932-next",
+      "title": "أيّ قرضين جمعهما القرار ٣٩٦٩؟",
+      "summary": "يورد المختصر أقساط التوحيد وإحالةً إلى «العاصمة».",
+      "next": "قابل الصفحة ٥٠ من «العاصمة» سنة ١٩٣٢ بدفتر حسابات البلديّة.",
+      "refs": [
+        "aco-deir-municipal-loans-consolidated-3969-feb1932"
+      ],
+      "works": [
+        "deir-municipal-debt-consolidation-decision-3969-1932"
+      ],
+      "places": [
+        "deir"
+      ],
+      "period": "modern",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-municipal-technical-service-apportionment-1934-next",
+      "title": "كيف سجّلت البلديّات حصص المصلحة الفنيّة؟",
+      "summary": "تحدّد الخلاصة أنصبة الدير والميادين والبوكمال.",
+      "next": "اطلب الصفحة ٢٠ من النشرة الرسميّة، ثم ابحث عن قيد كلّ حصّة في موازنة البلديّة.",
+      "refs": [
+        "aco-syrian-municipal-technical-service-distribution-2027-1934"
+      ],
+      "works": [
+        "deir-municipal-technical-service-apportionment-1934"
+      ],
+      "places": [
+        "deir",
+        "mayadin",
+        "abu-kamal"
+      ],
+      "period": "modern",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-municipal-minute-records-under-160-bis-and-loan-1927-next",
+      "title": "أين تُحفظ نسخة محضر قبول قرض البلديّة؟",
+      "summary": "يذكر قرار القرض نسخة تُحال إلى وزارة الماليّة مع برنامج الأشغال.",
+      "next": "تتبّع النسخة الملحقة بطلب الصرف وقابلها برقم دفتر الجلسات.",
+      "refs": [
+        "aco-municipal-composition-decision-160-bis-1925",
+        "aco-municipal-minutes-160-bis-procedural-text",
+        "aco-finance-deir-municipal-advance-1927"
+      ],
+      "works": [
+        "deir-municipal-minute-records-under-160-bis-and-loan-1927"
+      ],
+      "places": [
+        "deir"
+      ],
+      "period": "modern",
+      "status": "مفتوح"
+    },
+    {
+      "id": "zor-mutassarif-hasakah-municipal-area-approval-1926-next",
+      "title": "أين الرسم المصدّق لنطاق بلديّة قصبة الحسكة؟",
+      "summary": "يعيّن القرار مجلس البلديّة وجهتَي التصديق.",
+      "next": "ابحث عن الرسم وقرار المجلس وإحالات التصديق لدى إدارة اللواء آنذاك.",
+      "refs": [
+        "aco-zor-mutassarif-hasakah-municipal-area-300-1926"
+      ],
+      "works": [
+        "zor-mutassarif-hasakah-municipal-area-approval-1926"
+      ],
+      "places": [
+        "deir",
+        "hasakeh-city"
+      ],
+      "period": "modern",
+      "status": "مفتوح"
     }
   ],
   "articles": [
@@ -21452,7 +22292,8 @@
       "question": "market-trades",
       "related": [
         "city-expansion",
-        "zor-name"
+        "zor-name",
+        "deir-covered-market-architectural-survey-before-restoration-dec2026"
       ],
       "sections": [
         {
@@ -33898,7 +34739,8 @@
       "scope": "مدينة دير الزور في خبر افتتاح وحدات المشفى الوطنيّ في آب، والاتّفاق المتعدّد المحافظات في شباط ٢٠٢٦.",
       "related": [
         "deir-herams-health-services-2018-and-2024",
-        "deir-mahkan-ashara-emergency-care-2025"
+        "deir-mahkan-ashara-emergency-care-2025",
+        "deir-national-hospital-first-floor-and-rashdiyah-site-1928-1931"
       ],
       "sections": [
         {
@@ -35618,7 +36460,9 @@
       "scope": "مدينة دير الزور، قيود الإقراض البلديّ في ١٩٢٧ و١٩٢٨.",
       "related": [
         "deir-municipal-water-loan-decision-1928",
-        "nouri-futaih-education-and-municipality"
+        "nouri-futaih-education-and-municipality",
+        "deir-municipal-debt-consolidation-decision-3969-1932",
+        "deir-municipal-minute-records-under-160-bis-and-loan-1927"
       ],
       "sections": [
         {
@@ -38378,7 +39222,8 @@
       "scope": "بلديّة دير الزور في متصرّفيّة الدير التابعة لدولة حلب، 17 و28 حزيران 1924.",
       "related": [
         "deir-municipal-and-local-authority-1918-1920",
-        "deir-mayor-appointment-record-1925"
+        "deir-mayor-appointment-record-1925",
+        "deir-municipal-committee-decree-26-january1939"
       ],
       "sections": [
         {
@@ -62987,6 +63832,1263 @@
         "deir"
       ],
       "question": "deir-tamim-saib-first-contest-planned-text-publication-2025-next"
+    },
+    {
+      "id": "deir-teachers-and-bir-maajoun-parks-reopening-2023",
+      "title": "إعادة فتح حديقتَي المعلّمين وبير معجون في خبر ٢٠٢٣",
+      "summary": "تغطية لأعمال إعادة تأهيل حديقتين في القصور تقابلها أوصاف مختلفة لمساحة حديقة المعلّمين.",
+      "scope": "الحديقتان في حيّ القصور ومراحل تأهيل مرافق الحدائق العامّة سنة ٢٠٢٣.",
+      "related": [
+        "qusoor-neighborhood-formation",
+        "deir-city-public-spaces-schools-plan-2022"
+      ],
+      "sections": [
+        {
+          "id": "reopening",
+          "title": "حديقتان عادتا إلى الاستعمال",
+          "text": "يضع خبر المشهد أونلاين سنة ٢٠٢٣ حديقتَي المعلّمين وبير معجون بين مرافق المدينة التي أُعيد فتحها بعد التأهيل. ويصف تهيئة مواضع للجلوس وألعاب للأطفال، كما يورد تصريح رئيس المجلس عن تعاون الغرفة التجاريّة وجهات أخرى في إعادة تأهيل حديقة المعلّمين.",
+          "grade": "single",
+          "refs": [
+            "almashhad-deir-teachers-bir-maajoun-park-rehabilitation-2023"
+          ]
+        },
+        {
+          "id": "area",
+          "title": "مساحة حديقة المعلّمين في ثلاثة أوصاف",
+          "text": "يورد استهلال الخبر نحو ١٣ دونمًا، فيما يذكر فيه التصريح الآخر الرقم ١٣ بوحدة المتر المربّع. ويقدّر ملفّ عن حيّ القصور مساحة الحديقة بنحو ٢٠ دونمًا. وتُسجّل التقديرات مع وحداتها ومصادرها إلى أن يتاح رسم مساحة أو مخطّط عقاريّ يعرّف حدود الحديقة.",
+          "grade": "conflicting",
+          "refs": [
+            "almashhad-deir-teachers-bir-maajoun-park-rehabilitation-2023",
+            "harmoon-deir-qusoor"
+          ]
+        },
+        {
+          "id": "works",
+          "title": "أعمال تمت وأخرى أُدرجت في البرنامج",
+          "text": "في التغطية نفسها يصف رئيس مجلس المدينة عملًا مرتقبًا في البوسرايا، وترد مواقع أخرى منها حديقة الأشعري في سياق أعمال الصيانة. ويُسجَّل وضع كلّ حديقة كما عيّنته التغطية، ويُطلب لكلّ واحدة شاهد لاحق على إنجاز الأعمال وقبولها وبدء استقبال الأهالي.",
+          "grade": "unresolved",
+          "refs": [
+            "almashhad-deir-teachers-bir-maajoun-park-rehabilitation-2023"
+          ]
+        }
+      ],
+      "axis": "institutions",
+      "period": "recent",
+      "topic": "حدائق المدينة والخدمة البلديّة",
+      "focus": "إعادة الفتح وتجهيز الحديقة وضبط تقدير المساحة",
+      "batch": 17,
+      "edition": 38,
+      "places": [
+        "deir",
+        "qusoor",
+        "bir-maajoun"
+      ],
+      "question": "deir-teachers-and-bir-maajoun-parks-reopening-2023-next"
+    },
+    {
+      "id": "deir-river-street-cleaning-and-central-park-announced-stage-2026",
+      "title": "تنظيف شارع النهر وذكر الحديقة المركزيّة في برنامج المرحلة التالية",
+      "summary": "يحدّد الخبر نشاطًا خدميًّا في شارع النهر ويصف ما أُعلن عن توسيع نطاقه إلى مرافق أخرى.",
+      "scope": "شارع النهر والحديقة المركزيّة كما تظهران في تغطية العمل البيئيّ سنة ٢٠٢٦.",
+      "related": [
+        "deir-spring-retail-fair-central-park-may2026",
+        "mashtal-park-memory-and-use"
+      ],
+      "sections": [
+        {
+          "id": "site",
+          "title": "موضع النشاط في شارع النهر",
+          "text": "وصفت تغطية سانا نشاطًا لتنظيف شارع النهر في دير الزور ضمن أعمال التوعية البيئيّة. ويخصّ الخبر هذا الموضع ويذكر صلته بأحد فروع الفرات. ويسمح تاريخ النشر ووصف الفعاليّة بإدراج النشاط ضمن سجلّ العناية بالأماكن العامّة في المدينة.",
+          "grade": "original",
+          "refs": [
+            "sana-deir-river-street-cleaning-and-public-spaces-2026"
+          ]
+        },
+        {
+          "id": "roles",
+          "title": "إدارة النشاط ومشاركة الجمعيّات",
+          "text": "تذكر التغطية تنظيم مديريّة البيئة للنشاط بالتعاون مع مديريّة الشؤون الاجتماعيّة والعمل ومتطوّعين. وفي التصريح المرافق يشرح مسؤول المتابعة في المديريّة الثانيّة إشرافها على الجمعيّات المشاركة. وتفيد هذه العبارات في قراءة أدوار العمل الأهليّ والإشراف الإداريّ في الحملة الواحدة.",
+          "grade": "single",
+          "refs": [
+            "sana-deir-river-street-cleaning-and-public-spaces-2026"
+          ]
+        },
+        {
+          "id": "next",
+          "title": "الحديقة المركزيّة في وصف المرحلة التالية",
+          "text": "تظهر الحديقة المركزيّة في تصريح يضعها ضمن المواقع المرشّحة للمرحلة المقبلة. ويسجَّل الموعد عند ورود خبر مباشر عن تنفيذ تلك المرحلة. وتساعد كشوف الأعمال المؤرّخة في بيان حدود النشاط وعدد المواقع التي شملها بعد شارع النهر.",
+          "grade": "unresolved",
+          "refs": [
+            "sana-deir-river-street-cleaning-and-public-spaces-2026"
+          ]
+        }
+      ],
+      "axis": "institutions",
+      "period": "recent",
+      "topic": "صيانة الفضاء العام",
+      "focus": "الجهة المشرفة وموضع التنفيذ ومرحلة التوسّع",
+      "batch": 17,
+      "edition": 38,
+      "places": [
+        "deir"
+      ],
+      "question": "deir-river-street-cleaning-and-central-park-announced-stage-2026-next"
+    },
+    {
+      "id": "abu-kamal-fayhaa-square-vegetable-market-and-park-plan-2026",
+      "title": "ساحة الفيحاء بين سوق الخضر المؤقّت ومخطّط الحديقة",
+      "summary": "خبر سابق عن الساحة ومتابعتان في تشرين الثاني ٢٠٢٦ توثّقان العمل الجاري وخطّة الاستعمال اللاحق.",
+      "scope": "ساحة الفيحاء قرب بلديّة البوكمال كما تظهر في أخبار استعمالها وتنظيمها.",
+      "related": [
+        "deir-boukamal-river-and-steppe-town",
+        "deir-municipal-sidewalk-clearance-notice-and-market-alternatives-dec2026"
+      ],
+      "sections": [
+        {
+          "id": "earlier",
+          "title": "الساحة في خبر سنة ٢٠٢٣",
+          "text": "في تغطية نيسان ٢٠٢٣ تظهر الفيحاء بجوار مقرّ البلديّة مكانًا لباعة الخضر والأكشاك، ويصف الخبر تجمّع مياه الأمطار فيها. ويؤرّخ الشاهد لاستعمال قائم في ذلك الوقت، ويُقرأ مع رواية المجلس اللاحقة عن تاريخ تغيّر وظيفة الساحة.",
+          "grade": "single",
+          "refs": [
+            "furat-boukamal-fayhaa-rain-and-stalls-april2023"
+          ]
+        },
+        {
+          "id": "works",
+          "title": "الإزالة والمساطب في خبر العمل",
+          "text": "يذكر خبر ٣ تشرين الثاني ٢٠٢٦ بدء تنظيم الساحة وإزالة الإشغالات، ويربط العمل باستكمال مساطب لبائعي الخضر. وفي توضيح نُشر في ١٤ من الشهر نفسه، وضع المجلس تهيئة مواضع للبائعين ضمن مرحلة تستمرّ ريثما تنتهي الدراسات.",
+          "grade": "corroborated",
+          "refs": [
+            "furat-boukamal-fayhaa-vegetable-market-works-nov3-2026",
+            "furat-boukamal-fayhaa-council-statement-nov14-2026"
+          ]
+        },
+        {
+          "id": "park",
+          "title": "موضع الحديقة في مشروع المركز",
+          "text": "حدد التوضيح هدفًا لاحقًا هو تأهيل الفيحاء حديقة ضمن دراسة تشمل مبنى البلديّة ومقهى البلديّة والموقع الإداريّ السابق والشوارع المحيطة. ويمكن أن يحدّد المخطّط المصدّق مساحة كلّ استعمال ويربط مرحلة السوق بموعد بدء العمل في الحديقة.",
+          "grade": "unresolved",
+          "refs": [
+            "furat-boukamal-fayhaa-council-statement-nov14-2026"
+          ]
+        }
+      ],
+      "axis": "institutions",
+      "period": "recent",
+      "topic": "وظائف الساحات البلديّة",
+      "focus": "التسلسل بين الاستعمال القائم ومرحلة التهيئة ومقترح الحديقة",
+      "batch": 17,
+      "edition": 38,
+      "places": [
+        "abu-kamal",
+        "abu-kamal-fayhaa-square-place"
+      ],
+      "question": "abu-kamal-fayhaa-square-vegetable-market-and-park-plan-2026-next"
+    },
+    {
+      "id": "abu-kamal-industrial-plots-register-call-nov2026",
+      "title": "دعوة حصر المقاسم في المناطق الصناعيّة بالبوكمال",
+      "summary": "إعلان يعيّن ثلاث وحدات في نطاق العمل ويضع مراجعة أصحاب المقاسم ضمن تدقيق السجلّ البلديّ.",
+      "scope": "المنطقة الصناعيّة الأولى والثانية والملحق في إعلان بلديّة البوكمال بتاريخ ٦ تشرين الثاني ٢٠٢٦.",
+      "related": [
+        "abu-kamal-chamber-business-representation-and-shop-survey-2026",
+        "deir-light-industry-sewer-and-streets-2024"
+      ],
+      "sections": [
+        {
+          "id": "extent",
+          "title": "أسماء المناطق المشمولة بالدعوة",
+          "text": "نشرت الفرات دعوة البلديّة لأصحاب المقاسم في المنطقة الصناعيّة الأولى والثانية والملحق. وتتيح هذه الأسماء بناء ثلاثة حقول للنطاق في سجلّ المرافق، ثم تعيين كلّ واحد على مخطّط المقاسم المعتمد عند ظهوره.",
+          "grade": "original",
+          "refs": [
+            "furat-boukamal-industrial-plot-registry-notice-nov6-2026"
+          ]
+        },
+        {
+          "id": "entries",
+          "title": "كيف وُصف استقبال المراجعين؟",
+          "text": "تسمّي الدعوة مقرّ البلديّة مكانًا للمراجعة، وتطلب إحضار الوثائق المتاحة. كما تدعو من لا يحمل وثيقةً إلى تسجيل اسمه لدى البلديّة. وتُفيد هذه الصيغة في فهم حصر البيانات قبل اكتمال التدقيق في سجلّ المقاسم.",
+          "grade": "original",
+          "refs": [
+            "furat-boukamal-industrial-plot-registry-notice-nov6-2026"
+          ]
+        },
+        {
+          "id": "register",
+          "title": "ما الذي يثبته سجلّ الحصر؟",
+          "text": "يثبت الإعلان نطاق الدعوة وغرضها في جمع بيانات المقاسم وأصحابها. ويتيح كشف لاحق يبيّن تاريخ اعتماده وعدد المقاسم التي دُقّقت إسناد حصيلة العملية إلى تاريخ محدّد.",
+          "grade": "unresolved",
+          "refs": [
+            "furat-boukamal-industrial-plot-registry-notice-nov6-2026"
+          ]
+        }
+      ],
+      "axis": "institutions",
+      "period": "recent",
+      "topic": "إدارة المناطق الصناعيّة",
+      "focus": "حصر المقاسم وتحديد نطاق السجلّ",
+      "batch": 17,
+      "edition": 38,
+      "places": [
+        "abu-kamal"
+      ],
+      "question": "abu-kamal-industrial-plots-register-call-nov2026-next"
+    },
+    {
+      "id": "abu-kamal-livestock-market-abattoir-two-notices-nov2026",
+      "title": "سوق الماشية وموقع المسلخ في إعلان بلديّ من البوكمال",
+      "summary": "إعلان سنة ٢٠٢٦ يميّز مشروع تطوير السوق عن تجهيز منشأة خدمية تقع ضمنه.",
+      "scope": "العنصران المذكوران في إعلان مجلس المدينة في ١٦ تشرين الثاني ٢٠٢٦.",
+      "related": [
+        "deir-boukamal-river-and-steppe-town",
+        "abu-kamal-fayhaa-square-vegetable-market-and-park-plan-2026"
+      ],
+      "sections": [
+        {
+          "id": "market",
+          "title": "تطوير السوق في صدر الإعلان",
+          "text": "تورد تغطية ١٦ تشرين الثاني إعلان مجلس البوكمال المتعلّق بتطوير سوق الماشية وتحسين مرافقه. ويُسجّل هذا القيد بتاريخ نشر الإعلان، مع طلب دفتر الشروط لتحديد أجزاء السوق التي ستشملها الأعمال.",
+          "grade": "original",
+          "refs": [
+            "furat-boukamal-livestock-market-abattoir-notice-nov16-2026"
+          ]
+        },
+        {
+          "id": "facility",
+          "title": "موقع المسلخ داخل السوق",
+          "text": "يفرد الإعلان فقرةً لمسلخ السوق، ويقول إنّ إنشاءه وتجهيزه مقرّران في الموقع المخصّص له ضمن السوق نفسه. ويحدّد هذا الوصف علاقة الاحتواء بين المرفقين، ويترك تعيين الموضع الدقيق للرسم الملحق بدفتر الشروط.",
+          "grade": "original",
+          "refs": [
+            "furat-boukamal-livestock-market-abattoir-notice-nov16-2026"
+          ]
+        },
+        {
+          "id": "status",
+          "title": "وثائق الانتقال إلى التنفيذ",
+          "text": "أحال المجلس المهتمّين بالمشروع إلى دفاتر الشروط في مقرّه. ويعين رقم الدفتر أو محضر إحالة الأعمال على فصل برنامج السوق عن برنامج تجهيز المسلخ ومتابعة ما نفّذ من كلّ منهما.",
+          "grade": "unresolved",
+          "refs": [
+            "furat-boukamal-livestock-market-abattoir-notice-nov16-2026"
+          ]
+        }
+      ],
+      "axis": "institutions",
+      "period": "recent",
+      "topic": "المرافق البلدية للأسواق",
+      "focus": "علاقة السوق بالمرفق الخدميّ ومراحل إعداد المشروع",
+      "batch": 17,
+      "edition": 38,
+      "places": [
+        "abu-kamal"
+      ],
+      "question": "abu-kamal-livestock-market-abattoir-two-notices-nov2026-next"
+    },
+    {
+      "id": "abu-kamal-ashara-civil-registry-offices-opening-dec2026",
+      "title": "افتتاح أمانتَي السجلّ المدنيّ في البوكمال والعشارة",
+      "summary": "تغطية واحدة تسمّي مدينتين ومبنيين للخدمة الحكوميّة في كانون الأوّل ٢٠٢٦.",
+      "scope": "مقرّا الأحوال المدنيّة في البوكمال والعشارة وآثار تجهيز المرفقين كما تصفها التغطية.",
+      "related": [
+        "boukamal-phone-and-post-building-services-2022-2026",
+        "asharah-post-reopening-and-fibre-september-2026"
+      ],
+      "sections": [
+        {
+          "id": "opening",
+          "title": "مدينتان في خبر الافتتاح",
+          "text": "تفيد الفرات في ٦ كانون الأوّل ٢٠٢٦ بأنّ محافظ دير الزور افتتح أمانتَي السجلّ المدنيّ في البوكمال والعشارة بحضور معاون وزير الداخليّة للشؤون المدنيّة. ويثبت الخبر في فهرس المؤسسات عودة مقرّ للخدمة إلى كلّ واحدة من المدينتين.",
+          "grade": "original",
+          "refs": [
+            "furat-boukamal-ashara-civil-registry-opening-dec6-2026"
+          ]
+        },
+        {
+          "id": "service",
+          "title": "تجهيز العمل واستقبال المراجعين",
+          "text": "يذكر الخبر تجهيز المبنيين بمعدّات للعمل وتخصيص أماكن لانتظار المراجعين. ويضع افتتاح الأمانتين في سياق تقريب خدمات الأحوال المدنيّة من المدينتين والبلدات المحيطة، ما يتيح متابعة نطاق المعاملات في بيانات كلّ أمانة.",
+          "grade": "single",
+          "refs": [
+            "furat-boukamal-ashara-civil-registry-opening-dec6-2026"
+          ]
+        },
+        {
+          "id": "coverage",
+          "title": "نطاق كلّ أمانة في سجلّ الخدمة",
+          "text": "تسمح تعليمات العمل أو جدول التغطية الإداريّة بتعيين القرى والبلدات الملحقة بكلّ أمانة. ويمكن لقيد خدمة إجماليّ مؤرّخ أن يبيّن متى بدأت استقبال المعاملات بعد الافتتاح.",
+          "grade": "unresolved",
+          "refs": [
+            "furat-boukamal-ashara-civil-registry-opening-dec6-2026"
+          ]
+        }
+      ],
+      "axis": "institutions",
+      "period": "recent",
+      "topic": "مراكز الخدمة الإداريّة في الريف الشرقيّ",
+      "focus": "تعيين المبنيين والتمييز بين الافتتاح وبدء قيود الخدمة",
+      "batch": 17,
+      "edition": 38,
+      "places": [
+        "abu-kamal",
+        "ashara-terqa"
+      ],
+      "question": "abu-kamal-ashara-civil-registry-offices-opening-dec2026-next"
+    },
+    {
+      "id": "abu-kamal-development-projects-committee-letter-dec2026",
+      "title": "كتاب تشكيل لجنة المشاريع التنمويّة في البوكمال",
+      "summary": "تغطية لكتاب بلديّ يظهر اختصاص اللجنة وعدد أعضائها قبل مرحلة طرح المشاريع.",
+      "scope": "كتاب مجلس مدينة البوكمال في ١٦ كانون الأول ٢٠٢٦ حسب التغطية الناقلة له.",
+      "related": [
+        "abu-kamal-industrial-plots-register-call-nov2026",
+        "deir-municipal-committee-decree-26-january1939"
+      ],
+      "sections": [
+        {
+          "id": "date",
+          "title": "تاريخ الكتاب وتاريخ النشر",
+          "text": "يؤرّخ خبر الفرات كتاب تشكيل اللجنة إلى ١٦ كانون الأول ٢٠٢٦، وقد نُشر الخبر في اليوم التالي. وينسب الكتاب إلى مجلس مدينة البوكمال ويذكر توجيه الأمانة العامّة للمحافظة في سياق إنشاء اللجنة.",
+          "grade": "single",
+          "refs": [
+            "furat-boukamal-development-committee-letter-dec16-2026"
+          ]
+        },
+        {
+          "id": "membership",
+          "title": "قوام اللجنة واختصاص عملها",
+          "text": "يورد الخبر أحد عشر عضوًا من أصحاب اختصاصات متنوّعة، ويسمّي رئيس مجلس المدينة رئيسًا لها. ويصف مهمّتها بدراسة المشاريع المقترحة ومناقشة أولويّاتها. وتصلح هذه البيانات لحصر جهة إعداد التصوّرات قبل تتبّع جهة اعتمادها.",
+          "grade": "single",
+          "refs": [
+            "furat-boukamal-development-committee-letter-dec16-2026"
+          ]
+        },
+        {
+          "id": "projects",
+          "title": "من جدول الأعمال إلى القرارات",
+          "text": "تُطلب صورة الكتاب ومحضر أوّل اجتماع لتحديد المشاريع التي درستها اللجنة والجهة التي أُحيلت إليها. وقد توثّق المحاضر ترتيب الأولويّات وتواريخ اعتمادها عند إتاحتها.",
+          "grade": "unresolved",
+          "refs": [
+            "furat-boukamal-development-committee-letter-dec16-2026"
+          ]
+        }
+      ],
+      "axis": "institutions",
+      "period": "recent",
+      "topic": "اللجان البلدية وتقييم المشاريع",
+      "focus": "تاريخ التشكيل وحقل اختصاص اللجنة وطريق متابعة محاضرها",
+      "batch": 17,
+      "edition": 38,
+      "places": [
+        "abu-kamal"
+      ],
+      "question": "abu-kamal-development-projects-committee-letter-dec2026-next"
+    },
+    {
+      "id": "deir-municipal-committee-decree-26-january1939",
+      "title": "إعادة تأليف لجنة بلديّة دير الزور في مرسوم كانون الثاني ١٩٣٩",
+      "summary": "مرسوم منقول يحدّد تاريخ حلّ اللجنة السابقة وتشكيل لجنة من ثمانية أعضاء وكيف أُسندت رئاستها.",
+      "scope": "المرسوم ٢٦ الصادر سنة ١٩٣٩ ومحاور استكمال مقابلة نصّه في الجريدة الرسميّة.",
+      "related": [
+        "deir-interim-municipal-board-1924",
+        "deir-municipal-council-1295-roster"
+      ],
+      "sections": [
+        {
+          "id": "decision",
+          "title": "تاريخ حلّ اللجنة وإعادة تأليفها",
+          "text": "يورد موقع التاريخ السوري المعاصر نقلًا لمرسوم هاشم الأتاسي رقم ٢٦ المؤرّخ في ١١ كانون الثاني ١٩٣٩. وتجمع مادّته الأولى، بحسب هذا النقل، بين حلّ اللجنة البلديّة المؤقّتة في دير الزور وتشكيل لجنة جديدة في القرار نفسه.",
+          "grade": "single",
+          "refs": [
+            "syrmh-deir-municipal-committee-decree-26-1939"
+          ]
+        },
+        {
+          "id": "membership",
+          "title": "الأعضاء وكيف أُسندت الرئاسة",
+          "text": "يحصر النقل قوام اللجنة في ثمانية أعضاء، ومنهم عبد الله الهنداوي ومحمّد العيّاش وراغب صائب. وتنقل المادّة الثانية إسناد رئاسة اللجنة الجديدة إلى محافظة الفرات. يفيد هذا الترتيب في حفظ العضويّة في حقل مستقلّ وفي تعقّب ما قد يعيّن الشخص الذي باشر الرئاسة.",
+          "grade": "single",
+          "refs": [
+            "syrmh-deir-municipal-committee-decree-26-1939"
+          ]
+        },
+        {
+          "id": "minutes",
+          "title": "أين تُتَبَّع مباشرة اللجنة؟",
+          "text": "يورد النصّ المنقول بند إبلاغ المرسوم وإعلانه. ويمكن أن يثبّت عدد الجريدة الرسميّة تاريخ النشر، وأن تظهر في محضر أول اجتماع أسماء من حضر ونطاق القرارات التي باشرتها اللجنة. وتفيد الصلة بقائمة لجنة سنة ١٩٢٤ في متابعة تغيّر صيغة التشكيل على مدى تلك المدّة.",
+          "grade": "unresolved",
+          "refs": [
+            "syrmh-deir-municipal-committee-decree-26-1939"
+          ]
+        }
+      ],
+      "axis": "institutions",
+      "period": "modern",
+      "topic": "محاضر وقرارات البلديّة",
+      "focus": "عضويّة اللجنة المؤقّتة ورئاستها",
+      "batch": 17,
+      "edition": 38,
+      "places": [
+        "deir"
+      ],
+      "question": "deir-municipal-committee-decree-26-january1939-next"
+    },
+    {
+      "id": "deir-municipal-sidewalk-clearance-notice-and-market-alternatives-dec2026",
+      "title": "مهلة الأرصفة وسوقا الجبيلة والجورة في تعميم كانون الأوّل ٢٠٢٦",
+      "summary": "خبر التعميم البلديّ يسمّي مواضع الشكاوى ويحدّد موقعين لخدمة الباعة ضمن تنظيم استعمال الرصيف.",
+      "scope": "تعميم مجلس المدينة في ١٩ كانون الأوّل وتصريح رئيسه عن تطبيق المهلة والمواقع البديلة.",
+      "related": [
+        "deir-kokh-market-opening-and-street-trading-2026",
+        "deir-jbeila-market-road-revival-nov2026"
+      ],
+      "sections": [
+        {
+          "id": "notice",
+          "title": "المهلة ومواضع الشكاوى",
+          "text": "نقلت سانا في ١٩ كانون الأوّل ٢٠٢٦ منح مجلس مدينة دير الزور أصحاب المحال ثلاثة أيّام لمعالجة إشغال الأرصفة والطرقات العامّة. وفي التصريح المرافق سمّى رئيس المجلس سوق الجبيلة وشارع سينما فؤاد وشارع الوادي ضمن المواضع التي وردت بشأنها شكاوى أشغال.",
+          "grade": "original",
+          "refs": [
+            "sana-deir-municipal-sidewalk-notice-dec19-2026"
+          ]
+        },
+        {
+          "id": "alternatives",
+          "title": "موقع للباعة في كلّ حيّ",
+          "text": "عيّن رئيس المجلس سوق الكوخ في الجبيلة وسوق البركة في الجورة موقعين لبسطات الباعة وعرباتهم. وتصف تغطية من نيسان تجهيز موقع الكوخ قبيل هذا الإعلان. ويضيف خبر كانون الأوّل اسم سوق البركة ويدلّ على موقعه بالحيّ في سجلّ المرافق المعروضة للباعة.",
+          "grade": "single",
+          "refs": [
+            "sana-deir-municipal-sidewalk-notice-dec19-2026",
+            "sana-deir-al-kokh-market-opening-apr2026"
+          ]
+        },
+        {
+          "id": "followup",
+          "title": "ما الذي يوثّق تنفيذ التعميم؟",
+          "text": "يصف الخبر ما أعلنه المجلس من المرور على الأرصفة بعد المهلة ثمّ معالجة الإشغال في الشوارع. ويساعد محضر ميدانيّ أو كشف إشغال للسوقين في تعيين بدء التطبيق وعدد المواقع التي جُهّزت والاستعمال الفعليّ لكلّ موقع.",
+          "grade": "unresolved",
+          "refs": [
+            "sana-deir-municipal-sidewalk-notice-dec19-2026"
+          ]
+        }
+      ],
+      "axis": "institutions",
+      "period": "recent",
+      "topic": "المرافق التجاريّة وخدمة المدينة",
+      "focus": "حدود التعميم وسوقا الكوخ والبركة",
+      "batch": 17,
+      "edition": 38,
+      "places": [
+        "deir",
+        "jbeila",
+        "joura",
+        "deir-kokh-market"
+      ],
+      "question": "deir-municipal-sidewalk-clearance-notice-and-market-alternatives-dec2026-next"
+    },
+    {
+      "id": "deir-nabd-roadworks-first-and-second-corridors-sept2026",
+      "title": "محورا نبض الدير وشبكات المرافق في خبر أيلول ٢٠٢٦",
+      "summary": "تغطيتان تقيّدان إطلاق مشروع الطرق وبدء العمل في محوره الأوّل والشوارع المعلنة للمحور الثاني.",
+      "scope": "الإطلاق والإعلان عن بدء المحور الأوّل وخطّة المرافق الواردة في تصريح ١٥ أيلول.",
+      "related": [
+        "deir-main-street-saba-baharat-hurriya-april2026",
+        "deir-port-said-road-rehabilitation-2026"
+      ],
+      "sections": [
+        {
+          "id": "first",
+          "title": "المحور الذي قيل إنّ العمل بدأ فيه",
+          "text": "يؤرّخ خبر ١٥ أيلول ٢٠٢٦ الإعلان عن بدء المحور الممتدّ من دوّار الكرة الأرضيّة إلى البانوراما. ويعدّد جسر الجورة والسبع بحرات ودوّارَي حمّود العبد والدلّة معالم على المسار. وتعين هذه النقاط على مقابلة نطاق التأهيل عند ظهور رسم أو جدول للأعمال.",
+          "grade": "original",
+          "refs": [
+            "sana-deir-nabd-first-corridor-start-sept15-2026"
+          ]
+        },
+        {
+          "id": "second",
+          "title": "المحور الثاني وشبكات الخدمات",
+          "text": "يسمّي الخبر شارع رئاسة الجامعة وشارعَي حسن طه والهجانة في وصف المحور الثاني. ويذكر التصريح خطّة لتمديد شبكات الخدمات تحت الأرصفة على طرفَي الطريق. ويحتاج توثيق ما نُفّذ إلى جدول عقود أو مخطّط يعيّن مواضع التمديدات المنجزة.",
+          "grade": "single",
+          "refs": [
+            "sana-deir-nabd-first-corridor-start-sept15-2026"
+          ]
+        },
+        {
+          "id": "duration",
+          "title": "مدّة التنفيذ في نطاقَيها",
+          "text": "تربط تغطية بدء المحور مدّة ستّة أشهر باتفاق مع الجهة المنفّذة، وتورد إطار سنتين في وصف عمل المشروع على شبكة طرق المحافظة. ويُبحث عن دفتر الشروط وأمر المباشرة لتعيين الأعمال المشمولة بكلّ مدّة، وعن محضر الاستلام لمعرفة تاريخ الإنجاز.",
+          "grade": "unresolved",
+          "refs": [
+            "sana-deir-nabd-first-corridor-start-sept15-2026",
+            "sana-deir-nabd-project-launch-sept2026"
+          ]
+        }
+      ],
+      "axis": "institutions",
+      "period": "recent",
+      "topic": "محاور العمران والخدمات",
+      "focus": "ضبط المحور ومرحلة التنفيذ ومدّة العمل",
+      "batch": 17,
+      "edition": 38,
+      "places": [
+        "deir",
+        "joura",
+        "saba-baharat-roundabout"
+      ],
+      "question": "deir-nabd-roadworks-first-and-second-corridors-sept2026-next"
+    },
+    {
+      "id": "deir-municipal-household-rubble-removal-notice-aug2018",
+      "title": "مهلة ترحيل أنقاض المنازل في إعلان بلديّ من سنة ٢٠١٨",
+      "summary": "تصريح عن نطاق ترحيل الأنقاض التي أخرجها الأهالي من منازلهم وعلاقة الخدمة بفتح الطرقات.",
+      "scope": "خبر المهلة الخدميّة في دير الزور سنة ٢٠١٨ كما وصفها رئيس مجلس المدينة.",
+      "related": [
+        "deir-return-busayrah-qusoor-november-2017",
+        "deir-jbeila-market-road-revival-nov2026"
+      ],
+      "sections": [
+        {
+          "id": "limit",
+          "title": "حدّ المهلة في إعلان المجلس",
+          "text": "نقل تلفزيون الخبر تصريح رئيس المجلس فادي طعمة عن إعلان لرفع الأنقاض والأتربة التي أخرجها الأهالي من منازلهم حتى نهاية آب ٢٠١٨. وحدّد التصريح الأحياء التي سبق أن شملها عمل المجلس، وأسنَد تنفيذ الخدمة في المهلة إلى المجلس.",
+          "grade": "single",
+          "refs": [
+            "alkhabar-deir-municipal-debris-removal-notice-2018"
+          ]
+        },
+        {
+          "id": "roads",
+          "title": "فتح الطرقات قبل استكمال الخدمة المنزليّة",
+          "text": "يصف التصريح تنظيف الطرق وفتحها في الأحياء القريبة من المناطق المأهولة، ويضع الأنقاض التي أخرجها الأهالي من البيوت في سياق الخدمة التالية. وتفيد هذه الصيغة في تتبّع توقيت العمل على الطريق العامّ ثمّ الموادّ التي كانت تخرج من العقارات إلى مجال الخدمة.",
+          "grade": "single",
+          "refs": [
+            "alkhabar-deir-municipal-debris-removal-notice-2018"
+          ]
+        },
+        {
+          "id": "record",
+          "title": "ما الذي يحدّد الأحياء المخدومة؟",
+          "text": "يمكن للإعلان الأصلي أو برنامج ترحيل الأنقاض اليومي أن يحدّد الشوارع والأحياء التي شملتها المهلة وأن يبيّن إن كانت قد مُدّدت. ويُبحث عن كشوف العمل المؤرّخة لاستكمال وصف الوصول الفعليّ إلى كلّ حيّ.",
+          "grade": "unresolved",
+          "refs": [
+            "alkhabar-deir-municipal-debris-removal-notice-2018"
+          ]
+        }
+      ],
+      "axis": "institutions",
+      "period": "recent",
+      "topic": "الخدمة البلديّة بعد فتح الطرقات",
+      "focus": "مجال المهلة وإفادة التصريح عن حالة الطرقات",
+      "batch": 17,
+      "edition": 38,
+      "places": [
+        "deir"
+      ],
+      "question": "deir-municipal-household-rubble-removal-notice-aug2018-next"
+    },
+    {
+      "id": "deir-waste-container-provision-and-handover-oct2025",
+      "title": "دفعة حاويات دير الزور بين إعلان التجهيز وخبر التسلّم",
+      "summary": "تصريح سابق يورد دفعة مقرّرة، وتغطية لاحقة تذكر التسليم في تشرين الأوّل ٢٠٢٥ وتفتح البحث عن توزيعها.",
+      "scope": "الحاويات والآليّات المذكورة في سياق عمل مجلس المدينة خلال عودة الأهالي.",
+      "related": [
+        "deir-river-street-cleaning-and-central-park-announced-stage-2026",
+        "deir-municipal-household-rubble-removal-notice-aug2018"
+      ],
+      "sections": [
+        {
+          "id": "provision",
+          "title": "كيف ورد رقم المئتين؟",
+          "text": "تحدّث مدير النظافة في مجلس المدينة عن حاجة الجمع إلى مزيد من الحاويات وآليّات ضغط النفايات مع عودة السكان إلى أحياء متضرّرة. ووردت مئتا حاوية ضمن المعدات المقرّرة للمجلس. يحمل الرقم في هذا الخبر صفة تجهيز مرتقب.",
+          "grade": "original",
+          "refs": [
+            "sana-deir-waste-container-planned-oct2025"
+          ]
+        },
+        {
+          "id": "handover",
+          "title": "تاريخ التسلّم في الخبر الاستعاديّ",
+          "text": "يقول تقرير نشر في سنة ٢٠٢٦ إنّ مجلس المدينة تسلّم قرابة مئتي حاوية في تشرين الأوّل ٢٠٢٥، إلى جانب آليّات ضغط للنفايات. ويقدّم هذا التقرير تأريخًا لاحقًا للتسلّم، مع بقاء عدد الآليّات غير معيّنٍ في الفقرة.",
+          "grade": "single",
+          "refs": [
+            "sana-deir-waste-container-handover-retrospective-2026"
+          ]
+        },
+        {
+          "id": "distribution",
+          "title": "أين وُزّعت الحاويات؟",
+          "text": "يخصّ العدد المدوّن استلام المجلس للتجهيزات. وتساعد قوائم التسليم للأحياء وسجلّ مسارات الجمع على بيان ما وُزّع من الدفعة ومتى بدأ استعماله. وتتيح هذه القوائم ربط حركة التجهيزات بخدمة كلّ حيّ على حدة.",
+          "grade": "unresolved",
+          "refs": [
+            "sana-deir-waste-container-planned-oct2025",
+            "sana-deir-waste-container-handover-retrospective-2026"
+          ]
+        }
+      ],
+      "axis": "institutions",
+      "period": "recent",
+      "topic": "سجلات تجهيز المرافق البلديّة",
+      "focus": "مراحل التجهيز والتسلّم والتوزيع",
+      "batch": 17,
+      "edition": 38,
+      "places": [
+        "deir"
+      ],
+      "question": "deir-waste-container-provision-and-handover-oct2025-next"
+    },
+    {
+      "id": "mayadin-bakery-service-and-tayba-roundabout-request-2026",
+      "title": "فرن البلديّة والفرن الآليّ ومطلب دوّار الطيبة في الميادين",
+      "summary": "خبر عن استيعاب مرفقَي الخبز وتوزّع الخدمة في الميادين، يتضمّن موقعًا طلب السكان تقريبه إلى أحيائهم.",
+      "scope": "المناشدة الخدميّة في مدينة الميادين سنة ٢٠٢٦ وموقع دوّار الطيبة كما تصفه.",
+      "related": [
+        "deir-municipal-sidewalk-clearance-notice-and-market-alternatives-dec2026"
+      ],
+      "sections": [
+        {
+          "id": "supply",
+          "title": "اسما مرفقَي الخبز في الخبر",
+          "text": "نشرت الفرات مناشدة من الميادين تصف صعوبات الحصول على الخبز وتسمّي الفرن الآليّ وفرن البلديّة بين مرافق الخدمة القائمة. وترد صعوبة تغطية الأحياء في وصف المشكلة الذي نقله الخبر. ويمكن لسجلّ التشغيل أن يعيّن ساعات العمل والإنتاج لكلّ فرن في وقت المناشدة.",
+          "grade": "single",
+          "refs": [
+            "furat-mayadin-bakery-request-near-tayba-roundabout-2026"
+          ]
+        },
+        {
+          "id": "request",
+          "title": "دوّار الطيبة بوصفه موضعًا مقترحًا",
+          "text": "سمّى الأهالي دوّار الطيبة في طلبهم إحداث فرن إضافي قريب من التجمّعات السكنيّة. ووجّهوا المناشدة إلى محافظة دير الزور وإدارة منطقة الميادين وإدارة الأفران. ويثبت ذكر الدوّار موقع الطلب المعلن، ويُحتاج إلى قرار يعيّن أيّ عقار خُصّص بالفعل.",
+          "grade": "original",
+          "refs": [
+            "furat-mayadin-bakery-request-near-tayba-roundabout-2026"
+          ]
+        },
+        {
+          "id": "coverage",
+          "title": "تغطية الأحياء وتوثيق الاستجابة",
+          "text": "تفيد خرائط التوزيع وسجلّ منافذ البيع في مقابلة قول الأهالي عن المسافة التي يقطعونها مع نطاق الخدمة المدوّن. ويُطلب جواب الجهة المعنيّة أو قرار تخصيص موضع لتوثيق مصير الطلب، ويُربط كلّ حدث بتاريخه في سجلّ المرفق.",
+          "grade": "unresolved",
+          "refs": [
+            "furat-mayadin-bakery-request-near-tayba-roundabout-2026"
+          ]
+        }
+      ],
+      "axis": "institutions",
+      "period": "recent",
+      "topic": "مرافق الخبز في المدن الفرعيّة",
+      "focus": "المرفق العامل والموقع المطلوب لخدمة الأحياء",
+      "batch": 17,
+      "edition": 38,
+      "places": [
+        "mayadin"
+      ],
+      "question": "mayadin-bakery-service-and-tayba-roundabout-request-2026-next"
+    },
+    {
+      "id": "deir-municipal-sewer-function-transfer-and-jbeila-line-2026",
+      "title": "انتقال ملفّ الصرف الصحيّ وأعمال خطّ الجبيلة",
+      "summary": "خبر آذار ٢٠٢٦ يربط تبدّل جهة إدارة الصرف الصحيّ باستمرار التنسيق في أعمال الجبيلة والتكايا.",
+      "scope": "انتقال الملفّ مطلع ٢٠٢٦ ومقطع استبدال القساطل في الجبيلة كما يصفهما الخبر.",
+      "related": [
+        "deir-light-industry-sewer-and-streets-2024",
+        "deir-ardi-water-and-sewer-stages-2026"
+      ],
+      "sections": [
+        {
+          "id": "transfer",
+          "title": "انتقال الملفّ مطلع السنة",
+          "text": "تذكر سانا في ١٢ آذار ٢٠٢٦ انتقال ملفّ الصرف الصحيّ من مجلس المدينة إلى مؤسسة المياه مع مطلع السنة. ويصف الخبر استمرار التنسيق بينهما في هذه المرحلة، ويذكر شارع التكايا في سياق أعمال أُنجزت لشبكة الصرف.",
+          "grade": "single",
+          "refs": [
+            "sana-deir-sewer-administration-transfer-and-jbeila-march2026"
+          ]
+        },
+        {
+          "id": "line",
+          "title": "مقطع العمل الذي سمّاه التصريح",
+          "text": "يعيّن مدير شعبة الصرف مقطع الاستبدال في الجبيلة بين جامع الإخلاص ومدرسة البعّاجين. ويضيف أن الأعمال تشمل وصلات من الأبنية إلى المجرور الرئيس وأشغالًا بيتونيّة. وتتيح نقطة البداية والنهاية مطابقة الخبر بعقد ذلك المقطع عند إتاحة وثائقه.",
+          "grade": "original",
+          "refs": [
+            "sana-deir-sewer-administration-transfer-and-jbeila-march2026"
+          ]
+        },
+        {
+          "id": "handover",
+          "title": "وثيقتان مختلفتان لعمل واحد",
+          "text": "يُبحث عن محضر تسليم ملفّ إدارة الصرف لتأريخ نقل المسؤوليّة، وعن كشف أعمال خطّ الجبيلة لمعرفة ما جرى استبداله وتاريخ قبوله. ويفيد ربط الوثيقتين في تتبّع أثر التنسيق بين المجلس والمؤسّسة في هذا المقطع.",
+          "grade": "unresolved",
+          "refs": [
+            "sana-deir-sewer-administration-transfer-and-jbeila-march2026"
+          ]
+        }
+      ],
+      "axis": "institutions",
+      "period": "recent",
+      "topic": "تقسيم العمل بين البلدية والمؤسسة الخدميّة",
+      "focus": "انتقال الاختصاص واستمرار التنسيق في تنفيذ المرفق",
+      "batch": 17,
+      "edition": 38,
+      "places": [
+        "deir",
+        "jbeila",
+        "takaya-street"
+      ],
+      "question": "deir-municipal-sewer-function-transfer-and-jbeila-line-2026-next"
+    },
+    {
+      "id": "ashara-sewer-renewal-two-stages-and-cleaning-length-2026",
+      "title": "مرحلتان لشبكة العشارة وطول التعزيل في تقرير كانون الأوّل",
+      "summary": "خبر تأهيل يعيّن طولَي مرحلتَي العمل، ويورد رقمًا مستقلًّا لتنظيف الشبكة.",
+      "scope": "أعمال شبكة الصرف في العشارة كما وصفها مدير شركة المياه في ٢٣ كانون الأول ٢٠٢٦.",
+      "related": [
+        "asharah-bridge-three-reports-2026",
+        "deir-municipal-sewer-function-transfer-and-jbeila-line-2026"
+      ],
+      "sections": [
+        {
+          "id": "lengths",
+          "title": "طولا المرحلتين",
+          "text": "قال مدير شركة المياه إن المرحلة الأولى من أعمال العشارة بلغت ٧٠٠ متر وتراوحت الأقطار فيها بين ٤٠ و٥٠ سنتيمترًا. وبلغ طول المرحلة الثانية ٥٣٠ مترًا بقطر ٥٠ سنتيمترًا. ويذكر التصريح جهةً داعمة مختلفة في كلّ مرحلة.",
+          "grade": "original",
+          "refs": [
+            "sana-ashara-sewer-two-stages-dec23-2026"
+          ]
+        },
+        {
+          "id": "cleaning",
+          "title": "رقم التعزيل ووصلات المنازل",
+          "text": "أضاف التقرير نحو ألفَي متر من أعمال التعزيل، وذكر وصلات منزليّة بأقطار متعدّدة. ويخصّ الرقم الأوّل تنظيف أجزاء من الشبكة، فتُقيّد أطواله في سجلّ الصيانة مستقلّة عن طولي مرحلتَي التأهيل.",
+          "grade": "original",
+          "refs": [
+            "sana-ashara-sewer-two-stages-dec23-2026"
+          ]
+        },
+        {
+          "id": "served",
+          "title": "من يشمله تقدير الخدمة؟",
+          "text": "تورد التغطية نحو ٧٠ ألف نسمة بصفتهم العدد المستهدف بالخدمة. ويمكن لمخطّط الشبكة بعد التنفيذ وسجلّ الاشتراكات أن يوضّحا الأحياء الداخلة في التقدير وما اتّصل منها بالشبكة في كلّ مرحلة.",
+          "grade": "unresolved",
+          "refs": [
+            "sana-ashara-sewer-two-stages-dec23-2026"
+          ]
+        }
+      ],
+      "axis": "institutions",
+      "period": "recent",
+      "topic": "قيود شبكات الصرف الصحيّ",
+      "focus": "ضبط أطوال إعادة التأهيل والتعزيل ونطاق الخدمة",
+      "batch": 17,
+      "edition": 38,
+      "places": [
+        "ashara-terqa"
+      ],
+      "question": "ashara-sewer-renewal-two-stages-and-cleaning-length-2026-next"
+    },
+    {
+      "id": "abu-kamal-sukkariyya-water-station-completion-and-main-station-2026",
+      "title": "تأهيل محطّة السكّريّة وموعد بدء تأهيل محطّة البوكمال الرئيسة",
+      "summary": "متابعتان للسكريّة عبر مطلع ٢٠٢٦، وإشارة لاحقة تؤرّخ بدء أعمال المحطة الرئيسة.",
+      "scope": "تعيين كلّ محطّة باسمها وتاريخ العمل الذي تصفه التغطية في منطقة البوكمال.",
+      "related": [
+        "deir-municipal-sewer-function-transfer-and-jbeila-line-2026",
+        "abu-kamal-ashara-civil-registry-offices-opening-dec2026"
+      ],
+      "sections": [
+        {
+          "id": "start",
+          "title": "السكريّة في خبر بدء العمل",
+          "text": "تؤرّخ صحيفة الحرّيّة خبر بدء إعادة تأهيل السكّريّة إلى ١ كانون الأوّل ٢٠٢٥. ويصف التصريح المرافق تجهيز مجموعات ضخّ وتأهيل فلاتر ضمن المحطّة. ويخصّ هذا الوصف السكّريّة في خبر يضمّ أيضًا مشروعًا في المسرب غرب المحافظة.",
+          "grade": "original",
+          "refs": [
+            "alhurriyah-sukkariyya-water-rehabilitation-start-dec1-2025"
+          ]
+        },
+        {
+          "id": "finish",
+          "title": "الانتهاء بحسب متابعة مطلع كانون الثاني",
+          "text": "نشرت سانا في ٤ كانون الثاني ٢٠٢٦ تغطية بعنوان انتهاء تأهيل محطّة السكّريّة. ويسمح تطابق اسم المحطّة بتسجيل خبر البدء وخبر الانتهاء في سلسلة واحدة، وتبقى وثيقة تسلّم التجهيزات شاهدًا على تاريخ المباشرة التشغيليّة ونطاق الخدمة.",
+          "grade": "corroborated",
+          "refs": [
+            "alhurriyah-sukkariyya-water-rehabilitation-start-dec1-2025",
+            "sana-sukkariyya-water-rehabilitation-finished-jan4-2026"
+          ]
+        },
+        {
+          "id": "main",
+          "title": "قيد مستقلّ للمحطّة الرئيسة",
+          "text": "في خبر آخر عن محطّتَي الميادين وبقرص، أعادت سانا ذكر ٥ تشرين الثاني ٢٠٢٦ موعدًا لبدء تأهيل محطّة البوكمال الرئيسة. وتُقيّد هذه الأعمال باسم المحطّة الرئيسة وتاريخها. ويتيح سجلّ المحطّات ربط كلّ خبر برقم المرفق ومناطق تغذيته.",
+          "grade": "original",
+          "refs": [
+            "sana-eastern-water-projects-boukamal-main-station-nov2026"
+          ]
+        }
+      ],
+      "axis": "institutions",
+      "period": "recent",
+      "topic": "سجلات تأهيل مياه الشرب",
+      "focus": "تعيين المرفق ومرحلة العمل لكلّ إعلان",
+      "batch": 17,
+      "edition": 38,
+      "places": [
+        "abu-kamal"
+      ],
+      "question": "abu-kamal-sukkariyya-water-station-completion-and-main-station-2026-next"
+    },
+    {
+      "id": "mayadin-red-crescent-emergency-hub-construction-oct2026",
+      "title": "خبر إنشاء قسم إسعاف الميادين خلف فرن البلديّة",
+      "summary": "خبر عن بدء إنشاء مرفق يتبع شعبة الهلال الأحمر، يحدّد المعلم المرجعيّ ومراحل التوثيق المتاحة.",
+      "scope": "مشروع شعبة الهلال الأحمر في الميادين وموقعه كما تصفه تغطية ١٩ تشرين الأوّل ٢٠٢٦.",
+      "related": [
+        "mayadin-bakery-service-and-tayba-roundabout-request-2026",
+        "deir-mahkan-ashara-emergency-care-2025"
+      ],
+      "sections": [
+        {
+          "id": "project",
+          "title": "جهة المشروع ومرحلة الإعلان",
+          "text": "نشرت صحيفة الفرات في ١٩ تشرين الأوّل ٢٠٢٦ خبر بدء إنشاء قسم للطوارئ ومنظومة للإسعاف تابعين لشعبة الهلال الأحمر في الميادين، بالتعاون مع فرعه في دير الزور وبدعم اللجنة الدوليّة للصليب الأحمر. ويسجّل الخبر في مرحلة إنشاء المرفق.",
+          "grade": "single",
+          "refs": [
+            "furat-mayadin-crescent-emergency-hub-start-oct19-2026"
+          ]
+        },
+        {
+          "id": "place",
+          "title": "فرن البلديّة دليل على موضع المرفق",
+          "text": "يضع الخبر المرفق وراء فرن البلديّة في مدينة الميادين. وتُقيّد هذه العلاقة بوصفها تعيينًا مكانيًّا لفظيًّا، ويمكن إضافتها إلى مخطّط يحدّد موضع المرفق ومدخله عند إتاحته.",
+          "grade": "original",
+          "refs": [
+            "furat-mayadin-crescent-emergency-hub-start-oct19-2026"
+          ]
+        },
+        {
+          "id": "opening",
+          "title": "وثيقة بدء استقبال الحالات",
+          "text": "يمكن لخبر افتتاح مؤرّخ أو كشف خدمات إجماليّ صادر عن شعبة الهلال الأحمر أن يثبّت موعد مباشرة العمل والمناطق التي شملتها خدمة الإسعاف. ويرتبط هذا القيد بسجلّ المرفق إلى جانب خبر إنشائه.",
+          "grade": "unresolved",
+          "refs": [
+            "furat-mayadin-crescent-emergency-hub-start-oct19-2026"
+          ]
+        }
+      ],
+      "axis": "institutions",
+      "period": "recent",
+      "topic": "نشأة مرافق الإسعاف المحلّيّة",
+      "focus": "الموضع المؤرّخ وجهة المشروع ومرحلة الإنشاء",
+      "batch": 17,
+      "edition": 38,
+      "places": [
+        "mayadin",
+        "mayadin-emergency-hub-behind-bakery-place"
+      ],
+      "question": "mayadin-red-crescent-emergency-hub-construction-oct2026-next"
+    },
+    {
+      "id": "deir-joura-popular-market-street-drainage-counts-2026",
+      "title": "مطريّات شارع السوق الشعبيّ في الجورة بين خبرين",
+      "summary": "خبر عن بدء إعداد الشارع بعدد أولي من نقاط التصريف، ومتابعة تذكر سبع نقاط في العمل الجاري.",
+      "scope": "شارع السوق الشعبيّ في الجورة كما تعيّنه تغطيتا ٢٩ تشرين الأول و١٩ تشرين الثاني ٢٠٢٦.",
+      "related": [
+        "deir-tab-joura-and-harabish-sewer-september-2026",
+        "deir-nabd-roadworks-first-and-second-corridors-sept2026"
+      ],
+      "sections": [
+        {
+          "id": "segment",
+          "title": "طرفا المقطع وطوله في خبر البدء",
+          "text": "يصف خبر ٢٩ تشرين الأوّل شارع السوق الشعبيّ في الجورة بين النافذة الواحدة ومستوصف الثورة. ويعيّن طول الإعداد بنحو ٦٠٠ متر والعرض الوسطيّ بـ١٤٫٥ متر، ويقدّم أعمال القشط والدحل بوصفها إعدادًا لسَفلتة الطريق.",
+          "grade": "original",
+          "refs": [
+            "furat-deir-popular-market-street-initial-scope-oct29-2026"
+          ]
+        },
+        {
+          "id": "counts",
+          "title": "ثلاث نقاط في الخبر الأوّل وسبع في المتابعة",
+          "text": "يورد خبر البدء إنشاء ثلاث نقاط لتصريف المطر ضمن أعمال الإعداد، وتذكر متابعة ١٩ تشرين الثاني سبع نقاط عند وصف الورشة. ويثبت كلّ رقم في تاريخه، ويُطلب مخطّط تنفيذ لبيان مواضع النقاط وكيف تطوّر نطاقها بين التغطيتين.",
+          "grade": "conflicting",
+          "refs": [
+            "furat-deir-popular-market-street-initial-scope-oct29-2026",
+            "furat-deir-popular-market-street-seven-drainage-points-nov19-2026"
+          ]
+        },
+        {
+          "id": "completion",
+          "title": "وثيقة استلام الطريق",
+          "text": "تتحدّث متابعة تشرين الثاني عن إعداد البنية التحتيّة تمهيدًا لمدّ الإسفلت. ويمكن لمحضر استلام الطريق أن يثبّت موعد السفلتة والعدد النهائيّ للمطريّات وقبولها مع باقي الأعمال.",
+          "grade": "unresolved",
+          "refs": [
+            "furat-deir-popular-market-street-seven-drainage-points-nov19-2026"
+          ]
+        }
+      ],
+      "axis": "institutions",
+      "period": "recent",
+      "topic": "الطرق وتصريف الأمطار",
+      "focus": "تعيين طول المحور وعدد نقاط التصريف في كلّ متابعة",
+      "batch": 17,
+      "edition": 38,
+      "places": [
+        "deir",
+        "joura",
+        "deir-joura-popular-market-street-place"
+      ],
+      "question": "deir-joura-popular-market-street-drainage-counts-2026-next"
+    },
+    {
+      "id": "deir-covered-market-architectural-survey-before-restoration-dec2026",
+      "title": "رفع قياسات السوق المقبّي قبل أعمال الترميم",
+      "summary": "خبر عن جولة دائرة الآثار لإعداد دراسة مساحيّة لمحالّ السوق في كانون الأوّل ٢٠٢٦.",
+      "scope": "نطاق العمل التحضيريّ في السوق المقبّي وتسميته في خبر الفرات.",
+      "related": [
+        "covered-souk",
+        "deir-covered-market-hamza-bridal-fabrics"
+      ],
+      "sections": [
+        {
+          "id": "survey",
+          "title": "بيانات الجولة واسم السوق",
+          "text": "تصف الفرات في ٢٦ كانون الأوّل ٢٠٢٦ جولة لفريق دائرة الآثار في السوق المقبّي بغرض التحضير للترميم والتأهيل. ويسمّي الخبر المكان أيضًا سوق عكاظ، وهي صيغة يمكن وصلها ببطاقة السوق في هذا التاريخ.",
+          "grade": "original",
+          "refs": [
+            "furat-deir-covered-market-architectural-survey-dec26-2026"
+          ]
+        },
+        {
+          "id": "measurements",
+          "title": "ما الذي قاسه فريق الآثار؟",
+          "text": "يذكر الخبر دراسة مساحيّة للموقع ورفع قياسات المحالّ التجاريّة في سياق الحفاظ على الطابع المعماريّ للسوق. ويمكن للرسوم عند إتاحتها أن تحدّد وحدات العمل وعلاقتها بالممرّات والبنية المسقوفة.",
+          "grade": "single",
+          "refs": [
+            "furat-deir-covered-market-architectural-survey-dec26-2026"
+          ]
+        },
+        {
+          "id": "stages",
+          "title": "من الدراسة إلى الترميم",
+          "text": "تضع تغطية الجولة الرفع المساحيّ في مرحلة التحضير. ويُطلب قرار اعتماد الدراسة ثمّ أمر المباشرة لتثبيت وقت الانتقال من أعمال التوثيق إلى الترميم، وتُقيّد للمحالّ والممرّات تواريخ أعمالها عند ظهور كشوفها.",
+          "grade": "unresolved",
+          "refs": [
+            "furat-deir-covered-market-architectural-survey-dec26-2026"
+          ]
+        }
+      ],
+      "axis": "institutions",
+      "period": "recent",
+      "topic": "صيانة الأسواق التاريخيّة",
+      "focus": "الجولة المساحيّة وقياس المحالّ ومراحل التأهيل",
+      "batch": 17,
+      "edition": 38,
+      "places": [
+        "deir",
+        "covered-market"
+      ],
+      "question": "deir-covered-market-architectural-survey-before-restoration-dec2026-next"
+    },
+    {
+      "id": "deir-electricity-window-city-opening-and-satellite-plan-dec2026",
+      "title": "افتتاح نافذة كهرباء دير الزور والفروع التي أُعلن عنها",
+      "summary": "تغطية افتتاح في مقرّ الشركة وفرز توثيقي للخدمات المجمّعة والمواقع المقترحة للنوافذ المصغّرة.",
+      "scope": "نافذة الشركة في مدينة دير الزور كما تظهر في تغطيتَي ٢٣ كانون الأول ٢٠٢٦.",
+      "related": [
+        "abu-kamal-ashara-civil-registry-offices-opening-dec2026",
+        "deir-port-said-road-rehabilitation-2026"
+      ],
+      "sections": [
+        {
+          "id": "opening",
+          "title": "مقرّ النافذة ويوم الافتتاح",
+          "text": "أفادت سانا صباح الأربعاء ٢٣ كانون الأول بأنّ شركة كهرباء دير الزور افتتحت يوم الثلاثاء مبنى النافذة الواحدة في مقرّها بعد إعادة تأهيله. ويُعتمد ٢٢ كانون الأول يومًا للافتتاح، و٢٣ يومًا لنشر التغطية.",
+          "grade": "original",
+          "refs": [
+            "sana-deir-electricity-one-stop-window-opening-dec2026"
+          ]
+        },
+        {
+          "id": "services",
+          "title": "الخدمات المتاحة في المقرّ",
+          "text": "يؤرّخ الخبر تجميع عددٍ من المعاملات، ومنها دفع الفواتير، وإبراء الذمّة، واستبدال العدّاد وطلب اشتراك جديد. ويمكّن وصف مدير النافذة من تعيين نوع الخدمة في هذا المبنى بوصفه نقطة استقبال للمعاملات لدى الشركة.",
+          "grade": "single",
+          "refs": [
+            "sana-deir-electricity-one-stop-window-opening-dec2026"
+          ]
+        },
+        {
+          "id": "branches",
+          "title": "النافذة في المحافظة والفروع المصغّرة",
+          "text": "أعلن مدير الشركة عن نوافذ مصغّرة في البوكمال والميادين وهجين، وذكر مواقع أخرى ينتظر تجهيزها بعد الموافقات. وتعيد تغطية دمشق دي سي نقل خبر الخطّة. ويُطلب خبر افتتاح لكلّ فرع لتعيين مكانه وبدء معاملاته.",
+          "grade": "unresolved",
+          "refs": [
+            "sana-deir-electricity-one-stop-window-opening-dec2026",
+            "damascusdc-deir-electricity-window-dec23-2026"
+          ]
+        }
+      ],
+      "axis": "institutions",
+      "period": "recent",
+      "topic": "مراكز المعاملات الخدميّة",
+      "focus": "المقرّ المفتوح والخدمات والمواضع المعلن عنها",
+      "batch": 17,
+      "edition": 38,
+      "places": [
+        "deir",
+        "abu-kamal",
+        "mayadin",
+        "deir-electricity-one-stop-window-place"
+      ],
+      "question": "deir-electricity-window-city-opening-and-satellite-plan-dec2026-next"
+    },
+    {
+      "id": "deir-national-hospital-first-floor-and-rashdiyah-site-1928-1931",
+      "title": "بناء مستشفى دير الزور في تقرير الأشغال عند سنة ١٩٣١",
+      "summary": "نقل عن تقرير الأشغال يحدّد اكتمال الطابق الأوّل، وتعليق محلّيّ يسمّي موقع الأرض في الرشديّة.",
+      "scope": "خبر البناء في فترة تقرير الحكومة ١٩٢٨–١٩٣١ وموضع المشفى كما يورده الوصف المحلّيّ.",
+      "related": [
+        "deir-national-hospital-services-august-2026",
+        "rashdiyah-upper-and-lower"
+      ],
+      "sections": [
+        {
+          "id": "construction",
+          "title": "مرحلة بناء المستشفى في التقرير",
+          "text": "ينقل موقع حضارة وتراث دير الزور تقريرًا حكوميًّا صدر سنة ١٩٣١ عن ثلاث سنوات من العمل. وفي فقرة الأشغال يرد مستشفى دير الزور في عداد الأبنية التي شُرع فيها، ويذكر النصّ انتهاء بناء الطابق الأوّل حتى وقت التقرير.",
+          "grade": "single",
+          "refs": [
+            "khafaji-deir-hospital-construction-first-floor-and-site"
+          ]
+        },
+        {
+          "id": "land",
+          "title": "وصف الموقع عند الرشديّة",
+          "text": "يضع تعليق الصورة المشفى الوطنيّ على أرض مستملكة من بستان الشيخ موسى الخفاجي في الرشديّة. ويذكر وصفٌ للحيّ شارعًا يمرّ بجوار المشفى باتّجاه المشتل. ويربط التعليق والوصف المعلم بالحيّ، ويحتاج تعيين الأرض المستملكة إلى قيد إداريّ أو مخطّط أقدم.",
+          "grade": "single",
+          "refs": [
+            "khafaji-deir-hospital-construction-first-floor-and-site",
+            "khafaji-rashdiyah-fayyad-divan-2018"
+          ]
+        },
+        {
+          "id": "opening",
+          "title": "تاريخ المباشرة العلاجيّة",
+          "text": "يمكن لمحضر تسلّم المبنى أو تقرير الصحّة السنويّ أن يحدّد تاريخ اكتمال البناء ثمّ بدء استقبال المرضى. ويُبحث عن التاريخين في سجلّ المرفق بعد مرحلة الطابق الأوّل التي أورِدت في تقرير الأشغال.",
+          "grade": "unresolved",
+          "refs": [
+            "khafaji-deir-hospital-construction-first-floor-and-site"
+          ]
+        }
+      ],
+      "axis": "institutions",
+      "period": "modern",
+      "topic": "نشأة مرافق الصحّة",
+      "focus": "مرحلة البناء وتعيين موقع الأرض",
+      "batch": 17,
+      "edition": 38,
+      "places": [
+        "deir",
+        "rashdiyah"
+      ],
+      "question": "deir-national-hospital-first-floor-and-rashdiyah-site-1928-1931-next"
+    },
+    {
+      "id": "deir-municipal-debt-consolidation-decision-3969-1932",
+      "title": "توحيد قرضَي بلديّة دير الزور في قرار ١٩٣٢",
+      "summary": "خلاصة قرار ماليّ تحدّد عدد الأقساط وسعر الفائدة وتحيل إلى موضع النشر المعاصر.",
+      "scope": "قرار ٣٩٦٩ وصيغة توحيد القروض في مجموعة القرارات المطبوعة.",
+      "related": [
+        "deir-municipal-treasury-loan-february-1927",
+        "deir-municipal-water-loan-decision-1928"
+      ],
+      "sections": [
+        {
+          "id": "decision",
+          "title": "موضع القرار وتاريخُه",
+          "text": "تضمّ الصفحة المطبوعة ٩٠ خلاصة القرار ٣٩٦٩، المؤرّخ في ١٧ شباط ١٩٣٢. ويجمع القرار قرضين على بلديّة دير الزور في ترتيب سداد واحد. وتحيل الخلاصة إلى الصفحة ٥٠ من «العاصمة» لتلك السنة، ما يعيّن الطريق إلى نصّ النشر المعاصر.",
+          "grade": "original",
+          "refs": [
+            "aco-deir-municipal-loans-consolidated-3969-feb1932"
+          ]
+        },
+        {
+          "id": "terms",
+          "title": "أقساط الجدول ووحدة الحساب",
+          "text": "تذكر الخلاصة عشرة أقساط، وتربط احتسابها بمطلع كانون الثاني ١٩٣٢. ومبلغ القسط المطبوع ٣٬٥٥٣٫٧٢ ليرة سوريّة بما فيه الفائدة التي تذكرها الخلاصة بنسبة ثلاثة في المئة. تُحفظ وحدة الليرة السوريّة كما وردت، إلى جانب وحدة الليرات الذهبيّة في القرارات الأسبق على نحو مستقلّ.",
+          "grade": "original",
+          "refs": [
+            "aco-deir-municipal-loans-consolidated-3969-feb1932"
+          ]
+        },
+        {
+          "id": "debt-links",
+          "title": "كيف يُتتبّع القرضان السابقان؟",
+          "text": "يحفظ الأرشيف قرارَي قرض سنتَي ١٩٢٧ و١٩٢٨ للبلديّة، بينما تَذكر الخلاصة توحيد قرضين. ويمكن لنصّ «العاصمة» الكامل أو دفتر حسابات البلديّة أن يحدّد القرضين المرجعيّين وأوّل قسط دُفع، مع تعيين طريقة القيد بعد الانتقال إلى جدول التوحيد.",
+          "grade": "unresolved",
+          "refs": [
+            "aco-deir-municipal-loans-consolidated-3969-feb1932"
+          ]
+        }
+      ],
+      "axis": "institutions",
+      "period": "modern",
+      "topic": "موازنة البلديّة وقروضها",
+      "focus": "ضبط تاريخ القرار وشروطه ومقدار الدفعة المطبوعة",
+      "batch": 17,
+      "edition": 38,
+      "places": [
+        "deir"
+      ],
+      "question": "deir-municipal-debt-consolidation-decision-3969-1932-next"
+    },
+    {
+      "id": "deir-municipal-technical-service-apportionment-1934",
+      "title": "حصص دير الزور والميادين والبوكمال في نفقات المصلحة الفنيّة سنة ١٩٣٤",
+      "summary": "جدول مطبوع يبيّن كيف توزّعت نفقات مصلحة مشتركة بين البلديّات.",
+      "scope": "القرار ٢٠٢٧ لسنة ١٩٣٤ وسطور دير الزور وأبي كمال والميادين في جدول الأنصبة.",
+      "related": [
+        "deir-municipal-works-reported-after-water-loan",
+        "deir-municipal-debt-consolidation-decision-3969-1932"
+      ],
+      "sections": [
+        {
+          "id": "total",
+          "title": "إجمالي المصلحة في صدر الجدول",
+          "text": "تسند الخلاصة المؤرّخة في ١٩ كانون الثاني ١٩٣٤ توزيع ٤٬٠٥٣ ليرة سوريّة إلى القرار ٢٠٢٧، وتضع المبلغ تحت عنوان نفقات المصلحة الفنيّة للبلديّات. ويأتي بعد هذا الإجمالي ترتيب البلديّات والمبالغ المعيّنة لها.",
+          "grade": "original",
+          "refs": [
+            "aco-syrian-municipal-technical-service-distribution-2027-1934"
+          ]
+        },
+        {
+          "id": "amounts",
+          "title": "حصص البلديّات الفراتيّة",
+          "text": "ترد دير الزور بإزاء ٢١٦ ليرة سوريّة، ويرد أبو كمال والميادين في مجموعة يخصّص النصّ فيها ١٧ ليرة لكلّ بلديّة. ويُفهم الرقم الثاني من بداية المجموعة في السطر السابق، لذلك تُقرأ مواقع الأسماء مع الجملة التي تعرّف مبلغ كلّ واحد منها.",
+          "grade": "original",
+          "refs": [
+            "aco-syrian-municipal-technical-service-distribution-2027-1934"
+          ]
+        },
+        {
+          "id": "balance",
+          "title": "من الجدول إلى حسابات البلديّات",
+          "text": "يحيل صدر المادة ومطلع الجدول إلى مبلغ موزّع، وتُعنى الخلاصة بتعيين الأنصبة. ويُبحث في الموازنات ودفاتر المصروفات لمعرفة كيفية تسجيل الأنصبة ومتى حُوّلت، ويمكن مقابلة الصفحة ٢٠ من النشرة الرسميّة للتحقّق من مرجع الجدول.",
+          "grade": "unresolved",
+          "refs": [
+            "aco-syrian-municipal-technical-service-distribution-2027-1934"
+          ]
+        }
+      ],
+      "axis": "institutions",
+      "period": "modern",
+      "topic": "المصلحة الفنيّة للبلديّات",
+      "focus": "قراءة الإجماليّ ومبالغ البلديّات في جملة متّصلة",
+      "batch": 17,
+      "edition": 38,
+      "places": [
+        "deir",
+        "mayadin",
+        "abu-kamal"
+      ],
+      "question": "deir-municipal-technical-service-apportionment-1934-next"
+    },
+    {
+      "id": "deir-municipal-minute-records-under-160-bis-and-loan-1927",
+      "title": "دفتر المحاضر البلديّة بين قرار ١٩٢٥ وشرط قرض الدير سنة ١٩٢٧",
+      "summary": "تُقرأ أحكام تدوين الجلسات في قرار عامّ، ويُقابلها اشتراط محضر مجلس الدير في قرض لاحق.",
+      "scope": "القرار ١٦٠ مكرّر بوصفه سياقًا لقراءة دفاتر البلديّة، والوثائق التي طلبها قرار قرض دير الزور.",
+      "related": [
+        "deir-mayor-appointment-record-1925",
+        "deir-municipal-treasury-loan-february-1927"
+      ],
+      "sections": [
+        {
+          "id": "scope",
+          "title": "تاريخ نظام تأليف المجالس ونطاقه",
+          "text": "تؤرّخ مجموعة القرارات القرار ١٦٠ مكرّر إلى ١٠ حزيران ١٩٢٥، وتحدّد موضوعه بتأليف مجالس بلديّات المدن التي يتجاوز سكّانها عشرة آلاف. ويُقابل هذا النصّ العامّ بمضبطة الدير وقيدها السكّانيّ لتعيين صيغة تطبيقه في المدينة.",
+          "grade": "original",
+          "refs": [
+            "aco-municipal-composition-decision-160-bis-1925",
+            "aco-municipal-minutes-160-bis-procedural-text"
+          ]
+        },
+        {
+          "id": "record",
+          "title": "كيف تكوَّن سجلّ الجلسة؟",
+          "text": "تصف الفقرات المتتالية إدراج أسماء الحاضرين والغائبين في المحضر، وقراءته في الجلسة التالية، وترتيب المداولات في سجلّ مرقّم. وتبيّن صفحة واجبات المجلس إرسال نسختين من ضبط الجلسة إلى وزارة الداخليّة. وتدلّ هذه الحقول على المواضع التي يمكن تتبّع نسخ محاضر البلديّة فيها.",
+          "grade": "original",
+          "refs": [
+            "aco-municipal-minutes-160-bis-procedural-text"
+          ]
+        },
+        {
+          "id": "loan",
+          "title": "المحضر المطلوب في حال قرض الدير",
+          "text": "اشترط قرار قرض دير الزور سنة ١٩٢٧ أن تصل إلى وزارة الماليّة نسخة من محضر قبول الشروط مع برنامج الأشغال المعتمد. ويعطي هذا الشرط مسارًا إضافيًّا لتعقّب نسخة محضر مخصوص ببلديّة الدير ومرفقاته إلى جانب سجلّ الجلسات.",
+          "grade": "original",
+          "refs": [
+            "aco-finance-deir-municipal-advance-1927",
+            "aco-municipal-minutes-160-bis-procedural-text"
+          ]
+        }
+      ],
+      "axis": "institutions",
+      "period": "modern",
+      "topic": "محاضر وقرارات البلديّة",
+      "focus": "تأريخ قرار التأليف وموضع سجل الجلسة والنسخة المحالة",
+      "batch": 17,
+      "edition": 38,
+      "places": [
+        "deir"
+      ],
+      "question": "deir-municipal-minute-records-under-160-bis-and-loan-1927-next"
+    },
+    {
+      "id": "zor-mutassarif-hasakah-municipal-area-approval-1926",
+      "title": "تعيين نطاق بلديّة قصبة الحسكة وتصديقه في لواء دير الزور سنة ١٩٢٦",
+      "summary": "قرار يبيّن كيف ارتبطت حدود بلديّة الحسكة بإجراء محلّيّ وتصديق من متصرّف اللواء.",
+      "scope": "المادّتان الأولى والثانية من القرار ٣٠٠ حين كانت قصبة الحسكة ضمن لواء دير الزور.",
+      "related": [
+        "hasakeh-tell-sholeq-sharia-court-1924",
+        "deir-habitat-municipal-boundary-2006"
+      ],
+      "sections": [
+        {
+          "id": "context",
+          "title": "بلديّة القصبة في عنوان قرار للأراضي",
+          "text": "يؤرّخ النصّ المطبوع القرار ٣٠٠ إلى ٤ أيلول ١٩٢٦، ويصف الحسكة قصبةً من لواء دير الزور. ويظهر تعيين النطاق البلديّ في سياق تنظيم الانتفاع بأراضٍ أميريّة في القصبة؛ لذا يرتبط ضبط الأرض المعنيّة بضبط الحدّ الذي يعرّفه المجلس.",
+          "grade": "original",
+          "refs": [
+            "aco-zor-mutassarif-hasakah-municipal-area-300-1926"
+          ]
+        },
+        {
+          "id": "procedure",
+          "title": "تحديد النطاق والتصديق عليه",
+          "text": "تسند المادّة الثانية تعيين منطقة البلديّة إلى مجلسها، وتذكر المجلس الإداريّ المحلّيّ ومتصرّف لواء دير الزور في التصديق. وتسمح هذه الصيغة بتتبّع وثيقة تُعدّها البلديّة ونسخ تُحال للتصديق على أكثر من مستوى.",
+          "grade": "original",
+          "refs": [
+            "aco-zor-mutassarif-hasakah-municipal-area-300-1926"
+          ]
+        },
+        {
+          "id": "plan",
+          "title": "البحث عن الرسم المصدَّق",
+          "text": "يثبت القرار طريق تعيين المنطقة وتصديقها. ويمكن لمحضر مجلس البلديّة والرسم العقاريّ الملحق به تعيين خطّها المكانيّ، وإظهار وجه اتّصال حدود القصبة بنطاق الإدارة البلديّة في ذلك التاريخ.",
+          "grade": "unresolved",
+          "refs": [
+            "aco-zor-mutassarif-hasakah-municipal-area-300-1926"
+          ]
+        }
+      ],
+      "axis": "institutions",
+      "period": "modern",
+      "topic": "حدود البلديّات والتبعيّة الإداريّة",
+      "focus": "اختصاص المجلس البلديّ والتصديق المحلّيّ والإقليميّ",
+      "batch": 17,
+      "edition": 38,
+      "places": [
+        "deir",
+        "hasakeh-city"
+      ],
+      "question": "zor-mutassarif-hasakah-municipal-area-approval-1926-next"
     }
   ],
   "releases": [
@@ -63174,6 +65276,11 @@
       "edition": 37,
       "count": 25,
       "notes": "خمس وعشرون دراسة تُتمّ دفعة «المطبوعات والمكتبات». تقرأ نسخة «النفحات» وعلامة الهديّة المحفوظة في بيروت، وتتابع بيانات طبع كتب أحمد شوحان ومجموعات العيّاش. وتوثّق مكتبتَي الشعفة والكسرة ومجموعة التبني، وتقابل خبر معرض الكتاب الفراتي سنة ١٩٦٠ بوثائق معرض جامعة الفرات سنة ٢٠٢٦."
+    },
+    {
+      "edition": 38,
+      "count": 25,
+      "notes": "خمس وعشرون دراسة تفتتح دفعة «البلديّة ونشأة المرافق». تقرأ قرارات تأليف المجالس ومحاضرها وتوحيد قرضَي دير الزور وتوزيع نفقات المصلحة الفنيّة. وتتابع ساحة الفيحاء ومرافق البوكمال والعشارة والميادين، وتأهيل شبكات المياه والصرف والأسواق في المدينة والريف."
     }
   ]
 }

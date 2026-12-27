@@ -2900,5 +2900,75 @@
       "finding": "حدّد مسؤول جامعة الفرات الأوّليّة بإقامة معرض الكتاب فيها."
     },
     "synthesis": "يسجَّل كلّ معرض بحسب اسمه وتاريخه والجهة المنظّمة في مصدره."
+  },
+  {
+    "id": "deir-loan-1927-and-consolidation-1932",
+    "title": "من شرط قرض البلديّة إلى جدول التوحيد",
+    "question": "كيف تغيّر نوع القيد في الوثيقتين؟",
+    "left": {
+      "source": "aco-finance-deir-municipal-advance-1927",
+      "finding": "يطلب القرار محضر قبول شروط قرض محدّد وبرنامج الأشغال."
+    },
+    "right": {
+      "source": "aco-deir-municipal-loans-consolidated-3969-feb1932",
+      "finding": "تسجّل الخلاصة جدول سداد يضمّ قرضين."
+    },
+    "synthesis": "توثّق المقابلة مرحلتين ماليّتين. ويتوقّف ربط القرض المسمّى بجدول التوحيد على نصّه التامّ."
+  },
+  {
+    "id": "deir-joura-market-street-drainage-counts-oct-nov2026",
+    "title": "مطريّات شارع السوق الشعبيّ في تشرين الأوّل وتشرين الثاني",
+    "question": "ما العدد الذي يذكره الخبر في كلّ مرحلة؟",
+    "left": {
+      "source": "furat-deir-popular-market-street-initial-scope-oct29-2026",
+      "finding": "يورد خبر البدء ثلاث نقاط مع مواصفات المقطع."
+    },
+    "right": {
+      "source": "furat-deir-popular-market-street-seven-drainage-points-nov19-2026",
+      "finding": "تورد المتابعة سبع نقاط في نطاق العمل الجاري."
+    },
+    "synthesis": "تُربط الأعداد بتواريخها، ويُطلب كشف نهائيّ للمطريّات التي تسلّمها المجلس."
+  },
+  {
+    "id": "abu-kamal-fayhaa-market-stalls-and-garden-program",
+    "title": "الترتيب المؤقّت لبائعي الفيحاء ومخطّط الحديقة",
+    "question": "كيف وصف المجلس استعمال الموقع بعد بدء تنظيمه؟",
+    "left": {
+      "source": "furat-boukamal-fayhaa-vegetable-market-works-nov3-2026",
+      "finding": "تذكر التغطية بدء تنظيم مواضع بيع الخضر والإعداد لاستكمال المساطب."
+    },
+    "right": {
+      "source": "furat-boukamal-fayhaa-council-statement-nov14-2026",
+      "finding": "يصف المجلس مواضع مؤقّتة للباعة ودراسةً لإعادة تأهيل الساحة حديقة."
+    },
+    "synthesis": "يبيّن المخطّط المصدّق متى تتغيّر وظيفة الساحة وأين تستمرّ خدمة السوق."
+  },
+  {
+    "id": "deir-waste-containers-planned-and-received",
+    "title": "مئتا حاوية بين التجهيز والتسلّم",
+    "question": "في أيّ مرحلة يرد الرقم في كلّ خبر؟",
+    "left": {
+      "source": "sana-deir-waste-container-planned-oct2025",
+      "finding": "ذكر مدير النظافة دفعة كان من المقرّر تسليمها للمجلس."
+    },
+    "right": {
+      "source": "sana-deir-waste-container-handover-retrospective-2026",
+      "finding": "ذكر خبر لاحق تسلّم نحو مئتي حاوية في تشرين الأول ٢٠٢٥."
+    },
+    "synthesis": "يُحفظ تقدير الدفعة عند كلّ مرحلة، ويُطلب سجلّ يعيّن توزيعها بعد التسلّم."
+  },
+  {
+    "id": "abu-kamal-sukkariyya-and-main-water-station-records",
+    "title": "السكريّة ومحطّة البوكمال الرئيسة في أخبار التأهيل",
+    "question": "أيّ مرحلة تخصّ كلّ محطّة؟",
+    "left": {
+      "source": "sana-sukkariyya-water-rehabilitation-finished-jan4-2026",
+      "finding": "نشرت سانا خبر انتهاء تأهيل السكّريّة في كانون الثاني."
+    },
+    "right": {
+      "source": "sana-eastern-water-projects-boukamal-main-station-nov2026",
+      "finding": "ذكرت التغطية بدء عمل المحطّة الرئيسة في تشرين الثاني."
+    },
+    "synthesis": "تعيّن أسماء المحطّات وتواريخها قيد العمل الذي يُبحث له عن محضر تسلّم أو بداية تشغيل."
   }
 ]
