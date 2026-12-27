@@ -1,5 +1,5 @@
 {
-  "version": "29.0.0",
+  "version": "30.0.0",
   "periods": [
     {
       "id": "ancient",
@@ -8255,6 +8255,375 @@
       "locator": "الصفحة ٣٠ من ملفّ العدد، فقرة El Bousera وصيغة Santur Oğlu Aram",
       "url": "https://genocide-museum.am/eng/pdf/IJAGS-Vol.-4-N.-1-2019-FINAL.pdf#page=30",
       "note": "تفسّر صيغة oğlu بالبنوّة وتضع ذكر آرام في البصيرة، مع إحالة إلى رواية أوديان."
+    },
+    {
+      "id": "kuhne-dur-katlimmu-room-xx-four-tablets-2013",
+      "title": "ألواح الحجرة XX في تقرير دور كَتْليمّو",
+      "by": "هارتموت كونه",
+      "year": "٢٠١٣",
+      "type": "بحث رئيس البعثة الأثريّة",
+      "locator": "The Assyrian Empire in the Regional Context، فقرة The End of the Empire، وصف المسقط والحجرة XX",
+      "url": "https://schechhamad.de/dokumente/246_Kuehne_2013_State-Empire_AHS1.pdf#page=30",
+      "note": "يصف أربعة ألواح على أرضيّة حجرة من البيت الأحمر، ويجمع بين وصف الخطّ واللغة والصيغة الزمنيّة.",
+      "workTitle": "The Assyrian Empire in the Regional Context"
+    },
+    {
+      "id": "kreppner-dur-katlimmu-cw-qx-reuse-2012",
+      "title": "طبقات الردم وإعادة الاستعمال في البيت الأحمر",
+      "by": "فلوريان يانوشا كريبنر",
+      "year": "٢٠١٢",
+      "type": "دراسة طبقات من أعمال الحفر",
+      "locator": "Site Formation Processes in the Lower Town II of Dur-Katlimmu، ص ٢١٩–٢٢٠، الحجرتان CW وQX",
+      "url": "https://epub.ub.uni-muenchen.de/31874/1/Kreppner-2012_Site_formation.pdf#page=3",
+      "note": "يتتبّع الأرضيّات واللقى ومواضع إعادة السكن في حجرتين، ويفصل آثار الحريق عن استعمال الردم اللاحق.",
+      "workTitle": "Site Formation Processes in the Lower Town II of Dur-Katlimmu"
+    },
+    {
+      "id": "culture-fr-mari-palace-sections",
+      "title": "مقاطع إعادة بناء القصر الملكيّ في ماري",
+      "by": "بعثة ماري، بوابة وزارة الثقافة الفرنسيّة",
+      "year": "عرض رقميّ لمقاطع القصر",
+      "type": "مقاطع معمارية تفسيريّة",
+      "locator": "قسم Les coupes du Palais، وشرح منسوب قطع الجدران وتوجيه المقاطع",
+      "url": "https://archeologie.culture.gouv.fr/mari/fr/les-coupes-du-palais",
+      "note": "تصف الصفحة طريقة تمثيل الأرضيّ والطابق، وتنبّه إلى عدم تمييز المحفوظ بصريًّا عن المستعاد في بعض الرسوم."
+    },
+    {
+      "id": "culture-fr-mari-palace-room-closeups",
+      "title": "منظورا قاعتَي الإدارة والعرش في قصر ماري",
+      "by": "بعثة ماري، بوابة وزارة الثقافة الفرنسيّة",
+      "year": "عرض رقميّ لأعمال إعادة التمثيل",
+      "type": "وصف معماريّ ورسوم تفسيريّة",
+      "locator": "Les vues rapprochées du Palais، القاعتان ١ و٦٥",
+      "url": "https://archeologie.culture.gouv.fr/mari/fr/vues-rapprochees-du-palais",
+      "note": "يقدّم العرض فرضيّة فضاء مركزيّ ممتدّ حتى الأعلى، مع ممرّات وإضاءة داخليّة في الطابق العلويّ."
+    },
+    {
+      "id": "culture-fr-mari-house-plans-city-i-iii",
+      "title": "مخطّط السكن في ماري عبر المدن الثلاث",
+      "by": "جان كلود مارغرون، بوابة ماري بوزارة الثقافة الفرنسيّة",
+      "year": "عرض رقميّ لمراحل العصر البرونزيّ",
+      "type": "قراءة معماريّة ومخطّطات",
+      "locator": "Habiter la maison، الفقرات المعنونة بالمدن الأولى والثانية والثالثة",
+      "url": "https://archeologie.culture.gouv.fr/mari/fr/habiter-la-maison",
+      "note": "يميّز الدار ذات الفناء غير المنتظم من نمط الفضاء المركزيّ، ويبيّن محدوديّة مخطّطات مساكن المدينة الثالثة."
+    },
+    {
+      "id": "otto-mari-ishtar-stone-tombs-2014",
+      "title": "مقابر الحجر في قطاع معبد عشتار ومستوياتها",
+      "by": "أديله أوتو، Syria، الملحق ٢",
+      "year": "٢٠١٤",
+      "type": "دراسة حفريّة بمخطّطات وتفريغ",
+      "locator": "ص ٥٨٧–٥٩٣، المخطّطات ١–٤، موضع الغرف d-5 والمقابر ٢٤١ و٢٤٢ و٣٠٠",
+      "url": "https://www.vorderas-archaeologie.uni-muenchen.de/personen/professoren/otto/publikationen/ii-60_otto_tombeaux_syria.pdf#page=5",
+      "note": "تراجع الدراسة إسناد الغرف في شرق القطاع إلى مستوى معيّن وتعرض أثر ذلك على تاريخ المقابر.",
+      "workTitle": "Les tombeaux en pierre du temple d’Ishtar"
+    },
+    {
+      "id": "culture-fr-mari-dagan-lion-temple-phases",
+      "title": "معبد ربّ البلاد أو معبد الأسود في ماري",
+      "by": "بعثة ماري، بوابة وزارة الثقافة الفرنسيّة",
+      "year": "عرض رقميّ لمعبد من المدينة الثالثة",
+      "type": "مدخل مكانيّ ومعماريّ",
+      "locator": "Temple du Seigneur du pays ou temple aux Lions، فقرة موقعه وإضافة الأسود في طوره الأخير",
+      "url": "https://archeologie.culture.gouv.fr/mari/en/glossary/temple-du-seigneur-du-pays-ou-temple-aux-lions-mari-ville-iii",
+      "note": "يصل الوصف المعبد بواجهة المصطبة العالية الشماليّة وينسب إليه الأسود في المرحلة الأخيرة."
+    },
+    {
+      "id": "louvre-mari-lion-ao19520-m1500",
+      "title": "أسد ماري في بطاقة اللوفر AO 19520",
+      "by": "متحف اللوفر، قسم الآثار الشرقيّة",
+      "year": "بطاقة لقطعة من العصر البرونزيّ؛ ضبط زمنها محلّ تقدير",
+      "type": "قيد متحفيّ بخانة موضع الكشف ورقم الجرد",
+      "locator": "AO 19520، الرقم الآخر AO 19824، رقم الكشف M. 1500",
+      "url": "https://collections.louvre.fr/ark:/53355/cl010120558",
+      "note": "تعيّن البطاقة معبد داغان في ماري موضعًا للكشف، واللوفر حائزًا للجزء المسجّل، وتصف البنية المعدنيّة المكسوّة."
+    },
+    {
+      "id": "butterlin-mari-red-massif-phases-2015",
+      "title": "أطوار المصطبة الحمراء عند ماري في نتائج حفر ٢٠٠٦–٢٠١٠",
+      "by": "باسكال بوتِرلين، Cahiers des Thèmes transversaux ArScAn، ١٢",
+      "year": "أعمال ٢٠٠٦–٢٠١٠؛ مجلّد ٢٠١٣–٢٠١٤",
+      "type": "تقرير حفريّ وقطاع تفسيريّ",
+      "locator": "ص ١٢٣–١٢٥، الشكلان ٣ و٤؛ أطوار المصطبة وودائع التأسيس",
+      "url": "https://arscan.parisnanterre.fr/haroc/wp-content/uploads/sites/7/2015/03/Butterlin_2015_CahiersArScAnXII_leger119-130.pdf#page=5",
+      "note": "يصف المصطبة المدرّجة وتوالي الإضافات، ويربط الودائع القطاعيّة بالأعمال التي أمكن فصلها عن المصطبة العالية."
+    },
+    {
+      "id": "culture-fr-mari-religious-high-terraces",
+      "title": "المصاطب العالية في المراكز التعبّديّة لماري",
+      "by": "بعثة ماري، بوابة وزارة الثقافة الفرنسيّة",
+      "year": "عرض رقميّ للمدينتين الثانية والثالثة",
+      "type": "قراءة لمراحل معمارية ودينيّة",
+      "locator": "Le monde des dieux، فقرة المصطبة الحمراء والمصطبة العالية",
+      "url": "https://archeologie.culture.gouv.fr/mari/fr/le-monde-des-dieux",
+      "note": "يميّز العرض المصطبة الحمراء المؤسّسة في المدينة الثانية من المصطبة العالية في المدينة الثالثة."
+    },
+    {
+      "id": "yale-french-academy-dura-synagogue-house-h-final-report",
+      "title": "الدار H والفناء في تقرير حفر كنيس دورا أوروبوس",
+      "by": "كارل هـ. كرالينغ، التقرير النهائي لحفريّات جامعة ييل والأكاديميّة الفرنسيّة، المجلّد ٨، الجزء ١",
+      "year": "١٩٥٦",
+      "type": "تقرير حفريّات مصوّر",
+      "locator": "باب المنشآت، صور الصفحات ١٣–١٥، المخطّطان II وIV",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/37/The_Excavations_at_Dura-Europos%2C_Conducted_by_Yale_University_and_the_French_Academy_of_Inscriptions_and_Letters_Final_Report%2C_v_8_pt_1_Synagogue.pdf#page=14",
+      "note": "يصف مبنى أسبق ذا مدخل غربيّ ومجمعًا لاحقًا أُلحقت به الدار H، ويعيّن تأريخ بعض أجزائه بالنقش.",
+      "workTitle": "The Excavations at Dura-Europos. Final Report VIII. Part I: The Synagogue"
+    },
+    {
+      "id": "fu-berlin-deir-museum-building-and-inventory-2015",
+      "title": "مراحل مبنى متحف دير الزور ومشروع جرده",
+      "by": "معهد آثار الشرق الأدنى، جامعة برلين الحرّة",
+      "year": "٢٠١٥–٢٠١٧، مدّة المشروع",
+      "type": "وصف مؤسّسيّ لمشروع أرشيفيّ",
+      "locator": "Deir ez-Zor (Syria)، فقرتا Reasons to act وThe Current Situation",
+      "url": "https://www.geschkult.fu-berlin.de/en/e/vaa/forschung/projekte_abgeschlossen/Deir-ez-Zor/index.html",
+      "note": "يسجّل تأسيس المتحف وإتمام مبناه وافتتاح العرض ثم تغيّر الاستعمال عند الإغلاق والعمل على الجرد.",
+      "workTitle": "Deir ez-Zor (Syria)"
+    },
+    {
+      "id": "fu-berlin-deir-inventory-arabic",
+      "title": "بوّابة رقمنة جرد متحف دير الزور بالعربيّة",
+      "by": "جامعة برلين الحرّة والمديريّة العامّة للآثار والمتاحف",
+      "year": "بدأ المشروع عام ٢٠١٥",
+      "type": "بوّابة فهرسة متحفيّة",
+      "locator": "واجهة رقمنة قوائم الجرد، النصّ العربيّ",
+      "url": "https://digitmusdeir.geschkult.fu-berlin.de/html/index_ara.php",
+      "note": "يعرّف الفريق برنامج رقمنة قوائم الجرد. وتُربط إتاحة الوصف بمشروع الجرد نفسه.",
+      "workTitle": "Digitizing the Inventory of the Museum of Deir ez-Zor"
+    },
+    {
+      "id": "enab-capuchin-deir-facade-january-2025",
+      "title": "صور واجهة كنيسة الكبّوشيّين وزخارفها في كانون الثاني ٢٠٢٥",
+      "by": "عبادة الشيخ؛ عنب بلدي",
+      "year": "شباط ٢٠٢٥، تاريخ النشر",
+      "type": "شهادة تصويريّة ميدانيّة",
+      "locator": "Ruins of Capuchin church in Deir Ezzor، شرح صور الواجهة والزخرفة الملتقطة في كانون الثاني",
+      "url": "https://english.enabbaladi.net/archives/2025/02/ruins-of-capuchin-church-in-deir-ezzor-a-memory-spanning-decades/",
+      "note": "تسمّي تعليقات الصور المصوّر وشهر الالتقاط والموضع، وتعرض الواجهة ومواضع داخليّة متفرّقة.",
+      "workTitle": "Ruins of Capuchin church in Deir Ezzor: A memory spanning decades"
+    },
+    {
+      "id": "sufirfan-deir-ahmad-naqshbandi-takiyya-interior",
+      "title": "وصف حرم تكيّة النقشبنديّ الكبير وتوسعة باحتها",
+      "by": "صوفي عرفان؛ نقلًا عن الشيخ إياد النقشبنديّ",
+      "year": "دون تأريخ مفصّل للأعمال",
+      "type": "شهادة منشورة في عمارة التكيّة",
+      "locator": "تكيّة النقشبندي الكبير في دير الزور، فقرة وصف الجدران والقباب والباحة",
+      "url": "https://sufirfan.org/%D8%AA%D9%83%D9%8A%D9%91%D9%8E%D8%A9-%D8%A7%D9%84%D9%86%D9%82%D8%B4%D8%A8%D9%86%D8%AF%D9%8A-%D8%A7%D9%84%D9%83%D8%A8%D9%8A%D8%B1-%D9%81%D9%8A-%D8%AF%D9%8A%D8%B1-%D8%A7%D9%84%D8%B2%D9%88%D8%B1/",
+      "note": "تورد الشهادة قياسات الحرم ووصف القباب وتغيّر استعمال الباحة وتجديد المحراب والمنبر.",
+      "workTitle": "تكيّة النقشبندي الكبير في دير الزور"
+    },
+    {
+      "id": "jra-angelo-silver-dura-christian-phases-2024",
+      "title": "تحوّلات المبنى المسيحي في دورا أوروبوس في دراسة أنجيلو وسيلفر",
+      "by": "كاميل ليون أنجيلو وجوشوا سيلفر، Journal of Roman Archaeology",
+      "year": "٢٠٢٤",
+      "type": "دراسة معماريّة بمخطّطات وإعادة قراءة تقارير الحفر",
+      "locator": "ص ٢٦٤–٣٠٣؛ الشكل ٢، والمقاطع عن الحجرة ٤ب وصهريج الفناء والفرن المنزلي",
+      "url": "https://www.cambridge.org/core/journals/journal-of-roman-archaeology/article/debating-the-domus-ecclesiae-at-duraeuropos-the-christian-building-in-context/E76ED3AD86D09A74893368840DEDFA6A",
+      "note": "يميز المقال الكتابة على طبقة اللياسة عن تشييد الهيكل، ويقرأ رصف الفناء وتعطيل الصهريج ضمن تحوّل استعمال المبنى.",
+      "workTitle": "Debating the domus ecclesiae at Dura-Europos: the Christian Building in context"
+    },
+    {
+      "id": "aim-jinbashian-der-zor-memorial-may1991",
+      "title": "مقال معاصر عن تصميم مقام شهداء الأرمن في دير الزور",
+      "by": "إشخان جينباشيان، Armenian International Magazine، نسخة المكتبة الوطنيّة الأرمنيّة",
+      "year": "أيّار ١٩٩١",
+      "type": "مجلة مصوّرة معاصرة للتدشين",
+      "locator": "صفحة الملفّ ٧، مقال Monument to Survival وفقرات المسابقة ووصف القاعة والتدشين",
+      "url": "https://tert.nla.am/archive/NLA%20AMSAGIR/AIM/1991%285%29_ocr.pdf#page=7",
+      "note": "يصف المقال الكنيسة السابقة ومسابقة التصميم والإنجاز والتدشين، ويؤرّخ وضع الحجر بيوم مختلف عن رواية رحلة كونتس.",
+      "workTitle": "Monument to Survival"
+    },
+    {
+      "id": "downey-dura-citadel-south-wing-1988",
+      "title": "الطور الثاني من قصر القلعة في دورا، قراءة الجناح الجنوبيّ",
+      "by": "سوزان ب. داوني، Syria 65",
+      "year": "١٩٨٨",
+      "type": "بحث ميدانيّ ومخطّطات",
+      "locator": "ص ٣٤٣–٣٤٧، الشكلان ١ و٢، وأثر المعاينة في نيسان وأيّار ١٩٨٨",
+      "url": "https://www.persee.fr/doc/syria_0039-7946_1988_num_65_3_7080",
+      "note": "تؤكّد الدراسة حدود إعادة بناء الطور الثاني وتضيف قرائن عن الجناح المواجه للمدينة.",
+      "workTitle": "Further observations on the Citadel Palace of Dura-Europos"
+    },
+    {
+      "id": "iranica-leriche-dura-citadel-redoubt-dating",
+      "title": "قصر القلعة وقصر المعقل في خلاصة عمارة دورا أوروبوس",
+      "by": "بيير لورِش، Encyclopaedia Iranica",
+      "year": "١٩٩٦ في بيانات المدخل",
+      "type": "تركيب علميّ بمخطّط مواضع",
+      "locator": "قسم العصر الفرثيّ، مخطّط ٣٠، فقرة إعادة تأريخ قصر المعقل وإيوان قصر القلعة",
+      "url": "https://www.iranicaonline.org/articles/dura-europos/dura-europos-i-archaeology-and-history/",
+      "note": "يميّز موقعَي القصرَين، وينقل إعادة تأريخ بعض العمل في قصر المعقل إلى العصر الهلنستيّ، ويذكر طرح داوني بشأن الإيوان."
+    },
+    {
+      "id": "detweiler-dura-roman-palace-preliminary-9-3",
+      "title": "المخطّط الأوّليّ للقصر الرومانيّ وحاراته في دورا",
+      "by": "بعثة ييل والأكاديميّة الفرنسيّة، التقرير الأوّليّ التاسع، الجزء الثالث",
+      "year": "الموسم ١٩٣٥–١٩٣٦؛ نشر التقرير ١٩٥٢",
+      "type": "تقرير حفر ورفع معماريّ أصليّ",
+      "locator": "بداية باب The Palace of the Dux Ripae، خطة موضع المبنى والقطاعات X3 وX5",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/The_excavations_at_Dura-Europos_-_preliminary_report_9%2C_Season_of_Work_1935-1936%2C_Pt._3_ed._by_M.I._Rostovtzeff._Pt._3%2C_The_Palace_of_Dux_Ripae_and_the_Dolicheneum.pdf#page=17",
+      "note": "يحفظ التسمية التي اختارها منقّبو الموقع ويبيّن موضع البناء ومكوّنات خطّته."
+    },
+    {
+      "id": "baird-dura-roman-palace-plan-2014",
+      "title": "القصر الرومانيّ على حافّة الهضبة في قراءة بيرد",
+      "by": "جنيفر أ. بيرد، The Inner Lives of Ancient Houses، أكسفورد",
+      "year": "٢٠١٤",
+      "type": "دراسة معماريّة تستعيد مخطّط الحفر",
+      "locator": "فصل ٣، الشكل ٣٫٢١ ومبحث القصر الرومانيّ المسمّى Dux Ripae",
+      "url": "https://ndl.ethernet.edu.et/bitstream/123456789/11222/1/36.pdf#page=152",
+      "note": "تعيد قراءة التسمية واتجاه القصر وفناءَيه وتصف مادّة بنائه ومسالك تصريفه."
+    },
+    {
+      "id": "bmcr-baird-dura-baths-james-2020",
+      "title": "أطوار حمّام F3 وشبكة الماء في مراجعة كتاب سايمون جيمس",
+      "by": "جنيفر أ. بيرد، Bryn Mawr Classical Review",
+      "year": "٢٠٢٠",
+      "type": "مراجعة علميّة لإعادة قراءة معماريّة",
+      "locator": "الفقرة عن تأريخ الحمّامات ومجرى الماء ومرجع سنة ٢١٦م",
+      "url": "https://bmcr.brynmawr.edu/2020/2020.04.52/",
+      "note": "تلخّص فصل جيمس بين بناء حمّام F3 وإدخاله على شبكة الماء وخروجه من الاستعمال."
+    },
+    {
+      "id": "baird-dura-water-pipes-and-baths-2014",
+      "title": "أنابيب الماء الطينيّة وقرائن مدّها إلى حمّامات دورا",
+      "by": "جنيفر أ. بيرد، The Inner Lives of Ancient Houses، أكسفورد",
+      "year": "٢٠١٤",
+      "type": "قراءة لمرافق الماء في المدينة",
+      "locator": "صورة الصفحة ١٢٢ من الملفّ، فقرة القساطل الفخّاريّة وحمّامَي E3 وC3",
+      "url": "https://ndl.ethernet.edu.et/bitstream/123456789/11222/1/36.pdf#page=122",
+      "note": "يميّز بين قساطل شاهَدها المنقّبون وافتراض رفع الماء من الفرات إلى مستوى الهضبة."
+    },
+    {
+      "id": "dura-final-report-w13-papyri-1959",
+      "title": "حجرة W13 في دورا وموضع البرديّات في تقرير الحفر",
+      "by": "سي. برادفورد ويلز، روبرت فنك وجون غيليام، التقرير النهائيّ V/1",
+      "year": "١٩٥٩؛ حفر الحجرة في ١٩٣١–١٩٣٢",
+      "type": "تقرير أصليّ للوثائق المكتشفة",
+      "locator": "مقدّمة مجموعة البرديّات، صورة الصفحة ٣٧، ملاحظات عن موضع الوثائق على أرض الحجرة",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Final_Report_V-Part_I_The_Excavation_at_Dura-Europos_Parchements_and_papyri_1959.pdf#page=37",
+      "note": "يضع التقرير موادّ مكتوبة في سياق الكشف في المعبد، ويتيح وصل تركيب الحجرة بوثائقها."
+    },
+    {
+      "id": "degruyter-dura-w13-archive-letters-2018",
+      "title": "برديّات دورا في جدول مواضع الكشف والحفظ",
+      "by": "مدخل أرشيف دورا، Letters in Archives، منشورات دي غرويتر",
+      "year": "٢٠١٨",
+      "type": "جدول أرشيفيّ بأرقام موادّ الحفر والحفظ",
+      "locator": "ص ٣١٩، صفّ P.Dura 55–81، الحجرة W13 ومكتبة باينيكي",
+      "url": "https://www.degruyterbrill.com/document/doi/10.1515/9783110426953-006/pdf#page=125",
+      "note": "يعيّن الحجرة موضعًا للعثور ويضع حفظ مجموعة البرديّات المشار إليها بمكتبة باينيكي في ييل."
+    },
+    {
+      "id": "met-dura-terentius-wall-1931-386",
+      "title": "لوحة يوليوس ترنتيوس من الجدار الشماليّ لدهليز معبد بعل",
+      "by": "متحف المتروبوليتان، The World between Empires، القيد ١٣٧",
+      "year": "معرض ٢٠١٩؛ اللوحة من القرن الثالث الميلادي",
+      "type": "كتالوغ معرض بموضع اكتشاف ورقم متحفيّ",
+      "locator": "ص ١٩٤ المطبوعة، القيد ١٣٧، Yale 1931.386",
+      "url": "https://resources.metmuseum.org/resources/metpublications/pdf/The_World_between_Empires_Art_and_Identity_in_the_Ancient_Middle_East.pdf#page=218",
+      "note": "يعيّن جدار الدهليز الشماليّ موضع الكشف ويضع حفظ اللوحة في ييل ويشرح دلالة التأريخ من شاهد جنائزيّ منفصل."
+    },
+    {
+      "id": "upv-halabiya-praetorium-survey-2008",
+      "title": "الرفع المعماريّ لمبنى البريتوريوم في الحَلَبيّة",
+      "by": "فرناندو فيغاس وكاميلا ميليتو وغييرمو غيمارانيس وفالنتينا كريستيني",
+      "year": "٢٠٠٨",
+      "type": "مسح معماريّ منشور",
+      "locator": "Arché، العدد ٣، ص ٢٤٣–٢٥٠، الأشكال ٢ و٤ و٥–٩",
+      "url": "https://personales.upv.es/cami2/investigaci%C3%B3n/articulos%20en%20pdf/MILETO%20Y%20VEGAS%20-%20Praetorium%20Zenobia-Halabieh.pdf#page=1",
+      "note": "يتضمّن المسقط والمقاطع وصورةً مصحّحة للواجهة الشرقيّة وخريطةً لتأثّر الموادّ عند إجراء المعاينة.",
+      "workTitle": "A Preliminary Study of the Praetorium of the Zenobia-Halabieh City"
+    },
+    {
+      "id": "exeter-zalabiya-two-masonry-phases-2010",
+      "title": "قيد تقنيّتَي بناء في سور الزّلبيّة",
+      "by": "إمّا لوزلي؛ قاعدة عمارة بلاد الشام بجامعة إكستر",
+      "year": "٢٠١٠، تاريخ المعاينة",
+      "type": "قيد مسح ميدانيّ",
+      "locator": "المادّة ٢٥٩، فقرة الوصف وتاريخ المعاينة",
+      "url": "https://architectureandasceticism.exeter.ac.uk/exhibits/show/databaseofsyrianarchaeological/item/259",
+      "note": "يسجّل اختلاف بناء قلب الجدار وبعض الأبراج، ويطرح إسناد أعمال التجديد إلى عهد جستنيان بوصفه قراءةً للأثر.",
+      "workTitle": "Fortifications, Zalabiyeh"
+    },
+    {
+      "id": "loosley-zalabiya-first-season-2010",
+      "title": "تقرير الموسم الأوّل في الزّلبيّة على الفرات",
+      "by": "إمّا لوزلي",
+      "year": "٢٠١٠، تاريخ الموسم",
+      "type": "تقرير حفريّات",
+      "locator": "وصف الموسم الأول، صور ٣–٦ وخلاصة اللقى",
+      "url": "https://revistas.fcsh.unl.pt/res/article/download/580/496/2345#page=1",
+      "note": "يصف مقارنة الصور القديمة والحديثة ومجال اللقى البيزنطيّة والأمويّة. تاريخ الموسم معروض مستقلًّا عن زمن النشر.",
+      "workTitle": "The Citadel of Zalabiyeh on the Euphrates"
+    },
+    {
+      "id": "buccellati-terqa-ninkarrak-temple-phases-1983",
+      "title": "أطوار معبد نِنكرّاك في تقرير ترقا",
+      "by": "جورجيو بوتشيلاتي",
+      "year": "١٩٨٣",
+      "type": "وصف الحفر ورسومه",
+      "locator": "Terqa: An Introduction to the Site، ص ١٤–١٦، وصف الأطوار والأشكال ٧–٩",
+      "url": "https://www.terqa.org/EL-TQ/Buccellati_1983_Terqa_An_Introduction_to_the_Site.pdf#page=19",
+      "note": "يربط التقرير مناسيب المعبد بالأساسات وأسماء الملوك التي تحملها ألواح بعض الأرضيّات.",
+      "workTitle": "Terqa: An Introduction to the Site"
+    },
+    {
+      "id": "rouault-terqa-puzurum-final-report-1984",
+      "title": "نشر أرشيف بوزوروم في تقارير ترقا النهائيّة",
+      "by": "أوليفييه روو؛ المكتبة الإلكترونيّة لبعثة ترقا",
+      "year": "١٩٨٤",
+      "type": "فهرس تقرير الحفر النهائيّ",
+      "locator": "Terqa Final Reports، المجلّد الأوّل، بطاقة L’Archive de Puzurum",
+      "url": "https://www.terqa.org/pages/70-TFR.html",
+      "note": "يميّز وصف المجلّد ألواح الأرشيف عن نصّين آخرين نشرا معه لغاية تحريريّة.",
+      "workTitle": "L’Archive de Puzurum"
+    },
+    {
+      "id": "buccellati-terqa-wall-three-rings-1997",
+      "title": "مقاطع الحلقات اللَّبِنيّة في ترقا",
+      "by": "جورجيو بوتشيلاتي ومارلين كيلي-بوتشيلاتي",
+      "year": "١٩٩٧",
+      "type": "ملخّص أثريّ لفريق الحفر",
+      "locator": "The Oxford Encyclopedia of Archaeology in the Near East، مادّة Terqa، فقرتا History of Occupation وMajor Architectural Remains",
+      "url": "https://www.terqa.org/EL-TQ/Buccellati_and_Kelly-Buccellati_1997_Terqa_IN_Oxford_Encyclopedia.pdf#page=2",
+      "note": "يحدّد القطاعات المكشوفة وعرض كلّ حلقة على حدة، ويعرض تأريخ الحلقة الداخليّة بالتقريب.",
+      "workTitle": "Terqa"
+    },
+    {
+      "id": "armenian-weekly-martyrs-chapel-may5-1991",
+      "title": "تكريس مقام شهداء الأرمن في خبر أرمنيّ معاصر",
+      "by": "The Armenian Weekly؛ أرشيف المكتبة الوطنيّة الأرمنيّة",
+      "year": "٨ حزيران ١٩٩١",
+      "type": "تقرير صحفيّ معاصر",
+      "locator": "عدد ٨ حزيران ١٩٩١، ص ١٨، خبر تكريس القاعة التذكاريّة",
+      "url": "https://tert.nla.am/archive/NLA%20TERT/Armenian%20weekly/1991/23_ocr.pdf#page=18",
+      "note": "يؤرّخ التكريس بالأحد ٥ أيّار ١٩٩١، ويذكر مشاركة جاثليق كيليكيا كاريكين الثاني."
+    },
+    {
+      "id": "kertmenjian-armenian-memorial-date-2015",
+      "title": "تاريخ تكريس المقام في دراسة ديفيد كرتمنجيان المعماريّة",
+      "by": "ديفيد كرتمنجيان، Journal of Armenian Studies",
+      "year": "٢٠١٥، المجلّد ٣ (٩)",
+      "type": "دراسة في العمارة التذكاريّة",
+      "locator": "About Some Architectural Stylistic Features of the Armenian Genocide Memorials، صفحة الملفّ ٩، فقرة مقام دير الزور",
+      "url": "https://arar.sci.am/Content/93834/file_0.pdf#page=9",
+      "note": "تذكر دراسة لاحقة على الأحداث يوم ٤ أيّار ١٩٩١ في فقرة المقام وتصف تنظيم مرافقه.",
+      "workTitle": "About Some Architectural Stylistic Features of the Armenian Genocide Memorials"
+    },
+    {
+      "id": "jrak-der-zor-consecration-may5-2014",
+      "title": "تكريس مقام الشهداء في بيان دوريّة أبرشيّة",
+      "by": "دوريّة تشراك، كنيسة القدّيس إسطفانوس الأرمنيّة",
+      "year": "تشرين الأوّل–كانون الأوّل ٢٠١٤",
+      "type": "دوريّة كنسيّة",
+      "locator": "Jrak، ص ١٧ من الملفّ، خبر مقام شهداء الأرمن في دير الزور",
+      "url": "https://soorpstepanos.org/wp-content/uploads/2016/08/2014-jrak-oct-dec.pdf#page=17",
+      "note": "تُعيد الدوريّة الكنسيّة ذكر ٥ أيّار ١٩٩١ وتسمّي كاريكين الثاني في خبر التكريس.",
+      "workTitle": "Jrak"
     }
   ],
   "questions": [
@@ -9164,11 +9533,16 @@
     {
       "id": "deir-armenian-memorial-construction-file",
       "title": "كيف توثّقت مراحل بناء مقام الشهداء الأرمن؟",
-      "summary": "تورد الشهادة المنشورة سنتي ١٩٨٥ و١٩٩١ وتصف رسالة سنة ٢٠١٤ مرافق المجمّع.",
-      "next": "يُطلب محضر وضع الحجر وبرنامج التدشين وجرد المتحف لتعيين ما كان قائمًا في كلّ مرحلة.",
+      "summary": "تختلف روايتا أيّار ١٩٨٥ في يوم وضع الحجر. ويتّفق خبران معاصران على التكريس في ٥ أيّار ١٩٩١، وتذكر دراسة معماريّة لاحقة الرابع.",
+      "next": "تُطلب محاضر حفل الأساس وبرنامج التكريس وملفّ تنفيذ الصالة السفليّة وجرد المعرض لتعيين كلّ مرحلة.",
       "refs": [
         "zaman-deir-armenian-memorial-history",
-        "wcc-deir-holy-martyrs-2014"
+        "wcc-deir-holy-martyrs-2014",
+        "houshamadyan-kunz-hatla-portraits-and-families-1985",
+        "aim-jinbashian-der-zor-memorial-may1991",
+        "armenian-weekly-martyrs-chapel-may5-1991",
+        "kertmenjian-armenian-memorial-date-2015",
+        "jrak-der-zor-consecration-may5-2014"
       ],
       "places": [
         "deir",
@@ -9176,7 +9550,9 @@
       ],
       "works": [
         "deir-armenian-holy-martyrs-memorial",
-        "deir-armenian-president-memorial-visit-2010"
+        "deir-armenian-president-memorial-visit-2010",
+        "deir-hripsime-foundation-two-may-dates-1985",
+        "deir-armenian-memorial-design-competition-subterranean-hall"
       ],
       "period": "modern",
       "status": "مفتوح"
@@ -14698,6 +15074,476 @@
         "aleppo-city"
       ],
       "period": "recent",
+      "status": "مفتوح"
+    },
+    {
+      "id": "mari-royal-palace-sections-throne-hall-levels-next",
+      "title": "درجة قاعة العرش",
+      "summary": "أين يُرى فرق المنسوب بين الحجرات في المسقط الأصليّ؟",
+      "next": "يُطلب مفتاح المقاطع والمقياس الرأسيّ في ملفّ الحفريّات لتعيين العلاقة بين نقطتَي القياس.",
+      "refs": [
+        "culture-fr-mari-palace-sections",
+        "culture-fr-mari-palace-room-closeups"
+      ],
+      "works": [
+        "mari-royal-palace-sections-throne-hall-levels"
+      ],
+      "places": [
+        "mari-tell-hariri",
+        "mari-palace-throne-hall-place"
+      ],
+      "period": "ancient",
+      "status": "مفتوح"
+    },
+    {
+      "id": "mari-house-layouts-city-i-ii-iii-next",
+      "title": "مساكن المراحل الثلاث في ماري",
+      "summary": "ما حدود العيّنة المعماريّة لكلّ طور سكنيّ؟",
+      "next": "تُقابل البُيُوت المرسومة بخرائط رقع الكشف وتواريخ الأرضيّات المنشورة.",
+      "refs": [
+        "culture-fr-mari-house-plans-city-i-iii"
+      ],
+      "works": [
+        "mari-house-layouts-city-i-ii-iii"
+      ],
+      "places": [
+        "mari-tell-hariri"
+      ],
+      "period": "ancient",
+      "status": "مفتوح"
+    },
+    {
+      "id": "mari-ishtar-temple-levels-and-stone-tombs-next",
+      "title": "المستويان c وd شرق معبد عشتار",
+      "summary": "ما الذي يفصل معمار الغرفة d-5 عن مواضع المقابر الثلاثة؟",
+      "next": "تُطلب المقاطع والصور الأصليّة مع أرقام القبور وتعيين موضع كلّ طبقة قطعها القبر.",
+      "refs": [
+        "otto-mari-ishtar-stone-tombs-2014"
+      ],
+      "works": [
+        "mari-ishtar-temple-levels-and-stone-tombs"
+      ],
+      "places": [
+        "mari-tell-hariri",
+        "mari-ishtar-east-temple-sector"
+      ],
+      "period": "ancient",
+      "status": "مفتوح"
+    },
+    {
+      "id": "mari-dagan-lion-temple-wall-and-louvre-fragment-next",
+      "title": "قيد أسد ماري في سجلّ الحفر",
+      "summary": "ما رقم القطعة في دفتر تنقيب المعبد وكيف يقابل قيد اللوفر؟",
+      "next": "تُقابل إحالة M.1500 في قيد المتحف ببطاقة الحفر والصورة الأولى للعثور عليها.",
+      "refs": [
+        "culture-fr-mari-dagan-lion-temple-phases",
+        "louvre-mari-lion-ao19520-m1500"
+      ],
+      "works": [
+        "mari-dagan-lion-temple-wall-and-louvre-fragment"
+      ],
+      "places": [
+        "mari-tell-hariri",
+        "mari-dagan-lion-temple-place"
+      ],
+      "period": "ancient",
+      "status": "مفتوح"
+    },
+    {
+      "id": "mari-red-massif-terraces-and-foundation-deposits-next",
+      "title": "حُفر الودائع في الكتلة الحمراء",
+      "summary": "كمّ وديعة ترتبط بكلّ تجديد من تجديدات البناء؟",
+      "next": "يُطلب مسقط واحد يجمع موضع كلّ حفرة ومرحلتها ورقم موادّها.",
+      "refs": [
+        "butterlin-mari-red-massif-phases-2015",
+        "culture-fr-mari-religious-high-terraces"
+      ],
+      "works": [
+        "mari-red-massif-terraces-and-foundation-deposits"
+      ],
+      "places": [
+        "mari-tell-hariri"
+      ],
+      "period": "ancient",
+      "status": "مفتوح"
+    },
+    {
+      "id": "dura-synagogue-house-h-forecourt-and-access-phases-next",
+      "title": "حدّ الدار H في أعمال توسعة الكنيس",
+      "summary": "أيّ الجدران أبقى التحويل وأيّها فتح في المرحلة اللاحقة؟",
+      "next": "تُقابل علامات الجدران في المسقط النهائيّ برسوم المربّعات ودفتر الأبواب.",
+      "refs": [
+        "yale-french-academy-dura-synagogue-house-h-final-report",
+        "jra-angelo-silver-dura-christian-phases-2024"
+      ],
+      "works": [
+        "dura-synagogue-house-h-forecourt-and-access-phases"
+      ],
+      "places": [
+        "dura-europos",
+        "dura-synagogue-house-h-place"
+      ],
+      "period": "ancient",
+      "status": "مفتوح"
+    },
+    {
+      "id": "dura-christian-courtyard-cistern-and-plaster-phases-next",
+      "title": "علاقة الصهريج بكسوة فناء المبنى المسيحيّ",
+      "summary": "أيّ طبقة كسوة تسبق تجهيز الفناء في طور الاجتماع؟",
+      "next": "تُقابل صورة اتصال أرضيّة الفناء بالجدار مع وصف الحفّارين وأرقام مناسيب القياس.",
+      "refs": [
+        "jra-angelo-silver-dura-christian-phases-2024",
+        "yale-dura-christian"
+      ],
+      "works": [
+        "dura-christian-courtyard-cistern-and-plaster-phases"
+      ],
+      "places": [
+        "dura-europos",
+        "dura-christian-building-courtyard-place"
+      ],
+      "period": "ancient",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-hripsime-foundation-two-may-dates-1985-next",
+      "title": "وثيقة يوم التأسيس في أيّار ١٩٨٥",
+      "summary": "هل يشير التاسع والثاني عشر إلى مناسبة واحدة أو مناسبتين؟",
+      "next": "يُطلب برنامج أيّار ١٩٨٥ وسجلّ المطرانيّة، مع مراجعة قيد الصورة وتسميته الأصليّة. ويُقابَل خبرَا التكريس في الخامس من أيّار ١٩٩١ ببرنامج الحفل لضبط رواية الرابع.",
+      "refs": [
+        "houshamadyan-kunz-hatla-portraits-and-families-1985",
+        "aim-jinbashian-der-zor-memorial-may1991",
+        "armenian-weekly-martyrs-chapel-may5-1991",
+        "kertmenjian-armenian-memorial-date-2015",
+        "jrak-der-zor-consecration-may5-2014"
+      ],
+      "works": [
+        "deir-hripsime-foundation-two-may-dates-1985"
+      ],
+      "places": [
+        "deir",
+        "armenian-holy-martyrs-place"
+      ],
+      "period": "modern",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-armenian-memorial-design-competition-subterranean-hall-next",
+      "title": "رسوم تنفيذ صالة المقام السفليّة",
+      "summary": "كيف تحوّل رسم المسابقة إلى الأعمال المنجزة عند افتتاح المقام؟",
+      "next": "تُقابل نسخ الرسم الموقّعة بمقاطع التنفيذ ومحضر التسليم قبل تثبيت الحدود.",
+      "refs": [
+        "aim-jinbashian-der-zor-memorial-may1991",
+        "houshamadyan-kunz-hatla-portraits-and-families-1985",
+        "wcc-deir-holy-martyrs-2014"
+      ],
+      "works": [
+        "deir-armenian-memorial-design-competition-subterranean-hall"
+      ],
+      "places": [
+        "deir",
+        "armenian-holy-martyrs-place"
+      ],
+      "period": "modern",
+      "status": "مفتوح"
+    },
+    {
+      "id": "dura-citadel-palace-south-wing-second-phase-next",
+      "title": "موضع اتّصال إيوان الجناح الجنوبيّ بالبناء السابق",
+      "summary": "ما خطّ الجدار الذي تفصله البعثة عن الإضافة اللاحقة؟",
+      "next": "يُقارن مقطع الاتّصال بين الجدارين بخطِّ أساس كلّ غرفة في تقرير القصر.",
+      "refs": [
+        "downey-dura-citadel-south-wing-1988",
+        "iranica-leriche-dura-citadel-redoubt-dating"
+      ],
+      "works": [
+        "dura-citadel-palace-south-wing-second-phase"
+      ],
+      "places": [
+        "dura-europos"
+      ],
+      "period": "ancient",
+      "status": "مفتوح"
+    },
+    {
+      "id": "dura-roman-palace-route-peristyles-and-naming-next",
+      "title": "وظائف الحجرات بين رواقَي المبنى الرومانيّ",
+      "summary": "ما الذي تجمعه غرفةٌ مرسومة وقرينةُ استعمال ثابتة في الموضع نفسه؟",
+      "next": "يُطلب رقم الغرفة والصورة أو اللُقية المعيّنة التي اعتمد عليها وصف الوظيفة.",
+      "refs": [
+        "detweiler-dura-roman-palace-preliminary-9-3",
+        "baird-dura-roman-palace-plan-2014"
+      ],
+      "works": [
+        "dura-roman-palace-route-peristyles-and-naming"
+      ],
+      "places": [
+        "dura-europos"
+      ],
+      "period": "ancient",
+      "status": "مفتوح"
+    },
+    {
+      "id": "dura-f3-bath-phases-and-water-main-next",
+      "title": "خريطة وصل حمّام F3 بخطّ الماء",
+      "summary": "ما موضع الاتصال الذي يربط طور الحمّام بالشبكة المشتركة؟",
+      "next": "يُطلب رسم الأنبوب عند نقطة الوصل ومقطع الأرضيّة التي مرّ تحتها.",
+      "refs": [
+        "bmcr-baird-dura-baths-james-2020",
+        "baird-dura-water-pipes-and-baths-2014"
+      ],
+      "works": [
+        "dura-f3-bath-phases-and-water-main"
+      ],
+      "places": [
+        "dura-europos"
+      ],
+      "period": "ancient",
+      "status": "مفتوح"
+    },
+    {
+      "id": "dura-azzanathkona-w13-temple-and-archive-next",
+      "title": "مطابقة أرقام برديّات W13 بأرقام الحفظ",
+      "summary": "ما الرمز المعاصر لكلّ وثيقة من منشورات P.Dura؟",
+      "next": "يُقابل سجلّ الحفر بفهرس مجموعة ييل، مع فصل رقم النصّ المنشور عن رقم الرفّ.",
+      "refs": [
+        "dura-final-report-w13-papyri-1959",
+        "degruyter-dura-w13-archive-letters-2018"
+      ],
+      "works": [
+        "dura-azzanathkona-w13-temple-and-archive"
+      ],
+      "places": [
+        "dura-europos",
+        "dura-azzanathkona-w13-room-place"
+      ],
+      "period": "ancient",
+      "status": "مفتوح"
+    },
+    {
+      "id": "dura-bel-pronaos-wall-and-terentius-yale-next",
+      "title": "صورة جدار لوحة تيرنتيوس قبل النقل",
+      "summary": "ما حدود المشهد على الجدار الشماليّ كما ظهرت وقت التنقيب؟",
+      "next": "تُقابل صورة الحفر وقيد الرسم الجداريّ بما نُقل إلى ييل والرقم 1931.386.",
+      "refs": [
+        "met-dura-terentius-wall-1931-386"
+      ],
+      "works": [
+        "dura-bel-pronaos-wall-and-terentius-yale"
+      ],
+      "places": [
+        "dura-europos"
+      ],
+      "period": "ancient",
+      "status": "مفتوح"
+    },
+    {
+      "id": "halabiya-praetorium-grid-vaults-and-gypsum-next",
+      "title": "حدود المسقط المحفوظ لوحدات البريتوريوم",
+      "summary": "أيّ جزء من الأقبية بقي ظاهرًا على كلّ مستوى عند المسح؟",
+      "next": "تُراجع المقاطع عند الوحدات الستّ وصور الزوايا المعيّنة بأرقامها.",
+      "refs": [
+        "upv-halabiya-praetorium-survey-2008"
+      ],
+      "works": [
+        "halabiya-praetorium-grid-vaults-and-gypsum"
+      ],
+      "places": [
+        "halabiya-zenobia",
+        "halabiya-praetorium-place"
+      ],
+      "period": "ancient",
+      "status": "مفتوح"
+    },
+    {
+      "id": "halabiya-praetorium-elevation-survey-2008-next",
+      "title": "مقابلة حالة واجهتَي البريتوريوم",
+      "summary": "ما الذي تبدّل في نقاط التآكل المذكورة في خريطة سنة ٢٠٠٨؟",
+      "next": "تُطلب صور جديدة مضبوطة المنظور للواجهتين وتطابق نقاطها مع الشكلين السابع والثامن.",
+      "refs": [
+        "upv-halabiya-praetorium-survey-2008"
+      ],
+      "works": [
+        "halabiya-praetorium-elevation-survey-2008"
+      ],
+      "places": [
+        "halabiya-zenobia",
+        "halabiya-praetorium-place"
+      ],
+      "period": "modern",
+      "status": "مفتوح"
+    },
+    {
+      "id": "zalabiya-two-wall-fabrics-and-occupation-next",
+      "title": "تأريخ النسيجين البنائيّين في الزّلبيّة",
+      "summary": "ما الشاهد المؤرّخ المتّصل بأساس كلّ بناء؟",
+      "next": "يُطلب مقطع محفوظ يربط مادّة حديثة التأريخ بموضع تماسّ الجدارين.",
+      "refs": [
+        "exeter-zalabiya-two-masonry-phases-2010",
+        "loosley-zalabiya-first-season-2010"
+      ],
+      "works": [
+        "zalabiya-two-wall-fabrics-and-occupation"
+      ],
+      "places": [
+        "zalabiya",
+        "halabiya-zenobia"
+      ],
+      "period": "medieval",
+      "status": "مفتوح"
+    },
+    {
+      "id": "terqa-ninkarrak-sanctuary-superimposed-floors-next",
+      "title": "أرقام ألواح أرضيّات معبد نِنكرّاك",
+      "summary": "ما رقم لوح الطور الثاني، وما أرقام ألواح أرضيّات الطور الثالث؟",
+      "next": "يُتتبَّع رقم كلّ لوح من جدول الحفر إلى نشر النصّ وقيد الجهة الحافظة.",
+      "refs": [
+        "buccellati-terqa-ninkarrak-temple-phases-1983",
+        "terqa-project-narrative"
+      ],
+      "works": [
+        "terqa-ninkarrak-sanctuary-superimposed-floors"
+      ],
+      "places": [
+        "ashara-terqa",
+        "terqa-ninkarrak-area-c-place"
+      ],
+      "period": "ancient",
+      "status": "مفتوح"
+    },
+    {
+      "id": "terqa-puzurum-house-burnt-archive-room-next",
+      "title": "حفظ ألواح بوزوروم بعد انتهاء الحفر",
+      "summary": "أين تُسجَّل ألواح الغرفة الاثنا عشر في قوائم الحفظ؟",
+      "next": "تُقابل طبعة روو بأرقام تسجيل المتحف أو المخزن، وتُفصل النصوص الملحقة بالمجلّد.",
+      "refs": [
+        "terqa-project-narrative",
+        "rouault-terqa-puzurum-final-report-1984"
+      ],
+      "works": [
+        "terqa-puzurum-house-burnt-archive-room"
+      ],
+      "places": [
+        "ashara-terqa",
+        "terqa-puzurum-house-place"
+      ],
+      "period": "ancient",
+      "status": "مفتوح"
+    },
+    {
+      "id": "terqa-mudbrick-rings-area-b-dates-next",
+      "title": "عيّنات التأريخ للحلقات اللَّبِنيّة الثلاث",
+      "summary": "هل يرجع الفرق بين ٣٠٠٠ و٢٩٠٠ ق.م. إلى العيّنة أم إلى تقريب النتيجة؟",
+      "next": "تُطلب أرقام العينات وطبقاتها وقراءات الكربون المشع المعايَرة من ملفّ القياس.",
+      "refs": [
+        "buccellati-terqa-wall-three-rings-1997",
+        "terqa-project-narrative"
+      ],
+      "works": [
+        "terqa-mudbrick-rings-area-b-dates"
+      ],
+      "places": [
+        "ashara-terqa"
+      ],
+      "period": "ancient",
+      "status": "مفتوح"
+    },
+    {
+      "id": "hamad-red-house-room-xx-babylonian-dates-next",
+      "title": "مطابقة ألواح الحجرة XX بطبعتها",
+      "summary": "أيّ لوح يُسند سنتَي نبوخذ نصّر الثانية والخامسة في البيت الأحمر؟",
+      "next": "تُقابل أرقام النصّ في طبعة رادنر ببطاقات العثور وتُعيَّن سنة كلّ واحد.",
+      "refs": [
+        "kuhne-dur-katlimmu-room-xx-four-tablets-2013",
+        "kreppner-dur-katlimmu-cw-qx-reuse-2012"
+      ],
+      "works": [
+        "hamad-red-house-room-xx-babylonian-dates"
+      ],
+      "places": [
+        "tell-sheikh-hamad",
+        "hamad-red-house-lower-town-place"
+      ],
+      "period": "ancient",
+      "status": "مفتوح"
+    },
+    {
+      "id": "hamad-red-house-cw-qx-post-destruction-floors-next",
+      "title": "الاستعمال اللاحق في حجرتَي البيت الأحمر",
+      "summary": "هل تُقابل إحدى أرضيّات QX أرضيّة الاستعمال اللاحق في CW؟",
+      "next": "تُقابل المناسيب المطلقة للمقاطع، وتُقرأ الكِسَر المؤرّخة في موضعها قبل الربط.",
+      "refs": [
+        "kreppner-dur-katlimmu-cw-qx-reuse-2012",
+        "kuhne-dur-katlimmu-room-xx-four-tablets-2013"
+      ],
+      "works": [
+        "hamad-red-house-cw-qx-post-destruction-floors"
+      ],
+      "places": [
+        "tell-sheikh-hamad",
+        "hamad-red-house-lower-town-place"
+      ],
+      "period": "ancient",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-museum-building-exhibit-storage-and-inventory-next",
+      "title": "محاضر تسلّم مبنى متحف دير الزور",
+      "summary": "ما التسلسل بين تسلّم المبنى وتجهيز العرض وافتتاحه؟",
+      "next": "تُطلب محاضر استلام البناء وقوائم تجهيز العرض ومادّة الدعوة العموميّة في أيّار ١٩٩٦.",
+      "refs": [
+        "fu-berlin-deir-museum-building-and-inventory-2015",
+        "virtual-deir-museum-history",
+        "fu-berlin-deir-inventory-arabic"
+      ],
+      "works": [
+        "deir-museum-building-exhibit-storage-and-inventory"
+      ],
+      "places": [
+        "deir",
+        "deir-national-museum-place"
+      ],
+      "period": "modern",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-capuchin-facade-and-ornament-january-2025-next",
+      "title": "مخطّط ملحقات كنيسة الكبّوشيّين",
+      "summary": "أيّ بناء من الكنيسة والمدرسة والدير يظهر في كلّ صورة؟",
+      "next": "يُطلب مسقط مُسمّى ويُقابل ببطاقة كلّ لقطة من سجلَّي ١٩٣١ و٢٠٢٥.",
+      "refs": [
+        "enab-capuchin-deir-facade-january-2025",
+        "webaram-capuchins-deir-station-city-view-1931",
+        "archdaily-deir-heritage"
+      ],
+      "works": [
+        "deir-capuchin-facade-and-ornament-january-2025"
+      ],
+      "places": [
+        "deir",
+        "rashdiyah",
+        "deir-capuchin-jesus-king-building"
+      ],
+      "period": "recent",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-naqshbandi-takiyya-courtyard-and-mihrab-changes-next",
+      "title": "تاريخ ضمّ الباحة الشماليّة للتكيّة",
+      "summary": "متى صارت الباحة جزءًا من الحرم ومتى جُدّد المحراب والمنبر؟",
+      "next": "تُقابل صور الداخل قبل الأعمال وبعدها بملفّ الوقف ومحضر التجديد.",
+      "refs": [
+        "sufirfan-deir-ahmad-naqshbandi-takiyya-interior"
+      ],
+      "works": [
+        "deir-naqshbandi-takiyya-courtyard-and-mihrab-changes"
+      ],
+      "places": [
+        "deir",
+        "takaya-street",
+        "deir-ahmad-naqshbandi-takiyya-place"
+      ],
+      "period": "modern",
       "status": "مفتوح"
     }
   ],
@@ -46202,6 +47048,1349 @@
         "aleppo-city"
       ],
       "question": "deir-matosian-wedding-portrait-and-rite-date"
+    },
+    {
+      "id": "hamad-red-house-room-xx-babylonian-dates",
+      "title": "ألواح الحجرة XX وتأريخ استعمال البيت الأحمر",
+      "summary": "تحفظ الحجرة الشماليّة الغربيّة من البيت الأحمر في تلّ الشيخ حمد أربعة ألواح تجمع لغة آشوريّة وتأريخًا بابليًّا.",
+      "scope": "الحجرة XX من البيت الأحمر في المدينة السفلى الثانية بتلّ الشيخ حمد، دور كَتْليمّو القديمة.",
+      "related": [
+        "hamad-red-house",
+        "hamad-ancient-names"
+      ],
+      "sections": [
+        {
+          "id": "location",
+          "title": "أربعة ألواح من أرضيّة الحجرة",
+          "text": "يحدّد تقرير كونه أرضيّة الحجرة الشماليّة الغربيّة XX موضعًا لاستخراج أربعة ألواح مسماريّة. ويميّزها عمّا عُثر عليه في الحجرات الأخرى من البيت، وإن ظهرت في الألواح أسماء في وثائق من تلك الحجرات أيضًا.",
+          "grade": "original",
+          "refs": [
+            "kuhne-dur-katlimmu-room-xx-four-tablets-2013"
+          ]
+        },
+        {
+          "id": "script",
+          "title": "لغة آشوريّة وتأريخ باسم ملك بابليّ",
+          "text": "يصف كونه نصوصًا بصيغة كتابيّة آشوريّة، تحمل تأريخًا بالسنتين الثانية والخامسة من حكم نبوخذ نصّر الثاني. ويقابلهما في بحثه بسنتَي ٦٠٣ و٦٠٠ ق.م. فتثبُت صلة الحجرة بمرحلة الاستعمال التالية لانهيار الحكم الآشوريّ.",
+          "grade": "original",
+          "refs": [
+            "kuhne-dur-katlimmu-room-xx-four-tablets-2013"
+          ]
+        },
+        {
+          "id": "endpoint",
+          "title": "مدى دلالة التأريخ على المبنى",
+          "text": "يؤرّخ الشاهد نصوصًا من أرضيّة معيّنة. وتبقى بداية تشييد جدران البيت وآخر استعمال لكلّ حجرة مسألتين تتطلّبان ربط النصوص بالمقاطع والطبقات. تحفظ البطاقة تاريخ الألواح تحت استعمال الحجرة.",
+          "grade": "single",
+          "refs": [
+            "kuhne-dur-katlimmu-room-xx-four-tablets-2013",
+            "kreppner-dur-katlimmu-cw-qx-reuse-2012"
+          ]
+        }
+      ],
+      "also": [],
+      "axis": "archaeology",
+      "period": "ancient",
+      "topic": "تأريخ الحجرة XX في البيت الأحمر",
+      "focus": "أرضيّة الحجرة، صيغة التأريخ البابليّة",
+      "batch": 13,
+      "edition": 30,
+      "places": [
+        "tell-sheikh-hamad",
+        "hamad-red-house-lower-town-place"
+      ],
+      "question": "hamad-red-house-room-xx-babylonian-dates-next"
+    },
+    {
+      "id": "hamad-red-house-cw-qx-post-destruction-floors",
+      "title": "أرضيّات السكن بعد الحريق في البيت الأحمر",
+      "summary": "تباينت عودة الاستعمال في حجرتين من البيت الأحمر. وتؤرّخ ثلاث كِسَر تَحمِل كتابةً آراميّة استعمال إحدى الأرضيّات العليا.",
+      "scope": "الحجرتان CW وQX من البيت الأحمر في تلّ الشيخ حمد، كما نشر مقاطعهما كريبنر.",
+      "related": [
+        "hamad-red-house-room-xx-babylonian-dates",
+        "hamad-red-house"
+      ],
+      "sections": [
+        {
+          "id": "cw",
+          "title": "أرضيّة جديدة وحُفَر في الحجرة CW",
+          "text": "يصف كريبنر أرضيّةً تحمل أثر الاحتراق وبقايا عوارض متفحّمة سقطت عليها. وفوق ردم أُضيف في فترة انقطاع، سُوّيت أرضيّة لاستعمال تالٍ. وتظهر حُفر مستديرة في مرحلة يقرأ فيها المنقّب الحجرة مكانًا مكشوفًا.",
+          "grade": "original",
+          "refs": [
+            "kreppner-dur-katlimmu-cw-qx-reuse-2012"
+          ]
+        },
+        {
+          "id": "qx",
+          "title": "ثلاث أرضيّات تالية في الحجرة QX",
+          "text": "يكشف مقطع الحجرة QX عن ثلاث أرضيّات استُعملت تباعًا فوق أفق انتهاء السكن الرئيس. وعلى أعلاها ظهرت ثلاث كِسَر تحمل كتابةً آراميّة. وينقل كريبنر تأريخ روليغ لهذه الكتابة إلى ما بين أواخر القرن السادس وأوائل الخامس ق.م.",
+          "grade": "original",
+          "refs": [
+            "kreppner-dur-katlimmu-cw-qx-reuse-2012"
+          ]
+        },
+        {
+          "id": "comparison",
+          "title": "تأريخ إعادة الاستعمال موضعيًّا",
+          "text": "تعود الألواح البابليّة إلى أرضيّة الحجرة XX، بينما تتّصل الكِسَر الآراميّة بأعلى أرضيّات QX. يسمح تعيين موضع كلّ شاهد بقراءة مرحلته في تاريخ البيت، وتبقى الحجرة CW ذات تسلسل مختلف في الرفع المنشور.",
+          "grade": "corroborated",
+          "refs": [
+            "kreppner-dur-katlimmu-cw-qx-reuse-2012",
+            "kuhne-dur-katlimmu-room-xx-four-tablets-2013"
+          ]
+        }
+      ],
+      "also": [],
+      "axis": "archaeology",
+      "period": "ancient",
+      "topic": "إعادة استعمال البيت الأحمر",
+      "focus": "أرضيّة مستحدثة، أثر الحريق، كِسَر آراميّة",
+      "batch": 13,
+      "edition": 30,
+      "places": [
+        "tell-sheikh-hamad",
+        "hamad-red-house-lower-town-place"
+      ],
+      "question": "hamad-red-house-cw-qx-post-destruction-floors-next"
+    },
+    {
+      "id": "mari-royal-palace-sections-throne-hall-levels",
+      "title": "الطابق العلويّ وقاعة العرش في مقاطع قصر ماري",
+      "summary": "تقارن الدراسة المقاطع المعماريّة التي تعرض فروق المناسيب بقراءة القاعتين ١ و٦٥ وممرّات الطابق العلويّ.",
+      "scope": "تلّ الحريري، حدود الاستدلال بمقاطع استعادة القصر من رسوم العرض إلى البقايا المنشورة.",
+      "related": [
+        "mari-palace-excavation",
+        "mari-palace-painting"
+      ],
+      "sections": [
+        {
+          "id": "section",
+          "title": "المقطع ومعنى منسوب القطع",
+          "text": "يعرض مشروع ماري مقاطع منظوريّة يظهر فيها قطع أفقيّ للجدران على ارتفاع يقارب مترًا من أرضيّة المقدّمة. ويُستعمل هذا الاختيار لإظهار تنظيم الطابق الأرضيّ، فيما تبيّن الخلفيّة فروق المناسيب وأشكال الدرج والممرّات المقترحة.",
+          "grade": "single",
+          "refs": [
+            "culture-fr-mari-palace-sections"
+          ]
+        },
+        {
+          "id": "room",
+          "title": "قراءة القاعتين الإداريّة وقاعة العرش",
+          "text": "تسمّي الصفحة القاعة ١ حجرةً إداريّة والقاعة ٦٥ قاعة العرش. وتعيد تمثيلهما بفضاءٍ مركزيّ ممتدّ في الارتفاع؛ ممّا يجعل اتصال الممرّات العلويّة وإضاءتها من النوافذ الداخليّة جزءًا من فرضيّة العرض المعماريّ.",
+          "grade": "single",
+          "refs": [
+            "culture-fr-mari-palace-room-closeups",
+            "culture-fr-mari-palace-sections"
+          ]
+        },
+        {
+          "id": "limits",
+          "title": "ما يثبت من مخطّط الحفر",
+          "text": "تنبّه صفحة المقاطع إلى أن الرسم يجمع بقايا محفوظة وأجزاء مستعادة من دون علامة بصريّة تفصل بينهما. لتعيين موضع دعامة أو درج بعينه، تُقابل القراءة بالمخطّط القطاعيّ وأرقام الحُجَر في سجلات التنقيب.",
+          "grade": "unresolved",
+          "refs": [
+            "culture-fr-mari-palace-sections",
+            "culture-fr-mari-palace-room-closeups"
+          ]
+        }
+      ],
+      "also": [
+        "heritage"
+      ],
+      "axis": "archaeology",
+      "period": "ancient",
+      "topic": "توزيع مستويات القصر",
+      "focus": "قصر ماري والقاعتان ١ و٦٥",
+      "batch": 13,
+      "edition": 30,
+      "places": [
+        "mari-tell-hariri",
+        "mari-palace-throne-hall-place"
+      ],
+      "question": "mari-royal-palace-sections-throne-hall-levels-next"
+    },
+    {
+      "id": "mari-house-layouts-city-i-ii-iii",
+      "title": "من الفناء غير المنتظم إلى الفضاء المركزيّ في مساكن ماري",
+      "summary": "يرتّب العرض المعماريّ شواهد السكن عبر المدن الثلاث، ويضع البنى المحفوظة لكلّ نوع ضمن مستوى بقائها.",
+      "scope": "تلّ الحريري، اختلاف المخطّطات السكنيّة ورُتب شواهدها بين المدن الأولى والثانية والثالثة.",
+      "related": [
+        "mari-layered-city",
+        "mari-royal-palace-sections-throne-hall-levels"
+      ],
+      "sections": [
+        {
+          "id": "city1",
+          "title": "دار من حجرة وفناء وملحقات",
+          "text": "يصف مشروع ماري في مرحلة التأسيس نموذجًا من حجرة مستطيلة على فناء مكشوف غير منتظم تتّصل به ملحقات صغيرة. ويرجّح العرض وجود طابق فوق بعض هذه الأمثلة ويذكر ظهور عمارة أعقد في مستوى تالٍ من المدينة الأولى.",
+          "grade": "single",
+          "refs": [
+            "culture-fr-mari-house-plans-city-i-iii"
+          ]
+        },
+        {
+          "id": "city2",
+          "title": "بناء قريب من المربّع وخدمات أرضيّة",
+          "text": "في المدينة الثانية يصف العرض دارًا ذات فضاء مركزيّ وغرف محيطة وطابق فوقها، مع فتحة وسطيّة للتهوية والإنارة. ويُعيّن الطبخ والتخزين وبعض أعمال الخدمة في الأرضيّ بوصفها قراءة لاستعمال الفراغات.",
+          "grade": "single",
+          "refs": [
+            "culture-fr-mari-house-plans-city-i-iii"
+          ]
+        },
+        {
+          "id": "city3",
+          "title": "شاهد من دار الكاتب",
+          "text": "تحفظ المرحلة الثالثة شواهد متفاوتة، منها دار تُعرف بسكن كاتب، يقدّر العرض مساحتها بنحو ١٧٠ مترًا مربّعًا، ويذكر عشر دفنات في جرار تحت فضاء مركزيّ. بيان تسلسل استعمال الدار والدفن يتطلّب مخطّط طبقاتها ومعطيات التأريخ.",
+          "grade": "single",
+          "refs": [
+            "culture-fr-mari-house-plans-city-i-iii"
+          ]
+        }
+      ],
+      "also": [
+        "heritage"
+      ],
+      "axis": "archaeology",
+      "period": "ancient",
+      "topic": "بنية السكن في ماري",
+      "focus": "الفناء والفضاء المركزيّ",
+      "batch": 13,
+      "edition": 30,
+      "places": [
+        "mari-tell-hariri"
+      ],
+      "question": "mari-house-layouts-city-i-ii-iii-next"
+    },
+    {
+      "id": "mari-ishtar-temple-levels-and-stone-tombs",
+      "title": "المستويان c وd ومقابر الحجر شرقيّ معبد عشتار في ماري",
+      "summary": "تعرض دراسة المقابر كيف تغيّر إسناد حُجَر الجهة الشرقيّة، وما يتبع ذلك في تأريخ القبور ودورة بناء المعبد.",
+      "scope": "تلّ الحريري، قطاع معبد عشتار والمقابر ٢٤١ و٢٤٢ و٣٠٠، وفق المقاطع والمخطّطات المنشورة.",
+      "related": [
+        "mari-layered-city",
+        "mari-ebih-il"
+      ],
+      "sections": [
+        {
+          "id": "levels",
+          "title": "تسمية مستويين في مخطّط الحفر",
+          "text": "تنقل أوتو وصف بارو لمستويات المعبد من a إلى c. تُظهر المقابلة بين المخطّطين ١ و٢ غرفًا شرقيّ حجرة العبادة آلت إلى قراءة جديدة، إذ ينسبها مارغرون إلى المستوى d بدل c في قراءة بارو.",
+          "grade": "conflicting",
+          "refs": [
+            "otto-mari-ishtar-stone-tombs-2014"
+          ]
+        },
+        {
+          "id": "east",
+          "title": "الفناء في القراءة الأحدث",
+          "text": "يستبدل مارغرون في إعادة قراءة الطور القديم صفّ الغرف الشرقيّة بفناء ذي جدار مفصّل بدعامات، ويرى أنّ القبور غُرست بعد زوال المستوى d وقبل إنشاء المعبد. تنقل أوتو التفسير مع التنبيه إلى اختلاف قرائن التأريخ.",
+          "grade": "single",
+          "refs": [
+            "otto-mari-ishtar-stone-tombs-2014"
+          ]
+        },
+        {
+          "id": "ceramics",
+          "title": "ما تحمله القطع من دلالة زمنيّة",
+          "text": "يطرح البحث أثاث المقبرة ٣٠٠ ومجموعة الخزف للمقارنة بين نهاية المدينة الأولى وأولى مراحل المدينة الثانية. وتختلف قوة هذه القرينة عن دلالة طبقة الغرف، لذلك يحتاج ربطهما إلى مقطع حفر وتعريف القطع بحسب سياقها.",
+          "grade": "unresolved",
+          "refs": [
+            "otto-mari-ishtar-stone-tombs-2014"
+          ]
+        }
+      ],
+      "also": [
+        "heritage"
+      ],
+      "axis": "archaeology",
+      "period": "ancient",
+      "topic": "طبقات المعبد والمدافن",
+      "focus": "المقابر الحجريّة وحجرة المعبد",
+      "batch": 13,
+      "edition": 30,
+      "places": [
+        "mari-tell-hariri",
+        "mari-ishtar-east-temple-sector"
+      ],
+      "question": "mari-ishtar-temple-levels-and-stone-tombs-next"
+    },
+    {
+      "id": "mari-dagan-lion-temple-wall-and-louvre-fragment",
+      "title": "أسد ماري بين آخر أطوار المعبد وقيد اللوفر",
+      "summary": "تربط الدراسة الأسود بالمرحلة الأخيرة من المعبد على واجهة المصطبة، وتقابل الوصف برقم كشف قطعة اللوفر ورقم جردها.",
+      "scope": "تلّ الحريري ومعبد داغان، قيد العثور والهيئة المعماريّة والقطعة المسجّلة في اللوفر.",
+      "related": [
+        "mari-palace-painting",
+        "mari-ebih-il",
+        "mari-layered-city"
+      ],
+      "sections": [
+        {
+          "id": "temple",
+          "title": "المعبد على جهة المصطبة الشماليّة",
+          "text": "يضع موقع البعثة معبد ربّ البلاد ملاصقًا للمصطبة العالية، ويذكر الواجهة الشماليّة في وصف اتّصاله بها، وتماثيل الأسود في وصف المرحلة الأخيرة. تُحفظ التسمية المعماريّة للموقع مع اسم معبد داغان المستعمل في قيد اللوفر.",
+          "grade": "corroborated",
+          "refs": [
+            "culture-fr-mari-dagan-lion-temple-phases",
+            "louvre-mari-lion-ao19520-m1500"
+          ]
+        },
+        {
+          "id": "object",
+          "title": "قيد الأثر وموقع حفظه",
+          "text": "يسجّل اللوفر الجزء الأماميّ من أسد رابض تحت الرقم AO 19520، ويعرض الرقم الآخر AO 19824 ومعرّف الحفر M. 1500. ويصف صفائح معدنيّة على هيئة كانت من الخشب، مع عينين مطعّمتين.",
+          "grade": "original",
+          "refs": [
+            "louvre-mari-lion-ao19520-m1500"
+          ]
+        },
+        {
+          "id": "placement",
+          "title": "زاوية التمثال واتّساع تاريخ القطعة",
+          "text": "تورد البطاقة مجالًا زمنيًّا واسعًا مع علامات استفهام على بعض احتمالات التأريخ. وتفيد صورة الكشف أو دفتره لتعيين الهيئة التي ظهرت بها القطعة في المعبد وعلاقتها بالمرحلة الأخيرة.",
+          "grade": "unresolved",
+          "refs": [
+            "culture-fr-mari-dagan-lion-temple-phases",
+            "louvre-mari-lion-ao19520-m1500"
+          ]
+        }
+      ],
+      "also": [
+        "heritage"
+      ],
+      "axis": "archaeology",
+      "period": "ancient",
+      "topic": "موضع اللقية وطَور المعبد",
+      "focus": "معبد الأسود والقطعة AO 19520",
+      "batch": 13,
+      "edition": 30,
+      "places": [
+        "mari-tell-hariri",
+        "mari-dagan-lion-temple-place"
+      ],
+      "question": "mari-dagan-lion-temple-wall-and-louvre-fragment-next"
+    },
+    {
+      "id": "mari-red-massif-terraces-and-foundation-deposits",
+      "title": "المصطبة الحمراء في ماري وودائع تأسيس مراحلها",
+      "summary": "تعيد تقارير حفر المصطبة قراءة أطوار بنائها عبر قطاع من اللِّبن وودائع تأسيس، وتفصلها طبوغرافيًّا عن المصطبة العالية اللاحقة.",
+      "scope": "تلّ الحريري، المصطبة الحمراء والشواهد القطاعيّة التي كشفتها حملة ٢٠٠٦–٢٠١٠.",
+      "related": [
+        "mari-layered-city",
+        "mari-palace-excavation",
+        "mari-dagan-lion-temple-wall-and-louvre-fragment"
+      ],
+      "sections": [
+        {
+          "id": "form",
+          "title": "من اللِّبن الأحمر إلى تراكم المناسيب",
+          "text": "يصف بوتِرلين الهيئة الأولى مصطبة مدرّجة من لِبنٍ ذي لون أحمر، تكسوها طبقة حمراء. وتُقارن هذه الهيئة بارتفاعات وحواف أُضيفت في أطوار لاحقة وفق رسم القطاع المنشور.",
+          "grade": "single",
+          "refs": [
+            "butterlin-mari-red-massif-phases-2015"
+          ]
+        },
+        {
+          "id": "deposits",
+          "title": "ودائع عند نقاط التقاء الأعمال",
+          "text": "يربط التقرير مواضع الودائع المكتشفة بمراحل يمكن فصلها في الجدار والقطاع. ويستعين باستكشاف الاتصال بين المصطبة والأبنية الدينيّة المحاذية لقراءتها ضمن تركيب واحد يتغيّر عبر الزمن.",
+          "grade": "original",
+          "refs": [
+            "butterlin-mari-red-massif-phases-2015"
+          ]
+        },
+        {
+          "id": "separation",
+          "title": "مصطبتان من مرحلتين حضريّتين",
+          "text": "يضع العرض الدينيّ المصطبة الحمراء ضمن المدينة الثانية، والمصطبة العالية ضمن الثالثة. ويساعد هذا الفصل في قراءة طبقات اللِّبن والودائع على مستوى المبنى قبل تعميم تاريخها على الموقع بأسره.",
+          "grade": "corroborated",
+          "refs": [
+            "butterlin-mari-red-massif-phases-2015",
+            "culture-fr-mari-religious-high-terraces"
+          ]
+        }
+      ],
+      "also": [
+        "heritage"
+      ],
+      "axis": "archaeology",
+      "period": "ancient",
+      "topic": "المصاطب وودائع التأسيس",
+      "focus": "المصطبة الحمراء قبل المصطبة العالية",
+      "batch": 13,
+      "edition": 30,
+      "places": [
+        "mari-tell-hariri"
+      ],
+      "question": "mari-red-massif-terraces-and-foundation-deposits-next"
+    },
+    {
+      "id": "dura-synagogue-house-h-forecourt-and-access-phases",
+      "title": "إلحاق الدار H وتحوّل المدخل في كنيس دورا أوروبوس",
+      "summary": "يتتبّع تقرير الحفر انتقال المدخل من شارع السور إلى شارع A، ويقرأ عتبةً أُدخلت عند ضمّ الدار الشرقيّة.",
+      "scope": "مقابلة مخطّطَي مبنيَي الكنيس وقراءة عتبة الدار H والحدود التي يؤرّخها نقش التدشين.",
+      "related": [
+        "dura-synagogue-paintings",
+        "dura-excavation-seasons",
+        "dura-christian-courtyard-cistern-and-plaster-phases"
+      ],
+      "sections": [
+        {
+          "id": "early",
+          "title": "حدّ البنية الأولى ومدخلها",
+          "text": "يصف تقرير الحفر المبنى الأسبق في الحيّ بين الدارَين B وC، ويعيّن مدخله في شارع السور. وتُقابل هذه الحدود بالمخطّط الثاني الذي يسند اتجاه الدخول إلى الكنيس في هذه المرحلة.",
+          "grade": "original",
+          "refs": [
+            "yale-french-academy-dura-synagogue-house-h-final-report"
+          ]
+        },
+        {
+          "id": "house-h",
+          "title": "العتبة والفناء في التوسّع",
+          "text": "يرتّب التقرير المجمّع اللاحق من الدار الشرقيّة H ثمّ الفناء وقاعة الاجتماع. وتدلّ اختلافات المِداميك حول العتبة على إدخال فتحة بعد بناء الجدار الأصليّ بحسب التقرير، وهو ما تضعه الدراسات الحديثة في سياق ضمّ الدار إلى المجمّع.",
+          "grade": "corroborated",
+          "refs": [
+            "yale-french-academy-dura-synagogue-house-h-final-report",
+            "jra-angelo-silver-dura-christian-phases-2024"
+          ]
+        },
+        {
+          "id": "scope",
+          "title": "ما يؤرّخه نقش التدشين",
+          "text": "يؤرّخ التقرير العناصر الداخليّة من البناء اللاحق إلى ٢٤٤–٢٤٥م استنادًا إلى كتابة التدشين. ويفصّل بقاء أساسات الدار H بعد إزالة أجزاء فوقها في مرحلة إقامة الساتر، مما يجعل مسار الحفظ مختلفًا عن تاريخ إلحاق الدار.",
+          "grade": "original",
+          "refs": [
+            "yale-french-academy-dura-synagogue-house-h-final-report"
+          ]
+        }
+      ],
+      "also": [
+        "heritage"
+      ],
+      "axis": "archaeology",
+      "period": "ancient",
+      "topic": "تحوّل مسارات المباني",
+      "focus": "الدار H والفناء وقاعة الاجتماع",
+      "batch": 13,
+      "edition": 30,
+      "places": [
+        "dura-europos",
+        "dura-synagogue-house-h-place"
+      ],
+      "question": "dura-synagogue-house-h-forecourt-and-access-phases-next"
+    },
+    {
+      "id": "deir-museum-building-exhibit-storage-and-inventory",
+      "title": "من تأسيس متحف دير الزور إلى مبناه وعرضه الدائم",
+      "summary": "تفصل صفحة المشروع بين تأسيس المتحف واكتمال مبناه وافتتاح العرض العامّ، وتبيّن انتقال جزء من المقتنيات إلى الحفظ بعد الإغلاق.",
+      "scope": "متحف دير الزور الوطنيّ في المدينة ومشروع رقمنة قوائم جرده المشترك.",
+      "related": [
+        "hamad-museum-partnership",
+        "ayyash-home-museum-and-deir-museums"
+      ],
+      "sections": [
+        {
+          "id": "opening",
+          "title": "تأسيس وبناء وافتتاح",
+          "text": "تؤرّخ جامعة برلين الحرّة تأسيس المتحف بعام ١٩٧٤، وتربطه بإهداء من جامع مقتنيات. وتؤرّخ اكتمال المبنى الجديد بعام ١٩٩٢، وافتتاح العرض الدائم للجمهور بأيّار ١٩٩٦، وهو العام المذكور أيضًا في بوّابة المتحف الافتراضيّ.",
+          "grade": "corroborated",
+          "refs": [
+            "fu-berlin-deir-museum-building-and-inventory-2015",
+            "virtual-deir-museum-history"
+          ]
+        },
+        {
+          "id": "storage",
+          "title": "من العرض إلى الحفظ",
+          "text": "يسجّل معهد الآثار إغلاق المتحف سنة ٢٠١١، وانتقال موادّ العرض إلى الحفظ، ثم إجلاء موادّ على مرحلتين في ٢٠١٤ و٢٠١٥. يبقى تعيين مسار قطعة بعينها معلّقًا على قيد يذكر رقمها وتاريخ تسليمها.",
+          "grade": "single",
+          "refs": [
+            "fu-berlin-deir-museum-building-and-inventory-2015"
+          ]
+        },
+        {
+          "id": "inventory",
+          "title": "سجلّ الجرد والفهرس الرقميّ",
+          "text": "يفرّق المشروع بين دفتر الجرد الموجود لدى مديرية الآثار وبين بطاقات وصور بقيت في أرشيف التعاون مع جامعة برلين الحرّة. وتتيح واجهته العربيّة الرجوع إلى تعريف المشروع. يُحفظ وصف القطعة على موقع الفهرس مع موضع العثور المثبت في سجلّ التنقيب.",
+          "grade": "original",
+          "refs": [
+            "fu-berlin-deir-museum-building-and-inventory-2015",
+            "fu-berlin-deir-inventory-arabic"
+          ]
+        }
+      ],
+      "also": [],
+      "axis": "institutions",
+      "period": "modern",
+      "topic": "مراحل مبنى متحف دير الزور واستعماله",
+      "focus": "التأسيس، اكتمال البناء، افتتاح العرض، جرد الحفظ",
+      "batch": 13,
+      "edition": 30,
+      "places": [
+        "deir",
+        "deir-national-museum-place"
+      ],
+      "question": "deir-museum-building-exhibit-storage-and-inventory-next"
+    },
+    {
+      "id": "deir-capuchin-facade-and-ornament-january-2025",
+      "title": "واجهة كنيسة الكبّوشيّين وزخارفها في صور كانون الثاني ٢٠٢٥",
+      "summary": "تعيّن تعليقات الصور ما صُوّر من الخارج وما بقي من الزخرفة في الداخل. وتصل صورةٌ أقدم زمن الخدمة الكنسيّة بموضع المدرسة المجاورة.",
+      "scope": "كنيسة يسوع الملك في الرشديّة، بين دفتر البعثة لعام ١٩٣١ وسجلّ الصور المنشور في شباط ٢٠٢٥.",
+      "related": [
+        "deir-capuchin-jesus-king-chronology",
+        "deir-capuchin-station-and-school-network-1931",
+        "deir-2021-photogrammetry-three-public-landmarks"
+      ],
+      "sections": [
+        {
+          "id": "facade",
+          "title": "الواجهة في تاريخ الالتقاط",
+          "text": "يؤرِّخ المصوّر صور الواجهة بكانون الثاني ٢٠٢٥، ويعيّنها في الشروح بوصفها كنيسة الكبّوشيّين في دير الزور. ويتيح الفصل بين شهر الالتقاط وشهر النشر وضع الصور في تسلسل المعاينات.",
+          "grade": "original",
+          "refs": [
+            "enab-capuchin-deir-facade-january-2025"
+          ]
+        },
+        {
+          "id": "ornament",
+          "title": "تفصيل من بقايا الزخرفة",
+          "text": "تنشر الجولة صورًا مستقلة للزخارف التي بقيت ولضرر داخل الكنيسة. ويختلف مجال الصورة القريبة عن مجال تصوير الواجهة؛ لذلك يدخل كلّ منهما بصفته شاهدًا على الجزء الظاهر فيه.",
+          "grade": "original",
+          "refs": [
+            "enab-capuchin-deir-facade-january-2025"
+          ]
+        },
+        {
+          "id": "block",
+          "title": "موضع الكنيسة من النسيج المحيط",
+          "text": "يضع مصدر الإرساليّة الكنيسة في سجلّ محطّة دير الزور، ويحدّد وصف مشروع التوثيق المعماريّ كنيسة الكبّوشيّين عند الطرف الغربيّ من مقطع الشارع الرئيس الذي درسه. ولمطابقة حدود المدرسة وملحقات الكنيسة في كلّ مرحلة يلزم مخطّط يحفظ أسماء المباني.",
+          "grade": "unresolved",
+          "refs": [
+            "webaram-capuchins-deir-station-city-view-1931",
+            "archdaily-deir-heritage"
+          ]
+        }
+      ],
+      "also": [],
+      "axis": "heritage",
+      "period": "recent",
+      "topic": "صور كنيسة الكبّوشيّين وحالة واجهتها",
+      "focus": "صور ميدانيّة، بقايا زخرفة، محيط الكنيسة",
+      "batch": 13,
+      "edition": 30,
+      "places": [
+        "deir",
+        "rashdiyah",
+        "deir-capuchin-jesus-king-building"
+      ],
+      "question": "deir-capuchin-facade-and-ornament-january-2025-next"
+    },
+    {
+      "id": "deir-naqshbandi-takiyya-courtyard-and-mihrab-changes",
+      "title": "توسعة باحة تكيّة النقشبنديّ الكبير وتجديد محرابها",
+      "summary": "يربط وصف التكيّة في دير الزور بين حرمها المقبّب وباحة شماليّة أُلحقت به وتجديدات لم تنشر الشهادة تاريخها.",
+      "scope": "تكيّة أحمد النقشبنديّ الكبير في مدينة دير الزور، والحرم والباحة المذكوران في الرواية المنشورة.",
+      "related": [
+        "deir-rawi-takiyya-teaching-and-foundation"
+      ],
+      "sections": [
+        {
+          "id": "hall",
+          "title": "الحرم ذو القبّة الوسطى",
+          "text": "يصف الشيخ إياد النقشبنديّ حرمًا مساحته نحو ١٢٢ مترًا مربّعًا. ويذكر أربعة أعمدة رخاميّة تسند القبّة الوسطى المحاطة بقباب أصغر، وبابًا شماليًّا كان يصل الحرم بالباحة. تُعزى الأبعاد إلى الشهادة المنشورة.",
+          "grade": "single",
+          "refs": [
+            "sufirfan-deir-ahmad-naqshbandi-takiyya-interior"
+          ]
+        },
+        {
+          "id": "court",
+          "title": "ضمّ الباحة وتعيين حرم النساء",
+          "text": "تورد الشهادة ضمّ الباحة الشماليّة إلى المسجد لتوسعة مكان الصلاة، وقيام موضع صلاة للنساء فوق الباحة السابقة. لم تسمِّ سنة التوسعة، فتُقرأ الإضافتان في ترتيب وصفيّ مع إبقاء تأريخهما مفتوحًا.",
+          "grade": "single",
+          "refs": [
+            "sufirfan-deir-ahmad-naqshbandi-takiyya-interior"
+          ]
+        },
+        {
+          "id": "fittings",
+          "title": "مادّة المحراب والمنبر بعد التجديد",
+          "text": "يصف الشاهد تجديد وجه المحراب بالرخام بعد أن كان حجريًّا، وتغيير المنبر من الحجر والجصّ إلى الخشب مع بقاء موضعه. ويُطلب تصوير النقش المؤسّس منفردًا وملفّ أشغال التجديد لتعيين زمن الهيئتين.",
+          "grade": "single",
+          "refs": [
+            "sufirfan-deir-ahmad-naqshbandi-takiyya-interior"
+          ]
+        }
+      ],
+      "also": [],
+      "axis": "institutions",
+      "period": "modern",
+      "topic": "حرم تكيّة النقشبنديّ الكبير وباحتها",
+      "focus": "مساحة الحرم، ضمّ الباحة، مادّة المحراب والمنبر",
+      "batch": 13,
+      "edition": 30,
+      "places": [
+        "deir",
+        "takaya-street",
+        "deir-ahmad-naqshbandi-takiyya-place"
+      ],
+      "question": "deir-naqshbandi-takiyya-courtyard-and-mihrab-changes-next"
+    },
+    {
+      "id": "dura-christian-courtyard-cistern-and-plaster-phases",
+      "title": "صهريج الفناء وطبقة اللياسة في مراحل المبنى المسيحيّ بدورا",
+      "summary": "يقابل بحث معماريّ قراءة تاريخ في اللياسة بمخطّطَين لدار تغيّر استعمالها، ويرصد تعطيل الصهريج تحت رصف الفناء.",
+      "scope": "تأريخ مراحل البناء من موقع الكتابة وأثر رصف الفناء ضمن مراحل المبنى M8-A.",
+      "related": [
+        "dura-christian-building",
+        "dura-synagogue-paintings",
+        "dura-excavation-seasons"
+      ],
+      "sections": [
+        {
+          "id": "plaster",
+          "title": "الكتابة في الحجرة ٤ب",
+          "text": "ترد سنة ٢٣٢–٢٣٣م في تأريخٍ شائع لبناء الدار. يلفت أنجيلو وسيلفر إلى أنّ العمدة في هذا التأريخ كتابة على طبقة تحتية من لياسة الحجرة ٤ب، فيطلبان قرينة أوسع لتأريخ وضع البنية نفسها.",
+          "grade": "single",
+          "refs": [
+            "jra-angelo-silver-dura-christian-phases-2024"
+          ]
+        },
+        {
+          "id": "cistern",
+          "title": "الصهريج تحت رصف الفناء",
+          "text": "يضع البحث الصهريج في الطرف الشمالي الغربيّ من الفناء قبل التحويل، ويقرأ تغطية فتحته في طبقة الرصف الكلسيّة اللاحقة. ويميّز هذه القراءة من وصفه كمرفق صرف في تقرير سابق.",
+          "grade": "single",
+          "refs": [
+            "jra-angelo-silver-dura-christian-phases-2024"
+          ]
+        },
+        {
+          "id": "conversion",
+          "title": "فارق بين مرحلة التشييد ومرحلة التحويل",
+          "text": "يعرض ييل بناء المعموديّة وتوسعة قاعة الاجتماع نحو ٢٤٠م، ويضع بحث العمارة تعديل الفناء ضمن حزمة التحويل. وتساعد مقابلة مساقط الحفر وقطاع الفناء في تعيين ترتيب مراحل التدخّل.",
+          "grade": "unresolved",
+          "refs": [
+            "jra-angelo-silver-dura-christian-phases-2024",
+            "yale-dura-christian"
+          ]
+        }
+      ],
+      "also": [
+        "heritage"
+      ],
+      "axis": "archaeology",
+      "period": "ancient",
+      "topic": "مراحل العمارة الدينيّة",
+      "focus": "لياسة الحجرة ٤ب وصهريج الفناء",
+      "batch": 13,
+      "edition": 30,
+      "places": [
+        "dura-europos",
+        "dura-christian-building-courtyard-place"
+      ],
+      "question": "dura-christian-courtyard-cistern-and-plaster-phases-next"
+    },
+    {
+      "id": "deir-hripsime-foundation-two-may-dates-1985",
+      "title": "كنيسة هريبسيمي وتاريخ وضع حجر المقام في أيّار ١٩٨٥",
+      "summary": "تتتبّع الدراسة صورة الكنيسة السابقة ونقشها، وتقابل تأريخ وضع حجر المقام عند كونتس بخبر معاصر من سنة تدشينه.",
+      "scope": "معاينة التعليقات على صور الكنيسة السابقة ومراسم الأساس والتكريس، مع حفظ اختلاف اليوم في روايات ١٩٨٥ و١٩٩١.",
+      "related": [
+        "deir-armenian-holy-martyrs-memorial",
+        "deir-armenian-president-memorial-visit-2010"
+      ],
+      "sections": [
+        {
+          "id": "chapel",
+          "title": "الكنيسة السابقة في صور كونتس",
+          "text": "تعرض مجموعة هوسهاماديان صورةً للكنيسة القديمة وتسمّيها هريبسيمي، وتضع إلى جوارها صورةً منفصلة لنقش التشييد. ويرجع تقرير ١٩٩١ تشييد كنيسة سابقة في دير الزور إلى سنة ١٩٣١.",
+          "grade": "corroborated",
+          "refs": [
+            "houshamadyan-kunz-hatla-portraits-and-families-1985",
+            "aim-jinbashian-der-zor-memorial-may1991"
+          ]
+        },
+        {
+          "id": "may",
+          "title": "اليوم في روايتين",
+          "text": "يربط شرح الصور مراسم وضع الأساس برحلة إلى دير الزور بدأت في ١٢ أيّار ١٩٨٥، في حين يؤرّخ خبر ١٩٩١ مباركة حجر الأساس في ٩ أيّار ١٩٨٥. يُطلب برنامج الزيارة الأصليّ لضبط المناسبة.",
+          "grade": "conflicting",
+          "refs": [
+            "houshamadyan-kunz-hatla-portraits-and-families-1985",
+            "aim-jinbashian-der-zor-memorial-may1991"
+          ]
+        },
+        {
+          "id": "completion",
+          "title": "اكتمال البناء قبل التدشين",
+          "text": "يفصل تقرير أيّار ١٩٩١ بين إتمام البناء في تشرين الثاني السابق والتكريس في الربيع. وتذكر مجموعة كونتس عام ١٩٩١ للتكريس وتعرض صورًا من رحلة التأسيس.",
+          "grade": "single",
+          "refs": [
+            "aim-jinbashian-der-zor-memorial-may1991",
+            "houshamadyan-kunz-hatla-portraits-and-families-1985"
+          ]
+        },
+        {
+          "id": "consecration",
+          "title": "يوم التكريس في التقارير",
+          "text": "يسمّي كلٌّ من تقرير جينباشيان المعاصر وخبر أرمنيّ صدر في حزيران الأحد ٥ أيّار ١٩٩١ يومًا للتكريس. وتذكر دوريّة كنسيّة التاريخ نفسه، بينما تورد دراسة معماريّة لاحقة ٤ أيّار. يرجّح الخبران المعاصران يوم الخامس، ويُحفظ الرابع مع نسبته إلى الدراسة.",
+          "grade": "conflicting",
+          "refs": [
+            "aim-jinbashian-der-zor-memorial-may1991",
+            "armenian-weekly-martyrs-chapel-may5-1991",
+            "kertmenjian-armenian-memorial-date-2015",
+            "jrak-der-zor-consecration-may5-2014"
+          ]
+        }
+      ],
+      "also": [
+        "institutions"
+      ],
+      "axis": "heritage",
+      "period": "modern",
+      "topic": "مراحل تشييد مقام شهداء الأرمن",
+      "focus": "كنيسة هريبسيمي وحجر الأساس",
+      "batch": 13,
+      "edition": 30,
+      "places": [
+        "deir",
+        "armenian-holy-martyrs-place"
+      ],
+      "question": "deir-hripsime-foundation-two-may-dates-1985-next"
+    },
+    {
+      "id": "deir-armenian-memorial-design-competition-subterranean-hall",
+      "title": "مسابقة تصميم مقام شهداء الأرمن وقاعته السفلى",
+      "summary": "يفصّل تقرير من سنة التدشين مسابقة ١٩٨٤ وأجزاء المبنى الحَجريّ ومسار النزول إلى القاعة السفلى.",
+      "scope": "قراءة وصف معماريّ معاصر للتدشين وتعيين المحاور اللازمة لمقابلته بمخطّط المشروع.",
+      "related": [
+        "deir-hripsime-foundation-two-may-dates-1985",
+        "deir-armenian-holy-martyrs-memorial"
+      ],
+      "sections": [
+        {
+          "id": "competition",
+          "title": "التصميم في خبر ١٩٨٤",
+          "text": "يروي تقرير التدشين قيام كرسيّ كيليكيا ومطرانيّة حلب بإعداد مشروع المقام. ويذكر إعلان مسابقة معماريّة سنة ١٩٨٤ وفوز تصوّر سركيس بالمانوكيان، الذي تسمّيه مجموعة كونتس مهندس المبنى.",
+          "grade": "corroborated",
+          "refs": [
+            "aim-jinbashian-der-zor-memorial-may1991",
+            "houshamadyan-kunz-hatla-portraits-and-families-1985"
+          ]
+        },
+        {
+          "id": "plan",
+          "title": "الحجر الكلسيّ والنزول إلى القاعة",
+          "text": "يصف التقرير تشييد المجمّع بالحجر الكلسيّ الأصفر. ويعيّن مذبحين جانبيّين يتيحان النزول إلى القاعة السفلى، ويضع قبّةً زجاجيّة عالية فوق الشاهد التذكاريّ. تُردّ المقاسات المذكورة إلى قراءة المقال.",
+          "grade": "single",
+          "refs": [
+            "aim-jinbashian-der-zor-memorial-may1991"
+          ]
+        },
+        {
+          "id": "boundaries",
+          "title": "المتحف والفناء في وصفين",
+          "text": "يذكر خبر التدشين المتحف والقاعة التذكاريّة ونافورتين في الفناء. ويأتي ذكر المتحف ومرافق الزائرين أيضًا في وصف مجلس الكنائس العالمي للمجمّع سنة ٢٠١٤. تسمح المقابلة ببدء فهرسة أجزاء المشروع في طلب رسوماته.",
+          "grade": "corroborated",
+          "refs": [
+            "aim-jinbashian-der-zor-memorial-may1991",
+            "wcc-deir-holy-martyrs-2014"
+          ]
+        }
+      ],
+      "also": [
+        "institutions",
+        "archaeology"
+      ],
+      "axis": "heritage",
+      "period": "modern",
+      "topic": "تصميم المقام ومكوّناته",
+      "focus": "مسابقة ١٩٨٤ وتصميم مقام شهداء الأرمن",
+      "batch": 13,
+      "edition": 30,
+      "places": [
+        "deir",
+        "armenian-holy-martyrs-place"
+      ],
+      "question": "deir-armenian-memorial-design-competition-subterranean-hall-next"
+    },
+    {
+      "id": "dura-citadel-palace-south-wing-second-phase",
+      "title": "الجناح الجنوبيّ في الطور الثاني من قصر القلعة بدورا",
+      "summary": "ترصد معاينة داوني سنة ١٩٨٨ الجناح المواجه للمدينة وتحدّد حدود إعادة بنائه، وتفصل قصر القلعة عن قصر المعقل.",
+      "scope": "دورا أوروبوس، قصر القلعة في المخطّطات ومعاينة الجناح الجنوبيّ، مع مقابلة مكان قصر المعقل.",
+      "related": [
+        "dura-excavation-seasons",
+        "dura-christian-courtyard-cistern-and-plaster-phases"
+      ],
+      "sections": [
+        {
+          "id": "field",
+          "title": "تعيين الطور في معاينة الجدران",
+          "text": "تصف داوني معاينة الجناح الجنوبيّ في نيسان وأيّار ١٩٨٨، وتذكّر بأن وقع الجناح في الجهة المقابلة للمدينة جزءٌ من تعريفه في المخطّط. وتورد أن ما بقي منه يسمح بتحسين رسم الطور الثاني في هذا القسم.",
+          "grade": "single",
+          "refs": [
+            "downey-dura-citadel-south-wing-1988"
+          ]
+        },
+        {
+          "id": "iwan",
+          "title": "فرضية الإيوان في إعادة الرسم",
+          "text": "يُحيل لورِش إلى مراجعة داوني فرضيّة رسم إيوان لقصر القلعة، وهي فرضيّة أثّرت في نسبته الزمنيّة عند بعض الباحثين. يساعد ضبط الجناح في المخطط على تمييز ما بقي من العمارة عمّا استُعيد في الرسم.",
+          "grade": "corroborated",
+          "refs": [
+            "downey-dura-citadel-south-wing-1988",
+            "iranica-leriche-dura-citadel-redoubt-dating"
+          ]
+        },
+        {
+          "id": "other",
+          "title": "قصر المعقل موضع مستقلّ",
+          "text": "يُفرد المخطّط لقصر المعقل موضعه، ويربط لورِش بعض الأعمال فيه بالعصر الهلنستيّ اعتمادًا على حفريات في موضعه. تبقى العلاقة الزمنيّة بين ذلك البناء والطور الثاني لقصر القلعة محتاجة إلى مقابلة قطاعين من الموقعين.",
+          "grade": "unresolved",
+          "refs": [
+            "downey-dura-citadel-south-wing-1988",
+            "iranica-leriche-dura-citadel-redoubt-dating"
+          ]
+        }
+      ],
+      "also": [
+        "heritage"
+      ],
+      "axis": "archaeology",
+      "period": "ancient",
+      "topic": "أطوار قصر القلعة",
+      "focus": "الجناح المواجه للمدينة",
+      "batch": 13,
+      "edition": 30,
+      "places": [
+        "dura-europos"
+      ],
+      "question": "dura-citadel-palace-south-wing-second-phase-next"
+    },
+    {
+      "id": "dura-roman-palace-route-peristyles-and-naming",
+      "title": "الفناءان واتجاه القصر الرومانيّ في دورا",
+      "summary": "يقارن التقرير الأوّليّ باسم القصر وموضعه مع قراءة مخطّط الفناءَين وطريقتهما في تنظيم الحُجَر المطلة على الفرات.",
+      "scope": "دورا أوروبوس، حدود القصر الرومانيّ على الحافّة ومسار قراءته في مخطّط دِتوايلر.",
+      "related": [
+        "dura-citadel-palace-south-wing-second-phase",
+        "dura-excavation-seasons"
+      ],
+      "sections": [
+        {
+          "id": "name",
+          "title": "القصر في رفع بعثة الحفر",
+          "text": "يفرد التقرير الأوّليّ التاسع جزءًا للبناء المسمّى فيه قصر قائد الضفّة، ويضعه في القطاع الشماليّ من الهضبة بطرفها النهريّ. ويعرض رفعَه ومبانيه المجاورة وحدود ما وصل إليه الحفر عنه.",
+          "grade": "original",
+          "refs": [
+            "detweiler-dura-roman-palace-preliminary-9-3"
+          ]
+        },
+        {
+          "id": "orientation",
+          "title": "اتجاه المبنى وفناءاه",
+          "text": "تلاحظ قراءة بيرد أنّ حافّة الهضبة والسور يفسّران اتجاه القصر في المخطّط أكثر من اتّجاه شبكة الشوارع. ويؤلّف الفناءان المحاطان بالأروقة نظامًا لتوزيع القاعات، مع فتحات قاعية مقوّسة وقساطل تصريف في الفناء الرئيس.",
+          "grade": "single",
+          "refs": [
+            "baird-dura-roman-palace-plan-2014"
+          ]
+        },
+        {
+          "id": "title",
+          "title": "ما يحتمله اللقب في وصف المبنى",
+          "text": "تراجع بيرد اعتماد تسمية القصر على كتابات غير كاملة، واقترحت تسميته بالقصر الرومانيّ. تبقى نسبة المبنى إلى منصب بعينه محتاجة إلى شاهد كتابيّ في موضعه وقابل للقراءة الكاملة.",
+          "grade": "unresolved",
+          "refs": [
+            "baird-dura-roman-palace-plan-2014",
+            "detweiler-dura-roman-palace-preliminary-9-3"
+          ]
+        }
+      ],
+      "also": [
+        "heritage"
+      ],
+      "axis": "archaeology",
+      "period": "ancient",
+      "topic": "مخطّط القصر الرومانيّ",
+      "focus": "القصر الرومانيّ في X3 وX5",
+      "batch": 13,
+      "edition": 30,
+      "places": [
+        "dura-europos"
+      ],
+      "question": "dura-roman-palace-route-peristyles-and-naming-next"
+    },
+    {
+      "id": "dura-f3-bath-phases-and-water-main",
+      "title": "حمّام F3 في دورا قبل مدّ القساطل وبعده",
+      "summary": "يُقرأ تغيّر الحمّام على مرحلتين على الأقلّ قبل وصله بالمجرى، ويُقابل بأدلة جريان الماء من حمّامات أخرى.",
+      "scope": "دورا أوروبوس، الحمّام F3 ضمن شبكة ماء الهضبة، وفصل تاريخ إنشاء الحمّام عن تاريخ تغذيته.",
+      "related": [
+        "dura-roman-palace-route-peristyles-and-naming",
+        "dura-christian-courtyard-cistern-and-plaster-phases"
+      ],
+      "sections": [
+        {
+          "id": "build",
+          "title": "تسلْسُل البناء في الحمّام",
+          "text": "تعرض مراجعة بيرد لكتاب جيمس مرحلتَين على الأقلّ في مبنى حمّام F3 قبل وصله بمجرى الماء. وتذكر انتهاء استعماله بحلول سنة ٢١٦م على ضوء قرينة كتابيّة في قراءة الكتاب.",
+          "grade": "single",
+          "refs": [
+            "bmcr-baird-dura-baths-james-2020"
+          ]
+        },
+        {
+          "id": "pipes",
+          "title": "القساطل التي ظهرت في مواضع أخرى",
+          "text": "تصف بيرد قساطل فخّاريّة في شمال المدينة تربطها الدراسة بتغذية حمّامَي E3 وC3. تميّز القراءة هذه الأنابيب المكتشفة من مقترح رفع الماء من منسوب الفرات إلى الهضبة.",
+          "grade": "single",
+          "refs": [
+            "baird-dura-water-pipes-and-baths-2014"
+          ]
+        },
+        {
+          "id": "chronology",
+          "title": "فصل تشغيل الحمّام عن وصله بالشبكة",
+          "text": "يفيد ترتيب جيمس طبقات حمّام F3 في قراءة الإمداد بالماء مرحلةً لاحقة للبناء، بينما تبقى طريقة الإمداد في الطور الأول قيد المقابلة بمخطّط القساطل والموادّ المؤرّخة.",
+          "grade": "unresolved",
+          "refs": [
+            "bmcr-baird-dura-baths-james-2020",
+            "baird-dura-water-pipes-and-baths-2014"
+          ]
+        }
+      ],
+      "also": [
+        "heritage"
+      ],
+      "axis": "archaeology",
+      "period": "ancient",
+      "topic": "مراحل شبكات الماء",
+      "focus": "حمّام F3 والقساطل الفخّاريّة",
+      "batch": 13,
+      "edition": 30,
+      "places": [
+        "dura-europos"
+      ],
+      "question": "dura-f3-bath-phases-and-water-main-next"
+    },
+    {
+      "id": "dura-azzanathkona-w13-temple-and-archive",
+      "title": "الحجرة W13 من معبد أزّاناثكونا إلى سجلّ البرديّات",
+      "summary": "يربط تقرير التنقيب الحجرة بمجموعة موادّ مكتوبة ويُقابل بجدول يبيّن أين عُثر عليها وأين يُحفظ جزء منها اليوم.",
+      "scope": "دورا أوروبوس، غرفة W13 الملحقة بمعبد أرتميس أزّاناثكونا واستعمالها في العصر الرومانيّ.",
+      "related": [
+        "dura-excavation-seasons",
+        "deir-dura-linked-open-data-archive",
+        "dura-roman-palace-route-peristyles-and-naming"
+      ],
+      "sections": [
+        {
+          "id": "sector",
+          "title": "موضع الحجرة في المعبد",
+          "text": "يربط تقرير الحفريّات الوثائق المكتشفة بالحجرة W13 قرب السور الشماليّ لدورا. ويصف جدول الأرشيف موقعها ضمن مجمّع معبد أزّاناثكونا ويربطها بالموادّ المجموعة في سجلّات إحدى الوحدات الرومانيّة.",
+          "grade": "corroborated",
+          "refs": [
+            "dura-final-report-w13-papyri-1959",
+            "degruyter-dura-w13-archive-letters-2018"
+          ]
+        },
+        {
+          "id": "archive",
+          "title": "أرقام في فهرس البرديّات",
+          "text": "يُدرج جدول الأرشيف الموادّ P.Dura 55–81 تحت المعرّف الأرشيفيّ ويذكر مكتبة باينيكي بجامعة ييل. يُحفظ رقم الحجرة مع رقم مجموعة الوثائق لردّ موقع اللُّقية إلى موقع الحفظ الحالي.",
+          "grade": "original",
+          "refs": [
+            "degruyter-dura-w13-archive-letters-2018"
+          ]
+        },
+        {
+          "id": "use",
+          "title": "قرينة استعمال الغرفة",
+          "text": "يسند انتشار الموادّ المكتوبة في سياق الحفريّات قراءة الحجرة ضمن منشآت التوثيق. ويظل بدء هذا الاستعمال وكيفيّة دمجه في المعبد محتاجين إلى مقابلة مراحل الحجرة بمواعيد الوثائق.",
+          "grade": "unresolved",
+          "refs": [
+            "dura-final-report-w13-papyri-1959",
+            "degruyter-dura-w13-archive-letters-2018"
+          ]
+        }
+      ],
+      "also": [
+        "heritage"
+      ],
+      "axis": "archaeology",
+      "period": "ancient",
+      "topic": "موضع الكشف والأرشيف",
+      "focus": "حجرة W13 وبرديّات دورا",
+      "batch": 13,
+      "edition": 30,
+      "places": [
+        "dura-europos",
+        "dura-azzanathkona-w13-room-place"
+      ],
+      "question": "dura-azzanathkona-w13-temple-and-archive-next"
+    },
+    {
+      "id": "dura-bel-pronaos-wall-and-terentius-yale",
+      "title": "جدار دهليز معبد بعل ولوحة يوليوس ترنتيوس",
+      "summary": "تحدد بطاقة اللوحة موضعها الأصليّ في الجدار الشماليّ من الدهليز، وتنقل رقم حفظها في ييل وتشرح قرينة تاريخها.",
+      "scope": "دورا أوروبوس، دهليز معبد بعل بين مبنى العبادة وسياق اللوحة في الكتالوغ.",
+      "related": [
+        "dura-iarhibol-altar",
+        "dura-synagogue-paintings",
+        "dura-azzanathkona-w13-temple-and-archive"
+      ],
+      "sections": [
+        {
+          "id": "wall",
+          "title": "تعيين الجهة داخل المبنى",
+          "text": "يضع كتالوغ المعرض لوحة يوليوس ترنتيوس في الجدار الشماليّ لدهليز معبد بعل في دورا. ويبين أنّ اللوحة ظهرت إلى جانب رسوم وكتابات أخرى لم تبقَ بالشكل نفسه، فتُقرأ باعتبارها جزءًا من مجال أوسع في الدهليز.",
+          "grade": "single",
+          "refs": [
+            "met-dura-terentius-wall-1931-386"
+          ]
+        },
+        {
+          "id": "accession",
+          "title": "رقم حفظ اللوحة ومادّتها",
+          "text": "يسجّل كتالوغ المعرض اللوحة لدى معرض جامعة ييل للفنون تحت الرقم 1931.386، ويصفها رسمًا على اللياسة بقياس نحو ١٠٧ في ١٦٥ سنتيمترًا. تُستعاد قطعة الجدار في البحث برقم الجرد وموضع الكشف معًا.",
+          "grade": "original",
+          "refs": [
+            "met-dura-terentius-wall-1931-386"
+          ]
+        },
+        {
+          "id": "dates",
+          "title": "حدّ التأريخ الذي تدلّ عليه الشهادة",
+          "text": "يفسّر الكتالوغ تأريخ اللوحة إلى ما قبل سنة ٢٣٩م اعتمادًا على شاهد جنائزيّ لترنتيوس عُثر عليه في دار. تاريخ الكتابة الشاهدة يقيّد زمن اللوحة، ويظل تأريخ الجدار والدهليز قائمًا على قرائن البناء الخاصّة بالمعبد.",
+          "grade": "single",
+          "refs": [
+            "met-dura-terentius-wall-1931-386"
+          ]
+        }
+      ],
+      "also": [
+        "heritage"
+      ],
+      "axis": "archaeology",
+      "period": "ancient",
+      "topic": "اللوحة والجدار ورقم الحفظ",
+      "focus": "دهليز بعل وحفظ اللوحة في ييل",
+      "batch": 13,
+      "edition": 30,
+      "places": [
+        "dura-europos"
+      ],
+      "question": "dura-bel-pronaos-wall-and-terentius-yale-next"
+    },
+    {
+      "id": "halabiya-praetorium-grid-vaults-and-gypsum",
+      "title": "المسقط السداسيّ الوحدات وأقبية البريتوريوم في الحَلَبيّة",
+      "summary": "يبيّن الرفع المعماريّ كيف تنتظم ستّ وحدات تحت الأقبية، وأين تختلف مادّة الجدار عن مادّة التغطية.",
+      "scope": "المبنى المعروف بالبريتوريوم داخل الحَلَبيّة، كما قاسه فريق الدراسة المنشورة سنة ٢٠٠٨.",
+      "related": [
+        "halabiya-fieldwork"
+      ],
+      "sections": [
+        {
+          "id": "grid",
+          "title": "ستّ وحدات في مسقط البناء",
+          "text": "يضع مسقط الموقع المبنى عند حافة المدينة المسوّرة. ويصف الرفع ثلاثة مستويات وستّ وحدات مربّعة، ويتّصل مستطيل عند سلّم المدخل بهذا الانتظام. يَقرب مستطيل البناء العامّ من ثمانية وعشرين مترًا طولًا وستّة عشر عرضًا.",
+          "grade": "original",
+          "refs": [
+            "upv-halabiya-praetorium-survey-2008"
+          ]
+        },
+        {
+          "id": "materials",
+          "title": "كتل الجصّ وآجرّ الأقبية",
+          "text": "يفرّق فريق الرفع بين كتل الجصّ المنحوتة في الجدران وآجرّ بعض الأقبية. ويصف بقاء المثلّثات الكرويّة الحاملة في مواضع زال منها أعلى القبو. يبيّن الشكل التاسع خطّ الفواصل في نماذج من الآجرّ، وتعرض الصور مواضع من الكسوة نفسها.",
+          "grade": "original",
+          "refs": [
+            "upv-halabiya-praetorium-survey-2008"
+          ]
+        },
+        {
+          "id": "function",
+          "title": "اسم المبنى وحدود دلالة المسقط",
+          "text": "ينشر الفريق الرفع باسم البريتوريوم. وينفع انتظام الحجرات في وصف هيئة المبنى؛ ويبقى تعيين وظيفة كلّ حجرة محتاجًا إلى وثيقة أو لُقى مرتبطة بأرضيّتها. تُستعمل التسمية في الفهرس مع الاحتفاظ باسمها في التقرير.",
+          "grade": "unresolved",
+          "refs": [
+            "upv-halabiya-praetorium-survey-2008"
+          ]
+        }
+      ],
+      "also": [],
+      "axis": "geography",
+      "period": "ancient",
+      "topic": "مسقط البريتوريوم في الحَلَبيّة",
+      "focus": "المسقط، وحدات البناء، مادّة الأقبية",
+      "batch": 13,
+      "edition": 30,
+      "places": [
+        "halabiya-zenobia",
+        "halabiya-praetorium-place"
+      ],
+      "question": "halabiya-praetorium-grid-vaults-and-gypsum-next"
+    },
+    {
+      "id": "halabiya-praetorium-elevation-survey-2008",
+      "title": "الواجهة الشرقيّة وخريطة تلف الجصّ في بريتوريوم الحَلَبيّة",
+      "summary": "يتيح رفع الواجهتين الشرقيّة والجنوبيّة تمييز ما قيس من المبنى عمّا سُجّل من تآكل قبيل نشر الدراسة سنة ٢٠٠٨.",
+      "scope": "وثائق حالة البريتوريوم كما تظهر في الأشكال ٥–٩ من تقرير الفريق المعماريّ.",
+      "related": [
+        "halabiya-praetorium-grid-vaults-and-gypsum",
+        "halabiya-fieldwork"
+      ],
+      "sections": [
+        {
+          "id": "east",
+          "title": "صورة مصحّحة ومقطع طوليّ",
+          "text": "تظهر الواجهة الشرقيّة في الشكل السابع على صورة عولج منظورها لتوافق الرفع، ويظهر امتداد المستويين ذوي العقود في المقطع الطوليّ بالشكل السادس. تفيد الصورة في تعيين المواضع الظاهرة على السطح، ويبيّن المقطع موقعها من عمق البناء.",
+          "grade": "original",
+          "refs": [
+            "upv-halabiya-praetorium-survey-2008"
+          ]
+        },
+        {
+          "id": "south",
+          "title": "سطح الجدار وفواصل الكسوة",
+          "text": "يخصّص الشكل الثامن الواجهة الجنوبيّة لبيان أشكال التلف، ويصف التقرير انحسار مادّة الفواصل في المواضع العلويّة. يحفظ الفهرس هذا الوصف مع اسم الواجهة وتاريخ النشر، كي يُقابل مستقبلًا بصور مأخوذة من موضع معلوم.",
+          "grade": "original",
+          "refs": [
+            "upv-halabiya-praetorium-survey-2008"
+          ]
+        },
+        {
+          "id": "condition",
+          "title": "حدود سجلّ الحالة المنشور",
+          "text": "تقدّم اللوحات وضعًا سابقًا يصلح للمقابلة مع مسح أحدث. ويحتاج أيّ حكم على ما بقي من الكسوة أو حالة الأجزاء العليا اليوم إلى رفع مؤرّخ يبيّن موضع المعاينة.",
+          "grade": "unresolved",
+          "refs": [
+            "upv-halabiya-praetorium-survey-2008"
+          ]
+        }
+      ],
+      "also": [],
+      "axis": "heritage",
+      "period": "modern",
+      "topic": "رفع واجهات البريتوريوم وحال مادّتها",
+      "focus": "التصوير المصحّح، خريطة حالة الموادّ",
+      "batch": 13,
+      "edition": 30,
+      "places": [
+        "halabiya-zenobia",
+        "halabiya-praetorium-place"
+      ],
+      "question": "halabiya-praetorium-elevation-survey-2008-next"
+    },
+    {
+      "id": "zalabiya-two-wall-fabrics-and-occupation",
+      "title": "اختلاف نسيج الجدران وطبقات الاستعمال في الزّلبيّة",
+      "summary": "يسجّل مسح الزّلبيّة نمطين من البناء في جدارها وأبراجها. ويضع الفخّار المكتشف في ٢٠١٠ حدًّا زمنيًّا مختلفًا عن رواية إنشاء السور.",
+      "scope": "الموقع الأثريّ على الضفّة الشرقيّة للفرات ومعاينة موسم ٢٠١٠.",
+      "related": [
+        "deir-halabiya-zalabiya-bell-photo-sequence",
+        "halabiya-fieldwork"
+      ],
+      "sections": [
+        {
+          "id": "fabric",
+          "title": "نمطا بناء في الجدار",
+          "text": "يصف قيد إكستر جدارًا أقدم تكسو وجهه حجارة مشذّبة ويملؤه ركام وملاط. ويصف بناءً لاحقًا تبلغ فيه الحجارة المشذّبة قلب الجدار في بعض أجزاء الأبراج. ويشير القيد إلى نظير لهاتين التقنيّتين في الحَلَبيّة على الضفّة الأخرى.",
+          "grade": "original",
+          "refs": [
+            "exeter-zalabiya-two-masonry-phases-2010"
+          ]
+        },
+        {
+          "id": "dating",
+          "title": "نسبة الأعمال إلى عهد جستنيان",
+          "text": "تنقل صاحبة المسح نسبة أعمال البناء إلى عهد جستنيان في رواية بروكوبيوس وتقرأ اختلاف النسيج على أنّ من تلك الأعمال تجديدًا لبناء قائم. مطابقة اسم حاكم بعينه مع أقدم جدار تبقى فرضيّة، وتحتاج إلى شاهد يؤرّخ طبقة تأسيسه.",
+          "grade": "conflicting",
+          "refs": [
+            "exeter-zalabiya-two-masonry-phases-2010",
+            "loosley-zalabiya-first-season-2010"
+          ]
+        },
+        {
+          "id": "occupation",
+          "title": "الفخّار واستمرار الاستعمال",
+          "text": "يضع تقرير الموسم الأول الخزف والزجاج والمعدن المكتشفين في نطاق بيزنطيّ وأمويّ. ويظلّ هذا تأريخًا للموادّ المستخرجة من المساحات التي فُتحت في ذلك الموسم؛ ويمثّل نطاق الاستعمال فيها حدًّا لما يمكن تقصّيه من فترات السكن.",
+          "grade": "original",
+          "refs": [
+            "loosley-zalabiya-first-season-2010"
+          ]
+        }
+      ],
+      "also": [],
+      "axis": "islamic",
+      "period": "medieval",
+      "topic": "أطوار البناء والاستعمال في الزّلبيّة",
+      "focus": "تقنيّتا بناء، أفق بيزنطيّ وأمويّ",
+      "batch": 13,
+      "edition": 30,
+      "places": [
+        "zalabiya",
+        "halabiya-zenobia"
+      ],
+      "question": "zalabiya-two-wall-fabrics-and-occupation-next"
+    },
+    {
+      "id": "terqa-ninkarrak-sanctuary-superimposed-floors",
+      "title": "أساسات معبد نِنكرّاك وألواح أرضيّاته في ترقا",
+      "summary": "تكشف أرضيّات معبد نِنكرّاك في العشارة تعاقبًا معماريًّا، وتسند ألواحُ بعض الأطوار زمنَ استعمالها.",
+      "scope": "معبد نِنكرّاك في القطاع C من حفريّات ترقا، العشارة اليوم.",
+      "related": [
+        "terqa-tablets-and-layers"
+      ],
+      "sections": [
+        {
+          "id": "foundations",
+          "title": "أساسات إلى جانب الجدران الأقدم",
+          "text": "يصف التقرير ثلاثة أطوار متعاقبة مدروسة، ومعها طور رابع لم يُكشف بالاتّساع نفسه. ففي الطورين الثاني والثالث جاورت الأساسات الجديدة خطوط بعض الجدران الأقدم، ويُرى في هذا التجاور ما بقي من مسقط المبنى حين جُدّد.",
+          "grade": "original",
+          "refs": [
+            "buccellati-terqa-ninkarrak-temple-phases-1983",
+            "terqa-project-narrative"
+          ]
+        },
+        {
+          "id": "tablets",
+          "title": "ألواح من أرضيّات متعاقبة",
+          "text": "يذكر التقرير لوحًا يحمل اسم شونوحرو-أمّو في سياق المرحلة الثانية، وترد أسماء سنوات لكاشتيلياشو على ألواح يربطها بالمرحلة الثالثة. يصلح هذا الإسناد لربط النصّ بمرحلة استعمال أرضيّته كما عُيِّنت في الحفر.",
+          "grade": "original",
+          "refs": [
+            "buccellati-terqa-ninkarrak-temple-phases-1983"
+          ]
+        },
+        {
+          "id": "fourth",
+          "title": "امتداد المعبد في الطور الرابع",
+          "text": "تبيّن المقاطع أثر طور رابع، وتبقى تفاصيل مسقطه أضيق توثيقًا من المراحل الثلاث. ينفع الرجوع إلى حدود الجسّ الأصلي ودليل القطاعات عند مقابلة هذا الطور بمسقط بيت بوزوروم المجاور.",
+          "grade": "unresolved",
+          "refs": [
+            "buccellati-terqa-ninkarrak-temple-phases-1983",
+            "terqa-project-narrative"
+          ]
+        }
+      ],
+      "also": [],
+      "axis": "archaeology",
+      "period": "ancient",
+      "topic": "أطوار معبد نِنكرّاك في ترقا",
+      "focus": "أساسات المعبد، ألواح الأرضيّات",
+      "batch": 13,
+      "edition": 30,
+      "places": [
+        "ashara-terqa",
+        "terqa-ninkarrak-area-c-place"
+      ],
+      "question": "terqa-ninkarrak-sanctuary-superimposed-floors-next"
+    },
+    {
+      "id": "terqa-puzurum-house-burnt-archive-room",
+      "title": "غرفة الحفظ المحترقة في بيت بوزوروم",
+      "summary": "يبين موضع الألواح على أرضيّة غرفة في ترقا ما حُفظ في البيت، ويفصل ناشرها النصوص التي أُلحقت بالمجلّد عن أصل الأرشيف.",
+      "scope": "بيت بوزوروم في العشارة، موضع ترقا، ومجلّد نصوصه المنشور سنة ١٩٨٤.",
+      "related": [
+        "terqa-tablets-and-layers",
+        "terqa-ninkarrak-sanctuary-superimposed-floors"
+      ],
+      "sections": [
+        {
+          "id": "room",
+          "title": "ألواح وأوانٍ على أرضيّة واحدة",
+          "text": "يصف سرد البعثة ألواحًا عُثر عليها على أرضيّة غرفة مع أوانٍ مكسورة وبقايا موادّ أخرى. وغمر الغرفة ردم انهيار ارتبط بحريق. يفسّر المنقّبون اجتماع هذه الموجودات بوظيفة التخزين في بيت بوزوروم.",
+          "grade": "single",
+          "refs": [
+            "terqa-project-narrative"
+          ]
+        },
+        {
+          "id": "archive",
+          "title": "محتويات الأرشيف المنشور",
+          "text": "يعرض المجلّد اثني عشر لوحًا، منها عشرة عقود. ويرد بوزوروم مشتريًا في سبعة منها، وهو أساس نسبة المجموعة إليه. ويفصل الوصف أيضًا نصًّا رياضيًّا وقطعةً حجريّة بإهداء، أُدرجا في المجلّد مع أنّ مصدرهما خارج الغرفة.",
+          "grade": "original",
+          "refs": [
+            "rouault-terqa-puzurum-final-report-1984"
+          ]
+        },
+        {
+          "id": "records",
+          "title": "من أرضيّة البيت إلى بطاقة الحفظ",
+          "text": "تثبت طبعة الأرشيف موضع العثور في ترقا، وتتيح القراءة من فهرس البعثة. ولتعيين مكان حفظ لوح بعينه يلزم وصل رقم الحفر الوارد في الطبعة برقم جرده لدى الجهة الحافظة.",
+          "grade": "unresolved",
+          "refs": [
+            "rouault-terqa-puzurum-final-report-1984",
+            "terqa-project-narrative"
+          ]
+        }
+      ],
+      "also": [],
+      "axis": "archaeology",
+      "period": "ancient",
+      "topic": "غرفة أرشيف بوزوروم",
+      "focus": "موضع العثور، غلاف الطين، الوظيفة المنزليّة للغرفة",
+      "batch": 13,
+      "edition": 30,
+      "places": [
+        "ashara-terqa",
+        "terqa-puzurum-house-place"
+      ],
+      "question": "terqa-puzurum-house-burnt-archive-room-next"
+    },
+    {
+      "id": "terqa-mudbrick-rings-area-b-dates",
+      "title": "الحلقات اللَّبِنيّة في ترقا بين الكشف والتأريخ",
+      "summary": "تسمّي تقارير ترقا ثلاث حلقات متراكبة في بعض القطاعات. وتختلف العبارة المنشورة عن التاريخ التقريبيّ لأقدمها.",
+      "scope": "أجزاء سور ترقا في العشارة، مع التمييز بين ما ظهر في القطاع B وما استُنتج من المقاطع.",
+      "related": [
+        "terqa-tablets-and-layers",
+        "terqa-ninkarrak-sanctuary-superimposed-floors"
+      ],
+      "sections": [
+        {
+          "id": "section",
+          "title": "ثلاث حلقات عند موضع الكشف",
+          "text": "يضع العرض الأثريّ الكشف الأفقيّ في القطاع B، ويذكر مقاطع أخرى من نطاق MP. ويقيس عرض الحلقة الداخليّة بنحو خمسة إلى ستّة أمتار، والثانية بتسعة إلى عشرة، والثالثة بأربعة إلى ستّة أمتار ونصف تقريبًا.",
+          "grade": "original",
+          "refs": [
+            "buccellati-terqa-wall-three-rings-1997"
+          ]
+        },
+        {
+          "id": "sequence",
+          "title": "تجاور في البناء وتعاقب في الزمن",
+          "text": "بُنيت الحلقة الثانية بمحاذاة الأولى، وتظهر كتل الحجر الكلسيّ عند القواعد. ويبيّن التقارب بين المقاطع لماذا تُقرأ الآثار في الجدار ثلاثة أعمال بناء متعاقبة. ويبقى طول المحيط الكامل تقديرًا مبنيًّا على المقاطع والمسقط المفترض.",
+          "grade": "single",
+          "refs": [
+            "buccellati-terqa-wall-three-rings-1997"
+          ]
+        },
+        {
+          "id": "dates",
+          "title": "تقريب الألف الثالث",
+          "text": "يقرّب سرد المشروع تاريخ الحلقة الداخليّة من سنة ٣٠٠٠ ق.م.، ويقترح عرض أعضاء البعثة في الموسوعة نحو ٢٩٠٠ ق.م. يبيّن ذكر الكربون المشع والفخّار نوع المؤشّرات. وتُحفظ العبارتان للتدقيق في العينات وتأريخ كلّ حلقة بحدود أدقّ.",
+          "grade": "conflicting",
+          "refs": [
+            "terqa-project-narrative",
+            "buccellati-terqa-wall-three-rings-1997"
+          ]
+        }
+      ],
+      "also": [],
+      "axis": "archaeology",
+      "period": "ancient",
+      "topic": "مراحل الحلقات اللَّبِنيّة في ترقا",
+      "focus": "قطاع B، عرض كلّ حلقة، تأريخ تقريبيّ",
+      "batch": 13,
+      "edition": 30,
+      "places": [
+        "ashara-terqa"
+      ],
+      "question": "terqa-mudbrick-rings-area-b-dates-next"
     }
   ],
   "releases": [
@@ -46349,6 +48538,11 @@
       "edition": 29,
       "count": 25,
       "notes": "خمس وعشرون دراسة تُتمّ دفعة «الكنى والمصاهرات». يوثّق الإصدار انتقال الأسماء بين أجيال الأسرة، ويقابل سند دار وصورًا ورخصة زواج، ويقرأ رواية وضحى الحجيلان عن إسطبل دير الزور وشواهد تعلّم الأبناء من آبائهم. ويضبط دلالة تاريخَي الرعاية في قيدَي منصورة ولوسيا."
+    },
+    {
+      "edition": 30,
+      "count": 25,
+      "notes": "خمس وعشرون دراسة تفتتح دفعة «مراحل البناء والاستعمال». تفصل بين طبقات العمارة ومواضع العثور والحفظ في ماري ودورا وترقا وتلّ الشيخ حمد، وتقرأ خرائط الحَلَبيّة والزّلبيّة، وتضبط مراحل مبنى متحف دير الزور ومقام شهداء الأرمن وتوثيق كنيسة الكبّوشيّين وتكيّة النقشبنديّ الكبير."
     }
   ]
 }

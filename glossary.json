@@ -1189,5 +1189,103 @@
       "اسم العمّ"
     ],
     "category": "الأسماء والقرابة"
+  },
+  {
+    "id": "survey-section-level",
+    "term": "منسوب القطع المعماريّ",
+    "display": "منسوب القطع المعماريّ",
+    "definition": "ارتفاعٌ مرجعيّ يبيّن أين يمرّ القطع المرسوم في الجدران، وتُقرأ معه أرضيّات المبنى والدرج.",
+    "example": "مقاطع قصر ماري التي تُمثّل القطع عند ارتفاع يقارب المتر في مقدّمة الرسم.",
+    "path": "article-mari-royal-palace-sections-throne-hall-levels.html",
+    "keywords": [
+      "مقطع أفقيّ",
+      "ارتفاع",
+      "قاعة العرش"
+    ],
+    "category": "العمارة والسجلّ الأثريّ"
+  },
+  {
+    "id": "excavation-level",
+    "term": "مستوى الحفر",
+    "display": "مستوى الحفر",
+    "definition": "طبقة أو مجموعة بقايا يعيّن الحفّار موضعها نسبيًّا من أرضيّات متعاقبة ويمنحها رمزًا في سجلّه.",
+    "example": "المستويان c وd في معبد عشتار.",
+    "path": "article-mari-ishtar-temple-levels-and-stone-tombs.html",
+    "keywords": [
+      "طبقة",
+      "أرضيّة",
+      "تنقيب"
+    ],
+    "category": "العمارة والسجلّ الأثريّ"
+  },
+  {
+    "id": "building-foundation-deposit",
+    "term": "وديعة التأسيس",
+    "display": "وديعة التأسيس",
+    "definition": "موادّ وضعها البناة في موضع متّصل بتأسيس مبنى أو تجديده، وتُقرأ مع رقم الحفرة وطورها.",
+    "example": "ودائع الكتلة الحمراء التي يميّز التقرير مواضعها وأطوارها.",
+    "path": "article-mari-red-massif-terraces-and-foundation-deposits.html",
+    "keywords": [
+      "وديعة",
+      "حفرة",
+      "ماري"
+    ],
+    "category": "العمارة والسجلّ الأثريّ"
+  },
+  {
+    "id": "courtyard-cistern",
+    "term": "صهريج الفناء",
+    "display": "صهريج الفناء",
+    "definition": "حوض مُنشأ لحفظ الماء، يُدرس منسوبه وكسوته واتّصاله بأرضيّة الفناء عند تعاقب مراحل البناء.",
+    "example": "موضع الصهريج في قراءة فناء المبنى المسيحيّ بدورا.",
+    "path": "article-dura-christian-courtyard-cistern-and-plaster-phases.html",
+    "keywords": [
+      "صهريج",
+      "فناء",
+      "ماء"
+    ],
+    "category": "العمارة والسجلّ الأثريّ"
+  },
+  {
+    "id": "rectified-facade-photograph",
+    "term": "صورة واجهة مصحّحة",
+    "display": "صورة واجهة مصحّحة",
+    "definition": "صورة تُضبط هندستها كي يمكن مقابلة ما يظهر على سطح الواجهة بخطوط الرفع المعماريّ.",
+    "example": "صورة الجهة الشرقيّة من البريتوريوم في الشكل السابع.",
+    "path": "article-halabiya-praetorium-elevation-survey-2008.html",
+    "keywords": [
+      "تصحيح المنظور",
+      "واجهة",
+      "رفع معماريّ"
+    ],
+    "category": "العمارة والسجلّ الأثريّ"
+  },
+  {
+    "id": "floor-text-findspot",
+    "term": "نصّ من أرضيّة",
+    "display": "نصّ من أرضيّة",
+    "definition": "قيد العثور على نصّ في سياق أرضيّة معيّنة من الحفر، يُقرأ مع ما عُرف من استعمال تلك الأرضيّة.",
+    "example": "الألواح المرتبطة بأطوار معبد نِنكرّاك في ترقا.",
+    "path": "article-terqa-ninkarrak-sanctuary-superimposed-floors.html",
+    "keywords": [
+      "رقم لوح",
+      "أرضيّة",
+      "طبقة استعمال"
+    ],
+    "category": "العمارة والسجلّ الأثريّ"
+  },
+  {
+    "id": "secondary-occupation-floor",
+    "term": "أرضيّة إعادة الاستعمال",
+    "display": "أرضيّة إعادة الاستعمال",
+    "definition": "سطح هُيّئ بعد انتهاء استعمال سابق، ويمكن أن يعلو طبقة حريق أو ردم بحسب قراءة المقطع.",
+    "example": "أرضيّات QX الثلاث بعد نهاية الاستعمال الرئيس للبيت الأحمر.",
+    "path": "article-hamad-red-house-cw-qx-post-destruction-floors.html",
+    "keywords": [
+      "إعادة الاستعمال",
+      "ردم",
+      "مقطع"
+    ],
+    "category": "العمارة والسجلّ الأثريّ"
   }
 ]

@@ -3387,5 +3387,107 @@
     "links": [],
     "period": "ottoman",
     "type": "شخص"
+  },
+  {
+    "id": "sarkis-balmanoogian",
+    "name": "سركيس بالمانوكيان",
+    "aliases": [
+      "Sarkis Balmanoogian"
+    ],
+    "summary": "معماريّ تُنسب إليه الرسوم الفائزة لمقام شهداء الأرمن في دير الزور.",
+    "relation": "يذكر التقرير المعاصر فوزه بمسابقة التصميم في ١٩٨٤.",
+    "refs": [
+      "aim-jinbashian-der-zor-memorial-may1991",
+      "houshamadyan-kunz-hatla-portraits-and-families-1985"
+    ],
+    "places": [
+      "deir",
+      "armenian-holy-martyrs-place"
+    ],
+    "articles": [
+      "deir-armenian-memorial-design-competition-subterranean-hall"
+    ],
+    "events": [
+      "armenian-memorial-design-competition-1984"
+    ],
+    "roles": [],
+    "links": [],
+    "period": "modern",
+    "type": "شخص"
+  },
+  {
+    "id": "florian-janoscha-kreppner",
+    "name": "فلوريان يانوشا كريبنر",
+    "aliases": [
+      "Florian Janoscha Kreppner"
+    ],
+    "summary": "باحث في طبقات عمارة البيت الأحمر في تلّ الشيخ حمد.",
+    "relation": "يصف تعاقب الأرضيّات في الحجرتين CW وQX مع مواضع الكسر الآراميّة.",
+    "refs": [
+      "kreppner-dur-katlimmu-cw-qx-reuse-2012"
+    ],
+    "places": [
+      "tell-sheikh-hamad",
+      "hamad-red-house-lower-town-place"
+    ],
+    "articles": [
+      "hamad-red-house-cw-qx-post-destruction-floors"
+    ],
+    "events": [],
+    "roles": [],
+    "links": [],
+    "period": "modern",
+    "type": "شخص"
+  },
+  {
+    "id": "emma-loosley-leeming",
+    "name": "إمّا لوزلي ليمينغ",
+    "aliases": [
+      "Emma Loosley Leeming",
+      "Emma Loosley"
+    ],
+    "summary": "باحثة في عمارة سورية المتأخّرة، نشرت وصف أعمال الموسم الأوّل في الزّلبيّة.",
+    "relation": "تُسند لها معاينة تقنيتَي البناء والفصل بين توثيق الجدار وقراءة اللقى.",
+    "refs": [
+      "exeter-zalabiya-two-masonry-phases-2010",
+      "loosley-zalabiya-first-season-2010"
+    ],
+    "places": [
+      "zalabiya"
+    ],
+    "articles": [
+      "zalabiya-two-wall-fabrics-and-occupation"
+    ],
+    "events": [
+      "zalabiya-first-excavation-season-2010"
+    ],
+    "roles": [],
+    "links": [],
+    "period": "modern",
+    "type": "شخص"
+  },
+  {
+    "id": "adelheid-otto",
+    "name": "أدلهايد أوتّو",
+    "aliases": [
+      "Adelheid Otto"
+    ],
+    "summary": "باحثة أعادت دراسة ترتيب طبقات معبد عشتار في ماري.",
+    "relation": "تقابل رسوم الحفريّات بمواضع القبور الحجريّة شرق المعبد.",
+    "refs": [
+      "otto-mari-ishtar-stone-tombs-2014"
+    ],
+    "places": [
+      "mari-tell-hariri",
+      "mari-ishtar-east-temple-sector"
+    ],
+    "articles": [
+      "mari-ishtar-temple-levels-and-stone-tombs"
+    ],
+    "events": [],
+    "roles": [],
+    "links": [],
+    "period": "modern",
+    "type": "شخص"
   }
 ]

@@ -57,20 +57,26 @@
       "hamad-museum-partnership",
       "deir-national-museum-heritage-exhibition-august-2026",
       "deir-euphrates-calligraphy-forum-august-2026",
-      "deir-national-museum-detainees-exhibition-2026"
+      "deir-national-museum-detainees-exhibition-2026",
+      "deir-museum-building-exhibit-storage-and-inventory"
     ],
     "people": [],
     "events": [
       "deir-exhibition-report",
       "deir-heritage-exhibition-museum-2026-event",
-      "deir-calligraphy-forum-2026-event"
+      "deir-calligraphy-forum-2026-event",
+      "deir-national-museum-established-1974",
+      "deir-national-museum-building-completed-1992",
+      "deir-national-museum-permanent-gallery-open-may-1996"
     ],
     "docs": [
       "sana-heritage-exhibit",
       "kuhne-hamad-project",
       "sana-culture-calendar-august-24-2026",
       "sana-euphrates-calligraphy-forum-august-2026",
-      "sana-deir-museum-detainees-exhibition-september-2026"
+      "sana-deir-museum-detainees-exhibition-september-2026",
+      "fu-berlin-deir-museum-building-and-inventory-2015",
+      "fu-berlin-deir-inventory-arabic"
     ]
   },
   {
@@ -842,17 +848,22 @@
     "type": "محطّة رعويّة",
     "summary": "يذكرها كتاب الأب كونستان في قوائم المحطّات ويضع صورة للمدينة إلى جوار إحصاء أعمال البعثة.",
     "places": [
-      "deir"
+      "deir",
+      "deir-capuchin-jesus-king-building"
     ],
     "articles": [
       "deir-capuchin-station-and-school-network-1931",
-      "deir-capuchin-jesus-king-chronology"
+      "deir-capuchin-jesus-king-chronology",
+      "deir-capuchin-facade-and-ornament-january-2025"
     ],
     "people": [],
-    "events": [],
+    "events": [
+      "deir-capuchin-facade-january-2025-images"
+    ],
     "docs": [
       "webaram-capuchins-deir-station-city-view-1931",
-      "khafaji-capuchin-church-deir"
+      "khafaji-capuchin-church-deir",
+      "enab-capuchin-deir-facade-january-2025"
     ]
   },
   {
@@ -1753,6 +1764,71 @@
     "docs": [
       "agmc-mansoura-madigian-aleppo-as08",
       "agmc-loucia-intake-research-2026"
+    ]
+  },
+  {
+    "id": "terqa-iimas-excavation-and-reports",
+    "title": "بعثة ترقا ومكتبتها الإلكترونيّة",
+    "type": "بعثة تنقيب ونشر",
+    "summary": "تُتيح بوّابة البعثة تقارير القطاعات والمجلّدات النهائيّة في نصوص ترقا وعمارتها.",
+    "places": [
+      "ashara-terqa",
+      "terqa-ninkarrak-area-c-place",
+      "terqa-puzurum-house-place"
+    ],
+    "articles": [
+      "terqa-ninkarrak-sanctuary-superimposed-floors",
+      "terqa-puzurum-house-burnt-archive-room",
+      "terqa-mudbrick-rings-area-b-dates"
+    ],
+    "people": [],
+    "events": [],
+    "docs": [
+      "buccellati-terqa-ninkarrak-temple-phases-1983",
+      "rouault-terqa-puzurum-final-report-1984",
+      "buccellati-terqa-wall-three-rings-1997"
+    ]
+  },
+  {
+    "id": "fu-berlin-deir-museum-inventory-project",
+    "title": "مشروع رقمنة جرد متحف دير الزور",
+    "type": "شراكة فهرسة متحفيّة",
+    "summary": "يُعرّف الموقع الجامعيّ مادة الجرد والبطاقات والصور المشتركة، وتقدّم واجهة المشروع تعريفه بالعربيّة.",
+    "places": [
+      "deir",
+      "deir-national-museum-place"
+    ],
+    "articles": [
+      "deir-museum-building-exhibit-storage-and-inventory"
+    ],
+    "people": [],
+    "events": [
+      "deir-national-museum-permanent-gallery-open-may-1996"
+    ],
+    "docs": [
+      "fu-berlin-deir-museum-building-and-inventory-2015",
+      "fu-berlin-deir-inventory-arabic"
+    ]
+  },
+  {
+    "id": "upv-halabiya-praetorium-survey",
+    "title": "فريق رفع البريتوريوم في الحَلَبيّة",
+    "type": "فريق توثيق معماريّ",
+    "summary": "يقيس الفريق المسقط والارتفاعات وينشر خريطة حالة موادّ المبنى.",
+    "places": [
+      "halabiya-zenobia",
+      "halabiya-praetorium-place"
+    ],
+    "articles": [
+      "halabiya-praetorium-grid-vaults-and-gypsum",
+      "halabiya-praetorium-elevation-survey-2008"
+    ],
+    "people": [],
+    "events": [
+      "halabiya-praetorium-publication-2008"
+    ],
+    "docs": [
+      "upv-halabiya-praetorium-survey-2008"
     ]
   }
 ]

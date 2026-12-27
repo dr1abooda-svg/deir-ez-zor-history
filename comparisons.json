@@ -1889,5 +1889,215 @@
     },
     "synthesis": "تُقرأ المهنة من خبر النقل وتُقرأ مادّة التعلّم في الترجمة العلميّة.",
     "followup": "deir-shami-deir-work-posting-and-lessons"
+  },
+  {
+    "id": "mari-palace-section-and-room-detail",
+    "title": "مقاطع قصر ماري وصور الحجرات",
+    "question": "أين يُرى فرق المنسوب بين الحجرات في المسقط الأصليّ؟",
+    "left": {
+      "source": "culture-fr-mari-palace-sections",
+      "finding": "يعرّف المقطع مناسيب متعدّدة ويكشف موضعها من أرض القصر."
+    },
+    "right": {
+      "source": "culture-fr-mari-palace-room-closeups",
+      "finding": "تُعيّن لوحات التفاصيل القاعة رقم ٦٥ والغرفة رقم ١."
+    },
+    "synthesis": "قراءة الارتفاع النسبيّ تستند إلى المفتاح والمقطع، وربط الرقم بصور الحجرات يتمّ على مسقط المنشور.",
+    "followup": "mari-royal-palace-sections-throne-hall-levels-next"
+  },
+  {
+    "id": "mari-lion-find-site-and-louvre-registration",
+    "title": "معبد داغان ورقم الأسد في اللوفر",
+    "question": "ما رقم القطعة في دفتر تنقيب المعبد وكيف يقابل قيد اللوفر؟",
+    "left": {
+      "source": "culture-fr-mari-dagan-lion-temple-phases",
+      "finding": "يضع وصف المعمار معبد ربّ البلاد عند المصطبة العالية."
+    },
+    "right": {
+      "source": "louvre-mari-lion-ao19520-m1500",
+      "finding": "يعرّف القيد الأسد AO 19520 ويربطه باسم معبد داغان."
+    },
+    "synthesis": "تعيّن الوثيقتان موضع العثور في ماري وجهة الحفظ والعرض في باريس، ويبقى موضع الجزء في تنظيم المعبد محتاجًا إلى صورة الحفر.",
+    "followup": "mari-dagan-lion-temple-wall-and-louvre-fragment-next"
+  },
+  {
+    "id": "mari-red-massif-excavation-and-high-terrace",
+    "title": "ودائع الكتلة الحمراء وتسلسل المصاطب",
+    "question": "كمّ وديعة ترتبط بكلّ تجديد من تجديدات البناء؟",
+    "left": {
+      "source": "butterlin-mari-red-massif-phases-2015",
+      "finding": "يُفصّل تقرير الحفر مجموعات من ودائع التأسيس."
+    },
+    "right": {
+      "source": "culture-fr-mari-religious-high-terraces",
+      "finding": "تبيّن بوّابة الموقع أزمنة الكتلة الحمراء والمصطبة العالية."
+    },
+    "synthesis": "يُقرأ اسم كلّ كتلة مع مخطّطها ورقم طورها؛ وتفيد الودائع في تأريخ تجديدات موضع العثور.",
+    "followup": "mari-red-massif-terraces-and-foundation-deposits-next"
+  },
+  {
+    "id": "dura-courtyard-record-and-yale-building-notice",
+    "title": "فناء المبنى المسيحيّ في تحليل الطبقات وفي بطاقة ييل",
+    "question": "أيّ طبقة كسوة تسبق تجهيز الفناء في طور الاجتماع؟",
+    "left": {
+      "source": "jra-angelo-silver-dura-christian-phases-2024",
+      "finding": "يعيد البحث قراءة الفناء والصهريج وطبقات الكسوة."
+    },
+    "right": {
+      "source": "yale-dura-christian",
+      "finding": "تجمع بطاقة ييل معلومات المبنى واللُّقى المحفوظة والصور."
+    },
+    "synthesis": "ترد تفاصيل الأطوار في دراسة معمار المبنى، وتُتَتبّع اللقية المنقولة أو الصورة برقم بطاقة الحفظ.",
+    "followup": "dura-christian-courtyard-cistern-and-plaster-phases-next"
+  },
+  {
+    "id": "deir-hripsime-foundation-may-dates",
+    "title": "تاريخا أيّار ١٩٨٥ في روايتي حجر الأساس",
+    "question": "هل يشير التاسع والثاني عشر إلى مناسبة واحدة أو مناسبتين؟",
+    "left": {
+      "source": "houshamadyan-kunz-hatla-portraits-and-families-1985",
+      "finding": "يذكر شرح مجموعة كونتس ١٢ أيّار."
+    },
+    "right": {
+      "source": "aim-jinbashian-der-zor-memorial-may1991",
+      "finding": "ينسب تقرير جنباشيان وضع الحجر إلى ٩ أيّار."
+    },
+    "synthesis": "يحفظ تاريخ الفقرة اسم الشاهد، ويبقى ضبط يوم الحفل معلقًا على البرنامج أو محضر التأسيس.",
+    "followup": "deir-hripsime-foundation-two-may-dates-1985-next"
+  },
+  {
+    "id": "deir-memorial-1991-design-2014-facilities",
+    "title": "رسم مقام شهداء الأرمن ووصف مرافقه بعد التكريس",
+    "question": "كيف تحوّل رسم المسابقة إلى الأعمال المنجزة عند افتتاح المقام؟",
+    "left": {
+      "source": "aim-jinbashian-der-zor-memorial-may1991",
+      "finding": "يصف تقرير المجلة المسابقة والصالة السفليّة ضمن تصوّر المعمار."
+    },
+    "right": {
+      "source": "wcc-deir-holy-martyrs-2014",
+      "finding": "تصف مراسلة مجلس الكنائس مرافق المجمّع سنة ٢٠١٤."
+    },
+    "synthesis": "تتعلّق الأبعاد والتقسيمات بالوصف الذي حملها. تُطلب مخطّطات التنفيذ للتوفيق بين تسميات المرافق.",
+    "followup": "deir-armenian-memorial-design-competition-subterranean-hall-next"
+  },
+  {
+    "id": "dura-roman-palace-map-and-field-report",
+    "title": "ممرّات المبنى الرومانيّ وتسميته عند الحفّارين",
+    "question": "ما الذي تجمعه غرفةٌ مرسومة وقرينةُ استعمال ثابتة في الموضع نفسه؟",
+    "left": {
+      "source": "detweiler-dura-roman-palace-preliminary-9-3",
+      "finding": "يعرض التقرير الأوّلي المبنى باسم القصر الرومانيّ."
+    },
+    "right": {
+      "source": "baird-dura-roman-palace-plan-2014",
+      "finding": "يوجز مسقط بيرد مواضع الأفنية والرواق ومسار الدخول."
+    },
+    "synthesis": "تجتمع القراءة المكانيّة مع اسم المبنى الاصطلاحيّ. ويُربط استعمال الغرف باللقى والفيش الميدانيّة حيث توجد.",
+    "followup": "dura-roman-palace-route-peristyles-and-naming-next"
+  },
+  {
+    "id": "dura-f3-baths-construction-and-water-supply",
+    "title": "مرحلة بناء حمّام F3 ومرحلة وصول الماء",
+    "question": "ما موضع الاتصال الذي يربط طور الحمّام بالشبكة المشتركة؟",
+    "left": {
+      "source": "bmcr-baird-dura-baths-james-2020",
+      "finding": "يلخّص البحث المنشور أطوار بناء حمّام F3 ومتى خرج من الاستعمال."
+    },
+    "right": {
+      "source": "baird-dura-water-pipes-and-baths-2014",
+      "finding": "يبيّن فصل بيرد مواقع الأحواض والمواسير في المدينة."
+    },
+    "synthesis": "يمثّل تاريخ وصل الأنبوب قرينة مستقلّة عن تاريخ جدار الحمّام.",
+    "followup": "dura-f3-bath-phases-and-water-main-next"
+  },
+  {
+    "id": "dura-w13-papyri-final-report-and-catalog",
+    "title": "الحجرة W13 وسلسلة أرقام البرديّات",
+    "question": "ما الرمز المعاصر لكلّ وثيقة من منشورات P.Dura؟",
+    "left": {
+      "source": "dura-final-report-w13-papyri-1959",
+      "finding": "توثّق طبعة بعثة الحفر سياق برديّات الحجرة."
+    },
+    "right": {
+      "source": "degruyter-dura-w13-archive-letters-2018",
+      "finding": "ترتّب الدراسة البرديّات ضمن أرشيف ذي مدى معلوم من سلسلة P.Dura."
+    },
+    "synthesis": "لإثبات موضع حفظ النصّ يُراجع رقم جرد ييل بعد تعيينه في الطبعة.",
+    "followup": "dura-azzanathkona-w13-temple-and-archive-next"
+  },
+  {
+    "id": "zalabiya-wall-fabric-and-excavated-ceramics",
+    "title": "تقنيّتا البناء ولقى الزّلبيّة",
+    "question": "ما الشاهد المؤرّخ المتّصل بأساس كلّ بناء؟",
+    "left": {
+      "source": "exeter-zalabiya-two-masonry-phases-2010",
+      "finding": "يصف قيد إكستر الاختلاف الماديّ بين نسيجَي الجدار."
+    },
+    "right": {
+      "source": "loosley-zalabiya-first-season-2010",
+      "finding": "يضع تقرير موسم ٢٠١٠ موادّ الجسّات في إطار بيزنطيّ وأمويّ."
+    },
+    "synthesis": "يفرّق السجلّ بين نطاق استعمال الموضع الذي دلّت عليه اللقى ورأي المؤلّفة في تاريخ أعمال الجدار.",
+    "followup": "zalabiya-two-wall-fabrics-and-occupation-next"
+  },
+  {
+    "id": "terqa-inner-wall-estimates-3000-2900",
+    "title": "تقديران لعمر الحلقة الداخليّة في ترقا",
+    "question": "هل يرجع الفرق بين ٣٠٠٠ و٢٩٠٠ ق.م. إلى العيّنة أم إلى تقريب النتيجة؟",
+    "left": {
+      "source": "terqa-project-narrative",
+      "finding": "يقرّب سرد المشروع الحلقة الأولى من ٣٠٠٠ ق.م."
+    },
+    "right": {
+      "source": "buccellati-terqa-wall-three-rings-1997",
+      "finding": "يقدّر عرض الموسوعة تاريخها بنحو ٢٩٠٠ ق.م."
+    },
+    "synthesis": "إسناد الفرق إلى إعادة المعايرة يتطلّب نتائج العينات التي استند إليها العرضان.",
+    "followup": "terqa-mudbrick-rings-area-b-dates-next"
+  },
+  {
+    "id": "hamad-room-xx-tablets-and-qx-ostraca",
+    "title": "ألواح XX وكِسَر QX في البيت الأحمر",
+    "question": "هل تُقابل إحدى أرضيّات QX أرضيّة الاستعمال اللاحق في CW؟",
+    "left": {
+      "source": "kuhne-dur-katlimmu-room-xx-four-tablets-2013",
+      "finding": "يشير وصف كونه إلى نصوص الحجرة XX من زمن نبوخذ نصّر الثاني."
+    },
+    "right": {
+      "source": "kreppner-dur-katlimmu-cw-qx-reuse-2012",
+      "finding": "الكتابة الآراميّة في أعلى أرضيّة QX شاهد على استعمال لاحق."
+    },
+    "synthesis": "يُسجّل زمن النصّ وموقع العثور عليه جنبًا إلى جنب لتعيين موضع المرحلة في البيت.",
+    "followup": "hamad-red-house-cw-qx-post-destruction-floors-next"
+  },
+  {
+    "id": "deir-museum-inauguration-year-month",
+    "title": "افتتاح متحف دير الزور في القيدين المؤسّسيّين",
+    "question": "ما التسلسل بين تسلّم المبنى وتجهيز العرض وافتتاحه؟",
+    "left": {
+      "source": "fu-berlin-deir-museum-building-and-inventory-2015",
+      "finding": "يحدّد المشروع الجامعيّ شهر الافتتاح ويذكر تاريخ فراغ الأعمال."
+    },
+    "right": {
+      "source": "virtual-deir-museum-history",
+      "finding": "تُثبت البوّابة الافتراضيّة سنة افتتاح المتحف في مقره الحاليّ."
+    },
+    "synthesis": "يتوافق القيدان على سنة ١٩٩٦، ويضيف سجلّ المشروع تمييز شهر الافتتاح من سنة إكمال المبنى.",
+    "followup": "deir-museum-building-exhibit-storage-and-inventory-next"
+  },
+  {
+    "id": "deir-armenian-consecration-may4-may5-1991",
+    "title": "تكريس مقام الشهداء بين ٤ و٥ أيّار ١٩٩١",
+    "question": "على أيّ شاهد يُبنى اختيار تاريخ تكريس المقام؟",
+    "left": {
+      "source": "armenian-weekly-martyrs-chapel-may5-1991",
+      "finding": "يقول خبر ٨ حزيران ١٩٩١ إنّ التكريس جرى الأحد ٥ أيّار."
+    },
+    "right": {
+      "source": "kertmenjian-armenian-memorial-date-2015",
+      "finding": "تذكر الدراسة المعماريّة المنشورة بعد الحفل يوم ٤ أيّار."
+    },
+    "synthesis": "يوافق خبر المجلة المعاصر والنشرة الكنسيّة خبر يوم الأحد؛ يُرجَّح الخامس وتبقى رواية الرابع مُحالة إلى الدراسة التي أوردتها.",
+    "followup": "deir-hripsime-foundation-two-may-dates-1985-next"
   }
 ]

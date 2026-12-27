@@ -631,6 +631,116 @@
       "article": "deir-hatla-abdullah-garabed-kunz-may1985",
       "place": "hatla-ocha",
       "period": "modern"
+    },
+    {
+      "id": "mari-palace-section-plates",
+      "title": "مقاطع قصر ماري",
+      "date": "عرض بعثة ماري",
+      "source": "culture-fr-mari-palace-sections",
+      "kind": "مقاطع منظوريّة",
+      "note": "تظهر المقاطع مستوى القطع، وتُراجع مع بيان العرض عن ترميم الأجزاء المفقودة.",
+      "article": "mari-royal-palace-sections-throne-hall-levels",
+      "place": "mari-palace-throne-hall-place",
+      "period": "ancient"
+    },
+    {
+      "id": "mari-ishtar-graves-plans-2014",
+      "title": "رسم القطاع الشرقيّ من معبد عشتار",
+      "date": "نشر ٢٠١٤",
+      "source": "otto-mari-ishtar-stone-tombs-2014",
+      "kind": "رسم حفريّ",
+      "note": "يتيح مقارنة مواضع القبور الحجريّة بالغرفة d-5 ورموز الأطوار.",
+      "article": "mari-ishtar-temple-levels-and-stone-tombs",
+      "place": "mari-ishtar-east-temple-sector",
+      "period": "ancient"
+    },
+    {
+      "id": "mari-louvre-lion-ao19520-image",
+      "title": "صور أسد ماري AO 19520",
+      "date": "صور بطاقة اللوفر",
+      "source": "louvre-mari-lion-ao19520-m1500",
+      "kind": "صورة مقتنى",
+      "note": "يُعايَن شكل القطعة على موقع الجهة الحافظة، ويُقرأ موضع العثور في قيدها.",
+      "article": "mari-dagan-lion-temple-wall-and-louvre-fragment",
+      "place": "mari-dagan-lion-temple-place",
+      "period": "ancient"
+    },
+    {
+      "id": "dura-house-h-site-plan-plate",
+      "title": "مخطّط الدار H ومحيط الكنيس",
+      "date": "التقرير النهائيّ",
+      "source": "yale-french-academy-dura-synagogue-house-h-final-report",
+      "kind": "مخطّط تنقيب",
+      "note": "يبيّن موقع الدار بين أجزاء المجمّع التي تبدّلت مداخلها.",
+      "article": "dura-synagogue-house-h-forecourt-and-access-phases",
+      "place": "dura-synagogue-house-h-place",
+      "period": "ancient"
+    },
+    {
+      "id": "hripsime-old-chapel-kunz-inscription",
+      "title": "صور كنيسة هريبسيمه القديمة ونقشها",
+      "date": "زيارة كونتس في ١٩٨٥",
+      "source": "houshamadyan-kunz-hatla-portraits-and-families-1985",
+      "kind": "صورة ونقش",
+      "note": "تعرض المجموعة الوثائق والصور في شرحها، وتذكر موعدًا مرويًّا لحجر الأساس.",
+      "article": "deir-hripsime-foundation-two-may-dates-1985",
+      "place": "armenian-holy-martyrs-place",
+      "period": "modern"
+    },
+    {
+      "id": "dura-terentius-catalogue-plate",
+      "title": "لوحة تيرنتيوس في كتالوغ المعرض",
+      "date": "نشر ٢٠١٩",
+      "source": "met-dura-terentius-wall-1931-386",
+      "kind": "صورة مقتنى",
+      "note": "تُقابل الصورة رقم ييل ومرجعها إلى الجدار الشماليّ للدهليز.",
+      "article": "dura-bel-pronaos-wall-and-terentius-yale",
+      "place": "dura-europos",
+      "period": "ancient"
+    },
+    {
+      "id": "halabiya-praetorium-east-rectified-figure",
+      "title": "صورة الواجهة الشرقيّة المصحّحة للبريتوريوم",
+      "date": "نشر ٢٠٠٨",
+      "source": "upv-halabiya-praetorium-survey-2008",
+      "kind": "صورة رفع معماريّ",
+      "note": "يُنظر إلى الشكل السابع مع المقطع الطوليّ وخريطة الواجهة الجنوبيّة.",
+      "article": "halabiya-praetorium-elevation-survey-2008",
+      "place": "halabiya-praetorium-place",
+      "period": "modern"
+    },
+    {
+      "id": "zalabiya-view-loosley-april-2010",
+      "title": "صورة الزّلبيّة في معاينة نيسان ٢٠١٠",
+      "date": "نيسان ٢٠١٠",
+      "source": "loosley-zalabiya-first-season-2010",
+      "kind": "معاينة ميدانيّة",
+      "note": "الشكل الثالث يعرض لقطة المعاينة للمقابلة مع صورة بيل التاريخيّة.",
+      "article": "zalabiya-two-wall-fabrics-and-occupation",
+      "place": "zalabiya",
+      "period": "modern"
+    },
+    {
+      "id": "terqa-ninkarrak-section-and-phases-plans",
+      "title": "مخطّط ومقطع أطوار معبد نِنكرّاك",
+      "date": "نشر ١٩٨٣",
+      "source": "buccellati-terqa-ninkarrak-temple-phases-1983",
+      "kind": "رسم حفريّ",
+      "note": "يُقرأ المقطع مع فقرة الأساسات القديمة والجديدة في وصف الطورين الثاني والثالث.",
+      "article": "terqa-ninkarrak-sanctuary-superimposed-floors",
+      "place": "terqa-ninkarrak-area-c-place",
+      "period": "ancient"
+    },
+    {
+      "id": "deir-capuchin-jan-2025-field-photographs",
+      "title": "واجهة كنيسة الكبّوشيّين وزخارفها في ٢٠٢٥",
+      "date": "كانون الثاني ٢٠٢٥",
+      "source": "enab-capuchin-deir-facade-january-2025",
+      "kind": "صور ميدانيّة",
+      "note": "تعليقات الناشر تربط كلّ لقطة بالعنصر المصوَّر وشهر الالتقاط.",
+      "article": "deir-capuchin-facade-and-ornament-january-2025",
+      "place": "deir-capuchin-jesus-king-building",
+      "period": "recent"
     }
   ],
   "testimonies": [
@@ -1015,6 +1125,18 @@
       "summary": "تورد شهادة من الأسرة اسم الأب وخبر اختيار اسم خلوف وعمله في متجر العطارة.",
       "article": "deir-khallouf-alasmar-name-and-apothecary-testimony",
       "place": "sitt-illa-rub-street",
+      "period": "modern"
+    },
+    {
+      "id": "deir-naqshbandi-interior-witness",
+      "title": "وصف الشيخ إياد النقشبنديّ لحرم التكيّة",
+      "published": "تاريخ النشر في صفحة الشهادة",
+      "recalled": "ذكر العمارة قبل التوسعة وبعدها",
+      "source": "sufirfan-deir-ahmad-naqshbandi-takiyya-interior",
+      "access": "يُقرأ النصّ عند الجهة الناشرة.",
+      "summary": "يصف الشاهد موقع الباحة وأعمدة الحرم ومادّة المحراب والمنبر، ويُبقي زمن التجديد محتاجًا إلى قيد مستقلّ.",
+      "article": "deir-naqshbandi-takiyya-courtyard-and-mihrab-changes",
+      "place": "deir-ahmad-naqshbandi-takiyya-place",
       "period": "modern"
     }
   ],
@@ -1522,6 +1644,60 @@
         }
       ],
       "conclusion": "تَجمع القراءتان اسمَ وضحى والعقار، ويعين سجلّ الملكيّة صيغة الاسترداد وتاريخه."
+    },
+    {
+      "id": "mari-royal-palace-plan-and-room-detail-memory",
+      "title": "مقطع القصر وصورة قاعة العرش",
+      "type": "رسوم معماريّة",
+      "items": [
+        {
+          "source": "culture-fr-mari-palace-sections",
+          "article": "mari-royal-palace-sections-throne-hall-levels",
+          "detail": "يمثّل المقطع فرق الارتفاع وموضع القطع."
+        },
+        {
+          "source": "culture-fr-mari-palace-room-closeups",
+          "article": "mari-royal-palace-sections-throne-hall-levels",
+          "detail": "تربط لوحة التفاصيل قاعة العرش بالرقم ٦٥."
+        }
+      ],
+      "conclusion": "تُراجع الرسوم مع مفتاح القاعات عند تأويل الأجزاء المستعادة."
+    },
+    {
+      "id": "deir-armenian-first-stone-two-may-witnesses",
+      "title": "شاهدان على أيّار ١٩٨٥ في مقام الشهداء",
+      "type": "تأريخ المناسبة",
+      "items": [
+        {
+          "source": "houshamadyan-kunz-hatla-portraits-and-families-1985",
+          "article": "deir-hripsime-foundation-two-may-dates-1985",
+          "detail": "شرح مجموعة كونتس يورد ١٢ أيّار."
+        },
+        {
+          "source": "aim-jinbashian-der-zor-memorial-may1991",
+          "article": "deir-hripsime-foundation-two-may-dates-1985",
+          "detail": "تقرير جنباشيان يورد ٩ أيّار."
+        }
+      ],
+      "conclusion": "يُطلب برنامج المناسبة لتعيين العلاقة بين التاريخين."
+    },
+    {
+      "id": "zalabiya-bell-and-loosley-viewpoints",
+      "title": "الزّلبيّة في صورة بيل وفي معاينة الحفر",
+      "type": "مقابلة صور",
+      "items": [
+        {
+          "source": "bell-zalabiya-gate-image-203",
+          "article": "deir-halabiya-zalabiya-bell-photo-sequence",
+          "detail": "تعيّن بيل موضع الجدار والبوابة في لقطة مستقلة."
+        },
+        {
+          "source": "loosley-zalabiya-first-season-2010",
+          "article": "zalabiya-two-wall-fabrics-and-occupation",
+          "detail": "يضمّ التقرير صورًا حديثة لمواضع من الموقع."
+        }
+      ],
+      "conclusion": "تُراجع زاوية التصوير أولًا عند مطابقة مقاطع الجدران. وتبقى صور البوابة نوعًا مختلفًا عن لقطة الضفّة."
     }
   ]
 }

@@ -4466,5 +4466,232 @@
     "topic": "الإفتاء",
     "period": "modern",
     "axis": "institutions"
+  },
+  {
+    "id": "armenian-memorial-design-competition-1984",
+    "title": "مسابقة تصميم مقام شهداء الأرمن",
+    "date": "١٩٨٤",
+    "iso": "1984",
+    "sort": 1984,
+    "precision": "year",
+    "source": "aim-jinbashian-der-zor-memorial-may1991",
+    "article": "deir-armenian-memorial-design-competition-subterranean-hall",
+    "places": [
+      "deir",
+      "armenian-holy-martyrs-place"
+    ],
+    "where": "دير الزور",
+    "description": "يؤرّخ وصف المقام اختيار التصميم المعماريّ بالمسابقة في هذه السنة.",
+    "topic": "مسابقة تصميم مقام شهداء الأرمن وقاعته السفلى",
+    "period": "modern",
+    "axis": "heritage"
+  },
+  {
+    "id": "hripsime-two-reported-foundation-days-may-1985",
+    "title": "يومان مرويّان لوضع حجر أساس مقام الشهداء",
+    "date": "٩ أو ١٢ أيّار ١٩٨٥",
+    "iso": "1985-05",
+    "sort": 1985,
+    "precision": "disputed",
+    "source": "aim-jinbashian-der-zor-memorial-may1991",
+    "article": "deir-hripsime-foundation-two-may-dates-1985",
+    "places": [
+      "deir",
+      "armenian-holy-martyrs-place"
+    ],
+    "where": "دير الزور",
+    "description": "يذكر جنباشيان التاسع، ويذكر شرح أرشيف كونتس الثاني عشر. يحتاج تعيين اليوم إلى وثيقة الحفل.",
+    "topic": "كنيسة هريبسيمي وتاريخ وضع حجر المقام في أيّار ١٩٨٥",
+    "period": "modern",
+    "axis": "heritage"
+  },
+  {
+    "id": "armenian-memorial-build-completion-november-1990",
+    "title": "اكتمال أعمال بناء المقام وفق التقرير المعاصر",
+    "date": "تشرين الثاني ١٩٩٠",
+    "iso": "1990-11",
+    "sort": 1990.8333333333333,
+    "precision": "month",
+    "source": "aim-jinbashian-der-zor-memorial-may1991",
+    "article": "deir-hripsime-foundation-two-may-dates-1985",
+    "places": [
+      "deir",
+      "armenian-holy-martyrs-place"
+    ],
+    "where": "دير الزور",
+    "description": "يؤرّخ وصف جنباشيان انتهاء البناء في تشرين الثاني السابق للتدشين.",
+    "topic": "كنيسة هريبسيمي وتاريخ وضع حجر المقام في أيّار ١٩٨٥",
+    "period": "modern",
+    "axis": "heritage"
+  },
+  {
+    "id": "armenian-memorial-consecration-may-1991",
+    "title": "تكريس مقام شهداء الأرمن",
+    "date": "٥ أيّار ١٩٩١، وفق خبرين معاصرين",
+    "iso": "1991-05-05",
+    "sort": 1991.3397260273973,
+    "precision": "day",
+    "source": "armenian-weekly-martyrs-chapel-may5-1991",
+    "article": "deir-hripsime-foundation-two-may-dates-1985",
+    "places": [
+      "deir",
+      "armenian-holy-martyrs-place"
+    ],
+    "where": "دير الزور",
+    "description": "تذكر دراسة معماريّة لاحقة يوم ٤ أيّار. يُرجّح الخطّ الزمنيّ مطابقة الخبرين المعاصرين على الخامس، والتفصيل في الدراسة المرتبطة.",
+    "topic": "كنيسة هريبسيمي وتاريخ وضع حجر المقام في أيّار ١٩٨٥",
+    "period": "modern",
+    "axis": "heritage"
+  },
+  {
+    "id": "deir-national-museum-established-1974",
+    "title": "تأسيس متحف دير الزور",
+    "date": "١٩٧٤",
+    "iso": "1974",
+    "sort": 1974,
+    "precision": "year",
+    "source": "fu-berlin-deir-museum-building-and-inventory-2015",
+    "article": "deir-museum-building-exhibit-storage-and-inventory",
+    "places": [
+      "deir",
+      "deir-national-museum-place"
+    ],
+    "where": "دير الزور",
+    "description": "تضع صفحة المشروع الجامعيّ التأسيس في السنة التي ارتبط بها الإهداء المؤسّس.",
+    "topic": "من تأسيس متحف دير الزور إلى مبناه وعرضه الدائم",
+    "period": "modern",
+    "axis": "institutions"
+  },
+  {
+    "id": "deir-national-museum-building-completed-1992",
+    "title": "اكتمال مبنى متحف دير الزور",
+    "date": "١٩٩٢",
+    "iso": "1992",
+    "sort": 1992,
+    "precision": "year",
+    "source": "fu-berlin-deir-museum-building-and-inventory-2015",
+    "article": "deir-museum-building-exhibit-storage-and-inventory",
+    "places": [
+      "deir",
+      "deir-national-museum-place"
+    ],
+    "where": "دير الزور",
+    "description": "يشير التاريخ إلى الفراغ من المبنى الجديد.",
+    "topic": "من تأسيس متحف دير الزور إلى مبناه وعرضه الدائم",
+    "period": "modern",
+    "axis": "institutions"
+  },
+  {
+    "id": "deir-national-museum-permanent-gallery-open-may-1996",
+    "title": "افتتاح العرض الدائم في متحف دير الزور",
+    "date": "أيّار ١٩٩٦",
+    "iso": "1996-05",
+    "sort": 1996.3333333333333,
+    "precision": "month",
+    "source": "fu-berlin-deir-museum-building-and-inventory-2015",
+    "article": "deir-museum-building-exhibit-storage-and-inventory",
+    "places": [
+      "deir",
+      "deir-national-museum-place"
+    ],
+    "where": "دير الزور",
+    "description": "يسمّي معهد آثار الشرق الأدنى شهر إتاحة المعرض للجمهور.",
+    "topic": "من تأسيس متحف دير الزور إلى مبناه وعرضه الدائم",
+    "period": "modern",
+    "axis": "institutions"
+  },
+  {
+    "id": "deir-museum-closure-2011",
+    "title": "إغلاق متحف دير الزور ونقل موادّ العرض إلى الحفظ",
+    "date": "٢٠١١",
+    "iso": "2011",
+    "sort": 2011,
+    "precision": "year",
+    "source": "fu-berlin-deir-museum-building-and-inventory-2015",
+    "article": "deir-museum-building-exhibit-storage-and-inventory",
+    "places": [
+      "deir",
+      "deir-national-museum-place"
+    ],
+    "where": "دير الزور",
+    "description": "يسجّل تاريخ الإغلاق في سرد مشروع الرقمنة.",
+    "topic": "من تأسيس متحف دير الزور إلى مبناه وعرضه الدائم",
+    "period": "recent",
+    "axis": "institutions"
+  },
+  {
+    "id": "deir-museum-evacuation-two-years",
+    "title": "إجلاء موادّ من متحف دير الزور على مرحلتين",
+    "date": "٢٠١٤–٢٠١٥",
+    "iso": "2014",
+    "sort": 2014,
+    "precision": "range",
+    "source": "fu-berlin-deir-museum-building-and-inventory-2015",
+    "article": "deir-museum-building-exhibit-storage-and-inventory",
+    "places": [
+      "deir",
+      "deir-national-museum-place"
+    ],
+    "where": "دير الزور",
+    "description": "تذكر صفحة المشروع عمليّتَي نقل في السنتين.",
+    "topic": "حفظ المقتنيات",
+    "period": "recent",
+    "axis": "institutions",
+    "until": 2015
+  },
+  {
+    "id": "halabiya-praetorium-publication-2008",
+    "title": "نشر رفع بريتوريوم الحَلَبيّة وخريطة حالته",
+    "date": "٢٠٠٨",
+    "iso": "2008",
+    "sort": 2008,
+    "precision": "year",
+    "source": "upv-halabiya-praetorium-survey-2008",
+    "article": "halabiya-praetorium-elevation-survey-2008",
+    "places": [
+      "halabiya-praetorium-place"
+    ],
+    "where": "الحَلَبيّة",
+    "description": "تظهر في التقرير رسومات المقاطع وصورة الواجهة الشرقيّة وخريطة التلف في الواجهة الجنوبيّة.",
+    "topic": "الواجهة الشرقيّة وخريطة تلف الجصّ في بريتوريوم الحَلَبيّة",
+    "period": "modern",
+    "axis": "heritage"
+  },
+  {
+    "id": "zalabiya-first-excavation-season-2010",
+    "title": "الموسم الأوّل من حفريّات الزّلبيّة",
+    "date": "٢٠١٠",
+    "iso": "2010",
+    "sort": 2010,
+    "precision": "year",
+    "source": "loosley-zalabiya-first-season-2010",
+    "article": "zalabiya-two-wall-fabrics-and-occupation",
+    "places": [
+      "zalabiya"
+    ],
+    "where": "الزّلبيّة",
+    "description": "يصف تقرير البعثة ازدياد الشواهد المنشورة عن طبقات الاستعمال بعد فتح الجسّات.",
+    "topic": "اختلاف نسيج الجدران وطبقات الاستعمال في الزّلبيّة",
+    "period": "modern",
+    "axis": "archaeology"
+  },
+  {
+    "id": "deir-capuchin-facade-january-2025-images",
+    "title": "تصوير واجهة كنيسة الكبّوشيّين وبقايا زخارفها",
+    "date": "كانون الثاني ٢٠٢٥",
+    "iso": "2025-01",
+    "sort": 2025,
+    "precision": "month",
+    "source": "enab-capuchin-deir-facade-january-2025",
+    "article": "deir-capuchin-facade-and-ornament-january-2025",
+    "places": [
+      "deir-capuchin-jesus-king-building",
+      "rashdiyah"
+    ],
+    "where": "دير الزور، الرشديّة",
+    "description": "شهر الالتقاط مثبت في شروح الصور التي نُشرت في شباط.",
+    "topic": "واجهة كنيسة الكبّوشيّين وزخارفها في صور كانون الثاني ٢٠٢٥",
+    "period": "recent",
+    "axis": "heritage"
   }
 ]

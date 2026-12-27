@@ -551,7 +551,12 @@
       "deir-mansoura-madigian-and-amsih-aleppo-as08",
       "deir-busayrah-aram-son-of-santur-in-odian",
       "deir-krikor-karkur-kitabjioghlu-property-name",
-      "deir-kitabjian-matosian-wedding-photo-21-september-1925"
+      "deir-kitabjian-matosian-wedding-photo-21-september-1925",
+      "deir-museum-building-exhibit-storage-and-inventory",
+      "deir-capuchin-facade-and-ornament-january-2025",
+      "deir-naqshbandi-takiyya-courtyard-and-mihrab-changes",
+      "deir-hripsime-foundation-two-may-dates-1985",
+      "deir-armenian-memorial-design-competition-subterranean-hall"
     ],
     "questions": [
       "identify-crossings",
@@ -837,7 +842,12 @@
       "deir-hatla-garabed-abdullah-recorded-names",
       "deir-mansoura-as08-family-file",
       "deir-aram-son-of-santur-odian-name-variants",
-      "deir-karkur-kitabjioghlu-deed-full-reading"
+      "deir-karkur-kitabjioghlu-deed-full-reading",
+      "deir-hripsime-foundation-two-may-dates-1985-next",
+      "deir-armenian-memorial-design-competition-subterranean-hall-next",
+      "deir-museum-building-exhibit-storage-and-inventory-next",
+      "deir-capuchin-facade-and-ornament-january-2025-next",
+      "deir-naqshbandi-takiyya-courtyard-and-mihrab-changes-next"
     ],
     "area": "city",
     "lat": 35.33117867,
@@ -1077,10 +1087,24 @@
       "dura-excavation-seasons",
       "dura-site-catalogues",
       "deir-dura-mari-heritage-satellite-2014",
-      "deir-dura-linked-open-data-archive"
+      "deir-dura-linked-open-data-archive",
+      "dura-synagogue-house-h-forecourt-and-access-phases",
+      "dura-christian-courtyard-cistern-and-plaster-phases",
+      "dura-citadel-palace-south-wing-second-phase",
+      "dura-roman-palace-route-peristyles-and-naming",
+      "dura-f3-bath-phases-and-water-main",
+      "dura-azzanathkona-w13-temple-and-archive",
+      "dura-bel-pronaos-wall-and-terentius-yale"
     ],
     "questions": [
-      "dura-worker-names"
+      "dura-worker-names",
+      "dura-synagogue-house-h-forecourt-and-access-phases-next",
+      "dura-christian-courtyard-cistern-and-plaster-phases-next",
+      "dura-citadel-palace-south-wing-second-phase-next",
+      "dura-roman-palace-route-peristyles-and-naming-next",
+      "dura-f3-bath-phases-and-water-main-next",
+      "dura-azzanathkona-w13-temple-and-archive-next",
+      "dura-bel-pronaos-wall-and-terentius-yale-next"
     ],
     "area": "far",
     "lat": 34.74781111111111,
@@ -1165,10 +1189,20 @@
       "mari-ebih-il",
       "mari-cuneiform-registers",
       "dura-site-catalogues",
-      "deir-dura-mari-heritage-satellite-2014"
+      "deir-dura-mari-heritage-satellite-2014",
+      "mari-royal-palace-sections-throne-hall-levels",
+      "mari-house-layouts-city-i-ii-iii",
+      "mari-ishtar-temple-levels-and-stone-tombs",
+      "mari-dagan-lion-temple-wall-and-louvre-fragment",
+      "mari-red-massif-terraces-and-foundation-deposits"
     ],
     "questions": [
-      "mari-palace-painting-numbers"
+      "mari-palace-painting-numbers",
+      "mari-royal-palace-sections-throne-hall-levels-next",
+      "mari-house-layouts-city-i-ii-iii-next",
+      "mari-ishtar-temple-levels-and-stone-tombs-next",
+      "mari-dagan-lion-temple-wall-and-louvre-fragment-next",
+      "mari-red-massif-terraces-and-foundation-deposits-next"
     ],
     "reference": "https://whc.unesco.org/en/tentativelists/5702/"
   },
@@ -1197,11 +1231,15 @@
     "articles": [
       "hamad-museum-partnership",
       "hamad-ancient-names",
-      "hamad-red-house"
+      "hamad-red-house",
+      "hamad-red-house-room-xx-babylonian-dates",
+      "hamad-red-house-cw-qx-post-destruction-floors"
     ],
     "questions": [
       "hamad-museum-registers",
-      "hamad-mari-name"
+      "hamad-mari-name",
+      "hamad-red-house-room-xx-babylonian-dates-next",
+      "hamad-red-house-cw-qx-post-destruction-floors-next"
     ]
   },
   {
@@ -1228,12 +1266,18 @@
       "halabiya-fieldwork",
       "deir-halabiya-zalabiya-bell-photo-sequence",
       "deir-maunsell-sheet44-map-catalogues-1915",
-      "deir-maunsell-1915-printed-city-signs"
+      "deir-maunsell-1915-printed-city-signs",
+      "halabiya-praetorium-grid-vaults-and-gypsum",
+      "halabiya-praetorium-elevation-survey-2008",
+      "zalabiya-two-wall-fabrics-and-occupation"
     ],
     "questions": [
       "halabiya-fabrics-catalogue",
       "deir-zalabiya-march1909-photo-order",
-      "deir-maunsell-map-sheet44-legend"
+      "deir-maunsell-map-sheet44-legend",
+      "halabiya-praetorium-grid-vaults-and-gypsum-next",
+      "halabiya-praetorium-elevation-survey-2008-next",
+      "zalabiya-two-wall-fabrics-and-occupation-next"
     ]
   },
   {
@@ -1268,11 +1312,17 @@
       "furat-three-qadas-table-1932",
       "deir-courts-service-resumption-june-2025",
       "asharah-bridge-three-reports-2026",
-      "asharah-post-reopening-and-fibre-september-2026"
+      "asharah-post-reopening-and-fibre-september-2026",
+      "terqa-ninkarrak-sanctuary-superimposed-floors",
+      "terqa-puzurum-house-burnt-archive-room",
+      "terqa-mudbrick-rings-area-b-dates"
     ],
     "questions": [
       "ashara-village-school-opening-records",
-      "hilal-zor-folio-and-names"
+      "hilal-zor-folio-and-names",
+      "terqa-ninkarrak-sanctuary-superimposed-floors-next",
+      "terqa-puzurum-house-burnt-archive-room-next",
+      "terqa-mudbrick-rings-area-b-dates-next"
     ]
   },
   {
@@ -1589,7 +1639,8 @@
       "deir-2015-sanitation-and-waste-neighbourhood-map",
       "deir-rashdiyah-bank-promenade-old-lane",
       "deir-rashdiyah-riverfront-map-and-photo-1915-1920",
-      "deir-abu-salih-farhan-abuhaf-kin-names"
+      "deir-abu-salih-farhan-abuhaf-kin-names",
+      "deir-capuchin-facade-and-ornament-january-2025"
     ],
     "questions": [
       "old-deir-landing-coordinate",
@@ -1605,7 +1656,8 @@
       "deir-huweiqa-hamidiyya-reoccupation-service-ledger",
       "deir-armenian-catholic-church-map-entry",
       "deir-rashdiyah-urban-edge-before-park",
-      "deir-farhan-abuhaf-first-family-act"
+      "deir-farhan-abuhaf-first-family-act",
+      "deir-capuchin-facade-and-ornament-january-2025-next"
     ],
     "area": "city",
     "lat": 35.33728,
@@ -1935,11 +1987,13 @@
       "deir-rawi-takiyya-teaching-and-foundation",
       "deir-mingana-worship-postcards",
       "deir-habiyya-and-eid-courtyards",
-      "deir-hassan-taha-street-urban-link"
+      "deir-hassan-taha-street-urban-link",
+      "deir-naqshbandi-takiyya-courtyard-and-mihrab-changes"
     ],
     "questions": [
       "deir-rawi-waqf-and-care-records",
-      "deir-takaya-built-neighborhood-captions"
+      "deir-takaya-built-neighborhood-captions",
+      "deir-naqshbandi-takiyya-courtyard-and-mihrab-changes-next"
     ],
     "area": "city",
     "lat": null,
@@ -2423,12 +2477,16 @@
       "deir-armenian-holy-martyrs-memorial",
       "deir-armenian-president-memorial-visit-2010",
       "deir-armenians-1919-rescue-photo-record",
-      "deir-tally-of-church-buildings-two-surveys"
+      "deir-tally-of-church-buildings-two-surveys",
+      "deir-hripsime-foundation-two-may-dates-1985",
+      "deir-armenian-memorial-design-competition-subterranean-hall"
     ],
     "questions": [
       "deir-armenian-memorial-construction-file",
       "deir-1919-adamyan-photo-archive-number",
-      "deir-armenian-catholic-church-map-entry"
+      "deir-armenian-catholic-church-map-entry",
+      "deir-hripsime-foundation-two-may-dates-1985-next",
+      "deir-armenian-memorial-design-competition-subterranean-hall-next"
     ]
   },
   {
@@ -2814,10 +2872,12 @@
       "bell-halabiya-from-zalabiya-j202"
     ],
     "articles": [
-      "deir-halabiya-zalabiya-bell-photo-sequence"
+      "deir-halabiya-zalabiya-bell-photo-sequence",
+      "zalabiya-two-wall-fabrics-and-occupation"
     ],
     "questions": [
-      "deir-zalabiya-march1909-photo-order"
+      "deir-zalabiya-march1909-photo-order",
+      "zalabiya-two-wall-fabrics-and-occupation-next"
     ]
   },
   {
@@ -2965,9 +3025,12 @@
       "deir-national-museum-heritage-exhibition-august-2026",
       "deir-euphrates-calligraphy-forum-august-2026",
       "deir-national-museum-detainees-exhibition-2026",
-      "ayyash-home-museum-and-deir-museums"
+      "ayyash-home-museum-and-deir-museums",
+      "deir-museum-building-exhibit-storage-and-inventory"
     ],
-    "questions": []
+    "questions": [
+      "deir-museum-building-exhibit-storage-and-inventory-next"
+    ]
   },
   {
     "id": "al-nour-hospital-place",
@@ -5374,6 +5437,310 @@
     ],
     "questions": [
       "deir-hatla-srpouhi-papazian-relative-of-fabrikatorian"
+    ]
+  },
+  {
+    "id": "mari-palace-throne-hall-place",
+    "name": "قاعة العرش في قصر ماري",
+    "aliases": [
+      "قاعة العرش",
+      "الغرفة ٦٥",
+      "Salle du trône"
+    ],
+    "kind": "قاعة أثريّة",
+    "description": "توضع القاعة والغرف المجاورة في ماري على مسقط القصر الملكيّ ومقاطعه.",
+    "precision": "تعيين وصفيّ من المصدر المسمّى.",
+    "area": "far",
+    "lat": null,
+    "lon": null,
+    "reference": null,
+    "sources": [
+      "culture-fr-mari-palace-sections",
+      "culture-fr-mari-palace-room-closeups"
+    ],
+    "articles": [
+      "mari-royal-palace-sections-throne-hall-levels"
+    ],
+    "questions": [
+      "mari-royal-palace-sections-throne-hall-levels-next"
+    ]
+  },
+  {
+    "id": "mari-ishtar-east-temple-sector",
+    "name": "القطاع الشرقيّ من معبد عشتار في ماري",
+    "aliases": [
+      "معبد عشتار",
+      "الغرفة d-5"
+    ],
+    "kind": "قطاع حفر",
+    "description": "تعيّن خطة المعبد والقبور الحجريّة محلّ البحث حدود القطاع داخل تلّ الحريريّ.",
+    "precision": "تعيين وصفيّ من المصدر المسمّى.",
+    "area": "far",
+    "lat": null,
+    "lon": null,
+    "reference": null,
+    "sources": [
+      "otto-mari-ishtar-stone-tombs-2014"
+    ],
+    "articles": [
+      "mari-ishtar-temple-levels-and-stone-tombs"
+    ],
+    "questions": [
+      "mari-ishtar-temple-levels-and-stone-tombs-next"
+    ]
+  },
+  {
+    "id": "mari-dagan-lion-temple-place",
+    "name": "معبد الأسود في ماري",
+    "aliases": [
+      "معبد داغان",
+      "معبد ربّ البلاد",
+      "Temple aux Lions"
+    ],
+    "kind": "معبد أثريّ",
+    "description": "يجاور المعبد المصطبة العالية في ماري. تُسند نسبة التمثال إليه ببطاقة اللوفر.",
+    "precision": "تعيين وصفيّ من المصدر المسمّى.",
+    "area": "far",
+    "lat": null,
+    "lon": null,
+    "reference": null,
+    "sources": [
+      "culture-fr-mari-dagan-lion-temple-phases",
+      "louvre-mari-lion-ao19520-m1500"
+    ],
+    "articles": [
+      "mari-dagan-lion-temple-wall-and-louvre-fragment"
+    ],
+    "questions": [
+      "mari-dagan-lion-temple-wall-and-louvre-fragment-next"
+    ]
+  },
+  {
+    "id": "dura-synagogue-house-h-place",
+    "name": "الدار H في مجمّع كنيس دورا",
+    "aliases": [
+      "House H",
+      "باحة الكنيس الشرقيّة"
+    ],
+    "kind": "دار أثريّة",
+    "description": "يُعيّن تقرير الحفر الدار إلى جهة الشرق من الكنيس ويصف إدخالها في المجمّع.",
+    "precision": "تعيين وصفيّ من المصدر المسمّى.",
+    "area": "far",
+    "lat": null,
+    "lon": null,
+    "reference": null,
+    "sources": [
+      "yale-french-academy-dura-synagogue-house-h-final-report",
+      "jra-angelo-silver-dura-christian-phases-2024"
+    ],
+    "articles": [
+      "dura-synagogue-house-h-forecourt-and-access-phases"
+    ],
+    "questions": [
+      "dura-synagogue-house-h-forecourt-and-access-phases-next"
+    ]
+  },
+  {
+    "id": "dura-christian-building-courtyard-place",
+    "name": "فناء المبنى المسيحيّ في دورا",
+    "aliases": [
+      "فناء دار الكنيسة",
+      "Christian Building Courtyard"
+    ],
+    "kind": "فناء أثريّ",
+    "description": "يتعيّن الفناء على مسقط المبنى وتقابَل أرضيّته بمواضع الكسوة والصهريج.",
+    "precision": "تعيين وصفيّ من المصدر المسمّى.",
+    "area": "far",
+    "lat": null,
+    "lon": null,
+    "reference": null,
+    "sources": [
+      "jra-angelo-silver-dura-christian-phases-2024",
+      "yale-dura-christian"
+    ],
+    "articles": [
+      "dura-christian-courtyard-cistern-and-plaster-phases"
+    ],
+    "questions": [
+      "dura-christian-courtyard-cistern-and-plaster-phases-next"
+    ]
+  },
+  {
+    "id": "dura-azzanathkona-w13-room-place",
+    "name": "الحجرة W13 في معبد أزّاناثكونا",
+    "aliases": [
+      "W13",
+      "معبد أزّاناثكونا"
+    ],
+    "kind": "حجرة أثريّة",
+    "description": "تعيَّن الحجرة برقمها في تقرير البرديّات. يُسجّل رابط ييل لحفظ الوثائق منفصلًا عن موضع الحفر.",
+    "precision": "تعيين وصفيّ من المصدر المسمّى.",
+    "area": "far",
+    "lat": null,
+    "lon": null,
+    "reference": null,
+    "sources": [
+      "dura-final-report-w13-papyri-1959",
+      "degruyter-dura-w13-archive-letters-2018"
+    ],
+    "articles": [
+      "dura-azzanathkona-w13-temple-and-archive"
+    ],
+    "questions": [
+      "dura-azzanathkona-w13-temple-and-archive-next"
+    ]
+  },
+  {
+    "id": "halabiya-praetorium-place",
+    "name": "مبنى البريتوريوم في الحَلَبيّة",
+    "aliases": [
+      "البريتوريوم",
+      "Praetorium of Zenobia"
+    ],
+    "kind": "مبنى أثريّ",
+    "description": "يضعه الرفع المعماريّ في نطاق الحَلَبيّة المسوّرة، ويعيّن مسقطه وحدوده في الشكل الثاني.",
+    "precision": "تعيين وصفيّ من المصدر المسمّى.",
+    "area": "near",
+    "lat": null,
+    "lon": null,
+    "reference": null,
+    "sources": [
+      "upv-halabiya-praetorium-survey-2008"
+    ],
+    "articles": [
+      "halabiya-praetorium-grid-vaults-and-gypsum",
+      "halabiya-praetorium-elevation-survey-2008"
+    ],
+    "questions": [
+      "halabiya-praetorium-grid-vaults-and-gypsum-next",
+      "halabiya-praetorium-elevation-survey-2008-next"
+    ]
+  },
+  {
+    "id": "terqa-ninkarrak-area-c-place",
+    "name": "معبد نِنكرّاك في القطاع C",
+    "aliases": [
+      "معبد نِنكرّاك",
+      "Temple of Ninkarrak"
+    ],
+    "kind": "معبد أثريّ",
+    "description": "يعيّن تقرير الحفر المعبد في قطاع من تلّ العشارة ويسجّل أساساته وأرضيّاته المتعاقبة.",
+    "precision": "تعيين وصفيّ من المصدر المسمّى.",
+    "area": "far",
+    "lat": null,
+    "lon": null,
+    "reference": null,
+    "sources": [
+      "buccellati-terqa-ninkarrak-temple-phases-1983",
+      "terqa-project-narrative"
+    ],
+    "articles": [
+      "terqa-ninkarrak-sanctuary-superimposed-floors"
+    ],
+    "questions": [
+      "terqa-ninkarrak-sanctuary-superimposed-floors-next"
+    ]
+  },
+  {
+    "id": "terqa-puzurum-house-place",
+    "name": "بيت بوزوروم في ترقا",
+    "aliases": [
+      "غرفة أرشيف بوزوروم",
+      "House of Puzurum"
+    ],
+    "kind": "بيت أثريّ",
+    "description": "وصف الحفر يضع البيت في نطاق السكن المجاور للمعبد في تلّ العشارة.",
+    "precision": "تعيين وصفيّ من المصدر المسمّى.",
+    "area": "far",
+    "lat": null,
+    "lon": null,
+    "reference": null,
+    "sources": [
+      "terqa-project-narrative",
+      "rouault-terqa-puzurum-final-report-1984"
+    ],
+    "articles": [
+      "terqa-puzurum-house-burnt-archive-room"
+    ],
+    "questions": [
+      "terqa-puzurum-house-burnt-archive-room-next"
+    ]
+  },
+  {
+    "id": "hamad-red-house-lower-town-place",
+    "name": "البيت الأحمر في تلّ الشيخ حمد",
+    "aliases": [
+      "البيت الأحمر",
+      "Rotes Haus",
+      "Red House"
+    ],
+    "kind": "بيت أثريّ",
+    "description": "يعيّنه مسقط الحفر داخل المدينة السفلى الثانية، وتُتبع فيه الحجرات XX وCW وQX.",
+    "precision": "تعيين وصفيّ من المصدر المسمّى.",
+    "area": "far",
+    "lat": null,
+    "lon": null,
+    "reference": null,
+    "sources": [
+      "kuhne-dur-katlimmu-room-xx-four-tablets-2013",
+      "kreppner-dur-katlimmu-cw-qx-reuse-2012"
+    ],
+    "articles": [
+      "hamad-red-house-room-xx-babylonian-dates",
+      "hamad-red-house-cw-qx-post-destruction-floors"
+    ],
+    "questions": [
+      "hamad-red-house-room-xx-babylonian-dates-next",
+      "hamad-red-house-cw-qx-post-destruction-floors-next"
+    ]
+  },
+  {
+    "id": "deir-capuchin-jesus-king-building",
+    "name": "كنيسة يسوع الملك في الرشديّة",
+    "aliases": [
+      "كنيسة الكبّوشيّين",
+      "كنيسة اللاتين"
+    ],
+    "kind": "كنيسة",
+    "description": "تضعها دراسات التوثيق عند طرف المقطع المدروس من الشارع الرئيس، وترتبط بها اللقطات الداخليّة وصور الواجهة.",
+    "precision": "تعيين وصفيّ من المصدر المسمّى.",
+    "area": "city",
+    "lat": null,
+    "lon": null,
+    "reference": null,
+    "sources": [
+      "enab-capuchin-deir-facade-january-2025",
+      "webaram-capuchins-deir-station-city-view-1931",
+      "archdaily-deir-heritage"
+    ],
+    "articles": [
+      "deir-capuchin-facade-and-ornament-january-2025"
+    ],
+    "questions": [
+      "deir-capuchin-facade-and-ornament-january-2025-next"
+    ]
+  },
+  {
+    "id": "deir-ahmad-naqshbandi-takiyya-place",
+    "name": "تكيّة أحمد النقشبنديّ الكبير",
+    "aliases": [
+      "تكيّة النقشبنديّ الكبير"
+    ],
+    "kind": "تكيّة",
+    "description": "يسمّيها وصف عمارة الحرم في دير الزور. وتبقى رقعة المبنى وتعيين مدخله القديم بحاجة إلى خريطة أو رفع موقعيّ.",
+    "precision": "تعيين وصفيّ من المصدر المسمّى.",
+    "area": "city",
+    "lat": null,
+    "lon": null,
+    "reference": null,
+    "sources": [
+      "sufirfan-deir-ahmad-naqshbandi-takiyya-interior"
+    ],
+    "articles": [
+      "deir-naqshbandi-takiyya-courtyard-and-mihrab-changes"
+    ],
+    "questions": [
+      "deir-naqshbandi-takiyya-courtyard-and-mihrab-changes-next"
     ]
   }
 ]
