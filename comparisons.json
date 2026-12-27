@@ -3320,5 +3320,95 @@
       "finding": "يؤرّخ الخبر إدخال محوّلة جديدة في آب ٢٠٢٦."
     },
     "synthesis": "يُحفظ وصف كلّ تجهيز ووحدة قياسه عند المقابلة."
+  },
+  {
+    "id": "river-street-album-1966",
+    "title": "صورتا شارع النهر في سنة ١٩٦٦",
+    "question": "ما الذي يعيّنه كلّ قيد في وصف الصورة؟",
+    "left": {
+      "source": "syrmh-deir-album-1966-group",
+      "finding": "يسمّي الجسر في خلفيّة لقطة الشبان."
+    },
+    "right": {
+      "source": "syrmh-deir-album-1966-west",
+      "finding": "يعيّن القسم الغربيّ ويذكر اسم عدنان حريب في التعليق ونسبة العدسة."
+    },
+    "synthesis": "يتعيّن موضع كلّ إشارة من تعليق صورتها.",
+    "followup": "deir-river-street-two-osman-album-captions-1966-next"
+  },
+  {
+    "id": "ayyash-qouwatli-visit-album",
+    "title": "الحديقة والجولة في صور آل العايش",
+    "question": "ما الذي يعيّنه كلّ قيد في وصف الصورة؟",
+    "left": {
+      "source": "syrmh-deir-album-1945-garden",
+      "finding": "يذكر حديقة المنزل وسنة الزيارة."
+    },
+    "right": {
+      "source": "syrmh-deir-album-1945-greeting",
+      "finding": "يذكر يوم التحيّة في المشهد العامّ."
+    },
+    "synthesis": "تتّفق الإحالتان في الأرشيف ووسيط النسختين.",
+    "followup": "deir-ayash-two-qouwatli-visit-photographs-1945-next"
+  },
+  {
+    "id": "karawan-local-and-godeau-catalogues",
+    "title": "عرضا صور استديو كروان",
+    "question": "ما الذي يعيّنه كلّ قيد في وصف الصورة؟",
+    "left": {
+      "source": "deir-photographic-record-local-karawan",
+      "finding": "يذكر الأربعينيّات والخمسينيّات لبعض صور العرض المحلّيّ."
+    },
+    "right": {
+      "source": "deir-photographic-record-godeau",
+      "finding": "يروي اقتناء مجموعة محدودة من الطبعات."
+    },
+    "synthesis": "تُقابل الطبعات الفرديّة قبل توحيد القيدين.",
+    "followup": "deir-karawan-local-portrait-caption-vocabulary-next"
+  },
+  {
+    "id": "wirth-alafandi-rights-records",
+    "title": "قيدا الحفظ لصورتَي الجسر المعلّق",
+    "question": "ما الذي يعيّنه كلّ قيد في وصف الصورة؟",
+    "left": {
+      "source": "deir-photographic-record-wirth",
+      "finding": "شريحة سنة ١٩٦٣ في مجموعة فيرت مع ترخيص CC BY-NC-SA."
+    },
+    "right": {
+      "source": "deir-photographic-record-afandi",
+      "finding": "صورة سنة ٢٠١٠ في مجموعة الأفندي مع ترخيص CC BY-NC-ND."
+    },
+    "synthesis": "يُرجع إلى معرّف كلّ لقطة عند الاستدلال بتاريخها أو ترخيصها.",
+    "followup": "deir-wirth-alafandi-suspension-bridge-photo-catalogues-next"
+  },
+  {
+    "id": "first-camera-diana-two-interviews",
+    "title": "بداية تصوير جمعة السليمان عند الخفاجي وفي مقابلة الأناضول",
+    "question": "ما الذي يعيّنه كلّ قيد في وصف الصورة؟",
+    "left": {
+      "source": "deir-album-photography-firstdiana",
+      "finding": "يضع الخفاجي اقتناء ديانا من كروان في سنة ١٩٦٩."
+    },
+    "right": {
+      "source": "deir-album-photography-recent",
+      "finding": "تؤرّخ شراء الكاميرا وبداية التصوير في رواية ٢٠٢٦ بسنة ١٩٧٠."
+    },
+    "synthesis": "تُحفظ صيغة كلّ رواية إلى أن يتاح دليل من طبعة الصورة أو سجلّها.",
+    "followup": "deir-jumaa-first-diana-camera-and-bridge-photo-date-next"
+  },
+  {
+    "id": "biorn-bchara-euphrates-image-credits",
+    "title": "الفُرات في قيدَي بيورن وبشارة",
+    "question": "ما الذي يعيّنه كلّ قيد في وصف الصورة؟",
+    "left": {
+      "source": "deir-euphrates-biorn-archive-reference-and-probable-authorship-source",
+      "finding": "يسجّل القيد ترجيح نسبة الصورة إلى بوديل بيورن."
+    },
+    "right": {
+      "source": "deir-photographic-record-bchara",
+      "finding": "يسمّي معرض البطاقة A.K. Bchara ويميّز اسم المصوّر من مجموعة شيلر."
+    },
+    "synthesis": "تُسجّل درجة الإسناد كما في كلّ فهرس.",
+    "followup": "deir-euphrates-biorn-archive-reference-and-probable-authorship-next"
   }
 ]

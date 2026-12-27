@@ -1,5 +1,5 @@
 {
-  "version": "43.0.0",
+  "version": "44.0.0",
   "periods": [
     {
       "id": "ancient",
@@ -13361,6 +13361,298 @@
       "url": "https://sana.sy/governorates/dayer-al-zoor/2302069/",
       "type": "خبر مؤرّخ",
       "note": "يوثّق الخبر زيارةً لتقييم وضع محطّة الإذاعة وعرض مشروع ربطها بمنشأة التيم."
+    },
+    {
+      "id": "syrmh-deir-album-1966-west",
+      "title": "شارع النهر من الغرب في بطاقة عدنان حريب",
+      "by": "عدنان حريب بحسب التعليق، التاريخ السوريّ المعاصر",
+      "year": "١٩٦٦",
+      "locator": "التعليق، وعبارة «عدسة عدنان حريب»، ووسم أرشيف بلال عصمان بيك",
+      "url": "https://syrmh.com/2022/04/08/%D8%B4%D8%A7%D8%B1%D8%B9-%D8%A7%D9%84%D9%86%D9%87%D8%B1-%D9%85%D9%86-%D8%A7%D9%84%D8%AC%D9%87%D8%A9-%D8%A7%D9%84%D8%BA%D8%B1%D8%A8%D9%8A%D8%A9-%D9%81%D9%8A-%D8%AF%D9%8A%D8%B1-%D8%A7%D9%84%D8%B2%D9%88/",
+      "type": "تعليق صورة منشور",
+      "note": "يجتمع في البطاقة ذكر حريب داخل المشهد ونسبة العدسة إليه."
+    },
+    {
+      "id": "syrmh-deir-album-1966-group",
+      "title": "شبان شارع النهر وخلفهم جسر العتيق",
+      "by": "بلال عصمان بيك، التاريخ السوريّ المعاصر",
+      "year": "١٩٦٦",
+      "locator": "متن التعليق وخانة المصدر",
+      "url": "https://syrmh.com/2022/02/27/%D8%B4%D8%A8%D8%A7%D9%86-%D9%81%D9%8A-%D8%B4%D8%A7%D8%B1%D8%B9-%D8%A7%D9%84%D9%86%D9%87%D8%B1-%D9%81%D9%8A-%D8%AF%D9%8A%D8%B1-%D8%A7%D9%84%D8%B2%D9%88%D8%B1-%D8%B9%D8%A7%D9%85-1966/",
+      "type": "تعليق صورة منشور",
+      "note": "يحدّد التعليق موضع الجسر في خلفيّة الصورة."
+    },
+    {
+      "id": "syrmh-deir-album-1957-chardaq",
+      "title": "چرداق صالح الملحم بجانب المشفى الوطنيّ",
+      "by": "أرشيف بلال عصمان بيك، التاريخ السوريّ المعاصر",
+      "year": "١٩٥٧",
+      "locator": "عنوان الصورة، ترتيب الأسماء، وخانة المصدر",
+      "url": "https://syrmh.com/2022/02/02/%DA%86%D8%B1%D8%AF%D8%A7%D9%82-%D8%B5%D8%A7%D9%84%D8%AD-%D8%A7%D9%84%D9%85%D9%84%D8%AD%D9%85-%D8%A8%D8%AC%D8%A7%D9%86%D8%A8-%D8%A7%D9%84%D9%85%D8%B4%D9%81%D9%89-%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A/",
+      "type": "تعليق صورة منشور",
+      "note": "القرينة وصفيّة لقرب المشفى القديم من موضع اللقطة."
+    },
+    {
+      "id": "syrmh-deir-album-stadium",
+      "title": "جمهور الملعب البلديّ القديم في بطاقة أرشيف آل العايش",
+      "by": "أرشيف آل العايش، التاريخ السوريّ المعاصر",
+      "year": "مطلع الخمسينيّات",
+      "locator": "عنوان الصورة ووصف الخلفيّة وخانة المصدر",
+      "url": "https://syrmh.com/2021/12/03/%D8%A7%D9%84%D8%AC%D9%85%D9%87%D9%88%D8%B1-%D9%81%D9%8A-%D8%A7%D9%84%D9%85%D9%84%D8%B9%D8%A8-%D8%A7%D9%84%D8%A8%D9%84%D8%AF%D9%8A-%D9%81%D9%8A-%D8%AF%D9%8A%D8%B1-%D8%A7%D9%84%D8%B2%D9%88%D8%B1-%D8%A8/",
+      "type": "تعليق صورة منشور",
+      "note": "يذكر التعليق ثانوية الفرات مع الملعب القديم."
+    },
+    {
+      "id": "syrmh-deir-album-school",
+      "title": "صورة صقر قريش ونسبتها إلى المصوّر بحري",
+      "by": "بحري بحسب التعليق، أرشيف بلال عصمان بيك، التاريخ السوريّ المعاصر",
+      "year": "١٩٦٨",
+      "locator": "تعليق الصورة وعبارة «عدسة المصور بحري» وخانة المصدر",
+      "url": "https://syrmh.com/2022/02/01/%D9%85%D8%AF%D8%B1%D8%B3%D9%88%D9%86-%D9%88%D8%B7%D9%84%D8%A7%D8%A8-%D9%81%D9%8A-%D9%85%D8%AF%D8%B1%D8%B3%D8%A9-%D8%B5%D9%82%D8%B1-%D9%82%D8%B1%D9%8A%D8%B4-%D9%81%D9%8A-%D8%AF%D9%8A%D8%B1-%D8%A7%D9%84/",
+      "type": "تعليق صورة منشور",
+      "note": "يفصل المنشور نسبة العدسة عن مرجع النسخة."
+    },
+    {
+      "id": "syrmh-deir-album-1945-garden",
+      "title": "القوتلي في حديقة منزل محمد العايش",
+      "by": "أرشيف آل العايش، بواسطة بلال أوصمان بك، التاريخ السوريّ المعاصر",
+      "year": "١٩٤٥",
+      "locator": "التعليق أسفل الصورة ونسبة النسخة",
+      "url": "https://syrmh.com/2021/04/14/%D8%B4%D9%83%D8%B1%D9%8A-%D8%A7%D9%84%D9%82%D9%88%D8%AA%D9%84%D9%8A-%D9%81%D9%8A-%D8%AD%D8%AF%D9%8A%D9%82%D8%A9-%D9%85%D9%86%D8%B2%D9%84-%D9%85%D8%AD%D9%85%D8%AF-%D8%A7%D9%84%D8%B9%D8%A7%D9%8A%D8%B4/",
+      "type": "تعليق صورة منشور",
+      "note": "تظهر جهة الحفظ والوسيط في سطر واحد."
+    },
+    {
+      "id": "syrmh-deir-album-1945-greeting",
+      "title": "القوتلي يحيّي مستقبليه في دير الزور",
+      "by": "أرشيف آل العايش، بواسطة بلال أوصمان بك، التاريخ السوريّ المعاصر",
+      "year": "٢ تشرين الثاني ١٩٤٥",
+      "locator": "اليوم الوارد في التعليق ونسبة النسخة",
+      "url": "https://syrmh.com/2021/04/14/%D8%B4%D9%83%D8%B1%D9%8A-%D8%A7%D9%84%D9%82%D9%88%D8%AA%D9%84%D9%8A-%D9%8A%D8%AD%D9%8A%D9%8A-%D9%85%D8%B3%D8%AA%D9%82%D8%A8%D9%84%D9%8A%D9%87-%D8%A3%D8%AB%D9%86%D8%A7%D8%A1-%D8%AC%D9%88%D9%84%D8%AA/",
+      "type": "تعليق صورة منشور",
+      "note": "التاريخ اليوميّ وارد في هذه البطاقة تحديدًا."
+    },
+    {
+      "id": "syrmh-deir-album-1939-ghazi",
+      "title": "بطاقة صور التشييع الرمزيّ لغازي الأوّل في دير الزور",
+      "by": "بلال عصمان بيك، التاريخ السوريّ المعاصر",
+      "year": "١٩٣٩",
+      "locator": "التعليق أسفل صورة التشييع وخانة المصدر",
+      "url": "https://syrmh.com/2021/10/05/%D8%AA%D8%B4%D9%8A%D9%8A%D8%B9-%D8%B1%D9%85%D8%B2%D9%8A-%D9%84%D9%85%D9%84%D9%83-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82-%D8%BA%D8%A7%D8%B2%D9%8A-%D8%A7%D9%84%D8%A3%D9%88%D9%84-%D9%81%D9%8A-%D8%AF%D9%8A/",
+      "type": "تعليق صورة منشور",
+      "note": "يصف الناشر التشييع بالرمزيّ ويميز دير الزور من مكان الحادث."
+    },
+    {
+      "id": "syrmh-deir-album-1951-office",
+      "title": "صورة أمام مكتب حزب البعث في دير الزور",
+      "by": "أرشيف جلال السيّد، التاريخ السوريّ المعاصر",
+      "year": "١٩٥١",
+      "locator": "عنوان المدينة والسنة، تعليقات الصفوف، وخانة المصدر",
+      "url": "https://syrmh.com/2021/04/07/%D9%85%D9%8A%D8%B4%D9%8A%D9%84-%D8%B9%D9%81%D9%84%D9%82-%D9%88%D8%AC%D9%84%D8%A7%D9%84-%D8%A7%D9%84%D8%B3%D9%8A%D8%AF-%D8%A3%D9%85%D8%A7%D9%85-%D9%85%D9%83%D8%AA%D8%A8-%D8%AD%D8%B2%D8%A8-%D8%A7%D9%84/",
+      "type": "تعليق صورة منشور",
+      "note": "يعرض الناشر مواضع بقيت فيها أسماء مجهولة."
+    },
+    {
+      "id": "deir-photographic-record-jalal",
+      "title": "صور دير الزور بعدسة جلال الحسن في عرض سنة ١٩٧٢",
+      "by": "جلال الحسن بحسب العنوان، حضارة وتراث دير الزور",
+      "year": "١٩٧٢",
+      "locator": "عنوان المجموعة، والفقرة التي تعدّد مواضع تصويره",
+      "url": "https://www.deirez-zor.com/2019/07/01/%D8%AF%D9%8A%D8%B1-%D8%A7%D9%84%D8%B2%D9%88%D8%B1-%D8%AC%D9%84%D8%A7%D9%84-%D8%A7%D9%84%D8%AD%D8%B3%D9%86/",
+      "type": "عرض مجموعة صور",
+      "note": "سنة ١٩٧٢ في عنوان العرض الإلكترونيّ."
+    },
+    {
+      "id": "deir-photographic-record-kdaib",
+      "title": "عبد الله كضيب من التصوير الجوّال إلى استديو الربيع",
+      "by": "غسّان الشيخ الخفاجي، حضارة وتراث دير الزور",
+      "year": "٢٠١٩",
+      "locator": "فقرات التعلّم والتصوير على الجسر واسمَي الاستديو، وتعليق الأختام",
+      "url": "https://www.deirez-zor.com/2019/12/23/%D8%B9%D8%A8%D8%AF%D8%A7%D9%84%D9%84%D9%87-%D9%83%D8%B6%D9%8A%D8%A8-%D8%A7%D8%A8%D9%88%D9%86%D8%AC%D9%85/",
+      "type": "سيرة مصوّر وتعليقات صور",
+      "note": "سيرة تستعيد تعلّم التحميض ومراحل المحلّ."
+    },
+    {
+      "id": "deir-photographic-record-godeau",
+      "title": "رواية باتريك غودو عن لقائه آرام في استديو الكروان",
+      "by": "باتريك غودو، فوتوأورينتاليست",
+      "year": "لقاء سنة ٢٠٠٣",
+      "locator": "الفقرات التي تبدأ بتقديم آرام وتنتهي بشراء مجموعة محدودة",
+      "url": "https://photorientalist.org/exhibitions/deir-ez-zor-forgotten-faces/article/",
+      "type": "شهادة مقتنٍ منشورة",
+      "note": "الرواية مباشرة من المقتني، ومتصلة بمعرضه الإلكترونيّ."
+    },
+    {
+      "id": "deir-photographic-record-local-karawan",
+      "title": "البورتريهات المنشورة من استديو كروان في عرض محلّيّ",
+      "by": "غسّان الشيخ الخفاجي، حضارة وتراث دير الزور",
+      "year": "٢٠١٨",
+      "locator": "مقدّمة المعرض وتعليقات البورتريهات",
+      "url": "https://www.deirez-zor.com/2018/09/08/%D8%A8%D9%88%D8%B1%D8%AA%D8%B1%D9%8A%D9%87%D8%A7%D8%AA-%D9%85%D9%86-%D8%A3%D8%B1%D8%B4%D9%8A%D9%81-%D8%B3%D8%AA%D9%88%D8%AF%D9%8A%D9%88-%D9%83%D8%B1%D9%88%D8%A7%D9%86-%D9%81%D9%8A-%D9%85%D8%AF/",
+      "type": "عرض محلّيّ لصور استديو",
+      "note": "التأريخ للعقدين يرد على سبيل الغالب في هذا العرض."
+    },
+    {
+      "id": "deir-photographic-record-turki",
+      "title": "ألبوم تركي الجمعة في حضارة وتراث دير الزور",
+      "by": "تركي الجمعة بحسب العنوان، غسّان الشيخ الخفاجي",
+      "year": "نشر سنة ٢٠١٨",
+      "locator": "عنوان المجموعة، وتعليقات فيضان الفرات والجبيلة والنقل بالطوّافات",
+      "url": "https://www.deirez-zor.com/2018/09/08/%D8%B5%D9%88%D8%B1-%D9%86%D8%A7%D8%AF%D8%B1%D8%A9-%D9%84%D8%AF%D9%8A%D8%B1-%D8%A7%D9%84%D8%B2%D9%88%D8%B1-%D8%B9%D8%AF%D8%B3%D8%A9-%D8%A7%D9%84%D8%A3%D8%B3%D8%AA%D8%A7%D8%B0-%D8%AC%D9%85%D8%B9/",
+      "type": "عرض مجموعة صور",
+      "note": "الخانات المعلّقة تحت كلّ صورة متفاوتة في دقّة التاريخ."
+    },
+    {
+      "id": "deir-photographic-record-boat",
+      "title": "شبان الحويقة في صورة القارب الشراعيّ",
+      "by": "أرشيف بلال عصمان بيك، التاريخ السوريّ المعاصر",
+      "year": "الستينيّات",
+      "locator": "تعليق الحيّ والقارب وقائمة المواضع المرقّمة وخانة المصدر",
+      "url": "https://syrmh.com/2022/01/19/%D8%B4%D8%A8%D8%A7%D9%86-%D8%B9%D9%84%D9%89-%D9%85%D8%AA%D9%86-%D9%82%D8%A7%D8%B1%D8%A8-%D8%B4%D8%B1%D8%A7%D8%B9%D9%8A-%D9%81%D9%8A-%D9%86%D9%87%D8%B1-%D8%A7%D9%84%D9%81%D8%B1%D8%A7%D8%AA-%D9%81%D9%8A/",
+      "type": "تعليق صورة منشور",
+      "note": "يضم الفهرس ١٦ موضعًا ويترك خمسة منها غير معيّنة."
+    },
+    {
+      "id": "deir-photographic-record-bchara",
+      "title": "بطاقة الفرات والمدينة بعدسة A.K. Bchara",
+      "by": "A.K. Bchara بحسب الوصف، مجموعة نوربرت شيلر",
+      "year": "نحو عشرينيّات القرن العشرين",
+      "locator": "نسبة التصوير والمجموعة وسطر مقاس البطاقة بعد عنوان الصورة",
+      "url": "https://photorientalist.org/easymedia/early-views-deir-ez-zor/attachment/deir-es-zor015/",
+      "type": "بطاقة مصوّرة موصوفة",
+      "note": "المقاس ٩ × ١٤ سم بحسب وصف أصل البطاقة."
+    },
+    {
+      "id": "deir-photographic-record-wirth",
+      "title": "شريحة جسر دير الزور في مجموعة أويغن فيرت",
+      "by": "أويغن فيرت، متحف الفنّ الإسلاميّ في برلين، أرشيف التراث السوريّ",
+      "year": "١٩٦٣",
+      "locator": "حقول الموقع والزمن والوسيط والمؤلّف والحقوق، EasyDB ٥٩٢٢",
+      "url": "https://syrian-heritage.org/ar/%D8%AF%D9%8A%D8%B1-%D8%A7%D9%84%D8%B2%D9%88%D8%B1%D8%8C-%D8%A7%D9%84%D8%AC%D8%B3%D8%B1-%D8%A7%D9%84%D9%85%D8%B9%D9%84%D9%82-%D9%81%D9%88%D9%82-%D9%86%D9%87%D8%B1-%D8%A7%D9%84%D9%81%D8%B1%D8%A7%D8%AA/",
+      "type": "بطاقة حفظ لشريحة",
+      "note": "تنصّ بطاقة الشريحة على CC BY-NC-SA."
+    },
+    {
+      "id": "deir-photographic-record-afandi",
+      "title": "الجسر المعلّق في صورة رامي الأفندي",
+      "by": "رامي الأفندي، أرشيف التراث السوريّ",
+      "year": "٢٠١٠",
+      "locator": "حقول الموقع والزمن والمؤلّف والحقوق، EasyDB ٤٩٢٦٤",
+      "url": "https://syrian-heritage.org/ar/%D8%A7%D9%84%D8%AC%D8%B3%D8%B1-%D8%A7%D9%84%D9%85%D8%B9%D9%84%D9%82-%D9%81%D9%88%D9%82-%D9%86%D9%87%D8%B1-%D8%A7%D9%84%D9%81%D8%B1%D8%A7%D8%AA-%D9%81%D9%8A-%D8%AF%D9%8A%D8%B1-%D8%A7%D9%84%D8%B2-2/",
+      "type": "بطاقة حفظ لصورة",
+      "note": "تنصّ البطاقة على CC BY-NC-ND."
+    },
+    {
+      "id": "deir-photographic-record-kidner",
+      "title": "شريحة الفرات في مجموعة فرانك كيدنر رقم ٠٨١٠",
+      "by": "فرانك كيدنر، مجموعة دمبارتون أوكس، أمناء جامعة هارفارد",
+      "year": "١٩٩٣",
+      "locator": "حقول التاريخ والوسيط ومجموعة الحفظ وPHBZ024_2016_0810",
+      "url": "https://commons.wikimedia.org/wiki/File%3ADeir_ez-Zor_%28%D8%AF%D9%8E%D9%8A%D9%92%D8%B1%D9%8F_%D9%B1%D9%84%D8%B2%D9%8F%D9%91%D9%88%D8%B1%D9%90%29%2C_Syria_-_The_Euphrates_at_Deir_es-Zor_-_PHBZ024_2016_0810_-_Dumbarton_Oaks.jpg",
+      "type": "بطاقة حفظ لشريحة",
+      "note": "الفهرس يسجّل ١٩٩٣ في خانة التاريخ، و٣٥ مم مقاسًا للشريحة."
+    },
+    {
+      "id": "deir-archive-jumaa-sulayman-hospital-photo-caption-2020-source",
+      "title": "صورة المشفى الأميركيّ في ألبوم دير الزور ونسبتها إلى محفوظات جمعة السليمان",
+      "by": "غسّان الشيخ الخفاجي، ألبوم صور منشور",
+      "year": "٢١ شباط ٢٠٢٠",
+      "locator": "تعليق صورتَي المشفى بين «معالم سادت ثم بادت» والجسر الخشبيّ",
+      "url": "https://www.deirez-zor.com/2020/02/21/%D8%AF%D9%8A%D8%B1-%D8%A7%D9%84%D8%B2%D9%88%D8%B1-%D8%B5%D9%88%D8%B1-%D9%82%D8%AF%D9%8A%D9%85%D8%A9-%D9%88%D8%AB%D8%A7%D8%A6%D9%82%D9%8A%D8%A9/",
+      "type": "بطاقة صورة أو تعليق في ألبوم",
+      "note": "تُراجع الصورة في صفحة الحائز بحسب وصفها المنشور."
+    },
+    {
+      "id": "deir-euphrates-biorn-archive-reference-and-probable-authorship-source",
+      "title": "ضفّة الفرات في بطاقة محفوظات بوديل بيورن",
+      "by": "الأرشيف الوطنيّ النرويجيّ، بطاقة وصف متاحة على ويكيميديا كومنز",
+      "year": "١٩١٠–١٩٢٠ بحسب الفهرس",
+      "locator": "خانات التأريخ والنسبة ومرجع الحفظ في بطاقة الصورة",
+      "url": "https://commons.wikimedia.org/wiki/File:Eufrat_n%C3%A6r_Deir-el-Zor_-_PA_0699_U_34_006.jpg",
+      "type": "بطاقة صورة أو تعليق في ألبوم",
+      "note": "تُراجع الصورة في صفحة الحائز بحسب وصفها المنشور."
+    },
+    {
+      "id": "syrian-heritage-karin-puett-market-slide-15673",
+      "title": "بطاقة شريحة مؤخرة السوق بدير الزور في عاصفة رمليّة",
+      "by": "كارين بوت، أرشيف التراث السوريّ",
+      "year": "١٩٨٩",
+      "type": "بطاقة حفظ لشريحة فوتوغرافيّة",
+      "locator": "حقول الزمن والمجموعة والمؤلّف والحقوق، EasyDB ١٥٦٧٣",
+      "url": "https://syrian-heritage.org/ar/%D8%AA%D9%85-%D8%A7%D9%84%D8%AA%D9%82%D8%A7%D8%B7-%D9%87%D8%B0%D9%87-%D8%A7%D9%84%D8%B5%D9%88%D8%B1%D8%A9-%D8%A3%D8%AB%D9%86%D8%A7%D8%A1-%D8%B9%D8%A7%D8%B5%D9%81%D8%A9-%D8%B1%D9%85%D9%84%D9%8A%D8%A9/",
+      "note": "تُسند البطاقة الشريحة إلى كارين بوت وتربطها بترخيص CC BY-NC-ND."
+    },
+    {
+      "id": "deir-album-photography-school1919",
+      "title": "صورة المدرسة الأرمنيّة للصبيان والبنات في دير الزور سنة ١٩١٩",
+      "by": "هاكوب ترجمانيان، محرّر الكتاب، إتاحة مكتبة جامعة يريفان الحكومية",
+      "year": "١٩١٩ في التعليق؛ الكتاب ١٩٨٢",
+      "locator": "تعليق صورة المدرسة، الورقة السادسة في الملفّ، وبيان إهداء نسخة المكتبة",
+      "url": "https://lib.ysu.am/disciplines_bk/a95f219786539d79276e3c96abf021b0.pdf#page=6",
+      "type": "كتاب مصوّر بإتاحة جامعيّة",
+      "note": "يعرّف التعليق المشهد والسنة. بيان الإهداء يخصّ نسخة الكتاب. يمكن طلب الطبعة الورقيّة في مركز زهراب تحت الرمز DS195.5 .F5 1982."
+    },
+    {
+      "id": "deir-album-photography-kunz",
+      "title": "دير الزور في مصوَّرات فولفغانغ كونتس سنة ١٩٨٥",
+      "by": "فولفغانغ كونتس، هوسهاماديان",
+      "year": "١٩٨٥",
+      "locator": "وصف جولة ١٢ أيّار وألبوم دير الزور، من الكنيسة القديمة إلى موضع التأبين",
+      "url": "https://www.houshamadyan.org/oda/wolfgang-kunz-collection/syria.html",
+      "type": "ألبوم مصوّر وتعليقات",
+      "note": "موضع الصلاة الصحراويّ محدّد بالمسافة التقريبيّة المنشورة."
+    },
+    {
+      "id": "deir-album-photography-hunaidi",
+      "title": "نماذج من صور حسين هنيدي في مقال عن اللقطة",
+      "by": "حسين هنيدي بحسب التعليقات، غسّان الشيخ الخفاجي",
+      "year": "نشر سنة ٢٠١٨",
+      "locator": "عنوان المعرض وأوصاف المسجد وباب توما وتعليق نشر بعض الصور",
+      "url": "https://www.deirez-zor.com/2018/12/25/%D8%AD%D8%B3%D9%8A%D9%86-%D9%87%D9%86%D9%8A%D8%AF%D9%8A-%D8%A7%D9%84%D9%84%D9%82%D8%B7%D8%A9-%D8%A7%D9%84%D8%B6%D9%88%D8%A6%D9%8A%D8%A9-%D8%A7%D9%84%D8%A5%D8%A8%D8%AF%D8%A7%D8%B9%D9%8A%D8%A9-%D9%81/",
+      "type": "مقال وعرض صور",
+      "note": "تُفهرس الصور ذات الأمكنة الصريحة تحت مواضعها ولو كان المصوّر ديريًّا."
+    },
+    {
+      "id": "deir-album-photography-firstdiana",
+      "title": "سنة اقتناء كاميرا ديانا ولقطة الجسر في رواية الخفاجي",
+      "by": "غسّان الشيخ الخفاجي، حضارة وتراث دير الزور",
+      "year": "١٩٦٩ في الرواية؛ نشر سنة ٢٠١٩",
+      "locator": "فقرة اقتناء ديانا من المصوّر كروان وذكر كوابل الجسر",
+      "url": "https://www.deirez-zor.com/2019/12/19/%D8%A7%D9%84%D9%81%D9%86%D8%A7%D9%86-%D8%A7%D9%84%D8%B6%D9%88%D8%A6%D9%8A-%D8%AC%D9%85%D8%B9%D8%A9-%D8%A7%D9%84%D8%B3%D9%84%D9%8A%D9%85%D8%A7%D9%86/",
+      "type": "خبر منشور عن المصوّر",
+      "note": "يضع الخفاجي الاقتناء في ١٩٦٩ ويذكر بقاء صورة كوابل الجسر في الأرشيف.",
+      "original": "khafaji-jumaa-sulayman-furat-exhibition-april2011",
+      "relation": "موضع آخر في مادّة الخفاجي نفسها عن جمعة السليمان"
+    },
+    {
+      "id": "deir-album-photography-recent",
+      "title": "مقابلة الأناضول مع جمعة سليمان عن البدايات والصور السالبة",
+      "by": "جمعة سليمان، محمّد قره بجاق ومحمّد قره مريم، الأناضول",
+      "year": "٢٧ تمّوز ٢٠٢٦",
+      "locator": "فقرة بداية التصوير وشراء الآلة سنة ١٩٧٠ وقائمة سنوات السلبيّات",
+      "url": "https://www.aa.com.tr/ar/%D8%A7%D9%84%D8%AF%D9%88%D9%84-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9/%D8%AD%D8%A7%D8%B1%D8%B3-%D8%B0%D8%A7%D9%83%D8%B1%D8%A9-%D8%AF%D9%8A%D8%B1-%D8%A7%D9%84%D8%B2%D9%88%D8%B1-%D8%B9%D8%AF%D8%B3%D8%A9-%D8%B3%D9%84%D9%8A%D9%85%D8%A7%D9%86-%D8%AA%D9%88%D9%82%D8%B8-%D8%AD%D9%86%D9%8A%D9%86-%D8%A7%D9%84%D8%B9%D9%88%D8%AF%D8%A9-%D9%85%D9%82%D8%A7%D8%A8%D9%84%D8%A9/4010400",
+      "type": "مقابلة مع المصوّر",
+      "note": "ينسب الخبر تاريخ سنة ١٩٧٠ لحديث سليمان. ويعدّد بعض سنوات السلبيّات التي قال إنه احتفظ بها."
+    },
+    {
+      "id": "deir-album-photography-exhibit",
+      "title": "معرض «الفنّ يقاوم الدمار» في دير الزور",
+      "by": "وكالة سانا",
+      "year": "٧ كانون الأوّل ٢٠٢٥",
+      "locator": "خبر المعرض وتصريح علي الجاسم وفقرة أسماء المشاركين",
+      "url": "https://sana.sy/locals/2346677/",
+      "type": "خبر معرض وصور إخباريّة",
+      "note": "يرد اسم جمعة في الخبر بصيغة السليان."
+    },
+    {
+      "id": "khafaji-jumaa-sulayman-furat-exhibition-april2011",
+      "title": "معرض «الفرات في الذاكرة» في سيرة جمعة السليمان",
+      "by": "غسّان الشيخ الخفاجي، حضارة وتراث دير الزور",
+      "year": "١٩ كانون الأوّل ٢٠١٩، يذكر معرض سنة ٢٠١١",
+      "type": "سيرة مصوّر منشورة",
+      "locator": "فقرة المعرض الأوّل في قائمة المعارض",
+      "url": "https://www.deirez-zor.com/2019/12/19/%D8%A7%D9%84%D9%81%D9%86%D8%A7%D9%86-%D8%A7%D9%84%D8%B6%D9%88%D8%A6%D9%8A-%D8%AC%D9%85%D8%B9%D8%A9-%D8%A7%D9%84%D8%B3%D9%84%D9%8A%D9%85%D8%A7%D9%86/",
+      "note": "تعيّن السيرة عنوان المعرض ومكانه ويومه وعدد الصور التي تذكرها، وحالة الإذن لكلّ صورة تُراجع لدى صاحبها."
     }
   ],
   "questions": [
@@ -26282,6 +26574,456 @@
       "places": [
         "deir",
         "deir-radio-conversion-station-place"
+      ],
+      "period": "recent",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-river-street-two-osman-album-captions-1966-next",
+      "title": "هل تحمل نسخة شارع النهر بيانًا لطريقة التقاطها؟",
+      "summary": "تحدّد إحدى البطاقتين معلمًا في الخلفيّة، وتجمع الثانية بين اسم ظاهر في اللقطة ونسبةٍ للعدسة.",
+      "next": "تُقابل عبارة نسبة العدسة مع ظهر النسخة أو إفادة يجيز صاحبها نشرها.",
+      "refs": [
+        "syrmh-deir-album-1966-group",
+        "syrmh-deir-album-1966-west"
+      ],
+      "works": [
+        "deir-river-street-two-osman-album-captions-1966"
+      ],
+      "places": [
+        "deir",
+        "deir-nahr-street-album-place"
+      ],
+      "period": "modern",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-malham-chardaq-historical-hospital-caption-1957-next",
+      "title": "أين يقع الچرداق في مخطّط المدينة سنة ١٩٥٧؟",
+      "summary": "تقيّد البطاقة اسم الچرداق وسنة اللقطة وقربه من المشفى الوطنيّ.",
+      "next": "يُطلب رسمٌ يعيّن المشفى الوطنيّ القديم وشاهد مستقلّ لحدود الجوار.",
+      "refs": [
+        "syrmh-deir-album-1957-chardaq"
+      ],
+      "works": [
+        "deir-malham-chardaq-historical-hospital-caption-1957"
+      ],
+      "places": [
+        "deir",
+        "deir-malham-chardaq-historical-place"
+      ],
+      "period": "modern",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-ayyash-stadium-audience-caption-early-1950s-next",
+      "title": "ما المناسبة التي اجتمع لها جمهور الملعب؟",
+      "summary": "يذكر التعليق ثانوية الفرات في الخلفيّة ويؤرّخ الصورة بمطلع الخمسينيّات.",
+      "next": "تُقابل الصورة ببرنامج رياضيّ مؤرّخ أو بظهر نسخة محفوظة عند أصحابها.",
+      "refs": [
+        "syrmh-deir-album-stadium"
+      ],
+      "works": [
+        "deir-ayyash-stadium-audience-caption-early-1950s"
+      ],
+      "places": [
+        "deir",
+        "municipal-stadium-deir",
+        "furat-secondary-place"
+      ],
+      "period": "modern",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-bahri-school-group-photo-credit-1968-next",
+      "title": "هل يثبّت ظهر صورة صقر قريش اسم بحري وختم الاستديو؟",
+      "summary": "يفصل التعليق بين اسم المصوّر وأرشيف النسخة، ويرتّب المشهد في صفّين.",
+      "next": "تُراجع نسخة مأذونة تُظهر ظهر الطبعة أو سجلّ مصوّر المدرسة.",
+      "refs": [
+        "syrmh-deir-album-school"
+      ],
+      "works": [
+        "deir-bahri-school-group-photo-credit-1968"
+      ],
+      "places": [
+        "deir",
+        "deir-saqr-quraysh-school-historical-place"
+      ],
+      "period": "modern",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-ayash-two-qouwatli-visit-photographs-1945-next",
+      "title": "هل لُقطت صورة الحديقة في اليوم المذكور في بطاقة التحيّة؟",
+      "summary": "تضبط إحدى الصورتين يوم الجولة، وتعيّن الثانية حديقة المنزل وأشخاصها.",
+      "next": "تُراجع يوميّة الزيارة أو تعليقات النسخ الأصليّة داخل أرشيف آل العايش.",
+      "refs": [
+        "syrmh-deir-album-1945-garden",
+        "syrmh-deir-album-1945-greeting"
+      ],
+      "works": [
+        "deir-ayash-two-qouwatli-visit-photographs-1945"
+      ],
+      "places": [
+        "deir"
+      ],
+      "period": "modern",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-osman-ghazi-symbolic-funeral-photo-caption-1939-next",
+      "title": "هل تقيد طبعة من الصور يوم التشييع الرمزيّ؟",
+      "summary": "بطاقة تميّز مكان المناسبة عن مكان الحادث وتوثّق طريق النسخة.",
+      "next": "تُقابل خانة المصدر بظهر نسخة أو بخبر ديريّ يصف المناسبة ويؤرّخها.",
+      "refs": [
+        "syrmh-deir-album-1939-ghazi"
+      ],
+      "works": [
+        "deir-osman-ghazi-symbolic-funeral-photo-caption-1939"
+      ],
+      "places": [
+        "deir"
+      ],
+      "period": "modern",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-jalal-sayyid-album-row-annotation-1951-next",
+      "title": "هل حفظت نسخة الصورة الأصلية أسماء الصفّ الثاني؟",
+      "summary": "حفظ أسماء الصفوف كما في التعليق، مع موضعين بقيت هويّتهما معلّقة.",
+      "next": "تُراجع كتابة الظهر أو صورة ثانية من المناسبة تحمل ترتيبًا مقروءًا.",
+      "refs": [
+        "syrmh-deir-album-1951-office"
+      ],
+      "works": [
+        "deir-jalal-sayyid-album-row-annotation-1951"
+      ],
+      "places": [
+        "deir"
+      ],
+      "period": "modern",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-jalal-alhasan-1972-photos-series-caption-next",
+      "title": "هل يعيّن ختم استديو جلال تاريخ إحدى صور عرض ١٩٧٢؟",
+      "summary": "تعريف بعرض تُنسب مادّته إلى استديو جلال، ويصف كيف وُثّقت معالم المدينة.",
+      "next": "تُقابل بطاقة العرض بطبعة مأذونة تحمل الختم أو قيد السالب.",
+      "refs": [
+        "deir-photographic-record-jalal"
+      ],
+      "works": [
+        "deir-jalal-alhasan-1972-photos-series-caption"
+      ],
+      "places": [
+        "deir",
+        "covered-market"
+      ],
+      "period": "modern",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-abdallah-kdaib-jalal-apprenticeship-studios-next",
+      "title": "متى ظهر اسم الربيع في ختم الاستديو؟",
+      "summary": "تُؤرّخ سيرة المصوّر لطريق التعلّم والتحميض وتحوّل اسم محلّه بحسب رواية محلّيّة.",
+      "next": "تُراجع الطبعات المأذونة ويُقارن ختمها المؤرّخ بختم الجماهير.",
+      "refs": [
+        "deir-photographic-record-kdaib",
+        "deir-photographic-record-jalal"
+      ],
+      "works": [
+        "deir-abdallah-kdaib-jalal-apprenticeship-studios"
+      ],
+      "places": [
+        "deir",
+        "suspension-bridge",
+        "cinema-fouad-street"
+      ],
+      "period": "modern",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-karawan-godeau-print-purchase-terms-2003-next",
+      "title": "هل توجد قائمة مؤرّخة بالطبعات التي اقتناها غودو؟",
+      "summary": "يميّز المقتني في روايته بين عرض إعارة مجموعة كبيرة وشراء عدد محدود من الطبعات.",
+      "next": "تُراجع الفهارس الملحقة بالمعرض وأرقام الطبعات وأيّ علامات مأذون بإظهارها.",
+      "refs": [
+        "deir-photographic-record-godeau"
+      ],
+      "works": [
+        "deir-karawan-godeau-print-purchase-terms-2003"
+      ],
+      "places": [
+        "deir"
+      ],
+      "period": "modern",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-karawan-local-portrait-caption-vocabulary-next",
+      "title": "هل تتطابق طبعة بعينها في العرضين؟",
+      "summary": "قراءة نطاق الأربعينيّات والخمسينيّات وتسميات المهن والملبس في عيّنات العرض.",
+      "next": "تُقابل معرّفات العرضين وشكل إطار الطبعة، ثم تُراجع العلامات المؤرّخة أو مأذونة النشر.",
+      "refs": [
+        "deir-photographic-record-local-karawan",
+        "karawan-exhibition"
+      ],
+      "works": [
+        "deir-karawan-local-portrait-caption-vocabulary"
+      ],
+      "places": [
+        "deir"
+      ],
+      "period": "modern",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-turki-jumaa-album-flood-and-jbeileh-labels-next",
+      "title": "هل توجد طبعة مؤرّخة لصورة نقل الجرّار بالطوّافات؟",
+      "summary": "تتفاوت التعليقات بين سنة محدّدة وعقد أو وصف للمنظر.",
+      "next": "يُبحث في نسخ ألبوم تركي الجمعة وعلامات ظهر الطبعة أو الشرائط.",
+      "refs": [
+        "deir-photographic-record-turki"
+      ],
+      "works": [
+        "deir-turki-jumaa-album-flood-and-jbeileh-labels"
+      ],
+      "places": [
+        "deir",
+        "jbeila"
+      ],
+      "period": "modern",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-huwayqa-sailboat-album-numbered-identifications-next",
+      "title": "هل بقيت نسخة من صورة القارب عليها ترتيب الأسماء؟",
+      "summary": "يحفظ تعليق الصورة ستة عشر موضعًا، ويترك خمسة منها غير معيّنة.",
+      "next": "تُطلب نسخة مأذونة تبيّن مقابلة الأرقام بمواضع الأشخاص وتُترك الأسماء المجهولة مفتوحة.",
+      "refs": [
+        "deir-photographic-record-boat"
+      ],
+      "works": [
+        "deir-huwayqa-sailboat-album-numbered-identifications"
+      ],
+      "places": [
+        "deir",
+        "huweiqa"
+      ],
+      "period": "modern",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-bchara-schiller-postcard-photographer-and-print-next",
+      "title": "ما البيانات التي تظهر على ظهر بطاقة الفرات؟",
+      "summary": "تقدّم بطاقة العرض ثلاثة حقول مستقلة للتصوير والحفظ ووسيط المسح.",
+      "next": "تُراجع نسخة مأذونة من الوجه الآخر لتعيين الطابع ورقم الطبعة وأيّ تاريخ تداول.",
+      "refs": [
+        "deir-photographic-record-bchara"
+      ],
+      "works": [
+        "deir-bchara-schiller-postcard-photographer-and-print"
+      ],
+      "places": [
+        "deir"
+      ],
+      "period": "modern",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-wirth-alafandi-suspension-bridge-photo-catalogues-next",
+      "title": "هل تحفظ المجموعتان صورًا أخرى للجسر في السلسلة نفسها؟",
+      "summary": "تفصل قراءة الفهرس بين زمن الصورة ووسيطها وجهة حفظها والحقوق المسجّلة لها.",
+      "next": "تُقرأ المعرّفات المجاورة ثم يُقابل عنوان كلّ لقطة ووسيطها وتاريخ فهرستها.",
+      "refs": [
+        "deir-photographic-record-wirth",
+        "deir-photographic-record-afandi"
+      ],
+      "works": [
+        "deir-wirth-alafandi-suspension-bridge-photo-catalogues"
+      ],
+      "places": [
+        "deir",
+        "suspension-bridge"
+      ],
+      "period": "modern",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-kidner-euphrates-slide-accession-0810-next",
+      "title": "هل تعيّن السلسلة موضع كاميرا كيدنر على الفرات؟",
+      "summary": "تميّز بطاقة الشريحة بين تاريخ التصوير ورقم الحفظ واسم المجموعة المؤتمنة عليها.",
+      "next": "تُراجع شرائح السلسلة وخريطة مصوّرة معاصرة قبل تعيين الضفّة أو موضع الكاميرا.",
+      "refs": [
+        "deir-photographic-record-kidner",
+        "kidner-deir-market-produce-2499"
+      ],
+      "works": [
+        "deir-kidner-euphrates-slide-accession-0810"
+      ],
+      "places": [
+        "deir"
+      ],
+      "period": "modern",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-archive-jumaa-sulayman-hospital-photo-caption-2020-next",
+      "title": "أين تحمل طبعة مشفى الأمريكاني اسم المصوّر أو تاريخ الالتقاط؟",
+      "summary": "قراءة لتعيين مصدر الصورة وحدود ما يثبته وصفها عن مكانها وتاريخها ونسبتها.",
+      "next": "تُراجع نسخة مأذونة من ألبوم جمعة السليمان وحاشية الصورة عند صاحبها.",
+      "refs": [
+        "deir-archive-jumaa-sulayman-hospital-photo-caption-2020-source",
+        "syrmh-deir-american-mission-hospital-decree-196-1942"
+      ],
+      "works": [
+        "deir-archive-jumaa-sulayman-hospital-photo-caption-2020"
+      ],
+      "places": [
+        "deir"
+      ],
+      "period": "recent",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-euphrates-biorn-archive-reference-and-probable-authorship-next",
+      "title": "هل في القيد النرويجيّ بيانٌ قطعيّ باسم مصوّر الفرات؟",
+      "summary": "قراءة لتعيين مصدر الصورة وحدود ما يثبته وصفها عن مكانها وتاريخها ونسبتها.",
+      "next": "يُراجع القيد RA/PA-0699/U/L0033/0004 وصور الصفحات المجاورة في الألبوم.",
+      "refs": [
+        "deir-euphrates-biorn-archive-reference-and-probable-authorship-source"
+      ],
+      "works": [
+        "deir-euphrates-biorn-archive-reference-and-probable-authorship"
+      ],
+      "places": [
+        "deir"
+      ],
+      "period": "modern",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-market-sandstorm-karin-puett-slide-1989-next",
+      "title": "هل يعيّن فهرس شرائح كارين بوت اسم مدخل السوق؟",
+      "summary": "بطاقة تعيّن اسم المصوّرة والسنة ومجموعة الحفظ وشرط الإتاحة.",
+      "next": "تُراجع بطاقة ١٥٦٧٣ وتسميات الشرائح المرافقة عند الجهة الحافظة.",
+      "refs": [
+        "syrian-heritage-karin-puett-market-slide-15673"
+      ],
+      "works": [
+        "deir-market-sandstorm-karin-puett-slide-1989"
+      ],
+      "places": [
+        "deir",
+        "covered-market"
+      ],
+      "period": "modern",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-armenian-school-group-photo-in-terjimanian-1919-next",
+      "title": "أين رُقّمت الطبعة الأصليّة لصورة المدرسة؟",
+      "summary": "تعرّف طبعة ١٩٨٢ صورةً مدرسيّة جماعيّة، وتحفظ نسخة المكتبة بيانًا لطريق وصول الكتاب.",
+      "next": "تُراجع أرقام الألبومات والطبعات المبكرة وتعليقاتها قبل توحيد أيّ قيدين للصورة.",
+      "refs": [
+        "deir-album-photography-school1919",
+        "agmi-derzor-1919-rescue-photo-caption"
+      ],
+      "works": [
+        "deir-armenian-school-group-photo-in-terjimanian-1919"
+      ],
+      "places": [
+        "deir"
+      ],
+      "period": "modern",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-kunz-hripsime-foundation-photo-sequence-1985-next",
+      "title": "هل تسمح أرقام الفيلم بتعيين ترتيب لقطات ١٢ أيّار ١٩٨٥؟",
+      "summary": "تميّز تعليقات مجموعة كونتس بين مشاهد الكنيسة ووضع الأساس والصلاة خارج المدينة.",
+      "next": "تُراجع الفهارس الأصليّة للسلسلة لمقابلة ترتيب الالتقاط بترتيب النشر.",
+      "refs": [
+        "deir-album-photography-kunz"
+      ],
+      "works": [
+        "deir-kunz-hripsime-foundation-photo-sequence-1985"
+      ],
+      "places": [
+        "deir",
+        "armenian-holy-martyrs-place"
+      ],
+      "period": "modern",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-hussein-hunaidi-portfolio-place-and-authorship-next",
+      "title": "أين كُتبت أسماء مواضع صور هنيدي لدير الزور؟",
+      "summary": "قراءة عرض محليّ لمصوّر من دير الزور يضمّ أمثلةً التُقطت في دمشق.",
+      "next": "تُراجع بطاقات المصوّر أو تعليقاته المأذونة لتعيين المكان والتاريخ لكلّ لقطة.",
+      "refs": [
+        "deir-album-photography-hunaidi"
+      ],
+      "works": [
+        "deir-hussein-hunaidi-portfolio-place-and-authorship"
+      ],
+      "places": [
+        "deir"
+      ],
+      "period": "modern",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-jumaa-first-diana-camera-and-bridge-photo-date-next",
+      "title": "هل يحمل ظهر صورة الجسر الأولى تاريخ الالتقاط؟",
+      "summary": "تضع مادة الخفاجي اقتناء ديانا سنة ١٩٦٩، ويؤرّخ المصوّر شراء آلة التصوير في مقابلة أخرى بسنة ١٩٧٠.",
+      "next": "تُراجع طبعة المصوّر المأذونة وتُقابل مع تاريخ الاقتناء الوارد في مقابلته.",
+      "refs": [
+        "deir-album-photography-firstdiana",
+        "deir-album-photography-recent"
+      ],
+      "works": [
+        "deir-jumaa-first-diana-camera-and-bridge-photo-date"
+      ],
+      "places": [
+        "deir",
+        "suspension-bridge"
+      ],
+      "period": "modern",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-art-resists-destruction-photo-exhibition-2025-next",
+      "title": "هل يعيّن برنامج المعرض أصحاب الصور وعناوينها؟",
+      "summary": "يوثّق خبر المعرض جهة التنظيم ومكانه وأنواع الأعمال، ويحفظ رسم اسم أحد المشاركين كما طُبع.",
+      "next": "يُقابل خبر سانا بقائمة عرض أو بطاقة عمل صادرة عن المنظّمين لتثبيت الأسماء والنسب.",
+      "refs": [
+        "deir-album-photography-exhibit"
+      ],
+      "works": [
+        "deir-art-resists-destruction-photo-exhibition-2025"
+      ],
+      "places": [
+        "deir",
+        "deir-arab-writers-union-former-exhibition-place"
+      ],
+      "period": "recent",
+      "status": "مفتوح"
+    },
+    {
+      "id": "deir-jumaa-sulayman-first-exhibition-venue-and-count-2011-next",
+      "title": "هل بقي برنامج معرض «الفرات في الذاكرة» مع قائمة الصور؟",
+      "summary": "تقيّد السيرة تاريخ العرض ومكانه وتساعد على البحث عن قائمة الصور المشاركة.",
+      "next": "تُراجع النسخ المأذونة من برنامج العرض للتثبّت من عناوين الصور الخمس والسبعين وترتيبها.",
+      "refs": [
+        "khafaji-jumaa-sulayman-furat-exhibition-april2011"
+      ],
+      "works": [
+        "deir-jumaa-sulayman-first-exhibition-venue-and-count-2011"
+      ],
+      "places": [
+        "deir",
+        "deir-cultural-centre-2011-exhibition-room-place"
       ],
       "period": "recent",
       "status": "مفتوح"
@@ -75575,6 +76317,1245 @@
       "batch": 19,
       "edition": 43,
       "question": "deir-radio-conversion-station-visit-and-link-proposal-2025-next"
+    },
+    {
+      "id": "deir-river-street-two-osman-album-captions-1966",
+      "title": "شارع النهر في صورتين من سنة ١٩٦٦",
+      "summary": "تحدّد إحدى البطاقتين معلمًا في الخلفيّة، وتجمع الثانية بين اسم ظاهر في اللقطة ونسبةٍ للعدسة.",
+      "scope": "قراءة الموضع والإسناد في بطاقتَي شارع النهر.",
+      "places": [
+        "deir",
+        "deir-nahr-street-album-place"
+      ],
+      "related": [
+        "deir-river-street-cleaning-and-central-park-announced-stage-2026",
+        "euphrates-crossings"
+      ],
+      "axis": "heritage",
+      "period": "modern",
+      "topic": "ألبومات الأسر والمصوّرون",
+      "focus": "قراءة الموضع والإسناد في بطاقتَي شارع النهر.",
+      "batch": 20,
+      "edition": 44,
+      "sections": [
+        {
+          "id": "background",
+          "title": "جسر العتيق في الخلفيّة",
+          "text": "يضع متحف الصور لقطة الشبان في شارع النهر سنة ١٩٦٦، ويسمّي الجسر وراءهم جسر العتيق، ويورد له اسم الأعيور.",
+          "grade": "single",
+          "refs": [
+            "syrmh-deir-album-1966-group"
+          ]
+        },
+        {
+          "id": "west",
+          "title": "الجهة الغربيّة من الشارع",
+          "text": "تعيّن البطاقة الثانية الجهة الغربيّة، وتربط موضع التصوير بحصيوة عبد الجواد. التعيين المكانيّ هنا مستمدّ من التعليق المنشور.",
+          "grade": "single",
+          "refs": [
+            "syrmh-deir-album-1966-west"
+          ]
+        },
+        {
+          "id": "credit",
+          "title": "اسم عدنان حريب في موضعين",
+          "text": "يذكر التعليق ظهور عدنان حريب في الصورة، ثم ينسب العدسة إليه. تحفظ القراءة الوصفين كما نُشرا، وتحتاج طريقة الالتقاط إلى دليل من النسخة أو من صاحبها.",
+          "grade": "single",
+          "refs": [
+            "syrmh-deir-album-1966-west"
+          ]
+        }
+      ],
+      "question": "deir-river-street-two-osman-album-captions-1966-next"
+    },
+    {
+      "id": "deir-malham-chardaq-historical-hospital-caption-1957",
+      "title": "چرداق صالح الملحم بجوار المشفى الوطنيّ في بطاقة ١٩٥٧",
+      "summary": "تقيّد البطاقة اسم الچرداق وسنة اللقطة وقربه من المشفى الوطنيّ.",
+      "scope": "وصف موضع الصورة القديم ومصدر نسختها.",
+      "places": [
+        "deir",
+        "deir-malham-chardaq-historical-place"
+      ],
+      "related": [
+        "deir-hospital-beds-and-health-centres-inventory-1985"
+      ],
+      "axis": "heritage",
+      "period": "modern",
+      "topic": "ألبومات الأسر والمصوّرون",
+      "focus": "وصف موضع الصورة القديم ومصدر نسختها.",
+      "batch": 20,
+      "edition": 44,
+      "sections": [
+        {
+          "id": "place",
+          "title": "الچرداق والمشفى في عنوان الصورة",
+          "text": "يضع العنوان المنشور چرداق صالح الملحم في دير الزور بجانب المشفى الوطنيّ سنة ١٩٥٧. يشهد العنوان على هذا الجوار بحسب وصف الناشر.",
+          "grade": "single",
+          "refs": [
+            "syrmh-deir-album-1957-chardaq"
+          ]
+        },
+        {
+          "id": "caption",
+          "title": "تعيين الجالسين",
+          "text": "يسمّي التعليق أربعة أشخاص بحسب ترتيبهم من اليمين، ويضيف إلى أسمائهم كناهم. هذا وصف للأشخاص في اللقطة، وتُقرأ تسمية المكان في سطر مستقلّ.",
+          "grade": "single",
+          "refs": [
+            "syrmh-deir-album-1957-chardaq"
+          ]
+        },
+        {
+          "id": "archive",
+          "title": "جهة النسخة وزمنها",
+          "text": "يُحيل الناشر إلى أرشيف بلال عصمان بيك. نُشرت البطاقة الإلكترونيّة سنة ٢٠٢٢، ويحتاج تعيين الجوار على خريطة المدينة إلى مخطّط يعاصر اللقطة.",
+          "grade": "single",
+          "refs": [
+            "syrmh-deir-album-1957-chardaq"
+          ]
+        }
+      ],
+      "question": "deir-malham-chardaq-historical-hospital-caption-1957-next"
+    },
+    {
+      "id": "deir-ayyash-stadium-audience-caption-early-1950s",
+      "title": "جمهور الملعب البلديّ القديم في صورة من أرشيف آل العايش",
+      "summary": "يذكر التعليق ثانوية الفرات في الخلفيّة ويؤرّخ الصورة بمطلع الخمسينيّات.",
+      "scope": "موضع اللقطة وسعة التاريخ ونسبة النسخة.",
+      "places": [
+        "deir",
+        "municipal-stadium-deir",
+        "furat-secondary-place"
+      ],
+      "related": [
+        "deir-futuwa-municipal-stadium-return-2024-2025"
+      ],
+      "axis": "heritage",
+      "period": "modern",
+      "topic": "ألبومات الأسر والمصوّرون",
+      "focus": "موضع اللقطة وسعة التاريخ ونسبة النسخة.",
+      "batch": 20,
+      "edition": 44,
+      "sections": [
+        {
+          "id": "field",
+          "title": "الملعب والثانويّة في اللقطة",
+          "text": "يضع الناشر الجمهور في الملعب البلديّ القديم في دير الزور، ويعيّن ثانوية الفرات في الخلفيّة. يفيد ذكر المعلمين معًا في قراءة الصورة ومقابلتها بخرائط المدينة القديمة.",
+          "grade": "single",
+          "refs": [
+            "syrmh-deir-album-stadium"
+          ]
+        },
+        {
+          "id": "date",
+          "title": "تأريخ تقريبيّ للجمهور",
+          "text": "يرد التاريخ بصيغة مطلع الخمسينيّات. يعرّف التعليق بعض الحاضرين بحسب صفوفهم، ويبقى تعيين اليوم والمباراة أو المناسبة مفتوحًا.",
+          "grade": "single",
+          "refs": [
+            "syrmh-deir-album-stadium"
+          ]
+        },
+        {
+          "id": "credit",
+          "title": "اسم الأرشيف في خانة المصدر",
+          "text": "يسند المنشور النسخة إلى أرشيف آل العايش، ويورد اسم بلال عصمان بيك في الوسوم. تُسجّل نسبة النسخة من خانة المصدر، ويبقى المصوّر غير معيّن في النصّ.",
+          "grade": "single",
+          "refs": [
+            "syrmh-deir-album-stadium"
+          ]
+        }
+      ],
+      "question": "deir-ayyash-stadium-audience-caption-early-1950s-next"
+    },
+    {
+      "id": "deir-bahri-school-group-photo-credit-1968",
+      "title": "عدسة بحري في صورة مدرسة صقر قريش سنة ١٩٦٨",
+      "summary": "يفصل التعليق بين اسم المصوّر وأرشيف النسخة، ويرتّب المشهد في صفّين.",
+      "scope": "تعليق صورة الصفّ وإسناد التصوير وحفظ النسخة.",
+      "places": [
+        "deir",
+        "deir-saqr-quraysh-school-historical-place"
+      ],
+      "related": [
+        "karawan-studio",
+        "deir-jumaa-sulayman-first-exhibition-venue-and-count-2011"
+      ],
+      "axis": "heritage",
+      "period": "modern",
+      "topic": "ألبومات الأسر والمصوّرون",
+      "focus": "تعليق صورة الصفّ وإسناد التصوير وحفظ النسخة.",
+      "batch": 20,
+      "edition": 44,
+      "sections": [
+        {
+          "id": "setting",
+          "title": "المدرسة وتاريخ الصورة",
+          "text": "يضع التعليق الصورة في مدرسة صقر قريش بدير الزور سنة ١٩٦٨. ويصف المجموعة بأنها تضمّ مدرّسين وطلّابًا، ويقسّم تعيينهم بين صفّ الوقوف وصفّ الجلوس.",
+          "grade": "single",
+          "refs": [
+            "syrmh-deir-album-school"
+          ]
+        },
+        {
+          "id": "photographer",
+          "title": "اسم المصوّر في سطر العدسة",
+          "text": "ينسب الناشر التصوير إلى بحري. الاسم المنشور هو موضع الاستدلال على النسبة، ويبقى الاسم الكامل وتعيين الاستديو أو رقم الصورة مدار بحث في الوثائق.",
+          "grade": "single",
+          "refs": [
+            "syrmh-deir-album-school"
+          ]
+        },
+        {
+          "id": "collection",
+          "title": "الأرشيف في سطر منفصل",
+          "text": "تأتي الإحالة إلى أرشيف بلال عصمان بيك بعد سطر العدسة. تبقى الأسماء التفصيليّة في المصدر المنشور، وتُستعمل بيانات الصفّ هنا لشرح طريقة فهرسة اللقطة.",
+          "grade": "single",
+          "refs": [
+            "syrmh-deir-album-school"
+          ]
+        }
+      ],
+      "question": "deir-bahri-school-group-photo-credit-1968-next"
+    },
+    {
+      "id": "deir-ayash-two-qouwatli-visit-photographs-1945",
+      "title": "زيارة القوتلي في صورتين من أرشيف آل العايش سنة ١٩٤٥",
+      "summary": "تضبط إحدى الصورتين يوم الجولة، وتعيّن الثانية حديقة المنزل وأشخاصها.",
+      "scope": "مقابلة تعليقي صورتَي الجولة والحديقة ومسار وصولهما إلى المتحف الرقميّ.",
+      "places": [
+        "deir"
+      ],
+      "related": [
+        "deir-ayyash-stadium-audience-caption-early-1950s"
+      ],
+      "axis": "heritage",
+      "period": "modern",
+      "topic": "ألبومات الأسر والمصوّرون",
+      "focus": "مقابلة تعليقي صورتَي الجولة والحديقة ومسار وصولهما إلى المتحف الرقميّ.",
+      "batch": 20,
+      "edition": 44,
+      "sections": [
+        {
+          "id": "garden",
+          "title": "صورة حديقة المنزل",
+          "text": "يعيّن التعليق حديقة منزل محمد العايش في دير الزور خلال زيارة شكري القوتلي سنة ١٩٤٥. ويسمّي بعض من كانوا قرب الرئيس من الأسرة والمرافقين بحسب ترتيب اللقطة.",
+          "grade": "single",
+          "refs": [
+            "syrmh-deir-album-1945-garden"
+          ]
+        },
+        {
+          "id": "greeting",
+          "title": "صورة التحيّة المؤرّخة باليوم",
+          "text": "يؤرّخ التعليق صورة التحيّة بالجمعة ٢ تشرين الثاني ١٩٤٥. ويذكر محمد العايش وغالب ميرزا في موضعين من المشهد. يُثبت هذا اليوم مع بطاقة التحيّة.",
+          "grade": "single",
+          "refs": [
+            "syrmh-deir-album-1945-greeting"
+          ]
+        },
+        {
+          "id": "chain",
+          "title": "أرشيف الأسرة ووسيط الإتاحة",
+          "text": "تلتقي البطاقتان في نسبة النسختين إلى أرشيف آل العايش، وفي ذكر بلال أوصمان بك بوصفه واسطة وصولهما. وتبقى نسبة التصوير وتوقيت لقطة الحديقة في انتظار شاهد خاصّ بها.",
+          "grade": "single",
+          "refs": [
+            "syrmh-deir-album-1945-garden",
+            "syrmh-deir-album-1945-greeting"
+          ]
+        }
+      ],
+      "question": "deir-ayash-two-qouwatli-visit-photographs-1945-next"
+    },
+    {
+      "id": "deir-osman-ghazi-symbolic-funeral-photo-caption-1939",
+      "title": "صور التشييع الرمزيّ للملك غازي في دير الزور سنة ١٩٣٩",
+      "summary": "بطاقة تميّز مكان المناسبة عن مكان الحادث وتوثّق طريق النسخة.",
+      "scope": "تعليق الصور وتعيين المناسبة ومصدر النسخة.",
+      "places": [
+        "deir"
+      ],
+      "related": [
+        "deir-ayash-two-qouwatli-visit-photographs-1945"
+      ],
+      "axis": "heritage",
+      "period": "modern",
+      "topic": "ألبومات الأسر والمصوّرون",
+      "focus": "تعليق الصور وتعيين المناسبة ومصدر النسخة.",
+      "batch": 20,
+      "edition": 44,
+      "sections": [
+        {
+          "id": "occasion",
+          "title": "المناسبة في عنوان البطاقة",
+          "text": "تعرّف البطاقة الصور بأنها لتشييع رمزيّ أُقيم في دير الزور لملك العراق غازي الأوّل سنة ١٩٣٩. وتذكر بغداد في سياق الحادث الذي أودى بحياته.",
+          "grade": "single",
+          "refs": [
+            "syrmh-deir-album-1939-ghazi"
+          ]
+        },
+        {
+          "id": "caption",
+          "title": "تعيين شخص في المشهد",
+          "text": "يورد التعليق اسم الشيخ عبد الوهاب الأحمد الراوي ويضعه ثالثًا على اليمين. يبقى هذا الوصف مرتبطًا باللقطة التي يحمل تعليقها هذا التعيين.",
+          "grade": "single",
+          "refs": [
+            "syrmh-deir-album-1939-ghazi"
+          ]
+        },
+        {
+          "id": "source",
+          "title": "مصدر النسخة",
+          "text": "تربط خانة المصدر المادة ببلال عصمان بيك وموقع التاريخ السوريّ المعاصر. ويظلّ اسم ملتقط الصورة ويوم المناسبة من مسائل الرجوع إلى النسخة.",
+          "grade": "single",
+          "refs": [
+            "syrmh-deir-album-1939-ghazi"
+          ]
+        }
+      ],
+      "question": "deir-osman-ghazi-symbolic-funeral-photo-caption-1939-next"
+    },
+    {
+      "id": "deir-jalal-sayyid-album-row-annotation-1951",
+      "title": "صفوف صورة من أرشيف جلال السيّد في دير الزور سنة ١٩٥١",
+      "summary": "حفظ أسماء الصفوف كما في التعليق، مع موضعين بقيت هويّتهما معلّقة.",
+      "scope": "قراءة تعيين الأشخاص ونسبة نسخة الصورة.",
+      "places": [
+        "deir"
+      ],
+      "related": [
+        "deir-bahri-school-group-photo-credit-1968"
+      ],
+      "axis": "heritage",
+      "period": "modern",
+      "topic": "ألبومات الأسر والمصوّرون",
+      "focus": "قراءة تعيين الأشخاص ونسبة نسخة الصورة.",
+      "batch": 20,
+      "edition": 44,
+      "sections": [
+        {
+          "id": "setting",
+          "title": "الصورة في المدينة وسنتها",
+          "text": "يضع عنوان المتحف الرقميّ صورة ميشيل عفلق وجلال السيّد أمام مكتب حزب البعث في دير الزور سنة ١٩٥١. ويُقرأ تعريف اللقطة من عنوانها قبل مطابقتها بصور مشابهة من مدن أخرى.",
+          "grade": "single",
+          "refs": [
+            "syrmh-deir-album-1951-office"
+          ]
+        },
+        {
+          "id": "unknown",
+          "title": "علامتا استفهام في لائحة الصفّ",
+          "text": "يرتّب التعليق المشاركين في صفّين ويترك موضعين في الصفّ الثاني بعلامة استفهام. تُحفظ العلامتان في تحديد موضع البحث عن الاسمين.",
+          "grade": "single",
+          "refs": [
+            "syrmh-deir-album-1951-office"
+          ]
+        },
+        {
+          "id": "custody",
+          "title": "أرشيف جلال السيّد",
+          "text": "يُحيل الناشر إلى أرشيف جلال السيّد. يسند التعليق إلى الفهرس الإلكترونيّ فيما يتعلّق بالأسماء، ويحتاج ربط الأسماء بظهر النسخة إلى معاينة مستقلّة.",
+          "grade": "single",
+          "refs": [
+            "syrmh-deir-album-1951-office"
+          ]
+        }
+      ],
+      "question": "deir-jalal-sayyid-album-row-annotation-1951-next"
+    },
+    {
+      "id": "deir-jalal-alhasan-1972-photos-series-caption",
+      "title": "صور جلال الحسن ودير الزور في عرض مؤرّخ بسنة ١٩٧٢",
+      "summary": "تعريف بعرض تُنسب مادّته إلى استديو جلال، ويصف كيف وُثّقت معالم المدينة.",
+      "scope": "عنوان عرض الصور ونسبة العدسة والمواضع الواردة في نصّه.",
+      "places": [
+        "deir",
+        "covered-market"
+      ],
+      "related": [
+        "covered-souk",
+        "karawan-studio"
+      ],
+      "axis": "heritage",
+      "period": "modern",
+      "topic": "ألبومات الأسر والمصوّرون",
+      "focus": "عنوان عرض الصور ونسبة العدسة والمواضع الواردة في نصّه.",
+      "batch": 20,
+      "edition": 44,
+      "sections": [
+        {
+          "id": "credit",
+          "title": "نسبة المجموعة في عنوان العرض",
+          "text": "ينسب موقع حضارة وتراث دير الزور الصور إلى جلال الحسن وإلى الاستديو الذي يحمل اسمه، ويضع سنة ١٩٧٢ في عنوان صوره المعروضة.",
+          "grade": "single",
+          "refs": [
+            "deir-photographic-record-jalal"
+          ]
+        },
+        {
+          "id": "city",
+          "title": "المعالم في وصف عمل المصوّر",
+          "text": "يعدّ النصّ السوق المقبّي وجسر الأعيور والساحات والبيوت ضمن المواضع التي اهتمّ بها الحسن. وتُستعمل هذه القائمة لقراءة اهتمام المصوّر بالمدينة.",
+          "grade": "single",
+          "refs": [
+            "deir-photographic-record-jalal"
+          ]
+        },
+        {
+          "id": "date",
+          "title": "تاريخ المجموعة وتاريخ الطبعة",
+          "text": "تُثبت سنة ١٩٧٢ مع عنوان العرض. ويُبحث عن تاريخ اللقطة المفردة وتعيينها في رقم سالب أو تعليق طبعة، ولا سيّما عند وجود أكثر من صورة للمعلم نفسه.",
+          "grade": "single",
+          "refs": [
+            "deir-photographic-record-jalal"
+          ]
+        }
+      ],
+      "question": "deir-jalal-alhasan-1972-photos-series-caption-next"
+    },
+    {
+      "id": "deir-abdallah-kdaib-jalal-apprenticeship-studios",
+      "title": "عبد الله كضيب من عدسة الجسر إلى استديو الربيع",
+      "summary": "تُؤرّخ سيرة المصوّر لطريق التعلّم والتحميض وتحوّل اسم محلّه بحسب رواية محلّيّة.",
+      "scope": "التصوير الجوّال وتعاقب الاسمين كما يرويهما النصّ المنشور.",
+      "places": [
+        "deir",
+        "suspension-bridge",
+        "cinema-fouad-street"
+      ],
+      "related": [
+        "deir-jalal-alhasan-1972-photos-series-caption",
+        "deir-bahri-school-group-photo-credit-1968"
+      ],
+      "axis": "heritage",
+      "period": "modern",
+      "topic": "ألبومات الأسر والمصوّرون",
+      "focus": "التصوير الجوّال وتعاقب الاسمين كما يرويهما النصّ المنشور.",
+      "batch": 20,
+      "edition": 44,
+      "sections": [
+        {
+          "id": "learning",
+          "title": "التعلّم في استديو جلال",
+          "text": "يذكر غسّان الشيخ الخفاجي أن عبد الله كضيب، أبا نجم، تعلّم عند جلال الحسن. ويصف التدريب على مرحلتَي التقاط الصورة وإظهارها في العمل اليوميّ.",
+          "grade": "single",
+          "refs": [
+            "deir-photographic-record-kdaib",
+            "deir-photographic-record-jalal"
+          ]
+        },
+        {
+          "id": "itinerant",
+          "title": "التصوير على الجسر المعلّق",
+          "text": "تصف السيرة كضيب مصوّرًا جوّالًا يلتقط صورًا على الجسر المعلّق، وتذكر بحري في السياق نفسه. وهذه قرينة على موضع عملهما في الذاكرة المنشورة.",
+          "grade": "single",
+          "refs": [
+            "deir-photographic-record-kdaib"
+          ]
+        },
+        {
+          "id": "names",
+          "title": "الجماهير والربيع",
+          "text": "تقدّم السيرة اسم استديو الجماهير ثم الربيع، وتذكر شارع سينما فؤاد وقرب حارة الكجلان. الحكم على تاريخ تبدّل الاسم يحتاج إلى ختم أو مطبوع يحمل أحد الاسمين مع تاريخ مقروء.",
+          "grade": "single",
+          "refs": [
+            "deir-photographic-record-kdaib"
+          ]
+        }
+      ],
+      "question": "deir-abdallah-kdaib-jalal-apprenticeship-studios-next"
+    },
+    {
+      "id": "deir-karawan-godeau-print-purchase-terms-2003",
+      "title": "طبعات الكروان في رواية آرام وغودو سنة ٢٠٠٣",
+      "summary": "يميّز المقتني في روايته بين عرض إعارة مجموعة كبيرة وشراء عدد محدود من الطبعات.",
+      "scope": "حدود الانتقال بين استديو الأسرة ومجموعة المقتني.",
+      "places": [
+        "deir"
+      ],
+      "related": [
+        "karawan-studio"
+      ],
+      "axis": "heritage",
+      "period": "modern",
+      "topic": "ألبومات الأسر والمصوّرون",
+      "focus": "حدود الانتقال بين استديو الأسرة ومجموعة المقتني.",
+      "batch": 20,
+      "edition": 44,
+      "sections": [
+        {
+          "id": "family",
+          "title": "الاستديو في حديث الحفيد",
+          "text": "ينقل باتريك غودو عن آرام، الذي لقيه في الاستديو سنة ٢٠٠٣، أنّ جدّه أسّس المحلّ وأن الأسرة تعاقبت على العمل فيه. كما يروي كيف تقلّص العمل إلى صور الوثائق والاستنساخ.",
+          "grade": "single",
+          "refs": [
+            "deir-photographic-record-godeau"
+          ]
+        },
+        {
+          "id": "offer",
+          "title": "طبعات أُحضرت إلى طاولة المحلّ",
+          "text": "طلب غودو أمثلة من الصور المكتملة، فأحضر آرام رزمة طبعات. عرض آرام إعارة مجموعة أوسع لتُعرَض عيّناتها في دمشق وفق ما يرويه غودو.",
+          "grade": "single",
+          "refs": [
+            "deir-photographic-record-godeau"
+          ]
+        },
+        {
+          "id": "purchase",
+          "title": "المجموعة المحدودة التي اقتناها",
+          "text": "يذكر غودو أنّه اختار الشراء الفوريّ لعدد محدود بدل استبقاء المجموعة المقترحة للإعارة، ويذكر أنّ مشروعه الثقافيّ لم يُنجز. وتتّصل الإحالة بالطبعات التي وصف اقتناءها.",
+          "grade": "single",
+          "refs": [
+            "deir-photographic-record-godeau"
+          ]
+        }
+      ],
+      "question": "deir-karawan-godeau-print-purchase-terms-2003-next"
+    },
+    {
+      "id": "deir-karawan-local-portrait-caption-vocabulary",
+      "title": "تعليقات البورتريهات في العرض المحلّيّ لاستديو كروان",
+      "summary": "قراءة نطاق الأربعينيّات والخمسينيّات وتسميات المهن والملبس في عيّنات العرض.",
+      "scope": "مقابلة وصف العرض المحلّيّ ونطاقه الزمنيّ ببيانات المعرض الآخر.",
+      "places": [
+        "deir"
+      ],
+      "related": [
+        "karawan-studio",
+        "deir-karawan-godeau-print-purchase-terms-2003"
+      ],
+      "axis": "heritage",
+      "period": "modern",
+      "topic": "ألبومات الأسر والمصوّرون",
+      "focus": "مقابلة وصف العرض المحلّيّ ونطاقه الزمنيّ ببيانات المعرض الآخر.",
+      "batch": 20,
+      "edition": 44,
+      "sections": [
+        {
+          "id": "dates",
+          "title": "العقدان في مقدّمة العرض",
+          "text": "يقدّم الموقع المحلّيّ الصور بوصفها من أرشيف الاستديو، ويرجّح أنّ معظمها من الأربعينيّات والخمسينيّات. يبقى نطاق العقدين وصفًا للمجموعة المنشورة.",
+          "grade": "single",
+          "refs": [
+            "deir-photographic-record-local-karawan"
+          ]
+        },
+        {
+          "id": "subjects",
+          "title": "الملبس والمهنة في عناوين الصور",
+          "text": "تتنوّع التعليقات بين أوصاف اجتماعيّة أو ملبسيّة وعلامات مرتبطة بالمهنة. تُفهرس بوصفها تعليقات منشورة على صور، وتظلّ تسمية الأشخاص مرتبطة بمصدر يعيّنهم.",
+          "grade": "single",
+          "refs": [
+            "deir-photographic-record-local-karawan"
+          ]
+        },
+        {
+          "id": "sets",
+          "title": "ترتيب المعرضين",
+          "text": "يعرض فوتوأورينتاليست مجموعة ملوّنة اكتسبت ترتيبها في معرض مختلف. وتحتاج المطابقة بين طبعات المعرضين إلى مقارنة مستقلة للصورة وبياناتها، لأن وصف كلّ مجموعة له طريق نشر خاصّ.",
+          "grade": "single",
+          "refs": [
+            "deir-photographic-record-local-karawan",
+            "karawan-exhibition"
+          ]
+        }
+      ],
+      "question": "deir-karawan-local-portrait-caption-vocabulary-next"
+    },
+    {
+      "id": "deir-turki-jumaa-album-flood-and-jbeileh-labels",
+      "title": "فيضان الفرات والجبيلة في ألبوم تركي الجمعة",
+      "summary": "تتفاوت التعليقات بين سنة محدّدة وعقد أو وصف للمنظر.",
+      "scope": "ما يثبته اسم المصوّر والتعليق الفرديّ في مجموعة الصور المنشورة.",
+      "places": [
+        "deir",
+        "jbeila"
+      ],
+      "related": [
+        "deir-city-views-photo-series",
+        "deir-jumaa-sulayman-first-exhibition-venue-and-count-2011"
+      ],
+      "axis": "heritage",
+      "period": "modern",
+      "topic": "ألبومات الأسر والمصوّرون",
+      "focus": "ما يثبته اسم المصوّر والتعليق الفرديّ في مجموعة الصور المنشورة.",
+      "batch": 20,
+      "edition": 44,
+      "sections": [
+        {
+          "id": "credit",
+          "title": "نسبة العدسة إلى تركي الجمعة",
+          "text": "يجمع الموقع المحليّ الصور تحت عنوان ينسب العدسة إلى تركي الجمعة. وترد أسماء المشاهد في تعليقات منفردة تدخل في وصف المجموعة.",
+          "grade": "single",
+          "refs": [
+            "deir-photographic-record-turki"
+          ]
+        },
+        {
+          "id": "date",
+          "title": "فيضان ١٩٦٧ والجبيلة سنة ١٩٦٠",
+          "text": "يورد التعليق سنة ١٩٦٧ مع لقطة الفيضان، وسنة ١٩٦٠ مع صورة من الجبيلة. وتكتفي تعليقات لبعض العروض ومشاهد الشارع بذكر الستينيّات.",
+          "grade": "single",
+          "refs": [
+            "deir-photographic-record-turki"
+          ]
+        },
+        {
+          "id": "boat",
+          "title": "موضوع النقل بالطوّافات",
+          "text": "يصف أحد التعليقات نقل جرّار بالطوّافات ويترك تاريخه مفتوحًا. تحفظ الفهرسة ما في تعليق كل لقطة قبل توسيع المقارنة إلى صورٍ أخرى من الفرات.",
+          "grade": "single",
+          "refs": [
+            "deir-photographic-record-turki"
+          ]
+        }
+      ],
+      "question": "deir-turki-jumaa-album-flood-and-jbeileh-labels-next"
+    },
+    {
+      "id": "deir-huwayqa-sailboat-album-numbered-identifications",
+      "title": "قارب الحويقة في صورةٍ تُرقّم الأشخاص",
+      "summary": "يحفظ تعليق الصورة ستة عشر موضعًا، ويترك خمسة منها غير معيّنة.",
+      "scope": "نسبة نسخة القارب وحدود التعريف بالأشخاص في اللقطة.",
+      "places": [
+        "deir",
+        "huweiqa"
+      ],
+      "related": [
+        "deir-river-street-two-osman-album-captions-1966"
+      ],
+      "axis": "heritage",
+      "period": "modern",
+      "topic": "ألبومات الأسر والمصوّرون",
+      "focus": "نسبة نسخة القارب وحدود التعريف بالأشخاص في اللقطة.",
+      "batch": 20,
+      "edition": 44,
+      "sections": [
+        {
+          "id": "scene",
+          "title": "الحويقة والقارب في متن الوصف",
+          "text": "يصف متحف الصور شبانًا من حيّ الحويقة على قارب شراعيّ في الفرات خلال الستينيّات. تبقى عبارة الحويقة في النصّ تعريفًا بالمجموعة.",
+          "grade": "single",
+          "refs": [
+            "deir-photographic-record-boat"
+          ]
+        },
+        {
+          "id": "index",
+          "title": "خمسة مواضع غير معيّنة",
+          "text": "يرقّم التعليق ستة عشر موضعًا ويترك الأرقام ٨ و٩ و١١ و١٤ و١٥ من غير أسماء. تثبت الأرقام مواضع الاستدراك حين يظهر شاهد مأذون.",
+          "grade": "single",
+          "refs": [
+            "deir-photographic-record-boat"
+          ]
+        },
+        {
+          "id": "custody",
+          "title": "أرشيف النسخة",
+          "text": "تضع خانة المصدر النسخة في أرشيف بلال عصمان بيك. ولا تسجّل يوم اللقطة أو اسم المصوّر، فتظلّ طلبات التعريف مرتبطة بتعليق الناشر والنسخة التي قرأها.",
+          "grade": "single",
+          "refs": [
+            "deir-photographic-record-boat"
+          ]
+        }
+      ],
+      "question": "deir-huwayqa-sailboat-album-numbered-identifications-next"
+    },
+    {
+      "id": "deir-bchara-schiller-postcard-photographer-and-print",
+      "title": "اسم A.K. Bchara ومقاس بطاقة الفرات في مجموعة شيلر",
+      "summary": "تقدّم بطاقة العرض ثلاثة حقول مستقلة للتصوير والحفظ ووسيط المسح.",
+      "scope": "قراءة بيانات أصل البطاقة واسم المصوّر والتاريخ التقريبيّ.",
+      "places": [
+        "deir"
+      ],
+      "related": [
+        "deir-city-views-photo-series",
+        "deir-euphrates-biorn-archive-reference-and-probable-authorship"
+      ],
+      "axis": "heritage",
+      "period": "modern",
+      "topic": "ألبومات الأسر والمصوّرون",
+      "focus": "قراءة بيانات أصل البطاقة واسم المصوّر والتاريخ التقريبيّ.",
+      "batch": 20,
+      "edition": 44,
+      "sections": [
+        {
+          "id": "author",
+          "title": "اسم المصوّر في بيان النسبة",
+          "text": "ينسب فوتوأورينتاليست اللقطة إلى A.K. Bchara كما هي في البيان. وتظهر مجموعة نوربرت شيلر بوصفها الجهة التي قدّمت القطعة للعرض.",
+          "grade": "original",
+          "refs": [
+            "deir-photographic-record-bchara"
+          ]
+        },
+        {
+          "id": "carrier",
+          "title": "وسيط النسخة المعروضة",
+          "text": "يذكر الوصف أنّ المسح من أصل بطاقة بريديّة قياسها ٩ × ١٤ سم. يخصّ هذا المقاس أصل البطاقة الذي يصفه الفهرس.",
+          "grade": "original",
+          "refs": [
+            "deir-photographic-record-bchara"
+          ]
+        },
+        {
+          "id": "date",
+          "title": "الزمن في عنوان المشهد",
+          "text": "يضع العنوان الفرات والمدينة في عشرينيّات القرن العشرين تقريبًا. وبقيت كتابة ظهر البطاقة وبيان الطبع خارج المعلومات الظاهرة في الوصف.",
+          "grade": "original",
+          "refs": [
+            "deir-photographic-record-bchara"
+          ]
+        }
+      ],
+      "question": "deir-bchara-schiller-postcard-photographer-and-print-next"
+    },
+    {
+      "id": "deir-wirth-alafandi-suspension-bridge-photo-catalogues",
+      "title": "الجسر المعلّق في قيدَي أويغن فيرت ورامي الأفندي",
+      "summary": "تفصل قراءة الفهرس بين زمن الصورة ووسيطها وجهة حفظها والحقوق المسجّلة لها.",
+      "scope": "دراسة معرّفَي الجسر في أرشيف التراث السوريّ.",
+      "places": [
+        "deir",
+        "suspension-bridge"
+      ],
+      "related": [
+        "euphrates-crossings"
+      ],
+      "axis": "heritage",
+      "period": "modern",
+      "topic": "ألبومات الأسر والمصوّرون",
+      "focus": "دراسة معرّفَي الجسر في أرشيف التراث السوريّ.",
+      "batch": 20,
+      "edition": 44,
+      "sections": [
+        {
+          "id": "slide",
+          "title": "شريحة فيرت سنة ١٩٦٣",
+          "text": "يعيّن أرشيف التراث السوريّ الشريحة بالرقم ٥٩٢٢، ويسجّل أويغن فيرت مؤلّفًا وسنة ١٩٦٣ زمنًا للصورة. وترد مجموعته ضمن بيان الحفظ في متحف الفنّ الإسلاميّ ببرلين.",
+          "grade": "original",
+          "refs": [
+            "deir-photographic-record-wirth"
+          ]
+        },
+        {
+          "id": "afandi",
+          "title": "صورة الأفندي في قيد سنة ٢٠١٠",
+          "text": "يعيّن الفهرس صورة الجسر برقم ٤٩٢٦٤، ويضعها في مجموعة رامي الأفندي وينسبها إليه. تحفظ القراءة قيمة سنة ٢٠١٠ كما في حقل الزمن.",
+          "grade": "original",
+          "refs": [
+            "deir-photographic-record-afandi"
+          ]
+        },
+        {
+          "id": "terms",
+          "title": "شرط الحقوق في كلّ بطاقة",
+          "text": "تورد بطاقة فيرت ترخيص CC BY-NC-SA، فيما تسجّل بطاقة الأفندي ترخيص CC BY-NC-ND. ويُرجع إلى القيد المحدّد عند قراءة بيان الحقوق لكلّ لقطة.",
+          "grade": "original",
+          "refs": [
+            "deir-photographic-record-wirth",
+            "deir-photographic-record-afandi"
+          ]
+        }
+      ],
+      "question": "deir-wirth-alafandi-suspension-bridge-photo-catalogues-next"
+    },
+    {
+      "id": "deir-kidner-euphrates-slide-accession-0810",
+      "title": "الفرات في شريحة فرانك كيدنر رقم ٠٨١٠",
+      "summary": "تميّز بطاقة الشريحة بين تاريخ التصوير ورقم الحفظ واسم المجموعة المؤتمنة عليها.",
+      "scope": "قراءة حقل الوسيط وتاريخ التصوير وسطر مجموعة الحفظ.",
+      "places": [
+        "deir"
+      ],
+      "related": [
+        "deir-kidner-market-photographs-1995-displays",
+        "deir-euphrates-biorn-archive-reference-and-probable-authorship"
+      ],
+      "axis": "heritage",
+      "period": "modern",
+      "topic": "ألبومات الأسر والمصوّرون",
+      "focus": "قراءة حقل الوسيط وتاريخ التصوير وسطر مجموعة الحفظ.",
+      "batch": 20,
+      "edition": 44,
+      "sections": [
+        {
+          "id": "date",
+          "title": "تاريخ مشهد الفرات",
+          "text": "تسجّل بطاقة المشهد سنة ١٩٩٣ وتعيّن دير الزور في خانة الموضع. ويأتي ذلك قبل زمن صورتَي السوق المنشورتين ضمن المجموعة في فهرس الأرشيف.",
+          "grade": "original",
+          "refs": [
+            "deir-photographic-record-kidner",
+            "kidner-deir-market-produce-2499"
+          ]
+        },
+        {
+          "id": "medium",
+          "title": "الشريحة ومعرّفها",
+          "text": "تحدّد البطاقة الوسيط بشريحة ٣٥ مم، وتورد المعرّف PHBZ024_2016_0810. ويُقرأ المعرّف من خانة الحفظ، وتُؤخذ سنة اللقطة من خانة الزمن.",
+          "grade": "original",
+          "refs": [
+            "deir-photographic-record-kidner"
+          ]
+        },
+        {
+          "id": "donor",
+          "title": "بيان اسم المصوّر ومجموعة الحفظ",
+          "text": "تسند البطاقة الشريحة إلى فرانك كيدنر، وتذكر دمبارتون أوكس وأمناء جامعة هارفارد في بيان النسبة والحفظ. ويتيح رقم القيد وصلَ النسخة المنشورة بسجلّها.",
+          "grade": "original",
+          "refs": [
+            "deir-photographic-record-kidner"
+          ]
+        }
+      ],
+      "question": "deir-kidner-euphrates-slide-accession-0810-next"
+    },
+    {
+      "id": "deir-archive-jumaa-sulayman-hospital-photo-caption-2020",
+      "title": "صورة المشفى الأميركيّ في ألبوم دير الزور ونسبتها إلى محفوظات جمعة السليمان",
+      "summary": "قراءة لتعيين مصدر الصورة وحدود ما يثبته وصفها عن مكانها وتاريخها ونسبتها.",
+      "scope": "تعليق صورتَي المشفى بين «معالم سادت ثم بادت» والجسر الخشبيّ.",
+      "related": [
+        "deir-american-mission-hospital-charitable-status-decree-1942",
+        "deir-hospital-beds-and-health-centres-inventory-1985"
+      ],
+      "places": [
+        "deir"
+      ],
+      "axis": "heritage",
+      "period": "recent",
+      "topic": "ألبومات الأسر والمصوّرون",
+      "focus": "مسار النسخة ونسبة الالتقاط والتأريخ",
+      "batch": 20,
+      "edition": 44,
+      "sections": [
+        {
+          "id": "archive",
+          "title": "ما تُعيّنه عبارة الإسناد",
+          "text": "ينسب تعليقٌ بجوار صورة المشفى «الأمريكاني» النسخة المعروضة إلى أرشيف جمعة السليمان. وتعيّن العبارة مسار حفظٍ أو تداولٍ للنسخة كما دوّنه الناشر.",
+          "grade": "single",
+          "refs": [
+            "deir-archive-jumaa-sulayman-hospital-photo-caption-2020-source"
+          ]
+        },
+        {
+          "id": "second",
+          "title": "اسم المشفى في تعليق الصورة التالية",
+          "text": "ترد إلى جوارها صورةٌ يسميها التعليق مشفى الفرات ويذكر فيه الاسم السابق. ويساعد المرسوم المنشور لسنة ١٩٤٢ على التحقّق من اسم المشفى الأميركيّ في سجلّ رسميّ، فيما تحتاج صلة المبنى بالتسمية اللاحقة إلى شاهد مستقلّ.",
+          "grade": "unresolved",
+          "refs": [
+            "deir-archive-jumaa-sulayman-hospital-photo-caption-2020-source",
+            "syrmh-deir-american-mission-hospital-decree-196-1942"
+          ]
+        },
+        {
+          "id": "reverse",
+          "title": "البيانات المطلوبة من النسخة المحفوظة",
+          "text": "تُراجع ظهر النسخة وأختامها وتاريخ اقتنائها لتوثيق صلة الأرشيف بالصورة وتعيين المصوّر إن سمّاه القيد. ويظلّ عرض الصورة تحت شروط صاحب الملفّ أو الجهة الحافظة.",
+          "grade": "unresolved",
+          "refs": [
+            "deir-archive-jumaa-sulayman-hospital-photo-caption-2020-source"
+          ]
+        }
+      ],
+      "question": "deir-archive-jumaa-sulayman-hospital-photo-caption-2020-next"
+    },
+    {
+      "id": "deir-euphrates-biorn-archive-reference-and-probable-authorship",
+      "title": "ضفّة الفرات في بطاقة محفوظات بوديل بيورن",
+      "summary": "قراءة لتعيين مصدر الصورة وحدود ما يثبته وصفها عن مكانها وتاريخها ونسبتها.",
+      "scope": "خانات التأريخ والنسبة ومرجع الحفظ في بطاقة الصورة.",
+      "related": [
+        "euphrates-crossings",
+        "karawan-studio"
+      ],
+      "places": [
+        "deir"
+      ],
+      "axis": "heritage",
+      "period": "modern",
+      "topic": "ألبومات الأسر والمصوّرون",
+      "focus": "مسار النسخة ونسبة الالتقاط والتأريخ",
+      "batch": 20,
+      "edition": 44,
+      "sections": [
+        {
+          "id": "reference",
+          "title": "وسم الحفظ واسم المجموعة",
+          "text": "تسجّل البطاقة مجموعة العاملات في الإرساليّات وتورد رمز الحفظ RA/PA-0699/U/L0033/0004. ويتميّز رمز الحفظ من عنوان الملفّ الذي تظهر فيه سلسلة حروف وأرقام أخرى.",
+          "grade": "original",
+          "refs": [
+            "deir-euphrates-biorn-archive-reference-and-probable-authorship-source"
+          ]
+        },
+        {
+          "id": "credit",
+          "title": "نسبة التصوير في صيغة الترجيح",
+          "text": "يرجّح الوصف أنّ بوديل بيورن التقطت الصورة ويضع تأريخها بين ١٩١٠ و١٩٢٠. وتبقى النسبة والفترة بحسب صيغة بطاقة الفهرسة.",
+          "grade": "single",
+          "refs": [
+            "deir-euphrates-biorn-archive-reference-and-probable-authorship-source"
+          ]
+        },
+        {
+          "id": "site",
+          "title": "الوصف المكانيّ في التعليق",
+          "text": "يعيّن التعليق الفرات قرب دير الزور. ويُطلب شاهد من النسخة الأصليّة أو سجلّ الرحلة لتعيين موضع الوقوف والاتّجاه إذا أتاح الأصل ذلك.",
+          "grade": "unresolved",
+          "refs": [
+            "deir-euphrates-biorn-archive-reference-and-probable-authorship-source"
+          ]
+        }
+      ],
+      "question": "deir-euphrates-biorn-archive-reference-and-probable-authorship-next"
+    },
+    {
+      "id": "deir-market-sandstorm-karin-puett-slide-1989",
+      "title": "شريحة سوق دير الزور في عاصفة رمليّة من مجموعة كارين بوت",
+      "summary": "بطاقة تعيّن اسم المصوّرة والسنة ومجموعة الحفظ وشرط الإتاحة.",
+      "scope": "عنوان صورة السوق وحقول فهرستها في أرشيف التراث السوريّ.",
+      "related": [
+        "covered-souk",
+        "deir-archive-jumaa-sulayman-hospital-photo-caption-2020"
+      ],
+      "sections": [
+        {
+          "id": "slide",
+          "title": "وسيط الصورة ومرجعها",
+          "text": "تصنّف بطاقة أرشيف التراث السوريّ الصورة بوصفها شريحة فوتوغرافيّة وتعيّنها بالرقم ١٥٦٧٣. وتضعها في مجموعة كارين بوت وتنسب التصوير إليها.",
+          "grade": "original",
+          "refs": [
+            "syrian-heritage-karin-puett-market-slide-15673"
+          ]
+        },
+        {
+          "id": "scene",
+          "title": "موضع اللقطة في عنوان الفهرس",
+          "text": "يصف العنوان مؤخّرة السوق في دير الزور ويذكر العاصفة الرمليّة في أثناء الالتقاط. وتضع خانة الزمن الصورة في سنة ١٩٨٩ دون تعيين يومها.",
+          "grade": "original",
+          "refs": [
+            "syrian-heritage-karin-puett-market-slide-15673"
+          ]
+        },
+        {
+          "id": "rights",
+          "title": "الإذن المسجّل في بطاقة الحفظ",
+          "text": "تذكر البطاقة نسبة الحقوق إلى كارين بوت، وتعرض ترخيص CC BY-NC-ND. ويُراجع معرّف الأصل وبيانات الترخيص في صفحة الحفظ عند الرجوع إلى الصورة.",
+          "grade": "original",
+          "refs": [
+            "syrian-heritage-karin-puett-market-slide-15673"
+          ]
+        }
+      ],
+      "places": [
+        "deir",
+        "covered-market"
+      ],
+      "axis": "heritage",
+      "period": "modern",
+      "topic": "ألبومات الأسر والمصوّرون",
+      "focus": "معرّف الشريحة وإسنادها وشروط عرضها",
+      "batch": 20,
+      "edition": 44,
+      "question": "deir-market-sandstorm-karin-puett-slide-1989-next"
+    },
+    {
+      "id": "deir-armenian-school-group-photo-in-terjimanian-1919",
+      "title": "صورة المدرسة الأرمنيّة لسنة ١٩١٩ في كتاب هاكوب ترجمانيان",
+      "summary": "تعرّف طبعة ١٩٨٢ صورةً مدرسيّة جماعيّة، وتحفظ نسخة المكتبة بيانًا لطريق وصول الكتاب.",
+      "scope": "قراءة تعليق الصورة وبيان نسخة المكتبة في المطبوع.",
+      "places": [
+        "deir"
+      ],
+      "related": [
+        "deir-armenians-1919-rescue-photo-record"
+      ],
+      "axis": "heritage",
+      "period": "modern",
+      "topic": "ألبومات الأسر والمصوّرون",
+      "focus": "قراءة تعليق الصورة وبيان نسخة المكتبة في المطبوع.",
+      "batch": 20,
+      "edition": 44,
+      "sections": [
+        {
+          "id": "label",
+          "title": "المدرسة في تعليق الطبعة",
+          "text": "تعرض طبعة ١٩٨٢ صورةً جماعيّةً يُعرّفها تعليقها بأنّها مدرسة للأولاد والبنات الأرمن في دير الزور سنة ١٩١٩. توثّق القراءة صيغة التعليق في المطبوع وتاريخ الصورة الذي يورده.",
+          "grade": "single",
+          "refs": [
+            "deir-album-photography-school1919"
+          ]
+        },
+        {
+          "id": "provenance",
+          "title": "بيان إهداء نسخة الكتاب",
+          "text": "في نسخة مكتبة جامعة يريفان الحكوميّة بيانٌ يفيد أنها من مكتبة كارين غريغوريان، بوصيّة من أسرتَي غريغوريان وكالوغنوموس. يخصّ هذا البيان النسخة المطبوعة.",
+          "grade": "original",
+          "refs": [
+            "deir-album-photography-school1919"
+          ]
+        },
+        {
+          "id": "register",
+          "title": "العلاقة بصورة الإنقاذ",
+          "text": "يفهرس متحف الإبادة الأرمنيّة مشهدًا جماعيًّا آخر تحت وصف مجموعة أطفال في دير الزور سنة ١٩١٩. يبقى تعليق المدرسيّة مشدودًا إلى المطبوع إلى أن تتاح مقابلة النسخ الأصلية والتعليقين.",
+          "grade": "single",
+          "refs": [
+            "deir-album-photography-school1919",
+            "agmi-derzor-1919-rescue-photo-caption"
+          ]
+        }
+      ],
+      "question": "deir-armenian-school-group-photo-in-terjimanian-1919-next"
+    },
+    {
+      "id": "deir-kunz-hripsime-foundation-photo-sequence-1985",
+      "title": "صور كونتس بين كنيسة هريبسيمي القديمة ومراسم سنة ١٩٨٥",
+      "summary": "تميّز تعليقات مجموعة كونتس بين مشاهد الكنيسة ووضع الأساس والصلاة خارج المدينة.",
+      "scope": "مصوّر المشاهد وخطّ انتقال نهار ١٢ أيّار كما يورده الفهرس.",
+      "places": [
+        "deir",
+        "armenian-holy-martyrs-place"
+      ],
+      "related": [
+        "deir-armenian-holy-martyrs-memorial",
+        "deir-hatla-srpouhi-papazian-family-photo-hypothesis"
+      ],
+      "axis": "heritage",
+      "period": "modern",
+      "topic": "ألبومات الأسر والمصوّرون",
+      "focus": "مصوّر المشاهد وخطّ انتقال نهار ١٢ أيّار كما يورده الفهرس.",
+      "batch": 20,
+      "edition": 44,
+      "sections": [
+        {
+          "id": "date",
+          "title": "يوم انتقال المصوّر إلى دير الزور",
+          "text": "يضع هوسهاماديان فولفغانغ كونتس مع القادمين إلى دير الزور في ١٢ أيّار ١٩٨٥ لتوثيق مراسم وضع أساس الكنيسة الجديدة. ويعيّن المصدر المصوّر على مستوى المجموعة.",
+          "grade": "single",
+          "refs": [
+            "deir-album-photography-kunz"
+          ]
+        },
+        {
+          "id": "scenes",
+          "title": "تعيين مواضع المشاهد في التعليقات",
+          "text": "تسمّي التعليقات هريبسيمي القديمة في لقطات من المجموعة، وتصف لقطات وضع الأساس. ويفرد الفهرس تعليقات لصلاة جماعيّة في موضع صحراويّ على مسافة نحو ١٥ كيلومترًا بحسب النصّ.",
+          "grade": "single",
+          "refs": [
+            "deir-album-photography-kunz"
+          ]
+        },
+        {
+          "id": "sequence",
+          "title": "ترتيب الجولة وترتيب المعروض",
+          "text": "يُقرأ تسلسل الزيارة من سرد اليوم. وتُقرأ هويّة كلّ مشهد من تعليقه في المجموعة، ويحتاج ترتيب اللقطات على حامل الفيلم إلى معرّفات فرديّة.",
+          "grade": "single",
+          "refs": [
+            "deir-album-photography-kunz"
+          ]
+        }
+      ],
+      "question": "deir-kunz-hripsime-foundation-photo-sequence-1985-next"
+    },
+    {
+      "id": "deir-hussein-hunaidi-portfolio-place-and-authorship",
+      "title": "صور حسين هنيدي بين نسبة العدسة وموضع اللقطة",
+      "summary": "قراءة عرض محليّ لمصوّر من دير الزور يضمّ أمثلةً التُقطت في دمشق.",
+      "scope": "مكان المصوّر ومواضع بعض الصور وحدود اختيار الناشر.",
+      "places": [
+        "deir"
+      ],
+      "related": [
+        "deir-jalal-alhasan-1972-photos-series-caption"
+      ],
+      "axis": "heritage",
+      "period": "modern",
+      "topic": "ألبومات الأسر والمصوّرون",
+      "focus": "مكان المصوّر ومواضع بعض الصور وحدود اختيار الناشر.",
+      "batch": 20,
+      "edition": 44,
+      "sections": [
+        {
+          "id": "author",
+          "title": "نسبة العدسة ومدينة المصوّر",
+          "text": "يعرّف المقال حسين هنيدي مصوّرًا من دير الزور، ويضعه في الجيل الذي يربطه الناشر بمدرسة جلال الحسن. وتحمل تعليقات صور في المقال نسبة العدسة إليه.",
+          "grade": "single",
+          "refs": [
+            "deir-album-photography-hunaidi"
+          ]
+        },
+        {
+          "id": "subjects",
+          "title": "المسجد الأمويّ وباب توما",
+          "text": "يسمّي النصّ لقطة من داخل المسجد الأمويّ، ويصرّح أحد التعليقات بباب توما في دمشق. لذلك يختصّ كلّ بيان باللقطة التي يشرحها، إلى جانب نسبة المصوّر إلى دير الزور.",
+          "grade": "single",
+          "refs": [
+            "deir-album-photography-hunaidi"
+          ]
+        },
+        {
+          "id": "selection",
+          "title": "ما أُتيح من المجموعة",
+          "text": "يذكر كاتب المقال في خاتمته أنّه عرض بعض الصور. تُحفظ إحالة الدراسة إلى عرض ٢٠١٨ وتحتاج صور هنيدي لدير الزور إلى تعليقات تسمّي مواضعها.",
+          "grade": "single",
+          "refs": [
+            "deir-album-photography-hunaidi"
+          ]
+        }
+      ],
+      "question": "deir-hussein-hunaidi-portfolio-place-and-authorship-next"
+    },
+    {
+      "id": "deir-jumaa-first-diana-camera-and-bridge-photo-date",
+      "title": "كاميرا ديانا وصورة الجسر الأولى في رواية جمعة السليمان",
+      "summary": "تضع مادة الخفاجي اقتناء ديانا سنة ١٩٦٩، ويؤرّخ المصوّر شراء آلة التصوير في مقابلة أخرى بسنة ١٩٧٠.",
+      "scope": "مقابلة زمن الاقتناء وتاريخ اللقطة وشكل الطبعة في الرواية المنشورة.",
+      "places": [
+        "deir",
+        "suspension-bridge"
+      ],
+      "related": [
+        "karawan-studio",
+        "deir-jumaa-sulayman-first-exhibition-venue-and-count-2011"
+      ],
+      "axis": "heritage",
+      "period": "modern",
+      "topic": "ألبومات الأسر والمصوّرون",
+      "focus": "مقابلة زمن الاقتناء وتاريخ اللقطة وشكل الطبعة في الرواية المنشورة.",
+      "batch": 20,
+      "edition": 44,
+      "sections": [
+        {
+          "id": "camera",
+          "title": "كاميرا من كروان",
+          "text": "يذكر غسّان الشيخ الخفاجي في مادّته عن جمعة السليمان أن المصوّر حصل على كاميرا ديانا من كروان سنة ١٩٦٩. تتعلّق هذه السنة باقتناء الآلة بحسب صيغته.",
+          "grade": "single",
+          "refs": [
+            "deir-album-photography-firstdiana"
+          ]
+        },
+        {
+          "id": "print",
+          "title": "لقطة كوابل الجسر",
+          "text": "يصف الخفاجي موضوع اللقطة الأولى بكوابل الجسر المعلّق ويذكر بقاء الصورة في أرشيف السليمان عند نشر مادّته سنة ٢٠١٩. يُفهرس هذا الوصف إلى أن تتاح طبعة من اللقطة.",
+          "grade": "single",
+          "refs": [
+            "deir-album-photography-firstdiana"
+          ]
+        },
+        {
+          "id": "chronology",
+          "title": "سنة البدء في مقابلةٍ لاحقة",
+          "text": "يقول السليمان في مقابلة الأناضول سنة ٢٠٢٦ إنّ رحلته بدأت بشراء آلة بسيطة سنة ١٩٧٠. وتضع مادّة الخفاجي اقتناء ديانا في سنة ١٩٦٩. تُحفظ الروايتان ويُبحث عن تاريخ اللقطة في أصلها.",
+          "grade": "conflicting",
+          "refs": [
+            "deir-album-photography-firstdiana",
+            "deir-album-photography-recent"
+          ]
+        }
+      ],
+      "question": "deir-jumaa-first-diana-camera-and-bridge-photo-date-next"
+    },
+    {
+      "id": "deir-art-resists-destruction-photo-exhibition-2025",
+      "title": "التصوير الضوئيّ في معرض «الفنّ يقاوم الدمار»",
+      "summary": "يوثّق خبر المعرض جهة التنظيم ومكانه وأنواع الأعمال، ويحفظ رسم اسم أحد المشاركين كما طُبع.",
+      "scope": "خبر السابع من كانون الأوّل ٢٠٢٥ عن معرض التصوير والفنّ التشكيليّ.",
+      "places": [
+        "deir",
+        "deir-arab-writers-union-former-exhibition-place"
+      ],
+      "related": [
+        "exhibiting-euphrates-memory",
+        "deir-jumaa-sulayman-first-exhibition-venue-and-count-2011"
+      ],
+      "axis": "heritage",
+      "period": "recent",
+      "topic": "ألبومات الأسر والمصوّرون",
+      "focus": "خبر السابع من كانون الأوّل ٢٠٢٥ عن معرض التصوير والفنّ التشكيليّ.",
+      "batch": 20,
+      "edition": 44,
+      "sections": [
+        {
+          "id": "venue",
+          "title": "مقرّ اتحاد الكتّاب القديم",
+          "text": "نشرت سانا خبر المعرض في ٧ كانون الأوّل ٢٠٢٥، ونسبت تنظيمه إلى فرع اتحاد الكتّاب العرب في دير الزور. ويذكر عضو مكتبه أنّ المعرض أقيم في مقرّ الاتحاد القديم.",
+          "grade": "single",
+          "refs": [
+            "deir-album-photography-exhibit"
+          ]
+        },
+        {
+          "id": "formats",
+          "title": "الأعمال المعروضة",
+          "text": "يورد الخبر التصوير الضوئيّ بين الأعمال، إلى جانب الرسم بالرصاص والفحم والألوان المختلطة. ويُحفظ الفرق بين الوسائل عند فهرسة هذا المعرض المشترك.",
+          "grade": "single",
+          "refs": [
+            "deir-album-photography-exhibit"
+          ]
+        },
+        {
+          "id": "spellings",
+          "title": "قائمة المشاركين ورسم الاسم",
+          "text": "يذكر الخبر فاتح أبو جديع وخليل البدراني ويطبع أحد الأسماء بصيغة «جمعة السليان». تُحفظ القراءة كما وردت ويُطلب برنامج المعرض لتثبيت الرسم ونسبة الأعمال المصوّرة.",
+          "grade": "single",
+          "refs": [
+            "deir-album-photography-exhibit"
+          ]
+        }
+      ],
+      "question": "deir-art-resists-destruction-photo-exhibition-2025-next"
+    },
+    {
+      "id": "deir-jumaa-sulayman-first-exhibition-venue-and-count-2011",
+      "title": "معرض «الفرات في الذاكرة» وعدد الصور في شهادة عن جمعة السليمان",
+      "summary": "تقيّد السيرة تاريخ العرض ومكانه وتساعد على البحث عن قائمة الصور المشاركة.",
+      "scope": "قيد المعرض الأوّل في سيرة جمعة السليمان المنشورة في ٢٠١٩.",
+      "related": [
+        "karawan-studio",
+        "deir-archive-jumaa-sulayman-hospital-photo-caption-2020"
+      ],
+      "axis": "heritage",
+      "period": "recent",
+      "topic": "ألبومات الأسر والمصوّرون",
+      "focus": "تاريخ العرض ومصدر العدد وقيد النسخ",
+      "batch": 20,
+      "edition": 44,
+      "places": [
+        "deir",
+        "deir-cultural-centre-2011-exhibition-room-place"
+      ],
+      "sections": [
+        {
+          "id": "opening",
+          "title": "عنوان العرض والمكان",
+          "text": "تؤرّخ السيرة المنشورة إقامة معرض «الفرات في الذاكرة» في الثالث من نيسان ٢٠١١، وتضعه في صالة المعارض بالمركز الثقافيّ في دير الزور.",
+          "grade": "single",
+          "refs": [
+            "khafaji-jumaa-sulayman-furat-exhibition-april2011"
+          ]
+        },
+        {
+          "id": "count",
+          "title": "نطاق عدد الصور",
+          "text": "تذكر المادة خمسًا وسبعين صورة عُرضت عن المدينة. ويُحفظ العدد بوصفه تعدادًا لهذا المعرض في السيرة.",
+          "grade": "single",
+          "refs": [
+            "khafaji-jumaa-sulayman-furat-exhibition-april2011"
+          ]
+        },
+        {
+          "id": "list",
+          "title": "سجلّ العرض وبيانات النسخ",
+          "text": "يمكن لملصق المعرض أو قائمته أن يبيّنا عناوين الصور ومواضعها. وتُراجع بطاقة كلّ صورة لتعيين تاريخها وحقوق إتاحتها.",
+          "grade": "unresolved",
+          "refs": [
+            "khafaji-jumaa-sulayman-furat-exhibition-april2011"
+          ]
+        }
+      ],
+      "question": "deir-jumaa-sulayman-first-exhibition-venue-and-count-2011-next"
     }
   ],
   "releases": [
@@ -75792,6 +77773,11 @@
       "edition": 43,
       "count": 25,
       "notes": "خمس وعشرون دراسة تُتمّ دفعة «الطبابة والمياه والكهرباء». تبدأ بمرسوم مشفى الإرساليّة وقيود مشافي ١٩٥٦ و١٩٨٥، وتصل إلى سجلات غسيل الكلى والرعاية الأوليّة، واختبارات الضخّ وتأهيل المحطّات وتشغيل مرافق الكهرباء."
+    },
+    {
+      "edition": 44,
+      "count": 25,
+      "notes": "خمس وعشرون دراسة تفتتح دفعة «ألبومات الأسر والمصوّرون». تتبّع صور آل العايش وبلال عصمان بيك وجلال السيّد، وتقرأ نسب التصوير والحفظ في ألبومات الكروان وجلال الحسن ومجموعات الشرائح وبطاقات الفرات."
     }
   ]
 }

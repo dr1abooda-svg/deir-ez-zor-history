@@ -2445,5 +2445,43 @@
       "ikhbariah-mayadin-blood-bank-service-scope-oct2026",
       "sana-mayadin-blood-bank-reopening-and-coverage-2026"
     ]
+  },
+  {
+    "id": "deir-saqr-quraysh-school-institution",
+    "title": "مدرسة صقر قريش",
+    "type": "مدرسة",
+    "summary": "تُعرّفها بطاقة مدرسين وطلّاب من سنة ١٩٦٨ وتورد اسم مصوّر اللقطة.",
+    "places": [
+      "deir-saqr-quraysh-school-historical-place"
+    ],
+    "articles": [
+      "deir-bahri-school-group-photo-credit-1968"
+    ],
+    "people": [],
+    "events": [
+      "album-deir-bahri-school-group-photo-credit-1968"
+    ],
+    "docs": [
+      "syrmh-deir-album-school"
+    ]
+  },
+  {
+    "id": "deir-cultural-centre-exhibition-institution",
+    "title": "المركز الثقافيّ في دير الزور",
+    "type": "مركز ثقافيّ",
+    "summary": "تذكر رواية معرض «الفرات في الذاكرة» استعمال صالة المركز سنة ٢٠١١.",
+    "places": [
+      "deir-cultural-centre-2011-exhibition-room-place"
+    ],
+    "articles": [
+      "deir-jumaa-sulayman-first-exhibition-venue-and-count-2011"
+    ],
+    "people": [],
+    "events": [
+      "album-deir-jumaa-sulayman-first-exhibition-venue-and-count-2011"
+    ],
+    "docs": [
+      "khafaji-jumaa-sulayman-furat-exhibition-april2011"
+    ]
   }
 ]

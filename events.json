@@ -7348,5 +7348,155 @@
     "topic": "الطبابة والمياه والكهرباء",
     "period": "recent",
     "axis": "institutions"
+  },
+  {
+    "id": "album-deir-ayash-two-qouwatli-visit-photographs-1945",
+    "iso": "1945-11-02",
+    "date": "٢ تشرين الثاني ١٩٤٥",
+    "title": "شكري القوتلي يحيّي مستقبليه في دير الزور",
+    "where": "دير الزور",
+    "description": "تؤرّخ البطاقة مشهد التحيّة باليوم وتردّ النسخة إلى أرشيف آل العايش.",
+    "precision": "day",
+    "sort": 1945.835616438356,
+    "source": "syrmh-deir-album-1945-greeting",
+    "article": "deir-ayash-two-qouwatli-visit-photographs-1945",
+    "places": [
+      "deir"
+    ],
+    "topic": "ألبومات الأسر والمصوّرون",
+    "period": "modern",
+    "axis": "heritage"
+  },
+  {
+    "id": "album-deir-wirth-alafandi-suspension-bridge-photo-catalogues",
+    "iso": "",
+    "date": "١٩٦٣",
+    "title": "أويغن فيرت يصوّر الجسر المعلّق",
+    "where": "دير الزور",
+    "description": "يسجّل فهرس الشريحة سنة التصوير ورقم الحفظ.",
+    "precision": "year",
+    "sort": 1963,
+    "source": "deir-photographic-record-wirth",
+    "article": "deir-wirth-alafandi-suspension-bridge-photo-catalogues",
+    "places": [
+      "deir",
+      "suspension-bridge"
+    ],
+    "topic": "ألبومات الأسر والمصوّرون",
+    "period": "modern",
+    "axis": "heritage"
+  },
+  {
+    "id": "album-deir-bahri-school-group-photo-credit-1968",
+    "iso": "",
+    "date": "١٩٦٨",
+    "title": "صورة مدرسين وطلّاب في مدرسة صقر قريش",
+    "where": "دير الزور",
+    "description": "ينسب التعليق اللقطة إلى بحري.",
+    "precision": "year",
+    "sort": 1968,
+    "source": "syrmh-deir-album-school",
+    "article": "deir-bahri-school-group-photo-credit-1968",
+    "places": [
+      "deir",
+      "deir-saqr-quraysh-school-historical-place"
+    ],
+    "topic": "ألبومات الأسر والمصوّرون",
+    "period": "modern",
+    "axis": "heritage"
+  },
+  {
+    "id": "album-deir-kunz-hripsime-foundation-photo-sequence-1985",
+    "iso": "1985-05-12",
+    "date": "١٢ أيّار ١٩٨٥",
+    "title": "فولفغانغ كونتس يوثّق مراسم في دير الزور",
+    "where": "دير الزور",
+    "description": "يؤرّخ معرّف الألبوم رحلة كونتس إلى دير الزور مع المشاركين في المراسم.",
+    "precision": "day",
+    "sort": 1985.358904109589,
+    "source": "deir-album-photography-kunz",
+    "article": "deir-kunz-hripsime-foundation-photo-sequence-1985",
+    "places": [
+      "deir",
+      "armenian-holy-martyrs-place"
+    ],
+    "topic": "ألبومات الأسر والمصوّرون",
+    "period": "modern",
+    "axis": "heritage"
+  },
+  {
+    "id": "album-deir-market-sandstorm-karin-puett-slide-1989",
+    "iso": "",
+    "date": "١٩٨٩",
+    "title": "كارين بوت تصوّر مؤخّرة سوق دير الزور",
+    "where": "دير الزور",
+    "description": "تسجّل بطاقة الشريحة زمن الالتقاط وتصف العاصفة الرمليّة.",
+    "precision": "year",
+    "sort": 1989,
+    "source": "syrian-heritage-karin-puett-market-slide-15673",
+    "article": "deir-market-sandstorm-karin-puett-slide-1989",
+    "places": [
+      "deir",
+      "covered-market"
+    ],
+    "topic": "ألبومات الأسر والمصوّرون",
+    "period": "modern",
+    "axis": "heritage"
+  },
+  {
+    "id": "album-deir-kidner-euphrates-slide-accession-0810",
+    "iso": "",
+    "date": "١٩٩٣",
+    "title": "الفرات في شريحة فرانك كيدنر المؤرّخة بسنة ١٩٩٣",
+    "where": "دير الزور",
+    "description": "يبيّن الفهرس رقم الشريحة ٠٨١٠ ووسيطها الفوتوغرافيّ.",
+    "precision": "year",
+    "sort": 1993,
+    "source": "deir-photographic-record-kidner",
+    "article": "deir-kidner-euphrates-slide-accession-0810",
+    "places": [
+      "deir"
+    ],
+    "topic": "ألبومات الأسر والمصوّرون",
+    "period": "modern",
+    "axis": "heritage"
+  },
+  {
+    "id": "album-deir-jumaa-sulayman-first-exhibition-venue-and-count-2011",
+    "iso": "2011-04-03",
+    "date": "٣ نيسان ٢٠١١",
+    "title": "معرض «الفرات في الذاكرة» في المركز الثقافيّ",
+    "where": "دير الزور",
+    "description": "يذكر الخفاجي أنّ العرض أقيم في صالة المعارض، ويقيّد خمسًا وسبعين صورة.",
+    "precision": "day",
+    "sort": 2011.2520547945205,
+    "source": "khafaji-jumaa-sulayman-furat-exhibition-april2011",
+    "article": "deir-jumaa-sulayman-first-exhibition-venue-and-count-2011",
+    "places": [
+      "deir",
+      "deir-cultural-centre-2011-exhibition-room-place"
+    ],
+    "topic": "ألبومات الأسر والمصوّرون",
+    "period": "recent",
+    "axis": "heritage"
+  },
+  {
+    "id": "album-deir-art-resists-destruction-photo-exhibition-2025",
+    "iso": "2025-12-07",
+    "date": "٧ كانون الأوّل ٢٠٢٥",
+    "title": "نشر خبر معرض «الفنّ يقاوم الدمار»",
+    "where": "دير الزور",
+    "description": "يعيّن خبر سانا المقرّ القديم لاتّحاد الكتّاب العرب موضعًا للأعمال.",
+    "precision": "day",
+    "sort": 2025.9315068493152,
+    "source": "deir-album-photography-exhibit",
+    "article": "deir-art-resists-destruction-photo-exhibition-2025",
+    "places": [
+      "deir",
+      "deir-arab-writers-union-former-exhibition-place"
+    ],
+    "topic": "ألبومات الأسر والمصوّرون",
+    "period": "recent",
+    "axis": "heritage"
   }
 ]

@@ -1203,6 +1203,83 @@
       "article": "deir-water-pump-testing-after-rehabilitation-feb2021",
       "place": "deir",
       "period": "recent"
+    },
+    {
+      "id": "deir-bahri-school-1968-album-reference",
+      "title": "مدرسة صقر قريش بعدسة بحري",
+      "date": "١٩٦٨",
+      "article": "deir-bahri-school-group-photo-credit-1968",
+      "source": "syrmh-deir-album-school",
+      "place": "deir-saqr-quraysh-school-historical-place",
+      "note": "يسمّي التعليق المصوّر بحري ويُحيل النسخة إلى أرشيف بلال عصمان بيك.",
+      "kind": "صورة فوتوغرافية",
+      "period": "modern"
+    },
+    {
+      "id": "deir-ayash-stadium-album-reference",
+      "title": "الملعب البلديّ القديم في ألبوم آل العايش",
+      "date": "مطلع الخمسينيّات",
+      "article": "deir-ayyash-stadium-audience-caption-early-1950s",
+      "source": "syrmh-deir-album-stadium",
+      "place": "municipal-stadium-deir",
+      "note": "يؤرّخ التعليق جمهور الملعب بمطلع الخمسينيّات ويذكر ثانوية الفرات في الخلفيّة.",
+      "kind": "صورة فوتوغرافية",
+      "period": "modern"
+    },
+    {
+      "id": "deir-bchara-postcard-album-reference",
+      "title": "الفرات في بطاقة A.K. Bchara",
+      "date": "نحو عشرينيّات القرن العشرين",
+      "article": "deir-bchara-schiller-postcard-photographer-and-print",
+      "source": "deir-photographic-record-bchara",
+      "place": "deir",
+      "note": "يظهر قياس أصل البطاقة في الوصف، وتُراجع الصورة في معرض الجهة الحافظة.",
+      "kind": "صورة فوتوغرافية",
+      "period": "modern"
+    },
+    {
+      "id": "deir-wirth-bridge-5922-album-reference",
+      "title": "شريحة أويغن فيرت للجسر المعلّق",
+      "date": "١٩٦٣",
+      "article": "deir-wirth-alafandi-suspension-bridge-photo-catalogues",
+      "source": "deir-photographic-record-wirth",
+      "place": "suspension-bridge",
+      "note": "تؤرّخ بطاقة ٥٩٢٢ اللقطة وتذكر مجموعة الشريحة وشروط إتاحتها.",
+      "kind": "صورة فوتوغرافية",
+      "period": "modern"
+    },
+    {
+      "id": "deir-kunz-1985-album-reference",
+      "title": "مصوَّرات فولفغانغ كونتس في دير الزور",
+      "date": "١٢ أيّار ١٩٨٥",
+      "article": "deir-kunz-hripsime-foundation-photo-sequence-1985",
+      "source": "deir-album-photography-kunz",
+      "place": "armenian-holy-martyrs-place",
+      "note": "يعيّن معرض المجموعة الكنيسة القديمة ووضع الأساس في تعليقات منفردة.",
+      "kind": "صورة فوتوغرافية",
+      "period": "modern"
+    },
+    {
+      "id": "deir-huwayqa-boat-album-reference",
+      "title": "قارب الحويقة في الستينيّات",
+      "date": "ستينيّات القرن العشرين",
+      "article": "deir-huwayqa-sailboat-album-numbered-identifications",
+      "source": "deir-photographic-record-boat",
+      "place": "huweiqa",
+      "note": "يذكر التعليق مواضع لم يتعيّن أصحابها بعد. تُراجع نسخة الصورة عند الناشر.",
+      "kind": "صورة فوتوغرافية",
+      "period": "modern"
+    },
+    {
+      "id": "deir-puett-market-15673-album-reference",
+      "title": "شريحة سوق دير الزور بعدسة كارين بوت",
+      "date": "١٩٨٩",
+      "article": "deir-market-sandstorm-karin-puett-slide-1989",
+      "source": "syrian-heritage-karin-puett-market-slide-15673",
+      "place": "covered-market",
+      "note": "تعيّن بطاقة ١٥٦٧٣ اسم المصوّرة ومجموعة الحفظ وبيان الحقوق.",
+      "kind": "صورة فوتوغرافية",
+      "period": "modern"
     }
   ],
   "testimonies": [
@@ -1720,6 +1797,18 @@
       "article": "deir-ghabra-soap-workshop-2012-to-outside-buyers-2025",
       "place": "deir",
       "period": "recent"
+    },
+    {
+      "id": "deir-jumaa-photographer-interview-2026",
+      "title": "حديث جمعة سليمان عن البدايات والسلبيّات",
+      "article": "deir-jumaa-first-diana-camera-and-bridge-photo-date",
+      "source": "deir-album-photography-recent",
+      "place": "deir",
+      "period": "modern",
+      "published": "٢٧ تمّوز ٢٠٢٦",
+      "recalled": "سبعينيّات القرن العشرين ومراحل التصوير التالية",
+      "summary": "يذكر المصوّر سنوات من السلبيّات الموجودة في أرشيفه ومواضيع صوّرها.",
+      "access": "تُقرأ المقابلة في موضعها لدى الأناضول."
     }
   ],
   "pairs": [
